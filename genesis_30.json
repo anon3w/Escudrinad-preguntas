@@ -1,0 +1,750 @@
+{
+ "libro": "Génesis",
+ "nivel": "Génesis 30",
+ "titulo": "Los hijos de Jacob",
+ "capitulos": [
+  30
+ ],
+ "preguntas": [
+  {
+   "id": "GN30-F01",
+   "dif": "facil",
+   "ref": "Gn 30:1",
+   "pregunta": "¿Qué sintió Raquel al ver que no daba hijos a Jacob?",
+   "explicacion": "«Tuvo envidia de su hermana».",
+   "verificar": [
+    {
+     "ref": "30:1",
+     "contiene": [
+      "tuvo envidia de su hermana"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Envidia de su hermana",
+    "Alegría",
+    "Indiferencia",
+    "Miedo de Labán"
+   ]
+  },
+  {
+   "id": "GN30-F02",
+   "dif": "facil",
+   "ref": "Gn 30:1",
+   "pregunta": "¿Qué le dijo Raquel a Jacob?",
+   "explicacion": "«Dame hijos, o si no, me muero».",
+   "verificar": [
+    {
+     "ref": "30:1",
+     "contiene": [
+      "Dame hijos, o si no, me muero"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "«Dame hijos, o si no, me muero»",
+    "«Vámonos a Canaán»",
+    "«Ama más a Lea»",
+    "«Ora por mí»"
+   ]
+  },
+  {
+   "id": "GN30-F03",
+   "dif": "facil",
+   "ref": "Gn 30:2",
+   "pregunta": "¿Qué respondió Jacob, enojado, a Raquel?",
+   "explicacion": "«¿Soy yo acaso Dios, que te impidió el fruto de tu vientre?».",
+   "verificar": [
+    {
+     "ref": "30:2",
+     "contiene": [
+      "Soy yo acaso Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "«¿Soy yo acaso Dios?»",
+    "«Habla con tu padre»",
+    "«Ten paciencia»",
+    "«Es culpa de Lea»"
+   ]
+  },
+  {
+   "id": "GN30-F04",
+   "dif": "facil",
+   "ref": "Gn 30:3",
+   "pregunta": "¿Qué sierva dio Raquel a Jacob por mujer?",
+   "explicacion": "«He aquí mi sierva Bilha; llégate a ella».",
+   "verificar": [
+    {
+     "ref": "30:3",
+     "contiene": [
+      "He aquí mi sierva Bilha"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Bilha",
+    "Zilpa",
+    "Agar",
+    "Dina"
+   ]
+  },
+  {
+   "id": "GN30-F05",
+   "dif": "facil",
+   "ref": "Gn 30:6",
+   "pregunta": "¿Cómo se llamó el primer hijo de Bilha? (un nombre)",
+   "explicacion": "«Me juzgó Dios… Por tanto llamó su nombre Dan».",
+   "verificar": [
+    {
+     "ref": "30:6",
+     "contiene": [
+      "llamó su nombre Dan"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "dan"
+   ],
+   "mostrar": "Dan"
+  },
+  {
+   "id": "GN30-F06",
+   "dif": "facil",
+   "ref": "Gn 30:8",
+   "pregunta": "¿Cómo se llamó el segundo hijo de Bilha? (un nombre)",
+   "explicacion": "«Con luchas de Dios he contendido con mi hermana… Y llamó su nombre Neftalí».",
+   "verificar": [
+    {
+     "ref": "30:8",
+     "contiene": [
+      "llamó su nombre Neftalí"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "neftali"
+   ],
+   "mostrar": "Neftalí"
+  },
+  {
+   "id": "GN30-F07",
+   "dif": "facil",
+   "ref": "Gn 30:9",
+   "pregunta": "¿Qué sierva dio Lea a Jacob?",
+   "explicacion": "«Tomó a Zilpa su sierva, y la dio a Jacob por mujer».",
+   "verificar": [
+    {
+     "ref": "30:9",
+     "contiene": [
+      "tomó a Zilpa su sierva"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Zilpa",
+    "Bilha",
+    "Agar",
+    "Débora"
+   ]
+  },
+  {
+   "id": "GN30-F08",
+   "dif": "facil",
+   "ref": "Gn 30:11",
+   "pregunta": "¿Qué nombre puso Lea al primer hijo de Zilpa?",
+   "explicacion": "«Dijo Lea: Vino la ventura; y llamó su nombre Gad».",
+   "verificar": [
+    {
+     "ref": "30:11",
+     "contiene": [
+      "llamó su nombre Gad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Gad",
+    "Aser",
+    "Dan",
+    "Isacar"
+   ]
+  },
+  {
+   "id": "GN30-F09",
+   "dif": "facil",
+   "ref": "Gn 30:13",
+   "pregunta": "¿Qué nombre puso Lea al segundo hijo de Zilpa?",
+   "explicacion": "«Las mujeres me dirán dichosa; y llamó su nombre Aser».",
+   "verificar": [
+    {
+     "ref": "30:13",
+     "contiene": [
+      "llamó su nombre Aser"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Aser",
+    "Gad",
+    "Zabulón",
+    "Neftalí"
+   ]
+  },
+  {
+   "id": "GN30-F10",
+   "dif": "facil",
+   "ref": "Gn 30:14",
+   "pregunta": "¿Qué halló Rubén en el campo?",
+   "explicacion": "«Halló mandrágoras en el campo, y las trajo a Lea su madre».",
+   "verificar": [
+    {
+     "ref": "30:14",
+     "contiene": [
+      "halló mandrágoras en el campo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Mandrágoras",
+    "Miel",
+    "Un cordero perdido",
+    "Higos"
+   ]
+  },
+  {
+   "id": "GN30-F11",
+   "dif": "facil",
+   "ref": "Gn 30:21",
+   "pregunta": "¿Cómo se llamó la hija de Lea? (un nombre)",
+   "explicacion": "«Dio a luz una hija, y llamó su nombre Dina».",
+   "verificar": [
+    {
+     "ref": "30:21",
+     "contiene": [
+      "llamó su nombre Dina"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "dina"
+   ],
+   "mostrar": "Dina"
+  },
+  {
+   "id": "GN30-F12",
+   "dif": "facil",
+   "ref": "Gn 30:22",
+   "pregunta": "¿Qué hizo Dios con Raquel después del nacimiento de Dina?",
+   "explicacion": "«Se acordó Dios de Raquel, y la oyó Dios, y le concedió hijos».",
+   "verificar": [
+    {
+     "ref": "30:22",
+     "contiene": [
+      "se acordó Dios de Raquel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se acordó de ella y le concedió hijos",
+    "La castigó",
+    "La envió con Labán",
+    "Nada"
+   ]
+  },
+  {
+   "id": "GN30-F13",
+   "dif": "facil",
+   "ref": "Gn 30:24",
+   "pregunta": "¿Cómo se llamó el primer hijo de Raquel? (un nombre)",
+   "explicacion": "«Llamó su nombre José, diciendo: Añádame Jehová otro hijo».",
+   "verificar": [
+    {
+     "ref": "30:24",
+     "contiene": [
+      "llamó su nombre José"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jose"
+   ],
+   "mostrar": "José"
+  },
+  {
+   "id": "GN30-F14",
+   "dif": "facil",
+   "ref": "Gn 30:23",
+   "pregunta": "¿Qué dijo Raquel al dar a luz a su hijo?",
+   "explicacion": "«Dios ha quitado mi afrenta».",
+   "verificar": [
+    {
+     "ref": "30:23",
+     "contiene": [
+      "Dios ha quitado mi afrenta"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "«Dios ha quitado mi afrenta»",
+    "«Dios me ha hecho reír»",
+    "«Vino la ventura»",
+    "«Esta vez alabaré a Jehová»"
+   ]
+  },
+  {
+   "id": "GN30-F15",
+   "dif": "facil",
+   "ref": "Gn 30:25",
+   "pregunta": "¿Qué pidió Jacob a Labán después del nacimiento de José?",
+   "explicacion": "«Envíame, e iré a mi lugar, y a mi tierra».",
+   "verificar": [
+    {
+     "ref": "30:25",
+     "contiene": [
+      "Envíame, e iré a mi lugar, y a mi tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que le dejara ir a su tierra",
+    "Más salario",
+    "Otra esposa",
+    "Más ovejas"
+   ]
+  },
+  {
+   "id": "GN30-F16",
+   "dif": "facil",
+   "ref": "Gn 30:27",
+   "pregunta": "¿Qué había experimentado Labán por causa de Jacob?",
+   "explicacion": "«He experimentado que Jehová me ha bendecido por tu causa».",
+   "verificar": [
+    {
+     "ref": "30:27",
+     "contiene": [
+      "Jehová me ha bendecido por tu causa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que Jehová le había bendecido",
+    "Que había perdido ganado",
+    "Que había sido engañado",
+    "Que tenía enemigos"
+   ]
+  },
+  {
+   "id": "GN30-F17",
+   "dif": "facil",
+   "ref": "Gn 30:32",
+   "pregunta": "¿Qué pidió Jacob como salario?",
+   "explicacion": "Apartaría «las ovejas manchadas y salpicadas de color… y esto será mi salario».",
+   "verificar": [
+    {
+     "ref": "30:32",
+     "contiene": [
+      "esto será mi salario"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las ovejas y cabras manchadas y de color oscuro",
+    "Diez camellos",
+    "La mitad del rebaño",
+    "Plata"
+   ]
+  },
+  {
+   "id": "GN30-F18",
+   "dif": "facil",
+   "ref": "Gn 30:43",
+   "pregunta": "¿Cómo terminó Jacob al final de Génesis 30?",
+   "explicacion": "«Se enriqueció el varón muchísimo».",
+   "verificar": [
+    {
+     "ref": "30:43",
+     "contiene": [
+      "se enriqueció el varón muchísimo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Muy rico",
+    "Pobre",
+    "Enfermo",
+    "Preso"
+   ]
+  },
+  {
+   "id": "GN30-D01",
+   "dif": "dificil",
+   "ref": "Gn 30:3",
+   "pregunta": "¿Dónde dijo Raquel que daría a luz Bilha?",
+   "explicacion": "«Dará a luz sobre mis rodillas».",
+   "verificar": [
+    {
+     "ref": "30:3",
+     "contiene": [
+      "dará a luz sobre mis rodillas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sobre sus rodillas",
+    "En la tienda de Lea",
+    "En el campo",
+    "Junto al pozo"
+   ]
+  },
+  {
+   "id": "GN30-D02",
+   "dif": "dificil",
+   "ref": "Gn 30:8",
+   "pregunta": "¿Qué dijo Raquel al nacer Neftalí?",
+   "explicacion": "«Con luchas de Dios he contendido con mi hermana, y he vencido».",
+   "verificar": [
+    {
+     "ref": "30:8",
+     "contiene": [
+      "Con luchas de Dios he contendido con mi hermana"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que con luchas de Dios había contendido con su hermana y vencido",
+    "Que Dios la había juzgado",
+    "Que Dios le dio una buena dote",
+    "Que vino la ventura"
+   ]
+  },
+  {
+   "id": "GN30-D03",
+   "dif": "dificil",
+   "ref": "Gn 30:11",
+   "pregunta": "¿Qué dijo Lea al nacer Gad?",
+   "explicacion": "«Y dijo Lea: Vino la ventura».",
+   "verificar": [
+    {
+     "ref": "30:11",
+     "contiene": [
+      "Vino la ventura"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "«Vino la ventura»",
+    "«Para dicha mía»",
+    "«Dios me ha dado mi recompensa»",
+    "«Me juzgó Dios»"
+   ]
+  },
+  {
+   "id": "GN30-D04",
+   "dif": "dificil",
+   "ref": "Gn 30:14",
+   "pregunta": "¿En qué tiempo halló Rubén las mandrágoras?",
+   "explicacion": "«Fue Rubén en tiempo de la siega de los trigos».",
+   "verificar": [
+    {
+     "ref": "30:14",
+     "contiene": [
+      "en tiempo de la siega de los trigos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En la siega de los trigos",
+    "En la vendimia",
+    "En invierno",
+    "En la esquila"
+   ]
+  },
+  {
+   "id": "GN30-D05",
+   "dif": "dificil",
+   "ref": "Gn 30:15",
+   "pregunta": "¿Qué le reprochó Lea a Raquel al pedirle las mandrágoras?",
+   "explicacion": "«¿Es poco que hayas tomado mi marido…?».",
+   "verificar": [
+    {
+     "ref": "30:15",
+     "contiene": [
+      "Es poco que hayas tomado mi marido"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que le había tomado a su marido",
+    "Que le robó una sierva",
+    "Que no le daba agua",
+    "Que mintió a su padre"
+   ]
+  },
+  {
+   "id": "GN30-D06",
+   "dif": "dificil",
+   "ref": "Gn 30:18",
+   "pregunta": "¿Cómo se llamó el quinto hijo de Lea?",
+   "explicacion": "«Dios me ha dado mi recompensa… por eso llamó su nombre Isacar».",
+   "verificar": [
+    {
+     "ref": "30:18",
+     "contiene": [
+      "llamó su nombre Isacar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Isacar",
+    "Zabulón",
+    "Aser",
+    "Gad"
+   ]
+  },
+  {
+   "id": "GN30-D07",
+   "dif": "dificil",
+   "ref": "Gn 30:20",
+   "pregunta": "¿Cómo se llamó el sexto hijo de Lea?",
+   "explicacion": "«Le he dado a luz seis hijos; y llamó su nombre Zabulón».",
+   "verificar": [
+    {
+     "ref": "30:20",
+     "contiene": [
+      "llamó su nombre Zabulón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Zabulón",
+    "Isacar",
+    "Judá",
+    "Neftalí"
+   ]
+  },
+  {
+   "id": "GN30-D08",
+   "dif": "dificil",
+   "ref": "Gn 30:20",
+   "pregunta": "¿Qué dijo Lea al nacer Zabulón?",
+   "explicacion": "«Dios me ha dado una buena dote».",
+   "verificar": [
+    {
+     "ref": "30:20",
+     "contiene": [
+      "Dios me ha dado una buena dote"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "«Dios me ha dado una buena dote»",
+    "«Dios ha quitado mi afrenta»",
+    "«Vino la ventura»",
+    "«Ha mirado mi aflicción»"
+   ]
+  },
+  {
+   "id": "GN30-D09",
+   "dif": "dificil",
+   "ref": "Gn 30:24",
+   "pregunta": "¿Qué pidió Raquel al nombrar a José?",
+   "explicacion": "«Añádame Jehová otro hijo».",
+   "verificar": [
+    {
+     "ref": "30:24",
+     "contiene": [
+      "Añádame Jehová otro hijo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que Jehová le añadiera otro hijo",
+    "Que volvieran a Canaán",
+    "Que Lea dejara de tener hijos",
+    "Que Jacob la amara"
+   ]
+  },
+  {
+   "id": "GN30-D10",
+   "dif": "dificil",
+   "ref": "Gn 30:30",
+   "pregunta": "¿Qué preguntó Jacob a Labán sobre su propia casa?",
+   "explicacion": "«¿Cuándo trabajaré también por mi propia casa?».",
+   "verificar": [
+    {
+     "ref": "30:30",
+     "contiene": [
+      "cuándo trabajaré también por mi propia casa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "¿Cuándo trabajaría también por ella?",
+    "¿Quién la cuidaría?",
+    "¿Dónde la edificaría?",
+    "¿Cuánto valía?"
+   ]
+  },
+  {
+   "id": "GN30-D11",
+   "dif": "dificil",
+   "ref": "Gn 30:31",
+   "pregunta": "¿Qué respondió Jacob cuando Labán le preguntó qué le daría?",
+   "explicacion": "«No me des nada; si hicieres por mí esto, volveré a apacentar tus ovejas».",
+   "verificar": [
+    {
+     "ref": "30:31",
+     "contiene": [
+      "No me des nada"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "«No me des nada»",
+    "«Dame la mitad»",
+    "«Dame a tus hijos»",
+    "«Dame tus camellos»"
+   ]
+  },
+  {
+   "id": "GN30-D12",
+   "dif": "dificil",
+   "ref": "Gn 30:36",
+   "pregunta": "¿Qué distancia puso Labán entre él y Jacob?",
+   "explicacion": "«Puso tres días de camino entre sí y Jacob».",
+   "verificar": [
+    {
+     "ref": "30:36",
+     "contiene": [
+      "puso tres días de camino entre sí y Jacob"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tres días de camino",
+    "Siete días de camino",
+    "Un tiro de arco",
+    "Un día de camino"
+   ]
+  },
+  {
+   "id": "GN30-D13",
+   "dif": "dificil",
+   "ref": "Gn 30:37",
+   "pregunta": "¿De qué árboles tomó Jacob varas verdes?",
+   "explicacion": "«Tomó luego Jacob varas verdes de álamo, de avellano y de castaño».",
+   "verificar": [
+    {
+     "ref": "30:37",
+     "contiene": [
+      "varas verdes de álamo, de avellano y de castaño"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Álamo, avellano y castaño",
+    "Olivo, higuera y vid",
+    "Cedro, ciprés y pino",
+    "Encina, sauce y acacia"
+   ]
+  },
+  {
+   "id": "GN30-D14",
+   "dif": "dificil",
+   "ref": "Gn 30:38",
+   "pregunta": "¿Dónde puso Jacob las varas mondadas?",
+   "explicacion": "Las puso «en los canales de los abrevaderos del agua».",
+   "verificar": [
+    {
+     "ref": "30:38",
+     "contiene": [
+      "en los canales de los abrevaderos del agua"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En los canales de los abrevaderos",
+    "En su tienda",
+    "Sobre el altar",
+    "En la puerta del redil"
+   ]
+  },
+  {
+   "id": "GN30-D15",
+   "dif": "dificil",
+   "ref": "Gn 30:42",
+   "pregunta": "¿Para quién eran las ovejas más débiles?",
+   "explicacion": "«Así eran las más débiles para Labán, y las más fuertes para Jacob».",
+   "verificar": [
+    {
+     "ref": "30:42",
+     "contiene": [
+      "las más débiles para Labán"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para Labán",
+    "Para Jacob",
+    "Para Rubén",
+    "Para los pastores"
+   ]
+  },
+  {
+   "id": "GN30-D16",
+   "dif": "dificil",
+   "ref": "Gn 30:35",
+   "pregunta": "¿En manos de quién puso Labán los animales manchados que apartó?",
+   "explicacion": "«Las puso en mano de sus hijos».",
+   "verificar": [
+    {
+     "ref": "30:35",
+     "contiene": [
+      "las puso en mano de sus hijos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De sus hijos",
+    "De Jacob",
+    "De sus siervas",
+    "De Raquel"
+   ]
+  }
+ ]
+}
