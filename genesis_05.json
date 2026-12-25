@@ -1,0 +1,923 @@
+{
+ "libro": "Génesis",
+ "nivel": "Génesis 5",
+ "titulo": "De Adán a Noé",
+ "capitulos": [
+  5
+ ],
+ "preguntas": [
+  {
+   "id": "GN05-F01",
+   "dif": "facil",
+   "ref": "Gn 5:3",
+   "pregunta": "¿Qué nombre puso Adán al hijo que engendró a su semejanza?",
+   "explicacion": "Adán engendró un hijo a su semejanza y lo llamó Set.",
+   "verificar": [
+    {
+     "ref": "5:3",
+     "contiene": [
+      "llamó su nombre Set"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Set",
+    "Enós",
+    "Cainán",
+    "Abel"
+   ]
+  },
+  {
+   "id": "GN05-F02",
+   "dif": "facil",
+   "ref": "Gn 5:6",
+   "pregunta": "¿Quién fue el hijo de Set?",
+   "explicacion": "Set engendró a Enós.",
+   "verificar": [
+    {
+     "ref": "5:6",
+     "contiene": [
+      "vivió Set ciento cinco años, y engendró a Enós"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Enós",
+    "Cainán",
+    "Jared",
+    "Lamec"
+   ]
+  },
+  {
+   "id": "GN05-F03",
+   "dif": "facil",
+   "ref": "Gn 5:9",
+   "pregunta": "¿Cómo se llamaba el hijo de Enós?",
+   "explicacion": "Enós engendró a Cainán.",
+   "verificar": [
+    {
+     "ref": "5:9",
+     "contiene": [
+      "engendró a Cainán"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cainán",
+    "Mahalaleel",
+    "Jared",
+    "Matusalén"
+   ]
+  },
+  {
+   "id": "GN05-F04",
+   "dif": "facil",
+   "ref": "Gn 5:12",
+   "pregunta": "¿A quién engendró Cainán?",
+   "explicacion": "Cainán engendró a Mahalaleel.",
+   "verificar": [
+    {
+     "ref": "5:12",
+     "contiene": [
+      "engendró a Mahalaleel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Mahalaleel",
+    "Jared",
+    "Enoc",
+    "Matusalén"
+   ]
+  },
+  {
+   "id": "GN05-F05",
+   "dif": "facil",
+   "ref": "Gn 5:15",
+   "pregunta": "¿Quién fue el hijo de Mahalaleel?",
+   "explicacion": "Mahalaleel engendró a Jared.",
+   "verificar": [
+    {
+     "ref": "5:15",
+     "contiene": [
+      "engendró a Jared"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Jared",
+    "Enoc",
+    "Lamec",
+    "Noé"
+   ]
+  },
+  {
+   "id": "GN05-F06",
+   "dif": "facil",
+   "ref": "Gn 5:18",
+   "pregunta": "¿Cómo se llamaba el hijo de Jared?",
+   "explicacion": "Jared engendró a Enoc.",
+   "verificar": [
+    {
+     "ref": "5:18",
+     "contiene": [
+      "engendró a Enoc"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Enoc",
+    "Matusalén",
+    "Lamec",
+    "Irad"
+   ]
+  },
+  {
+   "id": "GN05-F07",
+   "dif": "facil",
+   "ref": "Gn 5:21",
+   "pregunta": "¿Quién fue el hijo de Enoc?",
+   "explicacion": "Enoc engendró a Matusalén.",
+   "verificar": [
+    {
+     "ref": "5:21",
+     "contiene": [
+      "Vivió Enoc sesenta y cinco años, y engendró a Matusalén"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Matusalén",
+    "Lamec",
+    "Jared",
+    "Noé"
+   ]
+  },
+  {
+   "id": "GN05-F08",
+   "dif": "facil",
+   "ref": "Gn 5:25",
+   "pregunta": "¿A quién engendró Matusalén?",
+   "explicacion": "Matusalén engendró a Lamec, el padre de Noé. (Hay otro Lamec, de la línea de Caín, en el capítulo 4.)",
+   "verificar": [
+    {
+     "ref": "5:25",
+     "contiene": [
+      "Vivió Matusalén ciento ochenta y siete años, y engendró a Lamec"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lamec",
+    "Noé",
+    "Enoc",
+    "Jared"
+   ]
+  },
+  {
+   "id": "GN05-F09",
+   "dif": "facil",
+   "ref": "Gn 5:29",
+   "pregunta": "¿Qué nombre puso Lamec a su hijo?",
+   "explicacion": "Lamec llamó a su hijo Noé.",
+   "verificar": [
+    {
+     "ref": "5:29",
+     "contiene": [
+      "llamó su nombre Noé"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Noé",
+    "Sem",
+    "Enoc",
+    "Set"
+   ]
+  },
+  {
+   "id": "GN05-F10",
+   "dif": "facil",
+   "ref": "Gn 5:22",
+   "pregunta": "¿Con quién caminó Enoc? (una palabra)",
+   "explicacion": "Enoc caminó con Dios trescientos años después de engendrar a Matusalén.",
+   "verificar": [
+    {
+     "ref": "5:22",
+     "contiene": [
+      "caminó Enoc con Dios"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "dios",
+    "con dios"
+   ],
+   "mostrar": "Con Dios"
+  },
+  {
+   "id": "GN05-F11",
+   "dif": "facil",
+   "ref": "Gn 5:32",
+   "pregunta": "¿Cómo se llamaban los tres hijos de Noé? (en cualquier orden)",
+   "explicacion": "Siendo Noé de quinientos años, engendró a Sem, a Cam y a Jafet.",
+   "verificar": [
+    {
+     "ref": "5:32",
+     "contiene": [
+      "engendró a Sem, a Cam y a Jafet"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sem cam jafet"
+   ],
+   "mostrar": "Sem, Cam y Jafet",
+   "conjunto": true
+  },
+  {
+   "id": "GN05-F12",
+   "dif": "facil",
+   "ref": "Gn 5:27",
+   "pregunta": "¿Quién vivió novecientos sesenta y nueve años, más que nadie en este capítulo?",
+   "explicacion": "Todos los días de Matusalén fueron novecientos sesenta y nueve años.",
+   "verificar": [
+    {
+     "ref": "5:27",
+     "contiene": [
+      "todos los días de Matusalén novecientos sesenta y nueve años"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Matusalén",
+    "Adán",
+    "Jared",
+    "Noé"
+   ]
+  },
+  {
+   "id": "GN05-F13",
+   "dif": "facil",
+   "ref": "Gn 5:24",
+   "pregunta": "¿Qué le ocurrió a Enoc?",
+   "explicacion": "«Caminó, pues, Enoc con Dios, y desapareció, porque le llevó Dios».",
+   "verificar": [
+    {
+     "ref": "5:24",
+     "contiene": [
+      "desapareció, porque le llevó Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Desapareció, porque le llevó Dios",
+    "Murió en el diluvio",
+    "Se fue a la tierra de Nod",
+    "Fue muerto por Lamec"
+   ]
+  },
+  {
+   "id": "GN05-F14",
+   "dif": "facil",
+   "ref": "Gn 5:5",
+   "pregunta": "¿Cuántos años vivió Adán en total?",
+   "explicacion": "Todos los días que vivió Adán fueron novecientos treinta años.",
+   "verificar": [
+    {
+     "ref": "5:5",
+     "contiene": [
+      "vivió Adán novecientos treinta años"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "930",
+    "969",
+    "912",
+    "800"
+   ]
+  },
+  {
+   "id": "GN05-F15",
+   "dif": "facil",
+   "ref": "Gn 5:3",
+   "pregunta": "¿Cuántos años tenía Adán cuando engendró a Set?",
+   "explicacion": "Adán vivió ciento treinta años y engendró a Set.",
+   "verificar": [
+    {
+     "ref": "5:3",
+     "contiene": [
+      "vivió Adán ciento treinta años"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "130",
+    "100",
+    "105",
+    "187"
+   ]
+  },
+  {
+   "id": "GN05-F16",
+   "dif": "facil",
+   "ref": "Gn 5:32",
+   "pregunta": "¿Qué edad tenía Noé cuando engendró a Sem, Cam y Jafet?",
+   "explicacion": "Siendo Noé de quinientos años, engendró a sus tres hijos.",
+   "verificar": [
+    {
+     "ref": "5:32",
+     "contiene": [
+      "siendo Noé de quinientos años"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "500 años",
+    "600 años",
+    "365 años",
+    "120 años"
+   ]
+  },
+  {
+   "id": "GN05-F17",
+   "dif": "facil",
+   "ref": "Gn 5:29",
+   "pregunta": "Al nacer Noé, ¿qué dijo Lamec de él?",
+   "explicacion": "Lamec dijo: «Este nos aliviará de nuestras obras y del trabajo de nuestras manos».",
+   "verificar": [
+    {
+     "ref": "5:29",
+     "contiene": [
+      "Este nos aliviará de nuestras obras"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "«Este nos aliviará de nuestras obras»",
+    "«Éste edificará un arca»",
+    "«Éste reinará sobre la tierra»",
+    "«Éste vengará a Abel»"
+   ]
+  },
+  {
+   "id": "GN05-F18",
+   "dif": "facil",
+   "ref": "Gn 5:1",
+   "pregunta": "Génesis 5 es «el libro de las generaciones de»…",
+   "explicacion": "El capítulo empieza: «Este es el libro de las generaciones de Adán».",
+   "verificar": [
+    {
+     "ref": "5:1",
+     "contiene": [
+      "Este es el libro de las generaciones de Adán"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Adán",
+    "Noé",
+    "Caín",
+    "Set"
+   ]
+  },
+  {
+   "id": "GN05-F19",
+   "dif": "facil",
+   "ref": "Gn 5:23",
+   "pregunta": "¿Cuántos años vivió Enoc en total?",
+   "explicacion": "Todos los días de Enoc fueron trescientos sesenta y cinco años.",
+   "verificar": [
+    {
+     "ref": "5:23",
+     "contiene": [
+      "todos los días de Enoc trescientos sesenta y cinco años"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "365",
+    "300",
+    "969",
+    "65"
+   ]
+  },
+  {
+   "id": "GN05-F20",
+   "dif": "facil",
+   "ref": "Gn 5:4",
+   "pregunta": "Además de Set, ¿a quiénes engendró Adán?",
+   "explicacion": "Después de engendrar a Set, Adán vivió ochocientos años «y engendró hijos e hijas».",
+   "verificar": [
+    {
+     "ref": "5:4",
+     "contiene": [
+      "ochocientos años, y engendró hijos e hijas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hijos e hijas",
+    "Solo hijas",
+    "Solo a Caín y Abel",
+    "A nadie más"
+   ]
+  },
+  {
+   "id": "GN05-D01",
+   "dif": "dificil",
+   "ref": "Gn 5:4",
+   "pregunta": "¿Cuántos años vivió Adán después de engendrar a Set?",
+   "explicacion": "Los días de Adán después de engendrar a Set fueron ochocientos años.",
+   "verificar": [
+    {
+     "ref": "5:4",
+     "contiene": [
+      "después que engendró a Set, ochocientos años"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ochocientos",
+    "Setecientos",
+    "Novecientos",
+    "Ciento treinta"
+   ]
+  },
+  {
+   "id": "GN05-D02",
+   "dif": "dificil",
+   "ref": "Gn 5:7",
+   "pregunta": "¿Cuántos años vivió Set después de engendrar a Enós?",
+   "explicacion": "Set vivió, después de engendrar a Enós, ochocientos siete años.",
+   "verificar": [
+    {
+     "ref": "5:7",
+     "contiene": [
+      "después que engendró a Enós, ochocientos siete años"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "807",
+    "812",
+    "815",
+    "905"
+   ]
+  },
+  {
+   "id": "GN05-D03",
+   "dif": "dificil",
+   "ref": "Gn 5:10",
+   "pregunta": "¿Cuántos años vivió Enós después de engendrar a Cainán?",
+   "explicacion": "Enós vivió, después de engendrar a Cainán, ochocientos quince años.",
+   "verificar": [
+    {
+     "ref": "5:10",
+     "contiene": [
+      "después que engendró a Cainán, ochocientos quince años"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "815",
+    "807",
+    "840",
+    "830"
+   ]
+  },
+  {
+   "id": "GN05-D04",
+   "dif": "dificil",
+   "ref": "Gn 5:26",
+   "pregunta": "¿Cuántos años vivió Matusalén después de engendrar a Lamec?",
+   "explicacion": "Matusalén vivió, después de engendrar a Lamec, setecientos ochenta y dos años.",
+   "verificar": [
+    {
+     "ref": "5:26",
+     "contiene": [
+      "setecientos ochenta y dos años"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "782",
+    "800",
+    "969",
+    "187"
+   ]
+  },
+  {
+   "id": "GN05-D05",
+   "dif": "dificil",
+   "ref": "Gn 5:8",
+   "pregunta": "¿Cuántos años vivió Set en total? (escribe el número)",
+   "explicacion": "Todos los días de Set fueron novecientos doce años.",
+   "verificar": [
+    {
+     "ref": "5:8",
+     "contiene": [
+      "todos los días de Set novecientos doce años"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "912",
+    "novecientos doce",
+    "912 anos",
+    "novecientos doce anos"
+   ],
+   "mostrar": "912 años"
+  },
+  {
+   "id": "GN05-D06",
+   "dif": "dificil",
+   "ref": "Gn 5:20",
+   "pregunta": "¿Quién vivió novecientos sesenta y dos años?",
+   "explicacion": "Todos los días de Jared fueron novecientos sesenta y dos años.",
+   "verificar": [
+    {
+     "ref": "5:20",
+     "contiene": [
+      "todos los días de Jared novecientos sesenta y dos años"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Jared",
+    "Matusalén",
+    "Mahalaleel",
+    "Cainán"
+   ]
+  },
+  {
+   "id": "GN05-D07",
+   "dif": "dificil",
+   "ref": "Gn 5:21",
+   "pregunta": "¿Qué edad tenía Enoc cuando engendró a Matusalén? (escribe el número)",
+   "explicacion": "Enoc vivió sesenta y cinco años y engendró a Matusalén.",
+   "verificar": [
+    {
+     "ref": "5:21",
+     "contiene": [
+      "Vivió Enoc sesenta y cinco años"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "65",
+    "sesenta y cinco",
+    "65 anos",
+    "sesenta y cinco anos"
+   ],
+   "mostrar": "65 años"
+  },
+  {
+   "id": "GN05-D08",
+   "dif": "dificil",
+   "ref": "Gn 5:22",
+   "pregunta": "¿Cuántos años caminó Enoc con Dios después de engendrar a Matusalén?",
+   "explicacion": "Enoc caminó con Dios, después de engendrar a Matusalén, trescientos años.",
+   "verificar": [
+    {
+     "ref": "5:22",
+     "contiene": [
+      "después que engendró a Matusalén, trescientos años"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "300",
+    "365",
+    "65",
+    "100"
+   ]
+  },
+  {
+   "id": "GN05-D09",
+   "dif": "dificil",
+   "ref": "Gn 5:25",
+   "pregunta": "¿Qué edad tenía Matusalén cuando engendró a Lamec?",
+   "explicacion": "Matusalén vivió ciento ochenta y siete años y engendró a Lamec.",
+   "verificar": [
+    {
+     "ref": "5:25",
+     "contiene": [
+      "Vivió Matusalén ciento ochenta y siete años"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "187",
+    "182",
+    "162",
+    "65"
+   ]
+  },
+  {
+   "id": "GN05-D10",
+   "dif": "dificil",
+   "ref": "Gn 5:28",
+   "pregunta": "¿Qué edad tenía Lamec cuando engendró a Noé?",
+   "explicacion": "Lamec vivió ciento ochenta y dos años y engendró un hijo, Noé.",
+   "verificar": [
+    {
+     "ref": "5:28",
+     "contiene": [
+      "Vivió Lamec ciento ochenta y dos años"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "182",
+    "187",
+    "500",
+    "777"
+   ]
+  },
+  {
+   "id": "GN05-D11",
+   "dif": "dificil",
+   "ref": "Gn 5:31",
+   "pregunta": "¿Cuántos años vivió Lamec, el padre de Noé?",
+   "explicacion": "Todos los días de Lamec fueron setecientos setenta y siete años.",
+   "verificar": [
+    {
+     "ref": "5:31",
+     "contiene": [
+      "todos los días de Lamec setecientos setenta y siete años"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "777",
+    "969",
+    "595",
+    "930"
+   ]
+  },
+  {
+   "id": "GN05-D12",
+   "dif": "dificil",
+   "ref": "Gn 5:2",
+   "pregunta": "Según Génesis 5:2, ¿qué nombre dio Dios al varón y a la hembra el día en que fueron creados?",
+   "explicacion": "Varón y hembra los creó, los bendijo, «y llamó el nombre de ellos Adán».",
+   "verificar": [
+    {
+     "ref": "5:2",
+     "contiene": [
+      "llamó el nombre de ellos Adán"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Adán",
+    "Eva",
+    "Varón y Varona",
+    "Hijos de Dios"
+   ]
+  },
+  {
+   "id": "GN05-D13",
+   "dif": "dificil",
+   "ref": "Gn 5:3",
+   "pregunta": "¿Cómo engendró Adán a Set, según 5:3?",
+   "explicacion": "Adán «engendró un hijo a su semejanza, conforme a su imagen».",
+   "verificar": [
+    {
+     "ref": "5:3",
+     "contiene": [
+      "engendró un hijo a su semejanza, conforme a su imagen"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A su semejanza, conforme a su imagen",
+    "A imagen de Dios",
+    "Del polvo de la tierra",
+    "En lugar de Caín"
+   ]
+  },
+  {
+   "id": "GN05-D14",
+   "dif": "dificil",
+   "ref": "Gn 5:1-32",
+   "pregunta": "¿Cuántas veces aparece «y murió» en Génesis 5?",
+   "explicacion": "Se repite con ocho patriarcas. De Enoc dice que Dios le llevó, y Noé sigue vivo al terminar el capítulo.",
+   "verificar": [
+    {
+     "ref": "5:1-32",
+     "cuenta": "murió",
+     "veces": 8
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ocho",
+    "Nueve",
+    "Diez",
+    "Siete"
+   ]
+  },
+  {
+   "id": "GN05-D15",
+   "dif": "dificil",
+   "ref": "Gn 5:29",
+   "pregunta": "Según Lamec, ¿por qué necesitaban alivio de su trabajo?",
+   "explicacion": "Lamec habló del trabajo de sus manos «a causa de la tierra que Jehová maldijo».",
+   "verificar": [
+    {
+     "ref": "5:29",
+     "contiene": [
+      "a causa de la tierra que Jehová maldijo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A causa de la tierra que Jehová maldijo",
+    "Porque eran pocos",
+    "Por el diluvio que vendría",
+    "Porque Caín los perseguía"
+   ]
+  },
+  {
+   "id": "GN05-D16",
+   "dif": "dificil",
+   "ref": "Gn 5:15",
+   "pregunta": "¿Qué dos patriarcas de Génesis 5 engendraron a su hijo a los sesenta y cinco años?",
+   "explicacion": "Mahalaleel engendró a Jared a los 65 años, y Enoc engendró a Matusalén también a los 65.",
+   "verificar": [
+    {
+     "ref": "5:15",
+     "contiene": [
+      "Vivió Mahalaleel sesenta y cinco años, y engendró a Jared"
+     ]
+    },
+    {
+     "ref": "5:21",
+     "contiene": [
+      "Vivió Enoc sesenta y cinco años, y engendró a Matusalén"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Mahalaleel y Enoc",
+    "Set y Enós",
+    "Jared y Lamec",
+    "Adán y Cainán"
+   ]
+  },
+  {
+   "id": "GN05-D17",
+   "dif": "dificil",
+   "ref": "Gn 5:18",
+   "pregunta": "¿Qué edad tenía Jared cuando engendró a Enoc?",
+   "explicacion": "Jared vivió ciento sesenta y dos años y engendró a Enoc.",
+   "verificar": [
+    {
+     "ref": "5:18",
+     "contiene": [
+      "Vivió Jared ciento sesenta y dos años"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "162",
+    "65",
+    "187",
+    "130"
+   ]
+  },
+  {
+   "id": "GN05-D18",
+   "dif": "dificil",
+   "ref": "Gn 5:11",
+   "pregunta": "¿Cuántos años vivió Enós en total?",
+   "explicacion": "Todos los días de Enós fueron novecientos cinco años.",
+   "verificar": [
+    {
+     "ref": "5:11",
+     "contiene": [
+      "todos los días de Enós novecientos cinco años"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "905",
+    "912",
+    "910",
+    "895"
+   ]
+  },
+  {
+   "id": "GN05-D19",
+   "dif": "dificil",
+   "ref": "Gn 5:14",
+   "pregunta": "¿Cuántos años vivió Cainán en total?",
+   "explicacion": "Todos los días de Cainán fueron novecientos diez años.",
+   "verificar": [
+    {
+     "ref": "5:14",
+     "contiene": [
+      "todos los días de Cainán novecientos diez años"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "910",
+    "905",
+    "895",
+    "962"
+   ]
+  },
+  {
+   "id": "GN05-D20",
+   "dif": "dificil",
+   "ref": "Gn 5:17",
+   "pregunta": "¿Quién vivió ochocientos noventa y cinco años?",
+   "explicacion": "Todos los días de Mahalaleel fueron ochocientos noventa y cinco años.",
+   "verificar": [
+    {
+     "ref": "5:17",
+     "contiene": [
+      "todos los días de Mahalaleel ochocientos noventa y cinco años"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Mahalaleel",
+    "Cainán",
+    "Enós",
+    "Jared"
+   ]
+  },
+  {
+   "id": "GN05-D21",
+   "dif": "dificil",
+   "ref": "Gn 5:24",
+   "pregunta": "¿De cuál de estos patriarcas no dice Génesis 5 «y murió»?",
+   "explicacion": "De Enoc se dice que «desapareció, porque le llevó Dios».",
+   "verificar": [
+    {
+     "ref": "5:24",
+     "contiene": [
+      "desapareció, porque le llevó Dios"
+     ]
+    },
+    {
+     "ref": "5:21-24",
+     "no_contiene": [
+      "murió"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Enoc",
+    "Matusalén",
+    "Jared",
+    "Lamec"
+   ]
+  }
+ ]
+}
