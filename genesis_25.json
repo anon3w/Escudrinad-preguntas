@@ -1,0 +1,842 @@
+{
+ "libro": "Génesis",
+ "nivel": "Génesis 25",
+ "titulo": "Esaú y Jacob",
+ "capitulos": [
+  25
+ ],
+ "preguntas": [
+  {
+   "id": "GN25-F01",
+   "dif": "facil",
+   "ref": "Gn 25:1",
+   "pregunta": "¿Cómo se llamaba la otra mujer que tomó Abraham?",
+   "explicacion": "«Abraham tomó otra mujer, cuyo nombre era Cetura».",
+   "verificar": [
+    {
+     "ref": "25:1",
+     "contiene": [
+      "cuyo nombre era Cetura"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cetura",
+    "Agar",
+    "Milca",
+    "Reúma"
+   ]
+  },
+  {
+   "id": "GN25-F02",
+   "dif": "facil",
+   "ref": "Gn 25:5",
+   "pregunta": "¿A quién dio Abraham todo cuanto tenía?",
+   "explicacion": "«Abraham dio todo cuanto tenía a Isaac».",
+   "verificar": [
+    {
+     "ref": "25:5",
+     "contiene": [
+      "Abraham dio todo cuanto tenía a Isaac"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A Isaac",
+    "A Ismael",
+    "A Madián",
+    "A Eliezer"
+   ]
+  },
+  {
+   "id": "GN25-F03",
+   "dif": "facil",
+   "ref": "Gn 25:7",
+   "pregunta": "¿Cuántos años vivió Abraham? (escribe el número)",
+   "explicacion": "«Estos fueron los días que vivió Abraham: ciento setenta y cinco años».",
+   "verificar": [
+    {
+     "ref": "25:7",
+     "contiene": [
+      "ciento setenta y cinco años"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "175",
+    "ciento setenta y cinco",
+    "175 anos",
+    "ciento setenta y cinco anos"
+   ],
+   "mostrar": "175 años"
+  },
+  {
+   "id": "GN25-F04",
+   "dif": "facil",
+   "ref": "Gn 25:9",
+   "pregunta": "¿Quiénes sepultaron a Abraham?",
+   "explicacion": "«Lo sepultaron Isaac e Ismael sus hijos en la cueva de Macpela».",
+   "verificar": [
+    {
+     "ref": "25:9",
+     "contiene": [
+      "lo sepultaron Isaac e Ismael sus hijos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Isaac e Ismael",
+    "Isaac y Rebeca",
+    "Esaú y Jacob",
+    "Sus siervos"
+   ]
+  },
+  {
+   "id": "GN25-F05",
+   "dif": "facil",
+   "ref": "Gn 25:9",
+   "pregunta": "¿Dónde fue sepultado Abraham?",
+   "explicacion": "Fue sepultado «en la cueva de Macpela».",
+   "verificar": [
+    {
+     "ref": "25:9",
+     "contiene": [
+      "en la cueva de Macpela"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En la cueva de Macpela",
+    "En Beerseba",
+    "En Moriah",
+    "En Ur"
+   ]
+  },
+  {
+   "id": "GN25-F06",
+   "dif": "facil",
+   "ref": "Gn 25:12",
+   "pregunta": "¿Quién fue la madre de Ismael?",
+   "explicacion": "Ismael fue el hijo «a quien le dio a luz Agar egipcia, sierva de Sara».",
+   "verificar": [
+    {
+     "ref": "25:12",
+     "contiene": [
+      "Agar egipcia, sierva de Sara"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Agar egipcia, sierva de Sara",
+    "Cetura",
+    "Milca",
+    "Rebeca"
+   ]
+  },
+  {
+   "id": "GN25-F07",
+   "dif": "facil",
+   "ref": "Gn 25:20",
+   "pregunta": "¿Qué edad tenía Isaac cuando se casó con Rebeca?",
+   "explicacion": "«Era Isaac de cuarenta años cuando tomó por mujer a Rebeca».",
+   "verificar": [
+    {
+     "ref": "25:20",
+     "contiene": [
+      "era Isaac de cuarenta años cuando tomó por mujer a Rebeca"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "40 años",
+    "60 años",
+    "100 años",
+    "20 años"
+   ]
+  },
+  {
+   "id": "GN25-F08",
+   "dif": "facil",
+   "ref": "Gn 25:21",
+   "pregunta": "¿Por qué oró Isaac a Jehová?",
+   "explicacion": "«Oró Isaac a Jehová por su mujer, que era estéril».",
+   "verificar": [
+    {
+     "ref": "25:21",
+     "contiene": [
+      "oró Isaac a Jehová por su mujer, que era estéril"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque su mujer era estéril",
+    "Porque había hambre",
+    "Por Ismael",
+    "Por la tierra"
+   ]
+  },
+  {
+   "id": "GN25-F09",
+   "dif": "facil",
+   "ref": "Gn 25:22",
+   "pregunta": "¿Qué hacían los hijos dentro de Rebeca?",
+   "explicacion": "«Los hijos luchaban dentro de ella».",
+   "verificar": [
+    {
+     "ref": "25:22",
+     "contiene": [
+      "los hijos luchaban dentro de ella"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Luchaban",
+    "Dormían",
+    "Saltaban de gozo",
+    "Nada"
+   ]
+  },
+  {
+   "id": "GN25-F10",
+   "dif": "facil",
+   "ref": "Gn 25:24",
+   "pregunta": "¿Qué tenía Rebeca en su vientre?",
+   "explicacion": "«He aquí había gemelos en su vientre».",
+   "verificar": [
+    {
+     "ref": "25:24",
+     "contiene": [
+      "había gemelos en su vientre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Gemelos",
+    "Un solo hijo",
+    "Una hija",
+    "Trillizos"
+   ]
+  },
+  {
+   "id": "GN25-F11",
+   "dif": "facil",
+   "ref": "Gn 25:25",
+   "pregunta": "¿Cómo se llamó el primero de los gemelos? (un nombre)",
+   "explicacion": "«Salió el primero rubio… y llamaron su nombre Esaú».",
+   "verificar": [
+    {
+     "ref": "25:25",
+     "contiene": [
+      "llamaron su nombre Esaú"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "esau"
+   ],
+   "mostrar": "Esaú"
+  },
+  {
+   "id": "GN25-F12",
+   "dif": "facil",
+   "ref": "Gn 25:26",
+   "pregunta": "¿Cómo se llamó el segundo de los gemelos? (un nombre)",
+   "explicacion": "«Después salió su hermano… y fue llamado su nombre Jacob».",
+   "verificar": [
+    {
+     "ref": "25:26",
+     "contiene": [
+      "fue llamado su nombre Jacob"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jacob"
+   ],
+   "mostrar": "Jacob"
+  },
+  {
+   "id": "GN25-F13",
+   "dif": "facil",
+   "ref": "Gn 25:27",
+   "pregunta": "¿En qué era diestro Esaú?",
+   "explicacion": "«Esaú fue diestro en la caza, hombre del campo».",
+   "verificar": [
+    {
+     "ref": "25:27",
+     "contiene": [
+      "Esaú fue diestro en la caza"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En la caza",
+    "En el pastoreo",
+    "En la música",
+    "En la construcción"
+   ]
+  },
+  {
+   "id": "GN25-F14",
+   "dif": "facil",
+   "ref": "Gn 25:27",
+   "pregunta": "¿Cómo era Jacob?",
+   "explicacion": "«Jacob era varón quieto, que habitaba en tiendas».",
+   "verificar": [
+    {
+     "ref": "25:27",
+     "contiene": [
+      "Jacob era varón quieto, que habitaba en tiendas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Varón quieto que habitaba en tiendas",
+    "Hombre del campo",
+    "Gran cazador",
+    "Guerrero"
+   ]
+  },
+  {
+   "id": "GN25-F15",
+   "dif": "facil",
+   "ref": "Gn 25:28",
+   "pregunta": "¿A cuál de los dos hijos amaba Rebeca?",
+   "explicacion": "«Mas Rebeca amaba a Jacob».",
+   "verificar": [
+    {
+     "ref": "25:28",
+     "contiene": [
+      "Rebeca amaba a Jacob"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A Jacob",
+    "A Esaú",
+    "A los dos por igual",
+    "El texto no lo dice"
+   ]
+  },
+  {
+   "id": "GN25-F16",
+   "dif": "facil",
+   "ref": "Gn 25:31",
+   "pregunta": "¿Qué le pidió Jacob a Esaú a cambio del guiso?",
+   "explicacion": "«Véndeme en este día tu primogenitura».",
+   "verificar": [
+    {
+     "ref": "25:31",
+     "contiene": [
+      "Véndeme en este día tu primogenitura"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su primogenitura",
+    "Su arco",
+    "Sus ovejas",
+    "Su bendición"
+   ]
+  },
+  {
+   "id": "GN25-F17",
+   "dif": "facil",
+   "ref": "Gn 25:34",
+   "pregunta": "¿De qué era el guisado que Jacob dio a Esaú? (una palabra)",
+   "explicacion": "«Jacob dio a Esaú pan y del guisado de las lentejas».",
+   "verificar": [
+    {
+     "ref": "25:34",
+     "contiene": [
+      "del guisado de las lentejas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "lentejas",
+    "de lentejas"
+   ],
+   "mostrar": "Lentejas"
+  },
+  {
+   "id": "GN25-F18",
+   "dif": "facil",
+   "ref": "Gn 25:34",
+   "pregunta": "¿Qué hizo Esaú con la primogenitura, según 25:34?",
+   "explicacion": "«Así menospreció Esaú la primogenitura».",
+   "verificar": [
+    {
+     "ref": "25:34",
+     "contiene": [
+      "Así menospreció Esaú la primogenitura"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La menospreció",
+    "La guardó",
+    "La recuperó",
+    "La dio a Isaac"
+   ]
+  },
+  {
+   "id": "GN25-F19",
+   "dif": "facil",
+   "ref": "Gn 25:30",
+   "pregunta": "¿Qué otro nombre recibió Esaú por el guiso rojo?",
+   "explicacion": "«Por tanto fue llamado su nombre Edom».",
+   "verificar": [
+    {
+     "ref": "25:30",
+     "contiene": [
+      "fue llamado su nombre Edom"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Edom",
+    "Seir",
+    "Israel",
+    "Moab"
+   ]
+  },
+  {
+   "id": "GN25-D01",
+   "dif": "dificil",
+   "ref": "Gn 25:2",
+   "pregunta": "¿Quién aparece entre los hijos de Cetura?",
+   "explicacion": "Cetura dio a luz a «Zimram, Jocsán, Medán, Madián, Isbac y Súa».",
+   "verificar": [
+    {
+     "ref": "25:2",
+     "contiene": [
+      "Zimram, Jocsán, Medán, Madián, Isbac y Súa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Madián",
+    "Nebaiot",
+    "Cedar",
+    "Tema"
+   ]
+  },
+  {
+   "id": "GN25-D02",
+   "dif": "dificil",
+   "ref": "Gn 25:6",
+   "pregunta": "¿Hacia dónde envió Abraham a los hijos de sus concubinas?",
+   "explicacion": "«Los envió lejos de Isaac su hijo… hacia el oriente, a la tierra oriental».",
+   "verificar": [
+    {
+     "ref": "25:6",
+     "contiene": [
+      "hacia el oriente, a la tierra oriental"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hacia el oriente",
+    "Hacia Egipto",
+    "Hacia el mar",
+    "Hacia Harán"
+   ]
+  },
+  {
+   "id": "GN25-D03",
+   "dif": "dificil",
+   "ref": "Gn 25:6",
+   "pregunta": "¿Qué dio Abraham a los hijos de sus concubinas?",
+   "explicacion": "«A los hijos de sus concubinas dio Abraham dones».",
+   "verificar": [
+    {
+     "ref": "25:6",
+     "contiene": [
+      "a los hijos de sus concubinas dio Abraham dones"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Dones",
+    "Tierras",
+    "Su herencia",
+    "Nada"
+   ]
+  },
+  {
+   "id": "GN25-D04",
+   "dif": "dificil",
+   "ref": "Gn 25:8",
+   "pregunta": "¿Cómo murió Abraham?",
+   "explicacion": "«Murió Abraham en buena vejez, anciano y lleno de años».",
+   "verificar": [
+    {
+     "ref": "25:8",
+     "contiene": [
+      "murió Abraham en buena vejez, anciano y lleno de años"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En buena vejez, anciano y lleno de años",
+    "En batalla",
+    "Enfermo en Egipto",
+    "Joven"
+   ]
+  },
+  {
+   "id": "GN25-D05",
+   "dif": "dificil",
+   "ref": "Gn 25:11",
+   "pregunta": "¿Junto a qué pozo habitó Isaac después de la muerte de Abraham?",
+   "explicacion": "«Habitó Isaac junto al pozo del Viviente-que-me-ve».",
+   "verificar": [
+    {
+     "ref": "25:11",
+     "contiene": [
+      "habitó Isaac junto al pozo del Viviente"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El pozo del Viviente-que-me-ve",
+    "El pozo de Beerseba",
+    "El pozo de Harán",
+    "El pozo de Jacob"
+   ]
+  },
+  {
+   "id": "GN25-D06",
+   "dif": "dificil",
+   "ref": "Gn 25:13",
+   "pregunta": "¿Quién fue el primogénito de Ismael?",
+   "explicacion": "«El primogénito de Ismael, Nebaiot».",
+   "verificar": [
+    {
+     "ref": "25:13",
+     "contiene": [
+      "El primogénito de Ismael, Nebaiot"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Nebaiot",
+    "Cedar",
+    "Tema",
+    "Duma"
+   ]
+  },
+  {
+   "id": "GN25-D07",
+   "dif": "dificil",
+   "ref": "Gn 25:17",
+   "pregunta": "¿Cuántos años vivió Ismael?",
+   "explicacion": "«Los años de la vida de Ismael, ciento treinta y siete años».",
+   "verificar": [
+    {
+     "ref": "25:17",
+     "contiene": [
+      "ciento treinta y siete años"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "137",
+    "175",
+    "127",
+    "120"
+   ]
+  },
+  {
+   "id": "GN25-D08",
+   "dif": "dificil",
+   "ref": "Gn 25:18",
+   "pregunta": "¿Desde dónde hasta dónde habitaron los hijos de Ismael?",
+   "explicacion": "«Habitaron desde Havila hasta Shur, que está enfrente de Egipto».",
+   "verificar": [
+    {
+     "ref": "25:18",
+     "contiene": [
+      "habitaron desde Havila hasta Shur"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Desde Havila hasta Shur",
+    "Desde Dan hasta Beerseba",
+    "Desde Cades hasta Bered",
+    "Desde Ur hasta Harán"
+   ]
+  },
+  {
+   "id": "GN25-D09",
+   "dif": "dificil",
+   "ref": "Gn 25:20",
+   "pregunta": "¿De dónde era Betuel, el padre de Rebeca?",
+   "explicacion": "Rebeca era «hija de Betuel arameo de Padan-aram».",
+   "verificar": [
+    {
+     "ref": "25:20",
+     "contiene": [
+      "Betuel arameo de Padan-aram"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Padan-aram",
+    "De Canaán",
+    "De Egipto",
+    "De Gerar"
+   ]
+  },
+  {
+   "id": "GN25-D10",
+   "dif": "dificil",
+   "ref": "Gn 25:22",
+   "pregunta": "¿Qué hizo Rebeca cuando los hijos luchaban dentro de ella?",
+   "explicacion": "«Y fue a consultar a Jehová».",
+   "verificar": [
+    {
+     "ref": "25:22",
+     "contiene": [
+      "fue a consultar a Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Fue a consultar a Jehová",
+    "Llamó a Isaac",
+    "Fue a casa de Labán",
+    "Ofreció un sacrificio"
+   ]
+  },
+  {
+   "id": "GN25-D11",
+   "dif": "dificil",
+   "ref": "Gn 25:23",
+   "pregunta": "¿Qué respondió Jehová a Rebeca?",
+   "explicacion": "«Dos naciones hay en tu seno… y el mayor servirá al menor».",
+   "verificar": [
+    {
+     "ref": "25:23",
+     "contiene": [
+      "Dos naciones hay en tu seno"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Dos naciones había en su seno, y el mayor serviría al menor",
+    "Que tendría una hija",
+    "Que su hijo sería rey de Egipto",
+    "Que debía volver a su tierra"
+   ]
+  },
+  {
+   "id": "GN25-D12",
+   "dif": "dificil",
+   "ref": "Gn 25:23",
+   "pregunta": "Según Jehová, ¿a quién serviría el mayor?",
+   "explicacion": "«Y el mayor servirá al menor».",
+   "verificar": [
+    {
+     "ref": "25:23",
+     "contiene": [
+      "el mayor servirá al menor"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al menor",
+    "A sus tíos",
+    "A los filisteos",
+    "A nadie"
+   ]
+  },
+  {
+   "id": "GN25-D13",
+   "dif": "dificil",
+   "ref": "Gn 25:25",
+   "pregunta": "¿Cómo era Esaú al nacer?",
+   "explicacion": "«Salió el primero rubio, y era todo velludo como una pelliza».",
+   "verificar": [
+    {
+     "ref": "25:25",
+     "contiene": [
+      "era todo velludo como una pelliza"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Rubio y todo velludo como una pelliza",
+    "Pequeño y débil",
+    "Moreno y sin pelo",
+    "Muy grande"
+   ]
+  },
+  {
+   "id": "GN25-D14",
+   "dif": "dificil",
+   "ref": "Gn 25:26",
+   "pregunta": "¿De qué iba trabada la mano de Jacob al nacer?",
+   "explicacion": "Salió «trabada su mano al calcañar de Esaú».",
+   "verificar": [
+    {
+     "ref": "25:26",
+     "contiene": [
+      "trabada su mano al calcañar de Esaú"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Del calcañar de Esaú",
+    "Del cuello de Esaú",
+    "De la mano de Esaú",
+    "De nada"
+   ]
+  },
+  {
+   "id": "GN25-D15",
+   "dif": "dificil",
+   "ref": "Gn 25:26",
+   "pregunta": "¿Qué edad tenía Isaac cuando nacieron sus hijos?",
+   "explicacion": "«Era Isaac de edad de sesenta años cuando ella los dio a luz».",
+   "verificar": [
+    {
+     "ref": "25:26",
+     "contiene": [
+      "era Isaac de edad de sesenta años"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "60 años",
+    "40 años",
+    "100 años",
+    "75 años"
+   ]
+  },
+  {
+   "id": "GN25-D16",
+   "dif": "dificil",
+   "ref": "Gn 25:28",
+   "pregunta": "¿Por qué amaba Isaac a Esaú?",
+   "explicacion": "«Amó Isaac a Esaú, porque comía de su caza».",
+   "verificar": [
+    {
+     "ref": "25:28",
+     "contiene": [
+      "porque comía de su caza"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque comía de su caza",
+    "Porque era el mayor",
+    "Porque era rubio",
+    "Porque habitaba en tiendas"
+   ]
+  },
+  {
+   "id": "GN25-D17",
+   "dif": "dificil",
+   "ref": "Gn 25:29",
+   "pregunta": "¿Cómo volvía Esaú del campo cuando Jacob guisó el potaje?",
+   "explicacion": "«Volviendo Esaú del campo, cansado».",
+   "verificar": [
+    {
+     "ref": "25:29",
+     "contiene": [
+      "volviendo Esaú del campo, cansado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cansado",
+    "Contento",
+    "Herido",
+    "Con mucha caza"
+   ]
+  },
+  {
+   "id": "GN25-D18",
+   "dif": "dificil",
+   "ref": "Gn 25:32",
+   "pregunta": "¿Qué dijo Esaú para justificar la venta?",
+   "explicacion": "«He aquí yo me voy a morir; ¿para qué, pues, me servirá la primogenitura?».",
+   "verificar": [
+    {
+     "ref": "25:32",
+     "contiene": [
+      "me voy a morir"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "«Yo me voy a morir; ¿para qué me servirá la primogenitura?»",
+    "«Ya tengo bastante»",
+    "«Mi padre lo quiere así»",
+    "«Te la presto»"
+   ]
+  },
+  {
+   "id": "GN25-D19",
+   "dif": "dificil",
+   "ref": "Gn 25:33",
+   "pregunta": "¿Qué le pidió Jacob a Esaú antes de darle de comer?",
+   "explicacion": "«Y dijo Jacob: Júramelo en este día».",
+   "verificar": [
+    {
+     "ref": "25:33",
+     "contiene": [
+      "Júramelo en este día"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que se lo jurara",
+    "Que firmara",
+    "Que trajera testigos",
+    "Que le diera su arco"
+   ]
+  }
+ ]
+}

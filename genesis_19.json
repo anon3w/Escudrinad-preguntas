@@ -1,0 +1,842 @@
+{
+ "libro": "Génesis",
+ "nivel": "Génesis 19",
+ "titulo": "Sodoma y Gomorra",
+ "capitulos": [
+  19
+ ],
+ "preguntas": [
+  {
+   "id": "GN19-F01",
+   "dif": "facil",
+   "ref": "Gn 19:1",
+   "pregunta": "¿Cuántos ángeles llegaron a Sodoma? (escribe el número)",
+   "explicacion": "«Llegaron, pues, los dos ángeles a Sodoma a la caída de la tarde».",
+   "verificar": [
+    {
+     "ref": "19:1",
+     "contiene": [
+      "Llegaron, pues, los dos ángeles a Sodoma"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "2",
+    "dos",
+    "dos angeles"
+   ],
+   "mostrar": "Dos"
+  },
+  {
+   "id": "GN19-F02",
+   "dif": "facil",
+   "ref": "Gn 19:1",
+   "pregunta": "¿Cuándo llegaron los ángeles a Sodoma?",
+   "explicacion": "Llegaron «a la caída de la tarde».",
+   "verificar": [
+    {
+     "ref": "19:1",
+     "contiene": [
+      "a la caída de la tarde"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A la caída de la tarde",
+    "Al amanecer",
+    "A mediodía",
+    "A medianoche"
+   ]
+  },
+  {
+   "id": "GN19-F03",
+   "dif": "facil",
+   "ref": "Gn 19:1",
+   "pregunta": "¿Dónde estaba sentado Lot cuando llegaron los ángeles?",
+   "explicacion": "«Lot estaba sentado a la puerta de Sodoma».",
+   "verificar": [
+    {
+     "ref": "19:1",
+     "contiene": [
+      "Lot estaba sentado a la puerta de Sodoma"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A la puerta de Sodoma",
+    "En su casa",
+    "En el campo",
+    "Junto al pozo"
+   ]
+  },
+  {
+   "id": "GN19-F04",
+   "dif": "facil",
+   "ref": "Gn 19:2",
+   "pregunta": "¿Dónde dijeron los ángeles al principio que pasarían la noche?",
+   "explicacion": "«No, que en la calle nos quedaremos esta noche».",
+   "verificar": [
+    {
+     "ref": "19:2",
+     "contiene": [
+      "en la calle nos quedaremos esta noche"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En la calle",
+    "En casa de Lot",
+    "En el monte",
+    "En Zoar"
+   ]
+  },
+  {
+   "id": "GN19-F05",
+   "dif": "facil",
+   "ref": "Gn 19:3",
+   "pregunta": "¿Qué clase de panes coció Lot para el banquete?",
+   "explicacion": "«Les hizo banquete, y coció panes sin levadura».",
+   "verificar": [
+    {
+     "ref": "19:3",
+     "contiene": [
+      "coció panes sin levadura"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Panes sin levadura",
+    "Panes de cebada",
+    "Tortas con miel",
+    "Panes de higos"
+   ]
+  },
+  {
+   "id": "GN19-F06",
+   "dif": "facil",
+   "ref": "Gn 19:11",
+   "pregunta": "¿Con qué fueron heridos los hombres que estaban a la puerta de Lot?",
+   "explicacion": "«A los hombres que estaban a la puerta de la casa hirieron con ceguera».",
+   "verificar": [
+    {
+     "ref": "19:11",
+     "contiene": [
+      "hirieron con ceguera"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con ceguera",
+    "Con lepra",
+    "Con fuego",
+    "Con mudez"
+   ]
+  },
+  {
+   "id": "GN19-F07",
+   "dif": "facil",
+   "ref": "Gn 19:14",
+   "pregunta": "¿Cómo reaccionaron los yernos de Lot cuando les avisó?",
+   "explicacion": "«Mas pareció a sus yernos como que se burlaba».",
+   "verificar": [
+    {
+     "ref": "19:14",
+     "contiene": [
+      "pareció a sus yernos como que se burlaba"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Les pareció que se burlaba",
+    "Huyeron con él",
+    "Lloraron",
+    "Avisaron a la ciudad"
+   ]
+  },
+  {
+   "id": "GN19-F08",
+   "dif": "facil",
+   "ref": "Gn 19:15",
+   "pregunta": "¿Cuándo daban prisa los ángeles a Lot?",
+   "explicacion": "«Al rayar el alba, los ángeles daban prisa a Lot».",
+   "verificar": [
+    {
+     "ref": "19:15",
+     "contiene": [
+      "al rayar el alba, los ángeles daban prisa a Lot"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al rayar el alba",
+    "A medianoche",
+    "Al mediodía",
+    "Al ponerse el sol"
+   ]
+  },
+  {
+   "id": "GN19-F09",
+   "dif": "facil",
+   "ref": "Gn 19:17",
+   "pregunta": "¿Qué les dijeron los ángeles al sacarlos de la ciudad?",
+   "explicacion": "«Escapa por tu vida; no mires tras ti, ni pares en toda esta llanura».",
+   "verificar": [
+    {
+     "ref": "19:17",
+     "contiene": [
+      "Escapa por tu vida; no mires tras ti"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Escapa por tu vida; no mires tras ti",
+    "Vuelve por tus bienes",
+    "Espera a tus yernos",
+    "Quédate en la llanura"
+   ]
+  },
+  {
+   "id": "GN19-F10",
+   "dif": "facil",
+   "ref": "Gn 19:17",
+   "pregunta": "¿Adónde le mandaron escapar a Lot en un principio?",
+   "explicacion": "«Escapa al monte, no sea que perezcas».",
+   "verificar": [
+    {
+     "ref": "19:17",
+     "contiene": [
+      "escapa al monte"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al monte",
+    "A Egipto",
+    "A Hebrón",
+    "A Gerar"
+   ]
+  },
+  {
+   "id": "GN19-F11",
+   "dif": "facil",
+   "ref": "Gn 19:22",
+   "pregunta": "¿Cómo se llamaba la ciudad pequeña a la que escapó Lot? (una palabra)",
+   "explicacion": "«Por eso fue llamado el nombre de la ciudad, Zoar».",
+   "verificar": [
+    {
+     "ref": "19:22",
+     "contiene": [
+      "fue llamado el nombre de la ciudad, Zoar"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "zoar"
+   ],
+   "mostrar": "Zoar"
+  },
+  {
+   "id": "GN19-F12",
+   "dif": "facil",
+   "ref": "Gn 19:24",
+   "pregunta": "¿Qué hizo llover Jehová sobre Sodoma y Gomorra?",
+   "explicacion": "«Jehová hizo llover sobre Sodoma y sobre Gomorra azufre y fuego».",
+   "verificar": [
+    {
+     "ref": "19:24",
+     "contiene": [
+      "azufre y fuego"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Azufre y fuego",
+    "Granizo",
+    "Agua",
+    "Langostas"
+   ]
+  },
+  {
+   "id": "GN19-F13",
+   "dif": "facil",
+   "ref": "Gn 19:26",
+   "pregunta": "¿Qué le pasó a la mujer de Lot cuando miró atrás?",
+   "explicacion": "«La mujer de Lot miró atrás… y se volvió estatua de sal».",
+   "verificar": [
+    {
+     "ref": "19:26",
+     "contiene": [
+      "se volvió estatua de sal"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se volvió estatua de sal",
+    "Quedó ciega",
+    "Murió por el fuego",
+    "Se convirtió en piedra"
+   ]
+  },
+  {
+   "id": "GN19-F14",
+   "dif": "facil",
+   "ref": "Gn 19:28",
+   "pregunta": "¿Cómo subía el humo de la tierra que vio Abraham?",
+   "explicacion": "«El humo subía de la tierra como el humo de un horno».",
+   "verificar": [
+    {
+     "ref": "19:28",
+     "contiene": [
+      "como el humo de un horno"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como el humo de un horno",
+    "Como una nube blanca",
+    "Como una columna de fuego",
+    "Como niebla"
+   ]
+  },
+  {
+   "id": "GN19-F15",
+   "dif": "facil",
+   "ref": "Gn 19:29",
+   "pregunta": "¿De quién se acordó Dios al destruir las ciudades de la llanura?",
+   "explicacion": "«Dios se acordó de Abraham, y envió fuera a Lot».",
+   "verificar": [
+    {
+     "ref": "19:29",
+     "contiene": [
+      "Dios se acordó de Abraham"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Abraham",
+    "De Noé",
+    "De Isaac",
+    "De Melquisedec"
+   ]
+  },
+  {
+   "id": "GN19-F16",
+   "dif": "facil",
+   "ref": "Gn 19:30",
+   "pregunta": "¿Dónde habitó Lot con sus dos hijas después de salir de Zoar?",
+   "explicacion": "Lot subió de Zoar «y habitó en una cueva él y sus dos hijas».",
+   "verificar": [
+    {
+     "ref": "19:30",
+     "contiene": [
+      "habitó en una cueva él y sus dos hijas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En una cueva del monte",
+    "En Hebrón",
+    "En una tienda en Zoar",
+    "En Egipto"
+   ]
+  },
+  {
+   "id": "GN19-F17",
+   "dif": "facil",
+   "ref": "Gn 19:37",
+   "pregunta": "¿Cómo se llamó el hijo de la hija mayor de Lot? (un nombre)",
+   "explicacion": "«Llamó su nombre Moab, el cual es padre de los moabitas hasta hoy».",
+   "verificar": [
+    {
+     "ref": "19:37",
+     "contiene": [
+      "llamó su nombre Moab"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "moab"
+   ],
+   "mostrar": "Moab"
+  },
+  {
+   "id": "GN19-F18",
+   "dif": "facil",
+   "ref": "Gn 19:38",
+   "pregunta": "¿De qué pueblo fue padre Ben-ammi?",
+   "explicacion": "Ben-ammi «es padre de los amonitas hasta hoy».",
+   "verificar": [
+    {
+     "ref": "19:38",
+     "contiene": [
+      "el cual es padre de los amonitas hasta hoy"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De los amonitas",
+    "De los moabitas",
+    "De los filisteos",
+    "De los edomitas"
+   ]
+  },
+  {
+   "id": "GN19-F19",
+   "dif": "facil",
+   "ref": "Gn 19:10",
+   "pregunta": "¿Qué hicieron los dos varones para proteger a Lot?",
+   "explicacion": "«Los varones alargaron la mano, y metieron a Lot en casa con ellos, y cerraron la puerta».",
+   "verificar": [
+    {
+     "ref": "19:10",
+     "contiene": [
+      "metieron a Lot en casa con ellos, y cerraron la puerta"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo metieron en casa y cerraron la puerta",
+    "Lucharon con espadas",
+    "Lo llevaron al monte",
+    "Llamaron a Abraham"
+   ]
+  },
+  {
+   "id": "GN19-D01",
+   "dif": "dificil",
+   "ref": "Gn 19:1",
+   "pregunta": "¿Qué hizo Lot al ver a los ángeles?",
+   "explicacion": "«Se levantó a recibirlos, y se inclinó hacia el suelo».",
+   "verificar": [
+    {
+     "ref": "19:1",
+     "contiene": [
+      "se levantó a recibirlos, y se inclinó hacia el suelo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se levantó a recibirlos y se inclinó hacia el suelo",
+    "Cerró la puerta de la ciudad",
+    "Avisó a los varones de Sodoma",
+    "Corrió a su casa"
+   ]
+  },
+  {
+   "id": "GN19-D02",
+   "dif": "dificil",
+   "ref": "Gn 19:3",
+   "pregunta": "¿Qué hizo Lot cuando los ángeles se negaron a entrar en su casa?",
+   "explicacion": "«Él porfió con ellos mucho, y fueron con él».",
+   "verificar": [
+    {
+     "ref": "19:3",
+     "contiene": [
+      "él porfió con ellos mucho"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porfió con ellos mucho",
+    "Los dejó en la calle",
+    "Llamó a sus yernos",
+    "Les dio dinero"
+   ]
+  },
+  {
+   "id": "GN19-D03",
+   "dif": "dificil",
+   "ref": "Gn 19:4",
+   "pregunta": "¿Quiénes rodearon la casa de Lot?",
+   "explicacion": "«Los varones de Sodoma, todo el pueblo junto, desde el más joven hasta el más viejo».",
+   "verificar": [
+    {
+     "ref": "19:4",
+     "contiene": [
+      "desde el más joven hasta el más viejo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los varones de Sodoma, del más joven al más viejo",
+    "Solo los ancianos",
+    "Soldados de Gomorra",
+    "Los yernos de Lot"
+   ]
+  },
+  {
+   "id": "GN19-D04",
+   "dif": "dificil",
+   "ref": "Gn 19:6",
+   "pregunta": "¿Qué hizo Lot al salir a hablar con los hombres de la ciudad?",
+   "explicacion": "«Lot salió a ellos a la puerta, y cerró la puerta tras sí».",
+   "verificar": [
+    {
+     "ref": "19:6",
+     "contiene": [
+      "cerró la puerta tras sí"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cerró la puerta tras sí",
+    "Dejó la puerta abierta",
+    "Llevó una espada",
+    "Subió al tejado"
+   ]
+  },
+  {
+   "id": "GN19-D05",
+   "dif": "dificil",
+   "ref": "Gn 19:7",
+   "pregunta": "¿Cómo llamó Lot a los hombres de Sodoma al hablarles?",
+   "explicacion": "«Os ruego, hermanos míos, que no hagáis tal maldad».",
+   "verificar": [
+    {
+     "ref": "19:7",
+     "contiene": [
+      "Os ruego, hermanos míos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hermanos míos",
+    "Señores míos",
+    "Hijos de Caín",
+    "Amigos"
+   ]
+  },
+  {
+   "id": "GN19-D06",
+   "dif": "dificil",
+   "ref": "Gn 19:9",
+   "pregunta": "¿De qué acusaron los hombres de Sodoma a Lot?",
+   "explicacion": "«Vino este extraño para habitar entre nosotros, ¿y habrá de erigirse en juez?».",
+   "verificar": [
+    {
+     "ref": "19:9",
+     "contiene": [
+      "Vino este extraño para habitar entre nosotros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De ser un extraño que quería erigirse en juez",
+    "De robarles",
+    "De adorar ídolos",
+    "De traer la plaga"
+   ]
+  },
+  {
+   "id": "GN19-D07",
+   "dif": "dificil",
+   "ref": "Gn 19:11",
+   "pregunta": "¿Qué les pasaba a los hombres heridos con ceguera?",
+   "explicacion": "«De manera que se fatigaban buscando la puerta».",
+   "verificar": [
+    {
+     "ref": "19:11",
+     "contiene": [
+      "se fatigaban buscando la puerta"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se fatigaban buscando la puerta",
+    "Se dormían",
+    "Huían de la ciudad",
+    "Se arrepentían"
+   ]
+  },
+  {
+   "id": "GN19-D08",
+   "dif": "dificil",
+   "ref": "Gn 19:13",
+   "pregunta": "¿Por qué iban a destruir el lugar los ángeles?",
+   "explicacion": "«El clamor contra ellos ha subido de punto delante de Jehová».",
+   "verificar": [
+    {
+     "ref": "19:13",
+     "contiene": [
+      "el clamor contra ellos ha subido de punto delante de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque el clamor contra ellos había subido de punto delante de Jehová",
+    "Porque Lot lo pidió",
+    "Porque no había agua",
+    "Porque eran filisteos"
+   ]
+  },
+  {
+   "id": "GN19-D09",
+   "dif": "dificil",
+   "ref": "Gn 19:16",
+   "pregunta": "¿Qué hicieron los varones cuando Lot se detenía?",
+   "explicacion": "«Los varones asieron de su mano… y lo sacaron y lo pusieron fuera de la ciudad».",
+   "verificar": [
+    {
+     "ref": "19:16",
+     "contiene": [
+      "lo sacaron y lo pusieron fuera de la ciudad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo asieron de la mano y lo sacaron fuera de la ciudad",
+    "Lo dejaron atrás",
+    "Lo cargaron en un asno",
+    "Lo reprendieron y se fueron"
+   ]
+  },
+  {
+   "id": "GN19-D10",
+   "dif": "dificil",
+   "ref": "Gn 19:16",
+   "pregunta": "¿Según qué fue sacado Lot de la ciudad?",
+   "explicacion": "Fue «según la misericordia de Jehová para con él».",
+   "verificar": [
+    {
+     "ref": "19:16",
+     "contiene": [
+      "según la misericordia de Jehová para con él"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Según la misericordia de Jehová",
+    "Según su justicia",
+    "Según el ruego de su mujer",
+    "Según la ley"
+   ]
+  },
+  {
+   "id": "GN19-D11",
+   "dif": "dificil",
+   "ref": "Gn 19:19",
+   "pregunta": "¿Por qué dijo Lot que no podía escapar al monte?",
+   "explicacion": "«Yo no podré escapar al monte, no sea que me alcance el mal, y muera».",
+   "verificar": [
+    {
+     "ref": "19:19",
+     "contiene": [
+      "no sea que me alcance el mal, y muera"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Temía que le alcanzara el mal y muriera",
+    "No conocía el camino",
+    "Su mujer estaba enferma",
+    "Había gigantes"
+   ]
+  },
+  {
+   "id": "GN19-D12",
+   "dif": "dificil",
+   "ref": "Gn 19:20",
+   "pregunta": "¿Cómo describió Lot la ciudad a la que quería huir?",
+   "explicacion": "«Esta ciudad está cerca para huir allá, la cual es pequeña».",
+   "verificar": [
+    {
+     "ref": "19:20",
+     "contiene": [
+      "esta ciudad está cerca para huir allá, la cual es pequeña"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cercana y pequeña",
+    "Grande y fuerte",
+    "Lejana pero segura",
+    "Rica en agua"
+   ]
+  },
+  {
+   "id": "GN19-D13",
+   "dif": "dificil",
+   "ref": "Gn 19:22",
+   "pregunta": "¿Por qué le dijo el ángel a Lot que se diera prisa?",
+   "explicacion": "«Nada podré hacer hasta que hayas llegado allí».",
+   "verificar": [
+    {
+     "ref": "19:22",
+     "contiene": [
+      "nada podré hacer hasta que hayas llegado allí"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque nada podría hacer hasta que Lot llegara allí",
+    "Porque el sol se ponía",
+    "Porque Abraham esperaba",
+    "Porque venían los reyes"
+   ]
+  },
+  {
+   "id": "GN19-D14",
+   "dif": "dificil",
+   "ref": "Gn 19:23",
+   "pregunta": "¿Qué ocurría cuando Lot llegó a Zoar?",
+   "explicacion": "«El sol salía sobre la tierra, cuando Lot llegó a Zoar».",
+   "verificar": [
+    {
+     "ref": "19:23",
+     "contiene": [
+      "El sol salía sobre la tierra, cuando Lot llegó a Zoar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El sol salía sobre la tierra",
+    "Caía la noche",
+    "Llovía",
+    "Era mediodía"
+   ]
+  },
+  {
+   "id": "GN19-D15",
+   "dif": "dificil",
+   "ref": "Gn 19:25",
+   "pregunta": "Además de las ciudades y sus moradores, ¿qué más fue destruido?",
+   "explicacion": "Destruyó «toda aquella llanura… y el fruto de la tierra».",
+   "verificar": [
+    {
+     "ref": "19:25",
+     "contiene": [
+      "toda aquella llanura"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Toda la llanura y el fruto de la tierra",
+    "Solo los ganados",
+    "Las tiendas de Abraham",
+    "Los pozos de Gerar"
+   ]
+  },
+  {
+   "id": "GN19-D16",
+   "dif": "dificil",
+   "ref": "Gn 19:27",
+   "pregunta": "¿Adónde subió Abraham por la mañana?",
+   "explicacion": "«Subió Abraham por la mañana al lugar donde había estado delante de Jehová».",
+   "verificar": [
+    {
+     "ref": "19:27",
+     "contiene": [
+      "subió Abraham por la mañana al lugar donde había estado delante de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al lugar donde había estado delante de Jehová",
+    "A Zoar",
+    "A Sodoma",
+    "A Bet-el"
+   ]
+  },
+  {
+   "id": "GN19-D17",
+   "dif": "dificil",
+   "ref": "Gn 19:30",
+   "pregunta": "¿Por qué Lot salió de Zoar y subió al monte?",
+   "explicacion": "«Tuvo miedo de quedarse en Zoar».",
+   "verificar": [
+    {
+     "ref": "19:30",
+     "contiene": [
+      "tuvo miedo de quedarse en Zoar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque tuvo miedo de quedarse en Zoar",
+    "Porque se lo mandó el ángel",
+    "Porque se secó el agua",
+    "Porque lo echaron"
+   ]
+  },
+  {
+   "id": "GN19-D18",
+   "dif": "dificil",
+   "ref": "Gn 19:38",
+   "pregunta": "¿Cómo se llamó el hijo de la hija menor de Lot? (un nombre)",
+   "explicacion": "«Llamó su nombre Ben-ammi, el cual es padre de los amonitas».",
+   "verificar": [
+    {
+     "ref": "19:38",
+     "contiene": [
+      "llamó su nombre Ben-ammi"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ben ammi",
+    "benammi",
+    "ben ammi"
+   ],
+   "mostrar": "Ben-ammi"
+  },
+  {
+   "id": "GN19-D19",
+   "dif": "dificil",
+   "ref": "Gn 19:26",
+   "pregunta": "¿Dónde estaba la mujer de Lot cuando miró atrás?",
+   "explicacion": "«La mujer de Lot miró atrás, a espaldas de él».",
+   "verificar": [
+    {
+     "ref": "19:26",
+     "contiene": [
+      "miró atrás, a espaldas de él"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A espaldas de él",
+    "Delante de él",
+    "En la ciudad",
+    "Junto a sus hijas, al frente"
+   ]
+  }
+ ]
+}

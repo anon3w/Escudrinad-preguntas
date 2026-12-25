@@ -1,0 +1,754 @@
+{
+ "libro": "Génesis",
+ "nivel": "Génesis 22",
+ "titulo": "Dios prueba a Abraham",
+ "capitulos": [
+  22
+ ],
+ "preguntas": [
+  {
+   "id": "GN22-F01",
+   "dif": "facil",
+   "ref": "Gn 22:1",
+   "pregunta": "¿Qué hizo Dios con Abraham al comienzo de Génesis 22?",
+   "explicacion": "«Probó Dios a Abraham».",
+   "verificar": [
+    {
+     "ref": "22:1",
+     "contiene": [
+      "probó Dios a Abraham"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo probó",
+    "Lo bendijo con riquezas",
+    "Lo envió a Egipto",
+    "Le cambió el nombre"
+   ]
+  },
+  {
+   "id": "GN22-F02",
+   "dif": "facil",
+   "ref": "Gn 22:1",
+   "pregunta": "¿Qué respondió Abraham cuando Dios lo llamó?",
+   "explicacion": "«Y él respondió: Heme aquí».",
+   "verificar": [
+    {
+     "ref": "22:1",
+     "contiene": [
+      "Y él respondió: Heme aquí"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "«Heme aquí»",
+    "«¿Quién eres?»",
+    "«Habla, Señor»",
+    "«Aquí está tu siervo»"
+   ]
+  },
+  {
+   "id": "GN22-F03",
+   "dif": "facil",
+   "ref": "Gn 22:2",
+   "pregunta": "¿A qué tierra debía ir Abraham para ofrecer a Isaac? (una palabra)",
+   "explicacion": "«Vete a tierra de Moriah, y ofrécelo allí en holocausto».",
+   "verificar": [
+    {
+     "ref": "22:2",
+     "contiene": [
+      "vete a tierra de Moriah"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "moriah",
+    "moria",
+    "tierra de moriah"
+   ],
+   "mostrar": "Moriah"
+  },
+  {
+   "id": "GN22-F04",
+   "dif": "facil",
+   "ref": "Gn 22:2",
+   "pregunta": "¿Qué le pidió Dios a Abraham que hiciera con Isaac?",
+   "explicacion": "«Ofrécelo allí en holocausto sobre uno de los montes que yo te diré».",
+   "verificar": [
+    {
+     "ref": "22:2",
+     "contiene": [
+      "ofrécelo allí en holocausto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ofrecerlo en holocausto",
+    "Enviarlo a Harán",
+    "Circuncidarlo",
+    "Casarlo"
+   ]
+  },
+  {
+   "id": "GN22-F05",
+   "dif": "facil",
+   "ref": "Gn 22:3",
+   "pregunta": "¿Cuántos siervos llevó Abraham consigo?",
+   "explicacion": "«Tomó consigo dos siervos suyos, y a Isaac su hijo».",
+   "verificar": [
+    {
+     "ref": "22:3",
+     "contiene": [
+      "tomó consigo dos siervos suyos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Dos",
+    "Tres",
+    "Diez",
+    "Ninguno"
+   ]
+  },
+  {
+   "id": "GN22-F06",
+   "dif": "facil",
+   "ref": "Gn 22:4",
+   "pregunta": "¿Cuándo vio Abraham el lugar de lejos?",
+   "explicacion": "«Al tercer día alzó Abraham sus ojos, y vio el lugar de lejos».",
+   "verificar": [
+    {
+     "ref": "22:4",
+     "contiene": [
+      "Al tercer día alzó Abraham sus ojos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al tercer día",
+    "Al primer día",
+    "Al séptimo día",
+    "Al cuarto día"
+   ]
+  },
+  {
+   "id": "GN22-F07",
+   "dif": "facil",
+   "ref": "Gn 22:6",
+   "pregunta": "¿Qué llevó Isaac sobre sí camino del monte?",
+   "explicacion": "Abraham «tomó la leña del holocausto, y la puso sobre Isaac su hijo».",
+   "verificar": [
+    {
+     "ref": "22:6",
+     "contiene": [
+      "tomó Abraham la leña del holocausto, y la puso sobre Isaac su hijo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La leña del holocausto",
+    "El cuchillo",
+    "El fuego",
+    "Un cordero"
+   ]
+  },
+  {
+   "id": "GN22-F08",
+   "dif": "facil",
+   "ref": "Gn 22:7",
+   "pregunta": "¿Qué preguntó Isaac a su padre?",
+   "explicacion": "«He aquí el fuego y la leña; mas ¿dónde está el cordero para el holocausto?».",
+   "verificar": [
+    {
+     "ref": "22:7",
+     "contiene": [
+      "dónde está el cordero para el holocausto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "¿Dónde está el cordero para el holocausto?",
+    "¿Adónde vamos?",
+    "¿Por qué traemos leña?",
+    "¿Cuándo volveremos?"
+   ]
+  },
+  {
+   "id": "GN22-F09",
+   "dif": "facil",
+   "ref": "Gn 22:8",
+   "pregunta": "¿Qué respondió Abraham a la pregunta de Isaac?",
+   "explicacion": "«Dios se proveerá de cordero para el holocausto, hijo mío».",
+   "verificar": [
+    {
+     "ref": "22:8",
+     "contiene": [
+      "Dios se proveerá de cordero para el holocausto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "«Dios se proveerá de cordero»",
+    "«Los siervos lo traerán»",
+    "«Lo compraremos allá»",
+    "«Tú lo sabrás»"
+   ]
+  },
+  {
+   "id": "GN22-F10",
+   "dif": "facil",
+   "ref": "Gn 22:11",
+   "pregunta": "¿Quién llamó a Abraham desde el cielo?",
+   "explicacion": "«El ángel de Jehová le dio voces desde el cielo».",
+   "verificar": [
+    {
+     "ref": "22:11",
+     "contiene": [
+      "el ángel de Jehová le dio voces desde el cielo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El ángel de Jehová",
+    "Sara",
+    "Uno de sus siervos",
+    "Melquisedec"
+   ]
+  },
+  {
+   "id": "GN22-F11",
+   "dif": "facil",
+   "ref": "Gn 22:12",
+   "pregunta": "¿Qué dijo el ángel que ya conocía de Abraham?",
+   "explicacion": "«Ya conozco que temes a Dios».",
+   "verificar": [
+    {
+     "ref": "22:12",
+     "contiene": [
+      "ya conozco que temes a Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que temía a Dios",
+    "Que era rico",
+    "Que era viejo",
+    "Que amaba a Ismael"
+   ]
+  },
+  {
+   "id": "GN22-F12",
+   "dif": "facil",
+   "ref": "Gn 22:13",
+   "pregunta": "¿Qué animal ofreció Abraham en lugar de su hijo?",
+   "explicacion": "Vio «un carnero trabado en un zarzal por sus cuernos… y lo ofreció en holocausto en lugar de su hijo».",
+   "verificar": [
+    {
+     "ref": "22:13",
+     "contiene": [
+      "lo ofreció en holocausto en lugar de su hijo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un carnero",
+    "Un cordero",
+    "Un becerro",
+    "Una paloma"
+   ]
+  },
+  {
+   "id": "GN22-F13",
+   "dif": "facil",
+   "ref": "Gn 22:13",
+   "pregunta": "¿Dónde estaba trabado el carnero?",
+   "explicacion": "«Un carnero trabado en un zarzal por sus cuernos».",
+   "verificar": [
+    {
+     "ref": "22:13",
+     "contiene": [
+      "un carnero trabado en un zarzal por sus cuernos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En un zarzal, por sus cuernos",
+    "En una cueva",
+    "Junto al altar, atado",
+    "En un pozo"
+   ]
+  },
+  {
+   "id": "GN22-F14",
+   "dif": "facil",
+   "ref": "Gn 22:14",
+   "pregunta": "¿Qué nombre puso Abraham a aquel lugar?",
+   "explicacion": "«Llamó Abraham el nombre de aquel lugar, Jehová proveerá».",
+   "verificar": [
+    {
+     "ref": "22:14",
+     "contiene": [
+      "Jehová proveerá"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Jehová proveerá",
+    "Bet-el",
+    "Beerseba",
+    "Pozo del Viviente-que-me-ve"
+   ]
+  },
+  {
+   "id": "GN22-F15",
+   "dif": "facil",
+   "ref": "Gn 22:17",
+   "pregunta": "¿Con qué comparó Dios la descendencia de Abraham en 22:17?",
+   "explicacion": "«Multiplicaré tu descendencia como las estrellas del cielo y como la arena que está a la orilla del mar».",
+   "verificar": [
+    {
+     "ref": "22:17",
+     "contiene": [
+      "como las estrellas del cielo y como la arena que está a la orilla del mar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con las estrellas del cielo y la arena del mar",
+    "Con el polvo de la tierra",
+    "Con los árboles del bosque",
+    "Con las gotas de lluvia"
+   ]
+  },
+  {
+   "id": "GN22-F16",
+   "dif": "facil",
+   "ref": "Gn 22:19",
+   "pregunta": "¿Dónde habitó Abraham después de volver del monte?",
+   "explicacion": "«Se fueron juntos a Beerseba; y habitó Abraham en Beerseba».",
+   "verificar": [
+    {
+     "ref": "22:19",
+     "contiene": [
+      "habitó Abraham en Beerseba"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En Beerseba",
+    "En Hebrón",
+    "En Gerar",
+    "En Moriah"
+   ]
+  },
+  {
+   "id": "GN22-F17",
+   "dif": "facil",
+   "ref": "Gn 22:23",
+   "pregunta": "¿Quién fue el padre de Rebeca? (un nombre)",
+   "explicacion": "«Y Betuel fue el padre de Rebeca».",
+   "verificar": [
+    {
+     "ref": "22:23",
+     "contiene": [
+      "Betuel fue el padre de Rebeca"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "betuel"
+   ],
+   "mostrar": "Betuel"
+  },
+  {
+   "id": "GN22-F18",
+   "dif": "facil",
+   "ref": "Gn 22:18",
+   "pregunta": "¿Por qué serían benditas todas las naciones en la simiente de Abraham?",
+   "explicacion": "«Por cuanto obedeciste a mi voz».",
+   "verificar": [
+    {
+     "ref": "22:18",
+     "contiene": [
+      "por cuanto obedeciste a mi voz"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque obedeció a la voz de Dios",
+    "Porque era rico",
+    "Porque venció a los reyes",
+    "Porque dio diezmos"
+   ]
+  },
+  {
+   "id": "GN22-D01",
+   "dif": "dificil",
+   "ref": "Gn 22:2",
+   "pregunta": "¿Cómo describió Dios a Isaac al dar la orden?",
+   "explicacion": "«Toma ahora tu hijo, tu único, Isaac, a quien amas».",
+   "verificar": [
+    {
+     "ref": "22:2",
+     "contiene": [
+      "tu hijo, tu único, Isaac, a quien amas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tu hijo, tu único, a quien amas",
+    "Tu primogénito",
+    "El hijo de la promesa",
+    "El hijo de Sara"
+   ]
+  },
+  {
+   "id": "GN22-D02",
+   "dif": "dificil",
+   "ref": "Gn 22:3",
+   "pregunta": "¿Qué hizo Abraham antes de partir, además de tomar a sus siervos?",
+   "explicacion": "«Enalbardó su asno… y cortó leña para el holocausto».",
+   "verificar": [
+    {
+     "ref": "22:3",
+     "contiene": [
+      "enalbardó su asno"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Enalbardó su asno y cortó leña",
+    "Ofreció un cordero",
+    "Se despidió de Sara",
+    "Afiló dos cuchillos"
+   ]
+  },
+  {
+   "id": "GN22-D03",
+   "dif": "dificil",
+   "ref": "Gn 22:5",
+   "pregunta": "¿Qué les dijo Abraham a sus siervos?",
+   "explicacion": "«Esperad aquí con el asno, y yo y el muchacho iremos hasta allí y adoraremos, y volveremos a vosotros».",
+   "verificar": [
+    {
+     "ref": "22:5",
+     "contiene": [
+      "adoraremos, y volveremos a vosotros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que esperaran con el asno; irían a adorar y volverían",
+    "Que lo siguieran",
+    "Que volvieran a Beerseba",
+    "Que buscaran un cordero"
+   ]
+  },
+  {
+   "id": "GN22-D04",
+   "dif": "dificil",
+   "ref": "Gn 22:6",
+   "pregunta": "¿Qué llevaba Abraham en su mano camino del monte?",
+   "explicacion": "«Él tomó en su mano el fuego y el cuchillo».",
+   "verificar": [
+    {
+     "ref": "22:6",
+     "contiene": [
+      "él tomó en su mano el fuego y el cuchillo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El fuego y el cuchillo",
+    "La leña",
+    "Un cordero",
+    "Una cuerda"
+   ]
+  },
+  {
+   "id": "GN22-D05",
+   "dif": "dificil",
+   "ref": "Gn 22:9",
+   "pregunta": "¿Qué hizo Abraham con Isaac al llegar al lugar?",
+   "explicacion": "«Ató a Isaac su hijo, y lo puso en el altar sobre la leña».",
+   "verificar": [
+    {
+     "ref": "22:9",
+     "contiene": [
+      "ató a Isaac su hijo, y lo puso en el altar sobre la leña"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo ató y lo puso en el altar sobre la leña",
+    "Lo envió con los siervos",
+    "Lo escondió",
+    "Le dio el cuchillo"
+   ]
+  },
+  {
+   "id": "GN22-D06",
+   "dif": "dificil",
+   "ref": "Gn 22:19",
+   "pregunta": "¿A quiénes volvió Abraham después de lo ocurrido en el monte?",
+   "explicacion": "«Volvió Abraham a sus siervos, y se levantaron y se fueron juntos a Beerseba».",
+   "verificar": [
+    {
+     "ref": "22:19",
+     "contiene": [
+      "volvió Abraham a sus siervos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A sus siervos",
+    "A Sara",
+    "A Lot",
+    "A Abimelec"
+   ]
+  },
+  {
+   "id": "GN22-D07",
+   "dif": "dificil",
+   "ref": "Gn 22:15",
+   "pregunta": "¿Cuántas veces llamó el ángel de Jehová a Abraham desde el cielo en este capítulo?",
+   "explicacion": "«Llamó el ángel de Jehová a Abraham por segunda vez desde el cielo».",
+   "verificar": [
+    {
+     "ref": "22:15",
+     "contiene": [
+      "por segunda vez desde el cielo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Dos",
+    "Una",
+    "Tres",
+    "Cuatro"
+   ]
+  },
+  {
+   "id": "GN22-D08",
+   "dif": "dificil",
+   "ref": "Gn 22:14",
+   "pregunta": "¿Qué dicho surgió de este suceso?",
+   "explicacion": "«Por tanto se dice hoy: En el monte de Jehová será provisto».",
+   "verificar": [
+    {
+     "ref": "22:14",
+     "contiene": [
+      "En el monte de Jehová será provisto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "«En el monte de Jehová será provisto»",
+    "«Dios ve desde el cielo»",
+    "«El justo por su fe vivirá»",
+    "«Jehová es mi pastor»"
+   ]
+  },
+  {
+   "id": "GN22-D09",
+   "dif": "dificil",
+   "ref": "Gn 22:16",
+   "pregunta": "¿Por quién juró Jehová en 22:16?",
+   "explicacion": "«Por mí mismo he jurado, dice Jehová».",
+   "verificar": [
+    {
+     "ref": "22:16",
+     "contiene": [
+      "Por mí mismo he jurado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por sí mismo",
+    "Por el cielo",
+    "Por Abraham",
+    "Por su ángel"
+   ]
+  },
+  {
+   "id": "GN22-D10",
+   "dif": "dificil",
+   "ref": "Gn 22:17",
+   "pregunta": "¿Qué poseería la descendencia de Abraham, según 22:17?",
+   "explicacion": "«Tu descendencia poseerá las puertas de sus enemigos».",
+   "verificar": [
+    {
+     "ref": "22:17",
+     "contiene": [
+      "poseerá las puertas de sus enemigos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las puertas de sus enemigos",
+    "Las ciudades de Egipto",
+    "Los montes de Moriah",
+    "Los pozos de Gerar"
+   ]
+  },
+  {
+   "id": "GN22-D11",
+   "dif": "dificil",
+   "ref": "Gn 22:20",
+   "pregunta": "¿Quién había dado hijos a Nacor, según la noticia que recibió Abraham?",
+   "explicacion": "«También Milca ha dado a luz hijos a Nacor tu hermano».",
+   "verificar": [
+    {
+     "ref": "22:20",
+     "contiene": [
+      "Milca ha dado a luz hijos a Nacor tu hermano"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Milca",
+    "Reúma",
+    "Rebeca",
+    "Sara"
+   ]
+  },
+  {
+   "id": "GN22-D12",
+   "dif": "dificil",
+   "ref": "Gn 22:21",
+   "pregunta": "¿Quién era el primogénito de Nacor?",
+   "explicacion": "«Uz su primogénito, Buz su hermano, Kemuel padre de Aram».",
+   "verificar": [
+    {
+     "ref": "22:21",
+     "contiene": [
+      "Uz su primogénito"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Uz",
+    "Buz",
+    "Kemuel",
+    "Betuel"
+   ]
+  },
+  {
+   "id": "GN22-D13",
+   "dif": "dificil",
+   "ref": "Gn 22:23",
+   "pregunta": "¿Cuántos hijos dio a luz Milca a Nacor?",
+   "explicacion": "«Estos son los ocho hijos que dio a luz Milca».",
+   "verificar": [
+    {
+     "ref": "22:23",
+     "contiene": [
+      "Estos son los ocho hijos que dio a luz Milca"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ocho",
+    "Doce",
+    "Siete",
+    "Cuatro"
+   ]
+  },
+  {
+   "id": "GN22-D14",
+   "dif": "dificil",
+   "ref": "Gn 22:24",
+   "pregunta": "¿Cómo se llamaba la concubina de Nacor? (un nombre)",
+   "explicacion": "«Su concubina, que se llamaba Reúma».",
+   "verificar": [
+    {
+     "ref": "22:24",
+     "contiene": [
+      "su concubina, que se llamaba Reúma"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "reuma"
+   ],
+   "mostrar": "Reúma"
+  },
+  {
+   "id": "GN22-D15",
+   "dif": "dificil",
+   "ref": "Gn 22:21",
+   "pregunta": "¿De quién fue padre Kemuel?",
+   "explicacion": "«Kemuel padre de Aram».",
+   "verificar": [
+    {
+     "ref": "22:21",
+     "contiene": [
+      "Kemuel padre de Aram"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Aram",
+    "De Betuel",
+    "De Labán",
+    "De Uz"
+   ]
+  },
+  {
+   "id": "GN22-D16",
+   "dif": "dificil",
+   "ref": "Gn 22:10",
+   "pregunta": "¿Para qué tomó Abraham el cuchillo?",
+   "explicacion": "«Tomó el cuchillo para degollar a su hijo».",
+   "verificar": [
+    {
+     "ref": "22:10",
+     "contiene": [
+      "tomó el cuchillo para degollar a su hijo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para degollar a su hijo",
+    "Para cortar leña",
+    "Para matar al carnero",
+    "Para cortar las cuerdas"
+   ]
+  }
+ ]
+}
