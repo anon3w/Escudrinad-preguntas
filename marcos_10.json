@@ -1,0 +1,906 @@
+{
+ "libro": "Marcos",
+ "nivel": "Marcos 10",
+ "titulo": "El joven rico y el ciego Bartimeo",
+ "capitulos": [
+  10
+ ],
+ "preguntas": [
+  {
+   "id": "MR10-F01",
+   "dif": "facil",
+   "ref": "Mr 10:8",
+   "pregunta": "¿Qué serán los dos que se casan?",
+   "explicacion": "Ya no son dos, sino uno.",
+   "verificar": [
+    {
+     "ref": "10:8",
+     "contiene": [
+      "los dos serán una sola carne"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Una sola carne",
+    "Dos siervos",
+    "Una gran nación",
+    "Dos testigos"
+   ]
+  },
+  {
+   "id": "MR10-F02",
+   "dif": "facil",
+   "ref": "Mr 10:18",
+   "pregunta": "¿Quién es el único bueno, según Jesús?",
+   "explicacion": "Respondió así al que lo llamó bueno.",
+   "verificar": [
+    {
+     "ref": "10:18",
+     "contiene": [
+      "Ninguno hay bueno, sino sólo uno, Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Dios",
+    "Moisés",
+    "El sumo sacerdote",
+    "Abraham"
+   ]
+  },
+  {
+   "id": "MR10-F03",
+   "dif": "facil",
+   "ref": "Mr 10:33",
+   "pregunta": "¿A qué ciudad subían Jesús y los doce?",
+   "explicacion": "Allí sería entregado.",
+   "verificar": [
+    {
+     "ref": "10:33",
+     "contiene": [
+      "He aquí subimos a Jerusalén"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A Jerusalén",
+    "A Nazaret",
+    "A Capernaum",
+    "A Samaria"
+   ]
+  },
+  {
+   "id": "MR10-F04",
+   "dif": "facil",
+   "ref": "Mr 10:47",
+   "pregunta": "¿Cómo llamó a Jesús el que daba voces junto al camino?",
+   "explicacion": "Pedía misericordia.",
+   "verificar": [
+    {
+     "ref": "10:47",
+     "contiene": [
+      "¡Jesús, Hijo de David, ten misericordia de mí!"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hijo de David",
+    "Hijo de Timeo",
+    "Rey de Roma",
+    "Hijo de Leví"
+   ]
+  },
+  {
+   "id": "MR10-F05",
+   "dif": "facil",
+   "ref": "Mr 10:2",
+   "pregunta": "¿Qué preguntaron los fariseos a Jesús para tentarle?",
+   "explicacion": "Jesús les habló de Moisés.",
+   "verificar": [
+    {
+     "ref": "10:2",
+     "contiene": [
+      "si era lícito al marido repudiar a su mujer"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Si era lícito repudiar a la mujer",
+    "Si había que pagar tributo",
+    "Si resucitaban los muertos",
+    "Si podía sanar en día de reposo"
+   ]
+  },
+  {
+   "id": "MR10-F06",
+   "dif": "facil",
+   "ref": "Mr 10:6",
+   "pregunta": "¿Cómo hizo Dios al ser humano al principio de la creación?",
+   "explicacion": "Es la base de su respuesta.",
+   "verificar": [
+    {
+     "ref": "10:6",
+     "contiene": [
+      "al principio de la creación, varón y hembra los hizo Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Varón y hembra",
+    "Rey y siervo",
+    "Judío y gentil",
+    "Joven y anciano"
+   ]
+  },
+  {
+   "id": "MR10-F07",
+   "dif": "facil",
+   "ref": "Mr 10:9",
+   "pregunta": "¿Qué no debe separar el hombre?",
+   "explicacion": "Jesús habla del matrimonio.",
+   "verificar": [
+    {
+     "ref": "10:9",
+     "contiene": [
+      "lo que Dios juntó, no lo separe el hombre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo que Dios juntó",
+    "Lo que el rey mandó",
+    "Lo que la ley escribió",
+    "Lo que el mar trajo"
+   ]
+  },
+  {
+   "id": "MR10-F08",
+   "dif": "facil",
+   "ref": "Mr 10:14",
+   "pregunta": "¿A quiénes mandó Jesús dejar venir a él?",
+   "explicacion": "De los tales es el reino de Dios.",
+   "verificar": [
+    {
+     "ref": "10:14",
+     "contiene": [
+      "Dejad a los niños venir a mí"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los niños",
+    "A los escribas",
+    "A los soldados",
+    "A los sacerdotes"
+   ]
+  },
+  {
+   "id": "MR10-F09",
+   "dif": "facil",
+   "ref": "Mr 10:16",
+   "pregunta": "¿Qué hizo Jesús con los pequeños que le presentaron?",
+   "explicacion": "Puso las manos sobre ellos.",
+   "verificar": [
+    {
+     "ref": "10:16",
+     "contiene": [
+      "tomándolos en los brazos, poniendo las manos sobre ellos, los bendecía"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los tomó en brazos y los bendijo",
+    "Los envió a casa",
+    "Les contó una parábola",
+    "Les dio pan"
+   ]
+  },
+  {
+   "id": "MR10-F10",
+   "dif": "facil",
+   "ref": "Mr 10:17",
+   "pregunta": "¿Qué quería heredar el hombre que vino corriendo?",
+   "explicacion": "Llamó a Jesús «Maestro bueno».",
+   "verificar": [
+    {
+     "ref": "10:17",
+     "contiene": [
+      "¿qué haré para heredar la vida eterna?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La vida eterna",
+    "Las tierras de su padre",
+    "El trono de David",
+    "Un lugar en el templo"
+   ]
+  },
+  {
+   "id": "MR10-F11",
+   "dif": "facil",
+   "ref": "Mr 10:21",
+   "pregunta": "¿Qué debía hacer aquel hombre con todo lo que tenía?",
+   "explicacion": "Tendría tesoro en el cielo.",
+   "verificar": [
+    {
+     "ref": "10:21",
+     "contiene": [
+      "vende todo lo que tienes, y dalo a los pobres"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Venderlo y darlo a los pobres",
+    "Guardarlo en el templo",
+    "Repartirlo con sus hijos",
+    "Enterrarlo en el campo"
+   ]
+  },
+  {
+   "id": "MR10-F12",
+   "dif": "facil",
+   "ref": "Mr 10:22",
+   "pregunta": "¿Por qué se fue triste el hombre?",
+   "explicacion": "No quiso dejarlas.",
+   "verificar": [
+    {
+     "ref": "10:22",
+     "contiene": [
+      "se fue triste, porque tenía muchas posesiones"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque tenía muchas posesiones",
+    "Porque estaba enfermo",
+    "Porque no fue sanado",
+    "Porque había perdido a su padre"
+   ]
+  },
+  {
+   "id": "MR10-F13",
+   "dif": "facil",
+   "ref": "Mr 10:25",
+   "pregunta": "¿Qué animal pasaría más fácilmente por el ojo de una aguja? (una palabra)",
+   "explicacion": "Es una comparación sobre los ricos.",
+   "verificar": [
+    {
+     "ref": "10:25",
+     "contiene": [
+      "Más fácil es pasar un camello por el ojo de una aguja"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "camello",
+    "un camello"
+   ],
+   "mostrar": "Un camello"
+  },
+  {
+   "id": "MR10-F14",
+   "dif": "facil",
+   "ref": "Mr 10:27",
+   "pregunta": "¿Para quién son posibles todas las cosas?",
+   "explicacion": "Para los hombres no.",
+   "verificar": [
+    {
+     "ref": "10:27",
+     "contiene": [
+      "todas las cosas son posibles para Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para Dios",
+    "Para los reyes",
+    "Para los ángeles",
+    "Para los ricos"
+   ]
+  },
+  {
+   "id": "MR10-F15",
+   "dif": "facil",
+   "ref": "Mr 10:37",
+   "pregunta": "¿Qué pidieron Jacobo y Juan a Jesús?",
+   "explicacion": "Uno a la derecha y otro a la izquierda.",
+   "verificar": [
+    {
+     "ref": "10:37",
+     "contiene": [
+      "Concédenos que en tu gloria nos sentemos el uno a tu derecha, y el otro a tu izquierda"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sentarse a sus lados en su gloria",
+    "Volver a pescar",
+    "Ser sanados",
+    "Ver al Padre"
+   ]
+  },
+  {
+   "id": "MR10-F16",
+   "dif": "facil",
+   "ref": "Mr 10:44",
+   "pregunta": "¿Qué será el que quiera ser el primero entre los discípulos?",
+   "explicacion": "No debe ser como entre los gobernantes.",
+   "verificar": [
+    {
+     "ref": "10:44",
+     "contiene": [
+      "el que de vosotros quiera ser el primero, será siervo de todos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Siervo de todos",
+    "Señor de todos",
+    "Juez de todos",
+    "Maestro de todos"
+   ]
+  },
+  {
+   "id": "MR10-F17",
+   "dif": "facil",
+   "ref": "Mr 10:45",
+   "pregunta": "¿Para qué vino el Hijo del Hombre?",
+   "explicacion": "Daría su vida en rescate.",
+   "verificar": [
+    {
+     "ref": "10:45",
+     "contiene": [
+      "no vino para ser servido, sino para servir"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para servir",
+    "Para ser servido",
+    "Para reinar en Roma",
+    "Para escribir leyes"
+   ]
+  },
+  {
+   "id": "MR10-F18",
+   "dif": "facil",
+   "ref": "Mr 10:46",
+   "pregunta": "¿Cómo se llamaba el ciego que mendigaba junto al camino? (un nombre)",
+   "explicacion": "Estaba a la salida de Jericó.",
+   "verificar": [
+    {
+     "ref": "10:46",
+     "contiene": [
+      "Bartimeo el ciego, hijo de Timeo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "bartimeo"
+   ],
+   "mostrar": "Bartimeo"
+  },
+  {
+   "id": "MR10-F19",
+   "dif": "facil",
+   "ref": "Mr 10:51",
+   "pregunta": "¿Qué pidió el mendigo a Jesús?",
+   "explicacion": "Lo llamó Maestro.",
+   "verificar": [
+    {
+     "ref": "10:51",
+     "contiene": [
+      "Maestro, que recobre la vista"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Recobrar la vista",
+    "Una limosna",
+    "Un manto nuevo",
+    "Pan para comer"
+   ]
+  },
+  {
+   "id": "MR10-F20",
+   "dif": "facil",
+   "ref": "Mr 10:52",
+   "pregunta": "¿Qué hizo el mendigo después de ser sanado?",
+   "explicacion": "Su fe lo había salvado.",
+   "verificar": [
+    {
+     "ref": "10:52",
+     "contiene": [
+      "recobró la vista, y seguía a Jesús en el camino"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Siguió a Jesús en el camino",
+    "Se quedó sentado",
+    "Volvió a pedir limosna",
+    "Fue a ver a los sacerdotes"
+   ]
+  },
+  {
+   "id": "MR10-F21",
+   "dif": "facil",
+   "ref": "Mr 10:31",
+   "pregunta": "¿Qué serán muchos primeros?",
+   "explicacion": "Y los postreros, primeros.",
+   "verificar": [
+    {
+     "ref": "10:31",
+     "contiene": [
+      "muchos primeros serán postreros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Postreros",
+    "Reyes",
+    "Ricos",
+    "Jueces"
+   ]
+  },
+  {
+   "id": "MR10-D01",
+   "dif": "dificil",
+   "ref": "Mr 10:24",
+   "pregunta": "¿A quiénes les es difícil entrar en el reino, según aclaró Jesús?",
+   "explicacion": "Los discípulos se asombraban.",
+   "verificar": [
+    {
+     "ref": "10:24",
+     "contiene": [
+      "entrar en el reino de Dios, a los que confían en las riquezas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los que confían en las riquezas",
+    "A los que no saben leer",
+    "A los que tienen hijos",
+    "A los que viven lejos"
+   ]
+  },
+  {
+   "id": "MR10-D02",
+   "dif": "dificil",
+   "ref": "Mr 10:42",
+   "pregunta": "¿Qué hacen los gobernantes con las naciones?",
+   "explicacion": "Entre los discípulos no debe ser así.",
+   "verificar": [
+    {
+     "ref": "10:42",
+     "contiene": [
+      "gobernantes de las naciones se enseñorean de ellas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se enseñorean de ellas",
+    "Las sirven",
+    "Las olvidan",
+    "Las enseñan"
+   ]
+  },
+  {
+   "id": "MR10-D03",
+   "dif": "dificil",
+   "ref": "Mr 10:1",
+   "pregunta": "¿A qué región vino Jesús, además del otro lado del Jordán?",
+   "explicacion": "El pueblo volvió a juntarse a él.",
+   "verificar": [
+    {
+     "ref": "10:1",
+     "contiene": [
+      "vino a la región de Judea y al otro lado del Jordán"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A la de Judea",
+    "A la de Tiro",
+    "A la de Decápolis",
+    "A la de Siria"
+   ]
+  },
+  {
+   "id": "MR10-D04",
+   "dif": "dificil",
+   "ref": "Mr 10:4",
+   "pregunta": "¿Qué permitió dar Moisés, según los fariseos?",
+   "explicacion": "Jesús explicó por qué.",
+   "verificar": [
+    {
+     "ref": "10:4",
+     "contiene": [
+      "Moisés permitió dar carta de divorcio"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Carta de divorcio",
+    "Una dote doble",
+    "Un año de plazo",
+    "Dos testigos"
+   ]
+  },
+  {
+   "id": "MR10-D05",
+   "dif": "dificil",
+   "ref": "Mr 10:5",
+   "pregunta": "¿Por qué se escribió aquel mandamiento sobre el repudio?",
+   "explicacion": "Al principio no era así.",
+   "verificar": [
+    {
+     "ref": "10:5",
+     "contiene": [
+      "Por la dureza de vuestro corazón os escribió este mandamiento"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por la dureza del corazón",
+    "Por orden de Herodes",
+    "Por la falta de hijos",
+    "Por las guerras"
+   ]
+  },
+  {
+   "id": "MR10-D06",
+   "dif": "dificil",
+   "ref": "Mr 10:10",
+   "pregunta": "¿Dónde volvieron los discípulos a preguntar por el repudio?",
+   "explicacion": "Jesús les habló del adulterio.",
+   "verificar": [
+    {
+     "ref": "10:10",
+     "contiene": [
+      "En casa volvieron los discípulos a preguntarle de lo mismo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En casa",
+    "En el templo",
+    "En la barca",
+    "En el monte"
+   ]
+  },
+  {
+   "id": "MR10-D07",
+   "dif": "dificil",
+   "ref": "Mr 10:14",
+   "pregunta": "¿Cómo reaccionó Jesús al ver que apartaban a los pequeños?",
+   "explicacion": "Los discípulos reprendían a quienes los traían.",
+   "verificar": [
+    {
+     "ref": "10:14",
+     "contiene": [
+      "Viéndolo Jesús, se indignó"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se indignó",
+    "Se rio",
+    "Se marchó",
+    "Se durmió"
+   ]
+  },
+  {
+   "id": "MR10-D08",
+   "dif": "dificil",
+   "ref": "Mr 10:15",
+   "pregunta": "¿Cómo hay que recibir el reino de Dios?",
+   "explicacion": "De otro modo no se entra en él.",
+   "verificar": [
+    {
+     "ref": "10:15",
+     "contiene": [
+      "el que no reciba el reino de Dios como un niño, no entrará en él"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como un niño",
+    "Como un rey",
+    "Como un siervo",
+    "Como un sabio"
+   ]
+  },
+  {
+   "id": "MR10-D09",
+   "dif": "dificil",
+   "ref": "Mr 10:19",
+   "pregunta": "¿Cuál de estos mandamientos citó Jesús, según Marcos?",
+   "explicacion": "Se lo dijo al que vino corriendo.",
+   "verificar": [
+    {
+     "ref": "10:19",
+     "contiene": [
+      "No digas falso testimonio. No defraudes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No defraudes",
+    "No codicies",
+    "No jures",
+    "No tendrás ídolos"
+   ]
+  },
+  {
+   "id": "MR10-D10",
+   "dif": "dificil",
+   "ref": "Mr 10:21",
+   "pregunta": "¿Qué sintió Jesús al mirar al hombre que guardaba los mandamientos?",
+   "explicacion": "Es un detalle propio de Marcos.",
+   "verificar": [
+    {
+     "ref": "10:21",
+     "contiene": [
+      "Jesús, mirándole, le amó"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Le amó",
+    "Le temió",
+    "Le tuvo lástima",
+    "Le despreció"
+   ]
+  },
+  {
+   "id": "MR10-D11",
+   "dif": "dificil",
+   "ref": "Mr 10:28",
+   "pregunta": "¿Quién dijo: «nosotros lo hemos dejado todo»? (un nombre)",
+   "explicacion": "Jesús le respondió con una promesa.",
+   "verificar": [
+    {
+     "ref": "10:28",
+     "contiene": [
+      "Pedro comenzó a decirle: He aquí, nosotros lo hemos dejado todo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "pedro",
+    "simon pedro"
+   ],
+   "mostrar": "Pedro"
+  },
+  {
+   "id": "MR10-D12",
+   "dif": "dificil",
+   "ref": "Mr 10:30",
+   "pregunta": "¿Con qué vendrán las cien veces más que recibirán los que lo dejan todo?",
+   "explicacion": "También recibirán la vida eterna.",
+   "verificar": [
+    {
+     "ref": "10:30",
+     "contiene": [
+      "y tierras, con persecuciones"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con persecuciones",
+    "Con cantos",
+    "Con enfermedades",
+    "Con viajes"
+   ]
+  },
+  {
+   "id": "MR10-D13",
+   "dif": "dificil",
+   "ref": "Mr 10:32",
+   "pregunta": "¿Cómo seguían a Jesús cuando iba delante de ellos en la subida?",
+   "explicacion": "Estaban asombrados.",
+   "verificar": [
+    {
+     "ref": "10:32",
+     "contiene": [
+      "ellos se asombraron, y le seguían con miedo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con miedo",
+    "Con cantos",
+    "Con antorchas",
+    "Con prisa"
+   ]
+  },
+  {
+   "id": "MR10-D14",
+   "dif": "dificil",
+   "ref": "Mr 10:34",
+   "pregunta": "¿Qué dijo Jesús que harían los gentiles, además de azotarle?",
+   "explicacion": "Al tercer día resucitaría.",
+   "verificar": [
+    {
+     "ref": "10:34",
+     "contiene": [
+      "le azotarán, y escupirán en él, y le matarán"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Escupir en él",
+    "Vestirle de lino",
+    "Darle de comer",
+    "Pedirle perdón"
+   ]
+  },
+  {
+   "id": "MR10-D15",
+   "dif": "dificil",
+   "ref": "Mr 10:38",
+   "pregunta": "¿De qué preguntó Jesús a los dos hermanos si podían beber?",
+   "explicacion": "Contestaron que podían.",
+   "verificar": [
+    {
+     "ref": "10:38",
+     "contiene": [
+      "¿Podéis beber del vaso que yo bebo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Del vaso que él bebía",
+    "Del agua del mar",
+    "Del vino de Herodes",
+    "De la fuente del templo"
+   ]
+  },
+  {
+   "id": "MR10-D16",
+   "dif": "dificil",
+   "ref": "Mr 10:41",
+   "pregunta": "¿Cuántos discípulos se enojaron contra Jacobo y Juan? (escribe el número)",
+   "explicacion": "Habían oído su petición.",
+   "verificar": [
+    {
+     "ref": "10:41",
+     "contiene": [
+      "Cuando lo oyeron los diez, comenzaron a enojarse"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "10",
+    "diez",
+    "los diez"
+   ],
+   "mostrar": "Diez"
+  },
+  {
+   "id": "MR10-D17",
+   "dif": "dificil",
+   "ref": "Mr 10:46",
+   "pregunta": "¿Cómo se llamaba el padre del ciego de Jericó? (un nombre)",
+   "explicacion": "El nombre del hijo procede del suyo.",
+   "verificar": [
+    {
+     "ref": "10:46",
+     "contiene": [
+      "hijo de Timeo, estaba sentado junto al camino mendigando"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "timeo"
+   ],
+   "mostrar": "Timeo"
+  },
+  {
+   "id": "MR10-D18",
+   "dif": "dificil",
+   "ref": "Mr 10:48",
+   "pregunta": "¿Qué hacían muchos cuando el ciego daba voces?",
+   "explicacion": "Él clamaba mucho más.",
+   "verificar": [
+    {
+     "ref": "10:48",
+     "contiene": [
+      "muchos le reprendían para que callase"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Le reprendían para que callase",
+    "Le daban monedas",
+    "Le llevaban en brazos",
+    "Le preguntaban su nombre"
+   ]
+  },
+  {
+   "id": "MR10-D19",
+   "dif": "dificil",
+   "ref": "Mr 10:50",
+   "pregunta": "¿Qué arrojó el ciego al levantarse?",
+   "explicacion": "Vino enseguida a Jesús.",
+   "verificar": [
+    {
+     "ref": "10:50",
+     "contiene": [
+      "arrojando su capa, se levantó y vino a Jesús"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su capa",
+    "Su bastón",
+    "Su bolsa",
+    "Su calzado"
+   ]
+  },
+  {
+   "id": "MR10-D20",
+   "dif": "dificil",
+   "ref": "Mr 10:49",
+   "pregunta": "¿Qué dijeron al ciego cuando Jesús mandó llamarle?",
+   "explicacion": "Antes le habían mandado callar.",
+   "verificar": [
+    {
+     "ref": "10:49",
+     "contiene": [
+      "Ten confianza; levántate, te llama"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "«Ten confianza; levántate»",
+    "«Vuelve mañana»",
+    "«Lávate en el río»",
+    "«Cuenta tu historia»"
+   ]
+  }
+ ]
+}

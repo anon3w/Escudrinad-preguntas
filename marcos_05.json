@@ -1,0 +1,841 @@
+{
+ "libro": "Marcos",
+ "nivel": "Marcos 5",
+ "titulo": "El endemoniado, Jairo y la mujer enferma",
+ "capitulos": [
+  5
+ ],
+ "preguntas": [
+  {
+   "id": "MR05-F01",
+   "dif": "facil",
+   "ref": "Mr 5:21",
+   "pregunta": "¿Dónde estaba Jesús cuando llegó el principal de la sinagoga?",
+   "explicacion": "Lo rodeaba una gran multitud.",
+   "verificar": [
+    {
+     "ref": "5:21",
+     "contiene": [
+      "se reunió alrededor de él una gran multitud; y él estaba junto al mar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Junto al mar",
+    "En el monte",
+    "En el templo",
+    "En los sepulcros"
+   ]
+  },
+  {
+   "id": "MR05-F02",
+   "dif": "facil",
+   "ref": "Mr 5:35",
+   "pregunta": "¿Qué noticia trajeron de casa del principal?",
+   "explicacion": "Jesús seguía hablando con una mujer.",
+   "verificar": [
+    {
+     "ref": "5:35",
+     "contiene": [
+      "Tu hija ha muerto; ¿para qué molestas más al Maestro?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que su hija había muerto",
+    "Que su hija había sanado",
+    "Que la casa ardía",
+    "Que llegaban los escribas"
+   ]
+  },
+  {
+   "id": "MR05-F03",
+   "dif": "facil",
+   "ref": "Mr 5:40",
+   "pregunta": "¿Qué hizo la gente cuando Jesús dijo que la niña dormía?",
+   "explicacion": "Jesús los echó fuera.",
+   "verificar": [
+    {
+     "ref": "5:40",
+     "contiene": [
+      "Y se burlaban de él"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se burló",
+    "Aplaudió",
+    "Se arrodilló",
+    "Guardó silencio"
+   ]
+  },
+  {
+   "id": "MR05-F04",
+   "dif": "facil",
+   "ref": "Mr 5:2",
+   "pregunta": "¿De dónde salió el hombre que vino al encuentro de Jesús?",
+   "explicacion": "Tenía un espíritu inmundo.",
+   "verificar": [
+    {
+     "ref": "5:2",
+     "contiene": [
+      "de los sepulcros, un hombre con un espíritu inmundo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De los sepulcros",
+    "De la sinagoga",
+    "De una barca",
+    "De un palacio"
+   ]
+  },
+  {
+   "id": "MR05-F05",
+   "dif": "facil",
+   "ref": "Mr 5:9",
+   "pregunta": "¿Cómo dijo llamarse el espíritu inmundo? (una palabra)",
+   "explicacion": "Explicó que eran muchos.",
+   "verificar": [
+    {
+     "ref": "5:9",
+     "contiene": [
+      "Legión me llamo; porque somos muchos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "legion"
+   ],
+   "mostrar": "Legión"
+  },
+  {
+   "id": "MR05-F06",
+   "dif": "facil",
+   "ref": "Mr 5:11",
+   "pregunta": "¿Qué animales pacían cerca del monte?",
+   "explicacion": "Era un hato muy grande.",
+   "verificar": [
+    {
+     "ref": "5:11",
+     "contiene": [
+      "un gran hato de cerdos paciendo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cerdos",
+    "Ovejas",
+    "Cabras",
+    "Camellos"
+   ]
+  },
+  {
+   "id": "MR05-F07",
+   "dif": "facil",
+   "ref": "Mr 5:13",
+   "pregunta": "¿Qué les pasó a los animales al entrar en ellos los espíritus?",
+   "explicacion": "Cayeron por un despeñadero.",
+   "verificar": [
+    {
+     "ref": "5:13",
+     "contiene": [
+      "el hato se precipitó en el mar por un despeñadero, y en el mar se ahogaron"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se ahogaron en el mar",
+    "Huyeron al monte",
+    "Atacaron a la gente",
+    "Se durmieron"
+   ]
+  },
+  {
+   "id": "MR05-F08",
+   "dif": "facil",
+   "ref": "Mr 5:17",
+   "pregunta": "¿Qué rogaron a Jesús los de aquella región?",
+   "explicacion": "Habían tenido miedo.",
+   "verificar": [
+    {
+     "ref": "5:17",
+     "contiene": [
+      "comenzaron a rogarle que se fuera de sus contornos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que se fuera",
+    "Que se quedara",
+    "Que les enseñara",
+    "Que sanara a todos"
+   ]
+  },
+  {
+   "id": "MR05-F09",
+   "dif": "facil",
+   "ref": "Mr 5:19",
+   "pregunta": "¿Adónde mandó Jesús ir al hombre liberado?",
+   "explicacion": "Debía contar lo que el Señor hizo.",
+   "verificar": [
+    {
+     "ref": "5:19",
+     "contiene": [
+      "Vete a tu casa, a los tuyos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A su casa, a los suyos",
+    "A Jerusalén",
+    "Al sacerdote",
+    "A la barca"
+   ]
+  },
+  {
+   "id": "MR05-F10",
+   "dif": "facil",
+   "ref": "Mr 5:22",
+   "pregunta": "¿Cómo se llamaba el principal de la sinagoga? (un nombre)",
+   "explicacion": "Se postró a los pies de Jesús.",
+   "verificar": [
+    {
+     "ref": "5:22",
+     "contiene": [
+      "uno de los principales de la sinagoga, llamado Jairo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jairo"
+   ],
+   "mostrar": "Jairo"
+  },
+  {
+   "id": "MR05-F11",
+   "dif": "facil",
+   "ref": "Mr 5:23",
+   "pregunta": "¿Quién estaba agonizando en casa del principal de la sinagoga?",
+   "explicacion": "Pidió a Jesús que fuera.",
+   "verificar": [
+    {
+     "ref": "5:23",
+     "contiene": [
+      "Mi hija está agonizando"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su hija",
+    "Su mujer",
+    "Su siervo",
+    "Su padre"
+   ]
+  },
+  {
+   "id": "MR05-F12",
+   "dif": "facil",
+   "ref": "Mr 5:25",
+   "pregunta": "¿Cuántos años padecía la mujer del flujo de sangre? (escribe el número)",
+   "explicacion": "Ningún médico la había curado.",
+   "verificar": [
+    {
+     "ref": "5:25",
+     "contiene": [
+      "una mujer que desde hacía doce años padecía de flujo de sangre"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "12",
+    "doce",
+    "doce anos",
+    "12 anos"
+   ],
+   "mostrar": "Doce años"
+  },
+  {
+   "id": "MR05-F13",
+   "dif": "facil",
+   "ref": "Mr 5:27",
+   "pregunta": "¿Qué tocó la mujer entre la multitud?",
+   "explicacion": "Vino por detrás.",
+   "verificar": [
+    {
+     "ref": "5:27",
+     "contiene": [
+      "vino por detrás entre la multitud, y tocó su manto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El manto de Jesús",
+    "La mano de Pedro",
+    "La puerta de la casa",
+    "El calzado de Jesús"
+   ]
+  },
+  {
+   "id": "MR05-F14",
+   "dif": "facil",
+   "ref": "Mr 5:34",
+   "pregunta": "¿Qué había hecho salva a la mujer?",
+   "explicacion": "Jesús la llamó hija.",
+   "verificar": [
+    {
+     "ref": "5:34",
+     "contiene": [
+      "Hija, tu fe te ha hecho salva"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su fe",
+    "Sus ofrendas",
+    "Los médicos",
+    "Su paciencia"
+   ]
+  },
+  {
+   "id": "MR05-F15",
+   "dif": "facil",
+   "ref": "Mr 5:36",
+   "pregunta": "¿Qué dijo Jesús al padre de la niña cuando le dieron la mala noticia?",
+   "explicacion": "Le habían dicho que ya no molestara al Maestro.",
+   "verificar": [
+    {
+     "ref": "5:36",
+     "contiene": [
+      "No temas, cree solamente"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "«No temas, cree solamente»",
+    "«Ya es tarde»",
+    "«Ve al templo»",
+    "«Llama a los médicos»"
+   ]
+  },
+  {
+   "id": "MR05-F16",
+   "dif": "facil",
+   "ref": "Mr 5:39",
+   "pregunta": "¿Qué dijo Jesús de la niña al entrar en la casa?",
+   "explicacion": "Los presentes se burlaban.",
+   "verificar": [
+    {
+     "ref": "5:39",
+     "contiene": [
+      "La niña no está muerta, sino duerme"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que dormía",
+    "Que fingía",
+    "Que tenía fiebre",
+    "Que estaba lejos"
+   ]
+  },
+  {
+   "id": "MR05-F17",
+   "dif": "facil",
+   "ref": "Mr 5:42",
+   "pregunta": "¿Qué hizo la niña después de que Jesús le habló?",
+   "explicacion": "Todos se espantaron.",
+   "verificar": [
+    {
+     "ref": "5:42",
+     "contiene": [
+      "la niña se levantó y andaba"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se levantó y andaba",
+    "Siguió dormida",
+    "Se echó a llorar",
+    "Salió corriendo al mar"
+   ]
+  },
+  {
+   "id": "MR05-F18",
+   "dif": "facil",
+   "ref": "Mr 5:43",
+   "pregunta": "¿Qué dijo Jesús que se le diese a la niña?",
+   "explicacion": "También mandó que nadie lo supiese.",
+   "verificar": [
+    {
+     "ref": "5:43",
+     "contiene": [
+      "dijo que se le diese de comer"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De comer",
+    "De beber vino",
+    "Un vestido nuevo",
+    "Una medicina"
+   ]
+  },
+  {
+   "id": "MR05-F19",
+   "dif": "facil",
+   "ref": "Mr 5:6",
+   "pregunta": "¿Qué hizo el endemoniado al ver a Jesús de lejos?",
+   "explicacion": "Después clamó a gran voz.",
+   "verificar": [
+    {
+     "ref": "5:6",
+     "contiene": [
+      "corrió, y se arrodilló ante él"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Corrió y se arrodilló",
+    "Huyó al monte",
+    "Le tiró piedras",
+    "Se escondió"
+   ]
+  },
+  {
+   "id": "MR05-D01",
+   "dif": "dificil",
+   "ref": "Mr 5:14",
+   "pregunta": "¿Quiénes dieron aviso de lo ocurrido con los animales?",
+   "explicacion": "Fueron a la ciudad y a los campos.",
+   "verificar": [
+    {
+     "ref": "5:14",
+     "contiene": [
+      "los que apacentaban los cerdos huyeron, y dieron aviso en la ciudad y en los campos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los que los apacentaban",
+    "Los discípulos",
+    "Unos pescadores",
+    "Unos soldados"
+   ]
+  },
+  {
+   "id": "MR05-D02",
+   "dif": "dificil",
+   "ref": "Mr 5:29",
+   "pregunta": "¿Qué sintió la mujer en su cuerpo al tocar el manto?",
+   "explicacion": "La fuente de su sangre se secó.",
+   "verificar": [
+    {
+     "ref": "5:29",
+     "contiene": [
+      "sintió en el cuerpo que estaba sana de aquel azote"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que estaba sana",
+    "Un gran dolor",
+    "Mucho frío",
+    "Que se dormía"
+   ]
+  },
+  {
+   "id": "MR05-D03",
+   "dif": "dificil",
+   "ref": "Mr 5:1",
+   "pregunta": "¿A la región de quiénes llegaron al otro lado del mar?",
+   "explicacion": "Allí salió un hombre a su encuentro.",
+   "verificar": [
+    {
+     "ref": "5:1",
+     "contiene": [
+      "a la región de los gadarenos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De los gadarenos",
+    "De los samaritanos",
+    "De los filisteos",
+    "De los edomitas"
+   ]
+  },
+  {
+   "id": "MR05-D04",
+   "dif": "dificil",
+   "ref": "Mr 5:3",
+   "pregunta": "¿Con qué no podían ya atar al hombre?",
+   "explicacion": "Nadie le podía dominar.",
+   "verificar": [
+    {
+     "ref": "5:3",
+     "contiene": [
+      "nadie podía atarle, ni aun con cadenas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ni aun con cadenas",
+    "Ni aun con palabras",
+    "Ni aun con redes",
+    "Ni aun con cintos"
+   ]
+  },
+  {
+   "id": "MR05-D05",
+   "dif": "dificil",
+   "ref": "Mr 5:4",
+   "pregunta": "¿Qué hacía el hombre con los grillos?",
+   "explicacion": "Había sido atado muchas veces.",
+   "verificar": [
+    {
+     "ref": "5:4",
+     "contiene": [
+      "y desmenuzados los grillos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los desmenuzaba",
+    "Los vendía",
+    "Los escondía",
+    "Los lanzaba al mar"
+   ]
+  },
+  {
+   "id": "MR05-D06",
+   "dif": "dificil",
+   "ref": "Mr 5:5",
+   "pregunta": "¿Con qué se hería el endemoniado?",
+   "explicacion": "Andaba dando voces de día y de noche.",
+   "verificar": [
+    {
+     "ref": "5:5",
+     "contiene": [
+      "dando voces en los montes y en los sepulcros, e hiriéndose con piedras"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con piedras",
+    "Con cuchillos",
+    "Con espinas",
+    "Con cañas"
+   ]
+  },
+  {
+   "id": "MR05-D07",
+   "dif": "dificil",
+   "ref": "Mr 5:7",
+   "pregunta": "¿Cómo llamó el hombre a Jesús?",
+   "explicacion": "Le pidió que no lo atormentase.",
+   "verificar": [
+    {
+     "ref": "5:7",
+     "contiene": [
+      "Jesús, Hijo del Dios Altísimo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hijo del Dios Altísimo",
+    "Hijo del carpintero",
+    "Rey de los judíos",
+    "Maestro de la ley"
+   ]
+  },
+  {
+   "id": "MR05-D08",
+   "dif": "dificil",
+   "ref": "Mr 5:10",
+   "pregunta": "¿Qué rogaba el espíritu a Jesús sobre aquella región?",
+   "explicacion": "Eran muchos espíritus.",
+   "verificar": [
+    {
+     "ref": "5:10",
+     "contiene": [
+      "le rogaba mucho que no los enviase fuera de aquella región"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que no los enviase fuera de ella",
+    "Que la destruyese",
+    "Que les diese un reino",
+    "Que echase a la gente"
+   ]
+  },
+  {
+   "id": "MR05-D09",
+   "dif": "dificil",
+   "ref": "Mr 5:13",
+   "pregunta": "¿Cuántos eran los animales del hato?",
+   "explicacion": "Marcos da la cifra.",
+   "verificar": [
+    {
+     "ref": "5:13",
+     "contiene": [
+      "los cuales eran como dos mil"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como dos mil",
+    "Como mil",
+    "Como quinientos",
+    "Como cinco mil"
+   ]
+  },
+  {
+   "id": "MR05-D10",
+   "dif": "dificil",
+   "ref": "Mr 5:15",
+   "pregunta": "¿Cómo encontró la gente al hombre liberado?",
+   "explicacion": "Tuvieron miedo.",
+   "verificar": [
+    {
+     "ref": "5:15",
+     "contiene": [
+      "sentado, vestido y en su juicio cabal"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sentado, vestido y en su juicio",
+    "De pie y gritando",
+    "Atado y dormido",
+    "Remando en la barca"
+   ]
+  },
+  {
+   "id": "MR05-D11",
+   "dif": "dificil",
+   "ref": "Mr 5:20",
+   "pregunta": "¿En qué región publicó el hombre lo que Jesús había hecho? (un nombre)",
+   "explicacion": "Todos se maravillaban.",
+   "verificar": [
+    {
+     "ref": "5:20",
+     "contiene": [
+      "comenzó a publicar en Decápolis"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "decapolis",
+    "en decapolis"
+   ],
+   "mostrar": "Decápolis"
+  },
+  {
+   "id": "MR05-D12",
+   "dif": "dificil",
+   "ref": "Mr 5:18",
+   "pregunta": "¿Qué pidió a Jesús el hombre liberado?",
+   "explicacion": "Jesús no se lo permitió.",
+   "verificar": [
+    {
+     "ref": "5:18",
+     "contiene": [
+      "le rogaba que le dejase estar con él"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Estar con él",
+    "Dinero para el viaje",
+    "Un nombre nuevo",
+    "Volver a los sepulcros"
+   ]
+  },
+  {
+   "id": "MR05-D13",
+   "dif": "dificil",
+   "ref": "Mr 5:26",
+   "pregunta": "¿Qué había gastado la mujer enferma?",
+   "explicacion": "Sufrió mucho de muchos médicos.",
+   "verificar": [
+    {
+     "ref": "5:26",
+     "contiene": [
+      "gastado todo lo que tenía, y nada había aprovechado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Todo lo que tenía",
+    "La mitad de sus bienes",
+    "La herencia de su hijo",
+    "Doscientos denarios"
+   ]
+  },
+  {
+   "id": "MR05-D14",
+   "dif": "dificil",
+   "ref": "Mr 5:30",
+   "pregunta": "¿Qué conoció Jesús que había salido de él? (una palabra)",
+   "explicacion": "Preguntó quién lo había tocado.",
+   "verificar": [
+    {
+     "ref": "5:30",
+     "contiene": [
+      "conociendo en sí mismo el poder que había salido de él"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "poder",
+    "el poder"
+   ],
+   "mostrar": "Poder"
+  },
+  {
+   "id": "MR05-D15",
+   "dif": "dificil",
+   "ref": "Mr 5:31",
+   "pregunta": "¿Qué respondieron los discípulos cuando Jesús preguntó quién le tocó?",
+   "explicacion": "Les pareció una pregunta extraña.",
+   "verificar": [
+    {
+     "ref": "5:31",
+     "contiene": [
+      "Ves que la multitud te aprieta, y dices: ¿Quién me ha tocado?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que la multitud le apretaba",
+    "Que había sido Pedro",
+    "Que no había nadie",
+    "Que fue un ladrón"
+   ]
+  },
+  {
+   "id": "MR05-D16",
+   "dif": "dificil",
+   "ref": "Mr 5:33",
+   "pregunta": "¿Cómo se acercó la mujer a decir la verdad?",
+   "explicacion": "Se postró delante de Jesús.",
+   "verificar": [
+    {
+     "ref": "5:33",
+     "contiene": [
+      "la mujer, temiendo y temblando"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Temiendo y temblando",
+    "Riendo y cantando",
+    "Gritando y corriendo",
+    "Enojada y llorando"
+   ]
+  },
+  {
+   "id": "MR05-D17",
+   "dif": "dificil",
+   "ref": "Mr 5:37",
+   "pregunta": "¿A qué tres discípulos permitió Jesús seguirle a la casa?",
+   "explicacion": "Nadie más entró con él, aparte de los padres.",
+   "verificar": [
+    {
+     "ref": "5:37",
+     "contiene": [
+      "no permitió que le siguiese nadie sino Pedro, Jacobo, y Juan hermano de Jacobo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Pedro, Jacobo y Juan",
+    "Andrés, Felipe y Mateo",
+    "Tomás, Tadeo y Simón",
+    "Bartolomé, Leví y Judas"
+   ]
+  },
+  {
+   "id": "MR05-D18",
+   "dif": "dificil",
+   "ref": "Mr 5:41",
+   "pregunta": "¿Qué palabras dijo Jesús a la niña?",
+   "explicacion": "Marcos las traduce.",
+   "verificar": [
+    {
+     "ref": "5:41",
+     "contiene": [
+      "le dijo: Talita cumi; que traducido es: Niña, a ti te digo, levántate"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Talita cumi",
+    "Efata",
+    "Elí, Elí",
+    "Hosanna"
+   ]
+  },
+  {
+   "id": "MR05-D19",
+   "dif": "dificil",
+   "ref": "Mr 5:42",
+   "pregunta": "¿Qué edad tenía la niña a la que Jesús tomó de la mano?",
+   "explicacion": "Son tantos como los que llevaba enferma la otra mujer.",
+   "verificar": [
+    {
+     "ref": "5:42",
+     "contiene": [
+      "pues tenía doce años"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Doce años",
+    "Siete años",
+    "Diez años",
+    "Quince años"
+   ]
+  }
+ ]
+}

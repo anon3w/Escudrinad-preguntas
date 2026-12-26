@@ -1,0 +1,869 @@
+{
+ "libro": "Marcos",
+ "nivel": "Marcos 8",
+ "titulo": "Los cuatro mil y la confesión de Pedro",
+ "capitulos": [
+  8
+ ],
+ "preguntas": [
+  {
+   "id": "MR08-F01",
+   "dif": "facil",
+   "ref": "Mr 8:4",
+   "pregunta": "¿Dónde estaba la multitud que no tenía pan?",
+   "explicacion": "Los discípulos no sabían cómo saciarla.",
+   "verificar": [
+    {
+     "ref": "8:4",
+     "contiene": [
+      "saciar de pan a éstos aquí en el desierto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el desierto",
+    "En el templo",
+    "En la plaza",
+    "En un barco"
+   ]
+  },
+  {
+   "id": "MR08-F02",
+   "dif": "facil",
+   "ref": "Mr 8:16",
+   "pregunta": "¿Qué pensaron los discípulos cuando Jesús habló de levadura?",
+   "explicacion": "Discutían entre sí.",
+   "verificar": [
+    {
+     "ref": "8:16",
+     "contiene": [
+      "discutían entre sí, diciendo: Es porque no trajimos pan"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que era porque no llevaban pan",
+    "Que quería cocinar",
+    "Que estaba cansado",
+    "Que hablaba de la pascua"
+   ]
+  },
+  {
+   "id": "MR08-F03",
+   "dif": "facil",
+   "ref": "Mr 8:30",
+   "pregunta": "¿Qué mandó Jesús después de que Pedro dijera quién era?",
+   "explicacion": "Después empezó a hablar de su muerte.",
+   "verificar": [
+    {
+     "ref": "8:30",
+     "contiene": [
+      "les mandó que no dijesen esto de él a ninguno"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No decirlo a ninguno",
+    "Contarlo a todos",
+    "Escribirlo",
+    "Ir al templo"
+   ]
+  },
+  {
+   "id": "MR08-F04",
+   "dif": "facil",
+   "ref": "Mr 8:17",
+   "pregunta": "¿Qué preguntó Jesús si tenían aún endurecido?",
+   "explicacion": "Los discípulos no comprendían.",
+   "verificar": [
+    {
+     "ref": "8:17",
+     "contiene": [
+      "¿Aún tenéis endurecido vuestro corazón?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El corazón",
+    "El pan",
+    "El oído",
+    "El camino"
+   ]
+  },
+  {
+   "id": "MR08-F05",
+   "dif": "facil",
+   "ref": "Mr 8:2",
+   "pregunta": "¿Qué sintió Jesús por la gente que no tenía qué comer?",
+   "explicacion": "No quiso despedirlos en ayunas.",
+   "verificar": [
+    {
+     "ref": "8:2",
+     "contiene": [
+      "Tengo compasión de la gente"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Compasión",
+    "Enojo",
+    "Cansancio",
+    "Temor"
+   ]
+  },
+  {
+   "id": "MR08-F06",
+   "dif": "facil",
+   "ref": "Mr 8:2",
+   "pregunta": "¿Cuántos días llevaba la gente con Jesús? (escribe el número)",
+   "explicacion": "Algunos habían venido de lejos.",
+   "verificar": [
+    {
+     "ref": "8:2",
+     "contiene": [
+      "hace tres días que están conmigo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "3",
+    "tres",
+    "tres dias",
+    "3 dias"
+   ],
+   "mostrar": "Tres días"
+  },
+  {
+   "id": "MR08-F07",
+   "dif": "facil",
+   "ref": "Mr 8:5",
+   "pregunta": "¿Cuántos panes tenían los discípulos en este relato? (escribe el número)",
+   "explicacion": "Jesús se lo preguntó.",
+   "verificar": [
+    {
+     "ref": "8:5",
+     "contiene": [
+      "¿Cuántos panes tenéis? Ellos dijeron: Siete"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "7",
+    "siete",
+    "siete panes"
+   ],
+   "mostrar": "Siete"
+  },
+  {
+   "id": "MR08-F08",
+   "dif": "facil",
+   "ref": "Mr 8:6",
+   "pregunta": "¿Dónde mandó Jesús recostarse a la multitud?",
+   "explicacion": "Después partió los panes.",
+   "verificar": [
+    {
+     "ref": "8:6",
+     "contiene": [
+      "mandó a la multitud que se recostase en tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En tierra",
+    "En las barcas",
+    "En la sinagoga",
+    "Bajo los árboles"
+   ]
+  },
+  {
+   "id": "MR08-F09",
+   "dif": "facil",
+   "ref": "Mr 8:11",
+   "pregunta": "¿Qué pidieron los fariseos a Jesús para tentarle?",
+   "explicacion": "Habían comenzado a discutir con él.",
+   "verificar": [
+    {
+     "ref": "8:11",
+     "contiene": [
+      "pidiéndole señal del cielo, para tentarle"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Señal del cielo",
+    "Un sacrificio",
+    "Pan sin levadura",
+    "Una moneda"
+   ]
+  },
+  {
+   "id": "MR08-F10",
+   "dif": "facil",
+   "ref": "Mr 8:14",
+   "pregunta": "¿Qué habían olvidado traer los discípulos?",
+   "explicacion": "Iban en la barca.",
+   "verificar": [
+    {
+     "ref": "8:14",
+     "contiene": [
+      "Habían olvidado de traer pan"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Pan",
+    "Agua",
+    "Las redes",
+    "El dinero"
+   ]
+  },
+  {
+   "id": "MR08-F11",
+   "dif": "facil",
+   "ref": "Mr 8:22",
+   "pregunta": "¿A quién trajeron a Jesús para que le tocase?",
+   "explicacion": "Ocurrió en Betsaida.",
+   "verificar": [
+    {
+     "ref": "8:22",
+     "contiene": [
+      "le trajeron un ciego, y le rogaron que le tocase"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A un ciego",
+    "A un sordo",
+    "A un leproso",
+    "A un paralítico"
+   ]
+  },
+  {
+   "id": "MR08-F12",
+   "dif": "facil",
+   "ref": "Mr 8:27",
+   "pregunta": "¿Qué preguntó Jesús a sus discípulos en el camino?",
+   "explicacion": "Dieron varias respuestas.",
+   "verificar": [
+    {
+     "ref": "8:27",
+     "contiene": [
+      "¿Quién dicen los hombres que soy yo?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Quién decían los hombres que era",
+    "Cuánto faltaba para llegar",
+    "Cuántos le seguían",
+    "Qué habían comido"
+   ]
+  },
+  {
+   "id": "MR08-F13",
+   "dif": "facil",
+   "ref": "Mr 8:29",
+   "pregunta": "¿Qué respondió Pedro sobre quién era Jesús?",
+   "explicacion": "Jesús mandó no decirlo.",
+   "verificar": [
+    {
+     "ref": "8:29",
+     "contiene": [
+      "Respondiendo Pedro, le dijo: Tú eres el Cristo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "«Tú eres el Cristo»",
+    "«Tú eres Elías»",
+    "«Tú eres un profeta»",
+    "«Tú eres Juan»"
+   ]
+  },
+  {
+   "id": "MR08-F14",
+   "dif": "facil",
+   "ref": "Mr 8:31",
+   "pregunta": "¿Qué pasaría con el Hijo del Hombre después de ser muerto?",
+   "explicacion": "Sería al cabo de unos días.",
+   "verificar": [
+    {
+     "ref": "8:31",
+     "contiene": [
+      "y resucitar después de tres días"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Resucitaría",
+    "Sería juzgado",
+    "Volvería a Galilea",
+    "Sería ungido"
+   ]
+  },
+  {
+   "id": "MR08-F15",
+   "dif": "facil",
+   "ref": "Mr 8:33",
+   "pregunta": "¿Cómo llamó Jesús a Pedro al reprenderle?",
+   "explicacion": "No ponía la mira en las cosas de Dios.",
+   "verificar": [
+    {
+     "ref": "8:33",
+     "contiene": [
+      "¡Quítate de delante de mí, Satanás!"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Satanás",
+    "Hipócrita",
+    "Necio",
+    "Incrédulo"
+   ]
+  },
+  {
+   "id": "MR08-F16",
+   "dif": "facil",
+   "ref": "Mr 8:34",
+   "pregunta": "¿Qué debe tomar el que quiera ir en pos de Jesús?",
+   "explicacion": "También debe negarse a sí mismo.",
+   "verificar": [
+    {
+     "ref": "8:34",
+     "contiene": [
+      "niéguese a sí mismo, y tome su cruz, y sígame"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su cruz",
+    "Su espada",
+    "Su dinero",
+    "Su alforja"
+   ]
+  },
+  {
+   "id": "MR08-F17",
+   "dif": "facil",
+   "ref": "Mr 8:35",
+   "pregunta": "¿Qué hará con su vida quien la pierda por Jesús y el evangelio?",
+   "explicacion": "El que quiera salvarla, la perderá.",
+   "verificar": [
+    {
+     "ref": "8:35",
+     "contiene": [
+      "todo el que pierda su vida por causa de mí y del evangelio, la salvará"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La salvará",
+    "La lamentará",
+    "La cambiará",
+    "La olvidará"
+   ]
+  },
+  {
+   "id": "MR08-F18",
+   "dif": "facil",
+   "ref": "Mr 8:36",
+   "pregunta": "¿Qué no debe perder el hombre aunque gane todo el mundo?",
+   "explicacion": "De nada le aprovecharía.",
+   "verificar": [
+    {
+     "ref": "8:36",
+     "contiene": [
+      "si ganare todo el mundo, y perdiere su alma"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su alma",
+    "Su casa",
+    "Su nombre",
+    "Su salud"
+   ]
+  },
+  {
+   "id": "MR08-F19",
+   "dif": "facil",
+   "ref": "Mr 8:25",
+   "pregunta": "¿Cómo veía al final el hombre de Betsaida?",
+   "explicacion": "Jesús le puso las manos por segunda vez.",
+   "verificar": [
+    {
+     "ref": "8:25",
+     "contiene": [
+      "vio de lejos y claramente a todos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De lejos y claramente",
+    "Solo sombras",
+    "Solo de cerca",
+    "Nada"
+   ]
+  },
+  {
+   "id": "MR08-F20",
+   "dif": "facil",
+   "ref": "Mr 8:8",
+   "pregunta": "¿Cuántas canastas recogieron de lo que sobró?",
+   "explicacion": "Todos se habían saciado.",
+   "verificar": [
+    {
+     "ref": "8:8",
+     "contiene": [
+      "de los pedazos que habían sobrado, siete canastas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Siete",
+    "Doce",
+    "Cinco",
+    "Cuatro"
+   ]
+  },
+  {
+   "id": "MR08-D01",
+   "dif": "dificil",
+   "ref": "Mr 8:23",
+   "pregunta": "¿Qué hizo Jesús en los ojos del hombre de Betsaida?",
+   "explicacion": "Después puso las manos sobre él.",
+   "verificar": [
+    {
+     "ref": "8:23",
+     "contiene": [
+      "escupiendo en sus ojos, le puso las manos encima"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Escupió",
+    "Sopló",
+    "Puso aceite",
+    "Puso un paño"
+   ]
+  },
+  {
+   "id": "MR08-D02",
+   "dif": "dificil",
+   "ref": "Mr 8:38",
+   "pregunta": "¿Con quiénes vendrá el Hijo del Hombre en gloria?",
+   "explicacion": "Será en la gloria de su Padre.",
+   "verificar": [
+    {
+     "ref": "8:38",
+     "contiene": [
+      "en la gloria de su Padre con los santos ángeles"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con los santos ángeles",
+    "Con los doce",
+    "Con los reyes",
+    "Con los profetas"
+   ]
+  },
+  {
+   "id": "MR08-D03",
+   "dif": "dificil",
+   "ref": "Mr 8:3",
+   "pregunta": "¿Qué temía Jesús que le pasara a la gente en el camino?",
+   "explicacion": "Estaban en ayunas.",
+   "verificar": [
+    {
+     "ref": "8:3",
+     "contiene": [
+      "se desmayarán en el camino"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que se desmayara",
+    "Que se perdiera",
+    "Que fuera asaltada",
+    "Que pasara frío"
+   ]
+  },
+  {
+   "id": "MR08-D04",
+   "dif": "dificil",
+   "ref": "Mr 8:7",
+   "pregunta": "¿Qué tenían además de los panes?",
+   "explicacion": "Jesús los bendijo también.",
+   "verificar": [
+    {
+     "ref": "8:7",
+     "contiene": [
+      "Tenían también unos pocos pececillos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Unos pocos pececillos",
+    "Un poco de miel",
+    "Unas aceitunas",
+    "Un cordero"
+   ]
+  },
+  {
+   "id": "MR08-D05",
+   "dif": "dificil",
+   "ref": "Mr 8:9",
+   "pregunta": "¿Cuántos fueron los que comieron en este relato?",
+   "explicacion": "Jesús los despidió después.",
+   "verificar": [
+    {
+     "ref": "8:9",
+     "contiene": [
+      "Eran los que comieron, como cuatro mil"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como cuatro mil",
+    "Como cinco mil",
+    "Como dos mil",
+    "Como siete mil"
+   ]
+  },
+  {
+   "id": "MR08-D06",
+   "dif": "dificil",
+   "ref": "Mr 8:10",
+   "pregunta": "¿A la región de qué lugar fue Jesús en la barca? (un nombre)",
+   "explicacion": "Allí discutieron con él los fariseos.",
+   "verificar": [
+    {
+     "ref": "8:10",
+     "contiene": [
+      "vino a la región de Dalmanuta"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "dalmanuta",
+    "a dalmanuta"
+   ],
+   "mostrar": "Dalmanuta"
+  },
+  {
+   "id": "MR08-D07",
+   "dif": "dificil",
+   "ref": "Mr 8:12",
+   "pregunta": "¿Qué hizo Jesús en su espíritu ante la petición de los fariseos?",
+   "explicacion": "Dijo que no se les daría lo que pedían.",
+   "verificar": [
+    {
+     "ref": "8:12",
+     "contiene": [
+      "gimiendo en su espíritu, dijo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Gimió",
+    "Se alegró",
+    "Se durmió",
+    "Dudó"
+   ]
+  },
+  {
+   "id": "MR08-D08",
+   "dif": "dificil",
+   "ref": "Mr 8:14",
+   "pregunta": "¿Cuántos panes llevaban consigo en la barca? (escribe el número)",
+   "explicacion": "Lo demás se les había olvidado.",
+   "verificar": [
+    {
+     "ref": "8:14",
+     "contiene": [
+      "no tenían sino un pan consigo en la barca"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "1",
+    "uno",
+    "un pan",
+    "uno solo"
+   ],
+   "mostrar": "Uno"
+  },
+  {
+   "id": "MR08-D09",
+   "dif": "dificil",
+   "ref": "Mr 8:15",
+   "pregunta": "¿De la levadura de quién debían guardarse, además de la de los fariseos?",
+   "explicacion": "Los discípulos no lo entendieron.",
+   "verificar": [
+    {
+     "ref": "8:15",
+     "contiene": [
+      "guardaos de la levadura de los fariseos, y de la levadura de Herodes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De la de Herodes",
+    "De la de César",
+    "De la de Pilato",
+    "De la de Moisés"
+   ]
+  },
+  {
+   "id": "MR08-D10",
+   "dif": "dificil",
+   "ref": "Mr 8:18",
+   "pregunta": "¿Qué les preguntó Jesús si no hacían, teniendo ojos?",
+   "explicacion": "También habló de sus oídos.",
+   "verificar": [
+    {
+     "ref": "8:18",
+     "contiene": [
+      "¿Teniendo ojos no veis"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ver",
+    "Dormir",
+    "Llorar",
+    "Leer"
+   ]
+  },
+  {
+   "id": "MR08-D11",
+   "dif": "dificil",
+   "ref": "Mr 8:19",
+   "pregunta": "¿Cuántas cestas recordaron haber recogido tras partir cinco panes?",
+   "explicacion": "Jesús les hizo recordar.",
+   "verificar": [
+    {
+     "ref": "8:19",
+     "contiene": [
+      "¿cuántas cestas llenas de los pedazos recogisteis? Y ellos dijeron: Doce"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Doce",
+    "Siete",
+    "Cinco",
+    "Diez"
+   ]
+  },
+  {
+   "id": "MR08-D12",
+   "dif": "dificil",
+   "ref": "Mr 8:23",
+   "pregunta": "¿Adónde sacó Jesús al hombre que no veía?",
+   "explicacion": "Lo tomó de la mano.",
+   "verificar": [
+    {
+     "ref": "8:23",
+     "contiene": [
+      "tomando la mano del ciego, le sacó fuera de la aldea"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Fuera de la aldea",
+    "A la sinagoga",
+    "A la barca",
+    "Al mercado"
+   ]
+  },
+  {
+   "id": "MR08-D13",
+   "dif": "dificil",
+   "ref": "Mr 8:24",
+   "pregunta": "¿Como qué veía el hombre a los demás al principio?",
+   "explicacion": "Los veía andar.",
+   "verificar": [
+    {
+     "ref": "8:24",
+     "contiene": [
+      "Veo los hombres como árboles, pero los veo que andan"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como árboles",
+    "Como sombras",
+    "Como gigantes",
+    "Como estrellas"
+   ]
+  },
+  {
+   "id": "MR08-D14",
+   "dif": "dificil",
+   "ref": "Mr 8:26",
+   "pregunta": "¿Dónde le dijo Jesús al hombre sanado que no entrara?",
+   "explicacion": "Tampoco debía contarlo.",
+   "verificar": [
+    {
+     "ref": "8:26",
+     "contiene": [
+      "No entres en la aldea"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En la aldea",
+    "En su casa",
+    "En el templo",
+    "En la barca"
+   ]
+  },
+  {
+   "id": "MR08-D15",
+   "dif": "dificil",
+   "ref": "Mr 8:27",
+   "pregunta": "¿Por las aldeas de qué lugar iban Jesús y sus discípulos?",
+   "explicacion": "En el camino hizo una pregunta importante.",
+   "verificar": [
+    {
+     "ref": "8:27",
+     "contiene": [
+      "por las aldeas de Cesarea de Filipo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Cesarea de Filipo",
+    "De Judea",
+    "De Samaria",
+    "De Decápolis"
+   ]
+  },
+  {
+   "id": "MR08-D16",
+   "dif": "dificil",
+   "ref": "Mr 8:28",
+   "pregunta": "¿A quién nombraron además de Juan al decir quién creían que era Jesús?",
+   "explicacion": "Otros decían que era alguno de los profetas.",
+   "verificar": [
+    {
+     "ref": "8:28",
+     "contiene": [
+      "Unos, Juan el Bautista; otros, Elías"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A Elías",
+    "A Moisés",
+    "A David",
+    "A Samuel"
+   ]
+  },
+  {
+   "id": "MR08-D17",
+   "dif": "dificil",
+   "ref": "Mr 8:31",
+   "pregunta": "¿Por quiénes sería desechado el Hijo del Hombre?",
+   "explicacion": "Jesús lo enseñaba claramente.",
+   "verificar": [
+    {
+     "ref": "8:31",
+     "contiene": [
+      "ser desechado por los ancianos, por los principales sacerdotes y por los escribas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por ancianos, sacerdotes y escribas",
+    "Por soldados y mercaderes",
+    "Por sus hermanos",
+    "Por los pescadores"
+   ]
+  },
+  {
+   "id": "MR08-D18",
+   "dif": "dificil",
+   "ref": "Mr 8:32",
+   "pregunta": "¿Qué hizo Pedro cuando Jesús habló de su muerte?",
+   "explicacion": "Jesús lo reprendió.",
+   "verificar": [
+    {
+     "ref": "8:32",
+     "contiene": [
+      "Pedro le tomó aparte y comenzó a reconvenirle"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Le tomó aparte y le reconvino",
+    "Se echó a llorar",
+    "Se marchó a su casa",
+    "Sacó una espada"
+   ]
+  },
+  {
+   "id": "MR08-D19",
+   "dif": "dificil",
+   "ref": "Mr 8:38",
+   "pregunta": "¿De quién se avergonzará el Hijo del Hombre?",
+   "explicacion": "Será cuando venga en la gloria de su Padre.",
+   "verificar": [
+    {
+     "ref": "8:38",
+     "contiene": [
+      "el que se avergonzare de mí y de mis palabras"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Del que se avergüence de él",
+    "Del que sea pobre",
+    "Del que no sepa leer",
+    "Del que llegue tarde"
+   ]
+  }
+ ]
+}

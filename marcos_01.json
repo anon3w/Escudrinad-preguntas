@@ -1,0 +1,865 @@
+{
+ "libro": "Marcos",
+ "nivel": "Marcos 1",
+ "titulo": "Comienza el evangelio",
+ "capitulos": [
+  1
+ ],
+ "preguntas": [
+  {
+   "id": "MR01-F01",
+   "dif": "facil",
+   "ref": "Mr 1:5",
+   "pregunta": "¿Quiénes salían a Juan para ser bautizados?",
+   "explicacion": "Confesaban sus pecados.",
+   "verificar": [
+    {
+     "ref": "1:5",
+     "contiene": [
+      "salían a él toda la provincia de Judea, y todos los de Jerusalén"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los de Judea y Jerusalén",
+    "Los de Egipto",
+    "Los de Roma",
+    "Los de Siria"
+   ]
+  },
+  {
+   "id": "MR01-F02",
+   "dif": "facil",
+   "ref": "Mr 1:10",
+   "pregunta": "¿Como qué descendía el Espíritu sobre Jesús?",
+   "explicacion": "Sucedió después del bautismo.",
+   "verificar": [
+    {
+     "ref": "1:10",
+     "contiene": [
+      "al Espíritu como paloma que descendía sobre él"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como paloma",
+    "Como lluvia",
+    "Como fuego",
+    "Como águila"
+   ]
+  },
+  {
+   "id": "MR01-F03",
+   "dif": "facil",
+   "ref": "Mr 1:31",
+   "pregunta": "¿Qué hizo la enferma cuando Jesús la levantó?",
+   "explicacion": "Quedó sana inmediatamente.",
+   "verificar": [
+    {
+     "ref": "1:31",
+     "contiene": [
+      "inmediatamente le dejó la fiebre, y ella les servía"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Les servía",
+    "Se fue de viaje",
+    "Se echó a dormir",
+    "Fue al templo"
+   ]
+  },
+  {
+   "id": "MR01-F04",
+   "dif": "facil",
+   "ref": "Mr 1:1",
+   "pregunta": "¿De quién es Hijo Jesucristo, según el primer versículo de Marcos?",
+   "explicacion": "Así comienza este evangelio.",
+   "verificar": [
+    {
+     "ref": "1:1",
+     "contiene": [
+      "Principio del evangelio de Jesucristo, Hijo de Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Dios",
+    "De José",
+    "De Abraham",
+    "De David"
+   ]
+  },
+  {
+   "id": "MR01-F05",
+   "dif": "facil",
+   "ref": "Mr 1:4",
+   "pregunta": "¿Qué bautismo predicaba Juan?",
+   "explicacion": "Era para perdón de pecados.",
+   "verificar": [
+    {
+     "ref": "1:4",
+     "contiene": [
+      "predicaba el bautismo de arrepentimiento para perdón de pecados"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De arrepentimiento",
+    "De fuego",
+    "De los sacerdotes",
+    "De los reyes"
+   ]
+  },
+  {
+   "id": "MR01-F06",
+   "dif": "facil",
+   "ref": "Mr 1:6",
+   "pregunta": "¿Qué comía Juan?",
+   "explicacion": "Llevaba una vida sencilla.",
+   "verificar": [
+    {
+     "ref": "1:6",
+     "contiene": [
+      "comía langostas y miel silvestre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Langostas y miel silvestre",
+    "Pan y pescado",
+    "Frutos y leche",
+    "Panes sin levadura"
+   ]
+  },
+  {
+   "id": "MR01-F07",
+   "dif": "facil",
+   "ref": "Mr 1:9",
+   "pregunta": "¿De dónde vino Jesús para ser bautizado?",
+   "explicacion": "Fue bautizado por Juan.",
+   "verificar": [
+    {
+     "ref": "1:9",
+     "contiene": [
+      "Jesús vino de Nazaret de Galilea"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Nazaret de Galilea",
+    "De Belén de Judea",
+    "De Capernaum",
+    "De Jerusalén"
+   ]
+  },
+  {
+   "id": "MR01-F08",
+   "dif": "facil",
+   "ref": "Mr 1:13",
+   "pregunta": "¿Cuántos días estuvo Jesús en el desierto? (escribe el número)",
+   "explicacion": "Allí fue tentado.",
+   "verificar": [
+    {
+     "ref": "1:13",
+     "contiene": [
+      "estuvo allí en el desierto cuarenta días"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "40",
+    "cuarenta",
+    "cuarenta dias",
+    "40 dias"
+   ],
+   "mostrar": "Cuarenta días"
+  },
+  {
+   "id": "MR01-F09",
+   "dif": "facil",
+   "ref": "Mr 1:13",
+   "pregunta": "¿Quiénes servían a Jesús en el desierto?",
+   "explicacion": "También había fieras.",
+   "verificar": [
+    {
+     "ref": "1:13",
+     "contiene": [
+      "y los ángeles le servían"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los ángeles",
+    "Los discípulos",
+    "Los pastores",
+    "Los sacerdotes"
+   ]
+  },
+  {
+   "id": "MR01-F10",
+   "dif": "facil",
+   "ref": "Mr 1:15",
+   "pregunta": "¿Qué mandaba Jesús al comenzar a predicar?",
+   "explicacion": "Anunciaba que el tiempo se había cumplido.",
+   "verificar": [
+    {
+     "ref": "1:15",
+     "contiene": [
+      "arrepentíos, y creed en el evangelio"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Arrepentirse y creer",
+    "Ayunar y callar",
+    "Pagar el diezmo",
+    "Ir a Jerusalén"
+   ]
+  },
+  {
+   "id": "MR01-F11",
+   "dif": "facil",
+   "ref": "Mr 1:16",
+   "pregunta": "¿Qué hacían los dos primeros llamados cuando Jesús los vio?",
+   "explicacion": "Eran pescadores.",
+   "verificar": [
+    {
+     "ref": "1:16",
+     "contiene": [
+      "vio a Simón y a Andrés su hermano, que echaban la red en el mar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Echaban la red en el mar",
+    "Contaban monedas",
+    "Dormían en la orilla",
+    "Vendían pescado"
+   ]
+  },
+  {
+   "id": "MR01-F12",
+   "dif": "facil",
+   "ref": "Mr 1:17",
+   "pregunta": "¿Qué prometió Jesús hacer de los dos primeros llamados?",
+   "explicacion": "Dejaron luego sus redes.",
+   "verificar": [
+    {
+     "ref": "1:17",
+     "contiene": [
+      "haré que seáis pescadores de hombres"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Pescadores de hombres",
+    "Jueces de Israel",
+    "Maestros de la ley",
+    "Pastores de ovejas"
+   ]
+  },
+  {
+   "id": "MR01-F13",
+   "dif": "facil",
+   "ref": "Mr 1:21",
+   "pregunta": "¿En qué ciudad enseñaba Jesús en la sinagoga?",
+   "explicacion": "Lo hacía los días de reposo.",
+   "verificar": [
+    {
+     "ref": "1:21",
+     "contiene": [
+      "entraron en Capernaum; y los días de reposo, entrando en la sinagoga, enseñaba"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En Capernaum",
+    "En Jericó",
+    "En Betania",
+    "En Samaria"
+   ]
+  },
+  {
+   "id": "MR01-F14",
+   "dif": "facil",
+   "ref": "Mr 1:25",
+   "pregunta": "¿Qué mandó Jesús al espíritu inmundo de la sinagoga?",
+   "explicacion": "El espíritu obedeció.",
+   "verificar": [
+    {
+     "ref": "1:25",
+     "contiene": [
+      "¡Cállate, y sal de él!"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que callara y saliera",
+    "Que hablara más alto",
+    "Que volviera al desierto",
+    "Que dijera su nombre"
+   ]
+  },
+  {
+   "id": "MR01-F15",
+   "dif": "facil",
+   "ref": "Mr 1:30",
+   "pregunta": "¿Qué tenía la suegra de Simón? (una palabra)",
+   "explicacion": "Jesús la tomó de la mano.",
+   "verificar": [
+    {
+     "ref": "1:30",
+     "contiene": [
+      "la suegra de Simón estaba acostada con fiebre"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "fiebre",
+    "la fiebre"
+   ],
+   "mostrar": "Fiebre"
+  },
+  {
+   "id": "MR01-F16",
+   "dif": "facil",
+   "ref": "Mr 1:33",
+   "pregunta": "¿Quiénes se agolparon a la puerta de la casa por la noche?",
+   "explicacion": "Traían a sus enfermos.",
+   "verificar": [
+    {
+     "ref": "1:33",
+     "contiene": [
+      "toda la ciudad se agolpó a la puerta"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Toda la ciudad",
+    "Los soldados",
+    "Los escribas",
+    "Unos mercaderes"
+   ]
+  },
+  {
+   "id": "MR01-F17",
+   "dif": "facil",
+   "ref": "Mr 1:35",
+   "pregunta": "¿Qué hacía Jesús muy de mañana en un lugar desierto?",
+   "explicacion": "Todavía estaba muy oscuro.",
+   "verificar": [
+    {
+     "ref": "1:35",
+     "contiene": [
+      "se fue a un lugar desierto, y allí oraba"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Orar",
+    "Pescar",
+    "Dormir",
+    "Escribir"
+   ]
+  },
+  {
+   "id": "MR01-F18",
+   "dif": "facil",
+   "ref": "Mr 1:40",
+   "pregunta": "¿Qué enfermedad tenía el hombre que hincó la rodilla ante Jesús?",
+   "explicacion": "Creía que Jesús podía limpiarlo.",
+   "verificar": [
+    {
+     "ref": "1:40",
+     "contiene": [
+      "Vino a él un leproso, rogándole; e hincada la rodilla"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lepra",
+    "Ceguera",
+    "Parálisis",
+    "Sordera"
+   ]
+  },
+  {
+   "id": "MR01-F19",
+   "dif": "facil",
+   "ref": "Mr 1:41",
+   "pregunta": "¿Qué sintió Jesús por el hombre que quería ser limpio?",
+   "explicacion": "Extendió la mano y le tocó.",
+   "verificar": [
+    {
+     "ref": "1:41",
+     "contiene": [
+      "Jesús, teniendo misericordia de él, extendió la mano y le tocó"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Misericordia",
+    "Temor",
+    "Enojo",
+    "Vergüenza"
+   ]
+  },
+  {
+   "id": "MR01-F20",
+   "dif": "facil",
+   "ref": "Mr 1:11",
+   "pregunta": "¿Qué oyó Jesús de la voz de los cielos?",
+   "explicacion": "Ocurrió al subir del agua.",
+   "verificar": [
+    {
+     "ref": "1:11",
+     "contiene": [
+      "Tú eres mi Hijo amado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "«Tú eres mi Hijo amado»",
+    "«Tú eres mi siervo»",
+    "«Tú eres mi profeta»",
+    "«Tú eres mi testigo»"
+   ]
+  },
+  {
+   "id": "MR01-D01",
+   "dif": "dificil",
+   "ref": "Mr 1:26",
+   "pregunta": "¿Qué hizo el espíritu inmundo antes de salir del hombre?",
+   "explicacion": "También clamó a gran voz.",
+   "verificar": [
+    {
+     "ref": "1:26",
+     "contiene": [
+      "el espíritu inmundo, sacudiéndole con violencia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo sacudió con violencia",
+    "Lo dejó ciego",
+    "Lo echó en el fuego",
+    "Lo arrojó al mar"
+   ]
+  },
+  {
+   "id": "MR01-D02",
+   "dif": "dificil",
+   "ref": "Mr 1:19",
+   "pregunta": "¿Qué hacían Jacobo y Juan en la barca?",
+   "explicacion": "Estaban un poco más adelante.",
+   "verificar": [
+    {
+     "ref": "1:19",
+     "contiene": [
+      "también ellos en la barca, que remendaban las redes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Remendaban las redes",
+    "Remaban hacia la orilla",
+    "Contaban los peces",
+    "Comían pan"
+   ]
+  },
+  {
+   "id": "MR01-D03",
+   "dif": "dificil",
+   "ref": "Mr 1:2",
+   "pregunta": "¿En qué profeta dice Marcos que está escrito lo del mensajero? (un nombre)",
+   "explicacion": "El mensajero prepararía el camino.",
+   "verificar": [
+    {
+     "ref": "1:2",
+     "contiene": [
+      "Como está escrito en Isaías el profeta"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "isaias"
+   ],
+   "mostrar": "Isaías"
+  },
+  {
+   "id": "MR01-D04",
+   "dif": "dificil",
+   "ref": "Mr 1:7",
+   "pregunta": "¿Qué no se sentía digno de desatar Juan?",
+   "explicacion": "Hablaba del que venía tras él.",
+   "verificar": [
+    {
+     "ref": "1:7",
+     "contiene": [
+      "no soy digno de desatar encorvado la correa de su calzado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La correa del calzado",
+    "El cinto de cuero",
+    "La cuerda de la barca",
+    "El sello del libro"
+   ]
+  },
+  {
+   "id": "MR01-D05",
+   "dif": "dificil",
+   "ref": "Mr 1:8",
+   "pregunta": "¿Con qué bautizaría el que venía tras Juan?",
+   "explicacion": "Juan bautizaba con agua.",
+   "verificar": [
+    {
+     "ref": "1:8",
+     "contiene": [
+      "pero él os bautizará con Espíritu Santo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con Espíritu Santo",
+    "Con aceite",
+    "Con vino",
+    "Con sangre"
+   ]
+  },
+  {
+   "id": "MR01-D06",
+   "dif": "dificil",
+   "ref": "Mr 1:10",
+   "pregunta": "¿Qué vio Jesús abrirse cuando subía del agua?",
+   "explicacion": "El Espíritu descendía como paloma.",
+   "verificar": [
+    {
+     "ref": "1:10",
+     "contiene": [
+      "cuando subía del agua, vio abrirse los cielos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los cielos",
+    "Las aguas",
+    "Los sepulcros",
+    "Las puertas del templo"
+   ]
+  },
+  {
+   "id": "MR01-D07",
+   "dif": "dificil",
+   "ref": "Mr 1:12",
+   "pregunta": "¿Quién impulsó a Jesús al desierto?",
+   "explicacion": "Fue justo después de su bautismo.",
+   "verificar": [
+    {
+     "ref": "1:12",
+     "contiene": [
+      "luego el Espíritu le impulsó al desierto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El Espíritu",
+    "Juan",
+    "Satanás",
+    "Un discípulo"
+   ]
+  },
+  {
+   "id": "MR01-D08",
+   "dif": "dificil",
+   "ref": "Mr 1:13",
+   "pregunta": "¿Con qué animales estaba Jesús en el desierto? (una palabra)",
+   "explicacion": "Es un detalle propio de Marcos.",
+   "verificar": [
+    {
+     "ref": "1:13",
+     "contiene": [
+      "y estaba con las fieras"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "fieras",
+    "las fieras",
+    "con las fieras"
+   ],
+   "mostrar": "Las fieras"
+  },
+  {
+   "id": "MR01-D09",
+   "dif": "dificil",
+   "ref": "Mr 1:14",
+   "pregunta": "¿Después de qué suceso comenzó Jesús a predicar?",
+   "explicacion": "Anunciaba el evangelio del reino de Dios.",
+   "verificar": [
+    {
+     "ref": "1:14",
+     "contiene": [
+      "Después que Juan fue encarcelado, Jesús vino a Galilea"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Del encarcelamiento de Juan",
+    "De la pascua",
+    "De la muerte de Herodes",
+    "De la boda de Simón"
+   ]
+  },
+  {
+   "id": "MR01-D10",
+   "dif": "dificil",
+   "ref": "Mr 1:20",
+   "pregunta": "¿Con quiénes quedó Zebedeo en la barca?",
+   "explicacion": "Sus hijos siguieron a Jesús.",
+   "verificar": [
+    {
+     "ref": "1:20",
+     "contiene": [
+      "dejando a su padre Zebedeo en la barca con los jornaleros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con los jornaleros",
+    "Con sus hijas",
+    "Con Simón y Andrés",
+    "Con unos soldados"
+   ]
+  },
+  {
+   "id": "MR01-D11",
+   "dif": "dificil",
+   "ref": "Mr 1:22",
+   "pregunta": "¿De quiénes se distinguía Jesús por su autoridad al enseñar?",
+   "explicacion": "La gente se admiraba.",
+   "verificar": [
+    {
+     "ref": "1:22",
+     "contiene": [
+      "como quien tiene autoridad, y no como los escribas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De los escribas",
+    "De los profetas",
+    "De los reyes",
+    "De los pescadores"
+   ]
+  },
+  {
+   "id": "MR01-D12",
+   "dif": "dificil",
+   "ref": "Mr 1:24",
+   "pregunta": "¿Cómo llamó el espíritu inmundo a Jesús?",
+   "explicacion": "Dijo saber quién era.",
+   "verificar": [
+    {
+     "ref": "1:24",
+     "contiene": [
+      "Sé quién eres, el Santo de Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El Santo de Dios",
+    "El Rey de Israel",
+    "El Hijo de José",
+    "El Maestro bueno"
+   ]
+  },
+  {
+   "id": "MR01-D13",
+   "dif": "dificil",
+   "ref": "Mr 1:28",
+   "pregunta": "¿Alrededor de qué región se difundió la fama de Jesús? (un nombre)",
+   "explicacion": "Ocurrió muy pronto.",
+   "verificar": [
+    {
+     "ref": "1:28",
+     "contiene": [
+      "se difundió su fama por toda la provincia alrededor de Galilea"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "galilea",
+    "de galilea"
+   ],
+   "mostrar": "Galilea"
+  },
+  {
+   "id": "MR01-D14",
+   "dif": "dificil",
+   "ref": "Mr 1:29",
+   "pregunta": "¿A casa de quiénes fueron al salir de la sinagoga?",
+   "explicacion": "Allí había una enferma.",
+   "verificar": [
+    {
+     "ref": "1:29",
+     "contiene": [
+      "vinieron a casa de Simón y Andrés, con Jacobo y Juan"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Simón y Andrés",
+    "De Jacobo y Juan",
+    "De Leví y Mateo",
+    "De Jairo"
+   ]
+  },
+  {
+   "id": "MR01-D15",
+   "dif": "dificil",
+   "ref": "Mr 1:34",
+   "pregunta": "¿Por qué no dejaba Jesús hablar a los demonios?",
+   "explicacion": "Echó fuera a muchos.",
+   "verificar": [
+    {
+     "ref": "1:34",
+     "contiene": [
+      "no dejaba hablar a los demonios, porque le conocían"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque le conocían",
+    "Porque mentían",
+    "Porque era de noche",
+    "Porque gritaban"
+   ]
+  },
+  {
+   "id": "MR01-D16",
+   "dif": "dificil",
+   "ref": "Mr 1:37",
+   "pregunta": "¿Qué le dijeron a Jesús cuando lo hallaron en el lugar desierto?",
+   "explicacion": "Simón había salido a buscarlo.",
+   "verificar": [
+    {
+     "ref": "1:37",
+     "contiene": [
+      "hallándole, le dijeron: Todos te buscan"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "«Todos te buscan»",
+    "«Ya es tarde»",
+    "«Tenemos hambre»",
+    "«Herodes viene»"
+   ]
+  },
+  {
+   "id": "MR01-D17",
+   "dif": "dificil",
+   "ref": "Mr 1:38",
+   "pregunta": "¿Adónde quiso ir Jesús para predicar también?",
+   "explicacion": "Dijo que para eso había venido.",
+   "verificar": [
+    {
+     "ref": "1:38",
+     "contiene": [
+      "Vamos a los lugares vecinos, para que predique también allí"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los lugares vecinos",
+    "A Roma",
+    "A Samaria",
+    "A Egipto"
+   ]
+  },
+  {
+   "id": "MR01-D18",
+   "dif": "dificil",
+   "ref": "Mr 1:44",
+   "pregunta": "¿Quién había mandado lo que se debía ofrecer por la purificación?",
+   "explicacion": "Además debía mostrarse al sacerdote.",
+   "verificar": [
+    {
+     "ref": "1:44",
+     "contiene": [
+      "ofrece por tu purificación lo que Moisés mandó"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Moisés",
+    "Aarón",
+    "David",
+    "Elías"
+   ]
+  },
+  {
+   "id": "MR01-D19",
+   "dif": "dificil",
+   "ref": "Mr 1:45",
+   "pregunta": "¿Qué consecuencia tuvo que el hombre limpio divulgara el hecho?",
+   "explicacion": "Jesús se quedaba en lugares desiertos.",
+   "verificar": [
+    {
+     "ref": "1:45",
+     "contiene": [
+      "ya Jesús no podía entrar abiertamente en la ciudad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Jesús ya no podía entrar abiertamente en la ciudad",
+    "Lo encarcelaron",
+    "Los sacerdotes creyeron",
+    "Volvió a enfermar"
+   ]
+  }
+ ]
+}

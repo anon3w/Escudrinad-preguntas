@@ -1,0 +1,868 @@
+{
+ "libro": "Marcos",
+ "nivel": "Marcos 6",
+ "titulo": "Envío de los doce, muerte de Juan y los cinco mil",
+ "capitulos": [
+  6
+ ],
+ "preguntas": [
+  {
+   "id": "MR06-F01",
+   "dif": "facil",
+   "ref": "Mr 6:2",
+   "pregunta": "¿Dónde enseñó Jesús en el día de reposo?",
+   "explicacion": "Muchos se admiraban.",
+   "verificar": [
+    {
+     "ref": "6:2",
+     "contiene": [
+      "llegado el día de reposo, comenzó a enseñar en la sinagoga"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En la sinagoga",
+    "En la barca",
+    "En el monte",
+    "En casa de Pedro"
+   ]
+  },
+  {
+   "id": "MR06-F02",
+   "dif": "facil",
+   "ref": "Mr 6:37",
+   "pregunta": "¿Qué dijo Jesús cuando quisieron despedir a la gente hambrienta?",
+   "explicacion": "Los discípulos pensaron en el gasto.",
+   "verificar": [
+    {
+     "ref": "6:37",
+     "contiene": [
+      "Respondiendo él, les dijo: Dadles vosotros de comer"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "«Dadles vosotros de comer»",
+    "«Que esperen a mañana»",
+    "«Que pesquen en el mar»",
+    "«Volved a la ciudad»"
+   ]
+  },
+  {
+   "id": "MR06-F03",
+   "dif": "facil",
+   "ref": "Mr 6:29",
+   "pregunta": "¿Qué hicieron los discípulos de Juan con su cuerpo?",
+   "explicacion": "Vinieron al saber lo ocurrido.",
+   "verificar": [
+    {
+     "ref": "6:29",
+     "contiene": [
+      "tomaron su cuerpo, y lo pusieron en un sepulcro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo pusieron en un sepulcro",
+    "Lo llevaron al templo",
+    "Lo dejaron en la cárcel",
+    "Lo llevaron a Jesús"
+   ]
+  },
+  {
+   "id": "MR06-F04",
+   "dif": "facil",
+   "ref": "Mr 6:1",
+   "pregunta": "¿Adónde fue Jesús con sus discípulos al comenzar el capítulo?",
+   "explicacion": "Allí enseñó en la sinagoga.",
+   "verificar": [
+    {
+     "ref": "6:1",
+     "contiene": [
+      "vino a su tierra, y le seguían sus discípulos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A su tierra",
+    "A Jerusalén",
+    "A Samaria",
+    "A Egipto"
+   ]
+  },
+  {
+   "id": "MR06-F05",
+   "dif": "facil",
+   "ref": "Mr 6:3",
+   "pregunta": "¿Qué oficio dijo la gente que tenía Jesús? (una palabra)",
+   "explicacion": "Se extrañaban de su sabiduría.",
+   "verificar": [
+    {
+     "ref": "6:3",
+     "contiene": [
+      "¿No es éste el carpintero, hijo de María"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "carpintero",
+    "el carpintero"
+   ],
+   "mostrar": "Carpintero"
+  },
+  {
+   "id": "MR06-F06",
+   "dif": "facil",
+   "ref": "Mr 6:4",
+   "pregunta": "¿Dónde no tiene honra un profeta?",
+   "explicacion": "Tampoco entre sus parientes.",
+   "verificar": [
+    {
+     "ref": "6:4",
+     "contiene": [
+      "No hay profeta sin honra sino en su propia tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En su propia tierra",
+    "En tierra extraña",
+    "En el mar",
+    "En el desierto"
+   ]
+  },
+  {
+   "id": "MR06-F07",
+   "dif": "facil",
+   "ref": "Mr 6:7",
+   "pregunta": "¿Cómo envió Jesús a los doce?",
+   "explicacion": "Les dio autoridad sobre los espíritus inmundos.",
+   "verificar": [
+    {
+     "ref": "6:7",
+     "contiene": [
+      "comenzó a enviarlos de dos en dos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De dos en dos",
+    "De tres en tres",
+    "Uno por uno",
+    "Todos juntos"
+   ]
+  },
+  {
+   "id": "MR06-F08",
+   "dif": "facil",
+   "ref": "Mr 6:12",
+   "pregunta": "¿Qué predicaban los doce que hiciesen los hombres?",
+   "explicacion": "También sanaban enfermos.",
+   "verificar": [
+    {
+     "ref": "6:12",
+     "contiene": [
+      "predicaban que los hombres se arrepintiesen"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que se arrepintiesen",
+    "Que ayunasen",
+    "Que se mudasen",
+    "Que callasen"
+   ]
+  },
+  {
+   "id": "MR06-F09",
+   "dif": "facil",
+   "ref": "Mr 6:14",
+   "pregunta": "¿Quién creyó Herodes que había resucitado?",
+   "explicacion": "Había oído la fama de Jesús.",
+   "verificar": [
+    {
+     "ref": "6:14",
+     "contiene": [
+      "Juan el Bautista ha resucitado de los muertos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Juan el Bautista",
+    "Elías",
+    "Moisés",
+    "Jeremías"
+   ]
+  },
+  {
+   "id": "MR06-F10",
+   "dif": "facil",
+   "ref": "Mr 6:22",
+   "pregunta": "¿Qué hizo la hija de Herodías en la cena?",
+   "explicacion": "Agradó a los que estaban a la mesa.",
+   "verificar": [
+    {
+     "ref": "6:22",
+     "contiene": [
+      "entrando la hija de Herodías, danzó"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Danzó",
+    "Cantó",
+    "Sirvió vino",
+    "Tocó la flauta"
+   ]
+  },
+  {
+   "id": "MR06-F11",
+   "dif": "facil",
+   "ref": "Mr 6:24",
+   "pregunta": "¿Qué le aconsejó pedir su madre a la muchacha?",
+   "explicacion": "El rey le había prometido lo que pidiera.",
+   "verificar": [
+    {
+     "ref": "6:24",
+     "contiene": [
+      "Y ella le dijo: La cabeza de Juan el Bautista"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La cabeza de Juan",
+    "La mitad del reino",
+    "Un collar de oro",
+    "Un palacio"
+   ]
+  },
+  {
+   "id": "MR06-F12",
+   "dif": "facil",
+   "ref": "Mr 6:31",
+   "pregunta": "¿Para qué llevó Jesús a los apóstoles a un lugar desierto?",
+   "explicacion": "No tenían tiempo ni para comer.",
+   "verificar": [
+    {
+     "ref": "6:31",
+     "contiene": [
+      "Venid vosotros aparte a un lugar desierto, y descansad un poco"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para que descansaran",
+    "Para esconderlos",
+    "Para que ayunaran",
+    "Para edificar un altar"
+   ]
+  },
+  {
+   "id": "MR06-F13",
+   "dif": "facil",
+   "ref": "Mr 6:34",
+   "pregunta": "¿Como qué animales sin pastor vio Jesús a la multitud?",
+   "explicacion": "Tuvo compasión y les enseñó.",
+   "verificar": [
+    {
+     "ref": "6:34",
+     "contiene": [
+      "eran como ovejas que no tenían pastor"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como ovejas",
+    "Como bueyes",
+    "Como palomas",
+    "Como asnos"
+   ]
+  },
+  {
+   "id": "MR06-F14",
+   "dif": "facil",
+   "ref": "Mr 6:38",
+   "pregunta": "¿Cuántos panes hallaron los discípulos? (escribe el número)",
+   "explicacion": "Había además unos peces.",
+   "verificar": [
+    {
+     "ref": "6:38",
+     "contiene": [
+      "Cinco, y dos peces"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "5",
+    "cinco",
+    "cinco panes"
+   ],
+   "mostrar": "Cinco"
+  },
+  {
+   "id": "MR06-F15",
+   "dif": "facil",
+   "ref": "Mr 6:43",
+   "pregunta": "¿Cuántas cestas llenas recogieron de los pedazos?",
+   "explicacion": "Todos se habían saciado.",
+   "verificar": [
+    {
+     "ref": "6:43",
+     "contiene": [
+      "recogieron de los pedazos doce cestas llenas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Doce",
+    "Siete",
+    "Cinco",
+    "Tres"
+   ]
+  },
+  {
+   "id": "MR06-F16",
+   "dif": "facil",
+   "ref": "Mr 6:46",
+   "pregunta": "¿Para qué se fue Jesús al monte después de despedir a la gente?",
+   "explicacion": "Los discípulos ya iban en la barca.",
+   "verificar": [
+    {
+     "ref": "6:46",
+     "contiene": [
+      "se fue al monte a orar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para orar",
+    "Para dormir",
+    "Para predicar",
+    "Para buscar leña"
+   ]
+  },
+  {
+   "id": "MR06-F17",
+   "dif": "facil",
+   "ref": "Mr 6:48",
+   "pregunta": "¿Cómo vino Jesús hasta la barca?",
+   "explicacion": "Los discípulos remaban con gran fatiga.",
+   "verificar": [
+    {
+     "ref": "6:48",
+     "contiene": [
+      "vino a ellos andando sobre el mar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Andando sobre el mar",
+    "Nadando",
+    "En otra barca",
+    "Por un puente"
+   ]
+  },
+  {
+   "id": "MR06-F18",
+   "dif": "facil",
+   "ref": "Mr 6:49",
+   "pregunta": "¿Qué creyeron ver los discípulos en el mar?",
+   "explicacion": "Gritaron de miedo.",
+   "verificar": [
+    {
+     "ref": "6:49",
+     "contiene": [
+      "pensaron que era un fantasma, y gritaron"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un fantasma",
+    "Un gran pez",
+    "Un barco",
+    "Un ángel"
+   ]
+  },
+  {
+   "id": "MR06-F19",
+   "dif": "facil",
+   "ref": "Mr 6:51",
+   "pregunta": "¿Qué pasó cuando Jesús subió a la barca?",
+   "explicacion": "Ellos se asombraron en gran manera.",
+   "verificar": [
+    {
+     "ref": "6:51",
+     "contiene": [
+      "subió a ellos en la barca, y se calmó el viento"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se calmó el viento",
+    "Salió el sol",
+    "La barca se hundió",
+    "Empezó a llover"
+   ]
+  },
+  {
+   "id": "MR06-F20",
+   "dif": "facil",
+   "ref": "Mr 6:56",
+   "pregunta": "¿Qué rogaban tocar los enfermos?",
+   "explicacion": "Todos los que lo hacían quedaban sanos.",
+   "verificar": [
+    {
+     "ref": "6:56",
+     "contiene": [
+      "les dejase tocar siquiera el borde de su manto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El borde de su manto",
+    "Su báculo",
+    "La barca",
+    "Su calzado"
+   ]
+  },
+  {
+   "id": "MR06-D01",
+   "dif": "dificil",
+   "ref": "Mr 6:5",
+   "pregunta": "¿Cómo sanó Jesús a unos pocos enfermos en su tierra?",
+   "explicacion": "No hizo allí más milagros.",
+   "verificar": [
+    {
+     "ref": "6:5",
+     "contiene": [
+      "sanó a unos pocos enfermos, poniendo sobre ellos las manos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Poniendo las manos sobre ellos",
+    "Lavándolos en el río",
+    "Dándoles pan",
+    "Ungiéndolos con mirra"
+   ]
+  },
+  {
+   "id": "MR06-D02",
+   "dif": "dificil",
+   "ref": "Mr 6:39",
+   "pregunta": "¿De qué color dice Marcos que era la hierba donde se recostaron?",
+   "explicacion": "Es un detalle muy visual.",
+   "verificar": [
+    {
+     "ref": "6:39",
+     "contiene": [
+      "recostar a todos por grupos sobre la hierba verde"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Verde",
+    "Amarilla",
+    "Seca y blanca",
+    "Dorada"
+   ]
+  },
+  {
+   "id": "MR06-D03",
+   "dif": "dificil",
+   "ref": "Mr 6:3",
+   "pregunta": "¿Cuál de estos era hermano de Jesús, según la gente de su tierra?",
+   "explicacion": "También nombraron a Jacobo, José y Simón.",
+   "verificar": [
+    {
+     "ref": "6:3",
+     "contiene": [
+      "hermano de Jacobo, de José, de Judas y de Simón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Judas",
+    "Andrés",
+    "Felipe",
+    "Tadeo"
+   ]
+  },
+  {
+   "id": "MR06-D04",
+   "dif": "dificil",
+   "ref": "Mr 6:6",
+   "pregunta": "¿De qué estaba asombrado Jesús en su tierra?",
+   "explicacion": "Solo sanó allí a unos pocos.",
+   "verificar": [
+    {
+     "ref": "6:6",
+     "contiene": [
+      "estaba asombrado de la incredulidad de ellos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De la incredulidad de ellos",
+    "De su generosidad",
+    "De su pobreza",
+    "De sus muchos enfermos"
+   ]
+  },
+  {
+   "id": "MR06-D05",
+   "dif": "dificil",
+   "ref": "Mr 6:8",
+   "pregunta": "¿Qué fue lo único que Jesús permitió llevar para el camino, según Marcos? (una palabra)",
+   "explicacion": "No debían llevar alforja, pan ni dinero.",
+   "verificar": [
+    {
+     "ref": "6:8",
+     "contiene": [
+      "no llevasen nada para el camino, sino solamente bordón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "bordon",
+    "un bordon",
+    "el bordon"
+   ],
+   "mostrar": "Bordón"
+  },
+  {
+   "id": "MR06-D06",
+   "dif": "dificil",
+   "ref": "Mr 6:9",
+   "pregunta": "¿Qué debían calzar los enviados?",
+   "explicacion": "No debían vestir dos túnicas.",
+   "verificar": [
+    {
+     "ref": "6:9",
+     "contiene": [
+      "sino que calzasen sandalias"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sandalias",
+    "Botas de cuero",
+    "Nada",
+    "Zapatos de lino"
+   ]
+  },
+  {
+   "id": "MR06-D07",
+   "dif": "dificil",
+   "ref": "Mr 6:11",
+   "pregunta": "¿Qué debían sacudir si no los recibían?",
+   "explicacion": "Era para testimonio.",
+   "verificar": [
+    {
+     "ref": "6:11",
+     "contiene": [
+      "sacudid el polvo que está debajo de vuestros pies"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El polvo de debajo de los pies",
+    "La alforja vacía",
+    "Los mantos mojados",
+    "La puerta de la casa"
+   ]
+  },
+  {
+   "id": "MR06-D08",
+   "dif": "dificil",
+   "ref": "Mr 6:13",
+   "pregunta": "¿Con qué ungían los doce a los enfermos?",
+   "explicacion": "Los sanaban.",
+   "verificar": [
+    {
+     "ref": "6:13",
+     "contiene": [
+      "ungían con aceite a muchos enfermos, y los sanaban"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con aceite",
+    "Con vino",
+    "Con mirra",
+    "Con agua"
+   ]
+  },
+  {
+   "id": "MR06-D09",
+   "dif": "dificil",
+   "ref": "Mr 6:17",
+   "pregunta": "¿Cómo se llamaba el hermano de Herodes, marido de Herodías?",
+   "explicacion": "Herodes la había tomado por mujer.",
+   "verificar": [
+    {
+     "ref": "6:17",
+     "contiene": [
+      "Herodías, mujer de Felipe su hermano"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Felipe",
+    "Arquelao",
+    "Alfeo",
+    "Timeo"
+   ]
+  },
+  {
+   "id": "MR06-D10",
+   "dif": "dificil",
+   "ref": "Mr 6:20",
+   "pregunta": "¿Cómo consideraba Herodes a Juan?",
+   "explicacion": "Le escuchaba de buena gana.",
+   "verificar": [
+    {
+     "ref": "6:20",
+     "contiene": [
+      "sabiendo que era varón justo y santo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Varón justo y santo",
+    "Un loco peligroso",
+    "Un falso profeta",
+    "Un amigo fiel"
+   ]
+  },
+  {
+   "id": "MR06-D11",
+   "dif": "dificil",
+   "ref": "Mr 6:21",
+   "pregunta": "¿A quiénes daba Herodes la cena de su cumpleaños?",
+   "explicacion": "Eran los principales de Galilea.",
+   "verificar": [
+    {
+     "ref": "6:21",
+     "contiene": [
+      "daba una cena a sus príncipes y tribunos y a los principales de Galilea"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A príncipes, tribunos y principales",
+    "A pescadores y labradores",
+    "A sacerdotes y levitas",
+    "A pobres y enfermos"
+   ]
+  },
+  {
+   "id": "MR06-D12",
+   "dif": "dificil",
+   "ref": "Mr 6:23",
+   "pregunta": "¿Hasta cuánto juró Herodes dar a la muchacha?",
+   "explicacion": "Después lamentó el juramento.",
+   "verificar": [
+    {
+     "ref": "6:23",
+     "contiene": [
+      "hasta la mitad de mi reino"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hasta la mitad de su reino",
+    "Hasta mil talentos",
+    "Hasta diez ciudades",
+    "Hasta su corona"
+   ]
+  },
+  {
+   "id": "MR06-D13",
+   "dif": "dificil",
+   "ref": "Mr 6:27",
+   "pregunta": "¿A quién envió el rey para cumplir la petición?",
+   "explicacion": "Fue a la cárcel.",
+   "verificar": [
+    {
+     "ref": "6:27",
+     "contiene": [
+      "el rey, enviando a uno de la guardia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A uno de la guardia",
+    "A un sacerdote",
+    "A su hermano",
+    "A un mercader"
+   ]
+  },
+  {
+   "id": "MR06-D14",
+   "dif": "dificil",
+   "ref": "Mr 6:37",
+   "pregunta": "¿Por cuántos denarios de pan preguntaron los discípulos? (escribe el número)",
+   "explicacion": "Jesús les había dicho que dieran de comer a la gente.",
+   "verificar": [
+    {
+     "ref": "6:37",
+     "contiene": [
+      "compremos pan por doscientos denarios"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "200",
+    "doscientos",
+    "doscientos denarios",
+    "200 denarios"
+   ],
+   "mostrar": "Doscientos"
+  },
+  {
+   "id": "MR06-D15",
+   "dif": "dificil",
+   "ref": "Mr 6:40",
+   "pregunta": "¿En grupos de cuántos se recostó la gente?",
+   "explicacion": "Se sentaron sobre la hierba verde.",
+   "verificar": [
+    {
+     "ref": "6:40",
+     "contiene": [
+      "de ciento en ciento, y de cincuenta en cincuenta"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De ciento y de cincuenta",
+    "De diez y de veinte",
+    "De siete y de doce",
+    "De mil y de quinientos"
+   ]
+  },
+  {
+   "id": "MR06-D16",
+   "dif": "dificil",
+   "ref": "Mr 6:44",
+   "pregunta": "¿Cuántos hombres comieron en el lugar desierto?",
+   "explicacion": "Sobró comida.",
+   "verificar": [
+    {
+     "ref": "6:44",
+     "contiene": [
+      "los que comieron eran cinco mil hombres"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cinco mil",
+    "Cuatro mil",
+    "Tres mil",
+    "Siete mil"
+   ]
+  },
+  {
+   "id": "MR06-D17",
+   "dif": "dificil",
+   "ref": "Mr 6:45",
+   "pregunta": "¿Adónde debían ir los discípulos en la barca?",
+   "explicacion": "Jesús se quedó despidiendo a la gente.",
+   "verificar": [
+    {
+     "ref": "6:45",
+     "contiene": [
+      "ir delante de él a Betsaida, en la otra ribera"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A Betsaida",
+    "A Jericó",
+    "A Gadara",
+    "A Tiro"
+   ]
+  },
+  {
+   "id": "MR06-D18",
+   "dif": "dificil",
+   "ref": "Mr 6:52",
+   "pregunta": "¿Qué tenían endurecido los discípulos, según Marcos?",
+   "explicacion": "No habían entendido lo de los panes.",
+   "verificar": [
+    {
+     "ref": "6:52",
+     "contiene": [
+      "estaban endurecidos sus corazones"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El corazón",
+    "Las manos",
+    "El pan",
+    "El rostro"
+   ]
+  },
+  {
+   "id": "MR06-D19",
+   "dif": "dificil",
+   "ref": "Mr 6:53",
+   "pregunta": "¿A qué tierra llegaron al terminar la travesía?",
+   "explicacion": "La gente reconoció a Jesús.",
+   "verificar": [
+    {
+     "ref": "6:53",
+     "contiene": [
+      "vinieron a tierra de Genesaret"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A Genesaret",
+    "A Decápolis",
+    "A Idumea",
+    "A Cesarea"
+   ]
+  }
+ ]
+}
