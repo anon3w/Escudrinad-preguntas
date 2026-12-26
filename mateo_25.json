@@ -1,0 +1,846 @@
+{
+ "libro": "Mateo",
+ "nivel": "Mateo 25",
+ "titulo": "Las diez vírgenes, los talentos y el juicio",
+ "capitulos": [
+  25
+ ],
+ "preguntas": [
+  {
+   "id": "MT25-F01",
+   "dif": "facil",
+   "ref": "Mt 25:7",
+   "pregunta": "¿Qué arreglaron las vírgenes al levantarse?",
+   "explicacion": "Se había oído un clamor.",
+   "verificar": [
+    {
+     "ref": "25:7",
+     "contiene": [
+      "todas aquellas vírgenes se levantaron, y arreglaron sus lámparas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sus lámparas",
+    "Sus vestidos",
+    "La casa",
+    "La mesa"
+   ]
+  },
+  {
+   "id": "MT25-F02",
+   "dif": "facil",
+   "ref": "Mt 25:10",
+   "pregunta": "¿Qué pasó con la puerta cuando entró el esposo?",
+   "explicacion": "Las que llegaron después quedaron fuera.",
+   "verificar": [
+    {
+     "ref": "25:10",
+     "contiene": [
+      "y se cerró la puerta"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se cerró",
+    "Se rompió",
+    "Quedó abierta",
+    "La guardó un siervo"
+   ]
+  },
+  {
+   "id": "MT25-F03",
+   "dif": "facil",
+   "ref": "Mt 25:31",
+   "pregunta": "¿Dónde se sentará el Hijo del Hombre cuando venga?",
+   "explicacion": "Vendrá con todos los santos ángeles.",
+   "verificar": [
+    {
+     "ref": "25:31",
+     "contiene": [
+      "entonces se sentará en su trono de gloria"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En su trono de gloria",
+    "En una barca",
+    "En el pozo",
+    "En la cátedra de Moisés"
+   ]
+  },
+  {
+   "id": "MT25-F04",
+   "dif": "facil",
+   "ref": "Mt 25:36",
+   "pregunta": "¿Qué hicieron los justos por el que estaba enfermo?",
+   "explicacion": "También fueron al que estaba en la cárcel.",
+   "verificar": [
+    {
+     "ref": "25:36",
+     "contiene": [
+      "enfermo, y me visitasteis"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo visitaron",
+    "Lo apartaron",
+    "Lo olvidaron",
+    "Lo juzgaron"
+   ]
+  },
+  {
+   "id": "MT25-F05",
+   "dif": "facil",
+   "ref": "Mt 25:1",
+   "pregunta": "¿Cuántas vírgenes salieron a recibir al esposo? (escribe el número)",
+   "explicacion": "Llevaban sus lámparas.",
+   "verificar": [
+    {
+     "ref": "25:1",
+     "contiene": [
+      "semejante a diez vírgenes que tomando sus lámparas, salieron a recibir al esposo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "10",
+    "diez",
+    "diez virgenes"
+   ],
+   "mostrar": "Diez"
+  },
+  {
+   "id": "MT25-F06",
+   "dif": "facil",
+   "ref": "Mt 25:3",
+   "pregunta": "¿Qué no llevaron consigo las insensatas?",
+   "explicacion": "Lo echaron de menos más tarde.",
+   "verificar": [
+    {
+     "ref": "25:3",
+     "contiene": [
+      "Las insensatas, tomando sus lámparas, no tomaron consigo aceite"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Aceite",
+    "Lámparas",
+    "Mantos",
+    "Comida"
+   ]
+  },
+  {
+   "id": "MT25-F07",
+   "dif": "facil",
+   "ref": "Mt 25:5",
+   "pregunta": "¿Qué les pasó a todas mientras tardaba el esposo?",
+   "explicacion": "La espera fue larga.",
+   "verificar": [
+    {
+     "ref": "25:5",
+     "contiene": [
+      "cabecearon todas y se durmieron"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se durmieron",
+    "Se marcharon",
+    "Se enojaron",
+    "Se perdieron"
+   ]
+  },
+  {
+   "id": "MT25-F08",
+   "dif": "facil",
+   "ref": "Mt 25:8",
+   "pregunta": "¿Qué les ocurría a las lámparas de las insensatas?",
+   "explicacion": "Pidieron ayuda a las otras.",
+   "verificar": [
+    {
+     "ref": "25:8",
+     "contiene": [
+      "porque nuestras lámparas se apagan"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se apagaban",
+    "Se rompían",
+    "Se caían",
+    "Brillaban demasiado"
+   ]
+  },
+  {
+   "id": "MT25-F09",
+   "dif": "facil",
+   "ref": "Mt 25:10",
+   "pregunta": "¿Adónde entraron las que estaban preparadas?",
+   "explicacion": "Las otras habían ido a comprar.",
+   "verificar": [
+    {
+     "ref": "25:10",
+     "contiene": [
+      "las que estaban preparadas entraron con él a las bodas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A las bodas",
+    "Al templo",
+    "A la ciudad",
+    "Al mercado"
+   ]
+  },
+  {
+   "id": "MT25-F10",
+   "dif": "facil",
+   "ref": "Mt 25:12",
+   "pregunta": "¿Qué dijo el esposo a las que llegaron tarde?",
+   "explicacion": "La puerta estaba cerrada.",
+   "verificar": [
+    {
+     "ref": "25:12",
+     "contiene": [
+      "De cierto os digo, que no os conozco"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "«No os conozco»",
+    "«Pasad adelante»",
+    "«Esperad fuera»",
+    "«Volved mañana»"
+   ]
+  },
+  {
+   "id": "MT25-F11",
+   "dif": "facil",
+   "ref": "Mt 25:14",
+   "pregunta": "¿Qué entregó a sus siervos el hombre que se iba lejos?",
+   "explicacion": "Les confió lo suyo.",
+   "verificar": [
+    {
+     "ref": "25:14",
+     "contiene": [
+      "llamó a sus siervos y les entregó sus bienes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sus bienes",
+    "Sus hijos",
+    "Sus armas",
+    "Sus llaves"
+   ]
+  },
+  {
+   "id": "MT25-F12",
+   "dif": "facil",
+   "ref": "Mt 25:18",
+   "pregunta": "¿Qué hizo con el dinero el siervo que recibió menos?",
+   "explicacion": "No lo hizo producir.",
+   "verificar": [
+    {
+     "ref": "25:18",
+     "contiene": [
+      "cavó en la tierra, y escondió el dinero de su señor"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo escondió en la tierra",
+    "Lo gastó en fiestas",
+    "Lo dio a los pobres",
+    "Lo perdió en el camino"
+   ]
+  },
+  {
+   "id": "MT25-F13",
+   "dif": "facil",
+   "ref": "Mt 25:21",
+   "pregunta": "¿Cómo llamó el señor al que había ganado más?",
+   "explicacion": "Lo invitó a entrar en su gozo.",
+   "verificar": [
+    {
+     "ref": "25:21",
+     "contiene": [
+      "Bien, buen siervo y fiel; sobre poco has sido fiel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Buen siervo y fiel",
+    "Siervo malo y negligente",
+    "Amigo del rey",
+    "Hijo mío"
+   ]
+  },
+  {
+   "id": "MT25-F14",
+   "dif": "facil",
+   "ref": "Mt 25:26",
+   "pregunta": "¿Cómo llamó el señor al que no ganó nada?",
+   "explicacion": "No aceptó su excusa.",
+   "verificar": [
+    {
+     "ref": "25:26",
+     "contiene": [
+      "Siervo malo y negligente"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Malo y negligente",
+    "Pobre y triste",
+    "Joven e inexperto",
+    "Fiel y prudente"
+   ]
+  },
+  {
+   "id": "MT25-F15",
+   "dif": "facil",
+   "ref": "Mt 25:32",
+   "pregunta": "¿Quiénes serán reunidos delante del Hijo del Hombre?",
+   "explicacion": "Él estará en su trono de gloria.",
+   "verificar": [
+    {
+     "ref": "25:32",
+     "contiene": [
+      "serán reunidas delante de él todas las naciones"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Todas las naciones",
+    "Solo los reyes",
+    "Solo los doce",
+    "Los habitantes de Judea"
+   ]
+  },
+  {
+   "id": "MT25-F16",
+   "dif": "facil",
+   "ref": "Mt 25:32",
+   "pregunta": "¿Qué animales separa el pastor de las ovejas?",
+   "explicacion": "Así apartará el Rey a unos de otros.",
+   "verificar": [
+    {
+     "ref": "25:32",
+     "contiene": [
+      "como aparta el pastor las ovejas de los cabritos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los cabritos",
+    "Los lobos",
+    "Los perros",
+    "Los bueyes"
+   ]
+  },
+  {
+   "id": "MT25-F17",
+   "dif": "facil",
+   "ref": "Mt 25:34",
+   "pregunta": "¿Qué heredan los de la derecha?",
+   "explicacion": "El Rey los llama benditos de su Padre.",
+   "verificar": [
+    {
+     "ref": "25:34",
+     "contiene": [
+      "heredad el reino preparado para vosotros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El reino preparado para ellos",
+    "La tierra de Canaán",
+    "Los talentos del siervo",
+    "El templo nuevo"
+   ]
+  },
+  {
+   "id": "MT25-F18",
+   "dif": "facil",
+   "ref": "Mt 25:35",
+   "pregunta": "¿Qué hicieron los justos cuando el Rey tuvo hambre?",
+   "explicacion": "También le dieron de beber.",
+   "verificar": [
+    {
+     "ref": "25:35",
+     "contiene": [
+      "tuve hambre, y me disteis de comer"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Le dieron de comer",
+    "Le enseñaron a pescar",
+    "Le vendieron pan",
+    "Le pidieron paciencia"
+   ]
+  },
+  {
+   "id": "MT25-F19",
+   "dif": "facil",
+   "ref": "Mt 25:40",
+   "pregunta": "¿A quién se sirve al ayudar a uno de los más pequeños?",
+   "explicacion": "Fue la gran sorpresa de los justos.",
+   "verificar": [
+    {
+     "ref": "25:40",
+     "contiene": [
+      "en cuanto lo hicisteis a uno de estos mis hermanos más pequeños, a mí lo hicisteis"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al Rey mismo",
+    "A los ángeles",
+    "A los profetas",
+    "A nadie más"
+   ]
+  },
+  {
+   "id": "MT25-F20",
+   "dif": "facil",
+   "ref": "Mt 25:46",
+   "pregunta": "¿Adónde irán los justos?",
+   "explicacion": "Los otros irán al castigo eterno.",
+   "verificar": [
+    {
+     "ref": "25:46",
+     "contiene": [
+      "y los justos a la vida eterna"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A la vida eterna",
+    "Al desierto",
+    "A Jerusalén",
+    "A la tierra prometida"
+   ]
+  },
+  {
+   "id": "MT25-D01",
+   "dif": "dificil",
+   "ref": "Mt 25:2",
+   "pregunta": "¿Cuántas de las vírgenes eran prudentes? (escribe el número)",
+   "explicacion": "Las demás eran insensatas.",
+   "verificar": [
+    {
+     "ref": "25:2",
+     "contiene": [
+      "Cinco de ellas eran prudentes"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "5",
+    "cinco"
+   ],
+   "mostrar": "Cinco"
+  },
+  {
+   "id": "MT25-D02",
+   "dif": "dificil",
+   "ref": "Mt 25:4",
+   "pregunta": "¿En qué llevaban las prudentes lo que les faltó a las otras?",
+   "explicacion": "Lo llevaban además de las lámparas.",
+   "verificar": [
+    {
+     "ref": "25:4",
+     "contiene": [
+      "las prudentes tomaron aceite en sus vasijas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En sus vasijas",
+    "En sus mantos",
+    "En odres",
+    "En cestas"
+   ]
+  },
+  {
+   "id": "MT25-D03",
+   "dif": "dificil",
+   "ref": "Mt 25:6",
+   "pregunta": "¿Cuándo se oyó el clamor de que venía el esposo?",
+   "explicacion": "Todas se levantaron.",
+   "verificar": [
+    {
+     "ref": "25:6",
+     "contiene": [
+      "a la medianoche se oyó un clamor"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A la medianoche",
+    "Al amanecer",
+    "Al mediodía",
+    "A la puesta del sol"
+   ]
+  },
+  {
+   "id": "MT25-D04",
+   "dif": "dificil",
+   "ref": "Mt 25:9",
+   "pregunta": "¿Qué aconsejaron las prudentes a las insensatas?",
+   "explicacion": "Temían que no alcanzara para todas.",
+   "verificar": [
+    {
+     "ref": "25:9",
+     "contiene": [
+      "id más bien a los que venden, y comprad para vosotras mismas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ir a los que venden",
+    "Volver a sus casas",
+    "Esperar al día siguiente",
+    "Encender una hoguera"
+   ]
+  },
+  {
+   "id": "MT25-D05",
+   "dif": "dificil",
+   "ref": "Mt 25:13",
+   "pregunta": "¿Qué no sabemos, según la conclusión de la primera parábola?",
+   "explicacion": "Por eso hay que velar.",
+   "verificar": [
+    {
+     "ref": "25:13",
+     "contiene": [
+      "no sabéis el día ni la hora"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El día ni la hora",
+    "El nombre del esposo",
+    "El precio del aceite",
+    "El camino de vuelta"
+   ]
+  },
+  {
+   "id": "MT25-D06",
+   "dif": "dificil",
+   "ref": "Mt 25:15",
+   "pregunta": "¿Según qué se repartieron los talentos?",
+   "explicacion": "Cada siervo recibió una cantidad distinta.",
+   "verificar": [
+    {
+     "ref": "25:15",
+     "contiene": [
+      "a cada uno conforme a su capacidad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Según la capacidad de cada uno",
+    "Según la edad",
+    "Según la familia",
+    "Por sorteo"
+   ]
+  },
+  {
+   "id": "MT25-D07",
+   "dif": "dificil",
+   "ref": "Mt 25:15",
+   "pregunta": "¿Cuántos talentos recibió el siervo al que más se le dio? (escribe el número)",
+   "explicacion": "Negoció con ellos.",
+   "verificar": [
+    {
+     "ref": "25:15",
+     "contiene": [
+      "A uno dio cinco talentos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "5",
+    "cinco",
+    "cinco talentos"
+   ],
+   "mostrar": "Cinco"
+  },
+  {
+   "id": "MT25-D08",
+   "dif": "dificil",
+   "ref": "Mt 25:17",
+   "pregunta": "¿Cuántos talentos ganó el segundo siervo? (escribe el número)",
+   "explicacion": "Duplicó lo que había recibido.",
+   "verificar": [
+    {
+     "ref": "25:17",
+     "contiene": [
+      "el que había recibido dos, ganó también otros dos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "2",
+    "dos",
+    "dos talentos",
+    "otros dos"
+   ],
+   "mostrar": "Dos"
+  },
+  {
+   "id": "MT25-D09",
+   "dif": "dificil",
+   "ref": "Mt 25:24",
+   "pregunta": "¿Cómo creía el tercer siervo que era su señor?",
+   "explicacion": "Con eso quiso justificarse.",
+   "verificar": [
+    {
+     "ref": "25:24",
+     "contiene": [
+      "te conocía que eres hombre duro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un hombre duro",
+    "Un hombre generoso",
+    "Un hombre olvidadizo",
+    "Un hombre pobre"
+   ]
+  },
+  {
+   "id": "MT25-D10",
+   "dif": "dificil",
+   "ref": "Mt 25:25",
+   "pregunta": "¿Qué sintió el tercer siervo?",
+   "explicacion": "Por eso devolvió solo lo recibido.",
+   "verificar": [
+    {
+     "ref": "25:25",
+     "contiene": [
+      "por lo cual tuve miedo, y fui y escondí tu talento"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Miedo",
+    "Alegría",
+    "Envidia",
+    "Sueño"
+   ]
+  },
+  {
+   "id": "MT25-D11",
+   "dif": "dificil",
+   "ref": "Mt 25:27",
+   "pregunta": "¿A quiénes debía haber dado el dinero el tercer siervo?",
+   "explicacion": "Así habría producido intereses.",
+   "verificar": [
+    {
+     "ref": "25:27",
+     "contiene": [
+      "debías haber dado mi dinero a los banqueros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los banqueros",
+    "A los pobres",
+    "A sus consiervos",
+    "A los mercaderes"
+   ]
+  },
+  {
+   "id": "MT25-D12",
+   "dif": "dificil",
+   "ref": "Mt 25:28",
+   "pregunta": "¿A quién se dio el talento del tercer siervo?",
+   "explicacion": "Al que tiene, le será dado más.",
+   "verificar": [
+    {
+     "ref": "25:28",
+     "contiene": [
+      "Quitadle, pues, el talento, y dadlo al que tiene diez talentos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al que tenía diez",
+    "Al que tenía cuatro",
+    "A un siervo nuevo",
+    "Al hijo del señor"
+   ]
+  },
+  {
+   "id": "MT25-D13",
+   "dif": "dificil",
+   "ref": "Mt 25:30",
+   "pregunta": "¿Adónde fue echado el siervo inútil?",
+   "explicacion": "Allí será el lloro y el crujir de dientes.",
+   "verificar": [
+    {
+     "ref": "25:30",
+     "contiene": [
+      "al siervo inútil echadle en las tinieblas de afuera"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A las tinieblas de afuera",
+    "Al fondo del mar",
+    "A la cárcel del rey",
+    "Al desierto"
+   ]
+  },
+  {
+   "id": "MT25-D14",
+   "dif": "dificil",
+   "ref": "Mt 25:33",
+   "pregunta": "¿A qué lado del Rey estarán las ovejas?",
+   "explicacion": "Los demás estarán al otro lado.",
+   "verificar": [
+    {
+     "ref": "25:33",
+     "contiene": [
+      "Y pondrá las ovejas a su derecha, y los cabritos a su izquierda"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A la derecha",
+    "A la izquierda",
+    "Delante",
+    "Detrás"
+   ]
+  },
+  {
+   "id": "MT25-D15",
+   "dif": "dificil",
+   "ref": "Mt 25:34",
+   "pregunta": "¿Desde cuándo está preparado el reino para los benditos?",
+   "explicacion": "Lo reciben como herencia.",
+   "verificar": [
+    {
+     "ref": "25:34",
+     "contiene": [
+      "desde la fundación del mundo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Desde la fundación del mundo",
+    "Desde los días de Noé",
+    "Desde el rey David",
+    "Desde la salida de Egipto"
+   ]
+  },
+  {
+   "id": "MT25-D16",
+   "dif": "dificil",
+   "ref": "Mt 25:35",
+   "pregunta": "¿Qué hicieron los justos por el que era forastero?",
+   "explicacion": "Es una de las seis obras que se nombran.",
+   "verificar": [
+    {
+     "ref": "25:35",
+     "contiene": [
+      "fui forastero, y me recogisteis"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo recogieron",
+    "Lo guiaron a su tierra",
+    "Le dieron trabajo",
+    "Le enseñaron la lengua"
+   ]
+  },
+  {
+   "id": "MT25-D17",
+   "dif": "dificil",
+   "ref": "Mt 25:36",
+   "pregunta": "¿Qué hicieron los justos cuando el Rey estuvo desnudo?",
+   "explicacion": "También lo visitaron enfermo.",
+   "verificar": [
+    {
+     "ref": "25:36",
+     "contiene": [
+      "estuve desnudo, y me cubristeis"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo cubrieron",
+    "Lo escondieron",
+    "Lo curaron",
+    "Lo despidieron"
+   ]
+  },
+  {
+   "id": "MT25-D18",
+   "dif": "dificil",
+   "ref": "Mt 25:41",
+   "pregunta": "¿Para quiénes fue preparado el fuego eterno?",
+   "explicacion": "Allí serán enviados los de la izquierda.",
+   "verificar": [
+    {
+     "ref": "25:41",
+     "contiene": [
+      "al fuego eterno preparado para el diablo y sus ángeles"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para el diablo y sus ángeles",
+    "Para los reyes injustos",
+    "Para los falsos profetas",
+    "Para los siervos perezosos"
+   ]
+  }
+ ]
+}

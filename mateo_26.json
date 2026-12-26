@@ -1,0 +1,919 @@
+{
+ "libro": "Mateo",
+ "nivel": "Mateo 26",
+ "titulo": "La última cena y el prendimiento de Jesús",
+ "capitulos": [
+  26
+ ],
+ "preguntas": [
+  {
+   "id": "MT26-F01",
+   "dif": "facil",
+   "ref": "Mt 26:22",
+   "pregunta": "¿Cómo se pusieron los discípulos al oír que uno lo entregaría?",
+   "explicacion": "Cada uno preguntó si era él.",
+   "verificar": [
+    {
+     "ref": "26:22",
+     "contiene": [
+      "entristecidos en gran manera, comenzó cada uno de ellos a decirle: ¿Soy yo, Señor?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Muy tristes",
+    "Muy alegres",
+    "Muy enojados",
+    "Indiferentes"
+   ]
+  },
+  {
+   "id": "MT26-F02",
+   "dif": "facil",
+   "ref": "Mt 26:33",
+   "pregunta": "¿Quién aseguró que nunca se escandalizaría de Jesús?",
+   "explicacion": "Más tarde lo negaría.",
+   "verificar": [
+    {
+     "ref": "26:33",
+     "contiene": [
+      "Respondiendo Pedro, le dijo: Aunque todos se escandalicen de ti"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Pedro",
+    "Juan",
+    "Andrés",
+    "Mateo"
+   ]
+  },
+  {
+   "id": "MT26-F03",
+   "dif": "facil",
+   "ref": "Mt 26:67",
+   "pregunta": "¿Qué hicieron a Jesús tras declararlo reo de muerte?",
+   "explicacion": "Se burlaban de él.",
+   "verificar": [
+    {
+     "ref": "26:67",
+     "contiene": [
+      "le escupieron en el rostro, y le dieron de puñetazos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Le escupieron y golpearon",
+    "Le dieron de comer",
+    "Le soltaron",
+    "Le pidieron señales"
+   ]
+  },
+  {
+   "id": "MT26-F04",
+   "dif": "facil",
+   "ref": "Mt 26:63",
+   "pregunta": "¿Qué hacía Jesús mientras lo acusaban los testigos?",
+   "explicacion": "El sumo sacerdote insistió en que hablara.",
+   "verificar": [
+    {
+     "ref": "26:63",
+     "contiene": [
+      "Mas Jesús callaba"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Callaba",
+    "Gritaba",
+    "Escribía en tierra",
+    "Reía"
+   ]
+  },
+  {
+   "id": "MT26-F05",
+   "dif": "facil",
+   "ref": "Mt 26:2",
+   "pregunta": "¿Qué fiesta se celebraría dentro de dos días?",
+   "explicacion": "Jesús anunció que sería entregado.",
+   "verificar": [
+    {
+     "ref": "26:2",
+     "contiene": [
+      "dentro de dos días se celebra la pascua"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La pascua",
+    "Los tabernáculos",
+    "Las trompetas",
+    "Las primicias"
+   ]
+  },
+  {
+   "id": "MT26-F06",
+   "dif": "facil",
+   "ref": "Mt 26:3",
+   "pregunta": "¿Cómo se llamaba el sumo sacerdote?",
+   "explicacion": "En su patio se tramó prender a Jesús.",
+   "verificar": [
+    {
+     "ref": "26:3",
+     "contiene": [
+      "el patio del sumo sacerdote llamado Caifás"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Caifás",
+    "Aarón",
+    "Leví",
+    "Eleazar"
+   ]
+  },
+  {
+   "id": "MT26-F07",
+   "dif": "facil",
+   "ref": "Mt 26:7",
+   "pregunta": "¿Qué derramó una mujer sobre la cabeza de Jesús?",
+   "explicacion": "Lo llevaba en un vaso de alabastro.",
+   "verificar": [
+    {
+     "ref": "26:7",
+     "contiene": [
+      "un vaso de alabastro de perfume de gran precio, y lo derramó sobre la cabeza de él"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Perfume de gran precio",
+    "Agua del río",
+    "Vino nuevo",
+    "Aceite de lámpara"
+   ]
+  },
+  {
+   "id": "MT26-F08",
+   "dif": "facil",
+   "ref": "Mt 26:14",
+   "pregunta": "¿Quién ofreció entregar a Jesús a los sacerdotes?",
+   "explicacion": "Era uno de los doce.",
+   "verificar": [
+    {
+     "ref": "26:14",
+     "contiene": [
+      "uno de los doce, que se llamaba Judas Iscariote, fue a los principales sacerdotes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Judas Iscariote",
+    "Simón el cananista",
+    "Tomás",
+    "Felipe"
+   ]
+  },
+  {
+   "id": "MT26-F09",
+   "dif": "facil",
+   "ref": "Mt 26:15",
+   "pregunta": "¿Cuántas piezas de plata le asignaron al traidor? (escribe el número)",
+   "explicacion": "Desde entonces buscó una oportunidad.",
+   "verificar": [
+    {
+     "ref": "26:15",
+     "contiene": [
+      "le asignaron treinta piezas de plata"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "30",
+    "treinta",
+    "treinta piezas",
+    "30 piezas",
+    "treinta piezas de plata"
+   ],
+   "mostrar": "Treinta"
+  },
+  {
+   "id": "MT26-F10",
+   "dif": "facil",
+   "ref": "Mt 26:26",
+   "pregunta": "¿Qué dijo Jesús que era su cuerpo?",
+   "explicacion": "Lo partió y lo dio a sus discípulos.",
+   "verificar": [
+    {
+     "ref": "26:26",
+     "contiene": [
+      "tomó Jesús el pan, y bendijo, y lo partió",
+      "Tomad, comed; esto es mi cuerpo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El pan",
+    "El cordero",
+    "El vino",
+    "La copa"
+   ]
+  },
+  {
+   "id": "MT26-F11",
+   "dif": "facil",
+   "ref": "Mt 26:28",
+   "pregunta": "¿Qué representa la copa que Jesús dio a beber?",
+   "explicacion": "Es derramada para remisión de los pecados.",
+   "verificar": [
+    {
+     "ref": "26:28",
+     "contiene": [
+      "esto es mi sangre del nuevo pacto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su sangre del nuevo pacto",
+    "Las lágrimas del pueblo",
+    "El agua del Jordán",
+    "La alegría de la fiesta"
+   ]
+  },
+  {
+   "id": "MT26-F12",
+   "dif": "facil",
+   "ref": "Mt 26:34",
+   "pregunta": "¿Cuántas veces dijo Jesús que Pedro le negaría? (escribe el número)",
+   "explicacion": "Pedro aseguró que no lo haría.",
+   "verificar": [
+    {
+     "ref": "26:34",
+     "contiene": [
+      "antes que el gallo cante, me negarás tres veces"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "3",
+    "tres",
+    "tres veces",
+    "3 veces"
+   ],
+   "mostrar": "Tres"
+  },
+  {
+   "id": "MT26-F13",
+   "dif": "facil",
+   "ref": "Mt 26:36",
+   "pregunta": "¿Cómo se llama el lugar donde Jesús fue a orar? (un nombre)",
+   "explicacion": "Allí se angustió en gran manera.",
+   "verificar": [
+    {
+     "ref": "26:36",
+     "contiene": [
+      "un lugar que se llama Getsemaní"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "getsemani"
+   ],
+   "mostrar": "Getsemaní"
+  },
+  {
+   "id": "MT26-F14",
+   "dif": "facil",
+   "ref": "Mt 26:40",
+   "pregunta": "¿Cómo halló Jesús a sus discípulos cuando volvió de orar?",
+   "explicacion": "Les había pedido que velaran.",
+   "verificar": [
+    {
+     "ref": "26:40",
+     "contiene": [
+      "Vino luego a sus discípulos, y los halló durmiendo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Durmiendo",
+    "Orando",
+    "Discutiendo",
+    "Llorando"
+   ]
+  },
+  {
+   "id": "MT26-F15",
+   "dif": "facil",
+   "ref": "Mt 26:49",
+   "pregunta": "¿Cómo señaló el traidor a Jesús?",
+   "explicacion": "Era la señal acordada.",
+   "verificar": [
+    {
+     "ref": "26:49",
+     "contiene": [
+      "dijo: ¡Salve, Maestro! Y le besó"
+     ]
+    },
+    {
+     "ref": "26:48",
+     "contiene": [
+      "Al que yo besare, ése es; prendedle"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con un beso",
+    "Con la mano",
+    "Con una antorcha",
+    "Con un grito"
+   ]
+  },
+  {
+   "id": "MT26-F16",
+   "dif": "facil",
+   "ref": "Mt 26:51",
+   "pregunta": "¿Qué le quitó un seguidor de Jesús a un siervo del sumo sacerdote?",
+   "explicacion": "Jesús le mandó guardar el arma.",
+   "verificar": [
+    {
+     "ref": "26:51",
+     "contiene": [
+      "hiriendo a un siervo del sumo sacerdote, le quitó la oreja"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La oreja",
+    "La mano",
+    "El manto",
+    "La espada"
+   ]
+  },
+  {
+   "id": "MT26-F17",
+   "dif": "facil",
+   "ref": "Mt 26:56",
+   "pregunta": "¿Qué hicieron todos los discípulos cuando prendieron a Jesús?",
+   "explicacion": "Lo dejaron solo.",
+   "verificar": [
+    {
+     "ref": "26:56",
+     "contiene": [
+      "todos los discípulos, dejándole, huyeron"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Huyeron",
+    "Lucharon",
+    "Se entregaron",
+    "Se escondieron en el templo"
+   ]
+  },
+  {
+   "id": "MT26-F18",
+   "dif": "facil",
+   "ref": "Mt 26:65",
+   "pregunta": "¿De qué acusó el sumo sacerdote a Jesús?",
+   "explicacion": "Rasgó sus vestiduras al decirlo.",
+   "verificar": [
+    {
+     "ref": "26:65",
+     "contiene": [
+      "¡Ha blasfemado!"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De blasfemar",
+    "De robar",
+    "De matar",
+    "De no pagar tributo"
+   ]
+  },
+  {
+   "id": "MT26-F19",
+   "dif": "facil",
+   "ref": "Mt 26:74",
+   "pregunta": "¿Qué se oyó cuando Pedro negó por última vez?",
+   "explicacion": "Entonces recordó las palabras de Jesús.",
+   "verificar": [
+    {
+     "ref": "26:74",
+     "contiene": [
+      "Y en seguida cantó el gallo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El canto de un gallo",
+    "Una trompeta",
+    "Un trueno",
+    "Un grito"
+   ]
+  },
+  {
+   "id": "MT26-F20",
+   "dif": "facil",
+   "ref": "Mt 26:75",
+   "pregunta": "¿Qué hizo Pedro al recordar las palabras de Jesús?",
+   "explicacion": "Había salido fuera.",
+   "verificar": [
+    {
+     "ref": "26:75",
+     "contiene": [
+      "saliendo fuera, lloró amargamente"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lloró amargamente",
+    "Volvió a pescar",
+    "Pidió la espada",
+    "Buscó a Judas"
+   ]
+  },
+  {
+   "id": "MT26-F21",
+   "dif": "facil",
+   "ref": "Mt 26:23",
+   "pregunta": "¿Quién dijo Jesús que lo entregaría?",
+   "explicacion": "Lo dijo durante la cena.",
+   "verificar": [
+    {
+     "ref": "26:23",
+     "contiene": [
+      "El que mete la mano conmigo en el plato, ése me va a entregar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El que metía la mano con él en el plato",
+    "El que estaba más lejos",
+    "El que no comía",
+    "El que cantara el himno"
+   ]
+  },
+  {
+   "id": "MT26-D01",
+   "dif": "dificil",
+   "ref": "Mt 26:5",
+   "pregunta": "¿Por qué no querían prender a Jesús durante la fiesta?",
+   "explicacion": "Tenían consejo contra él.",
+   "verificar": [
+    {
+     "ref": "26:5",
+     "contiene": [
+      "No durante la fiesta, para que no se haga alboroto en el pueblo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para evitar alboroto en el pueblo",
+    "Porque era día de reposo",
+    "Porque él estaba lejos",
+    "Porque faltaban testigos"
+   ]
+  },
+  {
+   "id": "MT26-D02",
+   "dif": "dificil",
+   "ref": "Mt 26:6",
+   "pregunta": "¿En casa de quién estaba Jesús en Betania cuando lo ungieron?",
+   "explicacion": "Estaba sentado a la mesa.",
+   "verificar": [
+    {
+     "ref": "26:6",
+     "contiene": [
+      "Jesús en Betania, en casa de Simón el leproso"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Simón el leproso",
+    "De Zacarías",
+    "De Nicodemo",
+    "De Mateo el publicano"
+   ]
+  },
+  {
+   "id": "MT26-D03",
+   "dif": "dificil",
+   "ref": "Mt 26:8",
+   "pregunta": "¿Quiénes se enojaron por el perfume derramado?",
+   "explicacion": "Lo llamaron desperdicio.",
+   "verificar": [
+    {
+     "ref": "26:8",
+     "contiene": [
+      "los discípulos se enojaron, diciendo: ¿Para qué este desperdicio?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los discípulos",
+    "Los fariseos",
+    "Los sacerdotes",
+    "Los mercaderes"
+   ]
+  },
+  {
+   "id": "MT26-D04",
+   "dif": "dificil",
+   "ref": "Mt 26:12",
+   "pregunta": "¿Para qué dijo Jesús que la mujer lo había preparado?",
+   "explicacion": "Alabó lo que ella hizo.",
+   "verificar": [
+    {
+     "ref": "26:12",
+     "contiene": [
+      "a fin de prepararme para la sepultura"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para la sepultura",
+    "Para la fiesta",
+    "Para el viaje",
+    "Para ser coronado"
+   ]
+  },
+  {
+   "id": "MT26-D05",
+   "dif": "dificil",
+   "ref": "Mt 26:18",
+   "pregunta": "¿Qué debían decir los discípulos al hombre de la ciudad?",
+   "explicacion": "Prepararon allí la cena.",
+   "verificar": [
+    {
+     "ref": "26:18",
+     "contiene": [
+      "El Maestro dice: Mi tiempo está cerca"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que el tiempo del Maestro estaba cerca",
+    "Que cerrara su puerta",
+    "Que comprara espadas",
+    "Que avisara a los sacerdotes"
+   ]
+  },
+  {
+   "id": "MT26-D06",
+   "dif": "dificil",
+   "ref": "Mt 26:29",
+   "pregunta": "¿Qué no bebería Jesús hasta el reino de su Padre?",
+   "explicacion": "Lo dijo durante la cena.",
+   "verificar": [
+    {
+     "ref": "26:29",
+     "contiene": [
+      "no beberé más de este fruto de la vid"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Del fruto de la vid",
+    "Del agua del pozo",
+    "De la miel",
+    "Del jugo de granadas"
+   ]
+  },
+  {
+   "id": "MT26-D07",
+   "dif": "dificil",
+   "ref": "Mt 26:30",
+   "pregunta": "¿Qué hicieron antes de salir al monte de los Olivos?",
+   "explicacion": "Había terminado la cena.",
+   "verificar": [
+    {
+     "ref": "26:30",
+     "contiene": [
+      "cuando hubieron cantado el himno, salieron al monte de los Olivos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cantaron el himno",
+    "Lavaron los platos",
+    "Repartieron limosna",
+    "Durmieron un rato"
+   ]
+  },
+  {
+   "id": "MT26-D08",
+   "dif": "dificil",
+   "ref": "Mt 26:31",
+   "pregunta": "¿Qué serán dispersadas cuando el pastor sea herido?",
+   "explicacion": "Jesús citó la Escritura.",
+   "verificar": [
+    {
+     "ref": "26:31",
+     "contiene": [
+      "Heriré al pastor, y las ovejas del rebaño serán dispersadas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las ovejas del rebaño",
+    "Las piedras del templo",
+    "Las naves del mar",
+    "Las tribus de Canaán"
+   ]
+  },
+  {
+   "id": "MT26-D09",
+   "dif": "dificil",
+   "ref": "Mt 26:32",
+   "pregunta": "¿A qué región iría Jesús delante de los discípulos tras resucitar? (un nombre)",
+   "explicacion": "Se lo prometió aquella misma noche.",
+   "verificar": [
+    {
+     "ref": "26:32",
+     "contiene": [
+      "después que haya resucitado, iré delante de vosotros a Galilea"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "galilea",
+    "a galilea"
+   ],
+   "mostrar": "Galilea"
+  },
+  {
+   "id": "MT26-D10",
+   "dif": "dificil",
+   "ref": "Mt 26:37",
+   "pregunta": "¿A quiénes tomó Jesús consigo al ir a orar, además de Pedro?",
+   "explicacion": "Les pidió que velaran con él.",
+   "verificar": [
+    {
+     "ref": "26:37",
+     "contiene": [
+      "tomando a Pedro, y a los dos hijos de Zebedeo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los dos hijos de Zebedeo",
+    "A Andrés y a Felipe",
+    "A Mateo y a Tomás",
+    "A los hijos de Alfeo"
+   ]
+  },
+  {
+   "id": "MT26-D11",
+   "dif": "dificil",
+   "ref": "Mt 26:39",
+   "pregunta": "¿Qué pidió Jesús al Padre, si era posible?",
+   "explicacion": "Añadió que se hiciera la voluntad del Padre.",
+   "verificar": [
+    {
+     "ref": "26:39",
+     "contiene": [
+      "si es posible, pase de mí esta copa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que pasara de él la copa",
+    "Que enviara fuego",
+    "Que lo llevara a Galilea",
+    "Que perdonara a Judas"
+   ]
+  },
+  {
+   "id": "MT26-D12",
+   "dif": "dificil",
+   "ref": "Mt 26:41",
+   "pregunta": "¿Cómo es la carne, aunque el espíritu está dispuesto?",
+   "explicacion": "Por eso hay que velar y orar.",
+   "verificar": [
+    {
+     "ref": "26:41",
+     "contiene": [
+      "el espíritu a la verdad está dispuesto, pero la carne es débil"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Débil",
+    "Fuerte",
+    "Ciega",
+    "Orgullosa"
+   ]
+  },
+  {
+   "id": "MT26-D13",
+   "dif": "dificil",
+   "ref": "Mt 26:44",
+   "pregunta": "¿Cuántas veces se apartó Jesús para orar aquella noche?",
+   "explicacion": "Dijo las mismas palabras.",
+   "verificar": [
+    {
+     "ref": "26:44",
+     "contiene": [
+      "se fue de nuevo, y oró por tercera vez"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tres",
+    "Dos",
+    "Siete",
+    "Una"
+   ]
+  },
+  {
+   "id": "MT26-D14",
+   "dif": "dificil",
+   "ref": "Mt 26:47",
+   "pregunta": "¿Qué llevaba la gente que vino a prender a Jesús?",
+   "explicacion": "Venían de parte de los sacerdotes.",
+   "verificar": [
+    {
+     "ref": "26:47",
+     "contiene": [
+      "mucha gente con espadas y palos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Espadas y palos",
+    "Redes y cuerdas",
+    "Piedras y hondas",
+    "Arcos y lanzas"
+   ]
+  },
+  {
+   "id": "MT26-D15",
+   "dif": "dificil",
+   "ref": "Mt 26:52",
+   "pregunta": "¿Qué les ocurrirá a los que tomen espada?",
+   "explicacion": "Jesús rechazó aquella defensa.",
+   "verificar": [
+    {
+     "ref": "26:52",
+     "contiene": [
+      "todos los que tomen espada, a espada perecerán"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A espada perecerán",
+    "Serán reyes",
+    "Heredarán la tierra",
+    "Serán encarcelados"
+   ]
+  },
+  {
+   "id": "MT26-D16",
+   "dif": "dificil",
+   "ref": "Mt 26:53",
+   "pregunta": "¿Más de cuántas legiones de ángeles podría enviar el Padre?",
+   "explicacion": "Jesús no quiso pedirlas.",
+   "verificar": [
+    {
+     "ref": "26:53",
+     "contiene": [
+      "no me daría más de doce legiones de ángeles"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Doce",
+    "Siete",
+    "Diez",
+    "Cien"
+   ]
+  },
+  {
+   "id": "MT26-D17",
+   "dif": "dificil",
+   "ref": "Mt 26:61",
+   "pregunta": "¿Qué dijeron los falsos testigos que Jesús podía hacer en tres días?",
+   "explicacion": "Antes no habían hallado testimonio.",
+   "verificar": [
+    {
+     "ref": "26:61",
+     "contiene": [
+      "Puedo derribar el templo de Dios, y en tres días reedificarlo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Reedificar el templo",
+    "Destruir Roma",
+    "Cruzar el mar",
+    "Convertir agua en sangre"
+   ]
+  },
+  {
+   "id": "MT26-D18",
+   "dif": "dificil",
+   "ref": "Mt 26:64",
+   "pregunta": "¿Dónde verían sentado al Hijo del Hombre?",
+   "explicacion": "También viniendo en las nubes.",
+   "verificar": [
+    {
+     "ref": "26:64",
+     "contiene": [
+      "sentado a la diestra del poder de Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A la diestra del poder de Dios",
+    "En el trono de Herodes",
+    "A la puerta del templo",
+    "En la cátedra de Moisés"
+   ]
+  },
+  {
+   "id": "MT26-D19",
+   "dif": "dificil",
+   "ref": "Mt 26:69",
+   "pregunta": "¿Quién se acercó primero a Pedro en el patio?",
+   "explicacion": "Dijo que él estaba con Jesús.",
+   "verificar": [
+    {
+     "ref": "26:69",
+     "contiene": [
+      "se le acercó una criada, diciendo: Tú también estabas con Jesús el galileo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Una criada",
+    "Un soldado",
+    "Un sacerdote",
+    "Un niño"
+   ]
+  },
+  {
+   "id": "MT26-D20",
+   "dif": "dificil",
+   "ref": "Mt 26:73",
+   "pregunta": "¿Qué descubría a Pedro, según los que estaban allí?",
+   "explicacion": "Por eso insistieron en que era de ellos.",
+   "verificar": [
+    {
+     "ref": "26:73",
+     "contiene": [
+      "aun tu manera de hablar te descubre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su manera de hablar",
+    "Su vestido",
+    "Sus manos",
+    "Su barba"
+   ]
+  }
+ ]
+}

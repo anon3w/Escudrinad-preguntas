@@ -1,0 +1,806 @@
+{
+ "libro": "Mateo",
+ "nivel": "Mateo 20",
+ "titulo": "Los obreros de la viña",
+ "capitulos": [
+  20
+ ],
+ "preguntas": [
+  {
+   "id": "MT20-F01",
+   "dif": "facil",
+   "ref": "Mt 20:13",
+   "pregunta": "¿Cómo llamó el dueño al obrero que se quejaba?",
+   "explicacion": "Le aseguró que no le hacía agravio.",
+   "verificar": [
+    {
+     "ref": "20:13",
+     "contiene": [
+      "Amigo, no te hago agravio"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Amigo",
+    "Siervo malo",
+    "Hijo",
+    "Insensato"
+   ]
+  },
+  {
+   "id": "MT20-F02",
+   "dif": "facil",
+   "ref": "Mt 20:34",
+   "pregunta": "¿Qué sintió Jesús ante los que no veían?",
+   "explicacion": "Entonces los sanó.",
+   "verificar": [
+    {
+     "ref": "20:34",
+     "contiene": [
+      "Entonces Jesús, compadecido, les tocó los ojos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Compasión",
+    "Enojo",
+    "Cansancio",
+    "Temor"
+   ]
+  },
+  {
+   "id": "MT20-F03",
+   "dif": "facil",
+   "ref": "Mt 20:32",
+   "pregunta": "¿Qué preguntó Jesús a los que clamaban junto al camino?",
+   "explicacion": "Se detuvo y los llamó.",
+   "verificar": [
+    {
+     "ref": "20:32",
+     "contiene": [
+      "¿Qué queréis que os haga?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Qué querían que les hiciera",
+    "De dónde eran",
+    "Quién era su padre",
+    "Cuánto tiempo llevaban allí"
+   ]
+  },
+  {
+   "id": "MT20-F04",
+   "dif": "facil",
+   "ref": "Mt 20:1",
+   "pregunta": "¿Para qué salió por la mañana el padre de familia?",
+   "explicacion": "Los necesitaba en su viña.",
+   "verificar": [
+    {
+     "ref": "20:1",
+     "contiene": [
+      "salió por la mañana a contratar obreros para su viña"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para contratar obreros",
+    "Para vender uvas",
+    "Para buscar una oveja",
+    "Para pagar impuestos"
+   ]
+  },
+  {
+   "id": "MT20-F05",
+   "dif": "facil",
+   "ref": "Mt 20:2",
+   "pregunta": "¿Qué moneda convino pagar el dueño por un día? (una palabra)",
+   "explicacion": "Los primeros aceptaron ese jornal.",
+   "verificar": [
+    {
+     "ref": "20:2",
+     "contiene": [
+      "habiendo convenido con los obreros en un denario al día"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "denario",
+    "un denario"
+   ],
+   "mostrar": "Un denario"
+  },
+  {
+   "id": "MT20-F06",
+   "dif": "facil",
+   "ref": "Mt 20:3",
+   "pregunta": "¿Dónde estaban los desocupados que halló el dueño?",
+   "explicacion": "Los envió también a trabajar.",
+   "verificar": [
+    {
+     "ref": "20:3",
+     "contiene": [
+      "vio a otros que estaban en la plaza desocupados"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En la plaza",
+    "En el templo",
+    "En la playa",
+    "En la cárcel"
+   ]
+  },
+  {
+   "id": "MT20-F07",
+   "dif": "facil",
+   "ref": "Mt 20:9",
+   "pregunta": "¿Cuánto recibieron los que trabajaron solo una hora?",
+   "explicacion": "El dueño fue generoso.",
+   "verificar": [
+    {
+     "ref": "20:9",
+     "contiene": [
+      "los que habían ido cerca de la hora undécima, recibieron cada uno un denario"
+     ]
+    },
+    {
+     "ref": "20:10",
+     "contiene": [
+      "también ellos recibieron cada uno un denario"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo mismo que los primeros",
+    "La mitad que los primeros",
+    "Nada",
+    "El doble que los primeros"
+   ]
+  },
+  {
+   "id": "MT20-F08",
+   "dif": "facil",
+   "ref": "Mt 20:11",
+   "pregunta": "¿Qué hicieron los primeros obreros al recibir su paga?",
+   "explicacion": "Esperaban recibir más.",
+   "verificar": [
+    {
+     "ref": "20:11",
+     "contiene": [
+      "al recibirlo, murmuraban contra el padre de familia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Murmuraron",
+    "Dieron gracias",
+    "La devolvieron",
+    "Cantaron"
+   ]
+  },
+  {
+   "id": "MT20-F09",
+   "dif": "facil",
+   "ref": "Mt 20:16",
+   "pregunta": "¿Qué serán los primeros, según la conclusión de la parábola?",
+   "explicacion": "Y los postreros serán primeros.",
+   "verificar": [
+    {
+     "ref": "20:16",
+     "contiene": [
+      "los primeros serán postreros, y los postreros, primeros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Postreros",
+    "Escogidos",
+    "Señores",
+    "Olvidados"
+   ]
+  },
+  {
+   "id": "MT20-F10",
+   "dif": "facil",
+   "ref": "Mt 20:17",
+   "pregunta": "¿Adónde subía Jesús con sus discípulos?",
+   "explicacion": "En el camino les habló de lo que le esperaba.",
+   "verificar": [
+    {
+     "ref": "20:17",
+     "contiene": [
+      "Subiendo Jesús a Jerusalén, tomó a sus doce discípulos aparte"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A Jerusalén",
+    "A Galilea",
+    "A Nazaret",
+    "A Samaria"
+   ]
+  },
+  {
+   "id": "MT20-F11",
+   "dif": "facil",
+   "ref": "Mt 20:19",
+   "pregunta": "¿Qué pasaría con Jesús al tercer día?",
+   "explicacion": "Antes sería entregado y crucificado.",
+   "verificar": [
+    {
+     "ref": "20:19",
+     "contiene": [
+      "mas al tercer día resucitará"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Resucitaría",
+    "Sería juzgado",
+    "Sería sepultado",
+    "Volvería a Galilea"
+   ]
+  },
+  {
+   "id": "MT20-F12",
+   "dif": "facil",
+   "ref": "Mt 20:20",
+   "pregunta": "¿Quién se postró ante Jesús para pedirle algo para sus hijos?",
+   "explicacion": "Sus dos hijos iban con ella.",
+   "verificar": [
+    {
+     "ref": "20:20",
+     "contiene": [
+      "se le acercó la madre de los hijos de Zebedeo con sus hijos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La madre de los hijos de Zebedeo",
+    "La suegra de Pedro",
+    "La madre de Judas",
+    "La mujer de Pilato"
+   ]
+  },
+  {
+   "id": "MT20-F13",
+   "dif": "facil",
+   "ref": "Mt 20:21",
+   "pregunta": "¿Qué pidió aquella madre para sus dos hijos?",
+   "explicacion": "Uno a la derecha y otro a la izquierda.",
+   "verificar": [
+    {
+     "ref": "20:21",
+     "contiene": [
+      "Ordena que en tu reino se sienten estos dos hijos míos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que se sentaran junto a Jesús en su reino",
+    "Que fueran sanados",
+    "Que dejaran de pescar",
+    "Que volvieran a casa"
+   ]
+  },
+  {
+   "id": "MT20-F14",
+   "dif": "facil",
+   "ref": "Mt 20:26",
+   "pregunta": "¿Qué debe ser el que quiera hacerse grande?",
+   "explicacion": "Es lo contrario de lo que hacen los gobernantes.",
+   "verificar": [
+    {
+     "ref": "20:26",
+     "contiene": [
+      "el que quiera hacerse grande entre vosotros será vuestro servidor"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Servidor",
+    "Maestro",
+    "Gobernante",
+    "Rico"
+   ]
+  },
+  {
+   "id": "MT20-F15",
+   "dif": "facil",
+   "ref": "Mt 20:28",
+   "pregunta": "¿Para qué vino el Hijo del Hombre?",
+   "explicacion": "También para dar su vida.",
+   "verificar": [
+    {
+     "ref": "20:28",
+     "contiene": [
+      "no vino para ser servido, sino para servir"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para servir",
+    "Para ser servido",
+    "Para gobernar Roma",
+    "Para escribir la ley"
+   ]
+  },
+  {
+   "id": "MT20-F16",
+   "dif": "facil",
+   "ref": "Mt 20:30",
+   "pregunta": "¿Cuántos ciegos estaban junto al camino? (escribe el número)",
+   "explicacion": "Oyeron que Jesús pasaba.",
+   "verificar": [
+    {
+     "ref": "20:30",
+     "contiene": [
+      "dos ciegos que estaban sentados junto al camino"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "2",
+    "dos",
+    "dos ciegos"
+   ],
+   "mostrar": "Dos"
+  },
+  {
+   "id": "MT20-F17",
+   "dif": "facil",
+   "ref": "Mt 20:33",
+   "pregunta": "¿Qué pidieron los ciegos a Jesús?",
+   "explicacion": "Jesús les había preguntado qué querían.",
+   "verificar": [
+    {
+     "ref": "20:33",
+     "contiene": [
+      "Señor, que sean abiertos nuestros ojos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que fueran abiertos sus ojos",
+    "Que les diera pan",
+    "Que los llevara a casa",
+    "Que les diera limosna"
+   ]
+  },
+  {
+   "id": "MT20-F18",
+   "dif": "facil",
+   "ref": "Mt 20:34",
+   "pregunta": "¿Qué hicieron los ciegos al recibir la vista?",
+   "explicacion": "Jesús les había tocado los ojos.",
+   "verificar": [
+    {
+     "ref": "20:34",
+     "contiene": [
+      "en seguida recibieron la vista; y le siguieron"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Siguieron a Jesús",
+    "Se fueron al templo",
+    "Volvieron al camino",
+    "Avisaron a los sacerdotes"
+   ]
+  },
+  {
+   "id": "MT20-D01",
+   "dif": "dificil",
+   "ref": "Mt 20:30",
+   "pregunta": "¿Cómo llamaban a Jesús los que clamaban junto al camino?",
+   "explicacion": "Pedían misericordia.",
+   "verificar": [
+    {
+     "ref": "20:30",
+     "contiene": [
+      "¡Señor, Hijo de David, ten misericordia de nosotros!"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hijo de David",
+    "Hijo del carpintero",
+    "Rey de Roma",
+    "Profeta de Nazaret"
+   ]
+  },
+  {
+   "id": "MT20-D02",
+   "dif": "dificil",
+   "ref": "Mt 20:4",
+   "pregunta": "¿Qué prometió el dueño a los contratados más tarde por la mañana?",
+   "explicacion": "Ellos aceptaron ir.",
+   "verificar": [
+    {
+     "ref": "20:4",
+     "contiene": [
+      "os daré lo que sea justo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo que fuera justo",
+    "Dos denarios",
+    "Comida y techo",
+    "Parte de la viña"
+   ]
+  },
+  {
+   "id": "MT20-D03",
+   "dif": "dificil",
+   "ref": "Mt 20:6",
+   "pregunta": "¿Cerca de qué hora salió el dueño por última vez?",
+   "explicacion": "Aún halló gente sin trabajo.",
+   "verificar": [
+    {
+     "ref": "20:6",
+     "contiene": [
+      "saliendo cerca de la hora undécima, halló a otros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De la undécima",
+    "De la novena",
+    "De la sexta",
+    "De la tercera"
+   ]
+  },
+  {
+   "id": "MT20-D04",
+   "dif": "dificil",
+   "ref": "Mt 20:7",
+   "pregunta": "¿Por qué estaban desocupados los últimos obreros?",
+   "explicacion": "El dueño les preguntó la razón.",
+   "verificar": [
+    {
+     "ref": "20:7",
+     "contiene": [
+      "Porque nadie nos ha contratado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Nadie los había contratado",
+    "Estaban enfermos",
+    "No querían trabajar",
+    "Llegaron de lejos"
+   ]
+  },
+  {
+   "id": "MT20-D05",
+   "dif": "dificil",
+   "ref": "Mt 20:8",
+   "pregunta": "¿A quién mandó el señor de la viña pagar el jornal?",
+   "explicacion": "Era ya de noche.",
+   "verificar": [
+    {
+     "ref": "20:8",
+     "contiene": [
+      "el señor de la viña dijo a su mayordomo: Llama a los obreros y págales el jornal"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A su mayordomo",
+    "A su hijo",
+    "Al primer obrero",
+    "A un publicano"
+   ]
+  },
+  {
+   "id": "MT20-D06",
+   "dif": "dificil",
+   "ref": "Mt 20:8",
+   "pregunta": "¿Por quiénes debía empezar el pago?",
+   "explicacion": "Así todos vieron lo que recibían.",
+   "verificar": [
+    {
+     "ref": "20:8",
+     "contiene": [
+      "comenzando desde los postreros hasta los primeros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por los postreros",
+    "Por los primeros",
+    "Por los más viejos",
+    "Por los más fuertes"
+   ]
+  },
+  {
+   "id": "MT20-D07",
+   "dif": "dificil",
+   "ref": "Mt 20:12",
+   "pregunta": "¿Qué dijeron haber soportado los que se quejaron?",
+   "explicacion": "No les parecía justo el trato.",
+   "verificar": [
+    {
+     "ref": "20:12",
+     "contiene": [
+      "que hemos soportado la carga y el calor del día"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La carga y el calor del día",
+    "El hambre y la sed",
+    "El frío de la noche",
+    "Los golpes del capataz"
+   ]
+  },
+  {
+   "id": "MT20-D08",
+   "dif": "dificil",
+   "ref": "Mt 20:15",
+   "pregunta": "¿Qué preguntó el dueño si tenía el obrero que se quejaba?",
+   "explicacion": "Lo dijo porque él era bueno.",
+   "verificar": [
+    {
+     "ref": "20:15",
+     "contiene": [
+      "¿O tienes tú envidia, porque yo soy bueno?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Envidia",
+    "Hambre",
+    "Familia",
+    "Deudas"
+   ]
+  },
+  {
+   "id": "MT20-D09",
+   "dif": "dificil",
+   "ref": "Mt 20:16",
+   "pregunta": "¿Cuántos son escogidos, aunque muchos son llamados?",
+   "explicacion": "Es la frase final de la parábola.",
+   "verificar": [
+    {
+     "ref": "20:16",
+     "contiene": [
+      "muchos son llamados, mas pocos escogidos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Pocos",
+    "Todos",
+    "Ninguno",
+    "La mitad"
+   ]
+  },
+  {
+   "id": "MT20-D10",
+   "dif": "dificil",
+   "ref": "Mt 20:18",
+   "pregunta": "¿A quiénes sería entregado el Hijo del Hombre al final del viaje?",
+   "explicacion": "Lo condenarían a muerte.",
+   "verificar": [
+    {
+     "ref": "20:18",
+     "contiene": [
+      "será entregado a los principales sacerdotes y a los escribas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los principales sacerdotes y escribas",
+    "A los samaritanos y publicanos",
+    "A los pescadores de Galilea",
+    "A los reyes de oriente"
+   ]
+  },
+  {
+   "id": "MT20-D11",
+   "dif": "dificil",
+   "ref": "Mt 20:19",
+   "pregunta": "¿Qué harían los gentiles con Jesús?",
+   "explicacion": "Jesús lo anunció en el camino.",
+   "verificar": [
+    {
+     "ref": "20:19",
+     "contiene": [
+      "para que le escarnezcan, le azoten, y le crucifiquen"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Escarnecerle, azotarle y crucificarle",
+    "Coronarle, honrarle y seguirle",
+    "Escucharle, creerle y soltarle",
+    "Apedrearle y desterrarle"
+   ]
+  },
+  {
+   "id": "MT20-D12",
+   "dif": "dificil",
+   "ref": "Mt 20:22",
+   "pregunta": "¿De qué preguntó Jesús a los dos hermanos si podían beber?",
+   "explicacion": "Ellos respondieron que podían.",
+   "verificar": [
+    {
+     "ref": "20:22",
+     "contiene": [
+      "¿Podéis beber del vaso que yo he de beber"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Del vaso que él había de beber",
+    "Del pozo de Jacob",
+    "De la copa de Herodes",
+    "Del agua del Jordán"
+   ]
+  },
+  {
+   "id": "MT20-D13",
+   "dif": "dificil",
+   "ref": "Mt 20:23",
+   "pregunta": "¿Para quiénes es sentarse a la derecha y a la izquierda de Jesús?",
+   "explicacion": "No le correspondía a Jesús darlo.",
+   "verificar": [
+    {
+     "ref": "20:23",
+     "contiene": [
+      "a aquellos para quienes está preparado por mi Padre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para quienes el Padre lo ha preparado",
+    "Para los más ancianos",
+    "Para los que lo pidan",
+    "Para los primeros discípulos"
+   ]
+  },
+  {
+   "id": "MT20-D14",
+   "dif": "dificil",
+   "ref": "Mt 20:24",
+   "pregunta": "¿Cuántos discípulos se enojaron contra los dos hermanos? (escribe el número)",
+   "explicacion": "Habían oído su petición.",
+   "verificar": [
+    {
+     "ref": "20:24",
+     "contiene": [
+      "Cuando los diez oyeron esto, se enojaron contra los dos hermanos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "10",
+    "diez",
+    "los diez"
+   ],
+   "mostrar": "Diez"
+  },
+  {
+   "id": "MT20-D15",
+   "dif": "dificil",
+   "ref": "Mt 20:25",
+   "pregunta": "¿Qué hacen los gobernantes con las naciones?",
+   "explicacion": "Entre los discípulos no debe ser así.",
+   "verificar": [
+    {
+     "ref": "20:25",
+     "contiene": [
+      "los gobernantes de las naciones se enseñorean de ellas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se enseñorean de ellas",
+    "Las sirven",
+    "Las enriquecen",
+    "Las olvidan"
+   ]
+  },
+  {
+   "id": "MT20-D16",
+   "dif": "dificil",
+   "ref": "Mt 20:28",
+   "pregunta": "¿Qué da el Hijo del Hombre en rescate por muchos?",
+   "explicacion": "Es el mayor ejemplo de servicio.",
+   "verificar": [
+    {
+     "ref": "20:28",
+     "contiene": [
+      "para dar su vida en rescate por muchos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su vida",
+    "Su manto",
+    "Su nombre",
+    "Su reino"
+   ]
+  },
+  {
+   "id": "MT20-D17",
+   "dif": "dificil",
+   "ref": "Mt 20:29",
+   "pregunta": "¿De qué ciudad salían cuando clamaron los ciegos? (un nombre)",
+   "explicacion": "Le seguía una gran multitud.",
+   "verificar": [
+    {
+     "ref": "20:29",
+     "contiene": [
+      "Al salir ellos de Jericó"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jerico",
+    "de jerico"
+   ],
+   "mostrar": "Jericó"
+  },
+  {
+   "id": "MT20-D18",
+   "dif": "dificil",
+   "ref": "Mt 20:31",
+   "pregunta": "¿Qué hizo la gente al oír clamar a los ciegos?",
+   "explicacion": "Ellos clamaban todavía más.",
+   "verificar": [
+    {
+     "ref": "20:31",
+     "contiene": [
+      "la gente les reprendió para que callasen"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los reprendió para que callasen",
+    "Los llevó ante Jesús",
+    "Les dio monedas",
+    "Se apartó del camino"
+   ]
+  }
+ ]
+}

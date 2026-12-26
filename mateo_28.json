@@ -1,0 +1,758 @@
+{
+ "libro": "Mateo",
+ "nivel": "Mateo 28",
+ "titulo": "La resurrección y la gran comisión",
+ "capitulos": [
+  28
+ ],
+ "preguntas": [
+  {
+   "id": "MT28-F01",
+   "dif": "facil",
+   "ref": "Mt 28:4",
+   "pregunta": "¿Quiénes temblaron de miedo ante el sepulcro?",
+   "explicacion": "Vieron al que descendió del cielo.",
+   "verificar": [
+    {
+     "ref": "28:4",
+     "contiene": [
+      "de miedo de él los guardas temblaron"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los guardas",
+    "Los sacerdotes",
+    "Los discípulos",
+    "Los pescadores"
+   ]
+  },
+  {
+   "id": "MT28-F02",
+   "dif": "facil",
+   "ref": "Mt 28:7",
+   "pregunta": "¿A quiénes debían avisar pronto las mujeres?",
+   "explicacion": "Llevaban la mejor noticia.",
+   "verificar": [
+    {
+     "ref": "28:7",
+     "contiene": [
+      "id pronto y decid a sus discípulos que ha resucitado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los discípulos",
+    "A los soldados",
+    "A Pilato",
+    "A los sacerdotes"
+   ]
+  },
+  {
+   "id": "MT28-F03",
+   "dif": "facil",
+   "ref": "Mt 28:17",
+   "pregunta": "¿Qué hicieron los discípulos al ver a Jesús en el monte?",
+   "explicacion": "Aunque algunos tenían dudas.",
+   "verificar": [
+    {
+     "ref": "28:17",
+     "contiene": [
+      "cuando le vieron, le adoraron"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Le adoraron",
+    "Huyeron",
+    "Le interrogaron",
+    "Le ofrecieron pescado"
+   ]
+  },
+  {
+   "id": "MT28-F04",
+   "dif": "facil",
+   "ref": "Mt 28:1",
+   "pregunta": "¿Qué fueron a ver las mujeres al amanecer?",
+   "explicacion": "Era el primer día de la semana.",
+   "verificar": [
+    {
+     "ref": "28:1",
+     "contiene": [
+      "vinieron María Magdalena y la otra María, a ver el sepulcro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El sepulcro",
+    "El templo",
+    "A los discípulos",
+    "El mar"
+   ]
+  },
+  {
+   "id": "MT28-F05",
+   "dif": "facil",
+   "ref": "Mt 28:2",
+   "pregunta": "¿Quién quitó lo que cerraba el sepulcro?",
+   "explicacion": "Había descendido del cielo.",
+   "verificar": [
+    {
+     "ref": "28:2",
+     "contiene": [
+      "un ángel del Señor, descendiendo del cielo y llegando, removió la piedra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un ángel del Señor",
+    "Los soldados",
+    "Los discípulos",
+    "José de Arimatea"
+   ]
+  },
+  {
+   "id": "MT28-F06",
+   "dif": "facil",
+   "ref": "Mt 28:5",
+   "pregunta": "¿A quién sabía el mensajero que buscaban las mujeres?",
+   "explicacion": "Les dijo que no temieran.",
+   "verificar": [
+    {
+     "ref": "28:5",
+     "contiene": [
+      "yo sé que buscáis a Jesús, el que fue crucificado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A Jesús, el que fue crucificado",
+    "A Pedro",
+    "A los guardas",
+    "Al sumo sacerdote"
+   ]
+  },
+  {
+   "id": "MT28-F07",
+   "dif": "facil",
+   "ref": "Mt 28:6",
+   "pregunta": "¿Qué anunció el mensajero a las mujeres?",
+   "explicacion": "Las invitó a ver el lugar.",
+   "verificar": [
+    {
+     "ref": "28:6",
+     "contiene": [
+      "No está aquí, pues ha resucitado, como dijo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que Jesús había resucitado",
+    "Que Jesús estaba en el templo",
+    "Que debían huir",
+    "Que Pilato las buscaba"
+   ]
+  },
+  {
+   "id": "MT28-F08",
+   "dif": "facil",
+   "ref": "Mt 28:7",
+   "pregunta": "¿En qué región verían los discípulos a Jesús? (un nombre)",
+   "explicacion": "Las mujeres debían avisarles pronto.",
+   "verificar": [
+    {
+     "ref": "28:7",
+     "contiene": [
+      "va delante de vosotros a Galilea; allí le veréis"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "galilea",
+    "en galilea"
+   ],
+   "mostrar": "Galilea"
+  },
+  {
+   "id": "MT28-F09",
+   "dif": "facil",
+   "ref": "Mt 28:8",
+   "pregunta": "¿Qué sentían las mujeres al salir corriendo?",
+   "explicacion": "Iban a dar las nuevas.",
+   "verificar": [
+    {
+     "ref": "28:8",
+     "contiene": [
+      "saliendo del sepulcro con temor y gran gozo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Temor y gran gozo",
+    "Tristeza y enojo",
+    "Hambre y cansancio",
+    "Vergüenza y dudas"
+   ]
+  },
+  {
+   "id": "MT28-F10",
+   "dif": "facil",
+   "ref": "Mt 28:9",
+   "pregunta": "¿Quién salió al encuentro de las mujeres en el camino?",
+   "explicacion": "Ellas se acercaron a él.",
+   "verificar": [
+    {
+     "ref": "28:9",
+     "contiene": [
+      "Jesús les salió al encuentro, diciendo: ¡Salve!"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Jesús",
+    "Pedro",
+    "Un soldado",
+    "Juan"
+   ]
+  },
+  {
+   "id": "MT28-F11",
+   "dif": "facil",
+   "ref": "Mt 28:9",
+   "pregunta": "¿Qué hicieron las mujeres al encontrarse con el Señor?",
+   "explicacion": "Él las había saludado.",
+   "verificar": [
+    {
+     "ref": "28:9",
+     "contiene": [
+      "abrazaron sus pies, y le adoraron"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Abrazaron sus pies y le adoraron",
+    "Se escondieron",
+    "Le ofrecieron comida",
+    "Echaron a correr"
+   ]
+  },
+  {
+   "id": "MT28-F12",
+   "dif": "facil",
+   "ref": "Mt 28:12",
+   "pregunta": "¿Qué dieron los sacerdotes a los soldados de la guardia?",
+   "explicacion": "Querían que mintieran.",
+   "verificar": [
+    {
+     "ref": "28:12",
+     "contiene": [
+      "dieron mucho dinero a los soldados"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Mucho dinero",
+    "Tierras",
+    "Espadas nuevas",
+    "Vino"
+   ]
+  },
+  {
+   "id": "MT28-F13",
+   "dif": "facil",
+   "ref": "Mt 28:13",
+   "pregunta": "¿Qué debían decir los soldados?",
+   "explicacion": "Era una mentira pagada.",
+   "verificar": [
+    {
+     "ref": "28:13",
+     "contiene": [
+      "Sus discípulos vinieron de noche, y lo hurtaron"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que los discípulos hurtaron el cuerpo",
+    "Que vieron un ángel",
+    "Que Jesús no había muerto",
+    "Que se abrió la tierra"
+   ]
+  },
+  {
+   "id": "MT28-F14",
+   "dif": "facil",
+   "ref": "Mt 28:16",
+   "pregunta": "¿Cuántos discípulos fueron al monte? (escribe el número)",
+   "explicacion": "Judas ya no estaba.",
+   "verificar": [
+    {
+     "ref": "28:16",
+     "contiene": [
+      "los once discípulos se fueron a Galilea, al monte"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "11",
+    "once",
+    "once discipulos",
+    "los once"
+   ],
+   "mostrar": "Once"
+  },
+  {
+   "id": "MT28-F15",
+   "dif": "facil",
+   "ref": "Mt 28:18",
+   "pregunta": "¿Qué le ha sido dado a Jesús en el cielo y en la tierra?",
+   "explicacion": "Lo dijo antes de enviar a los suyos.",
+   "verificar": [
+    {
+     "ref": "28:18",
+     "contiene": [
+      "Toda potestad me es dada en el cielo y en la tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Toda potestad",
+    "Todo el oro",
+    "Todo el saber",
+    "Todo el tiempo"
+   ]
+  },
+  {
+   "id": "MT28-F16",
+   "dif": "facil",
+   "ref": "Mt 28:19",
+   "pregunta": "¿A quiénes hay que hacer discípulos?",
+   "explicacion": "Es el encargo final de Jesús.",
+   "verificar": [
+    {
+     "ref": "28:19",
+     "contiene": [
+      "haced discípulos a todas las naciones"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A todas las naciones",
+    "Solo a los de Judea",
+    "A los reyes",
+    "A los sacerdotes"
+   ]
+  },
+  {
+   "id": "MT28-F17",
+   "dif": "facil",
+   "ref": "Mt 28:20",
+   "pregunta": "¿Qué promesa cierra el evangelio de Mateo?",
+   "explicacion": "Lo dice a los que envía.",
+   "verificar": [
+    {
+     "ref": "28:20",
+     "contiene": [
+      "yo estoy con vosotros todos los días"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que Jesús está con ellos todos los días",
+    "Que volverían a Egipto",
+    "Que no habría más hambre",
+    "Que reinarían en Roma"
+   ]
+  },
+  {
+   "id": "MT28-D01",
+   "dif": "dificil",
+   "ref": "Mt 28:16",
+   "pregunta": "¿Quién había ordenado a los discípulos ir a aquel monte?",
+   "explicacion": "Estaba en Galilea.",
+   "verificar": [
+    {
+     "ref": "28:16",
+     "contiene": [
+      "al monte donde Jesús les había ordenado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Jesús",
+    "Pedro",
+    "El sumo sacerdote",
+    "María Magdalena"
+   ]
+  },
+  {
+   "id": "MT28-D02",
+   "dif": "dificil",
+   "ref": "Mt 28:1",
+   "pregunta": "¿Quién acompañaba a María Magdalena, según Mateo?",
+   "explicacion": "Las dos habían visto dónde lo pusieron.",
+   "verificar": [
+    {
+     "ref": "28:1",
+     "contiene": [
+      "María Magdalena y la otra María"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La otra María",
+    "Marta",
+    "Elisabet",
+    "Rut"
+   ]
+  },
+  {
+   "id": "MT28-D03",
+   "dif": "dificil",
+   "ref": "Mt 28:2",
+   "pregunta": "¿Qué hubo cuando descendió el mensajero del cielo?",
+   "explicacion": "Sucedió al amanecer.",
+   "verificar": [
+    {
+     "ref": "28:2",
+     "contiene": [
+      "hubo un gran terremoto; porque un ángel del Señor"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un gran terremoto",
+    "Una lluvia de fuego",
+    "Un eclipse",
+    "Un canto en el cielo"
+   ]
+  },
+  {
+   "id": "MT28-D04",
+   "dif": "dificil",
+   "ref": "Mt 28:2",
+   "pregunta": "¿Dónde se sentó el mensajero celestial?",
+   "explicacion": "Antes la había removido.",
+   "verificar": [
+    {
+     "ref": "28:2",
+     "contiene": [
+      "removió la piedra, y se sentó sobre ella"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sobre la piedra",
+    "A la puerta de la ciudad",
+    "Junto al camino",
+    "Bajo un olivo"
+   ]
+  },
+  {
+   "id": "MT28-D05",
+   "dif": "dificil",
+   "ref": "Mt 28:3",
+   "pregunta": "¿Como qué era el aspecto del que descendió del cielo?",
+   "explicacion": "Asustó a los guardas.",
+   "verificar": [
+    {
+     "ref": "28:3",
+     "contiene": [
+      "Su aspecto era como un relámpago"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como un relámpago",
+    "Como una llama",
+    "Como una nube",
+    "Como una estrella"
+   ]
+  },
+  {
+   "id": "MT28-D06",
+   "dif": "dificil",
+   "ref": "Mt 28:3",
+   "pregunta": "¿Blanco como qué era su vestido? (una palabra)",
+   "explicacion": "Es la descripción del mensajero.",
+   "verificar": [
+    {
+     "ref": "28:3",
+     "contiene": [
+      "su vestido blanco como la nieve"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "nieve",
+    "la nieve",
+    "como la nieve"
+   ],
+   "mostrar": "Como la nieve"
+  },
+  {
+   "id": "MT28-D07",
+   "dif": "dificil",
+   "ref": "Mt 28:4",
+   "pregunta": "¿Cómo quedaron por el miedo los que vigilaban?",
+   "explicacion": "Habían temblado al verlo.",
+   "verificar": [
+    {
+     "ref": "28:4",
+     "contiene": [
+      "los guardas temblaron y se quedaron como muertos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como muertos",
+    "Como ciegos",
+    "Como niños",
+    "Como mudos"
+   ]
+  },
+  {
+   "id": "MT28-D08",
+   "dif": "dificil",
+   "ref": "Mt 28:6",
+   "pregunta": "¿Qué invitó el mensajero a ver a las mujeres?",
+   "explicacion": "Así comprobarían sus palabras.",
+   "verificar": [
+    {
+     "ref": "28:6",
+     "contiene": [
+      "Venid, ved el lugar donde fue puesto el Señor"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El lugar donde fue puesto el Señor",
+    "La piedra rota",
+    "Los lienzos del templo",
+    "El camino a Galilea"
+   ]
+  },
+  {
+   "id": "MT28-D09",
+   "dif": "dificil",
+   "ref": "Mt 28:10",
+   "pregunta": "¿Cómo llamó Jesús a los discípulos al enviarles aviso?",
+   "explicacion": "Las mujeres llevarían el mensaje.",
+   "verificar": [
+    {
+     "ref": "28:10",
+     "contiene": [
+      "id, dad las nuevas a mis hermanos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sus hermanos",
+    "Sus siervos",
+    "Sus hijos",
+    "Sus soldados"
+   ]
+  },
+  {
+   "id": "MT28-D10",
+   "dif": "dificil",
+   "ref": "Mt 28:11",
+   "pregunta": "¿A quiénes avisaron los de la guardia de lo ocurrido?",
+   "explicacion": "Fueron enseguida a la ciudad.",
+   "verificar": [
+    {
+     "ref": "28:11",
+     "contiene": [
+      "dieron aviso a los principales sacerdotes de todas las cosas que habían acontecido"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los principales sacerdotes",
+    "A Pilato",
+    "A Herodes",
+    "A los discípulos"
+   ]
+  },
+  {
+   "id": "MT28-D11",
+   "dif": "dificil",
+   "ref": "Mt 28:13",
+   "pregunta": "¿Qué dirían los soldados que hacían cuando se llevaron el cuerpo?",
+   "explicacion": "Formaba parte de la historia inventada.",
+   "verificar": [
+    {
+     "ref": "28:13",
+     "contiene": [
+      "estando nosotros dormidos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Dormir",
+    "Comer",
+    "Rezar",
+    "Pelear"
+   ]
+  },
+  {
+   "id": "MT28-D12",
+   "dif": "dificil",
+   "ref": "Mt 28:14",
+   "pregunta": "¿A quién prometieron persuadir los sacerdotes si se enteraba?",
+   "explicacion": "Así pondrían a salvo a los soldados.",
+   "verificar": [
+    {
+     "ref": "28:14",
+     "contiene": [
+      "si esto lo oyere el gobernador, nosotros le persuadiremos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al gobernador",
+    "Al César",
+    "Al centurión",
+    "A Herodes"
+   ]
+  },
+  {
+   "id": "MT28-D13",
+   "dif": "dificil",
+   "ref": "Mt 28:15",
+   "pregunta": "¿Entre quiénes se divulgó el dicho de los soldados?",
+   "explicacion": "Seguía circulando cuando se escribió el relato.",
+   "verificar": [
+    {
+     "ref": "28:15",
+     "contiene": [
+      "Este dicho se ha divulgado entre los judíos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Entre los judíos",
+    "Entre los romanos",
+    "Entre los griegos",
+    "Entre los samaritanos"
+   ]
+  },
+  {
+   "id": "MT28-D14",
+   "dif": "dificil",
+   "ref": "Mt 28:17",
+   "pregunta": "¿Qué hacían algunos cuando vieron a Jesús en el monte?",
+   "explicacion": "Los demás le adoraron.",
+   "verificar": [
+    {
+     "ref": "28:17",
+     "contiene": [
+      "le adoraron; pero algunos dudaban"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Dudaban",
+    "Lloraban",
+    "Huían",
+    "Cantaban"
+   ]
+  },
+  {
+   "id": "MT28-D15",
+   "dif": "dificil",
+   "ref": "Mt 28:19",
+   "pregunta": "¿En qué nombre hay que bautizar?",
+   "explicacion": "Es parte del encargo final.",
+   "verificar": [
+    {
+     "ref": "28:19",
+     "contiene": [
+      "bautizándolos en el nombre del Padre, y del Hijo, y del Espíritu Santo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Del Padre, del Hijo y del Espíritu Santo",
+    "De Abraham, Isaac y Jacob",
+    "De los doce apóstoles",
+    "De la ley y los profetas"
+   ]
+  },
+  {
+   "id": "MT28-D16",
+   "dif": "dificil",
+   "ref": "Mt 28:20",
+   "pregunta": "¿Qué hay que enseñar a guardar a los nuevos discípulos?",
+   "explicacion": "No basta con bautizarlos.",
+   "verificar": [
+    {
+     "ref": "28:20",
+     "contiene": [
+      "enseñándoles que guarden todas las cosas que os he mandado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Todo lo que Jesús mandó",
+    "Las fiestas de los romanos",
+    "Las tradiciones de los ancianos",
+    "Los secretos del templo"
+   ]
+  },
+  {
+   "id": "MT28-D17",
+   "dif": "dificil",
+   "ref": "Mt 28:20",
+   "pregunta": "¿Hasta cuándo estará Jesús con los suyos?",
+   "explicacion": "Con esa promesa termina el libro.",
+   "verificar": [
+    {
+     "ref": "28:20",
+     "contiene": [
+      "hasta el fin del mundo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hasta el fin del mundo",
+    "Hasta la próxima pascua",
+    "Hasta la caída de Roma",
+    "Hasta que envejezcan"
+   ]
+  }
+ ]
+}

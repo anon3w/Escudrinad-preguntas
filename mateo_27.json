@@ -1,0 +1,906 @@
+{
+ "libro": "Mateo",
+ "nivel": "Mateo 27",
+ "titulo": "La crucifixión de Jesús",
+ "capitulos": [
+  27
+ ],
+ "preguntas": [
+  {
+   "id": "MT27-F01",
+   "dif": "facil",
+   "ref": "Mt 27:5",
+   "pregunta": "¿Dónde arrojó Judas las monedas?",
+   "explicacion": "Después se fue.",
+   "verificar": [
+    {
+     "ref": "27:5",
+     "contiene": [
+      "arrojando las piezas de plata en el templo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el templo",
+    "En el río",
+    "En el campo",
+    "En la plaza"
+   ]
+  },
+  {
+   "id": "MT27-F02",
+   "dif": "facil",
+   "ref": "Mt 27:42",
+   "pregunta": "¿Qué pedían los que se burlaban para creer en Jesús?",
+   "explicacion": "Decían que no podía salvarse a sí mismo.",
+   "verificar": [
+    {
+     "ref": "27:42",
+     "contiene": [
+      "descienda ahora de la cruz, y creeremos en él"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que descendiera de la cruz",
+    "Que hiciera llover",
+    "Que llamara a los ángeles",
+    "Que hablara en griego"
+   ]
+  },
+  {
+   "id": "MT27-F03",
+   "dif": "facil",
+   "ref": "Mt 27:50",
+   "pregunta": "¿Qué hizo Jesús después de clamar otra vez a gran voz?",
+   "explicacion": "Entonces ocurrieron grandes señales.",
+   "verificar": [
+    {
+     "ref": "27:50",
+     "contiene": [
+      "otra vez clamado a gran voz, entregó el espíritu"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Entregó el espíritu",
+    "Pidió agua",
+    "Descendió de la cruz",
+    "Llamó a Pedro"
+   ]
+  },
+  {
+   "id": "MT27-F04",
+   "dif": "facil",
+   "ref": "Mt 27:26",
+   "pregunta": "¿Qué hizo el gobernador con Jesús antes de entregarlo?",
+   "explicacion": "Soltó en su lugar a otro preso.",
+   "verificar": [
+    {
+     "ref": "27:26",
+     "contiene": [
+      "habiendo azotado a Jesús, le entregó para ser crucificado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo mandó azotar",
+    "Lo vistió de blanco",
+    "Le dio de comer",
+    "Lo envió a Galilea"
+   ]
+  },
+  {
+   "id": "MT27-F05",
+   "dif": "facil",
+   "ref": "Mt 27:2",
+   "pregunta": "¿A qué gobernador entregaron a Jesús?",
+   "explicacion": "Lo llevaron atado.",
+   "verificar": [
+    {
+     "ref": "27:2",
+     "contiene": [
+      "le entregaron a Poncio Pilato, el gobernador"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A Poncio Pilato",
+    "A Félix",
+    "A Festo",
+    "A Cirenio"
+   ]
+  },
+  {
+   "id": "MT27-F06",
+   "dif": "facil",
+   "ref": "Mt 27:3",
+   "pregunta": "¿Qué hizo Judas con las piezas de plata?",
+   "explicacion": "Estaba arrepentido.",
+   "verificar": [
+    {
+     "ref": "27:3",
+     "contiene": [
+      "devolvió arrepentido las treinta piezas de plata"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las devolvió",
+    "Las gastó",
+    "Las enterró",
+    "Las dio a los pobres"
+   ]
+  },
+  {
+   "id": "MT27-F07",
+   "dif": "facil",
+   "ref": "Mt 27:11",
+   "pregunta": "¿Qué preguntó el gobernador a Jesús?",
+   "explicacion": "Jesús respondió: «Tú lo dices».",
+   "verificar": [
+    {
+     "ref": "27:11",
+     "contiene": [
+      "¿Eres tú el Rey de los judíos?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Si era el Rey de los judíos",
+    "Si era profeta",
+    "De dónde venía",
+    "Si pagaba tributo"
+   ]
+  },
+  {
+   "id": "MT27-F08",
+   "dif": "facil",
+   "ref": "Mt 27:16",
+   "pregunta": "¿Cómo se llamaba el preso famoso? (un nombre)",
+   "explicacion": "Era costumbre soltar a uno en la fiesta.",
+   "verificar": [
+    {
+     "ref": "27:16",
+     "contiene": [
+      "un preso famoso llamado Barrabás"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "barrabas"
+   ],
+   "mostrar": "Barrabás"
+  },
+  {
+   "id": "MT27-F09",
+   "dif": "facil",
+   "ref": "Mt 27:22",
+   "pregunta": "¿Qué pidió la multitud para Jesús?",
+   "explicacion": "Los sacerdotes la habían persuadido.",
+   "verificar": [
+    {
+     "ref": "27:22",
+     "contiene": [
+      "Todos le dijeron: ¡Sea crucificado!"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que fuera crucificado",
+    "Que fuera soltado",
+    "Que fuera desterrado",
+    "Que fuera encarcelado"
+   ]
+  },
+  {
+   "id": "MT27-F10",
+   "dif": "facil",
+   "ref": "Mt 27:24",
+   "pregunta": "¿Qué hizo el gobernador delante del pueblo?",
+   "explicacion": "Se declaró inocente de aquella sangre.",
+   "verificar": [
+    {
+     "ref": "27:24",
+     "contiene": [
+      "tomó agua y se lavó las manos delante del pueblo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se lavó las manos",
+    "Rasgó sus vestidos",
+    "Se quitó la corona",
+    "Rompió su vara"
+   ]
+  },
+  {
+   "id": "MT27-F11",
+   "dif": "facil",
+   "ref": "Mt 27:29",
+   "pregunta": "¿Qué pusieron los soldados sobre la cabeza de Jesús?",
+   "explicacion": "Se burlaban de él.",
+   "verificar": [
+    {
+     "ref": "27:29",
+     "contiene": [
+      "pusieron sobre su cabeza una corona tejida de espinas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Una corona de espinas",
+    "Un casco de hierro",
+    "Un velo negro",
+    "Una guirnalda de flores"
+   ]
+  },
+  {
+   "id": "MT27-F12",
+   "dif": "facil",
+   "ref": "Mt 27:32",
+   "pregunta": "¿Cómo se llamaba el hombre obligado a llevar la cruz? (un nombre)",
+   "explicacion": "Lo hallaron al salir.",
+   "verificar": [
+    {
+     "ref": "27:32",
+     "contiene": [
+      "un hombre de Cirene que se llamaba Simón; a éste obligaron a que llevase la cruz"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "simon",
+    "simon de cirene"
+   ],
+   "mostrar": "Simón"
+  },
+  {
+   "id": "MT27-F13",
+   "dif": "facil",
+   "ref": "Mt 27:33",
+   "pregunta": "¿Cómo se llama el lugar donde crucificaron a Jesús?",
+   "explicacion": "Tiene un significado muy concreto.",
+   "verificar": [
+    {
+     "ref": "27:33",
+     "contiene": [
+      "un lugar llamado Gólgota"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Gólgota",
+    "Getsemaní",
+    "Betania",
+    "Betesda"
+   ]
+  },
+  {
+   "id": "MT27-F14",
+   "dif": "facil",
+   "ref": "Mt 27:35",
+   "pregunta": "¿Qué hicieron con los vestidos de Jesús?",
+   "explicacion": "Se cumplió lo dicho por el profeta.",
+   "verificar": [
+    {
+     "ref": "27:35",
+     "contiene": [
+      "repartieron entre sí sus vestidos, echando suertes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los repartieron echando suertes",
+    "Los quemaron",
+    "Los dieron a su madre",
+    "Los llevaron al templo"
+   ]
+  },
+  {
+   "id": "MT27-F15",
+   "dif": "facil",
+   "ref": "Mt 27:38",
+   "pregunta": "¿Quiénes fueron crucificados con Jesús?",
+   "explicacion": "Uno estaba a cada lado.",
+   "verificar": [
+    {
+     "ref": "27:38",
+     "contiene": [
+      "crucificaron con él a dos ladrones"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Dos ladrones",
+    "Dos soldados",
+    "Dos discípulos",
+    "Dos profetas"
+   ]
+  },
+  {
+   "id": "MT27-F16",
+   "dif": "facil",
+   "ref": "Mt 27:45",
+   "pregunta": "¿Qué hubo sobre toda la tierra desde la hora sexta?",
+   "explicacion": "Duraron hasta la hora novena.",
+   "verificar": [
+    {
+     "ref": "27:45",
+     "contiene": [
+      "desde la hora sexta hubo tinieblas sobre toda la tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tinieblas",
+    "Lluvia",
+    "Silencio",
+    "Nieve"
+   ]
+  },
+  {
+   "id": "MT27-F17",
+   "dif": "facil",
+   "ref": "Mt 27:51",
+   "pregunta": "¿Qué se rasgó de arriba abajo?",
+   "explicacion": "También tembló la tierra.",
+   "verificar": [
+    {
+     "ref": "27:51",
+     "contiene": [
+      "el velo del templo se rasgó en dos, de arriba abajo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El velo del templo",
+    "El manto del rey",
+    "La puerta de la ciudad",
+    "El libro de la ley"
+   ]
+  },
+  {
+   "id": "MT27-F18",
+   "dif": "facil",
+   "ref": "Mt 27:54",
+   "pregunta": "¿Qué dijo el centurión al ver lo sucedido?",
+   "explicacion": "Todos temieron en gran manera.",
+   "verificar": [
+    {
+     "ref": "27:54",
+     "contiene": [
+      "Verdaderamente éste era Hijo de Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que verdaderamente era Hijo de Dios",
+    "Que todo era un engaño",
+    "Que debían huir",
+    "Que llamaran a Pilato"
+   ]
+  },
+  {
+   "id": "MT27-F19",
+   "dif": "facil",
+   "ref": "Mt 27:57",
+   "pregunta": "¿Quién pidió el cuerpo de Jesús para sepultarlo?",
+   "explicacion": "Era rico y discípulo de Jesús.",
+   "verificar": [
+    {
+     "ref": "27:57",
+     "contiene": [
+      "un hombre rico de Arimatea, llamado José"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "José de Arimatea",
+    "Simón Pedro",
+    "Mateo",
+    "Jacobo"
+   ]
+  },
+  {
+   "id": "MT27-F20",
+   "dif": "facil",
+   "ref": "Mt 27:60",
+   "pregunta": "¿Qué puso José a la entrada del sepulcro?",
+   "explicacion": "La hizo rodar.",
+   "verificar": [
+    {
+     "ref": "27:60",
+     "contiene": [
+      "hacer rodar una gran piedra a la entrada del sepulcro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Una gran piedra",
+    "Una puerta de madera",
+    "Una lámpara",
+    "Una cadena"
+   ]
+  },
+  {
+   "id": "MT27-F21",
+   "dif": "facil",
+   "ref": "Mt 27:66",
+   "pregunta": "¿Cómo aseguraron el sepulcro?",
+   "explicacion": "Lo hicieron los principales sacerdotes y los fariseos.",
+   "verificar": [
+    {
+     "ref": "27:66",
+     "contiene": [
+      "aseguraron el sepulcro, sellando la piedra y poniendo la guardia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sellando la piedra y con guardia",
+    "Con una cerca de espinas",
+    "Tapándolo con tierra",
+    "Con perros guardianes"
+   ]
+  },
+  {
+   "id": "MT27-D01",
+   "dif": "dificil",
+   "ref": "Mt 27:4",
+   "pregunta": "¿Qué confesó Judas haber entregado?",
+   "explicacion": "Los sacerdotes no quisieron saber nada.",
+   "verificar": [
+    {
+     "ref": "27:4",
+     "contiene": [
+      "Yo he pecado entregando sangre inocente"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sangre inocente",
+    "Un falso rey",
+    "La plata del templo",
+    "A su propio hermano"
+   ]
+  },
+  {
+   "id": "MT27-D02",
+   "dif": "dificil",
+   "ref": "Mt 27:6",
+   "pregunta": "¿Por qué no echaron las monedas en el tesoro de las ofrendas?",
+   "explicacion": "Decían que no era lícito.",
+   "verificar": [
+    {
+     "ref": "27:6",
+     "contiene": [
+      "No es lícito echarlas en el tesoro de las ofrendas, porque es precio de sangre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque eran precio de sangre",
+    "Porque eran falsas",
+    "Porque eran pocas",
+    "Porque eran romanas"
+   ]
+  },
+  {
+   "id": "MT27-D03",
+   "dif": "dificil",
+   "ref": "Mt 27:7",
+   "pregunta": "¿Qué compraron los sacerdotes con las monedas?",
+   "explicacion": "Serviría para enterrar extranjeros.",
+   "verificar": [
+    {
+     "ref": "27:7",
+     "contiene": [
+      "compraron con ellas el campo del alfarero"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El campo del alfarero",
+    "Una viña",
+    "Un sepulcro nuevo",
+    "Corderos para la pascua"
+   ]
+  },
+  {
+   "id": "MT27-D04",
+   "dif": "dificil",
+   "ref": "Mt 27:9",
+   "pregunta": "¿Qué profeta se cita al hablar de las piezas de plata? (un nombre)",
+   "explicacion": "Mateo ve cumplidas sus palabras.",
+   "verificar": [
+    {
+     "ref": "27:9",
+     "contiene": [
+      "lo dicho por el profeta Jeremías"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jeremias"
+   ],
+   "mostrar": "Jeremías"
+  },
+  {
+   "id": "MT27-D05",
+   "dif": "dificil",
+   "ref": "Mt 27:14",
+   "pregunta": "¿De qué se maravillaba el gobernador?",
+   "explicacion": "Muchos testificaban contra él.",
+   "verificar": [
+    {
+     "ref": "27:14",
+     "contiene": [
+      "no le respondió ni una palabra; de tal manera que el gobernador se maravillaba mucho"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De que Jesús no respondiera",
+    "De que Jesús llorara",
+    "De que Jesús huyera",
+    "De que Jesús riera"
+   ]
+  },
+  {
+   "id": "MT27-D06",
+   "dif": "dificil",
+   "ref": "Mt 27:18",
+   "pregunta": "¿Por qué sabía el gobernador que habían entregado a Jesús?",
+   "explicacion": "Aun así cedió ante la multitud.",
+   "verificar": [
+    {
+     "ref": "27:18",
+     "contiene": [
+      "sabía que por envidia le habían entregado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por envidia",
+    "Por dinero",
+    "Por error",
+    "Por miedo a Roma"
+   ]
+  },
+  {
+   "id": "MT27-D07",
+   "dif": "dificil",
+   "ref": "Mt 27:19",
+   "pregunta": "¿Quién avisó al gobernador de que no tuviera que ver con aquel justo?",
+   "explicacion": "Había padecido mucho en sueños.",
+   "verificar": [
+    {
+     "ref": "27:19",
+     "contiene": [
+      "su mujer le mandó decir: No tengas nada que ver con ese justo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su mujer",
+    "Su siervo",
+    "Un centurión",
+    "Un sacerdote"
+   ]
+  },
+  {
+   "id": "MT27-D08",
+   "dif": "dificil",
+   "ref": "Mt 27:25",
+   "pregunta": "¿Sobre quiénes pidió el pueblo que fuera la sangre de Jesús?",
+   "explicacion": "Respondieron así al gobernador.",
+   "verificar": [
+    {
+     "ref": "27:25",
+     "contiene": [
+      "Su sangre sea sobre nosotros, y sobre nuestros hijos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sobre ellos y sus hijos",
+    "Sobre los sacerdotes",
+    "Sobre los romanos",
+    "Sobre los discípulos"
+   ]
+  },
+  {
+   "id": "MT27-D09",
+   "dif": "dificil",
+   "ref": "Mt 27:27",
+   "pregunta": "¿Adónde llevaron los soldados a Jesús para burlarse de él?",
+   "explicacion": "Reunieron a toda la compañía.",
+   "verificar": [
+    {
+     "ref": "27:27",
+     "contiene": [
+      "llevaron a Jesús al pretorio"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al pretorio",
+    "Al templo",
+    "A la plaza",
+    "A la torre"
+   ]
+  },
+  {
+   "id": "MT27-D10",
+   "dif": "dificil",
+   "ref": "Mt 27:28",
+   "pregunta": "¿De qué color era el manto que echaron encima de Jesús, según Mateo?",
+   "explicacion": "Era parte de la burla.",
+   "verificar": [
+    {
+     "ref": "27:28",
+     "contiene": [
+      "le echaron encima un manto de escarlata"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Escarlata",
+    "Blanco",
+    "Negro",
+    "Azul"
+   ]
+  },
+  {
+   "id": "MT27-D11",
+   "dif": "dificil",
+   "ref": "Mt 27:29",
+   "pregunta": "¿Qué pusieron los soldados en la mano derecha de Jesús?",
+   "explicacion": "Después lo golpearon con ella.",
+   "verificar": [
+    {
+     "ref": "27:29",
+     "contiene": [
+      "y una caña en su mano derecha"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Una caña",
+    "Una espada",
+    "Una antorcha",
+    "Un libro"
+   ]
+  },
+  {
+   "id": "MT27-D12",
+   "dif": "dificil",
+   "ref": "Mt 27:33",
+   "pregunta": "¿Qué significa el nombre del lugar de la crucifixión?",
+   "explicacion": "Mateo lo traduce.",
+   "verificar": [
+    {
+     "ref": "27:33",
+     "contiene": [
+      "que significa: Lugar de la Calavera"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lugar de la Calavera",
+    "Monte de la Cruz",
+    "Campo de los Olivos",
+    "Valle del Llanto"
+   ]
+  },
+  {
+   "id": "MT27-D13",
+   "dif": "dificil",
+   "ref": "Mt 27:34",
+   "pregunta": "¿Con qué estaba mezclado el vinagre que le dieron?",
+   "explicacion": "Jesús lo probó y no quiso beberlo.",
+   "verificar": [
+    {
+     "ref": "27:34",
+     "contiene": [
+      "le dieron a beber vinagre mezclado con hiel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con hiel",
+    "Con miel",
+    "Con agua",
+    "Con aceite"
+   ]
+  },
+  {
+   "id": "MT27-D14",
+   "dif": "dificil",
+   "ref": "Mt 27:37",
+   "pregunta": "¿Qué se escribió sobre la cabeza de Jesús?",
+   "explicacion": "Era la causa de su condena.",
+   "verificar": [
+    {
+     "ref": "27:37",
+     "contiene": [
+      "ESTE ES JESÚS, EL REY DE LOS JUDÍOS"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que era el Rey de los judíos",
+    "Que era un blasfemo",
+    "Que era de Galilea",
+    "Que era un profeta"
+   ]
+  },
+  {
+   "id": "MT27-D15",
+   "dif": "dificil",
+   "ref": "Mt 27:46",
+   "pregunta": "¿Qué significa «Elí, Elí, ¿lama sabactani?»?",
+   "explicacion": "Lo clamó cerca de la hora novena.",
+   "verificar": [
+    {
+     "ref": "27:46",
+     "contiene": [
+      "Dios mío, Dios mío, ¿por qué me has desamparado?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Dios mío, ¿por qué me has desamparado?",
+    "Padre, perdónalos",
+    "Señor, recibe mi vida",
+    "Dios mío, ven pronto"
+   ]
+  },
+  {
+   "id": "MT27-D16",
+   "dif": "dificil",
+   "ref": "Mt 27:47",
+   "pregunta": "¿A quién creyeron algunos que llamaba Jesús? (un nombre)",
+   "explicacion": "Quisieron ver si venía a librarlo.",
+   "verificar": [
+    {
+     "ref": "27:47",
+     "contiene": [
+      "A Elías llama éste"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "elias",
+    "a elias"
+   ],
+   "mostrar": "A Elías"
+  },
+  {
+   "id": "MT27-D17",
+   "dif": "dificil",
+   "ref": "Mt 27:52",
+   "pregunta": "¿Qué se abrió con el terremoto?",
+   "explicacion": "Muchos santos se levantaron.",
+   "verificar": [
+    {
+     "ref": "27:52",
+     "contiene": [
+      "se abrieron los sepulcros, y muchos cuerpos de santos que habían dormido, se levantaron"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los sepulcros",
+    "Las cárceles",
+    "Las puertas del templo",
+    "Los pozos"
+   ]
+  },
+  {
+   "id": "MT27-D18",
+   "dif": "dificil",
+   "ref": "Mt 27:56",
+   "pregunta": "¿Cuál de estas mujeres miraba de lejos la crucifixión, según Mateo?",
+   "explicacion": "Habían seguido a Jesús desde Galilea.",
+   "verificar": [
+    {
+     "ref": "27:56",
+     "contiene": [
+      "entre las cuales estaban María Magdalena, María la madre de Jacobo y de José"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "María Magdalena",
+    "Elisabet",
+    "La suegra de Pedro",
+    "La mujer de Pilato"
+   ]
+  },
+  {
+   "id": "MT27-D19",
+   "dif": "dificil",
+   "ref": "Mt 27:59",
+   "pregunta": "¿En qué envolvió José el cuerpo de Jesús?",
+   "explicacion": "Lo puso en un sepulcro nuevo.",
+   "verificar": [
+    {
+     "ref": "27:59",
+     "contiene": [
+      "lo envolvió en una sábana limpia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En una sábana limpia",
+    "En su manto",
+    "En pieles",
+    "En hojas de palma"
+   ]
+  },
+  {
+   "id": "MT27-D20",
+   "dif": "dificil",
+   "ref": "Mt 27:64",
+   "pregunta": "¿Qué temían los sacerdotes que hicieran los discípulos?",
+   "explicacion": "Por eso pidieron asegurar el sepulcro.",
+   "verificar": [
+    {
+     "ref": "27:64",
+     "contiene": [
+      "no sea que vengan sus discípulos de noche, y lo hurten"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hurtar el cuerpo",
+    "Atacar a Pilato",
+    "Quemar el templo",
+    "Liberar a los presos"
+   ]
+  }
+ ]
+}

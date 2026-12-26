@@ -1,0 +1,823 @@
+{
+ "libro": "Mateo",
+ "nivel": "Mateo 18",
+ "titulo": "Los pequeños, la oveja perdida y el perdón",
+ "capitulos": [
+  18
+ ],
+ "preguntas": [
+  {
+   "id": "MT18-F01",
+   "dif": "facil",
+   "ref": "Mt 18:7",
+   "pregunta": "¿De quién dijo Jesús «¡ay!» al hablar de los tropiezos?",
+   "explicacion": "Es necesario que vengan, pero hay un responsable.",
+   "verificar": [
+    {
+     "ref": "18:7",
+     "contiene": [
+      "¡ay de aquel hombre por quien viene el tropiezo!"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De aquel por quien vienen",
+    "De los que tropiezan",
+    "De los niños",
+    "De los ángeles"
+   ]
+  },
+  {
+   "id": "MT18-F02",
+   "dif": "facil",
+   "ref": "Mt 18:26",
+   "pregunta": "¿Qué pidió el siervo a su señor?",
+   "explicacion": "Prometió pagarlo todo.",
+   "verificar": [
+    {
+     "ref": "18:26",
+     "contiene": [
+      "Señor, ten paciencia conmigo, y yo te lo pagaré todo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Paciencia",
+    "Más dinero",
+    "Un trabajo nuevo",
+    "Un testigo"
+   ]
+  },
+  {
+   "id": "MT18-F03",
+   "dif": "facil",
+   "ref": "Mt 18:15",
+   "pregunta": "¿Qué se gana si escucha la corrección el que pecó?",
+   "explicacion": "Ese es el fin de hablar con él.",
+   "verificar": [
+    {
+     "ref": "18:15",
+     "contiene": [
+      "si te oyere, has ganado a tu hermano"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al hermano",
+    "Una recompensa",
+    "Un testigo",
+    "La paz del pueblo"
+   ]
+  },
+  {
+   "id": "MT18-F04",
+   "dif": "facil",
+   "ref": "Mt 18:1",
+   "pregunta": "¿Qué preguntaron los discípulos sobre el reino de los cielos?",
+   "explicacion": "Jesús respondió con un ejemplo vivo.",
+   "verificar": [
+    {
+     "ref": "18:1",
+     "contiene": [
+      "¿Quién es el mayor en el reino de los cielos?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Quién es el mayor",
+    "Dónde está",
+    "Cuándo llegará",
+    "Cuántos entrarán"
+   ]
+  },
+  {
+   "id": "MT18-F05",
+   "dif": "facil",
+   "ref": "Mt 18:2",
+   "pregunta": "¿A quién puso Jesús en medio de los discípulos?",
+   "explicacion": "Lo usó para enseñar humildad.",
+   "verificar": [
+    {
+     "ref": "18:2",
+     "contiene": [
+      "llamando Jesús a un niño, lo puso en medio de ellos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A un niño",
+    "A un anciano",
+    "A un pobre",
+    "A un soldado"
+   ]
+  },
+  {
+   "id": "MT18-F06",
+   "dif": "facil",
+   "ref": "Mt 18:3",
+   "pregunta": "¿Como quiénes hay que hacerse para entrar en el reino?",
+   "explicacion": "También hay que volverse, es decir, cambiar.",
+   "verificar": [
+    {
+     "ref": "18:3",
+     "contiene": [
+      "si no os volvéis y os hacéis como niños"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como niños",
+    "Como sabios",
+    "Como reyes",
+    "Como levitas"
+   ]
+  },
+  {
+   "id": "MT18-F07",
+   "dif": "facil",
+   "ref": "Mt 18:4",
+   "pregunta": "Según Jesús, ¿quién tiene el lugar más alto en el reino?",
+   "explicacion": "Es lo contrario de lo que se esperaba.",
+   "verificar": [
+    {
+     "ref": "18:4",
+     "contiene": [
+      "cualquiera que se humille como este niño, ése es el mayor"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El que se humilla",
+    "El que más sabe",
+    "El que más tiene",
+    "El más anciano"
+   ]
+  },
+  {
+   "id": "MT18-F08",
+   "dif": "facil",
+   "ref": "Mt 18:12",
+   "pregunta": "¿Cuántas ovejas tenía el hombre de la parábola? (escribe el número)",
+   "explicacion": "Una de ellas se descarrió.",
+   "verificar": [
+    {
+     "ref": "18:12",
+     "contiene": [
+      "Si un hombre tiene cien ovejas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "100",
+    "cien",
+    "cien ovejas"
+   ],
+   "mostrar": "Cien"
+  },
+  {
+   "id": "MT18-F09",
+   "dif": "facil",
+   "ref": "Mt 18:12",
+   "pregunta": "¿Qué hace el hombre al perder una oveja?",
+   "explicacion": "Deja las demás por ella.",
+   "verificar": [
+    {
+     "ref": "18:12",
+     "contiene": [
+      "va por los montes a buscar la que se había descarriado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Va a buscarla por los montes",
+    "La da por perdida",
+    "Compra otra",
+    "Envía a sus siervos"
+   ]
+  },
+  {
+   "id": "MT18-F10",
+   "dif": "facil",
+   "ref": "Mt 18:13",
+   "pregunta": "¿Qué siente el hombre al encontrar la oveja?",
+   "explicacion": "Es mayor que por las que no se perdieron.",
+   "verificar": [
+    {
+     "ref": "18:13",
+     "contiene": [
+      "se regocija más por aquélla"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Regocijo",
+    "Enojo",
+    "Cansancio",
+    "Tristeza"
+   ]
+  },
+  {
+   "id": "MT18-F11",
+   "dif": "facil",
+   "ref": "Mt 18:15",
+   "pregunta": "¿Cómo se debe reprender primero al hermano que peca?",
+   "explicacion": "Si escucha, se ha ganado al hermano.",
+   "verificar": [
+    {
+     "ref": "18:15",
+     "contiene": [
+      "repréndele estando tú y él solos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A solas con él",
+    "Delante de todos",
+    "Por medio de una carta",
+    "Ante un juez"
+   ]
+  },
+  {
+   "id": "MT18-F12",
+   "dif": "facil",
+   "ref": "Mt 18:20",
+   "pregunta": "¿Cuántos bastan para que Jesús esté en medio de ellos?",
+   "explicacion": "Es una promesa a los que se reúnen.",
+   "verificar": [
+    {
+     "ref": "18:20",
+     "contiene": [
+      "donde están dos o tres congregados en mi nombre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Dos o tres congregados en su nombre",
+    "Al menos doce",
+    "Diez varones",
+    "Toda la sinagoga"
+   ]
+  },
+  {
+   "id": "MT18-F13",
+   "dif": "facil",
+   "ref": "Mt 18:21",
+   "pregunta": "¿Quién preguntó cuántas veces debía perdonar? (un nombre)",
+   "explicacion": "Propuso él mismo un número.",
+   "verificar": [
+    {
+     "ref": "18:21",
+     "contiene": [
+      "se le acercó Pedro y le dijo: Señor, ¿cuántas veces perdonaré a mi hermano"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "pedro",
+    "simon pedro"
+   ],
+   "mostrar": "Pedro"
+  },
+  {
+   "id": "MT18-F14",
+   "dif": "facil",
+   "ref": "Mt 18:22",
+   "pregunta": "¿Cuántas veces hay que perdonar, según Jesús?",
+   "explicacion": "Era mucho más de lo propuesto.",
+   "verificar": [
+    {
+     "ref": "18:22",
+     "contiene": [
+      "no te digo hasta siete, sino aun hasta setenta veces siete"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Setenta veces siete",
+    "Siete veces",
+    "Doce veces",
+    "Tres veces"
+   ]
+  },
+  {
+   "id": "MT18-F15",
+   "dif": "facil",
+   "ref": "Mt 18:23",
+   "pregunta": "¿Quién quiso hacer cuentas con sus siervos?",
+   "explicacion": "Es una parábola sobre el perdón.",
+   "verificar": [
+    {
+     "ref": "18:23",
+     "contiene": [
+      "semejante a un rey que quiso hacer cuentas con sus siervos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un rey",
+    "Un mercader",
+    "Un sacerdote",
+    "Un pescador"
+   ]
+  },
+  {
+   "id": "MT18-F16",
+   "dif": "facil",
+   "ref": "Mt 18:27",
+   "pregunta": "¿Qué hizo el señor cuando el siervo le suplicó?",
+   "explicacion": "Fue movido a misericordia.",
+   "verificar": [
+    {
+     "ref": "18:27",
+     "contiene": [
+      "le soltó y le perdonó la deuda"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Le perdonó la deuda",
+    "Lo mandó azotar",
+    "Le dio otro año",
+    "Le quitó su casa"
+   ]
+  },
+  {
+   "id": "MT18-F17",
+   "dif": "facil",
+   "ref": "Mt 18:30",
+   "pregunta": "¿Qué hizo el siervo perdonado con su consiervo?",
+   "explicacion": "No tuvo misericordia.",
+   "verificar": [
+    {
+     "ref": "18:30",
+     "contiene": [
+      "fue y le echó en la cárcel, hasta que pagase la deuda"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo echó en la cárcel",
+    "Le perdonó también",
+    "Le prestó dinero",
+    "Lo invitó a comer"
+   ]
+  },
+  {
+   "id": "MT18-F18",
+   "dif": "facil",
+   "ref": "Mt 18:35",
+   "pregunta": "¿Cómo hay que perdonar al hermano?",
+   "explicacion": "Es la enseñanza final de la parábola.",
+   "verificar": [
+    {
+     "ref": "18:35",
+     "contiene": [
+      "si no perdonáis de todo corazón cada uno a su hermano sus ofensas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De todo corazón",
+    "Solo de palabra",
+    "Delante de testigos",
+    "Una vez al año"
+   ]
+  },
+  {
+   "id": "MT18-F19",
+   "dif": "facil",
+   "ref": "Mt 18:32",
+   "pregunta": "¿Cómo llamó su señor al siervo que no perdonó?",
+   "explicacion": "Le recordó cuánto le había perdonado.",
+   "verificar": [
+    {
+     "ref": "18:32",
+     "contiene": [
+      "Siervo malvado, toda aquella deuda te perdoné"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Siervo malvado",
+    "Siervo fiel",
+    "Siervo inútil",
+    "Siervo pobre"
+   ]
+  },
+  {
+   "id": "MT18-D01",
+   "dif": "dificil",
+   "ref": "Mt 18:28",
+   "pregunta": "¿Qué le hacía el siervo perdonado a su consiervo?",
+   "explicacion": "Le exigía el pago.",
+   "verificar": [
+    {
+     "ref": "18:28",
+     "contiene": [
+      "asiendo de él, le ahogaba, diciendo: Págame"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Le ahogaba",
+    "Le escupía",
+    "Le cantaba",
+    "Le ataba las manos"
+   ]
+  },
+  {
+   "id": "MT18-D02",
+   "dif": "dificil",
+   "ref": "Mt 18:9",
+   "pregunta": "¿Qué manda Jesús hacer si el ojo es ocasión de caer?",
+   "explicacion": "Es mejor entrar en la vida con un solo ojo.",
+   "verificar": [
+    {
+     "ref": "18:9",
+     "contiene": [
+      "si tu ojo te es ocasión de caer, sácalo y échalo de ti"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sacarlo",
+    "Cubrirlo",
+    "Lavarlo",
+    "Cerrarlo"
+   ]
+  },
+  {
+   "id": "MT18-D03",
+   "dif": "dificil",
+   "ref": "Mt 18:5",
+   "pregunta": "¿A quién recibe el que recibe a un niño en nombre de Jesús?",
+   "explicacion": "Muestra el valor de los pequeños.",
+   "verificar": [
+    {
+     "ref": "18:5",
+     "contiene": [
+      "cualquiera que reciba en mi nombre a un niño como este, a mí me recibe"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A Jesús",
+    "A los ángeles",
+    "A los profetas",
+    "A Abraham"
+   ]
+  },
+  {
+   "id": "MT18-D04",
+   "dif": "dificil",
+   "ref": "Mt 18:6",
+   "pregunta": "¿Qué se le colgaría al cuello al que hace tropezar a un pequeño?",
+   "explicacion": "Sería mejor que hacer ese mal.",
+   "verificar": [
+    {
+     "ref": "18:6",
+     "contiene": [
+      "se le colgase al cuello una piedra de molino de asno"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Una piedra de molino",
+    "Una cadena de hierro",
+    "Un yugo de madera",
+    "Un saco de arena"
+   ]
+  },
+  {
+   "id": "MT18-D05",
+   "dif": "dificil",
+   "ref": "Mt 18:8",
+   "pregunta": "¿Qué es mejor que ser echado con dos manos en el fuego eterno?",
+   "explicacion": "Habla de cortar lo que hace caer.",
+   "verificar": [
+    {
+     "ref": "18:8",
+     "contiene": [
+      "mejor te es entrar en la vida cojo o manco"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Entrar en la vida manco",
+    "Vivir en el desierto",
+    "Quedarse dormido",
+    "Perder las riquezas"
+   ]
+  },
+  {
+   "id": "MT18-D06",
+   "dif": "dificil",
+   "ref": "Mt 18:10",
+   "pregunta": "¿Qué ven siempre los ángeles de los pequeños?",
+   "explicacion": "Por eso no hay que menospreciarlos.",
+   "verificar": [
+    {
+     "ref": "18:10",
+     "contiene": [
+      "sus ángeles en los cielos ven siempre el rostro de mi Padre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El rostro del Padre",
+    "Las obras de los hombres",
+    "El trono de David",
+    "Las puertas del cielo"
+   ]
+  },
+  {
+   "id": "MT18-D07",
+   "dif": "dificil",
+   "ref": "Mt 18:11",
+   "pregunta": "¿Para qué ha venido el Hijo del Hombre, según lo dicho sobre los pequeños?",
+   "explicacion": "Después contó la parábola de la oveja.",
+   "verificar": [
+    {
+     "ref": "18:11",
+     "contiene": [
+      "ha venido para salvar lo que se había perdido"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para salvar lo que se había perdido",
+    "Para contar al pueblo",
+    "Para reedificar el templo",
+    "Para repartir la tierra"
+   ]
+  },
+  {
+   "id": "MT18-D08",
+   "dif": "dificil",
+   "ref": "Mt 18:12",
+   "pregunta": "¿Cuántas ovejas quedan mientras se busca la descarriada? (escribe el número)",
+   "explicacion": "El hombre las deja por un tiempo.",
+   "verificar": [
+    {
+     "ref": "18:12",
+     "contiene": [
+      "¿no deja las noventa y nueve"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "99",
+    "noventa y nueve",
+    "las noventa y nueve"
+   ],
+   "mostrar": "Noventa y nueve"
+  },
+  {
+   "id": "MT18-D09",
+   "dif": "dificil",
+   "ref": "Mt 18:14",
+   "pregunta": "¿Qué no es la voluntad del Padre?",
+   "explicacion": "Es la lección de la oveja.",
+   "verificar": [
+    {
+     "ref": "18:14",
+     "contiene": [
+      "que se pierda uno de estos pequeños"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que se pierda uno de los pequeños",
+    "Que se busque a los perdidos",
+    "Que se perdone siempre",
+    "Que se reciba a los niños"
+   ]
+  },
+  {
+   "id": "MT18-D10",
+   "dif": "dificil",
+   "ref": "Mt 18:16",
+   "pregunta": "¿A cuántos hay que llevar si el hermano no escucha a solas?",
+   "explicacion": "Servirán de testigos.",
+   "verificar": [
+    {
+     "ref": "18:16",
+     "contiene": [
+      "toma aún contigo a uno o dos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A uno o dos",
+    "A siete",
+    "A doce",
+    "A toda la familia"
+   ]
+  },
+  {
+   "id": "MT18-D11",
+   "dif": "dificil",
+   "ref": "Mt 18:17",
+   "pregunta": "¿A quién se dice el asunto si no oye a los testigos?",
+   "explicacion": "Es el último paso.",
+   "verificar": [
+    {
+     "ref": "18:17",
+     "contiene": [
+      "Si no los oyere a ellos, dilo a la iglesia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A la iglesia",
+    "Al gobernador",
+    "Al sumo sacerdote",
+    "Al rey"
+   ]
+  },
+  {
+   "id": "MT18-D12",
+   "dif": "dificil",
+   "ref": "Mt 18:17",
+   "pregunta": "¿Por quién se tendrá al que no oiga a nadie?",
+   "explicacion": "Ha rechazado toda corrección.",
+   "verificar": [
+    {
+     "ref": "18:17",
+     "contiene": [
+      "tenle por gentil y publicano"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por gentil y publicano",
+    "Por profeta y justo",
+    "Por siervo y extranjero",
+    "Por niño y simple"
+   ]
+  },
+  {
+   "id": "MT18-D13",
+   "dif": "dificil",
+   "ref": "Mt 18:19",
+   "pregunta": "¿Cuántos deben ponerse de acuerdo para que el Padre haga lo que pidan?",
+   "explicacion": "Es una promesa sobre la oración.",
+   "verificar": [
+    {
+     "ref": "18:19",
+     "contiene": [
+      "si dos de vosotros se pusieren de acuerdo en la tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Dos",
+    "Siete",
+    "Diez",
+    "Doce"
+   ]
+  },
+  {
+   "id": "MT18-D14",
+   "dif": "dificil",
+   "ref": "Mt 18:24",
+   "pregunta": "¿Cuánto debía el primer siervo?",
+   "explicacion": "Era imposible de pagar.",
+   "verificar": [
+    {
+     "ref": "18:24",
+     "contiene": [
+      "uno que le debía diez mil talentos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Diez mil talentos",
+    "Cien denarios",
+    "Mil dracmas",
+    "Treinta piezas de plata"
+   ]
+  },
+  {
+   "id": "MT18-D15",
+   "dif": "dificil",
+   "ref": "Mt 18:25",
+   "pregunta": "¿Qué ordenó primero el señor para cobrar la deuda?",
+   "explicacion": "El siervo se postró y suplicó.",
+   "verificar": [
+    {
+     "ref": "18:25",
+     "contiene": [
+      "ordenó su señor venderle, y a su mujer e hijos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Vender al siervo y a su familia",
+    "Embargar su viña",
+    "Encarcelar a sus padres",
+    "Azotarlo en público"
+   ]
+  },
+  {
+   "id": "MT18-D16",
+   "dif": "dificil",
+   "ref": "Mt 18:28",
+   "pregunta": "¿Cuánto debía el consiervo?",
+   "explicacion": "Era muy poco en comparación.",
+   "verificar": [
+    {
+     "ref": "18:28",
+     "contiene": [
+      "que le debía cien denarios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cien denarios",
+    "Diez talentos",
+    "Cincuenta dracmas",
+    "Un estatero"
+   ]
+  },
+  {
+   "id": "MT18-D17",
+   "dif": "dificil",
+   "ref": "Mt 18:31",
+   "pregunta": "¿Quiénes contaron al señor lo ocurrido?",
+   "explicacion": "Se habían entristecido mucho.",
+   "verificar": [
+    {
+     "ref": "18:31",
+     "contiene": [
+      "Viendo sus consiervos lo que pasaba, se entristecieron mucho, y fueron y refirieron a su señor"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los consiervos",
+    "Los verdugos",
+    "Los hijos del siervo",
+    "Los vecinos"
+   ]
+  },
+  {
+   "id": "MT18-D18",
+   "dif": "dificil",
+   "ref": "Mt 18:34",
+   "pregunta": "¿A quiénes entregó el señor enojado al siervo que no perdonó?",
+   "explicacion": "Estaría así hasta pagarlo todo.",
+   "verificar": [
+    {
+     "ref": "18:34",
+     "contiene": [
+      "le entregó a los verdugos, hasta que pagase todo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los verdugos",
+    "A los mercaderes",
+    "A los sacerdotes",
+    "A los soldados romanos"
+   ]
+  }
+ ]
+}
