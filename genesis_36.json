@@ -1,0 +1,890 @@
+{
+ "libro": "Génesis",
+ "nivel": "Génesis 36",
+ "titulo": "Los descendientes de Esaú",
+ "capitulos": [
+  36
+ ],
+ "preguntas": [
+  {
+   "id": "GN36-F01",
+   "dif": "facil",
+   "ref": "Gn 36:43",
+   "pregunta": "¿De qué pueblo fue padre Esaú? (una palabra)",
+   "explicacion": "Así termina el capítulo dedicado a sus descendientes.",
+   "verificar": [
+    {
+     "ref": "36:43",
+     "contiene": [
+      "Esaú, padre de los edomitas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "edomitas",
+    "los edomitas",
+    "de los edomitas",
+    "edomita"
+   ],
+   "mostrar": "Los edomitas"
+  },
+  {
+   "id": "GN36-F02",
+   "dif": "facil",
+   "ref": "Gn 36:2",
+   "pregunta": "¿De entre las hijas de qué tierra tomó Esaú sus mujeres?",
+   "explicacion": "Esaú tomó mujeres «de las hijas de Canaán».",
+   "verificar": [
+    {
+     "ref": "36:2",
+     "contiene": [
+      "tomó sus mujeres de las hijas de Canaán"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Canaán",
+    "De Egipto",
+    "De Harán",
+    "De Madián"
+   ]
+  },
+  {
+   "id": "GN36-F03",
+   "dif": "facil",
+   "ref": "Gn 36:2-3",
+   "pregunta": "¿Cuántas mujeres de Esaú se nombran al comienzo del capítulo?",
+   "explicacion": "Son Ada, Aholibama y Basemat.",
+   "verificar": [
+    {
+     "ref": "36:2-3",
+     "contiene": [
+      "a Ada, hija de Elón heteo, a Aholibama",
+      "y a Basemat hija de Ismael"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tres",
+    "Dos",
+    "Cuatro",
+    "Siete"
+   ]
+  },
+  {
+   "id": "GN36-F04",
+   "dif": "facil",
+   "ref": "Gn 36:4",
+   "pregunta": "¿Qué mujer de Esaú dio a luz a Elifaz?",
+   "explicacion": "Ada fue la madre de Elifaz.",
+   "verificar": [
+    {
+     "ref": "36:4",
+     "contiene": [
+      "Ada dio a luz a Esaú a Elifaz"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ada",
+    "Basemat",
+    "Aholibama",
+    "Timna"
+   ]
+  },
+  {
+   "id": "GN36-F05",
+   "dif": "facil",
+   "ref": "Gn 36:4",
+   "pregunta": "¿Qué mujer de Esaú dio a luz a Reuel? (un nombre)",
+   "explicacion": "Reuel fue el hijo de Basemat.",
+   "verificar": [
+    {
+     "ref": "36:4",
+     "contiene": [
+      "Basemat dio a luz a Reuel"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "basemat"
+   ],
+   "mostrar": "Basemat"
+  },
+  {
+   "id": "GN36-F06",
+   "dif": "facil",
+   "ref": "Gn 36:3",
+   "pregunta": "¿De quién era hija Basemat, mujer de Esaú?",
+   "explicacion": "Basemat era hija de Ismael.",
+   "verificar": [
+    {
+     "ref": "36:3",
+     "contiene": [
+      "Basemat hija de Ismael"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Ismael",
+    "De Labán",
+    "De Elón",
+    "De Aná"
+   ]
+  },
+  {
+   "id": "GN36-F07",
+   "dif": "facil",
+   "ref": "Gn 36:5",
+   "pregunta": "¿Cuál de estos hijos dio a luz Aholibama a Esaú?",
+   "explicacion": "Aholibama fue madre de Jeús, Jaalam y Coré.",
+   "verificar": [
+    {
+     "ref": "36:5",
+     "contiene": [
+      "Aholibama dio a luz a Jeús, a Jaalam y a Coré"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Jaalam",
+    "Elifaz",
+    "Reuel",
+    "Amalec"
+   ]
+  },
+  {
+   "id": "GN36-F08",
+   "dif": "facil",
+   "ref": "Gn 36:5",
+   "pregunta": "¿En qué tierra le nacieron a Esaú sus hijos?",
+   "explicacion": "Le nacieron antes de marcharse a otra tierra.",
+   "verificar": [
+    {
+     "ref": "36:5",
+     "contiene": [
+      "que le nacieron en la tierra de Canaán"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En Canaán",
+    "En Egipto",
+    "En Padan-aram",
+    "En Madián"
+   ]
+  },
+  {
+   "id": "GN36-F09",
+   "dif": "facil",
+   "ref": "Gn 36:6",
+   "pregunta": "¿De quién se separó Esaú al irse a otra tierra?",
+   "explicacion": "Se separó de Jacob, su hermano.",
+   "verificar": [
+    {
+     "ref": "36:6",
+     "contiene": [
+      "separándose de Jacob su hermano"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Jacob",
+    "De Ismael",
+    "De Labán",
+    "De Elifaz"
+   ]
+  },
+  {
+   "id": "GN36-F10",
+   "dif": "facil",
+   "ref": "Gn 36:6",
+   "pregunta": "¿Qué llevó Esaú consigo cuando se fue a otra tierra?",
+   "explicacion": "Se marchó con toda su casa y todos sus bienes.",
+   "verificar": [
+    {
+     "ref": "36:6",
+     "contiene": [
+      "sus mujeres, sus hijos y sus hijas",
+      "todo cuanto había adquirido"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su familia, su ganado y todo lo adquirido",
+    "Solo sus mujeres e hijos",
+    "Solo sus armas y sus siervos",
+    "Únicamente la mitad de su ganado"
+   ]
+  },
+  {
+   "id": "GN36-F11",
+   "dif": "facil",
+   "ref": "Gn 36:7",
+   "pregunta": "¿Por qué no podían habitar juntos Esaú y su hermano?",
+   "explicacion": "La tierra no alcanzaba para los ganados de ambos.",
+   "verificar": [
+    {
+     "ref": "36:7",
+     "contiene": [
+      "Porque los bienes de ellos eran muchos",
+      "no podían habitar juntos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque sus bienes eran muchos",
+    "Porque había guerra entre ellos",
+    "Porque los echó el rey de Gerar",
+    "Porque hubo una gran sequía"
+   ]
+  },
+  {
+   "id": "GN36-F12",
+   "dif": "facil",
+   "ref": "Gn 36:8",
+   "pregunta": "¿En qué monte habitó Esaú?",
+   "explicacion": "Esaú se estableció en el monte de Seir.",
+   "verificar": [
+    {
+     "ref": "36:8",
+     "contiene": [
+      "Esaú habitó en el monte de Seir"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el monte de Seir",
+    "En el monte de Galaad",
+    "En el monte Moriah",
+    "En el monte Ararat"
+   ]
+  },
+  {
+   "id": "GN36-F13",
+   "dif": "facil",
+   "ref": "Gn 36:15",
+   "pregunta": "¿Quién fue el primogénito de Esaú? (un nombre)",
+   "explicacion": "Elifaz aparece como primogénito al enumerar a los jefes.",
+   "verificar": [
+    {
+     "ref": "36:15",
+     "contiene": [
+      "Elifaz, primogénito de Esaú"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "elifaz"
+   ],
+   "mostrar": "Elifaz"
+  },
+  {
+   "id": "GN36-F14",
+   "dif": "facil",
+   "ref": "Gn 36:12",
+   "pregunta": "¿Quién fue el padre de Amalec?",
+   "explicacion": "Amalec fue hijo de Elifaz y nieto de Esaú.",
+   "verificar": [
+    {
+     "ref": "36:12",
+     "contiene": [
+      "concubina de Elifaz hijo de Esaú, y ella le dio a luz a Amalec"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Elifaz",
+    "Reuel",
+    "Coré",
+    "Seir"
+   ]
+  },
+  {
+   "id": "GN36-F15",
+   "dif": "facil",
+   "ref": "Gn 36:11",
+   "pregunta": "¿Cuál de estos fue hijo de Elifaz?",
+   "explicacion": "Los hijos de Elifaz fueron Temán, Omar, Zefo, Gatam y Cenaz.",
+   "verificar": [
+    {
+     "ref": "36:11",
+     "contiene": [
+      "los hijos de Elifaz fueron Temán"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Temán",
+    "Nahat",
+    "Jeús",
+    "Lotán"
+   ]
+  },
+  {
+   "id": "GN36-F16",
+   "dif": "facil",
+   "ref": "Gn 36:20",
+   "pregunta": "¿A qué pueblo pertenecía Seir, cuyos hijos moraban en aquella tierra?",
+   "explicacion": "Seir era horeo.",
+   "verificar": [
+    {
+     "ref": "36:20",
+     "contiene": [
+      "los hijos de Seir horeo, moradores de aquella tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los horeos",
+    "A los heteos",
+    "A los filisteos",
+    "A los amorreos"
+   ]
+  },
+  {
+   "id": "GN36-F17",
+   "dif": "facil",
+   "ref": "Gn 36:24",
+   "pregunta": "¿Qué descubrió Aná en el desierto?",
+   "explicacion": "Aná es recordado por descubrir manantiales.",
+   "verificar": [
+    {
+     "ref": "36:24",
+     "contiene": [
+      "el que descubrió manantiales en el desierto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Manantiales",
+    "Oro",
+    "Una cueva",
+    "Un altar"
+   ]
+  },
+  {
+   "id": "GN36-F18",
+   "dif": "facil",
+   "ref": "Gn 36:31",
+   "pregunta": "¿Cuándo reinaron los reyes de Edom que enumera el capítulo?",
+   "explicacion": "Edom tuvo reyes antes que los tuviera Israel.",
+   "verificar": [
+    {
+     "ref": "36:31",
+     "contiene": [
+      "antes que reinase rey sobre los hijos de Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Antes que hubiera rey sobre Israel",
+    "Después de Saúl hijo de Cis",
+    "En tiempos del rey David",
+    "Cuando Israel salió de Egipto"
+   ]
+  },
+  {
+   "id": "GN36-F19",
+   "dif": "facil",
+   "ref": "Gn 36:32",
+   "pregunta": "¿Quién es el primer rey de Edom que se nombra?",
+   "explicacion": "La lista de reyes comienza con Bela hijo de Beor.",
+   "verificar": [
+    {
+     "ref": "36:32",
+     "contiene": [
+      "Bela hijo de Beor reinó en Edom"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Bela",
+    "Husam",
+    "Hadad",
+    "Samla"
+   ]
+  },
+  {
+   "id": "GN36-D01",
+   "dif": "dificil",
+   "ref": "Gn 36:2",
+   "pregunta": "¿Cómo se llamaba el padre de Ada, mujer de Esaú?",
+   "explicacion": "Ada era hija de Elón heteo.",
+   "verificar": [
+    {
+     "ref": "36:2",
+     "contiene": [
+      "Ada, hija de Elón heteo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Elón",
+    "Aná",
+    "Beor",
+    "Acbor"
+   ]
+  },
+  {
+   "id": "GN36-D02",
+   "dif": "dificil",
+   "ref": "Gn 36:2",
+   "pregunta": "¿De quién era hija Aholibama, mujer de Esaú?",
+   "explicacion": "Aholibama era hija de Aná.",
+   "verificar": [
+    {
+     "ref": "36:2",
+     "contiene": [
+      "Aholibama, hija de Aná"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Aná",
+    "De Ismael",
+    "De Bedad",
+    "De Matred"
+   ]
+  },
+  {
+   "id": "GN36-D03",
+   "dif": "dificil",
+   "ref": "Gn 36:3",
+   "pregunta": "¿De quién era hermana Basemat? (un nombre)",
+   "explicacion": "El texto la presenta como hermana de Nebaiot.",
+   "verificar": [
+    {
+     "ref": "36:3",
+     "contiene": [
+      "hermana de Nebaiot"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "nebaiot"
+   ],
+   "mostrar": "Nebaiot"
+  },
+  {
+   "id": "GN36-D04",
+   "dif": "dificil",
+   "ref": "Gn 36:12",
+   "pregunta": "¿Cómo se llamaba la madre de Amalec? (un nombre)",
+   "explicacion": "Timna fue concubina y dio a luz a Amalec.",
+   "verificar": [
+    {
+     "ref": "36:12",
+     "contiene": [
+      "Timna fue concubina",
+      "ella le dio a luz a Amalec"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "timna"
+   ],
+   "mostrar": "Timna"
+  },
+  {
+   "id": "GN36-D05",
+   "dif": "dificil",
+   "ref": "Gn 36:13",
+   "pregunta": "¿Quiénes fueron los hijos de Reuel?",
+   "explicacion": "Los cuatro descendían de Esaú por Reuel.",
+   "verificar": [
+    {
+     "ref": "36:13",
+     "contiene": [
+      "Los hijos de Reuel fueron Nahat, Zera, Sama y Miza"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Nahat, Zera, Sama y Miza",
+    "Temán, Omar, Zefo y Cenaz",
+    "Hemdán, Esbán, Itrán y Querán",
+    "Alván, Manahat, Ebal y Sefo"
+   ]
+  },
+  {
+   "id": "GN36-D06",
+   "dif": "dificil",
+   "ref": "Gn 36:22",
+   "pregunta": "¿Quién era hermano de Timna, según la lista de los horeos?",
+   "explicacion": "Timna fue hermana de Lotán, hijo de Seir.",
+   "verificar": [
+    {
+     "ref": "36:22",
+     "contiene": [
+      "Timna fue hermana de Lotán"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lotán",
+    "Hemdán",
+    "Itrán",
+    "Alván"
+   ]
+  },
+  {
+   "id": "GN36-D07",
+   "dif": "dificil",
+   "ref": "Gn 36:22",
+   "pregunta": "¿Quiénes fueron los hijos de Lotán?",
+   "explicacion": "Lotán, hijo de Seir, tuvo a Hori y Hemam.",
+   "verificar": [
+    {
+     "ref": "36:22",
+     "contiene": [
+      "Los hijos de Lotán fueron Hori y Hemam"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hori y Hemam",
+    "Uz y Arán",
+    "Aja y Aná",
+    "Jeús y Coré"
+   ]
+  },
+  {
+   "id": "GN36-D08",
+   "dif": "dificil",
+   "ref": "Gn 36:24",
+   "pregunta": "¿Qué animales de su padre Zibeón apacentaba Aná?",
+   "explicacion": "Cuidaba los asnos de su padre.",
+   "verificar": [
+    {
+     "ref": "36:24",
+     "contiene": [
+      "apacentaba los asnos de Zibeón su padre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Asnos",
+    "Camellos",
+    "Ovejas",
+    "Vacas"
+   ]
+  },
+  {
+   "id": "GN36-D09",
+   "dif": "dificil",
+   "ref": "Gn 36:28",
+   "pregunta": "¿Quiénes fueron los hijos de Disán?",
+   "explicacion": "Disán, jefe horeo, tuvo a Uz y Arán.",
+   "verificar": [
+    {
+     "ref": "36:28",
+     "contiene": [
+      "los hijos de Disán: Uz y Arán"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Uz y Arán",
+    "Hori y Hemam",
+    "Bilhán y Acán",
+    "Aja y Aná"
+   ]
+  },
+  {
+   "id": "GN36-D10",
+   "dif": "dificil",
+   "ref": "Gn 36:32",
+   "pregunta": "¿Cuál era la ciudad del rey Bela?",
+   "explicacion": "La ciudad de Bela fue Dinaba.",
+   "verificar": [
+    {
+     "ref": "36:32",
+     "contiene": [
+      "el nombre de su ciudad fue Dinaba"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Dinaba",
+    "Avit",
+    "Pau",
+    "Bosra"
+   ]
+  },
+  {
+   "id": "GN36-D11",
+   "dif": "dificil",
+   "ref": "Gn 36:33",
+   "pregunta": "¿De dónde era el rey Jobab hijo de Zera?",
+   "explicacion": "Jobab, sucesor de Bela, era de Bosra.",
+   "verificar": [
+    {
+     "ref": "36:33",
+     "contiene": [
+      "Jobab hijo de Zera, de Bosra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Bosra",
+    "De Masreca",
+    "De Dinaba",
+    "De Rehobot"
+   ]
+  },
+  {
+   "id": "GN36-D12",
+   "dif": "dificil",
+   "ref": "Gn 36:34",
+   "pregunta": "¿De qué tierra era el rey Husam?",
+   "explicacion": "Husam venía de tierra de Temán.",
+   "verificar": [
+    {
+     "ref": "36:34",
+     "contiene": [
+      "reinó Husam, de tierra de Temán"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Temán",
+    "De Moab",
+    "De Madián",
+    "De Uz"
+   ]
+  },
+  {
+   "id": "GN36-D13",
+   "dif": "dificil",
+   "ref": "Gn 36:35",
+   "pregunta": "¿A quién derrotó Hadad hijo de Bedad en el campo de Moab?",
+   "explicacion": "La victoria de Hadad fue sobre Madián.",
+   "verificar": [
+    {
+     "ref": "36:35",
+     "contiene": [
+      "el que derrotó a Madián en el campo de Moab"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A Madián",
+    "A Amalec",
+    "A Israel",
+    "A los horeos"
+   ]
+  },
+  {
+   "id": "GN36-D14",
+   "dif": "dificil",
+   "ref": "Gn 36:35",
+   "pregunta": "¿Cuál era la ciudad del rey Hadad?",
+   "explicacion": "La ciudad de Hadad fue Avit.",
+   "verificar": [
+    {
+     "ref": "36:35",
+     "contiene": [
+      "el nombre de su ciudad fue Avit"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Avit",
+    "Dinaba",
+    "Pau",
+    "Masreca"
+   ]
+  },
+  {
+   "id": "GN36-D15",
+   "dif": "dificil",
+   "ref": "Gn 36:36",
+   "pregunta": "¿Qué rey de Edom era de Masreca?",
+   "explicacion": "Samla de Masreca reinó tras la muerte de Hadad.",
+   "verificar": [
+    {
+     "ref": "36:36",
+     "contiene": [
+      "reinó Samla de Masreca"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Samla",
+    "Husam",
+    "Jobab",
+    "Hadar"
+   ]
+  },
+  {
+   "id": "GN36-D16",
+   "dif": "dificil",
+   "ref": "Gn 36:37",
+   "pregunta": "¿Junto a qué río estaba Rehobot, de donde era el rey Saúl de Edom? (un nombre)",
+   "explicacion": "Este Saúl, rey de Edom, era de Rehobot junto al Eufrates.",
+   "verificar": [
+    {
+     "ref": "36:37",
+     "contiene": [
+      "Saúl de Rehobot junto al Eufrates"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "eufrates",
+    "el eufrates",
+    "rio eufrates"
+   ],
+   "mostrar": "Eufrates"
+  },
+  {
+   "id": "GN36-D17",
+   "dif": "dificil",
+   "ref": "Gn 36:38",
+   "pregunta": "¿De quién era hijo el rey Baal-hanán?",
+   "explicacion": "Baal-hanán hijo de Acbor sucedió a Saúl.",
+   "verificar": [
+    {
+     "ref": "36:38",
+     "contiene": [
+      "Baal-hanán hijo de Acbor"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Acbor",
+    "De Bedad",
+    "De Beor",
+    "De Zera"
+   ]
+  },
+  {
+   "id": "GN36-D18",
+   "dif": "dificil",
+   "ref": "Gn 36:39",
+   "pregunta": "¿Cómo se llamaba la mujer del rey Hadar?",
+   "explicacion": "Mehetabel era hija de Matred.",
+   "verificar": [
+    {
+     "ref": "36:39",
+     "contiene": [
+      "el nombre de su mujer, Mehetabel hija de Matred"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Mehetabel",
+    "Matred",
+    "Aholibama",
+    "Timna"
+   ]
+  },
+  {
+   "id": "GN36-D19",
+   "dif": "dificil",
+   "ref": "Gn 36:39",
+   "pregunta": "¿Cuál era la ciudad del rey Hadar?",
+   "explicacion": "Hadar, último rey de la lista, tenía por ciudad Pau.",
+   "verificar": [
+    {
+     "ref": "36:39",
+     "contiene": [
+      "reinó Hadar en lugar suyo; y el nombre de su ciudad fue Pau"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Pau",
+    "Avit",
+    "Bosra",
+    "Dinaba"
+   ]
+  },
+  {
+   "id": "GN36-D20",
+   "dif": "dificil",
+   "ref": "Gn 36:32-39",
+   "pregunta": "¿Cuántos reyes de Edom enumera el capítulo? (escribe el número)",
+   "explicacion": "Bela, Jobab, Husam, Hadad, Samla, Saúl, Baal-hanán y Hadar.",
+   "verificar": [
+    {
+     "ref": "36:32-39",
+     "cuenta": "murió",
+     "veces": 7,
+     "contiene": [
+      "Bela hijo de Beor reinó en Edom",
+      "reinó Hadar en lugar suyo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "8",
+    "ocho",
+    "ocho reyes"
+   ],
+   "mostrar": "Ocho"
+  },
+  {
+   "id": "GN36-D21",
+   "dif": "dificil",
+   "ref": "Gn 36:43",
+   "pregunta": "¿Cuáles son los dos últimos jefes de Edom en la lista final?",
+   "explicacion": "La lista de jefes se cierra con Magdiel e Iram.",
+   "verificar": [
+    {
+     "ref": "36:43",
+     "contiene": [
+      "Magdiel e Iram. Estos fueron los jefes de Edom"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Magdiel e Iram",
+    "Timna y Alva",
+    "Ela y Pinón",
+    "Temán y Mibzar"
+   ]
+  }
+ ]
+}

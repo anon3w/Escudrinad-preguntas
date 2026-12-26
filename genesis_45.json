@@ -1,0 +1,847 @@
+{
+ "libro": "Génesis",
+ "nivel": "Génesis 45",
+ "titulo": "José se da a conocer",
+ "capitulos": [
+  45
+ ],
+ "preguntas": [
+  {
+   "id": "GN45-F01",
+   "dif": "facil",
+   "ref": "Gn 45:1",
+   "pregunta": "¿Qué mandó José antes de darse a conocer?",
+   "explicacion": "Quiso quedarse a solas con sus hermanos.",
+   "verificar": [
+    {
+     "ref": "45:1",
+     "contiene": [
+      "Haced salir de mi presencia a todos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que salieran todos de su presencia",
+    "Que trajeran a Faraón",
+    "Que cerraran la ciudad",
+    "Que prepararan un banquete"
+   ]
+  },
+  {
+   "id": "GN45-F02",
+   "dif": "facil",
+   "ref": "Gn 45:2",
+   "pregunta": "¿Cómo lloró José?",
+   "explicacion": "Lo oyeron incluso desde fuera.",
+   "verificar": [
+    {
+     "ref": "45:2",
+     "contiene": [
+      "se dio a llorar a gritos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A gritos",
+    "En silencio",
+    "A escondidas",
+    "Con el rostro cubierto"
+   ]
+  },
+  {
+   "id": "GN45-F03",
+   "dif": "facil",
+   "ref": "Gn 45:3",
+   "pregunta": "¿Qué preguntó José nada más decir quién era?",
+   "explicacion": "Era lo que más deseaba saber.",
+   "verificar": [
+    {
+     "ref": "45:3",
+     "contiene": [
+      "Yo soy José; ¿vive aún mi padre?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Si vivía aún su padre",
+    "Si lo habían olvidado",
+    "Si tenían hambre",
+    "Dónde estaba su túnica"
+   ]
+  },
+  {
+   "id": "GN45-F04",
+   "dif": "facil",
+   "ref": "Gn 45:3",
+   "pregunta": "¿Cómo reaccionaron sus hermanos al saber quién era?",
+   "explicacion": "No pudieron decirle nada.",
+   "verificar": [
+    {
+     "ref": "45:3",
+     "contiene": [
+      "no pudieron responderle, porque estaban turbados"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Quedaron turbados y sin responder",
+    "Se alegraron y cantaron",
+    "Huyeron de la casa",
+    "No le creyeron y se rieron"
+   ]
+  },
+  {
+   "id": "GN45-F05",
+   "dif": "facil",
+   "ref": "Gn 45:5",
+   "pregunta": "Según José, ¿quién lo envió delante de sus hermanos? (una palabra)",
+   "explicacion": "José miró lo ocurrido como obra de Dios.",
+   "verificar": [
+    {
+     "ref": "45:5",
+     "contiene": [
+      "me envió Dios delante de vosotros"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "dios"
+   ],
+   "mostrar": "Dios"
+  },
+  {
+   "id": "GN45-F06",
+   "dif": "facil",
+   "ref": "Gn 45:5",
+   "pregunta": "¿Para qué dijo José que había sido enviado delante de ellos?",
+   "explicacion": "Les pidió que no se entristecieran.",
+   "verificar": [
+    {
+     "ref": "45:5",
+     "contiene": [
+      "para preservación de vida me envió Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para preservación de vida",
+    "Para castigarlos",
+    "Para hacerse rico",
+    "Para vencer a Faraón"
+   ]
+  },
+  {
+   "id": "GN45-F07",
+   "dif": "facil",
+   "ref": "Gn 45:6",
+   "pregunta": "¿Cuántos años de hambre quedaban todavía? (escribe el número)",
+   "explicacion": "Por eso convenía que fueran a Egipto.",
+   "verificar": [
+    {
+     "ref": "45:6",
+     "contiene": [
+      "aún quedan cinco años"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "5",
+    "cinco",
+    "cinco anos",
+    "5 anos"
+   ],
+   "mostrar": "Cinco años"
+  },
+  {
+   "id": "GN45-F08",
+   "dif": "facil",
+   "ref": "Gn 45:9",
+   "pregunta": "¿A quién mandó José avisar con prisa?",
+   "explicacion": "Sus hermanos debían llevar el mensaje.",
+   "verificar": [
+    {
+     "ref": "45:9",
+     "contiene": [
+      "Daos prisa, id a mi padre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A su padre",
+    "A Esaú",
+    "Al jefe de la cárcel",
+    "A los ancianos de Hebrón"
+   ]
+  },
+  {
+   "id": "GN45-F09",
+   "dif": "facil",
+   "ref": "Gn 45:10",
+   "pregunta": "¿En qué tierra de Egipto habitaría la familia? (un nombre)",
+   "explicacion": "Así estarían cerca de José.",
+   "verificar": [
+    {
+     "ref": "45:10",
+     "contiene": [
+      "Habitarás en la tierra de Gosén"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "gosen",
+    "en gosen",
+    "tierra de gosen"
+   ],
+   "mostrar": "Gosén"
+  },
+  {
+   "id": "GN45-F10",
+   "dif": "facil",
+   "ref": "Gn 45:14",
+   "pregunta": "¿Sobre el cuello de quién se echó José a llorar?",
+   "explicacion": "El otro también lloró con él.",
+   "verificar": [
+    {
+     "ref": "45:14",
+     "contiene": [
+      "se echó sobre el cuello de Benjamín su hermano, y lloró"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Benjamín",
+    "De Judá",
+    "De Rubén",
+    "De Simeón"
+   ]
+  },
+  {
+   "id": "GN45-F11",
+   "dif": "facil",
+   "ref": "Gn 45:15",
+   "pregunta": "¿Qué hizo José con todos sus hermanos?",
+   "explicacion": "Después hablaron con él.",
+   "verificar": [
+    {
+     "ref": "45:15",
+     "contiene": [
+      "besó a todos sus hermanos, y lloró sobre ellos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los besó y lloró sobre ellos",
+    "Los reprendió",
+    "Los hizo jurar",
+    "Los envió a la cárcel"
+   ]
+  },
+  {
+   "id": "GN45-F12",
+   "dif": "facil",
+   "ref": "Gn 45:16",
+   "pregunta": "¿Qué le pareció a Faraón la llegada de los hermanos de José?",
+   "explicacion": "También agradó a sus siervos.",
+   "verificar": [
+    {
+     "ref": "45:16",
+     "contiene": [
+      "esto agradó en los ojos de Faraón y de sus siervos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Le agradó",
+    "Le enojó",
+    "Le dio temor",
+    "Le fue indiferente"
+   ]
+  },
+  {
+   "id": "GN45-F13",
+   "dif": "facil",
+   "ref": "Gn 45:18",
+   "pregunta": "¿Qué prometió Faraón a la familia de José?",
+   "explicacion": "Comerían de la abundancia de la tierra.",
+   "verificar": [
+    {
+     "ref": "45:18",
+     "contiene": [
+      "yo os daré lo bueno de la tierra de Egipto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo bueno de la tierra de Egipto",
+    "Un palacio en On",
+    "Oro y piedras preciosas",
+    "Un ejército"
+   ]
+  },
+  {
+   "id": "GN45-F14",
+   "dif": "facil",
+   "ref": "Gn 45:19",
+   "pregunta": "¿Qué mandó Faraón llevar para traer a los niños y a las mujeres?",
+   "explicacion": "Servirían también para traer al padre.",
+   "verificar": [
+    {
+     "ref": "45:19",
+     "contiene": [
+      "tomaos de la tierra de Egipto carros para vuestros niños y vuestras mujeres"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Carros",
+    "Camellos",
+    "Barcas",
+    "Literas"
+   ]
+  },
+  {
+   "id": "GN45-F15",
+   "dif": "facil",
+   "ref": "Gn 45:22",
+   "pregunta": "¿Qué dio José a cada uno de sus hermanos?",
+   "explicacion": "El menor recibió más que los otros.",
+   "verificar": [
+    {
+     "ref": "45:22",
+     "contiene": [
+      "A cada uno de todos ellos dio mudas de vestidos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Mudas de vestidos",
+    "Un anillo",
+    "Un campo",
+    "Una espada"
+   ]
+  },
+  {
+   "id": "GN45-F16",
+   "dif": "facil",
+   "ref": "Gn 45:24",
+   "pregunta": "¿Qué les aconsejó José al despedirlos?",
+   "explicacion": "Fue su última recomendación antes del viaje.",
+   "verificar": [
+    {
+     "ref": "45:24",
+     "contiene": [
+      "No riñáis por el camino"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que no riñeran por el camino",
+    "Que no hablaran con nadie",
+    "Que viajaran de noche",
+    "Que no volvieran a Egipto"
+   ]
+  },
+  {
+   "id": "GN45-F17",
+   "dif": "facil",
+   "ref": "Gn 45:26",
+   "pregunta": "¿Qué noticia dieron los hermanos a Jacob?",
+   "explicacion": "Le dijeron además que era señor en Egipto.",
+   "verificar": [
+    {
+     "ref": "45:26",
+     "contiene": [
+      "José vive aún"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que José vivía",
+    "Que el hambre había terminado",
+    "Que Benjamín quedó preso",
+    "Que Faraón había muerto"
+   ]
+  },
+  {
+   "id": "GN45-F18",
+   "dif": "facil",
+   "ref": "Gn 45:26",
+   "pregunta": "¿Cómo reaccionó Jacob al principio ante la noticia?",
+   "explicacion": "Su corazón se afligió.",
+   "verificar": [
+    {
+     "ref": "45:26",
+     "contiene": [
+      "porque no los creía"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No los creyó",
+    "Se puso a cantar",
+    "Salió corriendo",
+    "Se enojó con ellos"
+   ]
+  },
+  {
+   "id": "GN45-F19",
+   "dif": "facil",
+   "ref": "Gn 45:27",
+   "pregunta": "¿Qué le pasó al espíritu de Jacob al ver lo que José enviaba?",
+   "explicacion": "Entonces quedó convencido.",
+   "verificar": [
+    {
+     "ref": "45:27",
+     "contiene": [
+      "su espíritu revivió"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Revivió",
+    "Se entristeció",
+    "Se turbó",
+    "Se endureció"
+   ]
+  },
+  {
+   "id": "GN45-F20",
+   "dif": "facil",
+   "ref": "Gn 45:28",
+   "pregunta": "¿Qué decidió Israel al final?",
+   "explicacion": "Le bastó saber que su hijo vivía.",
+   "verificar": [
+    {
+     "ref": "45:28",
+     "contiene": [
+      "iré, y le veré antes que yo muera"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ir a ver a José antes de morir",
+    "Quedarse en Canaán",
+    "Enviar a Benjamín solo",
+    "Esperar cinco años"
+   ]
+  },
+  {
+   "id": "GN45-D01",
+   "dif": "dificil",
+   "ref": "Gn 45:2",
+   "pregunta": "¿Quiénes oyeron el llanto de José?",
+   "explicacion": "El llanto se oyó fuera de la sala.",
+   "verificar": [
+    {
+     "ref": "45:2",
+     "contiene": [
+      "oyeron los egipcios, y oyó también la casa de Faraón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los egipcios y la casa de Faraón",
+    "Solo sus hermanos",
+    "Los presos de la cárcel",
+    "Los mercaderes de la ciudad"
+   ]
+  },
+  {
+   "id": "GN45-D02",
+   "dif": "dificil",
+   "ref": "Gn 45:4",
+   "pregunta": "¿Qué pidió José a sus hermanos cuando estaban turbados?",
+   "explicacion": "Entonces volvió a decirles quién era.",
+   "verificar": [
+    {
+     "ref": "45:4",
+     "contiene": [
+      "Acercaos ahora a mí"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que se acercaran a él",
+    "Que se arrodillaran",
+    "Que salieran",
+    "Que le mostraran sus manos"
+   ]
+  },
+  {
+   "id": "GN45-D03",
+   "dif": "dificil",
+   "ref": "Gn 45:6",
+   "pregunta": "¿Cuántos años de hambre habían pasado ya? (escribe el número)",
+   "explicacion": "José lo dijo al explicar lo que aún faltaba.",
+   "verificar": [
+    {
+     "ref": "45:6",
+     "contiene": [
+      "ya ha habido dos años de hambre"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "2",
+    "dos",
+    "dos anos",
+    "2 anos"
+   ],
+   "mostrar": "Dos años"
+  },
+  {
+   "id": "GN45-D04",
+   "dif": "dificil",
+   "ref": "Gn 45:6",
+   "pregunta": "¿Qué dijo José que no habría en los años siguientes?",
+   "explicacion": "La tierra no daría cosechas.",
+   "verificar": [
+    {
+     "ref": "45:6",
+     "contiene": [
+      "ni habrá arada ni siega"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ni arada ni siega",
+    "Ni guerra ni paz",
+    "Ni día ni noche",
+    "Ni bodas ni fiestas"
+   ]
+  },
+  {
+   "id": "GN45-D05",
+   "dif": "dificil",
+   "ref": "Gn 45:7",
+   "pregunta": "Además de darles vida, ¿para qué dijo José que Dios lo envió?",
+   "explicacion": "Lo llamó una gran liberación.",
+   "verificar": [
+    {
+     "ref": "45:7",
+     "contiene": [
+      "para preservaros posteridad sobre la tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para preservarles posteridad sobre la tierra",
+    "Para darles el trono de Egipto",
+    "Para castigar a Canaán",
+    "Para edificar ciudades"
+   ]
+  },
+  {
+   "id": "GN45-D06",
+   "dif": "dificil",
+   "ref": "Gn 45:8",
+   "pregunta": "¿Por qué dijo José que Dios lo había puesto respecto a Faraón?",
+   "explicacion": "También por señor de su casa y gobernador.",
+   "verificar": [
+    {
+     "ref": "45:8",
+     "contiene": [
+      "me ha puesto por padre de Faraón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por padre",
+    "Por hijo",
+    "Por hermano",
+    "Por siervo"
+   ]
+  },
+  {
+   "id": "GN45-D07",
+   "dif": "dificil",
+   "ref": "Gn 45:11",
+   "pregunta": "¿De qué quería José librar a su padre y a su casa?",
+   "explicacion": "Prometió alimentarlos.",
+   "verificar": [
+    {
+     "ref": "45:11",
+     "contiene": [
+      "para que no perezcas de pobreza tú y tu casa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De perecer de pobreza",
+    "De los cananeos",
+    "De la espada de Esaú",
+    "De servir a Faraón"
+   ]
+  },
+  {
+   "id": "GN45-D08",
+   "dif": "dificil",
+   "ref": "Gn 45:12",
+   "pregunta": "¿Los ojos de qué hermano mencionó José como testigos de que era él quien hablaba?",
+   "explicacion": "Quería que todos quedaran convencidos.",
+   "verificar": [
+    {
+     "ref": "45:12",
+     "contiene": [
+      "los ojos de mi hermano Benjamín, que mi boca os habla"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Benjamín",
+    "Judá",
+    "Rubén",
+    "Simeón"
+   ]
+  },
+  {
+   "id": "GN45-D09",
+   "dif": "dificil",
+   "ref": "Gn 45:13",
+   "pregunta": "¿Qué debían contar los hermanos a su padre, además de lo que habían visto?",
+   "explicacion": "José quería que su padre se animara a ir.",
+   "verificar": [
+    {
+     "ref": "45:13",
+     "contiene": [
+      "Haréis, pues, saber a mi padre toda mi gloria en Egipto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Toda la gloria de José en Egipto",
+    "Todos los sueños de Faraón",
+    "Lo ocurrido con la copa",
+    "El precio del trigo"
+   ]
+  },
+  {
+   "id": "GN45-D10",
+   "dif": "dificil",
+   "ref": "Gn 45:16",
+   "pregunta": "¿Qué noticia se oyó en la casa de Faraón?",
+   "explicacion": "Fue bien recibida en la corte.",
+   "verificar": [
+    {
+     "ref": "45:16",
+     "contiene": [
+      "Los hermanos de José han venido"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que habían venido los hermanos de José",
+    "Que había terminado el hambre",
+    "Que José se marchaba",
+    "Que faltaba una copa"
+   ]
+  },
+  {
+   "id": "GN45-D11",
+   "dif": "dificil",
+   "ref": "Gn 45:17",
+   "pregunta": "¿Qué debían hacer con sus bestias, según Faraón?",
+   "explicacion": "Faraón quería que trajeran a su familia.",
+   "verificar": [
+    {
+     "ref": "45:17",
+     "contiene": [
+      "cargad vuestras bestias, e id, volved a la tierra de Canaán"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cargarlas y volver a Canaán",
+    "Venderlas en Egipto",
+    "Dejarlas en Gosén",
+    "Entregarlas a José"
+   ]
+  },
+  {
+   "id": "GN45-D12",
+   "dif": "dificil",
+   "ref": "Gn 45:20",
+   "pregunta": "¿De qué no debían preocuparse, según Faraón?",
+   "explicacion": "La riqueza de Egipto sería suya.",
+   "verificar": [
+    {
+     "ref": "45:20",
+     "contiene": [
+      "no os preocupéis por vuestros enseres"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De sus enseres",
+    "De sus hijos",
+    "De sus pecados",
+    "De los caminos"
+   ]
+  },
+  {
+   "id": "GN45-D13",
+   "dif": "dificil",
+   "ref": "Gn 45:21",
+   "pregunta": "¿Qué suministró José a sus hermanos para el camino?",
+   "explicacion": "Se lo dio junto con lo que ordenó Faraón.",
+   "verificar": [
+    {
+     "ref": "45:21",
+     "contiene": [
+      "les suministró víveres para el camino"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Víveres",
+    "Soldados",
+    "Tiendas",
+    "Guías"
+   ]
+  },
+  {
+   "id": "GN45-D14",
+   "dif": "dificil",
+   "ref": "Gn 45:22",
+   "pregunta": "¿Cuántas piezas de plata dio José a Benjamín? (escribe el número)",
+   "explicacion": "Lo distinguió entre sus hermanos.",
+   "verificar": [
+    {
+     "ref": "45:22",
+     "contiene": [
+      "a Benjamín dio trescientas piezas de plata"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "300",
+    "trescientas",
+    "trescientas piezas",
+    "trescientas piezas de plata",
+    "300 piezas de plata"
+   ],
+   "mostrar": "Trescientas"
+  },
+  {
+   "id": "GN45-D15",
+   "dif": "dificil",
+   "ref": "Gn 45:22",
+   "pregunta": "¿Cuántas mudas de vestidos recibió Benjamín? (escribe el número)",
+   "explicacion": "Recibió más que sus hermanos.",
+   "verificar": [
+    {
+     "ref": "45:22",
+     "contiene": [
+      "y cinco mudas de vestidos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "5",
+    "cinco",
+    "cinco mudas",
+    "5 mudas"
+   ],
+   "mostrar": "Cinco"
+  },
+  {
+   "id": "GN45-D16",
+   "dif": "dificil",
+   "ref": "Gn 45:23",
+   "pregunta": "¿De qué iban cargados los asnos que José envió a su padre?",
+   "explicacion": "Las asnas llevaban otra carga.",
+   "verificar": [
+    {
+     "ref": "45:23",
+     "contiene": [
+      "diez asnos cargados de lo mejor de Egipto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De lo mejor de Egipto",
+    "De plata y oro",
+    "De agua del río",
+    "De lana y lino"
+   ]
+  },
+  {
+   "id": "GN45-D17",
+   "dif": "dificil",
+   "ref": "Gn 45:23",
+   "pregunta": "¿Qué llevaban las asnas que José envió a su padre?",
+   "explicacion": "Era alimento para el viaje de su padre.",
+   "verificar": [
+    {
+     "ref": "45:23",
+     "contiene": [
+      "diez asnas cargadas de trigo, y pan y comida"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Trigo, pan y comida",
+    "Vino y aceite",
+    "Vestidos y joyas",
+    "Bálsamo y mirra"
+   ]
+  },
+  {
+   "id": "GN45-D18",
+   "dif": "dificil",
+   "ref": "Gn 45:28",
+   "pregunta": "¿Con qué palabra empezó Israel su respuesta final al convencerse? (una palabra)",
+   "explicacion": "No necesitó más pruebas.",
+   "verificar": [
+    {
+     "ref": "45:28",
+     "contiene": [
+      "Entonces dijo Israel: Basta"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "basta"
+   ],
+   "mostrar": "Basta"
+  }
+ ]
+}

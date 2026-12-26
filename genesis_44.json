@@ -1,0 +1,798 @@
+{
+ "libro": "Génesis",
+ "nivel": "Génesis 44",
+ "titulo": "La copa de José",
+ "capitulos": [
+  44
+ ],
+ "preguntas": [
+  {
+   "id": "GN44-F01",
+   "dif": "facil",
+   "ref": "Gn 44:1",
+   "pregunta": "¿De qué mandó José llenar los costales?",
+   "explicacion": "Debían llevar cuanto pudieran.",
+   "verificar": [
+    {
+     "ref": "44:1",
+     "contiene": [
+      "Llena de alimento los costales de estos varones"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De alimento",
+    "De plata",
+    "De ropa",
+    "De piedras"
+   ]
+  },
+  {
+   "id": "GN44-F02",
+   "dif": "facil",
+   "ref": "Gn 44:1",
+   "pregunta": "¿Qué mandó José devolver de nuevo en la boca de cada costal?",
+   "explicacion": "Ya lo había hecho en el primer viaje.",
+   "verificar": [
+    {
+     "ref": "44:1",
+     "contiene": [
+      "pon el dinero de cada uno en la boca de su costal"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El dinero de cada uno",
+    "Una carta",
+    "Un pan",
+    "Un anillo"
+   ]
+  },
+  {
+   "id": "GN44-F03",
+   "dif": "facil",
+   "ref": "Gn 44:2",
+   "pregunta": "¿De qué metal era la copa de José? (una palabra)",
+   "explicacion": "José mandó ponerla en un costal.",
+   "verificar": [
+    {
+     "ref": "44:2",
+     "contiene": [
+      "mi copa, la copa de plata"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "plata",
+    "de plata"
+   ],
+   "mostrar": "Plata"
+  },
+  {
+   "id": "GN44-F04",
+   "dif": "facil",
+   "ref": "Gn 44:3",
+   "pregunta": "¿Cuándo fueron despedidos los hombres?",
+   "explicacion": "Salieron con sus animales cargados.",
+   "verificar": [
+    {
+     "ref": "44:3",
+     "contiene": [
+      "Venida la mañana, los hombres fueron despedidos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al llegar la mañana",
+    "A medianoche",
+    "Al mediodía",
+    "Al séptimo día"
+   ]
+  },
+  {
+   "id": "GN44-F05",
+   "dif": "facil",
+   "ref": "Gn 44:4",
+   "pregunta": "¿A quién envió José a alcanzar a sus hermanos?",
+   "explicacion": "Debía repetirles las palabras de José.",
+   "verificar": [
+    {
+     "ref": "44:4",
+     "contiene": [
+      "dijo José a su mayordomo: Levántate y sigue a esos hombres"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A su mayordomo",
+    "A sus soldados",
+    "A su hijo",
+    "Al jefe de los coperos"
+   ]
+  },
+  {
+   "id": "GN44-F06",
+   "dif": "facil",
+   "ref": "Gn 44:7",
+   "pregunta": "¿Cómo respondieron los hermanos a la acusación del mayordomo?",
+   "explicacion": "Estaban convencidos de su inocencia.",
+   "verificar": [
+    {
+     "ref": "44:7",
+     "contiene": [
+      "Nunca tal hagan tus siervos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Negaron haber hecho tal cosa",
+    "Confesaron enseguida",
+    "Culparon a Simeón",
+    "Guardaron silencio"
+   ]
+  },
+  {
+   "id": "GN44-F07",
+   "dif": "facil",
+   "ref": "Gn 44:12",
+   "pregunta": "¿En el costal de qué hermano fue hallada la copa? (un nombre)",
+   "explicacion": "José lo había preparado así.",
+   "verificar": [
+    {
+     "ref": "44:12",
+     "contiene": [
+      "la copa fue hallada en el costal de Benjamín"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "benjamin",
+    "de benjamin"
+   ],
+   "mostrar": "Benjamín"
+  },
+  {
+   "id": "GN44-F08",
+   "dif": "facil",
+   "ref": "Gn 44:13",
+   "pregunta": "¿Qué hicieron los hermanos al aparecer la copa?",
+   "explicacion": "Fue una señal de su dolor.",
+   "verificar": [
+    {
+     "ref": "44:13",
+     "contiene": [
+      "Entonces ellos rasgaron sus vestidos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Rasgaron sus vestidos",
+    "Huyeron a Canaán",
+    "Golpearon al culpable",
+    "Ofrecieron dinero"
+   ]
+  },
+  {
+   "id": "GN44-F09",
+   "dif": "facil",
+   "ref": "Gn 44:13",
+   "pregunta": "¿Adónde fueron los hermanos después de hallarse la copa?",
+   "explicacion": "Ninguno abandonó al menor.",
+   "verificar": [
+    {
+     "ref": "44:13",
+     "contiene": [
+      "cargó cada uno su asno y volvieron a la ciudad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Volvieron a la ciudad",
+    "Siguieron hacia Canaán",
+    "Se escondieron en el desierto",
+    "Fueron al mesón"
+   ]
+  },
+  {
+   "id": "GN44-F10",
+   "dif": "facil",
+   "ref": "Gn 44:14",
+   "pregunta": "¿Qué hicieron los hermanos cuando volvieron a casa de José?",
+   "explicacion": "José aún estaba en su casa.",
+   "verificar": [
+    {
+     "ref": "44:14",
+     "contiene": [
+      "se postraron delante de él en tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se postraron en tierra",
+    "Le reclamaron",
+    "Le ofrecieron plata",
+    "Guardaron distancia"
+   ]
+  },
+  {
+   "id": "GN44-F11",
+   "dif": "facil",
+   "ref": "Gn 44:16",
+   "pregunta": "¿Qué hermano habló a José en nombre de todos? (un nombre)",
+   "explicacion": "También hizo un largo ruego por el menor.",
+   "verificar": [
+    {
+     "ref": "44:16",
+     "contiene": [
+      "Entonces dijo Judá: ¿Qué diremos a mi señor?"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "juda"
+   ],
+   "mostrar": "Judá"
+  },
+  {
+   "id": "GN44-F12",
+   "dif": "facil",
+   "ref": "Gn 44:17",
+   "pregunta": "¿A quién quiso José retener como siervo?",
+   "explicacion": "Los demás podrían irse.",
+   "verificar": [
+    {
+     "ref": "44:17",
+     "contiene": [
+      "El varón en cuyo poder fue hallada la copa, él será mi siervo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Solo al que tenía la copa",
+    "A todos los hermanos",
+    "Al hermano mayor",
+    "A los dos menores"
+   ]
+  },
+  {
+   "id": "GN44-F13",
+   "dif": "facil",
+   "ref": "Gn 44:17",
+   "pregunta": "¿Adónde dijo José que podían ir en paz los demás?",
+   "explicacion": "Judá no aceptó irse sin el menor.",
+   "verificar": [
+    {
+     "ref": "44:17",
+     "contiene": [
+      "vosotros id en paz a vuestro padre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A su padre",
+    "A Faraón",
+    "A la cárcel",
+    "A la tierra de Gosén"
+   ]
+  },
+  {
+   "id": "GN44-F14",
+   "dif": "facil",
+   "ref": "Gn 44:18",
+   "pregunta": "¿Con quién comparó Judá a José? (una palabra)",
+   "explicacion": "Mostró así su respeto.",
+   "verificar": [
+    {
+     "ref": "44:18",
+     "contiene": [
+      "pues tú eres como Faraón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "faraon",
+    "con faraon"
+   ],
+   "mostrar": "Faraón"
+  },
+  {
+   "id": "GN44-F15",
+   "dif": "facil",
+   "ref": "Gn 44:20",
+   "pregunta": "¿Cómo describió Judá a su padre?",
+   "explicacion": "Quería mover a compasión a José.",
+   "verificar": [
+    {
+     "ref": "44:20",
+     "contiene": [
+      "Tenemos un padre anciano"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Anciano",
+    "Ciego",
+    "Rico",
+    "Guerrero"
+   ]
+  },
+  {
+   "id": "GN44-F16",
+   "dif": "facil",
+   "ref": "Gn 44:31",
+   "pregunta": "¿Qué dijo Judá que ocurriría si el padre no veía volver al joven?",
+   "explicacion": "La vida de uno dependía de la del otro.",
+   "verificar": [
+    {
+     "ref": "44:31",
+     "contiene": [
+      "cuando no vea al joven, morirá"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que moriría",
+    "Que iría a buscarlo",
+    "Que maldeciría a Egipto",
+    "Que se enojaría con José"
+   ]
+  },
+  {
+   "id": "GN44-F17",
+   "dif": "facil",
+   "ref": "Gn 44:33",
+   "pregunta": "¿Qué ofreció Judá a José?",
+   "explicacion": "Pidió que el joven volviera con sus hermanos.",
+   "verificar": [
+    {
+     "ref": "44:33",
+     "contiene": [
+      "que quede ahora tu siervo en lugar del joven por siervo de mi señor"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Quedarse él como siervo en lugar del joven",
+    "Pagar la copa",
+    "Traer a su padre",
+    "Entregar a sus propios hijos"
+   ]
+  },
+  {
+   "id": "GN44-F18",
+   "dif": "facil",
+   "ref": "Gn 44:34",
+   "pregunta": "¿Por qué no podía Judá volver a su casa sin el joven?",
+   "explicacion": "Le preocupaba el dolor de su padre.",
+   "verificar": [
+    {
+     "ref": "44:34",
+     "contiene": [
+      "por no ver el mal que sobrevendrá a mi padre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por no ver el mal que sufriría su padre",
+    "Por miedo a sus hermanos",
+    "Por no perder su herencia",
+    "Por temor a los cananeos"
+   ]
+  },
+  {
+   "id": "GN44-D01",
+   "dif": "dificil",
+   "ref": "Gn 44:2",
+   "pregunta": "¿Dónde debía ponerse exactamente la copa?",
+   "explicacion": "Iba junto con el dinero de su trigo.",
+   "verificar": [
+    {
+     "ref": "44:2",
+     "contiene": [
+      "en la boca del costal del menor, con el dinero de su trigo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En la boca del costal del menor",
+    "En el fondo del costal del mayor",
+    "Bajo la albarda de un asno",
+    "Entre los vestidos de Judá"
+   ]
+  },
+  {
+   "id": "GN44-D02",
+   "dif": "dificil",
+   "ref": "Gn 44:4",
+   "pregunta": "¿Dónde estaban los hermanos cuando José mandó seguirlos?",
+   "explicacion": "No se habían alejado todavía.",
+   "verificar": [
+    {
+     "ref": "44:4",
+     "contiene": [
+      "Habiendo ellos salido de la ciudad, de la que aún no se habían alejado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Recién salidos, cerca de la ciudad",
+    "A tres días de camino",
+    "En el mesón",
+    "En la frontera de Canaán"
+   ]
+  },
+  {
+   "id": "GN44-D03",
+   "dif": "dificil",
+   "ref": "Gn 44:4",
+   "pregunta": "¿Qué primer reproche debía hacerles el mayordomo?",
+   "explicacion": "José los había tratado bien.",
+   "verificar": [
+    {
+     "ref": "44:4",
+     "contiene": [
+      "¿Por qué habéis vuelto mal por bien?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Haber vuelto mal por bien",
+    "Haber mentido a Faraón",
+    "Haberse ido sin despedirse",
+    "Haber olvidado a su hermano"
+   ]
+  },
+  {
+   "id": "GN44-D04",
+   "dif": "dificil",
+   "ref": "Gn 44:5",
+   "pregunta": "Además de beber, ¿para qué usaba José la copa, según el mayordomo?",
+   "explicacion": "Son palabras que debía decir a los hermanos.",
+   "verificar": [
+    {
+     "ref": "44:5",
+     "contiene": [
+      "la que bebe mi señor, y por la que suele adivinar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para adivinar",
+    "Para medir trigo",
+    "Para ungir",
+    "Para sellar cartas"
+   ]
+  },
+  {
+   "id": "GN44-D05",
+   "dif": "dificil",
+   "ref": "Gn 44:8",
+   "pregunta": "¿Qué recordaron los hermanos para defender su honradez?",
+   "explicacion": "Lo trajeron de vuelta desde Canaán.",
+   "verificar": [
+    {
+     "ref": "44:8",
+     "contiene": [
+      "el dinero que hallamos en la boca de nuestros costales, te lo volvimos a traer"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que habían devuelto el dinero hallado",
+    "Que habían traído un presente",
+    "Que habían dejado a un hermano preso",
+    "Que habían servido a Faraón"
+   ]
+  },
+  {
+   "id": "GN44-D06",
+   "dif": "dificil",
+   "ref": "Gn 44:9",
+   "pregunta": "¿Qué castigo propusieron ellos para quien tuviera la copa?",
+   "explicacion": "Estaban seguros de su inocencia.",
+   "verificar": [
+    {
+     "ref": "44:9",
+     "contiene": [
+      "Aquel de tus siervos en quien fuere hallada la copa, que muera"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que muriera",
+    "Que pagara el doble",
+    "Que fuera azotado",
+    "Que quedara tres días preso"
+   ]
+  },
+  {
+   "id": "GN44-D07",
+   "dif": "dificil",
+   "ref": "Gn 44:9",
+   "pregunta": "¿Qué dijeron que serían los demás hermanos si aparecía la copa?",
+   "explicacion": "El mayordomo no pidió tanto.",
+   "verificar": [
+    {
+     "ref": "44:9",
+     "contiene": [
+      "aun nosotros seremos siervos de mi señor"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Siervos del señor",
+    "Libres",
+    "Desterrados",
+    "Espías"
+   ]
+  },
+  {
+   "id": "GN44-D08",
+   "dif": "dificil",
+   "ref": "Gn 44:11",
+   "pregunta": "¿Qué hizo cada uno con su costal antes de abrirlo?",
+   "explicacion": "Se dieron prisa en hacerlo.",
+   "verificar": [
+    {
+     "ref": "44:11",
+     "contiene": [
+      "derribando cada uno su costal en tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo derribó en tierra",
+    "Lo pesó",
+    "Lo escondió",
+    "Lo cargó de nuevo"
+   ]
+  },
+  {
+   "id": "GN44-D09",
+   "dif": "dificil",
+   "ref": "Gn 44:12",
+   "pregunta": "¿Por cuál de los hermanos empezó el registro?",
+   "explicacion": "El mayordomo siguió el orden de edad.",
+   "verificar": [
+    {
+     "ref": "44:12",
+     "contiene": [
+      "desde el mayor comenzó, y acabó en el menor"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por el mayor",
+    "Por el menor",
+    "Por Judá",
+    "Por Simeón"
+   ]
+  },
+  {
+   "id": "GN44-D10",
+   "dif": "dificil",
+   "ref": "Gn 44:16",
+   "pregunta": "¿Qué dijo Judá que Dios había hallado?",
+   "explicacion": "Judá no intentó justificarse.",
+   "verificar": [
+    {
+     "ref": "44:16",
+     "contiene": [
+      "Dios ha hallado la maldad de tus siervos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La maldad de sus siervos",
+    "La plata perdida",
+    "Al verdadero ladrón",
+    "La fe de su padre"
+   ]
+  },
+  {
+   "id": "GN44-D11",
+   "dif": "dificil",
+   "ref": "Gn 44:18",
+   "pregunta": "¿Qué permiso pidió Judá al acercarse a José?",
+   "explicacion": "Rogó que no se encendiera su enojo.",
+   "verificar": [
+    {
+     "ref": "44:18",
+     "contiene": [
+      "que hable tu siervo una palabra en oídos de mi señor"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hablar una palabra en sus oídos",
+    "Besar su mano",
+    "Escribir a su padre",
+    "Registrar los costales"
+   ]
+  },
+  {
+   "id": "GN44-D12",
+   "dif": "dificil",
+   "ref": "Gn 44:19",
+   "pregunta": "Según Judá, ¿qué les había preguntado José?",
+   "explicacion": "Judá le recordó el primer encuentro.",
+   "verificar": [
+    {
+     "ref": "44:19",
+     "contiene": [
+      "¿Tenéis padre o hermano?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Si tenían padre o hermano",
+    "Si tenían ganado",
+    "Si conocían a Dios",
+    "Si querían quedarse"
+   ]
+  },
+  {
+   "id": "GN44-D13",
+   "dif": "dificil",
+   "ref": "Gn 44:20",
+   "pregunta": "¿Qué dijo Judá sobre el nacimiento de su hermano menor?",
+   "explicacion": "Por eso el padre lo amaba tanto.",
+   "verificar": [
+    {
+     "ref": "44:20",
+     "contiene": [
+      "que le nació en su vejez"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que nació en la vejez de su padre",
+    "Que nació en Egipto",
+    "Que nació durante el hambre",
+    "Que nació antes que él"
+   ]
+  },
+  {
+   "id": "GN44-D14",
+   "dif": "dificil",
+   "ref": "Gn 44:21",
+   "pregunta": "Según Judá, ¿para qué había mandado José traer al joven?",
+   "explicacion": "José había querido verlo.",
+   "verificar": [
+    {
+     "ref": "44:21",
+     "contiene": [
+      "Traédmelo, y pondré mis ojos sobre él"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para poner sus ojos sobre él",
+    "Para hacerlo copero",
+    "Para retenerlo",
+    "Para darle una esposa"
+   ]
+  },
+  {
+   "id": "GN44-D15",
+   "dif": "dificil",
+   "ref": "Gn 44:27",
+   "pregunta": "Según las palabras del padre, ¿cuántos hijos le dio a luz su mujer? (escribe el número)",
+   "explicacion": "Se refería a la madre de José y Benjamín.",
+   "verificar": [
+    {
+     "ref": "44:27",
+     "contiene": [
+      "dos hijos me dio a luz mi mujer"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "2",
+    "dos",
+    "dos hijos",
+    "2 hijos"
+   ],
+   "mostrar": "Dos"
+  },
+  {
+   "id": "GN44-D16",
+   "dif": "dificil",
+   "ref": "Gn 44:28",
+   "pregunta": "¿Qué pensaba el padre que había sido del hijo que salió de su presencia?",
+   "explicacion": "No lo había vuelto a ver.",
+   "verificar": [
+    {
+     "ref": "44:28",
+     "contiene": [
+      "pienso de cierto que fue despedazado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que fue despedazado",
+    "Que huyó a Edom",
+    "Que fue vendido",
+    "Que se ahogó"
+   ]
+  },
+  {
+   "id": "GN44-D17",
+   "dif": "dificil",
+   "ref": "Gn 44:30",
+   "pregunta": "¿A qué estaba ligada la vida del padre, según Judá?",
+   "explicacion": "Por eso no podía perderlo.",
+   "verificar": [
+    {
+     "ref": "44:30",
+     "contiene": [
+      "como su vida está ligada a la vida de él"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A la vida del joven",
+    "A la tierra de Canaán",
+    "A sus rebaños",
+    "A la promesa de Dios"
+   ]
+  },
+  {
+   "id": "GN44-D18",
+   "dif": "dificil",
+   "ref": "Gn 44:32",
+   "pregunta": "¿Como qué había salido Judá por el joven ante su padre? (una palabra)",
+   "explicacion": "Se había hecho responsable de su regreso.",
+   "verificar": [
+    {
+     "ref": "44:32",
+     "contiene": [
+      "tu siervo salió por fiador del joven con mi padre"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "fiador",
+    "por fiador",
+    "su fiador"
+   ],
+   "mostrar": "Fiador"
+  }
+ ]
+}

@@ -1,0 +1,748 @@
+{
+ "libro": "Génesis",
+ "nivel": "Génesis 40",
+ "titulo": "El copero y el panadero",
+ "capitulos": [
+  40
+ ],
+ "preguntas": [
+  {
+   "id": "GN40-F01",
+   "dif": "facil",
+   "ref": "Gn 40:1",
+   "pregunta": "¿Qué dos servidores delinquieron contra el rey de Egipto?",
+   "explicacion": "Los dos servían al rey de Egipto.",
+   "verificar": [
+    {
+     "ref": "40:1",
+     "contiene": [
+      "el copero del rey de Egipto y el panadero delinquieron"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El copero y el panadero",
+    "El mayordomo y el capitán",
+    "El sacerdote y el mago",
+    "El pastor y el portero"
+   ]
+  },
+  {
+   "id": "GN40-F02",
+   "dif": "facil",
+   "ref": "Gn 40:2",
+   "pregunta": "¿Quién se enojó contra los dos oficiales?",
+   "explicacion": "Eran oficiales suyos.",
+   "verificar": [
+    {
+     "ref": "40:2",
+     "contiene": [
+      "se enojó Faraón contra sus dos oficiales"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Faraón",
+    "Potifar",
+    "José",
+    "El jefe de la cárcel"
+   ]
+  },
+  {
+   "id": "GN40-F03",
+   "dif": "facil",
+   "ref": "Gn 40:3",
+   "pregunta": "¿Dónde pusieron a los dos oficiales?",
+   "explicacion": "Así llegaron a conocer a José.",
+   "verificar": [
+    {
+     "ref": "40:3",
+     "contiene": [
+      "en la cárcel donde José estaba preso"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En la cárcel donde estaba José",
+    "En una cisterna vacía",
+    "En una casa junto al río",
+    "En la tierra de Gosén"
+   ]
+  },
+  {
+   "id": "GN40-F04",
+   "dif": "facil",
+   "ref": "Gn 40:5",
+   "pregunta": "¿Qué tuvieron ambos presos en una misma noche?",
+   "explicacion": "Cada uno tuvo el suyo.",
+   "verificar": [
+    {
+     "ref": "40:5",
+     "contiene": [
+      "tuvieron un sueño, cada uno su propio sueño en una misma noche"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un sueño",
+    "Una enfermedad",
+    "Una pelea",
+    "Una visita de Faraón"
+   ]
+  },
+  {
+   "id": "GN40-F05",
+   "dif": "facil",
+   "ref": "Gn 40:6",
+   "pregunta": "¿Cómo encontró José a los dos oficiales por la mañana?",
+   "explicacion": "José notó su semblante.",
+   "verificar": [
+    {
+     "ref": "40:6",
+     "contiene": [
+      "he aquí que estaban tristes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tristes",
+    "Dormidos",
+    "Alegres",
+    "Enfermos"
+   ]
+  },
+  {
+   "id": "GN40-F06",
+   "dif": "facil",
+   "ref": "Gn 40:8",
+   "pregunta": "¿Qué problema le contaron los oficiales a José?",
+   "explicacion": "José se ofreció a escucharlos.",
+   "verificar": [
+    {
+     "ref": "40:8",
+     "contiene": [
+      "no hay quien lo interprete"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que no había quien interpretara su sueño",
+    "Que no tenían pan",
+    "Que iban a ser vendidos",
+    "Que los habían golpeado"
+   ]
+  },
+  {
+   "id": "GN40-F07",
+   "dif": "facil",
+   "ref": "Gn 40:8",
+   "pregunta": "Según José, ¿de quién son las interpretaciones? (una palabra)",
+   "explicacion": "José no se atribuyó el mérito.",
+   "verificar": [
+    {
+     "ref": "40:8",
+     "contiene": [
+      "¿No son de Dios las interpretaciones?"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "dios",
+    "de dios"
+   ],
+   "mostrar": "De Dios"
+  },
+  {
+   "id": "GN40-F08",
+   "dif": "facil",
+   "ref": "Gn 40:11",
+   "pregunta": "En su sueño, ¿qué tenía en la mano el jefe de los coperos?",
+   "explicacion": "El sueño tenía que ver con su oficio.",
+   "verificar": [
+    {
+     "ref": "40:11",
+     "contiene": [
+      "la copa de Faraón estaba en mi mano"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La copa de Faraón",
+    "Un cetro",
+    "Un canastillo",
+    "Una espada"
+   ]
+  },
+  {
+   "id": "GN40-F09",
+   "dif": "facil",
+   "ref": "Gn 40:13",
+   "pregunta": "¿Cuántos días faltaban para que se cumpliera el sueño del copero? (escribe el número)",
+   "explicacion": "José le dio un plazo exacto.",
+   "verificar": [
+    {
+     "ref": "40:13",
+     "contiene": [
+      "Al cabo de tres días levantará Faraón tu cabeza"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "3",
+    "tres",
+    "tres dias",
+    "3 dias"
+   ],
+   "mostrar": "Tres días"
+  },
+  {
+   "id": "GN40-F10",
+   "dif": "facil",
+   "ref": "Gn 40:13",
+   "pregunta": "¿Qué anunció José al jefe de los coperos?",
+   "explicacion": "Su sueño tenía un significado favorable.",
+   "verificar": [
+    {
+     "ref": "40:13",
+     "contiene": [
+      "te restituirá a tu puesto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que volvería a su puesto",
+    "Que sería vendido",
+    "Que moriría en prisión",
+    "Que sería rey"
+   ]
+  },
+  {
+   "id": "GN40-F11",
+   "dif": "facil",
+   "ref": "Gn 40:14",
+   "pregunta": "¿Qué le pidió José al copero?",
+   "explicacion": "José esperaba salir así de la cárcel.",
+   "verificar": [
+    {
+     "ref": "40:14",
+     "contiene": [
+      "hagas mención de mí a Faraón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que hiciera mención de él a Faraón",
+    "Que le diera dinero",
+    "Que le trajera vino",
+    "Que avisara a Jacob"
+   ]
+  },
+  {
+   "id": "GN40-F12",
+   "dif": "facil",
+   "ref": "Gn 40:16",
+   "pregunta": "En su sueño, ¿dónde llevaba el panadero los tres canastillos?",
+   "explicacion": "Los llevaba encima de la cabeza.",
+   "verificar": [
+    {
+     "ref": "40:16",
+     "contiene": [
+      "tres canastillos blancos sobre mi cabeza"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sobre su cabeza",
+    "En sus manos",
+    "Sobre un asno",
+    "Atados al hombro"
+   ]
+  },
+  {
+   "id": "GN40-F13",
+   "dif": "facil",
+   "ref": "Gn 40:17",
+   "pregunta": "En el sueño del panadero, ¿qué animales comían del canastillo? (una palabra)",
+   "explicacion": "Comían del canastillo que llevaba sobre la cabeza.",
+   "verificar": [
+    {
+     "ref": "40:17",
+     "contiene": [
+      "las aves las comían del canastillo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "aves",
+    "las aves",
+    "pajaros",
+    "los pajaros"
+   ],
+   "mostrar": "Las aves"
+  },
+  {
+   "id": "GN40-F14",
+   "dif": "facil",
+   "ref": "Gn 40:19",
+   "pregunta": "¿Qué anunció José al jefe de los panaderos?",
+   "explicacion": "Su sueño anunciaba su muerte.",
+   "verificar": [
+    {
+     "ref": "40:19",
+     "contiene": [
+      "te hará colgar en la horca"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que sería colgado en la horca",
+    "Que sería restituido",
+    "Que sería desterrado",
+    "Que sería perdonado"
+   ]
+  },
+  {
+   "id": "GN40-F15",
+   "dif": "facil",
+   "ref": "Gn 40:20",
+   "pregunta": "¿Qué día era cuando Faraón decidió sobre los dos oficiales?",
+   "explicacion": "Los sueños se cumplieron ese día.",
+   "verificar": [
+    {
+     "ref": "40:20",
+     "contiene": [
+      "era el día del cumpleaños de Faraón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El de su cumpleaños",
+    "El de su boda",
+    "El de una victoria",
+    "El de la siega"
+   ]
+  },
+  {
+   "id": "GN40-F16",
+   "dif": "facil",
+   "ref": "Gn 40:21-22",
+   "pregunta": "¿Se cumplió lo que José había interpretado?",
+   "explicacion": "El copero volvió a su oficio y el panadero fue ahorcado.",
+   "verificar": [
+    {
+     "ref": "40:22",
+     "contiene": [
+      "como lo había interpretado José"
+     ]
+    },
+    {
+     "ref": "40:21",
+     "contiene": [
+      "hizo volver a su oficio al jefe de los coperos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sí, para los dos oficiales",
+    "Solo para el copero",
+    "Solo para el panadero",
+    "No, para ninguno"
+   ]
+  },
+  {
+   "id": "GN40-F17",
+   "dif": "facil",
+   "ref": "Gn 40:23",
+   "pregunta": "¿Qué hizo al final el jefe de los coperos respecto a José?",
+   "explicacion": "No se acordó de él.",
+   "verificar": [
+    {
+     "ref": "40:23",
+     "contiene": [
+      "no se acordó de José, sino que le olvidó"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Le olvidó",
+    "Le sacó de la cárcel",
+    "Le envió regalos",
+    "Le acusó ante Faraón"
+   ]
+  },
+  {
+   "id": "GN40-D01",
+   "dif": "dificil",
+   "ref": "Gn 40:3",
+   "pregunta": "¿En casa de quién estaba la prisión de los dos oficiales?",
+   "explicacion": "Era la misma cárcel de José.",
+   "verificar": [
+    {
+     "ref": "40:3",
+     "contiene": [
+      "en prisión en la casa del capitán de la guardia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Del capitán de la guardia",
+    "Del sacerdote de On",
+    "Del jefe de los magos",
+    "Del mayordomo real"
+   ]
+  },
+  {
+   "id": "GN40-D02",
+   "dif": "dificil",
+   "ref": "Gn 40:4",
+   "pregunta": "¿Qué hacía José con los dos oficiales presos?",
+   "explicacion": "Se los habían encargado a él.",
+   "verificar": [
+    {
+     "ref": "40:4",
+     "contiene": [
+      "encargó de ellos a José, y él les servía"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Les servía",
+    "Los vigilaba con armas",
+    "Los evitaba",
+    "Les llevaba cartas"
+   ]
+  },
+  {
+   "id": "GN40-D03",
+   "dif": "dificil",
+   "ref": "Gn 40:7",
+   "pregunta": "¿Qué les preguntó José al verlos por la mañana?",
+   "explicacion": "José se interesó por ellos.",
+   "verificar": [
+    {
+     "ref": "40:7",
+     "contiene": [
+      "¿Por qué parecen hoy mal vuestros semblantes?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por qué tenían mal semblante",
+    "Qué delito habían cometido",
+    "Si habían comido",
+    "Cuándo saldrían de allí"
+   ]
+  },
+  {
+   "id": "GN40-D04",
+   "dif": "dificil",
+   "ref": "Gn 40:9",
+   "pregunta": "¿Cuál de los dos oficiales contó primero su sueño?",
+   "explicacion": "El otro lo contó después de oír la interpretación.",
+   "verificar": [
+    {
+     "ref": "40:9",
+     "contiene": [
+      "Entonces el jefe de los coperos contó su sueño a José"
+     ]
+    },
+    {
+     "ref": "40:16",
+     "contiene": [
+      "También yo soñé"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El jefe de los coperos",
+    "El jefe de los panaderos",
+    "Hablaron a la vez",
+    "Lo contó otro preso"
+   ]
+  },
+  {
+   "id": "GN40-D05",
+   "dif": "dificil",
+   "ref": "Gn 40:10",
+   "pregunta": "¿Cuántos sarmientos tenía la vid del sueño del copero? (escribe el número)",
+   "explicacion": "La vid brotaba, florecía y daba uvas.",
+   "verificar": [
+    {
+     "ref": "40:10",
+     "contiene": [
+      "en la vid tres sarmientos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "3",
+    "tres",
+    "tres sarmientos"
+   ],
+   "mostrar": "Tres"
+  },
+  {
+   "id": "GN40-D06",
+   "dif": "dificil",
+   "ref": "Gn 40:11",
+   "pregunta": "En su sueño, ¿qué hacía el copero con las uvas?",
+   "explicacion": "Luego entregaba la copa a Faraón.",
+   "verificar": [
+    {
+     "ref": "40:11",
+     "contiene": [
+      "tomaba yo las uvas y las exprimía en la copa de Faraón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las exprimía en la copa de Faraón",
+    "Las guardaba en un canastillo",
+    "Las daba a las aves",
+    "Las vendía en la ciudad"
+   ]
+  },
+  {
+   "id": "GN40-D07",
+   "dif": "dificil",
+   "ref": "Gn 40:13",
+   "pregunta": "¿Qué expresión usó José para anunciar el favor de Faraón al copero?",
+   "explicacion": "Anunciaba su vuelta al servicio.",
+   "verificar": [
+    {
+     "ref": "40:13",
+     "contiene": [
+      "levantará Faraón tu cabeza"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "«Levantará Faraón tu cabeza»",
+    "«Faraón besará tu rostro»",
+    "«Faraón abrirá tu puerta»",
+    "«Faraón romperá tus cadenas»"
+   ]
+  },
+  {
+   "id": "GN40-D08",
+   "dif": "dificil",
+   "ref": "Gn 40:14",
+   "pregunta": "¿Qué rogó José al copero que usara con él? (una palabra)",
+   "explicacion": "Se lo pidió para cuando estuviera de nuevo bien.",
+   "verificar": [
+    {
+     "ref": "40:14",
+     "contiene": [
+      "te ruego que uses conmigo de misericordia"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "misericordia"
+   ],
+   "mostrar": "Misericordia"
+  },
+  {
+   "id": "GN40-D09",
+   "dif": "dificil",
+   "ref": "Gn 40:15",
+   "pregunta": "¿De dónde dijo José que había sido hurtado?",
+   "explicacion": "Así explicó cómo llegó a Egipto.",
+   "verificar": [
+    {
+     "ref": "40:15",
+     "contiene": [
+      "fui hurtado de la tierra de los hebreos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De la tierra de los hebreos",
+    "De la tierra de Gosén",
+    "De la casa de Potifar",
+    "De la tierra de Madián"
+   ]
+  },
+  {
+   "id": "GN40-D10",
+   "dif": "dificil",
+   "ref": "Gn 40:15",
+   "pregunta": "¿Qué dijo José sobre su encarcelamiento?",
+   "explicacion": "José defendió su inocencia.",
+   "verificar": [
+    {
+     "ref": "40:15",
+     "contiene": [
+      "tampoco he hecho aquí por qué me pusiesen en la cárcel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que no había hecho nada para merecerlo",
+    "Que fue por robar pan",
+    "Que fue culpa del copero",
+    "Que lo había pedido él"
+   ]
+  },
+  {
+   "id": "GN40-D11",
+   "dif": "dificil",
+   "ref": "Gn 40:16",
+   "pregunta": "¿Qué vio el jefe de los panaderos antes de contar su sueño?",
+   "explicacion": "Entonces dijo que él también había soñado.",
+   "verificar": [
+    {
+     "ref": "40:16",
+     "contiene": [
+      "Viendo el jefe de los panaderos que había interpretado para bien"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que José había interpretado para bien",
+    "Que el capitán se había ido",
+    "Que Faraón lo llamaba",
+    "Que el copero ya estaba libre"
+   ]
+  },
+  {
+   "id": "GN40-D12",
+   "dif": "dificil",
+   "ref": "Gn 40:16",
+   "pregunta": "¿De qué color eran los canastillos del panadero? (una palabra)",
+   "explicacion": "Es un detalle del sueño del panadero.",
+   "verificar": [
+    {
+     "ref": "40:16",
+     "contiene": [
+      "tres canastillos blancos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "blancos",
+    "blanco",
+    "blanca",
+    "blancas"
+   ],
+   "mostrar": "Blancos"
+  },
+  {
+   "id": "GN40-D13",
+   "dif": "dificil",
+   "ref": "Gn 40:17",
+   "pregunta": "¿Qué había en el canastillo más alto?",
+   "explicacion": "Era comida destinada a Faraón.",
+   "verificar": [
+    {
+     "ref": "40:17",
+     "contiene": [
+      "toda clase de manjares de pastelería para Faraón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Manjares de pastelería para Faraón",
+    "Uvas maduras",
+    "Espigas de trigo",
+    "Pan para José"
+   ]
+  },
+  {
+   "id": "GN40-D14",
+   "dif": "dificil",
+   "ref": "Gn 40:19",
+   "pregunta": "Según José, ¿qué comerían los animales que vio el panadero?",
+   "explicacion": "Así explicó las aves del sueño.",
+   "verificar": [
+    {
+     "ref": "40:19",
+     "contiene": [
+      "las aves comerán tu carne de sobre ti"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su carne",
+    "Su pan",
+    "Sus uvas",
+    "Su trigo"
+   ]
+  },
+  {
+   "id": "GN40-D15",
+   "dif": "dificil",
+   "ref": "Gn 40:20",
+   "pregunta": "¿A quiénes hizo banquete el rey?",
+   "explicacion": "En medio de ellos decidió sobre los dos oficiales.",
+   "verificar": [
+    {
+     "ref": "40:20",
+     "contiene": [
+      "el rey hizo banquete a todos sus sirvientes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A todos sus sirvientes",
+    "A los reyes vecinos",
+    "A los presos",
+    "A sus magos solamente"
+   ]
+  },
+  {
+   "id": "GN40-D16",
+   "dif": "dificil",
+   "ref": "Gn 40:21",
+   "pregunta": "¿Qué volvió a hacer el jefe de los coperos en su oficio?",
+   "explicacion": "Era lo que José le había anunciado.",
+   "verificar": [
+    {
+     "ref": "40:21",
+     "contiene": [
+      "dio éste la copa en mano de Faraón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Dar la copa en mano de Faraón",
+    "Cuidar las viñas del rey",
+    "Guardar los tesoros",
+    "Probar los manjares"
+   ]
+  }
+ ]
+}

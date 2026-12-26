@@ -1,0 +1,939 @@
+{
+ "libro": "Génesis",
+ "nivel": "Génesis 41",
+ "titulo": "Los sueños de Faraón",
+ "capitulos": [
+  41
+ ],
+ "preguntas": [
+  {
+   "id": "GN41-F01",
+   "dif": "facil",
+   "ref": "Gn 41:1",
+   "pregunta": "¿Cuántos años pasaron antes de que Faraón tuviera su sueño? (escribe el número)",
+   "explicacion": "José siguió preso todo ese tiempo.",
+   "verificar": [
+    {
+     "ref": "41:1",
+     "contiene": [
+      "pasados dos años tuvo Faraón un sueño"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "2",
+    "dos",
+    "dos anos",
+    "2 anos"
+   ],
+   "mostrar": "Dos años"
+  },
+  {
+   "id": "GN41-F02",
+   "dif": "facil",
+   "ref": "Gn 41:1",
+   "pregunta": "En su sueño, ¿dónde le parecía a Faraón que estaba?",
+   "explicacion": "Del río vio subir las vacas.",
+   "verificar": [
+    {
+     "ref": "41:1",
+     "contiene": [
+      "Le parecía que estaba junto al río"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Junto al río",
+    "En su trono",
+    "En el desierto",
+    "En un granero"
+   ]
+  },
+  {
+   "id": "GN41-F03",
+   "dif": "facil",
+   "ref": "Gn 41:2",
+   "pregunta": "¿Qué animales vio subir Faraón del río?",
+   "explicacion": "Primero subieron las hermosas y luego las feas.",
+   "verificar": [
+    {
+     "ref": "41:2",
+     "contiene": [
+      "del río subían siete vacas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Vacas",
+    "Ovejas",
+    "Camellos",
+    "Caballos"
+   ]
+  },
+  {
+   "id": "GN41-F04",
+   "dif": "facil",
+   "ref": "Gn 41:4",
+   "pregunta": "¿Qué hicieron las vacas de feo aspecto?",
+   "explicacion": "Fue lo más extraño del sueño.",
+   "verificar": [
+    {
+     "ref": "41:4",
+     "contiene": [
+      "devoraban a las siete vacas hermosas y muy gordas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Devoraron a las hermosas",
+    "Volvieron al río",
+    "Murieron en la orilla",
+    "Pacieron en el prado"
+   ]
+  },
+  {
+   "id": "GN41-F05",
+   "dif": "facil",
+   "ref": "Gn 41:5",
+   "pregunta": "¿Qué crecía de una sola caña en el segundo sueño de Faraón? (una palabra)",
+   "explicacion": "Eran siete, llenas y hermosas.",
+   "verificar": [
+    {
+     "ref": "41:5",
+     "contiene": [
+      "siete espigas llenas y hermosas crecían de una sola caña"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "espigas",
+    "siete espigas",
+    "las espigas",
+    "7 espigas"
+   ],
+   "mostrar": "Espigas"
+  },
+  {
+   "id": "GN41-F06",
+   "dif": "facil",
+   "ref": "Gn 41:8",
+   "pregunta": "¿A quiénes llamó Faraón para que interpretaran sus sueños?",
+   "explicacion": "Ninguno pudo interpretarlos.",
+   "verificar": [
+    {
+     "ref": "41:8",
+     "contiene": [
+      "llamar a todos los magos de Egipto, y a todos sus sabios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los magos y sabios de Egipto",
+    "A los ancianos de Canaán",
+    "A los sacerdotes de On",
+    "A sus coperos y panaderos"
+   ]
+  },
+  {
+   "id": "GN41-F07",
+   "dif": "facil",
+   "ref": "Gn 41:9",
+   "pregunta": "¿Quién habló a Faraón del joven que interpretaba sueños?",
+   "explicacion": "Recordó entonces lo ocurrido en la prisión.",
+   "verificar": [
+    {
+     "ref": "41:9",
+     "contiene": [
+      "el jefe de los coperos habló a Faraón"
+     ]
+    },
+    {
+     "ref": "41:12",
+     "contiene": [
+      "Estaba allí con nosotros un joven hebreo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El jefe de los coperos",
+    "El capitán de la guardia",
+    "El jefe de la cárcel",
+    "El jefe de los panaderos"
+   ]
+  },
+  {
+   "id": "GN41-F08",
+   "dif": "facil",
+   "ref": "Gn 41:14",
+   "pregunta": "¿Qué hizo José antes de presentarse ante Faraón?",
+   "explicacion": "Lo sacaron de la cárcel apresuradamente.",
+   "verificar": [
+    {
+     "ref": "41:14",
+     "contiene": [
+      "se afeitó, y mudó sus vestidos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se afeitó y mudó sus vestidos",
+    "Ayunó tres días",
+    "Ofreció un sacrificio",
+    "Se lavó en el río"
+   ]
+  },
+  {
+   "id": "GN41-F09",
+   "dif": "facil",
+   "ref": "Gn 41:16",
+   "pregunta": "Según José, ¿quién daría respuesta propicia a Faraón? (una palabra)",
+   "explicacion": "José dijo que no estaba en él.",
+   "verificar": [
+    {
+     "ref": "41:16",
+     "contiene": [
+      "Dios será el que dé respuesta propicia a Faraón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "dios"
+   ],
+   "mostrar": "Dios"
+  },
+  {
+   "id": "GN41-F10",
+   "dif": "facil",
+   "ref": "Gn 41:29",
+   "pregunta": "¿Qué vendría primero sobre Egipto, según José?",
+   "explicacion": "Era el significado de las vacas y espigas hermosas.",
+   "verificar": [
+    {
+     "ref": "41:29",
+     "contiene": [
+      "vienen siete años de gran abundancia en toda la tierra de Egipto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Siete años de gran abundancia",
+    "Siete años de guerra",
+    "Siete meses de lluvia",
+    "Siete años de peste"
+   ]
+  },
+  {
+   "id": "GN41-F11",
+   "dif": "facil",
+   "ref": "Gn 41:30",
+   "pregunta": "¿De qué serían los siete años que seguirían a los primeros? (una palabra)",
+   "explicacion": "Harían olvidar los años anteriores.",
+   "verificar": [
+    {
+     "ref": "41:30",
+     "contiene": [
+      "tras ellos seguirán siete años de hambre"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "hambre",
+    "de hambre"
+   ],
+   "mostrar": "Hambre"
+  },
+  {
+   "id": "GN41-F12",
+   "dif": "facil",
+   "ref": "Gn 41:33",
+   "pregunta": "¿Qué clase de varón aconsejó José buscar a Faraón?",
+   "explicacion": "Había que ponerlo sobre la tierra de Egipto.",
+   "verificar": [
+    {
+     "ref": "41:33",
+     "contiene": [
+      "provéase ahora Faraón de un varón prudente y sabio"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Prudente y sabio",
+    "Fuerte y valiente",
+    "Rico y poderoso",
+    "Anciano y piadoso"
+   ]
+  },
+  {
+   "id": "GN41-F13",
+   "dif": "facil",
+   "ref": "Gn 41:41",
+   "pregunta": "¿Sobre qué puso Faraón a José?",
+   "explicacion": "José pasó de la cárcel al gobierno.",
+   "verificar": [
+    {
+     "ref": "41:41",
+     "contiene": [
+      "yo te he puesto sobre toda la tierra de Egipto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sobre toda la tierra de Egipto",
+    "Sobre la cárcel del rey",
+    "Sobre los magos",
+    "Sobre los rebaños reales"
+   ]
+  },
+  {
+   "id": "GN41-F14",
+   "dif": "facil",
+   "ref": "Gn 41:42",
+   "pregunta": "¿Qué puso Faraón en el cuello de José?",
+   "explicacion": "Formaba parte de sus nuevas insignias.",
+   "verificar": [
+    {
+     "ref": "41:42",
+     "contiene": [
+      "puso un collar de oro en su cuello"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un collar de oro",
+    "Un cordón de grana",
+    "Un manto de púrpura",
+    "Una cadena de plata"
+   ]
+  },
+  {
+   "id": "GN41-F15",
+   "dif": "facil",
+   "ref": "Gn 41:46",
+   "pregunta": "¿Qué edad tenía José cuando fue presentado a Faraón? (escribe el número)",
+   "explicacion": "Así lo indica el texto antes de que recorriera Egipto.",
+   "verificar": [
+    {
+     "ref": "41:46",
+     "contiene": [
+      "Era José de edad de treinta años"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "30",
+    "treinta",
+    "treinta anos",
+    "30 anos"
+   ],
+   "mostrar": "30 años"
+  },
+  {
+   "id": "GN41-F16",
+   "dif": "facil",
+   "ref": "Gn 41:45",
+   "pregunta": "¿Cómo se llamaba la mujer que Faraón dio a José?",
+   "explicacion": "Era hija de un sacerdote.",
+   "verificar": [
+    {
+     "ref": "41:45",
+     "contiene": [
+      "le dio por mujer a Asenat"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Asenat",
+    "Tamar",
+    "Basemat",
+    "Cetura"
+   ]
+  },
+  {
+   "id": "GN41-F17",
+   "dif": "facil",
+   "ref": "Gn 41:51",
+   "pregunta": "¿Cómo se llamó el primogénito de José? (un nombre)",
+   "explicacion": "Nació en Egipto, antes del hambre.",
+   "verificar": [
+    {
+     "ref": "41:51",
+     "contiene": [
+      "llamó José el nombre del primogénito, Manasés"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "manases"
+   ],
+   "mostrar": "Manasés"
+  },
+  {
+   "id": "GN41-F18",
+   "dif": "facil",
+   "ref": "Gn 41:52",
+   "pregunta": "¿Cómo se llamó el segundo hijo de José?",
+   "explicacion": "Fue el segundo hijo que le dio su mujer.",
+   "verificar": [
+    {
+     "ref": "41:52",
+     "contiene": [
+      "llamó el nombre del segundo, Efraín"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Efraín",
+    "Manasés",
+    "Fares",
+    "Benjamín"
+   ]
+  },
+  {
+   "id": "GN41-F19",
+   "dif": "facil",
+   "ref": "Gn 41:48",
+   "pregunta": "¿Dónde guardó José el alimento de los años buenos?",
+   "explicacion": "Cada ciudad guardó lo de sus campos cercanos.",
+   "verificar": [
+    {
+     "ref": "41:48",
+     "contiene": [
+      "guardó alimento en las ciudades"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En las ciudades",
+    "En las cuevas",
+    "En el palacio de Faraón",
+    "En la tierra de Canaán"
+   ]
+  },
+  {
+   "id": "GN41-F20",
+   "dif": "facil",
+   "ref": "Gn 41:55",
+   "pregunta": "¿Qué respondió Faraón cuando el pueblo clamó por pan?",
+   "explicacion": "Les mandó hacer lo que José dijera.",
+   "verificar": [
+    {
+     "ref": "41:55",
+     "contiene": [
+      "Id a José, y haced lo que él os dijere"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "«Id a José»",
+    "«Id a Canaán»",
+    "«Orad a Dios»",
+    "«Esperad la siega»"
+   ]
+  },
+  {
+   "id": "GN41-F21",
+   "dif": "facil",
+   "ref": "Gn 41:57",
+   "pregunta": "¿Para qué venían a Egipto de toda la tierra?",
+   "explicacion": "La escasez había crecido por todas partes.",
+   "verificar": [
+    {
+     "ref": "41:57",
+     "contiene": [
+      "de toda la tierra venían a Egipto para comprar de José"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para comprar de José",
+    "Para ver a los magos",
+    "Para adorar a Faraón",
+    "Para trabajar la tierra"
+   ]
+  },
+  {
+   "id": "GN41-D01",
+   "dif": "dificil",
+   "ref": "Gn 41:2",
+   "pregunta": "En el sueño, ¿dónde pacían las vacas hermosas?",
+   "explicacion": "Allí estaban tras subir del río.",
+   "verificar": [
+    {
+     "ref": "41:2",
+     "contiene": [
+      "y pacían en el prado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el prado",
+    "En el monte",
+    "En el desierto",
+    "Junto a los graneros"
+   ]
+  },
+  {
+   "id": "GN41-D02",
+   "dif": "dificil",
+   "ref": "Gn 41:6",
+   "pregunta": "¿Qué viento había abatido las espigas menudas? (una palabra)",
+   "explicacion": "El texto las describe abatidas por ese viento.",
+   "verificar": [
+    {
+     "ref": "41:6",
+     "contiene": [
+      "abatidas del viento solano"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "solano",
+    "el solano",
+    "viento solano",
+    "el viento solano"
+   ],
+   "mostrar": "Solano"
+  },
+  {
+   "id": "GN41-D03",
+   "dif": "dificil",
+   "ref": "Gn 41:8",
+   "pregunta": "¿Cómo estaba el espíritu de Faraón por la mañana, tras sus sueños?",
+   "explicacion": "Por eso buscó enseguida quien los explicara.",
+   "verificar": [
+    {
+     "ref": "41:8",
+     "contiene": [
+      "por la mañana estaba agitado su espíritu"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Agitado",
+    "Alegre",
+    "Tranquilo",
+    "Endurecido"
+   ]
+  },
+  {
+   "id": "GN41-D04",
+   "dif": "dificil",
+   "ref": "Gn 41:9",
+   "pregunta": "¿Con qué palabras empezó el jefe de los coperos a hablar a Faraón?",
+   "explicacion": "Después contó lo ocurrido en la prisión.",
+   "verificar": [
+    {
+     "ref": "41:9",
+     "contiene": [
+      "Me acuerdo hoy de mis faltas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "«Me acuerdo hoy de mis faltas»",
+    "«Yo sé interpretar tu sueño»",
+    "«Perdona a tu siervo»",
+    "«Hay un Dios en los cielos»"
+   ]
+  },
+  {
+   "id": "GN41-D05",
+   "dif": "dificil",
+   "ref": "Gn 41:12",
+   "pregunta": "¿Cómo describió el copero a José?",
+   "explicacion": "No mencionó su nombre.",
+   "verificar": [
+    {
+     "ref": "41:12",
+     "contiene": [
+      "un joven hebreo, siervo del capitán de la guardia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un joven hebreo, siervo del capitán de la guardia",
+    "Un anciano sabio de Canaán",
+    "Un ismaelita vendido en Egipto",
+    "Un sacerdote de los hebreos"
+   ]
+  },
+  {
+   "id": "GN41-D06",
+   "dif": "dificil",
+   "ref": "Gn 41:21",
+   "pregunta": "¿Cómo quedaron las vacas flacas después de devorar a las gordas?",
+   "explicacion": "No se notaba que las hubieran comido.",
+   "verificar": [
+    {
+     "ref": "41:21",
+     "contiene": [
+      "la apariencia de las flacas era aún mala, como al principio"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con la misma mala apariencia",
+    "Gordas y hermosas",
+    "Muertas en la orilla",
+    "Convertidas en espigas"
+   ]
+  },
+  {
+   "id": "GN41-D07",
+   "dif": "dificil",
+   "ref": "Gn 41:32",
+   "pregunta": "¿Qué significaba que el sueño se repitiera dos veces?",
+   "explicacion": "Dios se apresuraba a hacerla.",
+   "verificar": [
+    {
+     "ref": "41:32",
+     "contiene": [
+      "significa que la cosa es firme de parte de Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que la cosa era firme de parte de Dios",
+    "Que habría dos reyes",
+    "Que tardaría muchos años",
+    "Que Faraón había pecado"
+   ]
+  },
+  {
+   "id": "GN41-D08",
+   "dif": "dificil",
+   "ref": "Gn 41:34",
+   "pregunta": "¿Qué parte aconsejó José tomar de la tierra de Egipto para prepararse?",
+   "explicacion": "El texto dice que se quintara la tierra.",
+   "verificar": [
+    {
+     "ref": "41:34",
+     "contiene": [
+      "quinte la tierra de Egipto en los siete años de la abundancia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La quinta parte",
+    "La décima parte",
+    "La mitad",
+    "La tercera parte"
+   ]
+  },
+  {
+   "id": "GN41-D09",
+   "dif": "dificil",
+   "ref": "Gn 41:38",
+   "pregunta": "¿Qué dijo Faraón que había en José?",
+   "explicacion": "No esperaba hallar a otro como él.",
+   "verificar": [
+    {
+     "ref": "41:38",
+     "contiene": [
+      "en quien esté el espíritu de Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El espíritu de Dios",
+    "La fuerza de un león",
+    "La sabiduría de los magos",
+    "La sangre de los reyes"
+   ]
+  },
+  {
+   "id": "GN41-D10",
+   "dif": "dificil",
+   "ref": "Gn 41:40",
+   "pregunta": "¿Solamente en qué sería Faraón mayor que José? (una palabra)",
+   "explicacion": "En lo demás, el pueblo se gobernaría por la palabra de José.",
+   "verificar": [
+    {
+     "ref": "41:40",
+     "contiene": [
+      "solamente en el trono seré yo mayor que tú"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "trono",
+    "en el trono",
+    "el trono"
+   ],
+   "mostrar": "En el trono"
+  },
+  {
+   "id": "GN41-D11",
+   "dif": "dificil",
+   "ref": "Gn 41:42",
+   "pregunta": "¿Qué quitó Faraón de su mano para ponerlo en la de José? (una palabra)",
+   "explicacion": "Con ello mostró la autoridad que le daba.",
+   "verificar": [
+    {
+     "ref": "41:42",
+     "contiene": [
+      "Faraón quitó su anillo de su mano, y lo puso en la mano de José"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "anillo",
+    "su anillo",
+    "el anillo",
+    "un anillo"
+   ],
+   "mostrar": "Su anillo"
+  },
+  {
+   "id": "GN41-D12",
+   "dif": "dificil",
+   "ref": "Gn 41:42",
+   "pregunta": "¿De qué eran las ropas con que Faraón hizo vestir a José?",
+   "explicacion": "Eran vestiduras de honor.",
+   "verificar": [
+    {
+     "ref": "41:42",
+     "contiene": [
+      "lo hizo vestir de ropas de lino finísimo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De lino finísimo",
+    "De pieles",
+    "De lana blanca",
+    "De diversos colores"
+   ]
+  },
+  {
+   "id": "GN41-D13",
+   "dif": "dificil",
+   "ref": "Gn 41:43",
+   "pregunta": "¿En qué hizo subir Faraón a José?",
+   "explicacion": "Así lo mostraron al pueblo.",
+   "verificar": [
+    {
+     "ref": "41:43",
+     "contiene": [
+      "lo hizo subir en su segundo carro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En su segundo carro",
+    "En su propio caballo",
+    "En un camello real",
+    "En una barca del río"
+   ]
+  },
+  {
+   "id": "GN41-D14",
+   "dif": "dificil",
+   "ref": "Gn 41:43",
+   "pregunta": "¿Qué pregonaban delante de José?",
+   "explicacion": "Era una señal de honor ante el pueblo.",
+   "verificar": [
+    {
+     "ref": "41:43",
+     "contiene": [
+      "pregonaron delante de él: ¡Doblad la rodilla!"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "«¡Doblad la rodilla!»",
+    "«¡Viva el rey!»",
+    "«¡Abrid las puertas!»",
+    "«¡He aquí el soñador!»"
+   ]
+  },
+  {
+   "id": "GN41-D15",
+   "dif": "dificil",
+   "ref": "Gn 41:45",
+   "pregunta": "¿Qué nombre dio Faraón a José?",
+   "explicacion": "Fue su nombre en Egipto.",
+   "verificar": [
+    {
+     "ref": "41:45",
+     "contiene": [
+      "llamó Faraón el nombre de José, Zafnat-panea"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Zafnat-panea",
+    "Potifera",
+    "Baal-hanán",
+    "Abimelec"
+   ]
+  },
+  {
+   "id": "GN41-D16",
+   "dif": "dificil",
+   "ref": "Gn 41:45",
+   "pregunta": "¿Cómo se llamaba el suegro de José?",
+   "explicacion": "No es el oficial que lo había comprado.",
+   "verificar": [
+    {
+     "ref": "41:45",
+     "contiene": [
+      "hija de Potifera sacerdote de On"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Potifera",
+    "Potifar",
+    "Hira",
+    "Beeri"
+   ]
+  },
+  {
+   "id": "GN41-D17",
+   "dif": "dificil",
+   "ref": "Gn 41:45",
+   "pregunta": "¿De qué ciudad era sacerdote el suegro de José? (un nombre)",
+   "explicacion": "El dato se repite al hablar de los hijos de José.",
+   "verificar": [
+    {
+     "ref": "41:45",
+     "contiene": [
+      "sacerdote de On"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "on",
+    "de on"
+   ],
+   "mostrar": "On"
+  },
+  {
+   "id": "GN41-D18",
+   "dif": "dificil",
+   "ref": "Gn 41:49",
+   "pregunta": "¿Con qué se compara el trigo que recogió José?",
+   "explicacion": "Era tanto que no se podía contar.",
+   "verificar": [
+    {
+     "ref": "41:49",
+     "contiene": [
+      "Recogió José trigo como arena del mar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con la arena del mar",
+    "Con las estrellas del cielo",
+    "Con el polvo de la tierra",
+    "Con las gotas de lluvia"
+   ]
+  },
+  {
+   "id": "GN41-D19",
+   "dif": "dificil",
+   "ref": "Gn 41:50",
+   "pregunta": "¿Cuándo nacieron los dos hijos de José?",
+   "explicacion": "Nacieron en el tiempo de abundancia.",
+   "verificar": [
+    {
+     "ref": "41:50",
+     "contiene": [
+      "antes que viniese el primer año del hambre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Antes del primer año del hambre",
+    "Durante el hambre",
+    "Después del hambre",
+    "Cuando José estaba preso"
+   ]
+  },
+  {
+   "id": "GN41-D20",
+   "dif": "dificil",
+   "ref": "Gn 41:51",
+   "pregunta": "¿Qué dijo José que Dios le había hecho olvidar?",
+   "explicacion": "Lo dijo al poner nombre a un hijo.",
+   "verificar": [
+    {
+     "ref": "41:51",
+     "contiene": [
+      "Dios me hizo olvidar todo mi trabajo, y toda la casa de mi padre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Todo su trabajo y la casa de su padre",
+    "Sus sueños de joven",
+    "La lengua de los hebreos",
+    "El nombre de sus hermanos"
+   ]
+  },
+  {
+   "id": "GN41-D21",
+   "dif": "dificil",
+   "ref": "Gn 41:52",
+   "pregunta": "¿Dónde dijo José que Dios le había hecho fructificar?",
+   "explicacion": "Así explicó el nombre de otro hijo.",
+   "verificar": [
+    {
+     "ref": "41:52",
+     "contiene": [
+      "Dios me hizo fructificar en la tierra de mi aflicción"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En la tierra de su aflicción",
+    "En la casa de su padre",
+    "En la casa de Faraón",
+    "En la cárcel del rey"
+   ]
+  }
+ ]
+}

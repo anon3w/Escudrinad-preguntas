@@ -1,0 +1,892 @@
+{
+ "libro": "Génesis",
+ "nivel": "Génesis 43",
+ "titulo": "El segundo viaje a Egipto",
+ "capitulos": [
+  43
+ ],
+ "preguntas": [
+  {
+   "id": "GN43-F01",
+   "dif": "facil",
+   "ref": "Gn 43:1",
+   "pregunta": "¿Cómo era el hambre en la tierra al comenzar el capítulo?",
+   "explicacion": "La familia de Jacob volvió a necesitar alimento.",
+   "verificar": [
+    {
+     "ref": "43:1",
+     "contiene": [
+      "El hambre era grande en la tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Grande",
+    "Leve",
+    "Ya había cesado",
+    "Solo afectaba a Egipto"
+   ]
+  },
+  {
+   "id": "GN43-F02",
+   "dif": "facil",
+   "ref": "Gn 43:2",
+   "pregunta": "¿Qué pidió Jacob a sus hijos al acabarse el trigo?",
+   "explicacion": "El trigo del primer viaje se había terminado.",
+   "verificar": [
+    {
+     "ref": "43:2",
+     "contiene": [
+      "Volved, y comprad para nosotros un poco de alimento"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que volvieran a comprar alimento",
+    "Que sembraran la tierra",
+    "Que se mudaran a Harán",
+    "Que vendieran el ganado"
+   ]
+  },
+  {
+   "id": "GN43-F03",
+   "dif": "facil",
+   "ref": "Gn 43:3",
+   "pregunta": "¿Qué condición había puesto José para volver a recibirlos?",
+   "explicacion": "Sin él no verían su rostro.",
+   "verificar": [
+    {
+     "ref": "43:3",
+     "contiene": [
+      "No veréis mi rostro si no traéis a vuestro hermano con vosotros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que llevaran a su hermano",
+    "Que llevaran a su padre",
+    "Que pagaran el doble",
+    "Que llevaran sus rebaños"
+   ]
+  },
+  {
+   "id": "GN43-F04",
+   "dif": "facil",
+   "ref": "Gn 43:8-9",
+   "pregunta": "¿Qué hijo se ofreció ante su padre a responder por el joven? (un nombre)",
+   "explicacion": "Aceptó cargar con la culpa si no volvía.",
+   "verificar": [
+    {
+     "ref": "43:8",
+     "contiene": [
+      "Entonces Judá dijo a Israel su padre"
+     ]
+    },
+    {
+     "ref": "43:9",
+     "contiene": [
+      "Yo te respondo por él"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "juda"
+   ],
+   "mostrar": "Judá"
+  },
+  {
+   "id": "GN43-F05",
+   "dif": "facil",
+   "ref": "Gn 43:11",
+   "pregunta": "¿Cuál de estas cosas formaba parte del presente para José?",
+   "explicacion": "Llevaron también bálsamo, aromas, mirra, nueces y almendras.",
+   "verificar": [
+    {
+     "ref": "43:11",
+     "contiene": [
+      "un poco de miel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Miel",
+    "Vino",
+    "Aceite",
+    "Higos"
+   ]
+  },
+  {
+   "id": "GN43-F06",
+   "dif": "facil",
+   "ref": "Gn 43:12",
+   "pregunta": "¿Cuánto dinero mandó Israel llevar?",
+   "explicacion": "Así podrían devolver también el que hallaron.",
+   "verificar": [
+    {
+     "ref": "43:12",
+     "contiene": [
+      "tomad en vuestras manos doble cantidad de dinero"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El doble",
+    "La mitad",
+    "Lo mismo que antes",
+    "Cien piezas"
+   ]
+  },
+  {
+   "id": "GN43-F07",
+   "dif": "facil",
+   "ref": "Gn 43:15",
+   "pregunta": "¿Qué hijo de Jacob fue a Egipto por primera vez en este viaje?",
+   "explicacion": "Su padre aceptó por fin dejarlo ir.",
+   "verificar": [
+    {
+     "ref": "43:15",
+     "contiene": [
+      "tomaron en su mano doble cantidad de dinero, y a Benjamín"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Benjamín",
+    "Rubén",
+    "Judá",
+    "Aser"
+   ]
+  },
+  {
+   "id": "GN43-F08",
+   "dif": "facil",
+   "ref": "Gn 43:16",
+   "pregunta": "¿Qué mandó José a su mayordomo hacer con los hombres?",
+   "explicacion": "Quería comer con ellos.",
+   "verificar": [
+    {
+     "ref": "43:16",
+     "contiene": [
+      "Lleva a casa a esos hombres"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Llevarlos a su casa",
+    "Encerrarlos en la cárcel",
+    "Despedirlos sin trigo",
+    "Presentarlos a Faraón"
+   ]
+  },
+  {
+   "id": "GN43-F09",
+   "dif": "facil",
+   "ref": "Gn 43:16",
+   "pregunta": "¿A qué hora del día comerían con José? (una palabra)",
+   "explicacion": "El mayordomo debía preparar una res.",
+   "verificar": [
+    {
+     "ref": "43:16",
+     "contiene": [
+      "estos hombres comerán conmigo al mediodía"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "mediodia",
+    "al mediodia",
+    "a mediodia"
+   ],
+   "mostrar": "Al mediodía"
+  },
+  {
+   "id": "GN43-F10",
+   "dif": "facil",
+   "ref": "Gn 43:18",
+   "pregunta": "¿Por qué pensaban los hermanos que los llevaban a casa de José?",
+   "explicacion": "Temían que fuera una trampa.",
+   "verificar": [
+    {
+     "ref": "43:18",
+     "contiene": [
+      "Por el dinero que fue devuelto en nuestros costales"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por el dinero devuelto en sus costales",
+    "Por no llevar presente",
+    "Por haber llegado tarde",
+    "Por la túnica de José"
+   ]
+  },
+  {
+   "id": "GN43-F11",
+   "dif": "facil",
+   "ref": "Gn 43:23",
+   "pregunta": "¿Qué les dijo el mayordomo para tranquilizarlos?",
+   "explicacion": "Les aseguró que había recibido su dinero.",
+   "verificar": [
+    {
+     "ref": "43:23",
+     "contiene": [
+      "Paz a vosotros, no temáis"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "«Paz a vosotros, no temáis»",
+    "«Mi señor es vuestro hermano»",
+    "«Pagad y seréis libres»",
+    "«Volved a vuestra tierra»"
+   ]
+  },
+  {
+   "id": "GN43-F12",
+   "dif": "facil",
+   "ref": "Gn 43:23",
+   "pregunta": "¿A qué hermano sacó el mayordomo a ellos? (un nombre)",
+   "explicacion": "Había quedado en Egipto desde el primer viaje.",
+   "verificar": [
+    {
+     "ref": "43:23",
+     "contiene": [
+      "sacó a Simeón a ellos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "simeon",
+    "a simeon"
+   ],
+   "mostrar": "Simeón"
+  },
+  {
+   "id": "GN43-F13",
+   "dif": "facil",
+   "ref": "Gn 43:24",
+   "pregunta": "¿Para qué les dieron agua en casa de José?",
+   "explicacion": "Era una muestra de hospitalidad.",
+   "verificar": [
+    {
+     "ref": "43:24",
+     "contiene": [
+      "les dio agua, y lavaron sus pies"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para lavar sus pies",
+    "Para lavar sus vestidos",
+    "Para cocer la res",
+    "Para un sacrificio"
+   ]
+  },
+  {
+   "id": "GN43-F14",
+   "dif": "facil",
+   "ref": "Gn 43:26",
+   "pregunta": "¿Qué hicieron los hermanos cuando José llegó a casa?",
+   "explicacion": "También le entregaron el presente.",
+   "verificar": [
+    {
+     "ref": "43:26",
+     "contiene": [
+      "se inclinaron ante él hasta la tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se inclinaron hasta la tierra",
+    "Huyeron",
+    "Se escondieron",
+    "Le reconocieron"
+   ]
+  },
+  {
+   "id": "GN43-F15",
+   "dif": "facil",
+   "ref": "Gn 43:27",
+   "pregunta": "¿Por quién preguntó José a sus hermanos?",
+   "explicacion": "Quería saber si aún vivía.",
+   "verificar": [
+    {
+     "ref": "43:27",
+     "contiene": [
+      "¿Vuestro padre, el anciano que dijisteis, lo pasa bien?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por su padre",
+    "Por su madre",
+    "Por sus mujeres",
+    "Por Esaú"
+   ]
+  },
+  {
+   "id": "GN43-F16",
+   "dif": "facil",
+   "ref": "Gn 43:30",
+   "pregunta": "¿Qué buscó José al conmoverse por su hermano?",
+   "explicacion": "No quería que lo vieran.",
+   "verificar": [
+    {
+     "ref": "43:30",
+     "contiene": [
+      "buscó dónde llorar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Dónde llorar",
+    "A su mayordomo",
+    "Un regalo para él",
+    "A Faraón"
+   ]
+  },
+  {
+   "id": "GN43-F17",
+   "dif": "facil",
+   "ref": "Gn 43:33",
+   "pregunta": "¿En qué orden sentaron a los hermanos?",
+   "explicacion": "Quedaron atónitos por ello.",
+   "verificar": [
+    {
+     "ref": "43:33",
+     "contiene": [
+      "el mayor conforme a su primogenitura, y el menor conforme a su menor edad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por edad, del mayor al menor",
+    "Por estatura",
+    "Por sorteo",
+    "Según su madre"
+   ]
+  },
+  {
+   "id": "GN43-F18",
+   "dif": "facil",
+   "ref": "Gn 43:34",
+   "pregunta": "¿Cuántas veces mayor era la porción de Benjamín que la de los otros? (escribe el número)",
+   "explicacion": "José mostró así su favor hacia él.",
+   "verificar": [
+    {
+     "ref": "43:34",
+     "contiene": [
+      "la porción de Benjamín era cinco veces mayor"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "5",
+    "cinco",
+    "cinco veces",
+    "5 veces"
+   ],
+   "mostrar": "Cinco veces"
+  },
+  {
+   "id": "GN43-F19",
+   "dif": "facil",
+   "ref": "Gn 43:32",
+   "pregunta": "¿Con quiénes no podían comer pan los egipcios? (una palabra)",
+   "explicacion": "Era abominación para los egipcios.",
+   "verificar": [
+    {
+     "ref": "43:32",
+     "contiene": [
+      "los egipcios no pueden comer pan con los hebreos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "hebreos",
+    "los hebreos",
+    "con los hebreos"
+   ],
+   "mostrar": "Los hebreos"
+  },
+  {
+   "id": "GN43-F20",
+   "dif": "facil",
+   "ref": "Gn 43:6",
+   "pregunta": "¿Qué reprochó Israel a sus hijos?",
+   "explicacion": "Sin eso, José no lo habría pedido, pensaba él.",
+   "verificar": [
+    {
+     "ref": "43:6",
+     "contiene": [
+      "declarando al varón que teníais otro hermano"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Haber dicho que tenían otro hermano",
+    "Haber gastado el trigo",
+    "Haber perdido los asnos",
+    "Haber dejado su dinero"
+   ]
+  },
+  {
+   "id": "GN43-F21",
+   "dif": "facil",
+   "ref": "Gn 43:34",
+   "pregunta": "¿Cómo terminó la comida en casa de José?",
+   "explicacion": "Pasaron del temor a la alegría.",
+   "verificar": [
+    {
+     "ref": "43:34",
+     "contiene": [
+      "bebieron, y se alegraron con él"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Bebieron y se alegraron",
+    "Discutieron entre ellos",
+    "Se marcharon con hambre",
+    "Fueron apresados"
+   ]
+  },
+  {
+   "id": "GN43-D01",
+   "dif": "dificil",
+   "ref": "Gn 43:7",
+   "pregunta": "¿Qué dijeron los hermanos que les había preguntado aquel varón?",
+   "explicacion": "Así se justificaron ante su padre.",
+   "verificar": [
+    {
+     "ref": "43:7",
+     "contiene": [
+      "¿Vive aún vuestro padre? ¿Tenéis otro hermano?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Si vivía su padre y si tenían otro hermano",
+    "Cuántas ovejas tenían",
+    "Cuántos hijos tenían",
+    "Si adoraban a Jehová"
+   ]
+  },
+  {
+   "id": "GN43-D02",
+   "dif": "dificil",
+   "ref": "Gn 43:10",
+   "pregunta": "Según Judá, ¿cuántas veces podrían haber vuelto si no se hubieran detenido? (escribe el número)",
+   "explicacion": "Judá insistió en que ya habían esperado demasiado.",
+   "verificar": [
+    {
+     "ref": "43:10",
+     "contiene": [
+      "ciertamente hubiéramos ya vuelto dos veces"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "2",
+    "dos",
+    "dos veces",
+    "2 veces"
+   ],
+   "mostrar": "Dos veces"
+  },
+  {
+   "id": "GN43-D03",
+   "dif": "dificil",
+   "ref": "Gn 43:11",
+   "pregunta": "¿Qué frutos incluyó Israel en el presente?",
+   "explicacion": "Eran de lo mejor de la tierra.",
+   "verificar": [
+    {
+     "ref": "43:11",
+     "contiene": [
+      "nueces y almendras"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Nueces y almendras",
+    "Higos y granadas",
+    "Uvas y dátiles",
+    "Manzanas y aceitunas"
+   ]
+  },
+  {
+   "id": "GN43-D04",
+   "dif": "dificil",
+   "ref": "Gn 43:12",
+   "pregunta": "¿Qué pensó Israel que pudo ser el dinero devuelto? (una palabra)",
+   "explicacion": "Por eso mandó devolverlo.",
+   "verificar": [
+    {
+     "ref": "43:12",
+     "contiene": [
+      "quizá fue equivocación"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "equivocacion",
+    "una equivocacion"
+   ],
+   "mostrar": "Una equivocación"
+  },
+  {
+   "id": "GN43-D05",
+   "dif": "dificil",
+   "ref": "Gn 43:14",
+   "pregunta": "¿Con qué nombre invocó Israel a Dios al despedir a sus hijos?",
+   "explicacion": "Pidió misericordia para ellos ante aquel varón.",
+   "verificar": [
+    {
+     "ref": "43:14",
+     "contiene": [
+      "el Dios Omnipotente os dé misericordia delante de aquel varón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El Dios Omnipotente",
+    "El Dios de Bet-el",
+    "El Dios Altísimo",
+    "El Dios eterno"
+   ]
+  },
+  {
+   "id": "GN43-D06",
+   "dif": "dificil",
+   "ref": "Gn 43:14",
+   "pregunta": "¿Con qué actitud aceptó Israel el posible daño a sus hijos?",
+   "explicacion": "Lo dejó en manos de Dios.",
+   "verificar": [
+    {
+     "ref": "43:14",
+     "contiene": [
+      "si he de ser privado de mis hijos, séalo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "«Si he de ser privado de mis hijos, séalo»",
+    "«Antes moriré que dejarlos ir»",
+    "«Iré yo en su lugar»",
+    "«Dios me lo ha prohibido»"
+   ]
+  },
+  {
+   "id": "GN43-D07",
+   "dif": "dificil",
+   "ref": "Gn 43:16",
+   "pregunta": "¿Qué debía degollar el mayordomo para la comida?",
+   "explicacion": "José quería agasajar a los hombres.",
+   "verificar": [
+    {
+     "ref": "43:16",
+     "contiene": [
+      "degüella una res y prepárala"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Una res",
+    "Un cabrito",
+    "Dos palominos",
+    "Siete corderos"
+   ]
+  },
+  {
+   "id": "GN43-D08",
+   "dif": "dificil",
+   "ref": "Gn 43:18",
+   "pregunta": "¿Qué temían los hermanos que hiciera José con ellos?",
+   "explicacion": "Pensaban que también perderían sus asnos.",
+   "verificar": [
+    {
+     "ref": "43:18",
+     "contiene": [
+      "tomarnos por siervos a nosotros, y a nuestros asnos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tomarlos por siervos",
+    "Venderlos a los ismaelitas",
+    "Echarlos en una cisterna",
+    "Darlos a los leones"
+   ]
+  },
+  {
+   "id": "GN43-D09",
+   "dif": "dificil",
+   "ref": "Gn 43:19",
+   "pregunta": "¿Dónde hablaron los hermanos con el mayordomo?",
+   "explicacion": "Quisieron aclarar el asunto antes de entrar.",
+   "verificar": [
+    {
+     "ref": "43:19",
+     "contiene": [
+      "le hablaron a la entrada de la casa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A la entrada de la casa",
+    "En el mesón",
+    "Junto al granero",
+    "En el patio de la cárcel"
+   ]
+  },
+  {
+   "id": "GN43-D10",
+   "dif": "dificil",
+   "ref": "Gn 43:21",
+   "pregunta": "¿Cómo dijeron que habían hallado su dinero en los costales?",
+   "explicacion": "Aseguraron que lo traían de vuelta.",
+   "verificar": [
+    {
+     "ref": "43:21",
+     "contiene": [
+      "nuestro dinero en su justo peso"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En su justo peso",
+    "Partido en dos",
+    "Con el sello de José",
+    "Falto de una parte"
+   ]
+  },
+  {
+   "id": "GN43-D11",
+   "dif": "dificil",
+   "ref": "Gn 43:23",
+   "pregunta": "Según el mayordomo, ¿quién les dio el tesoro en sus costales?",
+   "explicacion": "Dijo que él sí había recibido el pago.",
+   "verificar": [
+    {
+     "ref": "43:23",
+     "contiene": [
+      "vuestro Dios y el Dios de vuestro padre os dio el tesoro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su Dios y el Dios de su padre",
+    "Faraón",
+    "El señor de la tierra",
+    "Un siervo descuidado"
+   ]
+  },
+  {
+   "id": "GN43-D12",
+   "dif": "dificil",
+   "ref": "Gn 43:24",
+   "pregunta": "¿A qué animales dio de comer el mayordomo?",
+   "explicacion": "Eran los animales de los hermanos.",
+   "verificar": [
+    {
+     "ref": "43:24",
+     "contiene": [
+      "dio de comer a sus asnos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los asnos",
+    "A los camellos",
+    "A las ovejas",
+    "A los bueyes"
+   ]
+  },
+  {
+   "id": "GN43-D13",
+   "dif": "dificil",
+   "ref": "Gn 43:29",
+   "pregunta": "¿Qué palabras de bendición dijo José a Benjamín?",
+   "explicacion": "Lo dijo nada más verlo.",
+   "verificar": [
+    {
+     "ref": "43:29",
+     "contiene": [
+      "Dios tenga misericordia de ti, hijo mío"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "«Dios tenga misericordia de ti, hijo mío»",
+    "«Dios te haga fructificar»",
+    "«Jehová te guarde en el camino»",
+    "«Bendito seas entre tus hermanos»"
+   ]
+  },
+  {
+   "id": "GN43-D14",
+   "dif": "dificil",
+   "ref": "Gn 43:29",
+   "pregunta": "¿Cómo describe el texto a Benjamín respecto a José?",
+   "explicacion": "Ambos eran hijos de Raquel.",
+   "verificar": [
+    {
+     "ref": "43:29",
+     "contiene": [
+      "vio a Benjamín su hermano, hijo de su madre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hijo de su madre",
+    "Hijo de su sierva",
+    "Su primo",
+    "Su sobrino"
+   ]
+  },
+  {
+   "id": "GN43-D15",
+   "dif": "dificil",
+   "ref": "Gn 43:30",
+   "pregunta": "¿Dónde lloró José?",
+   "explicacion": "Se retiró para no ser visto.",
+   "verificar": [
+    {
+     "ref": "43:30",
+     "contiene": [
+      "entró en su cámara, y lloró allí"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En su cámara",
+    "En el campo",
+    "En el templo",
+    "A la mesa"
+   ]
+  },
+  {
+   "id": "GN43-D16",
+   "dif": "dificil",
+   "ref": "Gn 43:31",
+   "pregunta": "¿Qué hizo José antes de salir de nuevo ante sus hermanos?",
+   "explicacion": "Después se contuvo y siguió con la comida.",
+   "verificar": [
+    {
+     "ref": "43:31",
+     "contiene": [
+      "lavó su rostro y salió, y se contuvo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lavó su rostro",
+    "Cambió su anillo",
+    "Ayunó",
+    "Habló con Faraón"
+   ]
+  },
+  {
+   "id": "GN43-D17",
+   "dif": "dificil",
+   "ref": "Gn 43:31",
+   "pregunta": "¿Qué orden dio José para empezar la comida?",
+   "explicacion": "Entonces sirvieron a todos.",
+   "verificar": [
+    {
+     "ref": "43:31",
+     "contiene": [
+      "y dijo: Poned pan"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "«Poned pan»",
+    "«Traed vino»",
+    "«Cerrad las puertas»",
+    "«Tocad música»"
+   ]
+  },
+  {
+   "id": "GN43-D18",
+   "dif": "dificil",
+   "ref": "Gn 43:32",
+   "pregunta": "¿Cómo se sirvió la comida en casa de José?",
+   "explicacion": "Cada grupo comió por separado.",
+   "verificar": [
+    {
+     "ref": "43:32",
+     "contiene": [
+      "pusieron para él aparte, y separadamente para ellos, y aparte para los egipcios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Aparte para él, para ellos y para los egipcios",
+    "Todos en una misma mesa",
+    "Primero los egipcios y luego los demás",
+    "Solo para José y Benjamín"
+   ]
+  },
+  {
+   "id": "GN43-D19",
+   "dif": "dificil",
+   "ref": "Gn 43:33",
+   "pregunta": "¿Cómo estaban los hermanos, mirándose el uno al otro? (una palabra)",
+   "explicacion": "Les sorprendió cómo los habían sentado.",
+   "verificar": [
+    {
+     "ref": "43:33",
+     "contiene": [
+      "estaban aquellos hombres atónitos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "atonitos"
+   ],
+   "mostrar": "Atónitos"
+  }
+ ]
+}

@@ -1,0 +1,912 @@
+{
+ "libro": "Génesis",
+ "nivel": "Génesis 42",
+ "titulo": "Los hermanos de José en Egipto",
+ "capitulos": [
+  42
+ ],
+ "preguntas": [
+  {
+   "id": "GN42-F01",
+   "dif": "facil",
+   "ref": "Gn 42:1-2",
+   "pregunta": "¿Qué supo Jacob que había en Egipto?",
+   "explicacion": "Por eso mandó allí a sus hijos.",
+   "verificar": [
+    {
+     "ref": "42:1",
+     "contiene": [
+      "Viendo Jacob que en Egipto había alimentos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Alimentos",
+    "Oro",
+    "Paz",
+    "Tierras sin dueño"
+   ]
+  },
+  {
+   "id": "GN42-F02",
+   "dif": "facil",
+   "ref": "Gn 42:3",
+   "pregunta": "¿Cuántos hermanos de José bajaron a comprar trigo? (escribe el número)",
+   "explicacion": "Uno de los hijos de Jacob se quedó en casa.",
+   "verificar": [
+    {
+     "ref": "42:3",
+     "contiene": [
+      "descendieron los diez hermanos de José a comprar trigo en Egipto"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "10",
+    "diez",
+    "diez hermanos"
+   ],
+   "mostrar": "Diez"
+  },
+  {
+   "id": "GN42-F03",
+   "dif": "facil",
+   "ref": "Gn 42:4",
+   "pregunta": "¿A qué hijo no dejó ir Jacob con los demás? (un nombre)",
+   "explicacion": "Jacob temía que le pasara algo malo.",
+   "verificar": [
+    {
+     "ref": "42:4",
+     "contiene": [
+      "Jacob no envió a Benjamín"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "benjamin",
+    "a benjamin"
+   ],
+   "mostrar": "Benjamín"
+  },
+  {
+   "id": "GN42-F04",
+   "dif": "facil",
+   "ref": "Gn 42:5",
+   "pregunta": "¿Qué había en la tierra de Canaán en aquel tiempo?",
+   "explicacion": "Muchos iban a comprar a Egipto.",
+   "verificar": [
+    {
+     "ref": "42:5",
+     "contiene": [
+      "había hambre en la tierra de Canaán"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hambre",
+    "Guerra",
+    "Peste",
+    "Abundancia"
+   ]
+  },
+  {
+   "id": "GN42-F05",
+   "dif": "facil",
+   "ref": "Gn 42:6",
+   "pregunta": "¿Qué puesto tenía José cuando llegaron sus hermanos?",
+   "explicacion": "Él vendía el trigo a todo el pueblo.",
+   "verificar": [
+    {
+     "ref": "42:6",
+     "contiene": [
+      "José era el señor de la tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Señor de la tierra",
+    "Capitán de la guardia",
+    "Jefe de los magos",
+    "Mayordomo de Potifar"
+   ]
+  },
+  {
+   "id": "GN42-F06",
+   "dif": "facil",
+   "ref": "Gn 42:6",
+   "pregunta": "¿Qué hicieron los hermanos al llegar ante José?",
+   "explicacion": "No sabían ante quién se inclinaban.",
+   "verificar": [
+    {
+     "ref": "42:6",
+     "contiene": [
+      "se inclinaron a él rostro a tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se inclinaron rostro a tierra",
+    "Le abrazaron",
+    "Le pidieron perdón",
+    "Le entregaron un presente"
+   ]
+  },
+  {
+   "id": "GN42-F07",
+   "dif": "facil",
+   "ref": "Gn 42:7",
+   "pregunta": "¿Cómo actuó José al reconocer a sus hermanos?",
+   "explicacion": "Prefirió ponerlos a prueba.",
+   "verificar": [
+    {
+     "ref": "42:7",
+     "contiene": [
+      "hizo como que no los conocía"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hizo como que no los conocía",
+    "Se dio a conocer enseguida",
+    "Mandó matarlos",
+    "Se negó a recibirlos"
+   ]
+  },
+  {
+   "id": "GN42-F08",
+   "dif": "facil",
+   "ref": "Gn 42:9",
+   "pregunta": "¿De qué acusó José a sus hermanos?",
+   "explicacion": "Ellos lo negaron.",
+   "verificar": [
+    {
+     "ref": "42:9",
+     "contiene": [
+      "Espías sois"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De ser espías",
+    "De ser ladrones",
+    "De ser asesinos",
+    "De ser esclavos huidos"
+   ]
+  },
+  {
+   "id": "GN42-F09",
+   "dif": "facil",
+   "ref": "Gn 42:7",
+   "pregunta": "¿De dónde dijeron los hermanos que venían?",
+   "explicacion": "Dijeron que venían a comprar alimentos.",
+   "verificar": [
+    {
+     "ref": "42:7",
+     "contiene": [
+      "De la tierra de Canaán, para comprar alimentos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De la tierra de Canaán",
+    "De la tierra de Edom",
+    "De la tierra de Moab",
+    "De la tierra de Madián"
+   ]
+  },
+  {
+   "id": "GN42-F10",
+   "dif": "facil",
+   "ref": "Gn 42:13",
+   "pregunta": "¿Cuántos hermanos dijeron ser en total? (escribe el número)",
+   "explicacion": "Contaron también a los dos ausentes.",
+   "verificar": [
+    {
+     "ref": "42:13",
+     "contiene": [
+      "Tus siervos somos doce hermanos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "12",
+    "doce",
+    "doce hermanos"
+   ],
+   "mostrar": "Doce"
+  },
+  {
+   "id": "GN42-F11",
+   "dif": "facil",
+   "ref": "Gn 42:15",
+   "pregunta": "¿A quién debían traer para probar que decían verdad?",
+   "explicacion": "José puso esa condición.",
+   "verificar": [
+    {
+     "ref": "42:15",
+     "contiene": [
+      "cuando vuestro hermano menor viniere aquí"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A su hermano menor",
+    "A su padre",
+    "A sus mujeres",
+    "A sus hijos"
+   ]
+  },
+  {
+   "id": "GN42-F12",
+   "dif": "facil",
+   "ref": "Gn 42:17",
+   "pregunta": "¿Cuántos días los tuvo José juntos en la cárcel? (escribe el número)",
+   "explicacion": "Después les hizo una nueva propuesta.",
+   "verificar": [
+    {
+     "ref": "42:17",
+     "contiene": [
+      "los puso juntos en la cárcel por tres días"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "3",
+    "tres",
+    "tres dias",
+    "3 dias",
+    "por tres dias"
+   ],
+   "mostrar": "Tres días"
+  },
+  {
+   "id": "GN42-F13",
+   "dif": "facil",
+   "ref": "Gn 42:21",
+   "pregunta": "¿Contra quién reconocieron los hermanos haber pecado?",
+   "explicacion": "Recordaron lo que le hicieron años antes.",
+   "verificar": [
+    {
+     "ref": "42:21",
+     "contiene": [
+      "Verdaderamente hemos pecado contra nuestro hermano"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Contra su hermano",
+    "Contra Faraón",
+    "Contra su madre",
+    "Contra los egipcios"
+   ]
+  },
+  {
+   "id": "GN42-F14",
+   "dif": "facil",
+   "ref": "Gn 42:24",
+   "pregunta": "¿Qué hizo José al oír hablar a sus hermanos de su culpa?",
+   "explicacion": "Luego volvió y siguió hablándoles.",
+   "verificar": [
+    {
+     "ref": "42:24",
+     "contiene": [
+      "se apartó José de ellos, y lloró"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se apartó y lloró",
+    "Los golpeó",
+    "Se rio de ellos",
+    "Los perdonó en público"
+   ]
+  },
+  {
+   "id": "GN42-F15",
+   "dif": "facil",
+   "ref": "Gn 42:24",
+   "pregunta": "¿A qué hermano aprisionó José a la vista de los demás? (un nombre)",
+   "explicacion": "Quedó preso mientras los demás volvían.",
+   "verificar": [
+    {
+     "ref": "42:24",
+     "contiene": [
+      "tomó de entre ellos a Simeón, y lo aprisionó a vista de ellos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "simeon",
+    "a simeon"
+   ],
+   "mostrar": "Simeón"
+  },
+  {
+   "id": "GN42-F16",
+   "dif": "facil",
+   "ref": "Gn 42:25",
+   "pregunta": "Además del trigo, ¿qué mandó José poner en cada saco?",
+   "explicacion": "Ellos no lo supieron hasta el camino.",
+   "verificar": [
+    {
+     "ref": "42:25",
+     "contiene": [
+      "devolviesen el dinero de cada uno de ellos, poniéndolo en su saco"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El dinero de cada uno",
+    "Una copa de plata",
+    "Un anillo de oro",
+    "Una carta para su padre"
+   ]
+  },
+  {
+   "id": "GN42-F17",
+   "dif": "facil",
+   "ref": "Gn 42:26",
+   "pregunta": "¿Sobre qué animales cargaron el trigo?",
+   "explicacion": "Con ellos emprendieron el regreso.",
+   "verificar": [
+    {
+     "ref": "42:26",
+     "contiene": [
+      "pusieron su trigo sobre sus asnos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sobre asnos",
+    "Sobre camellos",
+    "Sobre bueyes",
+    "Sobre caballos"
+   ]
+  },
+  {
+   "id": "GN42-F18",
+   "dif": "facil",
+   "ref": "Gn 42:28",
+   "pregunta": "¿Cómo se sintieron los hermanos al ver lo que uno halló en su saco?",
+   "explicacion": "Se les sobresaltó el corazón.",
+   "verificar": [
+    {
+     "ref": "42:28",
+     "contiene": [
+      "se les sobresaltó el corazón, y espantados"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Espantados",
+    "Alegres",
+    "Orgullosos",
+    "Indiferentes"
+   ]
+  },
+  {
+   "id": "GN42-F19",
+   "dif": "facil",
+   "ref": "Gn 42:37",
+   "pregunta": "¿Quién ofreció la vida de sus dos hijos si no devolvía a Benjamín?",
+   "explicacion": "Lo dijo para convencer a su padre.",
+   "verificar": [
+    {
+     "ref": "42:37",
+     "contiene": [
+      "Y Rubén habló a su padre, diciendo: Harás morir a mis dos hijos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Rubén",
+    "Judá",
+    "Leví",
+    "Dan"
+   ]
+  },
+  {
+   "id": "GN42-F20",
+   "dif": "facil",
+   "ref": "Gn 42:38",
+   "pregunta": "¿Qué respondió Jacob al final sobre dejar ir a Benjamín?",
+   "explicacion": "Jacob no quiso arriesgar a su hijo.",
+   "verificar": [
+    {
+     "ref": "42:38",
+     "contiene": [
+      "No descenderá mi hijo con vosotros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que no descendería con ellos",
+    "Que fuera al año siguiente",
+    "Que fuera él solo",
+    "Que lo decidiera Benjamín"
+   ]
+  },
+  {
+   "id": "GN42-D01",
+   "dif": "dificil",
+   "ref": "Gn 42:1",
+   "pregunta": "¿Qué preguntó Jacob a sus hijos al saber lo que había en Egipto?",
+   "explicacion": "Con eso los animó a ponerse en marcha.",
+   "verificar": [
+    {
+     "ref": "42:1",
+     "contiene": [
+      "¿Por qué os estáis mirando?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "«¿Por qué os estáis mirando?»",
+    "«¿Quién irá por nosotros?»",
+    "«¿Dónde está vuestro hermano?»",
+    "«¿Cuánto dinero tenéis?»"
+   ]
+  },
+  {
+   "id": "GN42-D02",
+   "dif": "dificil",
+   "ref": "Gn 42:4",
+   "pregunta": "¿Qué temía Jacob que le ocurriera al hijo que no envió?",
+   "explicacion": "Prefirió que se quedara con él.",
+   "verificar": [
+    {
+     "ref": "42:4",
+     "contiene": [
+      "No sea que le acontezca algún desastre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Algún desastre",
+    "Que lo hicieran rey",
+    "Que olvidara a su padre",
+    "Que se perdiera en la ciudad"
+   ]
+  },
+  {
+   "id": "GN42-D03",
+   "dif": "dificil",
+   "ref": "Gn 42:7",
+   "pregunta": "¿De qué manera habló José a sus hermanos? (una palabra)",
+   "explicacion": "No quería que lo reconocieran.",
+   "verificar": [
+    {
+     "ref": "42:7",
+     "contiene": [
+      "les habló ásperamente"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "asperamente",
+    "con aspereza"
+   ],
+   "mostrar": "Ásperamente"
+  },
+  {
+   "id": "GN42-D04",
+   "dif": "dificil",
+   "ref": "Gn 42:9",
+   "pregunta": "¿De qué se acordó José al ver a sus hermanos inclinados?",
+   "explicacion": "Eran sueños acerca de ellos.",
+   "verificar": [
+    {
+     "ref": "42:9",
+     "contiene": [
+      "se acordó José de los sueños que había tenido acerca de ellos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De los sueños que había tenido",
+    "De la túnica de colores",
+    "De la cisterna del desierto",
+    "De la muerte de su madre"
+   ]
+  },
+  {
+   "id": "GN42-D05",
+   "dif": "dificil",
+   "ref": "Gn 42:9",
+   "pregunta": "Según José, ¿qué habían venido a ver sus hermanos?",
+   "explicacion": "Era parte de la acusación que les hizo.",
+   "verificar": [
+    {
+     "ref": "42:9",
+     "contiene": [
+      "por ver lo descubierto del país habéis venido"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo descubierto del país",
+    "Los graneros de Faraón",
+    "La casa de Potifar",
+    "Las murallas de On"
+   ]
+  },
+  {
+   "id": "GN42-D06",
+   "dif": "dificil",
+   "ref": "Gn 42:11",
+   "pregunta": "¿Cómo se definieron los hermanos ante la acusación?",
+   "explicacion": "Negaron haber sido nunca espías.",
+   "verificar": [
+    {
+     "ref": "42:11",
+     "contiene": [
+      "somos hombres honrados"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hombres honrados",
+    "Hombres de guerra",
+    "Hombres pobres",
+    "Hombres de Dios"
+   ]
+  },
+  {
+   "id": "GN42-D07",
+   "dif": "dificil",
+   "ref": "Gn 42:13",
+   "pregunta": "¿Qué dijeron a José del hermano que faltaba, aparte del menor?",
+   "explicacion": "No contaron la verdad de lo sucedido.",
+   "verificar": [
+    {
+     "ref": "42:13",
+     "contiene": [
+      "y otro no parece"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que no parecía",
+    "Que lo habían vendido",
+    "Que lo mató una bestia",
+    "Que vivía en Hebrón"
+   ]
+  },
+  {
+   "id": "GN42-D08",
+   "dif": "dificil",
+   "ref": "Gn 42:15",
+   "pregunta": "¿Por quién juró José al hablar con sus hermanos?",
+   "explicacion": "Usó una expresión propia de Egipto.",
+   "verificar": [
+    {
+     "ref": "42:15",
+     "contiene": [
+      "Vive Faraón, que no saldréis de aquí"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por la vida de Faraón",
+    "Por el Dios de Abraham",
+    "Por los dioses de Egipto",
+    "Por la vida de Jacob"
+   ]
+  },
+  {
+   "id": "GN42-D09",
+   "dif": "dificil",
+   "ref": "Gn 42:16",
+   "pregunta": "En su primera propuesta, ¿a cuántos dejaba José ir a buscar al menor?",
+   "explicacion": "Los demás tendrían que quedar presos.",
+   "verificar": [
+    {
+     "ref": "42:16",
+     "contiene": [
+      "Enviad a uno de vosotros y traiga a vuestro hermano"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A uno",
+    "A dos",
+    "A cinco",
+    "A nueve"
+   ]
+  },
+  {
+   "id": "GN42-D10",
+   "dif": "dificil",
+   "ref": "Gn 42:18",
+   "pregunta": "¿Qué dijo José de sí mismo al hacerles la segunda propuesta?",
+   "explicacion": "Entonces aceptó que solo uno quedara preso.",
+   "verificar": [
+    {
+     "ref": "42:18",
+     "contiene": [
+      "Yo temo a Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que temía a Dios",
+    "Que era hebreo",
+    "Que era hijo de Faraón",
+    "Que los odiaba"
+   ]
+  },
+  {
+   "id": "GN42-D11",
+   "dif": "dificil",
+   "ref": "Gn 42:21",
+   "pregunta": "¿Qué recordaron los hermanos haber visto en su hermano ausente?",
+   "explicacion": "Él les rogaba y no le escucharon.",
+   "verificar": [
+    {
+     "ref": "42:21",
+     "contiene": [
+      "vimos la angustia de su alma cuando nos rogaba"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La angustia de su alma",
+    "La sangre de sus manos",
+    "La alegría de su rostro",
+    "El enojo de sus ojos"
+   ]
+  },
+  {
+   "id": "GN42-D12",
+   "dif": "dificil",
+   "ref": "Gn 42:22",
+   "pregunta": "¿Quién recordó a los demás que él había dicho: «No pequéis contra el joven»?",
+   "explicacion": "Les reprochó que no le escucharan.",
+   "verificar": [
+    {
+     "ref": "42:22",
+     "contiene": [
+      "Entonces Rubén les respondió",
+      "No pequéis contra el joven"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Rubén",
+    "Judá",
+    "Simeón",
+    "Neftalí"
+   ]
+  },
+  {
+   "id": "GN42-D13",
+   "dif": "dificil",
+   "ref": "Gn 42:23",
+   "pregunta": "¿Qué persona hacía creer a los hermanos que José no los entendía? (una palabra)",
+   "explicacion": "José comprendía todo lo que decían.",
+   "verificar": [
+    {
+     "ref": "42:23",
+     "contiene": [
+      "no sabían que los entendía José, porque había intérprete entre ellos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "interprete",
+    "un interprete",
+    "el interprete"
+   ],
+   "mostrar": "Un intérprete"
+  },
+  {
+   "id": "GN42-D14",
+   "dif": "dificil",
+   "ref": "Gn 42:25",
+   "pregunta": "¿Qué más mandó José dar a sus hermanos para el viaje?",
+   "explicacion": "Se lo dieron además del trigo.",
+   "verificar": [
+    {
+     "ref": "42:25",
+     "contiene": [
+      "les diesen comida para el camino"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Comida para el camino",
+    "Carros",
+    "Mudas de vestidos",
+    "Una guardia armada"
+   ]
+  },
+  {
+   "id": "GN42-D15",
+   "dif": "dificil",
+   "ref": "Gn 42:27",
+   "pregunta": "¿Dónde se habían detenido cuando uno de ellos abrió su saco?",
+   "explicacion": "Habían parado durante el viaje.",
+   "verificar": [
+    {
+     "ref": "42:27",
+     "contiene": [
+      "para dar de comer a su asno en el mesón, vio su dinero"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el mesón",
+    "En la casa de Jacob",
+    "A la puerta de la ciudad",
+    "Junto al río"
+   ]
+  },
+  {
+   "id": "GN42-D16",
+   "dif": "dificil",
+   "ref": "Gn 42:27",
+   "pregunta": "¿Para qué abrió uno de ellos su saco durante el viaje?",
+   "explicacion": "Así descubrió algo inesperado.",
+   "verificar": [
+    {
+     "ref": "42:27",
+     "contiene": [
+      "abriendo uno de ellos su saco para dar de comer a su asno"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para dar de comer a su asno",
+    "Para contar su dinero",
+    "Para hacer pan",
+    "Para vender trigo"
+   ]
+  },
+  {
+   "id": "GN42-D17",
+   "dif": "dificil",
+   "ref": "Gn 42:28",
+   "pregunta": "¿Qué se dijeron unos a otros al ver lo que uno halló en su saco?",
+   "explicacion": "Vieron en ello la mano de Dios.",
+   "verificar": [
+    {
+     "ref": "42:28",
+     "contiene": [
+      "¿Qué es esto que nos ha hecho Dios?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "«¿Qué es esto que nos ha hecho Dios?»",
+    "«Volvamos a Egipto»",
+    "«José vive aún»",
+    "«Repartamos la plata»"
+   ]
+  },
+  {
+   "id": "GN42-D18",
+   "dif": "dificil",
+   "ref": "Gn 42:34",
+   "pregunta": "¿Qué podrían hacer en Egipto si volvían con su hermano menor?",
+   "explicacion": "Así lo contaron a su padre.",
+   "verificar": [
+    {
+     "ref": "42:34",
+     "contiene": [
+      "y negociaréis en la tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Negociar en la tierra",
+    "Servir en el palacio",
+    "Tomar mujeres egipcias",
+    "Comer gratis"
+   ]
+  },
+  {
+   "id": "GN42-D19",
+   "dif": "dificil",
+   "ref": "Gn 42:35",
+   "pregunta": "¿Qué hallaron todos al vaciar sus sacos en casa?",
+   "explicacion": "Ellos y su padre tuvieron temor.",
+   "verificar": [
+    {
+     "ref": "42:35",
+     "contiene": [
+      "en el saco de cada uno estaba el atado de su dinero"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El atado de su dinero",
+    "Trigo podrido",
+    "Joyas de Egipto",
+    "La copa de José"
+   ]
+  },
+  {
+   "id": "GN42-D20",
+   "dif": "dificil",
+   "ref": "Gn 42:36",
+   "pregunta": "¿De qué se quejó Jacob contra sus hijos?",
+   "explicacion": "Sintió que todo iba en su contra.",
+   "verificar": [
+    {
+     "ref": "42:36",
+     "contiene": [
+      "Me habéis privado de mis hijos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De que le habían privado de sus hijos",
+    "De que habían gastado su dinero",
+    "De que le habían mentido",
+    "De que habían tardado mucho"
+   ]
+  },
+  {
+   "id": "GN42-D21",
+   "dif": "dificil",
+   "ref": "Gn 42:38",
+   "pregunta": "¿Adónde dijo Jacob que harían descender sus canas con dolor? (una palabra)",
+   "explicacion": "Lo dijo pensando en perder al hijo que le quedaba.",
+   "verificar": [
+    {
+     "ref": "42:38",
+     "contiene": [
+      "haréis descender mis canas con dolor al Seol"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "seol",
+    "el seol",
+    "al seol"
+   ],
+   "mostrar": "Al Seol"
+  }
+ ]
+}
