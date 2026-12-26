@@ -1,0 +1,658 @@
+{
+ "libro": "Éxodo",
+ "nivel": "Éxodo 1",
+ "titulo": "Israel oprimido en Egipto",
+ "capitulos": [
+  1
+ ],
+ "preguntas": [
+  {
+   "id": "EX01-F01",
+   "dif": "facil",
+   "ref": "Éx 1:1",
+   "pregunta": "¿Con quién entraron en Egipto los hijos de Israel?",
+   "explicacion": "Cada uno entró con su familia.",
+   "verificar": [
+    {
+     "ref": "1:1",
+     "contiene": [
+      "los hijos de Israel que entraron en Egipto con Jacob"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con Jacob",
+    "Con Moisés",
+    "Con Abraham",
+    "Con Isaac"
+   ]
+  },
+  {
+   "id": "EX01-F02",
+   "dif": "facil",
+   "ref": "Éx 1:5",
+   "pregunta": "¿Cuántas personas le nacieron a Jacob en total? (escribe el número)",
+   "explicacion": "Con ellas empezó el pueblo en Egipto.",
+   "verificar": [
+    {
+     "ref": "1:5",
+     "contiene": [
+      "Todas las personas que le nacieron a Jacob fueron setenta"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "70",
+    "setenta",
+    "setenta personas"
+   ],
+   "mostrar": "Setenta"
+  },
+  {
+   "id": "EX01-F03",
+   "dif": "facil",
+   "ref": "Éx 1:7",
+   "pregunta": "¿Qué ocurrió con los hijos de Israel tras la muerte de aquella generación?",
+   "explicacion": "La tierra se llenó de ellos.",
+   "verificar": [
+    {
+     "ref": "1:7",
+     "contiene": [
+      "los hijos de Israel fructificaron y se multiplicaron"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se multiplicaron en extremo",
+    "Volvieron a Canaán",
+    "Casi desaparecieron",
+    "Se hicieron reyes"
+   ]
+  },
+  {
+   "id": "EX01-F04",
+   "dif": "facil",
+   "ref": "Éx 1:8",
+   "pregunta": "¿Qué no conocía el nuevo rey de Egipto?",
+   "explicacion": "Con él cambió la situación del pueblo.",
+   "verificar": [
+    {
+     "ref": "1:8",
+     "contiene": [
+      "un nuevo rey que no conocía a José"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A José",
+    "El río",
+    "La lengua hebrea",
+    "A los sacerdotes"
+   ]
+  },
+  {
+   "id": "EX01-F05",
+   "dif": "facil",
+   "ref": "Éx 1:9",
+   "pregunta": "¿Cómo veía el nuevo rey al pueblo de Israel?",
+   "explicacion": "Por eso quiso frenarlo.",
+   "verificar": [
+    {
+     "ref": "1:9",
+     "contiene": [
+      "es mayor y más fuerte que nosotros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Mayor y más fuerte que los egipcios",
+    "Débil y pobre",
+    "Amigo de Egipto",
+    "Demasiado viejo"
+   ]
+  },
+  {
+   "id": "EX01-F06",
+   "dif": "facil",
+   "ref": "Éx 1:11",
+   "pregunta": "¿Qué pusieron sobre los hijos de Israel?",
+   "explicacion": "Los molestaban con cargas.",
+   "verificar": [
+    {
+     "ref": "1:11",
+     "contiene": [
+      "pusieron sobre ellos comisarios de tributos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Comisarios de tributos",
+    "Reyes de su pueblo",
+    "Sacerdotes egipcios",
+    "Maestros y escribas"
+   ]
+  },
+  {
+   "id": "EX01-F07",
+   "dif": "facil",
+   "ref": "Éx 1:12",
+   "pregunta": "¿Qué pasaba cuanto más oprimían a Israel?",
+   "explicacion": "La opresión no logró su fin.",
+   "verificar": [
+    {
+     "ref": "1:12",
+     "contiene": [
+      "cuanto más los oprimían, tanto más se multiplicaban"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Más se multiplicaba",
+    "Más enfermaba",
+    "Más se dispersaba",
+    "Más adoraba a Faraón"
+   ]
+  },
+  {
+   "id": "EX01-F08",
+   "dif": "facil",
+   "ref": "Éx 1:14",
+   "pregunta": "¿Qué hacían los israelitas en su servidumbre?",
+   "explicacion": "También hacían toda labor del campo.",
+   "verificar": [
+    {
+     "ref": "1:14",
+     "contiene": [
+      "en hacer barro y ladrillo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Barro y ladrillo",
+    "Barcos y redes",
+    "Espadas y escudos",
+    "Vasos de oro"
+   ]
+  },
+  {
+   "id": "EX01-F09",
+   "dif": "facil",
+   "ref": "Éx 1:14",
+   "pregunta": "¿Cómo hicieron los egipcios la vida de los israelitas?",
+   "explicacion": "La servidumbre fue dura.",
+   "verificar": [
+    {
+     "ref": "1:14",
+     "contiene": [
+      "amargaron su vida con dura servidumbre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Amarga",
+    "Tranquila",
+    "Próspera",
+    "Breve"
+   ]
+  },
+  {
+   "id": "EX01-F10",
+   "dif": "facil",
+   "ref": "Éx 1:16",
+   "pregunta": "¿Qué debía hacerse con los hijos varones, según la primera orden del rey?",
+   "explicacion": "A las hijas se las dejaría vivir.",
+   "verificar": [
+    {
+     "ref": "1:16",
+     "contiene": [
+      "si es hijo, matadlo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Matarlos",
+    "Llevarlos a palacio",
+    "Venderlos",
+    "Marcarlos"
+   ]
+  },
+  {
+   "id": "EX01-F11",
+   "dif": "facil",
+   "ref": "Éx 1:17",
+   "pregunta": "¿A quién temieron las parteras? (una palabra)",
+   "explicacion": "Por eso no obedecieron al rey.",
+   "verificar": [
+    {
+     "ref": "1:17",
+     "contiene": [
+      "las parteras temieron a Dios"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "dios",
+    "a dios"
+   ],
+   "mostrar": "A Dios"
+  },
+  {
+   "id": "EX01-F12",
+   "dif": "facil",
+   "ref": "Éx 1:17",
+   "pregunta": "¿Qué hicieron las parteras con los niños?",
+   "explicacion": "Desobedecieron la orden recibida.",
+   "verificar": [
+    {
+     "ref": "1:17",
+     "contiene": [
+      "preservaron la vida a los niños"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Les preservaron la vida",
+    "Los escondieron en el desierto",
+    "Los entregaron al rey",
+    "Los llevaron a Canaán"
+   ]
+  },
+  {
+   "id": "EX01-F13",
+   "dif": "facil",
+   "ref": "Éx 1:20",
+   "pregunta": "¿Qué hizo Dios con las parteras?",
+   "explicacion": "El pueblo siguió fortaleciéndose.",
+   "verificar": [
+    {
+     "ref": "1:20",
+     "contiene": [
+      "Dios hizo bien a las parteras"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Les hizo bien",
+    "Las castigó",
+    "Las envió a Madián",
+    "Las hizo reinas"
+   ]
+  },
+  {
+   "id": "EX01-F14",
+   "dif": "facil",
+   "ref": "Éx 1:22",
+   "pregunta": "¿Adónde mandó Faraón echar a los hijos que nacieran?",
+   "explicacion": "La orden fue para todo su pueblo.",
+   "verificar": [
+    {
+     "ref": "1:22",
+     "contiene": [
+      "Echad al río a todo hijo que nazca"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al río",
+    "Al fuego",
+    "Al desierto",
+    "A una cisterna"
+   ]
+  },
+  {
+   "id": "EX01-F15",
+   "dif": "facil",
+   "ref": "Éx 1:6",
+   "pregunta": "¿Quién murió, junto con todos sus hermanos y aquella generación?",
+   "explicacion": "Así se cerró la época de los que llegaron a Egipto.",
+   "verificar": [
+    {
+     "ref": "1:6",
+     "contiene": [
+      "murió José, y todos sus hermanos, y toda aquella generación"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "José",
+    "Moisés",
+    "Faraón",
+    "Leví"
+   ]
+  },
+  {
+   "id": "EX01-F16",
+   "dif": "facil",
+   "ref": "Éx 1:13",
+   "pregunta": "¿Cómo hicieron servir los egipcios a los hijos de Israel?",
+   "explicacion": "Los obligaban con rigor.",
+   "verificar": [
+    {
+     "ref": "1:13",
+     "contiene": [
+      "hicieron servir a los hijos de Israel con dureza"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con dureza",
+    "Con justicia",
+    "Con paciencia",
+    "Con buen salario"
+   ]
+  },
+  {
+   "id": "EX01-D01",
+   "dif": "dificil",
+   "ref": "Éx 1:5",
+   "pregunta": "¿Dónde estaba José cuando llegó la familia de Jacob?",
+   "explicacion": "Había llegado antes que los demás.",
+   "verificar": [
+    {
+     "ref": "1:5",
+     "contiene": [
+      "Y José estaba en Egipto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En Egipto",
+    "En Canaán",
+    "En Madián",
+    "En Harán"
+   ]
+  },
+  {
+   "id": "EX01-D02",
+   "dif": "dificil",
+   "ref": "Éx 1:10",
+   "pregunta": "¿Qué temía el rey que hiciera Israel si venía guerra?",
+   "explicacion": "También temía que se fuera de la tierra.",
+   "verificar": [
+    {
+     "ref": "1:10",
+     "contiene": [
+      "él también se una a nuestros enemigos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Unirse a los enemigos de Egipto",
+    "Esconderse en las cuevas",
+    "Quemar las ciudades",
+    "Pedir más tierras"
+   ]
+  },
+  {
+   "id": "EX01-D03",
+   "dif": "dificil",
+   "ref": "Éx 1:10",
+   "pregunta": "¿Cómo propuso el rey actuar frente al pueblo de Israel?",
+   "explicacion": "Disfrazó de prudencia su opresión.",
+   "verificar": [
+    {
+     "ref": "1:10",
+     "contiene": [
+      "seamos sabios para con él, para que no se multiplique"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con sabiduría, para que no creciera",
+    "Con regalos, para ganarlo",
+    "Con un pacto de paz",
+    "Con oraciones"
+   ]
+  },
+  {
+   "id": "EX01-D04",
+   "dif": "dificil",
+   "ref": "Éx 1:11",
+   "pregunta": "¿Qué ciudades edificó Israel para Faraón?",
+   "explicacion": "Allí se guardaban provisiones.",
+   "verificar": [
+    {
+     "ref": "1:11",
+     "contiene": [
+      "las ciudades de almacenaje, Pitón y Ramesés"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Pitón y Ramesés",
+    "On y Zoán",
+    "Sucot y Etam",
+    "Nínive y Cala"
+   ]
+  },
+  {
+   "id": "EX01-D05",
+   "dif": "dificil",
+   "ref": "Éx 1:11",
+   "pregunta": "¿Para qué servían las ciudades que edificaron?",
+   "explicacion": "Eran dos ciudades.",
+   "verificar": [
+    {
+     "ref": "1:11",
+     "contiene": [
+      "edificaron para Faraón las ciudades de almacenaje"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para almacenaje",
+    "Para adorar",
+    "Para la guerra",
+    "Para refugio"
+   ]
+  },
+  {
+   "id": "EX01-D06",
+   "dif": "dificil",
+   "ref": "Éx 1:12",
+   "pregunta": "¿Qué sentían los egipcios hacia los hijos de Israel?",
+   "explicacion": "El crecimiento del pueblo los inquietaba.",
+   "verificar": [
+    {
+     "ref": "1:12",
+     "contiene": [
+      "los egipcios temían a los hijos de Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Temor",
+    "Compasión",
+    "Admiración",
+    "Indiferencia"
+   ]
+  },
+  {
+   "id": "EX01-D07",
+   "dif": "dificil",
+   "ref": "Éx 1:15",
+   "pregunta": "¿Cómo se llamaban las parteras?",
+   "explicacion": "El texto conserva sus nombres.",
+   "verificar": [
+    {
+     "ref": "1:15",
+     "contiene": [
+      "una de las cuales se llamaba Sifra, y otra Fúa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sifra y Fúa",
+    "Ada y Zila",
+    "Séfora y Jocabed",
+    "Milca e Isca"
+   ]
+  },
+  {
+   "id": "EX01-D08",
+   "dif": "dificil",
+   "ref": "Éx 1:19",
+   "pregunta": "¿Qué respuesta dieron las parteras al rey?",
+   "explicacion": "Así justificaron lo que hicieron.",
+   "verificar": [
+    {
+     "ref": "1:19",
+     "contiene": [
+      "dan a luz antes que la partera venga a ellas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que las hebreas daban a luz antes de que llegaran",
+    "Que no oyeron su orden",
+    "Que no nacían varones",
+    "Que Dios se lo prohibió"
+   ]
+  },
+  {
+   "id": "EX01-D09",
+   "dif": "dificil",
+   "ref": "Éx 1:19",
+   "pregunta": "¿Cómo describieron las parteras a las mujeres hebreas?",
+   "explicacion": "Las compararon con las egipcias.",
+   "verificar": [
+    {
+     "ref": "1:19",
+     "contiene": [
+      "pues son robustas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Robustas",
+    "Astutas",
+    "Débiles",
+    "Orgullosas"
+   ]
+  },
+  {
+   "id": "EX01-D10",
+   "dif": "dificil",
+   "ref": "Éx 1:21",
+   "pregunta": "¿Qué prosperó Dios a las parteras?",
+   "explicacion": "Fue la recompensa que recibieron.",
+   "verificar": [
+    {
+     "ref": "1:21",
+     "contiene": [
+      "él prosperó sus familias"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sus familias",
+    "Sus campos",
+    "Sus rebaños",
+    "Sus joyas"
+   ]
+  },
+  {
+   "id": "EX01-D11",
+   "dif": "dificil",
+   "ref": "Éx 1:22",
+   "pregunta": "¿Qué mandó Faraón a todo su pueblo respecto a las hijas?",
+   "explicacion": "La orden de muerte era contra los varones.",
+   "verificar": [
+    {
+     "ref": "1:22",
+     "contiene": [
+      "a toda hija preservad la vida"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Preservarles la vida",
+    "Venderlas",
+    "Llevarlas a palacio",
+    "Casarlas con egipcios"
+   ]
+  },
+  {
+   "id": "EX01-D12",
+   "dif": "dificil",
+   "ref": "Éx 1:2-4",
+   "pregunta": "¿Cuántos hijos de Israel se nombran en los versículos 2 al 4? (escribe el número)",
+   "explicacion": "Son todos menos José, que ya estaba en Egipto.",
+   "verificar": [
+    {
+     "ref": "1:2",
+     "contiene": [
+      "Rubén, Simeón, Leví, Judá"
+     ]
+    },
+    {
+     "ref": "1:3",
+     "contiene": [
+      "Isacar, Zabulón, Benjamín"
+     ]
+    },
+    {
+     "ref": "1:4",
+     "contiene": [
+      "Dan, Neftalí, Gad y Aser"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "11",
+    "once"
+   ],
+   "mostrar": "Once"
+  },
+  {
+   "id": "EX01-D13",
+   "dif": "dificil",
+   "ref": "Éx 1:4",
+   "pregunta": "¿Qué dos nombres cierran la lista de los hijos de Israel?",
+   "explicacion": "Son los últimos que se nombran.",
+   "verificar": [
+    {
+     "ref": "1:4",
+     "contiene": [
+      "Dan, Neftalí, Gad y Aser"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Gad y Aser",
+    "Dan y Neftalí",
+    "Isacar y Zabulón",
+    "Leví y Judá"
+   ]
+  }
+ ]
+}

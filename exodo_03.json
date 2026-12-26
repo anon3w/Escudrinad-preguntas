@@ -1,0 +1,777 @@
+{
+ "libro": "Éxodo",
+ "nivel": "Éxodo 3",
+ "titulo": "La zarza ardiente",
+ "capitulos": [
+  3
+ ],
+ "preguntas": [
+  {
+   "id": "EX03-F01",
+   "dif": "facil",
+   "ref": "Éx 3:1",
+   "pregunta": "¿Qué hacía Moisés cuando llegó al monte de Dios?",
+   "explicacion": "Cuidaba el rebaño de su suegro.",
+   "verificar": [
+    {
+     "ref": "3:1",
+     "contiene": [
+      "Apacentando Moisés las ovejas de Jetro su suegro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Apacentaba ovejas",
+    "Buscaba agua",
+    "Huía de Faraón",
+    "Cazaba"
+   ]
+  },
+  {
+   "id": "EX03-F02",
+   "dif": "facil",
+   "ref": "Éx 3:1",
+   "pregunta": "¿Cómo se llama al suegro de Moisés en este capítulo? (un nombre)",
+   "explicacion": "Era sacerdote de Madián.",
+   "verificar": [
+    {
+     "ref": "3:1",
+     "contiene": [
+      "Jetro su suegro, sacerdote de Madián"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jetro"
+   ],
+   "mostrar": "Jetro"
+  },
+  {
+   "id": "EX03-F03",
+   "dif": "facil",
+   "ref": "Éx 3:1",
+   "pregunta": "¿A qué monte de Dios llegó Moisés? (un nombre)",
+   "explicacion": "Llegó allí atravesando el desierto.",
+   "verificar": [
+    {
+     "ref": "3:1",
+     "contiene": [
+      "llegó hasta Horeb, monte de Dios"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "horeb",
+    "a horeb"
+   ],
+   "mostrar": "Horeb"
+  },
+  {
+   "id": "EX03-F04",
+   "dif": "facil",
+   "ref": "Éx 3:2",
+   "pregunta": "¿En medio de qué apareció la llama de fuego?",
+   "explicacion": "Allí se le apareció el Ángel de Jehová.",
+   "verificar": [
+    {
+     "ref": "3:2",
+     "contiene": [
+      "en una llama de fuego en medio de una zarza"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De una zarza",
+    "De una nube",
+    "De un altar",
+    "De una encina"
+   ]
+  },
+  {
+   "id": "EX03-F05",
+   "dif": "facil",
+   "ref": "Éx 3:2-3",
+   "pregunta": "¿Qué tenía de extraño aquel fuego?",
+   "explicacion": "Moisés se acercó a verlo.",
+   "verificar": [
+    {
+     "ref": "3:2",
+     "contiene": [
+      "la zarza no se consumía"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que no consumía la planta",
+    "Que no daba luz",
+    "Que era frío",
+    "Que salía del agua"
+   ]
+  },
+  {
+   "id": "EX03-F06",
+   "dif": "facil",
+   "ref": "Éx 3:4",
+   "pregunta": "¿Cómo respondió Moisés cuando Dios lo llamó?",
+   "explicacion": "Dios lo llamó dos veces por su nombre.",
+   "verificar": [
+    {
+     "ref": "3:4",
+     "contiene": [
+      "¡Moisés, Moisés! Y él respondió: Heme aquí"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "«Heme aquí»",
+    "«¿Quién habla?»",
+    "«Apártate de mí»",
+    "«No soy digno»"
+   ]
+  },
+  {
+   "id": "EX03-F07",
+   "dif": "facil",
+   "ref": "Éx 3:5",
+   "pregunta": "¿Qué mandó Dios quitarse a Moisés?",
+   "explicacion": "El lugar era especial.",
+   "verificar": [
+    {
+     "ref": "3:5",
+     "contiene": [
+      "quita tu calzado de tus pies"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El calzado",
+    "El manto",
+    "El velo",
+    "El cinto"
+   ]
+  },
+  {
+   "id": "EX03-F08",
+   "dif": "facil",
+   "ref": "Éx 3:5",
+   "pregunta": "¿Cómo era el lugar donde estaba Moisés?",
+   "explicacion": "Así lo declaró Dios.",
+   "verificar": [
+    {
+     "ref": "3:5",
+     "contiene": [
+      "el lugar en que tú estás, tierra santa es"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tierra santa",
+    "Tierra desierta",
+    "Tierra de Faraón",
+    "Tierra maldita"
+   ]
+  },
+  {
+   "id": "EX03-F09",
+   "dif": "facil",
+   "ref": "Éx 3:6",
+   "pregunta": "¿Qué hizo Moisés por miedo de mirar a Dios?",
+   "explicacion": "Dios acababa de decirle quién era.",
+   "verificar": [
+    {
+     "ref": "3:6",
+     "contiene": [
+      "Moisés cubrió su rostro, porque tuvo miedo de mirar a Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cubrió su rostro",
+    "Huyó del monte",
+    "Se tendió en tierra",
+    "Cerró sus oídos"
+   ]
+  },
+  {
+   "id": "EX03-F10",
+   "dif": "facil",
+   "ref": "Éx 3:7",
+   "pregunta": "¿Qué dijo Jehová haber visto?",
+   "explicacion": "También había oído su clamor.",
+   "verificar": [
+    {
+     "ref": "3:7",
+     "contiene": [
+      "Bien he visto la aflicción de mi pueblo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La aflicción de su pueblo",
+    "La riqueza de Egipto",
+    "El pecado de Moisés",
+    "La maldad de Madián"
+   ]
+  },
+  {
+   "id": "EX03-F11",
+   "dif": "facil",
+   "ref": "Éx 3:8",
+   "pregunta": "¿Qué fluye en la tierra que Dios prometió?",
+   "explicacion": "Se describe como buena y ancha.",
+   "verificar": [
+    {
+     "ref": "3:8",
+     "contiene": [
+      "tierra que fluye leche y miel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Leche y miel",
+    "Vino y aceite",
+    "Agua y sal",
+    "Oro y plata"
+   ]
+  },
+  {
+   "id": "EX03-F12",
+   "dif": "facil",
+   "ref": "Éx 3:10",
+   "pregunta": "¿A quién sería enviado Moisés para sacar al pueblo de Egipto?",
+   "explicacion": "Era una misión difícil.",
+   "verificar": [
+    {
+     "ref": "3:10",
+     "contiene": [
+      "te enviaré a Faraón, para que saques de Egipto a mi pueblo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A Faraón",
+    "A Jetro",
+    "Al rey de Edom",
+    "Al sumo sacerdote"
+   ]
+  },
+  {
+   "id": "EX03-F13",
+   "dif": "facil",
+   "ref": "Éx 3:12",
+   "pregunta": "¿Qué promesa hizo Dios a Moisés cuando dudó de sí mismo?",
+   "explicacion": "Así respondió a su temor.",
+   "verificar": [
+    {
+     "ref": "3:12",
+     "contiene": [
+      "Ve, porque yo estaré contigo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "«Yo estaré contigo»",
+    "«Te daré riquezas»",
+    "«Tendrás un ejército»",
+    "«Nadie te verá»"
+   ]
+  },
+  {
+   "id": "EX03-F14",
+   "dif": "facil",
+   "ref": "Éx 3:14",
+   "pregunta": "¿Con qué nombre respondió Dios a Moisés?",
+   "explicacion": "Moisés había preguntado su nombre.",
+   "verificar": [
+    {
+     "ref": "3:14",
+     "contiene": [
+      "YO SOY EL QUE SOY"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "YO SOY EL QUE SOY",
+    "EL DIOS DE BET-EL",
+    "EL DIOS ALTÍSIMO",
+    "EL SEÑOR DEL MONTE"
+   ]
+  },
+  {
+   "id": "EX03-F15",
+   "dif": "facil",
+   "ref": "Éx 3:16",
+   "pregunta": "¿A quiénes debía reunir Moisés?",
+   "explicacion": "Les contaría lo que Dios le dijo.",
+   "verificar": [
+    {
+     "ref": "3:16",
+     "contiene": [
+      "Ve, y reúne a los ancianos de Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los ancianos de Israel",
+    "A los guerreros",
+    "A los sacerdotes de Madián",
+    "A los magos"
+   ]
+  },
+  {
+   "id": "EX03-F16",
+   "dif": "facil",
+   "ref": "Éx 3:20",
+   "pregunta": "¿Con qué heriría Dios a Egipto?",
+   "explicacion": "Después de eso los dejaría ir.",
+   "verificar": [
+    {
+     "ref": "3:20",
+     "contiene": [
+      "heriré a Egipto con todas mis maravillas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con sus maravillas",
+    "Con un ejército",
+    "Con un diluvio",
+    "Con el hambre"
+   ]
+  },
+  {
+   "id": "EX03-F17",
+   "dif": "facil",
+   "ref": "Éx 3:2",
+   "pregunta": "¿Quién se apareció a Moisés en la llama de fuego?",
+   "explicacion": "Moisés se detuvo a mirar.",
+   "verificar": [
+    {
+     "ref": "3:2",
+     "contiene": [
+      "se le apareció el Angel de Jehová en una llama de fuego"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El Ángel de Jehová",
+    "Su hermano Aarón",
+    "El espíritu de Jacob",
+    "Un sacerdote"
+   ]
+  },
+  {
+   "id": "EX03-F18",
+   "dif": "facil",
+   "ref": "Éx 3:8",
+   "pregunta": "¿Para qué dijo Jehová que había descendido?",
+   "explicacion": "Los libraría de mano de los egipcios.",
+   "verificar": [
+    {
+     "ref": "3:8",
+     "contiene": [
+      "he descendido para librarlos de mano de los egipcios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para librar a su pueblo",
+    "Para castigar a Moisés",
+    "Para hablar con Jetro",
+    "Para destruir el monte"
+   ]
+  },
+  {
+   "id": "EX03-D01",
+   "dif": "dificil",
+   "ref": "Éx 3:1",
+   "pregunta": "¿A través de qué llevó Moisés las ovejas?",
+   "explicacion": "Así llegó al monte.",
+   "verificar": [
+    {
+     "ref": "3:1",
+     "contiene": [
+      "llevó las ovejas a través del desierto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Del desierto",
+    "Del mar",
+    "De un bosque",
+    "De un valle fértil"
+   ]
+  },
+  {
+   "id": "EX03-D02",
+   "dif": "dificil",
+   "ref": "Éx 3:6",
+   "pregunta": "¿De quiénes dijo ser Dios el que habló a Moisés?",
+   "explicacion": "Se dio a conocer como el Dios de sus padres.",
+   "verificar": [
+    {
+     "ref": "3:6",
+     "contiene": [
+      "Dios de Abraham, Dios de Isaac, y Dios de Jacob"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Abraham, de Isaac y de Jacob",
+    "De Adán, de Noé y de Sem",
+    "De Jetro y de Madián",
+    "De Leví, de Judá y de José"
+   ]
+  },
+  {
+   "id": "EX03-D03",
+   "dif": "dificil",
+   "ref": "Éx 3:7",
+   "pregunta": "¿A causa de quiénes clamaba el pueblo?",
+   "explicacion": "Dios conocía sus angustias.",
+   "verificar": [
+    {
+     "ref": "3:7",
+     "contiene": [
+      "he oído su clamor a causa de sus exactores"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De sus exactores",
+    "De sus ancianos",
+    "De los madianitas",
+    "De sus vecinos"
+   ]
+  },
+  {
+   "id": "EX03-D04",
+   "dif": "dificil",
+   "ref": "Éx 3:8",
+   "pregunta": "¿Cuál de estos pueblos habitaba la tierra prometida, según el pasaje?",
+   "explicacion": "Se nombran seis pueblos.",
+   "verificar": [
+    {
+     "ref": "3:8",
+     "contiene": [
+      "del ferezeo, del heveo y del jebuseo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El jebuseo",
+    "El edomita",
+    "El madianita",
+    "El asirio"
+   ]
+  },
+  {
+   "id": "EX03-D05",
+   "dif": "dificil",
+   "ref": "Éx 3:11",
+   "pregunta": "¿Qué pregunta hizo Moisés al recibir la misión?",
+   "explicacion": "Se sentía incapaz.",
+   "verificar": [
+    {
+     "ref": "3:11",
+     "contiene": [
+      "¿Quién soy yo para que vaya a Faraón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "«¿Quién soy yo para que vaya a Faraón?»",
+    "«¿Cuándo volveré a Madián?»",
+    "«¿Quién cuidará mis ovejas?»",
+    "«¿Cuánto durará el viaje?»"
+   ]
+  },
+  {
+   "id": "EX03-D06",
+   "dif": "dificil",
+   "ref": "Éx 3:12",
+   "pregunta": "¿Qué señal dio Dios a Moisés de que lo había enviado?",
+   "explicacion": "Se cumpliría al sacar al pueblo.",
+   "verificar": [
+    {
+     "ref": "3:12",
+     "contiene": [
+      "serviréis a Dios sobre este monte"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que servirían a Dios sobre aquel monte",
+    "Que el sol se detendría",
+    "Que Faraón moriría",
+    "Que hallaría un cordero"
+   ]
+  },
+  {
+   "id": "EX03-D07",
+   "dif": "dificil",
+   "ref": "Éx 3:13",
+   "pregunta": "¿Qué pensó Moisés que le preguntarían los hijos de Israel?",
+   "explicacion": "Quería saber qué responderles.",
+   "verificar": [
+    {
+     "ref": "3:13",
+     "contiene": [
+      "Si ellos me preguntaren: ¿Cuál es su nombre?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El nombre de Dios",
+    "El nombre de su padre",
+    "Su edad",
+    "Dónde estaba su ejército"
+   ]
+  },
+  {
+   "id": "EX03-D08",
+   "dif": "dificil",
+   "ref": "Éx 3:15",
+   "pregunta": "¿Por cuánto tiempo sería el nombre que Dios dio a conocer?",
+   "explicacion": "Con él se le recordaría.",
+   "verificar": [
+    {
+     "ref": "3:15",
+     "contiene": [
+      "Este es mi nombre para siempre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para siempre",
+    "Por mil años",
+    "Hasta salir de Egipto",
+    "Durante la vida de Moisés"
+   ]
+  },
+  {
+   "id": "EX03-D09",
+   "dif": "dificil",
+   "ref": "Éx 3:18",
+   "pregunta": "¿Cuántos días de camino por el desierto debían pedir al rey?",
+   "explicacion": "Era para ofrecer sacrificios.",
+   "verificar": [
+    {
+     "ref": "3:18",
+     "contiene": [
+      "iremos ahora camino de tres días por el desierto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tres",
+    "Siete",
+    "Diez",
+    "Cuarenta"
+   ]
+  },
+  {
+   "id": "EX03-D10",
+   "dif": "dificil",
+   "ref": "Éx 3:18",
+   "pregunta": "¿Para qué debían pedir ir al desierto?",
+   "explicacion": "Irían Moisés y los ancianos a pedirlo.",
+   "verificar": [
+    {
+     "ref": "3:18",
+     "contiene": [
+      "para que ofrezcamos sacrificios a Jehová nuestro Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para ofrecer sacrificios a Jehová",
+    "Para buscar pastos",
+    "Para enterrar a José",
+    "Para comerciar"
+   ]
+  },
+  {
+   "id": "EX03-D11",
+   "dif": "dificil",
+   "ref": "Éx 3:19",
+   "pregunta": "¿Qué haría falta para que el rey de Egipto los dejara ir?",
+   "explicacion": "Dios ya lo sabía de antemano.",
+   "verificar": [
+    {
+     "ref": "3:19",
+     "contiene": [
+      "no os dejará ir sino por mano fuerte"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Mano fuerte",
+    "Mucho oro",
+    "Buenas palabras",
+    "Un nuevo rey"
+   ]
+  },
+  {
+   "id": "EX03-D12",
+   "dif": "dificil",
+   "ref": "Éx 3:21",
+   "pregunta": "¿Cómo no saldría el pueblo de Egipto?",
+   "explicacion": "Dios les daría gracia ante los egipcios.",
+   "verificar": [
+    {
+     "ref": "3:21",
+     "contiene": [
+      "no vayáis con las manos vacías"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con las manos vacías",
+    "De día",
+    "Por el desierto",
+    "Con sus ganados"
+   ]
+  },
+  {
+   "id": "EX03-D13",
+   "dif": "dificil",
+   "ref": "Éx 3:22",
+   "pregunta": "¿Quién pediría alhajas y vestidos a su vecina?",
+   "explicacion": "Los pondrían sobre sus hijos e hijas.",
+   "verificar": [
+    {
+     "ref": "3:22",
+     "contiene": [
+      "pedirá cada mujer a su vecina y a su huéspeda"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cada mujer",
+    "Cada anciano",
+    "Cada sacerdote",
+    "Cada niño"
+   ]
+  },
+  {
+   "id": "EX03-D14",
+   "dif": "dificil",
+   "ref": "Éx 3:8",
+   "pregunta": "¿Con qué dos palabras se describe la tierra a la que irían?",
+   "explicacion": "Allí vivían varios pueblos.",
+   "verificar": [
+    {
+     "ref": "3:8",
+     "contiene": [
+      "a una tierra buena y ancha"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Buena y ancha",
+    "Alta y fría",
+    "Pequeña y fértil",
+    "Lejana y santa"
+   ]
+  },
+  {
+   "id": "EX03-D15",
+   "dif": "dificil",
+   "ref": "Éx 3:9",
+   "pregunta": "Además de oír el clamor de Israel, ¿qué había visto Dios?",
+   "explicacion": "Por eso enviaba a Moisés.",
+   "verificar": [
+    {
+     "ref": "3:9",
+     "contiene": [
+      "he visto la opresión con que los egipcios los oprimen"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La opresión de los egipcios",
+    "Los ídolos de Madián",
+    "La tumba de José",
+    "Los pecados de los ancianos"
+   ]
+  },
+  {
+   "id": "EX03-D16",
+   "dif": "dificil",
+   "ref": "Éx 3:22",
+   "pregunta": "¿De qué eran las alhajas que pedirían al salir?",
+   "explicacion": "También pedirían vestidos.",
+   "verificar": [
+    {
+     "ref": "3:22",
+     "contiene": [
+      "alhajas de plata, alhajas de oro, y vestidos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De plata y de oro",
+    "De bronce y de hierro",
+    "De marfil",
+    "De piedras del río"
+   ]
+  },
+  {
+   "id": "EX03-D17",
+   "dif": "dificil",
+   "ref": "Éx 3:22",
+   "pregunta": "¿Qué harían los israelitas a Egipto al salir con aquellos bienes?",
+   "explicacion": "No se irían sin nada.",
+   "verificar": [
+    {
+     "ref": "3:22",
+     "contiene": [
+      "y despojaréis a Egipto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Despojarlo",
+    "Incendiarlo",
+    "Bendecirlo",
+    "Pagarle"
+   ]
+  }
+ ]
+}

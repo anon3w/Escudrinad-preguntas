@@ -1,0 +1,741 @@
+{
+ "libro": "Génesis",
+ "nivel": "Génesis 47",
+ "titulo": "Jacob ante Faraón",
+ "capitulos": [
+  47
+ ],
+ "preguntas": [
+  {
+   "id": "GN47-F01",
+   "dif": "facil",
+   "ref": "Gn 47:3",
+   "pregunta": "¿Qué dijeron ser los hermanos de José ante Faraón?",
+   "explicacion": "Igual que lo habían sido sus padres.",
+   "verificar": [
+    {
+     "ref": "47:3",
+     "contiene": [
+      "Pastores de ovejas son tus siervos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Pastores de ovejas",
+    "Labradores",
+    "Soldados",
+    "Constructores"
+   ]
+  },
+  {
+   "id": "GN47-F02",
+   "dif": "facil",
+   "ref": "Gn 47:4",
+   "pregunta": "¿Por qué dijeron los hermanos que habían venido?",
+   "explicacion": "El hambre era grave en Canaán.",
+   "verificar": [
+    {
+     "ref": "47:4",
+     "contiene": [
+      "porque no hay pasto para las ovejas de tus siervos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque no había pasto para sus ganados",
+    "Porque huían de Esaú",
+    "Porque buscaban esposas",
+    "Porque Dios se lo ordenó"
+   ]
+  },
+  {
+   "id": "GN47-F03",
+   "dif": "facil",
+   "ref": "Gn 47:6",
+   "pregunta": "¿En qué tierra dijo Faraón que habitaran? (un nombre)",
+   "explicacion": "Era lo que los hermanos habían pedido.",
+   "verificar": [
+    {
+     "ref": "47:6",
+     "contiene": [
+      "habiten en la tierra de Gosén"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "gosen",
+    "en gosen",
+    "tierra de gosen"
+   ],
+   "mostrar": "Gosén"
+  },
+  {
+   "id": "GN47-F04",
+   "dif": "facil",
+   "ref": "Gn 47:7",
+   "pregunta": "¿Qué hizo Jacob al ser presentado ante Faraón?",
+   "explicacion": "El anciano bendijo al rey.",
+   "verificar": [
+    {
+     "ref": "47:7",
+     "contiene": [
+      "Jacob bendijo a Faraón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo bendijo",
+    "Se postró en silencio",
+    "Le dio un presente",
+    "Le pidió pan"
+   ]
+  },
+  {
+   "id": "GN47-F05",
+   "dif": "facil",
+   "ref": "Gn 47:8",
+   "pregunta": "¿Qué preguntó Faraón a Jacob?",
+   "explicacion": "Jacob habló de los años de su peregrinación.",
+   "verificar": [
+    {
+     "ref": "47:8",
+     "contiene": [
+      "¿Cuántos son los días de los años de tu vida?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cuántos eran los años de su vida",
+    "Cuántos hijos tenía",
+    "De dónde venía",
+    "Quién era su Dios"
+   ]
+  },
+  {
+   "id": "GN47-F06",
+   "dif": "facil",
+   "ref": "Gn 47:9",
+   "pregunta": "¿Qué edad dijo tener Jacob ante Faraón? (escribe el número)",
+   "explicacion": "Dijo que habían sido pocos y malos.",
+   "verificar": [
+    {
+     "ref": "47:9",
+     "contiene": [
+      "son ciento treinta años"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "130",
+    "ciento treinta",
+    "ciento treinta anos",
+    "130 anos"
+   ],
+   "mostrar": "130 años"
+  },
+  {
+   "id": "GN47-F07",
+   "dif": "facil",
+   "ref": "Gn 47:12",
+   "pregunta": "¿Con qué alimentaba José a la casa de su padre?",
+   "explicacion": "Lo daba según el número de los hijos.",
+   "verificar": [
+    {
+     "ref": "47:12",
+     "contiene": [
+      "a toda la casa de su padre, con pan"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con pan",
+    "Con carne",
+    "Con frutas",
+    "Con pescado"
+   ]
+  },
+  {
+   "id": "GN47-F08",
+   "dif": "facil",
+   "ref": "Gn 47:14",
+   "pregunta": "¿Dónde metió José el dinero recogido por los alimentos?",
+   "explicacion": "Lo entregó al rey.",
+   "verificar": [
+    {
+     "ref": "47:14",
+     "contiene": [
+      "metió José el dinero en casa de Faraón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En casa de Faraón",
+    "En su propia casa",
+    "En el templo de On",
+    "En los graneros"
+   ]
+  },
+  {
+   "id": "GN47-F09",
+   "dif": "facil",
+   "ref": "Gn 47:16",
+   "pregunta": "Cuando se acabó el dinero, ¿qué aceptó José a cambio de alimento?",
+   "explicacion": "Así sustentó al pueblo aquel año.",
+   "verificar": [
+    {
+     "ref": "47:16",
+     "contiene": [
+      "Dad vuestros ganados y yo os daré por vuestros ganados"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los ganados",
+    "Las joyas",
+    "Los vestidos",
+    "Las casas"
+   ]
+  },
+  {
+   "id": "GN47-F10",
+   "dif": "facil",
+   "ref": "Gn 47:20",
+   "pregunta": "¿Qué compró José para Faraón?",
+   "explicacion": "Los egipcios vendieron sus tierras por el hambre.",
+   "verificar": [
+    {
+     "ref": "47:20",
+     "contiene": [
+      "compró José toda la tierra de Egipto para Faraón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Toda la tierra de Egipto",
+    "La tierra de Canaán",
+    "Los barcos del río",
+    "Las minas de oro"
+   ]
+  },
+  {
+   "id": "GN47-F11",
+   "dif": "facil",
+   "ref": "Gn 47:23",
+   "pregunta": "¿Qué dio José al pueblo para sembrar?",
+   "explicacion": "Ellos trabajarían la tierra.",
+   "verificar": [
+    {
+     "ref": "47:23",
+     "contiene": [
+      "ved aquí semilla, y sembraréis la tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Semilla",
+    "Arados",
+    "Bueyes",
+    "Agua"
+   ]
+  },
+  {
+   "id": "GN47-F12",
+   "dif": "facil",
+   "ref": "Gn 47:25",
+   "pregunta": "¿Qué reconoció el pueblo ante José?",
+   "explicacion": "Agradecieron haber sobrevivido.",
+   "verificar": [
+    {
+     "ref": "47:25",
+     "contiene": [
+      "La vida nos has dado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que les había dado la vida",
+    "Que los había engañado",
+    "Que era su rey",
+    "Que era de los hebreos"
+   ]
+  },
+  {
+   "id": "GN47-F13",
+   "dif": "facil",
+   "ref": "Gn 47:27",
+   "pregunta": "¿Qué ocurrió con Israel en Egipto?",
+   "explicacion": "La familia creció mucho.",
+   "verificar": [
+    {
+     "ref": "47:27",
+     "contiene": [
+      "se aumentaron, y se multiplicaron en gran manera"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se multiplicó en gran manera",
+    "Perdió sus ganados",
+    "Volvió pronto a Canaán",
+    "Se dividió en dos"
+   ]
+  },
+  {
+   "id": "GN47-F14",
+   "dif": "facil",
+   "ref": "Gn 47:28",
+   "pregunta": "¿Cuántos años vivió Jacob en la tierra de Egipto? (escribe el número)",
+   "explicacion": "Pasó allí la última etapa de su vida.",
+   "verificar": [
+    {
+     "ref": "47:28",
+     "contiene": [
+      "vivió Jacob en la tierra de Egipto diecisiete años"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "17",
+    "diecisiete",
+    "diecisiete anos",
+    "17 anos"
+   ],
+   "mostrar": "17 años"
+  },
+  {
+   "id": "GN47-F15",
+   "dif": "facil",
+   "ref": "Gn 47:29",
+   "pregunta": "¿Qué rogó Israel a José antes de morir?",
+   "explicacion": "Quería descansar en otro lugar.",
+   "verificar": [
+    {
+     "ref": "47:29",
+     "contiene": [
+      "Te ruego que no me entierres en Egipto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que no lo enterrara en Egipto",
+    "Que perdonara a sus hermanos",
+    "Que dejara su cargo",
+    "Que volviera enseguida a Canaán"
+   ]
+  },
+  {
+   "id": "GN47-F16",
+   "dif": "facil",
+   "ref": "Gn 47:30",
+   "pregunta": "¿Dónde quería ser sepultado Israel?",
+   "explicacion": "José le prometió cumplirlo.",
+   "verificar": [
+    {
+     "ref": "47:30",
+     "contiene": [
+      "me sepultarás en el sepulcro de ellos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el sepulcro de sus padres",
+    "Junto al río",
+    "En Bet-el",
+    "En la tierra de Edom"
+   ]
+  },
+  {
+   "id": "GN47-D01",
+   "dif": "dificil",
+   "ref": "Gn 47:2",
+   "pregunta": "¿Cuántos hermanos presentó José ante Faraón?",
+   "explicacion": "Los tomó de los postreros.",
+   "verificar": [
+    {
+     "ref": "47:2",
+     "contiene": [
+      "tomó cinco varones, y los presentó delante de Faraón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cinco",
+    "Dos",
+    "Tres",
+    "Once"
+   ]
+  },
+  {
+   "id": "GN47-D02",
+   "dif": "dificil",
+   "ref": "Gn 47:6",
+   "pregunta": "¿Para qué propuso Faraón a los hombres capaces de la familia?",
+   "explicacion": "Dejó la elección en manos de José.",
+   "verificar": [
+    {
+     "ref": "47:6",
+     "contiene": [
+      "ponlos por mayorales del ganado mío"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para mayorales de su ganado",
+    "Para jefes de su ejército",
+    "Para coperos",
+    "Para escribas"
+   ]
+  },
+  {
+   "id": "GN47-D03",
+   "dif": "dificil",
+   "ref": "Gn 47:9",
+   "pregunta": "¿Cómo calificó Jacob los días de su vida?",
+   "explicacion": "Los comparó con los de sus padres.",
+   "verificar": [
+    {
+     "ref": "47:9",
+     "contiene": [
+      "pocos y malos han sido los días de los años de mi vida"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Pocos y malos",
+    "Largos y buenos",
+    "Tranquilos",
+    "Llenos de riqueza"
+   ]
+  },
+  {
+   "id": "GN47-D04",
+   "dif": "dificil",
+   "ref": "Gn 47:11",
+   "pregunta": "José les dio posesión en lo mejor de la tierra, ¿en la tierra de qué nombre? (un nombre)",
+   "explicacion": "Así lo había mandado Faraón.",
+   "verificar": [
+    {
+     "ref": "47:11",
+     "contiene": [
+      "en la tierra de Ramesés, como mandó Faraón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "rameses",
+    "en rameses",
+    "tierra de rameses"
+   ],
+   "mostrar": "Ramesés"
+  },
+  {
+   "id": "GN47-D05",
+   "dif": "dificil",
+   "ref": "Gn 47:12",
+   "pregunta": "¿Según qué repartía José el alimento a su familia?",
+   "explicacion": "Cada casa recibía lo que necesitaba.",
+   "verificar": [
+    {
+     "ref": "47:12",
+     "contiene": [
+      "con pan, según el número de los hijos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Según el número de los hijos",
+    "Según la edad",
+    "Según el ganado",
+    "Según el trabajo hecho"
+   ]
+  },
+  {
+   "id": "GN47-D06",
+   "dif": "dificil",
+   "ref": "Gn 47:13",
+   "pregunta": "¿Qué dos tierras desfallecieron por el hambre?",
+   "explicacion": "No había pan en toda la tierra.",
+   "verificar": [
+    {
+     "ref": "47:13",
+     "contiene": [
+      "desfalleció de hambre la tierra de Egipto y la tierra de Canaán"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Egipto y Canaán",
+    "Egipto y Madián",
+    "Canaán y Edom",
+    "Moab y Galaad"
+   ]
+  },
+  {
+   "id": "GN47-D07",
+   "dif": "dificil",
+   "ref": "Gn 47:17",
+   "pregunta": "¿Cuál de estos animales se nombra entre los que José recibió?",
+   "explicacion": "También recibió ovejas, vacas y asnos.",
+   "verificar": [
+    {
+     "ref": "47:17",
+     "contiene": [
+      "José les dio alimentos por caballos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Caballos",
+    "Camellos",
+    "Palomas",
+    "Cerdos"
+   ]
+  },
+  {
+   "id": "GN47-D08",
+   "dif": "dificil",
+   "ref": "Gn 47:18",
+   "pregunta": "En el segundo año, ¿qué dijo el pueblo que le quedaba?",
+   "explicacion": "Todo lo demás era ya de Faraón.",
+   "verificar": [
+    {
+     "ref": "47:18",
+     "contiene": [
+      "sino nuestros cuerpos y nuestra tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sus cuerpos y su tierra",
+    "Su plata y su oro",
+    "Sus casas y viñas",
+    "Sus hijos y armas"
+   ]
+  },
+  {
+   "id": "GN47-D09",
+   "dif": "dificil",
+   "ref": "Gn 47:19",
+   "pregunta": "¿Qué ofreció ser el pueblo a cambio de pan?",
+   "explicacion": "No querían que la tierra quedara asolada.",
+   "verificar": [
+    {
+     "ref": "47:19",
+     "contiene": [
+      "seremos nosotros y nuestra tierra siervos de Faraón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Siervos de Faraón",
+    "Soldados de José",
+    "Sacerdotes de On",
+    "Pastores de Gosén"
+   ]
+  },
+  {
+   "id": "GN47-D10",
+   "dif": "dificil",
+   "ref": "Gn 47:21",
+   "pregunta": "¿Adónde hizo pasar José al pueblo?",
+   "explicacion": "Lo hizo de un extremo a otro del país.",
+   "verificar": [
+    {
+     "ref": "47:21",
+     "contiene": [
+      "al pueblo lo hizo pasar a las ciudades"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A las ciudades",
+    "Al desierto",
+    "A la tierra de Canaán",
+    "A la orilla del mar"
+   ]
+  },
+  {
+   "id": "GN47-D11",
+   "dif": "dificil",
+   "ref": "Gn 47:22",
+   "pregunta": "¿La tierra de quiénes no compró José?",
+   "explicacion": "Ellos no necesitaron venderla.",
+   "verificar": [
+    {
+     "ref": "47:22",
+     "contiene": [
+      "Solamente la tierra de los sacerdotes no compró"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De los sacerdotes",
+    "De los magos",
+    "De los pastores",
+    "De los soldados"
+   ]
+  },
+  {
+   "id": "GN47-D12",
+   "dif": "dificil",
+   "ref": "Gn 47:22",
+   "pregunta": "¿Por qué algunos no tuvieron que vender su tierra?",
+   "explicacion": "Comían de lo que el rey les daba.",
+   "verificar": [
+    {
+     "ref": "47:22",
+     "contiene": [
+      "tenían ración de Faraón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque recibían ración de Faraón",
+    "Porque eran parientes de José",
+    "Porque vivían lejos",
+    "Porque tenían trigo guardado"
+   ]
+  },
+  {
+   "id": "GN47-D13",
+   "dif": "dificil",
+   "ref": "Gn 47:24",
+   "pregunta": "¿Cuántas partes de los frutos quedaban para el pueblo? (escribe el número)",
+   "explicacion": "La otra parte era para Faraón.",
+   "verificar": [
+    {
+     "ref": "47:24",
+     "contiene": [
+      "las cuatro partes serán vuestras"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "4",
+    "cuatro",
+    "cuatro partes",
+    "las cuatro partes",
+    "4 partes"
+   ],
+   "mostrar": "Cuatro"
+  },
+  {
+   "id": "GN47-D14",
+   "dif": "dificil",
+   "ref": "Gn 47:26",
+   "pregunta": "¿Qué parte quedó señalada por ley para Faraón?",
+   "explicacion": "La ley se aplicó en la tierra de Egipto.",
+   "verificar": [
+    {
+     "ref": "47:26",
+     "contiene": [
+      "señalando para Faraón el quinto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El quinto",
+    "El diezmo",
+    "La mitad",
+    "El tercio"
+   ]
+  },
+  {
+   "id": "GN47-D15",
+   "dif": "dificil",
+   "ref": "Gn 47:28",
+   "pregunta": "¿Cuántos años vivió Jacob en total? (escribe el número)",
+   "explicacion": "Es la suma de los años de toda su vida.",
+   "verificar": [
+    {
+     "ref": "47:28",
+     "contiene": [
+      "los años de su vida, ciento cuarenta y siete años"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "147",
+    "ciento cuarenta y siete",
+    "ciento cuarenta y siete anos",
+    "147 anos"
+   ],
+   "mostrar": "147 años"
+  },
+  {
+   "id": "GN47-D16",
+   "dif": "dificil",
+   "ref": "Gn 47:29",
+   "pregunta": "¿Dónde pidió Israel a José que pusiera la mano para prometerle?",
+   "explicacion": "Acompañaba a una promesa solemne.",
+   "verificar": [
+    {
+     "ref": "47:29",
+     "contiene": [
+      "te ruego que pongas tu mano debajo de mi muslo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Debajo de su muslo",
+    "Sobre su cabeza",
+    "Sobre el altar",
+    "En su seno"
+   ]
+  },
+  {
+   "id": "GN47-D17",
+   "dif": "dificil",
+   "ref": "Gn 47:31",
+   "pregunta": "¿Qué hizo Israel después de que José le jurara?",
+   "explicacion": "José le había prometido cumplir su ruego.",
+   "verificar": [
+    {
+     "ref": "47:31",
+     "contiene": [
+      "Israel se inclinó sobre la cabecera de la cama"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se inclinó sobre la cabecera de la cama",
+    "Llamó a sus otros hijos",
+    "Se levantó y salió",
+    "Besó la mano de José"
+   ]
+  }
+ ]
+}

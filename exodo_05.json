@@ -1,0 +1,697 @@
+{
+ "libro": "Éxodo",
+ "nivel": "Éxodo 5",
+ "titulo": "Faraón agrava la servidumbre",
+ "capitulos": [
+  5
+ ],
+ "preguntas": [
+  {
+   "id": "EX05-F01",
+   "dif": "facil",
+   "ref": "Éx 5:1",
+   "pregunta": "¿Quiénes se presentaron ante Faraón?",
+   "explicacion": "Le llevaron un mensaje de Jehová.",
+   "verificar": [
+    {
+     "ref": "5:1",
+     "contiene": [
+      "Moisés y Aarón entraron a la presencia de Faraón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Moisés y Aarón",
+    "Moisés y Jetro",
+    "Aarón y los magos",
+    "Los ancianos y Séfora"
+   ]
+  },
+  {
+   "id": "EX05-F02",
+   "dif": "facil",
+   "ref": "Éx 5:1",
+   "pregunta": "¿Qué pidieron a Faraón de parte de Jehová?",
+   "explicacion": "El pueblo celebraría fiesta en el desierto.",
+   "verificar": [
+    {
+     "ref": "5:1",
+     "contiene": [
+      "Deja ir a mi pueblo a celebrarme fiesta en el desierto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que dejara ir a su pueblo",
+    "Que adorara a Jehová",
+    "Que les diera tierras",
+    "Que bajara los tributos"
+   ]
+  },
+  {
+   "id": "EX05-F03",
+   "dif": "facil",
+   "ref": "Éx 5:2",
+   "pregunta": "¿Qué respondió Faraón acerca de Jehová?",
+   "explicacion": "Se negó a obedecer.",
+   "verificar": [
+    {
+     "ref": "5:2",
+     "contiene": [
+      "Yo no conozco a Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que no lo conocía",
+    "Que lo temía",
+    "Que lo adoraría",
+    "Que lo había visto en sueños"
+   ]
+  },
+  {
+   "id": "EX05-F04",
+   "dif": "facil",
+   "ref": "Éx 5:4",
+   "pregunta": "¿De qué acusó Faraón a Moisés y a Aarón?",
+   "explicacion": "Les mandó volver a sus tareas.",
+   "verificar": [
+    {
+     "ref": "5:4",
+     "contiene": [
+      "¿por qué hacéis cesar al pueblo de su trabajo?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De hacer cesar al pueblo de su trabajo",
+    "De robar la paja",
+    "De querer su trono",
+    "De usar encantamientos"
+   ]
+  },
+  {
+   "id": "EX05-F05",
+   "dif": "facil",
+   "ref": "Éx 5:7",
+   "pregunta": "¿Qué dejó de dar Faraón al pueblo? (una palabra)",
+   "explicacion": "Tendrían que buscarla por sí mismos.",
+   "verificar": [
+    {
+     "ref": "5:7",
+     "contiene": [
+      "no daréis paja al pueblo para hacer ladrillo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "paja",
+    "la paja"
+   ],
+   "mostrar": "Paja"
+  },
+  {
+   "id": "EX05-F06",
+   "dif": "facil",
+   "ref": "Éx 5:7",
+   "pregunta": "¿Qué fabricaba el pueblo para Faraón?",
+   "explicacion": "Era una tarea diaria obligatoria.",
+   "verificar": [
+    {
+     "ref": "5:7",
+     "contiene": [
+      "para hacer ladrillo, como hasta ahora"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ladrillo",
+    "Vasos",
+    "Lanzas",
+    "Barcas"
+   ]
+  },
+  {
+   "id": "EX05-F07",
+   "dif": "facil",
+   "ref": "Éx 5:8",
+   "pregunta": "¿Qué pasó con la cantidad de trabajo exigida?",
+   "explicacion": "El esfuerzo del pueblo fue mayor.",
+   "verificar": [
+    {
+     "ref": "5:8",
+     "contiene": [
+      "les impondréis la misma tarea de ladrillo que hacían antes, y no les disminuiréis nada"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Siguió siendo la misma",
+    "Se redujo a la mitad",
+    "Se eliminó",
+    "Se duplicó"
+   ]
+  },
+  {
+   "id": "EX05-F08",
+   "dif": "facil",
+   "ref": "Éx 5:8",
+   "pregunta": "¿Qué decía Faraón de los israelitas?",
+   "explicacion": "Así explicaba que quisieran ofrecer sacrificios.",
+   "verificar": [
+    {
+     "ref": "5:8",
+     "contiene": [
+      "porque están ociosos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que estaban ociosos",
+    "Que eran valientes",
+    "Que eran sabios",
+    "Que eran pocos"
+   ]
+  },
+  {
+   "id": "EX05-F09",
+   "dif": "facil",
+   "ref": "Éx 5:14",
+   "pregunta": "¿Qué hacían los cuadrilleros con los capataces israelitas?",
+   "explicacion": "Los culpaban de no cumplir la tarea.",
+   "verificar": [
+    {
+     "ref": "5:14",
+     "contiene": [
+      "azotaban a los capataces de los hijos de Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los azotaban",
+    "Los premiaban",
+    "Los vendían",
+    "Los liberaban"
+   ]
+  },
+  {
+   "id": "EX05-F10",
+   "dif": "facil",
+   "ref": "Éx 5:15",
+   "pregunta": "¿A quién se quejaron los capataces?",
+   "explicacion": "No consiguieron ningún alivio.",
+   "verificar": [
+    {
+     "ref": "5:15",
+     "contiene": [
+      "los capataces de los hijos de Israel vinieron a Faraón y se quejaron a él"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A Faraón",
+    "A Moisés",
+    "A los sacerdotes",
+    "A los magos"
+   ]
+  },
+  {
+   "id": "EX05-F11",
+   "dif": "facil",
+   "ref": "Éx 5:20-21",
+   "pregunta": "¿A quiénes culparon los capataces de su situación?",
+   "explicacion": "Les dijeron que los habían hecho abominables.",
+   "verificar": [
+    {
+     "ref": "5:20",
+     "contiene": [
+      "encontrando a Moisés y a Aarón"
+     ]
+    },
+    {
+     "ref": "5:21",
+     "contiene": [
+      "nos habéis hecho abominables delante de Faraón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A Moisés y a Aarón",
+    "A los cuadrilleros",
+    "A los ancianos",
+    "A José"
+   ]
+  },
+  {
+   "id": "EX05-F12",
+   "dif": "facil",
+   "ref": "Éx 5:22",
+   "pregunta": "¿Qué preguntó Moisés a Jehová al final?",
+   "explicacion": "Moisés estaba desanimado.",
+   "verificar": [
+    {
+     "ref": "5:22",
+     "contiene": [
+      "¿por qué afliges a este pueblo?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por qué afligía a aquel pueblo",
+    "Cuándo moriría Faraón",
+    "Dónde estaba la tierra prometida",
+    "Quién le ayudaría"
+   ]
+  },
+  {
+   "id": "EX05-F13",
+   "dif": "facil",
+   "ref": "Éx 5:6",
+   "pregunta": "¿A quiénes dio Faraón la orden de endurecer el trabajo?",
+   "explicacion": "Ellos se la comunicaron al pueblo.",
+   "verificar": [
+    {
+     "ref": "5:6",
+     "contiene": [
+      "mandó Faraón aquel mismo día a los cuadrilleros del pueblo que lo tenían a su cargo, y a sus capataces"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los cuadrilleros y capataces",
+    "A los magos y sabios",
+    "A los ancianos de Israel",
+    "A los sacerdotes"
+   ]
+  },
+  {
+   "id": "EX05-F14",
+   "dif": "facil",
+   "ref": "Éx 5:12",
+   "pregunta": "¿Por dónde se esparció el pueblo para cumplir su trabajo?",
+   "explicacion": "Tenían que reunir ellos mismos el material.",
+   "verificar": [
+    {
+     "ref": "5:12",
+     "contiene": [
+      "el pueblo se esparció por toda la tierra de Egipto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por toda la tierra de Egipto",
+    "Solo por Gosén",
+    "Por el desierto",
+    "Por la tierra de Canaán"
+   ]
+  },
+  {
+   "id": "EX05-F15",
+   "dif": "facil",
+   "ref": "Éx 5:18",
+   "pregunta": "¿Qué contestó Faraón a la queja de los capataces?",
+   "explicacion": "No cedió en nada.",
+   "verificar": [
+    {
+     "ref": "5:18",
+     "contiene": [
+      "Id pues, ahora, y trabajad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que fueran a trabajar",
+    "Que descansaran",
+    "Que adoraran a Jehová",
+    "Que eligieran otro jefe"
+   ]
+  },
+  {
+   "id": "EX05-F16",
+   "dif": "facil",
+   "ref": "Éx 5:19",
+   "pregunta": "¿Cómo se vieron los capataces tras hablar con Faraón?",
+   "explicacion": "La tarea diaria no se les rebajaría.",
+   "verificar": [
+    {
+     "ref": "5:19",
+     "contiene": [
+      "los capataces de los hijos de Israel se vieron en aflicción"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En aflicción",
+    "En libertad",
+    "En paz",
+    "En riqueza"
+   ]
+  },
+  {
+   "id": "EX05-D01",
+   "dif": "dificil",
+   "ref": "Éx 5:3",
+   "pregunta": "¿Con qué temían que Jehová viniera sobre ellos si no iban?",
+   "explicacion": "Fue parte de su argumento ante Faraón.",
+   "verificar": [
+    {
+     "ref": "5:3",
+     "contiene": [
+      "para que no venga sobre nosotros con peste o con espada"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con peste o con espada",
+    "Con fuego o con agua",
+    "Con hambre o con sed",
+    "Con langosta o con granizo"
+   ]
+  },
+  {
+   "id": "EX05-D02",
+   "dif": "dificil",
+   "ref": "Éx 5:3",
+   "pregunta": "¿Cuántos días de camino pidieron a Faraón ir por el desierto? (escribe el número)",
+   "explicacion": "Allí ofrecerían sacrificios.",
+   "verificar": [
+    {
+     "ref": "5:3",
+     "contiene": [
+      "camino de tres días por el desierto"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "3",
+    "tres",
+    "tres dias",
+    "3 dias"
+   ],
+   "mostrar": "Tres días"
+  },
+  {
+   "id": "EX05-D03",
+   "dif": "dificil",
+   "ref": "Éx 5:6",
+   "pregunta": "¿Cuándo dio Faraón la orden de agravar el trabajo?",
+   "explicacion": "Reaccionó de inmediato.",
+   "verificar": [
+    {
+     "ref": "5:6",
+     "contiene": [
+      "mandó Faraón aquel mismo día a los cuadrilleros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Aquel mismo día",
+    "Una semana después",
+    "Al mes siguiente",
+    "Al terminar la fiesta"
+   ]
+  },
+  {
+   "id": "EX05-D04",
+   "dif": "dificil",
+   "ref": "Éx 5:9",
+   "pregunta": "¿Cómo llamó Faraón a lo que el pueblo escuchaba?",
+   "explicacion": "Quería que solo pensaran en trabajar.",
+   "verificar": [
+    {
+     "ref": "5:9",
+     "contiene": [
+      "no atiendan a palabras mentirosas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Palabras mentirosas",
+    "Palabras sabias",
+    "Cantos antiguos",
+    "Sueños de niños"
+   ]
+  },
+  {
+   "id": "EX05-D05",
+   "dif": "dificil",
+   "ref": "Éx 5:12",
+   "pregunta": "¿Qué recogía el pueblo en lugar de lo que antes le daban? (una palabra)",
+   "explicacion": "Se esparció por toda la tierra de Egipto.",
+   "verificar": [
+    {
+     "ref": "5:12",
+     "contiene": [
+      "para recoger rastrojo en lugar de paja"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "rastrojo",
+    "el rastrojo"
+   ],
+   "mostrar": "Rastrojo"
+  },
+  {
+   "id": "EX05-D06",
+   "dif": "dificil",
+   "ref": "Éx 5:13",
+   "pregunta": "¿Qué exigían los cuadrilleros a los israelitas?",
+   "explicacion": "No aceptaban ningún retraso.",
+   "verificar": [
+    {
+     "ref": "5:13",
+     "contiene": [
+      "la tarea de cada día en su día"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Acabar la tarea de cada día en su día",
+    "Trabajar también de noche",
+    "Pagar un tributo de plata",
+    "Entregar sus rebaños"
+   ]
+  },
+  {
+   "id": "EX05-D07",
+   "dif": "dificil",
+   "ref": "Éx 5:16",
+   "pregunta": "¿Quién era el culpable, según los capataces?",
+   "explicacion": "Se lo dijeron al propio rey.",
+   "verificar": [
+    {
+     "ref": "5:16",
+     "contiene": [
+      "el pueblo tuyo es el culpable"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El pueblo de Faraón",
+    "Moisés",
+    "Ellos mismos",
+    "Los hebreos ociosos"
+   ]
+  },
+  {
+   "id": "EX05-D08",
+   "dif": "dificil",
+   "ref": "Éx 5:21",
+   "pregunta": "¿A quién pidieron los capataces que mirara y juzgara?",
+   "explicacion": "Lo dijeron a los dos hermanos.",
+   "verificar": [
+    {
+     "ref": "5:21",
+     "contiene": [
+      "Mire Jehová sobre vosotros, y juzgue"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A Jehová",
+    "A Faraón",
+    "A los ancianos",
+    "A los dioses de Egipto"
+   ]
+  },
+  {
+   "id": "EX05-D09",
+   "dif": "dificil",
+   "ref": "Éx 5:21",
+   "pregunta": "¿Qué dijeron los capataces que habían puesto en manos de los egipcios?",
+   "explicacion": "Creían que ahora corrían más peligro.",
+   "verificar": [
+    {
+     "ref": "5:21",
+     "contiene": [
+      "poniéndoles la espada en la mano para que nos maten"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La espada para matarlos",
+    "El oro del pueblo",
+    "La vara de Dios",
+    "Las llaves de la ciudad"
+   ]
+  },
+  {
+   "id": "EX05-D10",
+   "dif": "dificil",
+   "ref": "Éx 5:23",
+   "pregunta": "¿Qué reprochó Moisés a Jehová?",
+   "explicacion": "Todo había empeorado desde su llegada.",
+   "verificar": [
+    {
+     "ref": "5:23",
+     "contiene": [
+      "tú no has librado a tu pueblo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No haber librado a su pueblo",
+    "No haberle dado voz",
+    "Haber enviado a Aarón",
+    "Haber olvidado a José"
+   ]
+  },
+  {
+   "id": "EX05-D11",
+   "dif": "dificil",
+   "ref": "Éx 5:3",
+   "pregunta": "¿Cómo llamaron a Dios al insistir ante Faraón?",
+   "explicacion": "Dijeron que les había encontrado.",
+   "verificar": [
+    {
+     "ref": "5:3",
+     "contiene": [
+      "El Dios de los hebreos nos ha encontrado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El Dios de los hebreos",
+    "El Dios del desierto",
+    "El Dios de José",
+    "El Dios de los cielos"
+   ]
+  },
+  {
+   "id": "EX05-D12",
+   "dif": "dificil",
+   "ref": "Éx 5:5",
+   "pregunta": "¿Qué dijo Faraón del pueblo de la tierra?",
+   "explicacion": "Le molestaba que cesaran en sus tareas.",
+   "verificar": [
+    {
+     "ref": "5:5",
+     "contiene": [
+      "el pueblo de la tierra es ahora mucho"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que ya era mucho",
+    "Que era débil",
+    "Que era sabio",
+    "Que era extranjero"
+   ]
+  },
+  {
+   "id": "EX05-D13",
+   "dif": "dificil",
+   "ref": "Éx 5:14",
+   "pregunta": "¿A qué días se referían al reprochar la tarea no cumplida?",
+   "explicacion": "Comparaban con lo que se hacía antes.",
+   "verificar": [
+    {
+     "ref": "5:14",
+     "contiene": [
+      "no habéis cumplido vuestra tarea de ladrillo ni ayer ni hoy"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ayer y hoy",
+    "Los siete últimos",
+    "El primero del mes",
+    "El día de reposo"
+   ]
+  },
+  {
+   "id": "EX05-D14",
+   "dif": "dificil",
+   "ref": "Éx 5:15",
+   "pregunta": "¿Cómo se llamaron a sí mismos los capataces ante Faraón?",
+   "explicacion": "Se quejaron del trato recibido.",
+   "verificar": [
+    {
+     "ref": "5:15",
+     "contiene": [
+      "¿Por qué lo haces así con tus siervos?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sus siervos",
+    "Sus hijos",
+    "Sus aliados",
+    "Sus prisioneros"
+   ]
+  },
+  {
+   "id": "EX05-D15",
+   "dif": "dificil",
+   "ref": "Éx 5:23",
+   "pregunta": "¿Desde cuándo había empeorado la situación, según Moisés?",
+   "explicacion": "Moisés no entendía lo que pasaba.",
+   "verificar": [
+    {
+     "ref": "5:23",
+     "contiene": [
+      "desde que yo vine a Faraón para hablarle en tu nombre, ha afligido a este pueblo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Desde que él habló a Faraón",
+    "Desde la muerte de José",
+    "Desde que nació Aarón",
+    "Desde que huyó a Madián"
+   ]
+  }
+ ]
+}

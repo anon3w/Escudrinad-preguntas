@@ -1,0 +1,690 @@
+{
+ "libro": "Éxodo",
+ "nivel": "Éxodo 9",
+ "titulo": "Plagas del ganado, úlceras y granizo",
+ "capitulos": [
+  9
+ ],
+ "preguntas": [
+  {
+   "id": "EX09-F01",
+   "dif": "facil",
+   "ref": "Éx 9:3",
+   "pregunta": "¿Sobre qué vendría la primera plaga de este capítulo?",
+   "explicacion": "Sería una plaga gravísima.",
+   "verificar": [
+    {
+     "ref": "9:3",
+     "contiene": [
+      "la mano de Jehová estará sobre tus ganados"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sobre los ganados",
+    "Sobre los ríos",
+    "Sobre los árboles",
+    "Sobre las casas"
+   ]
+  },
+  {
+   "id": "EX09-F02",
+   "dif": "facil",
+   "ref": "Éx 9:6",
+   "pregunta": "¿Qué pasó con el ganado de los hijos de Israel?",
+   "explicacion": "Jehová hizo separación.",
+   "verificar": [
+    {
+     "ref": "9:6",
+     "contiene": [
+      "del ganado de los hijos de Israel no murió uno"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No murió ni uno",
+    "Murió la mitad",
+    "Murió todo",
+    "Fue robado"
+   ]
+  },
+  {
+   "id": "EX09-F03",
+   "dif": "facil",
+   "ref": "Éx 9:7",
+   "pregunta": "¿Qué hizo Faraón al saber lo ocurrido con el ganado de Israel?",
+   "explicacion": "Su corazón se endureció.",
+   "verificar": [
+    {
+     "ref": "9:7",
+     "contiene": [
+      "el corazón de Faraón se endureció, y no dejó ir al pueblo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No dejó ir al pueblo",
+    "Dejó ir al pueblo",
+    "Pidió perdón",
+    "Compró más ganado"
+   ]
+  },
+  {
+   "id": "EX09-F04",
+   "dif": "facil",
+   "ref": "Éx 9:8",
+   "pregunta": "¿Puñados de qué debían tomar Moisés y Aarón de un horno? (una palabra)",
+   "explicacion": "Moisés la esparciría hacia el cielo.",
+   "verificar": [
+    {
+     "ref": "9:8",
+     "contiene": [
+      "Tomad puñados de ceniza de un horno"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ceniza",
+    "de ceniza",
+    "cenizas"
+   ],
+   "mostrar": "Ceniza"
+  },
+  {
+   "id": "EX09-F05",
+   "dif": "facil",
+   "ref": "Éx 9:10",
+   "pregunta": "¿Qué produjo lo que Moisés esparció hacia el cielo?",
+   "explicacion": "Afectó a hombres y a bestias.",
+   "verificar": [
+    {
+     "ref": "9:10",
+     "contiene": [
+      "hubo sarpullido que produjo úlceras"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sarpullido con úlceras",
+    "Ceguera",
+    "Fiebre",
+    "Lepra"
+   ]
+  },
+  {
+   "id": "EX09-F06",
+   "dif": "facil",
+   "ref": "Éx 9:11",
+   "pregunta": "¿Por qué no podían los hechiceros estar delante de Moisés?",
+   "explicacion": "También ellos sufrieron la plaga.",
+   "verificar": [
+    {
+     "ref": "9:11",
+     "contiene": [
+      "los hechiceros no podían estar delante de Moisés a causa del sarpullido"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por el sarpullido",
+    "Por el granizo",
+    "Por miedo al fuego",
+    "Porque Faraón lo prohibió"
+   ]
+  },
+  {
+   "id": "EX09-F07",
+   "dif": "facil",
+   "ref": "Éx 9:16",
+   "pregunta": "¿Para qué había puesto Dios a Faraón?",
+   "explicacion": "Su nombre sería anunciado en toda la tierra.",
+   "verificar": [
+    {
+     "ref": "9:16",
+     "contiene": [
+      "para mostrar en ti mi poder"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para mostrar en él su poder",
+    "Para que adorara a Israel",
+    "Para que reinara siempre",
+    "Para que venciera a Canaán"
+   ]
+  },
+  {
+   "id": "EX09-F08",
+   "dif": "facil",
+   "ref": "Éx 9:18",
+   "pregunta": "¿Qué haría llover Jehová sobre Egipto? (una palabra)",
+   "explicacion": "Sería muy pesado.",
+   "verificar": [
+    {
+     "ref": "9:18",
+     "contiene": [
+      "yo haré llover granizo muy pesado"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "granizo"
+   ],
+   "mostrar": "Granizo"
+  },
+  {
+   "id": "EX09-F09",
+   "dif": "facil",
+   "ref": "Éx 9:19",
+   "pregunta": "¿Qué aconsejó Jehová a Faraón antes de la tormenta?",
+   "explicacion": "Lo que quedara fuera moriría.",
+   "verificar": [
+    {
+     "ref": "9:19",
+     "contiene": [
+      "Envía, pues, a recoger tu ganado, y todo lo que tienes en el campo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Recoger el ganado y lo del campo",
+    "Subir a los montes",
+    "Cavar pozos",
+    "Cerrar las ciudades"
+   ]
+  },
+  {
+   "id": "EX09-F10",
+   "dif": "facil",
+   "ref": "Éx 9:23",
+   "pregunta": "¿Qué extendió Moisés hacia el cielo para que empezara la tormenta?",
+   "explicacion": "Entonces comenzaron los truenos.",
+   "verificar": [
+    {
+     "ref": "9:23",
+     "contiene": [
+      "Moisés extendió su vara hacia el cielo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su vara",
+    "Su manto",
+    "Su espada",
+    "Un libro"
+   ]
+  },
+  {
+   "id": "EX09-F11",
+   "dif": "facil",
+   "ref": "Éx 9:24",
+   "pregunta": "¿Qué venía mezclado en aquella tormenta?",
+   "explicacion": "Nunca se había visto algo igual en Egipto.",
+   "verificar": [
+    {
+     "ref": "9:24",
+     "contiene": [
+      "fuego mezclado con el granizo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Fuego",
+    "Arena",
+    "Sangre",
+    "Ceniza"
+   ]
+  },
+  {
+   "id": "EX09-F12",
+   "dif": "facil",
+   "ref": "Éx 9:26",
+   "pregunta": "¿Dónde no cayó la tormenta?",
+   "explicacion": "Allí estaban los hijos de Israel.",
+   "verificar": [
+    {
+     "ref": "9:26",
+     "contiene": [
+      "Solamente en la tierra de Gosén, donde estaban los hijos de Israel, no hubo granizo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En Gosén",
+    "En Ramesés",
+    "En On",
+    "En Pitón"
+   ]
+  },
+  {
+   "id": "EX09-F13",
+   "dif": "facil",
+   "ref": "Éx 9:27",
+   "pregunta": "¿Qué reconoció Faraón ante Moisés y Aarón?",
+   "explicacion": "Dijo que Jehová era justo.",
+   "verificar": [
+    {
+     "ref": "9:27",
+     "contiene": [
+      "He pecado esta vez; Jehová es justo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que había pecado",
+    "Que había vencido",
+    "Que era un dios",
+    "Que ya no reinaba"
+   ]
+  },
+  {
+   "id": "EX09-F14",
+   "dif": "facil",
+   "ref": "Éx 9:34",
+   "pregunta": "¿Qué hizo Faraón cuando cesó la tormenta?",
+   "explicacion": "También se endurecieron sus siervos.",
+   "verificar": [
+    {
+     "ref": "9:34",
+     "contiene": [
+      "se obstinó en pecar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se obstinó en pecar",
+    "Cumplió su promesa",
+    "Salió con Israel",
+    "Mató a los hechiceros"
+   ]
+  },
+  {
+   "id": "EX09-F15",
+   "dif": "facil",
+   "ref": "Éx 9:28",
+   "pregunta": "¿Qué prometió Faraón si cesaban los truenos?",
+   "explicacion": "Dijo que no los detendría más.",
+   "verificar": [
+    {
+     "ref": "9:28",
+     "contiene": [
+      "yo os dejaré ir, y no os detendréis más"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Dejar ir al pueblo",
+    "Devolver el ganado",
+    "Dar tierras a Moisés",
+    "Edificar un altar"
+   ]
+  },
+  {
+   "id": "EX09-D01",
+   "dif": "dificil",
+   "ref": "Éx 9:3",
+   "pregunta": "¿Cuál de estos animales se nombra entre los afectados por la primera plaga del capítulo?",
+   "explicacion": "También se nombran caballos, asnos, vacas y ovejas.",
+   "verificar": [
+    {
+     "ref": "9:3",
+     "contiene": [
+      "caballos, asnos, camellos, vacas y ovejas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Camellos",
+    "Cabras",
+    "Palomas",
+    "Perros"
+   ]
+  },
+  {
+   "id": "EX09-D02",
+   "dif": "dificil",
+   "ref": "Éx 9:5",
+   "pregunta": "¿Qué plazo fijó Jehová para la plaga de los ganados?",
+   "explicacion": "Se cumplió tal como dijo.",
+   "verificar": [
+    {
+     "ref": "9:5",
+     "contiene": [
+      "Jehová fijó plazo, diciendo: Mañana hará Jehová esta cosa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El día siguiente",
+    "Tres días",
+    "Una semana",
+    "Un mes"
+   ]
+  },
+  {
+   "id": "EX09-D03",
+   "dif": "dificil",
+   "ref": "Éx 9:14",
+   "pregunta": "¿Qué debía entender Faraón por medio de las plagas?",
+   "explicacion": "Las plagas llegarían a su corazón.",
+   "verificar": [
+    {
+     "ref": "9:14",
+     "contiene": [
+      "para que entiendas que no hay otro como yo en toda la tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que no hay otro como Jehová",
+    "Que debía huir",
+    "Que Egipto era fuerte",
+    "Que Moisés sería rey"
+   ]
+  },
+  {
+   "id": "EX09-D04",
+   "dif": "dificil",
+   "ref": "Éx 9:17",
+   "pregunta": "¿De qué acusó Jehová a Faraón respecto a su pueblo?",
+   "explicacion": "Seguía sin dejarlo ir.",
+   "verificar": [
+    {
+     "ref": "9:17",
+     "contiene": [
+      "¿Todavía te ensoberbeces contra mi pueblo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De ensoberbecerse",
+    "De olvidarlo",
+    "De alimentarlo mal",
+    "De imitarlo"
+   ]
+  },
+  {
+   "id": "EX09-D05",
+   "dif": "dificil",
+   "ref": "Éx 9:20",
+   "pregunta": "¿Qué hicieron los siervos de Faraón que temieron la palabra de Jehová?",
+   "explicacion": "Así se salvaron de la tormenta.",
+   "verificar": [
+    {
+     "ref": "9:20",
+     "contiene": [
+      "hizo huir sus criados y su ganado a casa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Metieron en casa a sus criados y ganado",
+    "Se unieron a Israel",
+    "Huyeron a Canaán",
+    "Oraron junto al río"
+   ]
+  },
+  {
+   "id": "EX09-D06",
+   "dif": "dificil",
+   "ref": "Éx 9:25",
+   "pregunta": "¿Qué hizo la tormenta con los árboles del país?",
+   "explicacion": "También destrozó la hierba del campo.",
+   "verificar": [
+    {
+     "ref": "9:25",
+     "contiene": [
+      "desgajó todos los árboles del país"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los desgajó",
+    "Los quemó todos",
+    "Los arrancó de raíz",
+    "No los dañó"
+   ]
+  },
+  {
+   "id": "EX09-D07",
+   "dif": "dificil",
+   "ref": "Éx 9:27",
+   "pregunta": "¿Cómo llamó Faraón a sí mismo y a su pueblo?",
+   "explicacion": "Lo dijo en medio de la tormenta.",
+   "verificar": [
+    {
+     "ref": "9:27",
+     "contiene": [
+      "yo y mi pueblo impíos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Impíos",
+    "Justos",
+    "Poderosos",
+    "Ignorantes"
+   ]
+  },
+  {
+   "id": "EX09-D08",
+   "dif": "dificil",
+   "ref": "Éx 9:29",
+   "pregunta": "¿Cuándo dijo Moisés que extendería sus manos a Jehová?",
+   "explicacion": "Entonces cesarían los truenos.",
+   "verificar": [
+    {
+     "ref": "9:29",
+     "contiene": [
+      "Tan pronto salga yo de la ciudad, extenderé mis manos a Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al salir de la ciudad",
+    "Al ponerse el sol",
+    "A la mañana siguiente",
+    "Cuando saliera el pueblo"
+   ]
+  },
+  {
+   "id": "EX09-D09",
+   "dif": "dificil",
+   "ref": "Éx 9:30",
+   "pregunta": "¿Qué sabía Moisés de Faraón y de sus siervos?",
+   "explicacion": "No confiaba en sus palabras.",
+   "verificar": [
+    {
+     "ref": "9:30",
+     "contiene": [
+      "yo sé que ni tú ni tus siervos temeréis todavía la presencia de Jehová Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que todavía no temerían a Jehová",
+    "Que se habían arrepentido",
+    "Que preparaban la guerra",
+    "Que querían irse con ellos"
+   ]
+  },
+  {
+   "id": "EX09-D10",
+   "dif": "dificil",
+   "ref": "Éx 9:31",
+   "pregunta": "¿Qué dos cultivos fueron destrozados?",
+   "explicacion": "Estaban ya crecidos.",
+   "verificar": [
+    {
+     "ref": "9:31",
+     "contiene": [
+      "El lino, pues, y la cebada fueron destrozados"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El lino y la cebada",
+    "El trigo y el centeno",
+    "La vid y el olivo",
+    "El trigo y la cebada"
+   ]
+  },
+  {
+   "id": "EX09-D11",
+   "dif": "dificil",
+   "ref": "Éx 9:32",
+   "pregunta": "¿Por qué se salvaron el trigo y el centeno?",
+   "explicacion": "Aún no habían crecido lo suficiente.",
+   "verificar": [
+    {
+     "ref": "9:32",
+     "contiene": [
+      "el trigo y el centeno no fueron destrozados, porque eran tardíos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque eran tardíos",
+    "Porque estaban en Gosén",
+    "Porque los habían segado",
+    "Porque los cubrieron"
+   ]
+  },
+  {
+   "id": "EX09-D12",
+   "dif": "dificil",
+   "ref": "Éx 9:33",
+   "pregunta": "¿Qué más dejó de caer sobre la tierra cuando Moisés extendió sus manos?",
+   "explicacion": "Todo cesó cuando Moisés extendió sus manos.",
+   "verificar": [
+    {
+     "ref": "9:33",
+     "contiene": [
+      "la lluvia no cayó más sobre la tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La lluvia",
+    "La nieve",
+    "El rocío",
+    "La ceniza"
+   ]
+  },
+  {
+   "id": "EX09-D13",
+   "dif": "dificil",
+   "ref": "Éx 9:16",
+   "pregunta": "¿Dónde sería anunciado el nombre de Jehová?",
+   "explicacion": "Para eso permitió que Faraón siguiera en su lugar.",
+   "verificar": [
+    {
+     "ref": "9:16",
+     "contiene": [
+      "para que mi nombre sea anunciado en toda la tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En toda la tierra",
+    "Solo en Gosén",
+    "En la casa de Faraón",
+    "En las ciudades de Canaán"
+   ]
+  },
+  {
+   "id": "EX09-D14",
+   "dif": "dificil",
+   "ref": "Éx 9:18",
+   "pregunta": "¿Desde cuándo no había habido en Egipto una tormenta como la anunciada?",
+   "explicacion": "Sería algo nunca visto.",
+   "verificar": [
+    {
+     "ref": "9:18",
+     "contiene": [
+      "cual nunca hubo en Egipto, desde el día que se fundó hasta ahora"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Desde que se fundó",
+    "Desde los días de José",
+    "Desde el diluvio",
+    "Desde el año anterior"
+   ]
+  },
+  {
+   "id": "EX09-D15",
+   "dif": "dificil",
+   "ref": "Éx 9:21",
+   "pregunta": "¿Qué hizo el que no puso en su corazón la palabra de Jehová?",
+   "explicacion": "No tomó en serio la advertencia.",
+   "verificar": [
+    {
+     "ref": "9:21",
+     "contiene": [
+      "dejó sus criados y sus ganados en el campo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Dejó criados y ganados en el campo",
+    "Se burló de Moisés",
+    "Escondió su plata",
+    "Huyó de la ciudad"
+   ]
+  },
+  {
+   "id": "EX09-D16",
+   "dif": "dificil",
+   "ref": "Éx 9:29",
+   "pregunta": "¿Qué debía saber Faraón cuando todo cesara?",
+   "explicacion": "Se lo anunció Moisés.",
+   "verificar": [
+    {
+     "ref": "9:29",
+     "contiene": [
+      "para que sepas que de Jehová es la tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que la tierra es de Jehová",
+    "Que Moisés no volvería",
+    "Que el invierno acababa",
+    "Que Egipto era fuerte"
+   ]
+  }
+ ]
+}

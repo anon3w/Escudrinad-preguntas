@@ -1,0 +1,721 @@
+{
+ "libro": "Éxodo",
+ "nivel": "Éxodo 10",
+ "titulo": "Langostas y tinieblas",
+ "capitulos": [
+  10
+ ],
+ "preguntas": [
+  {
+   "id": "EX10-F01",
+   "dif": "facil",
+   "ref": "Éx 10:2",
+   "pregunta": "¿A quiénes debía Moisés contar lo que Jehová hizo en Egipto?",
+   "explicacion": "Así sabrían que él es Jehová.",
+   "verificar": [
+    {
+     "ref": "10:2",
+     "contiene": [
+      "para que cuentes a tus hijos y a tus nietos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A sus hijos y a sus nietos",
+    "A los reyes de Canaán",
+    "A los magos",
+    "A los madianitas"
+   ]
+  },
+  {
+   "id": "EX10-F02",
+   "dif": "facil",
+   "ref": "Éx 10:4",
+   "pregunta": "¿Qué animal traería Jehová sobre el territorio de Faraón? (una palabra)",
+   "explicacion": "Cubriría la faz de la tierra.",
+   "verificar": [
+    {
+     "ref": "10:4",
+     "contiene": [
+      "yo traeré sobre tu territorio la langosta"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "langosta",
+    "la langosta",
+    "langostas",
+    "las langostas"
+   ],
+   "mostrar": "La langosta"
+  },
+  {
+   "id": "EX10-F03",
+   "dif": "facil",
+   "ref": "Éx 10:5",
+   "pregunta": "¿Qué comería aquella plaga?",
+   "explicacion": "También los árboles del campo.",
+   "verificar": [
+    {
+     "ref": "10:5",
+     "contiene": [
+      "ella comerá lo que escapó, lo que os quedó del granizo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo que había quedado del granizo",
+    "El ganado",
+    "Los vestidos",
+    "El pan de los hornos"
+   ]
+  },
+  {
+   "id": "EX10-F04",
+   "dif": "facil",
+   "ref": "Éx 10:7",
+   "pregunta": "¿Qué pidieron a Faraón sus propios siervos?",
+   "explicacion": "Le dijeron que Egipto ya estaba destruido.",
+   "verificar": [
+    {
+     "ref": "10:7",
+     "contiene": [
+      "Deja ir a estos hombres, para que sirvan a Jehová su Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que dejara ir a aquellos hombres",
+    "Que matara a Moisés",
+    "Que huyera de Egipto",
+    "Que llamara a los magos"
+   ]
+  },
+  {
+   "id": "EX10-F05",
+   "dif": "facil",
+   "ref": "Éx 10:9",
+   "pregunta": "¿Quiénes debían ir a servir a Jehová, según Moisés?",
+   "explicacion": "Era una fiesta solemne para Jehová.",
+   "verificar": [
+    {
+     "ref": "10:9",
+     "contiene": [
+      "con nuestros niños y con nuestros viejos",
+      "con nuestras ovejas y con nuestras vacas hemos de ir"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Todos, con sus niños, viejos y ganados",
+    "Solo los varones",
+    "Solo los ancianos",
+    "Solo los sacerdotes"
+   ]
+  },
+  {
+   "id": "EX10-F06",
+   "dif": "facil",
+   "ref": "Éx 10:11",
+   "pregunta": "¿A quiénes estaba dispuesto Faraón a dejar ir la primera vez?",
+   "explicacion": "Después los echaron de su presencia.",
+   "verificar": [
+    {
+     "ref": "10:11",
+     "contiene": [
+      "id ahora vosotros los varones, y servid a Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Solo a los varones",
+    "Solo a las mujeres",
+    "Solo a los niños",
+    "Solo a Moisés y a Aarón"
+   ]
+  },
+  {
+   "id": "EX10-F07",
+   "dif": "facil",
+   "ref": "Éx 10:15",
+   "pregunta": "¿Qué quedó verde en Egipto después de aquella plaga?",
+   "explicacion": "Lo consumió todo.",
+   "verificar": [
+    {
+     "ref": "10:15",
+     "contiene": [
+      "no quedó cosa verde en árboles ni en hierba del campo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Nada",
+    "Solo las viñas",
+    "Solo los árboles altos",
+    "Solo la hierba del río"
+   ]
+  },
+  {
+   "id": "EX10-F08",
+   "dif": "facil",
+   "ref": "Éx 10:16",
+   "pregunta": "¿Qué confesó Faraón cuando llamó deprisa a Moisés y a Aarón?",
+   "explicacion": "Pidió que oraran por él.",
+   "verificar": [
+    {
+     "ref": "10:16",
+     "contiene": [
+      "He pecado contra Jehová vuestro Dios, y contra vosotros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que había pecado",
+    "Que tenía hambre",
+    "Que había soñado",
+    "Que iba a morir"
+   ]
+  },
+  {
+   "id": "EX10-F09",
+   "dif": "facil",
+   "ref": "Éx 10:19",
+   "pregunta": "¿A qué mar arrojó Jehová la plaga? (dos palabras)",
+   "explicacion": "No quedó ni una en Egipto.",
+   "verificar": [
+    {
+     "ref": "10:19",
+     "contiene": [
+      "la arrojó en el Mar Rojo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "mar rojo",
+    "el mar rojo",
+    "al mar rojo",
+    "en el mar rojo",
+    "rojo"
+   ],
+   "mostrar": "El Mar Rojo"
+  },
+  {
+   "id": "EX10-F10",
+   "dif": "facil",
+   "ref": "Éx 10:22",
+   "pregunta": "¿Cuántos días duró la oscuridad? (escribe el número)",
+   "explicacion": "Nadie se movió de su lugar.",
+   "verificar": [
+    {
+     "ref": "10:22",
+     "contiene": [
+      "densas tinieblas sobre toda la tierra de Egipto, por tres días"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "3",
+    "tres",
+    "tres dias",
+    "3 dias"
+   ],
+   "mostrar": "Tres días"
+  },
+  {
+   "id": "EX10-F11",
+   "dif": "facil",
+   "ref": "Éx 10:23",
+   "pregunta": "¿Qué tenían los hijos de Israel mientras Egipto estaba a oscuras?",
+   "explicacion": "Jehová hizo diferencia entre ambos.",
+   "verificar": [
+    {
+     "ref": "10:23",
+     "contiene": [
+      "todos los hijos de Israel tenían luz en sus habitaciones"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Luz en sus habitaciones",
+    "Antorchas de Faraón",
+    "La misma oscuridad",
+    "Miedo de salir"
+   ]
+  },
+  {
+   "id": "EX10-F12",
+   "dif": "facil",
+   "ref": "Éx 10:28",
+   "pregunta": "¿Con qué amenazó Faraón a Moisés si volvía a ver su rostro?",
+   "explicacion": "Lo echó de su presencia.",
+   "verificar": [
+    {
+     "ref": "10:28",
+     "contiene": [
+      "en cualquier día que vieres mi rostro, morirás"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con la muerte",
+    "Con la cárcel",
+    "Con azotes",
+    "Con el destierro"
+   ]
+  },
+  {
+   "id": "EX10-F13",
+   "dif": "facil",
+   "ref": "Éx 10:5",
+   "pregunta": "¿Qué no podría verse a causa de la plaga anunciada?",
+   "explicacion": "Lo cubriría todo.",
+   "verificar": [
+    {
+     "ref": "10:5",
+     "contiene": [
+      "de modo que no pueda verse la tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La tierra",
+    "El río",
+    "El palacio",
+    "El mar"
+   ]
+  },
+  {
+   "id": "EX10-F14",
+   "dif": "facil",
+   "ref": "Éx 10:17",
+   "pregunta": "Tras confesar su pecado, ¿qué rogó Faraón a Moisés y a Aarón?",
+   "explicacion": "Quería librarse de la plaga.",
+   "verificar": [
+    {
+     "ref": "10:17",
+     "contiene": [
+      "perdonéis mi pecado solamente esta vez, y que oréis a Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que lo perdonaran y oraran",
+    "Que se quedaran a comer",
+    "Que le enseñaran la vara",
+    "Que castigaran a sus siervos"
+   ]
+  },
+  {
+   "id": "EX10-F15",
+   "dif": "facil",
+   "ref": "Éx 10:20",
+   "pregunta": "¿Qué hizo Faraón cuando desapareció la primera plaga del capítulo?",
+   "explicacion": "Su corazón fue endurecido otra vez.",
+   "verificar": [
+    {
+     "ref": "10:20",
+     "contiene": [
+      "éste no dejó ir a los hijos de Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No dejó ir a Israel",
+    "Ofreció un sacrificio",
+    "Salió a despedirlos",
+    "Renunció al trono"
+   ]
+  },
+  {
+   "id": "EX10-D01",
+   "dif": "dificil",
+   "ref": "Éx 10:1",
+   "pregunta": "¿Qué había endurecido Jehová además del corazón de Faraón?",
+   "explicacion": "Así mostraría sus señales.",
+   "verificar": [
+    {
+     "ref": "10:1",
+     "contiene": [
+      "yo he endurecido su corazón, y el corazón de sus siervos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El corazón de sus siervos",
+    "El corazón de Moisés",
+    "La tierra de Egipto",
+    "El corazón de los magos"
+   ]
+  },
+  {
+   "id": "EX10-D02",
+   "dif": "dificil",
+   "ref": "Éx 10:3",
+   "pregunta": "¿Qué no quería hacer Faraón delante de Jehová?",
+   "explicacion": "Jehová le preguntó hasta cuándo.",
+   "verificar": [
+    {
+     "ref": "10:3",
+     "contiene": [
+      "¿Hasta cuándo no querrás humillarte delante de mí?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Humillarse",
+    "Hablar",
+    "Comer",
+    "Dormir"
+   ]
+  },
+  {
+   "id": "EX10-D03",
+   "dif": "dificil",
+   "ref": "Éx 10:6",
+   "pregunta": "¿Quiénes nunca habían visto una plaga así?",
+   "explicacion": "Llenaría todas las casas.",
+   "verificar": [
+    {
+     "ref": "10:6",
+     "contiene": [
+      "cual nunca vieron tus padres ni tus abuelos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los padres y abuelos de Faraón",
+    "Los hijos de Israel",
+    "Los madianitas",
+    "Los hijos de Moisés"
+   ]
+  },
+  {
+   "id": "EX10-D04",
+   "dif": "dificil",
+   "ref": "Éx 10:7",
+   "pregunta": "¿Cómo llamaron a Moisés los siervos de Faraón?",
+   "explicacion": "Estaban cansados de las plagas.",
+   "verificar": [
+    {
+     "ref": "10:7",
+     "contiene": [
+      "¿Hasta cuándo será este hombre un lazo para nosotros?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un lazo para ellos",
+    "Un dios",
+    "Un príncipe",
+    "Un hechicero"
+   ]
+  },
+  {
+   "id": "EX10-D05",
+   "dif": "dificil",
+   "ref": "Éx 10:9",
+   "pregunta": "¿Qué dijo Moisés que iban a celebrar?",
+   "explicacion": "Por eso debían ir todos.",
+   "verificar": [
+    {
+     "ref": "10:9",
+     "contiene": [
+      "es nuestra fiesta solemne para Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Una fiesta solemne para Jehová",
+    "Las bodas de Aarón",
+    "El fin de la siega",
+    "El cumpleaños de Faraón"
+   ]
+  },
+  {
+   "id": "EX10-D06",
+   "dif": "dificil",
+   "ref": "Éx 10:13",
+   "pregunta": "¿Qué viento trajo la primera plaga del capítulo? (una palabra)",
+   "explicacion": "Sopló hasta la mañana.",
+   "verificar": [
+    {
+     "ref": "10:13",
+     "contiene": [
+      "Jehová trajo un viento oriental"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "oriental",
+    "viento oriental",
+    "el oriental",
+    "un viento oriental",
+    "del oriente"
+   ],
+   "mostrar": "Oriental"
+  },
+  {
+   "id": "EX10-D07",
+   "dif": "dificil",
+   "ref": "Éx 10:19",
+   "pregunta": "¿Qué viento se llevó la primera plaga del capítulo? (una palabra)",
+   "explicacion": "Fue un viento fortísimo.",
+   "verificar": [
+    {
+     "ref": "10:19",
+     "contiene": [
+      "Jehová trajo un fortísimo viento occidental, y quitó la langosta"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "occidental",
+    "viento occidental",
+    "el occidental",
+    "un viento occidental",
+    "del occidente"
+   ],
+   "mostrar": "Occidental"
+  },
+  {
+   "id": "EX10-D08",
+   "dif": "dificil",
+   "ref": "Éx 10:17",
+   "pregunta": "¿Cómo llamó Faraón a lo que pidió que le quitaran?",
+   "explicacion": "Rogó que lo perdonaran solo una vez más.",
+   "verificar": [
+    {
+     "ref": "10:17",
+     "contiene": [
+      "que quite de mí al menos esta plaga mortal"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Esta plaga mortal",
+    "Este castigo justo",
+    "Esta carga pesada",
+    "Esta burla"
+   ]
+  },
+  {
+   "id": "EX10-D09",
+   "dif": "dificil",
+   "ref": "Éx 10:21",
+   "pregunta": "¿Hasta qué punto serían densas las tinieblas?",
+   "explicacion": "No eran una simple noche.",
+   "verificar": [
+    {
+     "ref": "10:21",
+     "contiene": [
+      "tanto que cualquiera las palpe"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tanto que cualquiera las palparía",
+    "Tanto que apagarían el fuego",
+    "Tanto que secarían el río",
+    "Tanto que matarían al ganado"
+   ]
+  },
+  {
+   "id": "EX10-D10",
+   "dif": "dificil",
+   "ref": "Éx 10:24",
+   "pregunta": "¿Qué quiso Faraón que se quedara en Egipto la última vez que negoció?",
+   "explicacion": "Moisés no aceptó dejarlas.",
+   "verificar": [
+    {
+     "ref": "10:24",
+     "contiene": [
+      "solamente queden vuestras ovejas y vuestras vacas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las ovejas y las vacas",
+    "Los niños",
+    "Los ancianos",
+    "Las mujeres"
+   ]
+  },
+  {
+   "id": "EX10-D11",
+   "dif": "dificil",
+   "ref": "Éx 10:26",
+   "pregunta": "Completa las palabras de Moisés: «No quedará ni una…» (una palabra)",
+   "explicacion": "Lo dijo de los ganados.",
+   "verificar": [
+    {
+     "ref": "10:26",
+     "contiene": [
+      "no quedará ni una pezuña"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "pezuna"
+   ],
+   "mostrar": "Pezuña"
+  },
+  {
+   "id": "EX10-D12",
+   "dif": "dificil",
+   "ref": "Éx 10:26",
+   "pregunta": "¿Qué no sabrían hasta llegar al lugar?",
+   "explicacion": "Por eso necesitaban llevar todos sus ganados.",
+   "verificar": [
+    {
+     "ref": "10:26",
+     "contiene": [
+      "no sabemos con qué hemos de servir a Jehová hasta que lleguemos allá"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con qué habían de servir a Jehová",
+    "Dónde hallar agua",
+    "Quién los guiaría",
+    "Cuándo volverían"
+   ]
+  },
+  {
+   "id": "EX10-D13",
+   "dif": "dificil",
+   "ref": "Éx 10:29",
+   "pregunta": "¿Qué respondió Moisés cuando Faraón lo echó?",
+   "explicacion": "Le dio la razón.",
+   "verificar": [
+    {
+     "ref": "10:29",
+     "contiene": [
+      "Bien has dicho; no veré más tu rostro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que no vería más su rostro",
+    "Que volvería al día siguiente",
+    "Que lo perdonaba",
+    "Que Aarón vendría en su lugar"
+   ]
+  },
+  {
+   "id": "EX10-D14",
+   "dif": "dificil",
+   "ref": "Éx 10:7",
+   "pregunta": "¿Qué dijeron a Faraón sus siervos acerca de Egipto?",
+   "explicacion": "Intentaron hacerle recapacitar.",
+   "verificar": [
+    {
+     "ref": "10:7",
+     "contiene": [
+      "¿Acaso no sabes todavía que Egipto está ya destruido?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que ya estaba destruido",
+    "Que era invencible",
+    "Que tenía trigo",
+    "Que necesitaba otro rey"
+   ]
+  },
+  {
+   "id": "EX10-D15",
+   "dif": "dificil",
+   "ref": "Éx 10:13",
+   "pregunta": "¿Cuánto tiempo sopló el viento antes de llegar la primera plaga del capítulo?",
+   "explicacion": "La plaga llegó por la mañana.",
+   "verificar": [
+    {
+     "ref": "10:13",
+     "contiene": [
+      "sobre el país todo aquel día y toda aquella noche"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Todo aquel día y aquella noche",
+    "Siete días",
+    "Una hora",
+    "Tres días"
+   ]
+  },
+  {
+   "id": "EX10-D16",
+   "dif": "dificil",
+   "ref": "Éx 10:24",
+   "pregunta": "¿A quiénes permitió Faraón finalmente acompañar a los que fueran a servir a Jehová?",
+   "explicacion": "Aun así puso otra condición.",
+   "verificar": [
+    {
+     "ref": "10:24",
+     "contiene": [
+      "vayan también vuestros niños con vosotros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los niños",
+    "A los magos",
+    "A los sacerdotes",
+    "A los soldados"
+   ]
+  },
+  {
+   "id": "EX10-D17",
+   "dif": "dificil",
+   "ref": "Éx 10:25",
+   "pregunta": "¿Qué dijo Moisés que Faraón también les daría?",
+   "explicacion": "Serían para Jehová.",
+   "verificar": [
+    {
+     "ref": "10:25",
+     "contiene": [
+      "Tú también nos darás sacrificios y holocaustos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sacrificios y holocaustos",
+    "Carros y caballos",
+    "Pan y vino",
+    "Oro y plata"
+   ]
+  }
+ ]
+}

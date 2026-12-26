@@ -1,0 +1,756 @@
+{
+ "libro": "Génesis",
+ "nivel": "Génesis 50",
+ "titulo": "Muerte de Jacob y de José",
+ "capitulos": [
+  50
+ ],
+ "preguntas": [
+  {
+   "id": "GN50-F01",
+   "dif": "facil",
+   "ref": "Gn 50:1",
+   "pregunta": "¿Qué hizo José cuando murió su padre?",
+   "explicacion": "Se echó sobre su rostro.",
+   "verificar": [
+    {
+     "ref": "50:1",
+     "contiene": [
+      "lloró sobre él, y lo besó"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lloró sobre él y lo besó",
+    "Salió de la casa",
+    "Rasgó su túnica",
+    "Ayunó siete días"
+   ]
+  },
+  {
+   "id": "GN50-F02",
+   "dif": "facil",
+   "ref": "Gn 50:2",
+   "pregunta": "¿A quiénes mandó José embalsamar a su padre?",
+   "explicacion": "Eran siervos suyos.",
+   "verificar": [
+    {
+     "ref": "50:2",
+     "contiene": [
+      "mandó José a sus siervos los médicos que embalsamasen a su padre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los médicos",
+    "A los sacerdotes",
+    "A los magos",
+    "A sus hermanos"
+   ]
+  },
+  {
+   "id": "GN50-F03",
+   "dif": "facil",
+   "ref": "Gn 50:5",
+   "pregunta": "¿Para qué pidió José permiso a Faraón?",
+   "explicacion": "Prometió volver después.",
+   "verificar": [
+    {
+     "ref": "50:5",
+     "contiene": [
+      "vaya yo ahora y sepulte a mi padre, y volveré"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para sepultar a su padre",
+    "Para dejar su cargo",
+    "Para buscar esposa a su hijo",
+    "Para comprar tierras"
+   ]
+  },
+  {
+   "id": "GN50-F04",
+   "dif": "facil",
+   "ref": "Gn 50:6",
+   "pregunta": "¿Qué respondió Faraón a la petición de José?",
+   "explicacion": "Respetó el juramento que José había hecho.",
+   "verificar": [
+    {
+     "ref": "50:6",
+     "contiene": [
+      "Ve, y sepulta a tu padre, como él te hizo jurar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que fuera",
+    "Que esperara un año",
+    "Que enviara a sus hermanos",
+    "Que se quedara en Egipto"
+   ]
+  },
+  {
+   "id": "GN50-F05",
+   "dif": "facil",
+   "ref": "Gn 50:8",
+   "pregunta": "¿Qué dejó en Gosén la familia de José al partir?",
+   "explicacion": "Los demás subieron con él.",
+   "verificar": [
+    {
+     "ref": "50:8",
+     "contiene": [
+      "dejaron en la tierra de Gosén sus niños, y sus ovejas y sus vacas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sus niños y sus rebaños",
+    "Sus carros",
+    "A los ancianos",
+    "Su dinero"
+   ]
+  },
+  {
+   "id": "GN50-F06",
+   "dif": "facil",
+   "ref": "Gn 50:13",
+   "pregunta": "¿En qué tierra fue sepultado Jacob?",
+   "explicacion": "Sus hijos cumplieron lo que les mandó.",
+   "verificar": [
+    {
+     "ref": "50:13",
+     "contiene": [
+      "lo llevaron sus hijos a la tierra de Canaán, y lo sepultaron"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En Canaán",
+    "En Egipto",
+    "En Harán",
+    "En Edom"
+   ]
+  },
+  {
+   "id": "GN50-F07",
+   "dif": "facil",
+   "ref": "Gn 50:14",
+   "pregunta": "¿Qué hizo José después de sepultar a su padre?",
+   "explicacion": "Volvió con sus hermanos y todos los que subieron.",
+   "verificar": [
+    {
+     "ref": "50:14",
+     "contiene": [
+      "volvió José a Egipto, él y sus hermanos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Volvió a Egipto",
+    "Se quedó en Hebrón",
+    "Fue a Siquem",
+    "Fue a ver a Esaú"
+   ]
+  },
+  {
+   "id": "GN50-F08",
+   "dif": "facil",
+   "ref": "Gn 50:15",
+   "pregunta": "¿Qué temían los hermanos de José tras la muerte de su padre?",
+   "explicacion": "Recordaban su antigua maldad.",
+   "verificar": [
+    {
+     "ref": "50:15",
+     "contiene": [
+      "nos dará el pago de todo el mal que le hicimos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que José les pagara el mal que le hicieron",
+    "Que Faraón los echara",
+    "Que volviera el hambre",
+    "Que José muriera"
+   ]
+  },
+  {
+   "id": "GN50-F09",
+   "dif": "facil",
+   "ref": "Gn 50:17",
+   "pregunta": "¿Qué rogaron a José sus hermanos?",
+   "explicacion": "Se lo pidieron en nombre de su padre.",
+   "verificar": [
+    {
+     "ref": "50:17",
+     "contiene": [
+      "Te ruego que perdones ahora la maldad de tus hermanos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que perdonara su maldad",
+    "Que les diera tierras",
+    "Que los dejara irse",
+    "Que hablara con Faraón"
+   ]
+  },
+  {
+   "id": "GN50-F10",
+   "dif": "facil",
+   "ref": "Gn 50:17",
+   "pregunta": "¿Cómo reaccionó José al oír el ruego de sus hermanos?",
+   "explicacion": "Lloró mientras hablaban.",
+   "verificar": [
+    {
+     "ref": "50:17",
+     "contiene": [
+      "José lloró mientras hablaban"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lloró",
+    "Se enojó",
+    "Se rio",
+    "Los echó"
+   ]
+  },
+  {
+   "id": "GN50-F11",
+   "dif": "facil",
+   "ref": "Gn 50:18",
+   "pregunta": "¿Qué se ofrecieron a ser los hermanos ante José?",
+   "explicacion": "Se postraron delante de él.",
+   "verificar": [
+    {
+     "ref": "50:18",
+     "contiene": [
+      "Henos aquí por siervos tuyos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sus siervos",
+    "Sus soldados",
+    "Sus consejeros",
+    "Sus pastores"
+   ]
+  },
+  {
+   "id": "GN50-F12",
+   "dif": "facil",
+   "ref": "Gn 50:19",
+   "pregunta": "Completa: «¿Acaso estoy yo en lugar de…?» (una palabra)",
+   "explicacion": "José les dijo que no temieran.",
+   "verificar": [
+    {
+     "ref": "50:19",
+     "contiene": [
+      "¿acaso estoy yo en lugar de Dios?"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "dios"
+   ],
+   "mostrar": "Dios"
+  },
+  {
+   "id": "GN50-F13",
+   "dif": "facil",
+   "ref": "Gn 50:20",
+   "pregunta": "¿Qué ocurrió con el mal que pensaron los hermanos contra José?",
+   "explicacion": "José les dijo que Dios lo había encaminado así.",
+   "verificar": [
+    {
+     "ref": "50:20",
+     "contiene": [
+      "mas Dios lo encaminó a bien"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Fue encaminado a bien",
+    "Fue castigado con hambre",
+    "Fue ocultado a Faraón",
+    "Se repitió con Benjamín"
+   ]
+  },
+  {
+   "id": "GN50-F14",
+   "dif": "facil",
+   "ref": "Gn 50:21",
+   "pregunta": "¿Qué prometió José a sus hermanos?",
+   "explicacion": "Les pidió que no tuvieran miedo.",
+   "verificar": [
+    {
+     "ref": "50:21",
+     "contiene": [
+      "yo os sustentaré a vosotros y a vuestros hijos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sustentarlos a ellos y a sus hijos",
+    "Hacerlos reyes",
+    "Llevarlos a Canaán",
+    "Darles sus carros"
+   ]
+  },
+  {
+   "id": "GN50-F15",
+   "dif": "facil",
+   "ref": "Gn 50:22",
+   "pregunta": "¿Cuántos años vivió José? (escribe el número)",
+   "explicacion": "El dato se da dos veces en el capítulo.",
+   "verificar": [
+    {
+     "ref": "50:22",
+     "contiene": [
+      "vivió José ciento diez años"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "110",
+    "ciento diez",
+    "ciento diez anos",
+    "110 anos"
+   ],
+   "mostrar": "110 años"
+  },
+  {
+   "id": "GN50-F16",
+   "dif": "facil",
+   "ref": "Gn 50:24",
+   "pregunta": "¿Qué dijo José que haría Dios con los hijos de Israel?",
+   "explicacion": "Era la tierra jurada a Abraham, Isaac y Jacob.",
+   "verificar": [
+    {
+     "ref": "50:24",
+     "contiene": [
+      "os hará subir de esta tierra a la tierra que juró a Abraham"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hacerlos subir a la tierra prometida",
+    "Darles el reino de Egipto",
+    "Dejarlos en Gosén para siempre",
+    "Llevarlos a Madián"
+   ]
+  },
+  {
+   "id": "GN50-F17",
+   "dif": "facil",
+   "ref": "Gn 50:25",
+   "pregunta": "¿Qué hizo jurar José que se llevarían de Egipto? (una palabra)",
+   "explicacion": "José confiaba en que Dios los visitaría.",
+   "verificar": [
+    {
+     "ref": "50:25",
+     "contiene": [
+      "haréis llevar de aquí mis huesos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "huesos",
+    "sus huesos",
+    "los huesos"
+   ],
+   "mostrar": "Sus huesos"
+  },
+  {
+   "id": "GN50-F18",
+   "dif": "facil",
+   "ref": "Gn 50:26",
+   "pregunta": "¿Dónde fue puesto José al morir?",
+   "explicacion": "Antes lo embalsamaron.",
+   "verificar": [
+    {
+     "ref": "50:26",
+     "contiene": [
+      "fue puesto en un ataúd en Egipto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En un ataúd en Egipto",
+    "En una cueva de Canaán",
+    "En el sepulcro de Faraón",
+    "En un campo de Gosén"
+   ]
+  },
+  {
+   "id": "GN50-D01",
+   "dif": "dificil",
+   "ref": "Gn 50:3",
+   "pregunta": "¿Cuántos días se cumplieron para embalsamar a Israel?",
+   "explicacion": "Era el tiempo acostumbrado.",
+   "verificar": [
+    {
+     "ref": "50:3",
+     "contiene": [
+      "le cumplieron cuarenta días, porque así cumplían los días de los embalsamados"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cuarenta",
+    "Siete",
+    "Treinta",
+    "Setenta"
+   ]
+  },
+  {
+   "id": "GN50-D02",
+   "dif": "dificil",
+   "ref": "Gn 50:3",
+   "pregunta": "¿Cuántos días lloraron los egipcios a Israel? (escribe el número)",
+   "explicacion": "Fue un luto muy largo.",
+   "verificar": [
+    {
+     "ref": "50:3",
+     "contiene": [
+      "lo lloraron los egipcios setenta días"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "70",
+    "setenta",
+    "setenta dias",
+    "70 dias"
+   ],
+   "mostrar": "70 días"
+  },
+  {
+   "id": "GN50-D03",
+   "dif": "dificil",
+   "ref": "Gn 50:4",
+   "pregunta": "¿A quiénes pidió José que hablaran en oídos de Faraón?",
+   "explicacion": "Lo hizo al terminar el luto.",
+   "verificar": [
+    {
+     "ref": "50:4",
+     "contiene": [
+      "habló José a los de la casa de Faraón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los de la casa de Faraón",
+    "A los sacerdotes de On",
+    "A sus hermanos",
+    "A los médicos"
+   ]
+  },
+  {
+   "id": "GN50-D04",
+   "dif": "dificil",
+   "ref": "Gn 50:5",
+   "pregunta": "¿Qué dijo Jacob haber hecho él mismo en Canaán?",
+   "explicacion": "José lo contó al pedir permiso.",
+   "verificar": [
+    {
+     "ref": "50:5",
+     "contiene": [
+      "en el sepulcro que cavé para mí en la tierra de Canaán"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cavar su sepulcro",
+    "Plantar una viña",
+    "Edificar una ciudad",
+    "Abrir un pozo"
+   ]
+  },
+  {
+   "id": "GN50-D05",
+   "dif": "dificil",
+   "ref": "Gn 50:7",
+   "pregunta": "Además de los siervos de Faraón, ¿quiénes de Egipto subieron con José?",
+   "explicacion": "Fue un cortejo muy honorable.",
+   "verificar": [
+    {
+     "ref": "50:7",
+     "contiene": [
+      "todos los ancianos de la tierra de Egipto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los ancianos",
+    "Los magos",
+    "Los coperos",
+    "Los sacerdotes"
+   ]
+  },
+  {
+   "id": "GN50-D06",
+   "dif": "dificil",
+   "ref": "Gn 50:9",
+   "pregunta": "¿Qué subió también con José, formando un escuadrón muy grande?",
+   "explicacion": "El cortejo era muy numeroso.",
+   "verificar": [
+    {
+     "ref": "50:9",
+     "contiene": [
+      "Subieron también con él carros y gente de a caballo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Carros y gente de a caballo",
+    "Camellos con incienso",
+    "Barcas del río",
+    "Soldados con arcos"
+   ]
+  },
+  {
+   "id": "GN50-D07",
+   "dif": "dificil",
+   "ref": "Gn 50:10",
+   "pregunta": "¿En la era de quién se detuvieron a hacer lamentación? (un nombre)",
+   "explicacion": "Estaba al otro lado del Jordán.",
+   "verificar": [
+    {
+     "ref": "50:10",
+     "contiene": [
+      "llegaron hasta la era de Atad"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "atad",
+    "de atad",
+    "era de atad"
+   ],
+   "mostrar": "Atad"
+  },
+  {
+   "id": "GN50-D08",
+   "dif": "dificil",
+   "ref": "Gn 50:10",
+   "pregunta": "¿Cuántos días de duelo hizo José a su padre al otro lado del Jordán?",
+   "explicacion": "Hubo allí una lamentación grande y muy triste.",
+   "verificar": [
+    {
+     "ref": "50:10",
+     "contiene": [
+      "José hizo a su padre duelo por siete días"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Siete",
+    "Tres",
+    "Cuarenta",
+    "Setenta"
+   ]
+  },
+  {
+   "id": "GN50-D09",
+   "dif": "dificil",
+   "ref": "Gn 50:11",
+   "pregunta": "¿Qué nombre recibió el lugar por aquel llanto?",
+   "explicacion": "Lo llamaron así por el llanto de los egipcios.",
+   "verificar": [
+    {
+     "ref": "50:11",
+     "contiene": [
+      "fue llamado su nombre Abel-mizraim"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Abel-mizraim",
+    "Alón-bacut",
+    "Galaad",
+    "Mahanaim"
+   ]
+  },
+  {
+   "id": "GN50-D10",
+   "dif": "dificil",
+   "ref": "Gn 50:11",
+   "pregunta": "¿Qué moradores de la tierra vieron aquel gran llanto?",
+   "explicacion": "Lo comentaron al ver a los egipcios.",
+   "verificar": [
+    {
+     "ref": "50:11",
+     "contiene": [
+      "viendo los moradores de la tierra, los cananeos, el llanto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los cananeos",
+    "Los filisteos",
+    "Los madianitas",
+    "Los amonitas"
+   ]
+  },
+  {
+   "id": "GN50-D11",
+   "dif": "dificil",
+   "ref": "Gn 50:16",
+   "pregunta": "¿De quién dijeron los hermanos que era el mensaje que enviaron a José?",
+   "explicacion": "Aseguraron que lo mandó antes de morir.",
+   "verificar": [
+    {
+     "ref": "50:16",
+     "contiene": [
+      "Tu padre mandó antes de su muerte"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De su padre",
+    "De Faraón",
+    "De Benjamín",
+    "De un ángel"
+   ]
+  },
+  {
+   "id": "GN50-D12",
+   "dif": "dificil",
+   "ref": "Gn 50:17",
+   "pregunta": "¿Cómo se llamaron a sí mismos los hermanos en su ruego?",
+   "explicacion": "Apelaron al Dios de su padre.",
+   "verificar": [
+    {
+     "ref": "50:17",
+     "contiene": [
+      "la maldad de los siervos del Dios de tu padre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Siervos del Dios de tu padre",
+    "Hijos de tu madre",
+    "Hombres honrados",
+    "Extranjeros en Egipto"
+   ]
+  },
+  {
+   "id": "GN50-D13",
+   "dif": "dificil",
+   "ref": "Gn 50:20",
+   "pregunta": "¿Qué propósito tuvo lo que vivió José, según él mismo?",
+   "explicacion": "José vio la mano de Dios en lo ocurrido.",
+   "verificar": [
+    {
+     "ref": "50:20",
+     "contiene": [
+      "para mantener en vida a mucho pueblo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Mantener en vida a mucho pueblo",
+    "Castigar a Egipto",
+    "Enriquecer a Faraón",
+    "Vengar a Jacob"
+   ]
+  },
+  {
+   "id": "GN50-D14",
+   "dif": "dificil",
+   "ref": "Gn 50:21",
+   "pregunta": "¿Cómo trató José a sus hermanos después de su ruego?",
+   "explicacion": "Les quitó el miedo.",
+   "verificar": [
+    {
+     "ref": "50:21",
+     "contiene": [
+      "los consoló, y les habló al corazón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los consoló y les habló al corazón",
+    "Los envió a la cárcel",
+    "Les cobró el trigo",
+    "Los apartó de Gosén"
+   ]
+  },
+  {
+   "id": "GN50-D15",
+   "dif": "dificil",
+   "ref": "Gn 50:23",
+   "pregunta": "¿Hasta qué generación vio José los hijos de Efraín?",
+   "explicacion": "José llegó a ver a su descendencia.",
+   "verificar": [
+    {
+     "ref": "50:23",
+     "contiene": [
+      "los hijos de Efraín hasta la tercera generación"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hasta la tercera",
+    "Hasta la primera",
+    "Hasta la quinta",
+    "Hasta la décima"
+   ]
+  },
+  {
+   "id": "GN50-D16",
+   "dif": "dificil",
+   "ref": "Gn 50:23",
+   "pregunta": "¿Cómo se llamaba el hijo de Manasés cuyos hijos se criaron sobre las rodillas de José? (un nombre)",
+   "explicacion": "José los vio crecer.",
+   "verificar": [
+    {
+     "ref": "50:23",
+     "contiene": [
+      "los hijos de Maquir hijo de Manasés fueron criados sobre las rodillas de José"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "maquir"
+   ],
+   "mostrar": "Maquir"
+  }
+ ]
+}

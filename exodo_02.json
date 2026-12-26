@@ -1,0 +1,821 @@
+{
+ "libro": "Éxodo",
+ "nivel": "Éxodo 2",
+ "titulo": "Nacimiento y huida de Moisés",
+ "capitulos": [
+  2
+ ],
+ "preguntas": [
+  {
+   "id": "EX02-F01",
+   "dif": "facil",
+   "ref": "Éx 2:1",
+   "pregunta": "¿De qué familia eran los padres de Moisés?",
+   "explicacion": "Ambos eran del mismo linaje.",
+   "verificar": [
+    {
+     "ref": "2:1",
+     "contiene": [
+      "Un varón de la familia de Leví fue y tomó por mujer a una hija de Leví"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Leví",
+    "De Judá",
+    "De Rubén",
+    "De José"
+   ]
+  },
+  {
+   "id": "EX02-F02",
+   "dif": "facil",
+   "ref": "Éx 2:2",
+   "pregunta": "¿Cuántos meses tuvo escondido al niño su madre? (escribe el número)",
+   "explicacion": "Después ya no pudo ocultarlo.",
+   "verificar": [
+    {
+     "ref": "2:2",
+     "contiene": [
+      "le tuvo escondido tres meses"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "3",
+    "tres",
+    "tres meses",
+    "3 meses"
+   ],
+   "mostrar": "Tres meses"
+  },
+  {
+   "id": "EX02-F03",
+   "dif": "facil",
+   "ref": "Éx 2:3",
+   "pregunta": "¿En qué colocó la madre al niño?",
+   "explicacion": "La preparó para que no entrara el agua.",
+   "verificar": [
+    {
+     "ref": "2:3",
+     "contiene": [
+      "tomó una arquilla de juncos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En una arquilla de juncos",
+    "En un costal",
+    "En un vaso de barro",
+    "En un pesebre"
+   ]
+  },
+  {
+   "id": "EX02-F04",
+   "dif": "facil",
+   "ref": "Éx 2:4",
+   "pregunta": "¿Quién se quedó a lo lejos para ver qué pasaba con el niño?",
+   "explicacion": "Estuvo atenta desde la distancia.",
+   "verificar": [
+    {
+     "ref": "2:4",
+     "contiene": [
+      "una hermana suya se puso a lo lejos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su hermana",
+    "Su padre",
+    "Su madre",
+    "Una criada"
+   ]
+  },
+  {
+   "id": "EX02-F05",
+   "dif": "facil",
+   "ref": "Éx 2:5",
+   "pregunta": "¿Quién encontró al niño en el río?",
+   "explicacion": "Había bajado a lavarse.",
+   "verificar": [
+    {
+     "ref": "2:5",
+     "contiene": [
+      "la hija de Faraón descendió a lavarse al río"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La hija de Faraón",
+    "La mujer de Faraón",
+    "Una partera",
+    "La hija de Jetro"
+   ]
+  },
+  {
+   "id": "EX02-F06",
+   "dif": "facil",
+   "ref": "Éx 2:6",
+   "pregunta": "¿Qué sintió la mujer que abrió la arquilla al ver al niño?",
+   "explicacion": "El niño estaba llorando.",
+   "verificar": [
+    {
+     "ref": "2:6",
+     "contiene": [
+      "teniendo compasión de él"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Compasión",
+    "Enojo",
+    "Temor",
+    "Vergüenza"
+   ]
+  },
+  {
+   "id": "EX02-F07",
+   "dif": "facil",
+   "ref": "Éx 2:8",
+   "pregunta": "¿A quién llamaron para criar al niño?",
+   "explicacion": "Así pudo criarlo ella misma.",
+   "verificar": [
+    {
+     "ref": "2:8",
+     "contiene": [
+      "llamó a la madre del niño"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A su propia madre",
+    "A una egipcia",
+    "A una partera",
+    "A una esclava"
+   ]
+  },
+  {
+   "id": "EX02-F08",
+   "dif": "facil",
+   "ref": "Éx 2:10",
+   "pregunta": "¿Por qué se le puso el nombre de Moisés?",
+   "explicacion": "Lo explicó quien lo prohijó.",
+   "verificar": [
+    {
+     "ref": "2:10",
+     "contiene": [
+      "Porque de las aguas lo saqué"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque fue sacado de las aguas",
+    "Porque era hermoso",
+    "Porque lloraba mucho",
+    "Porque era hebreo"
+   ]
+  },
+  {
+   "id": "EX02-F09",
+   "dif": "facil",
+   "ref": "Éx 2:12",
+   "pregunta": "¿A quién mató Moisés?",
+   "explicacion": "Lo había visto golpear a un hebreo.",
+   "verificar": [
+    {
+     "ref": "2:12",
+     "contiene": [
+      "mató al egipcio"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A un egipcio",
+    "A un hebreo",
+    "A un madianita",
+    "A un pastor"
+   ]
+  },
+  {
+   "id": "EX02-F10",
+   "dif": "facil",
+   "ref": "Éx 2:15",
+   "pregunta": "¿Qué hizo Moisés cuando Faraón procuró matarlo?",
+   "explicacion": "Dejó Egipto.",
+   "verificar": [
+    {
+     "ref": "2:15",
+     "contiene": [
+      "Moisés huyó de delante de Faraón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Huyó",
+    "Se entregó",
+    "Luchó contra él",
+    "Se escondió en el río"
+   ]
+  },
+  {
+   "id": "EX02-F11",
+   "dif": "facil",
+   "ref": "Éx 2:15",
+   "pregunta": "¿En qué tierra habitó Moisés tras salir de Egipto? (un nombre)",
+   "explicacion": "Allí formó su familia.",
+   "verificar": [
+    {
+     "ref": "2:15",
+     "contiene": [
+      "habitó en la tierra de Madián"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "madian",
+    "en madian"
+   ],
+   "mostrar": "Madián"
+  },
+  {
+   "id": "EX02-F12",
+   "dif": "facil",
+   "ref": "Éx 2:15-16",
+   "pregunta": "¿Junto a qué estaba sentado Moisés cuando llegaron unas jóvenes?",
+   "explicacion": "Ellas venían a sacar agua.",
+   "verificar": [
+    {
+     "ref": "2:16",
+     "contiene": [
+      "estando sentado junto al pozo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Junto a un pozo",
+    "Junto a un altar",
+    "Junto a una zarza",
+    "Junto a una tienda"
+   ]
+  },
+  {
+   "id": "EX02-F13",
+   "dif": "facil",
+   "ref": "Éx 2:17",
+   "pregunta": "¿De quiénes defendió Moisés a las hijas del sacerdote?",
+   "explicacion": "Las habían echado del lugar.",
+   "verificar": [
+    {
+     "ref": "2:17",
+     "contiene": [
+      "los pastores vinieron y las echaron de allí; entonces Moisés se levantó y las defendió"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De los pastores",
+    "De los egipcios",
+    "De los ladrones",
+    "De las fieras"
+   ]
+  },
+  {
+   "id": "EX02-F14",
+   "dif": "facil",
+   "ref": "Éx 2:21",
+   "pregunta": "¿Cómo se llamaba la mujer de Moisés? (un nombre)",
+   "explicacion": "Se la dio su padre.",
+   "verificar": [
+    {
+     "ref": "2:21",
+     "contiene": [
+      "él dio su hija Séfora por mujer a Moisés"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sefora"
+   ],
+   "mostrar": "Séfora"
+  },
+  {
+   "id": "EX02-F15",
+   "dif": "facil",
+   "ref": "Éx 2:22",
+   "pregunta": "¿Cómo se llamó el hijo de Moisés?",
+   "explicacion": "El nombre recuerda que era forastero.",
+   "verificar": [
+    {
+     "ref": "2:22",
+     "contiene": [
+      "le puso por nombre Gersón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Gersón",
+    "Eleazar",
+    "Itamar",
+    "Finees"
+   ]
+  },
+  {
+   "id": "EX02-F16",
+   "dif": "facil",
+   "ref": "Éx 2:23",
+   "pregunta": "¿Por qué clamaban los hijos de Israel?",
+   "explicacion": "Su clamor subió a Dios.",
+   "verificar": [
+    {
+     "ref": "2:23",
+     "contiene": [
+      "gemían a causa de la servidumbre, y clamaron"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por la servidumbre",
+    "Por el hambre",
+    "Por la sed",
+    "Por la guerra"
+   ]
+  },
+  {
+   "id": "EX02-F17",
+   "dif": "facil",
+   "ref": "Éx 2:24",
+   "pregunta": "¿De qué se acordó Dios al oír el gemido de Israel?",
+   "explicacion": "Era el pacto hecho con los padres.",
+   "verificar": [
+    {
+     "ref": "2:24",
+     "contiene": [
+      "se acordó de su pacto con Abraham, Isaac y Jacob"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De su pacto",
+    "De los sueños de José",
+    "De las parteras",
+    "De la torre de Babel"
+   ]
+  },
+  {
+   "id": "EX02-F18",
+   "dif": "facil",
+   "ref": "Éx 2:6",
+   "pregunta": "¿Qué hacía el niño cuando abrieron la arquilla?",
+   "explicacion": "Eso conmovió a quien lo encontró.",
+   "verificar": [
+    {
+     "ref": "2:6",
+     "contiene": [
+      "he aquí que el niño lloraba"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lloraba",
+    "Dormía",
+    "Reía",
+    "Comía"
+   ]
+  },
+  {
+   "id": "EX02-F19",
+   "dif": "facil",
+   "ref": "Éx 2:17",
+   "pregunta": "¿Qué hizo Moisés con las ovejas de las jóvenes?",
+   "explicacion": "Antes había defendido a las muchachas.",
+   "verificar": [
+    {
+     "ref": "2:17",
+     "contiene": [
+      "las defendió, y dio de beber a sus ovejas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Les dio de beber",
+    "Las contó",
+    "Las trasquiló",
+    "Las llevó al desierto"
+   ]
+  },
+  {
+   "id": "EX02-D01",
+   "dif": "dificil",
+   "ref": "Éx 2:2",
+   "pregunta": "¿Qué vio la madre en el niño que la llevó a esconderlo?",
+   "explicacion": "Es lo que indica el texto.",
+   "verificar": [
+    {
+     "ref": "2:2",
+     "contiene": [
+      "viéndole que era hermoso"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que era hermoso",
+    "Que era fuerte",
+    "Que era muy pequeño",
+    "Que se parecía a su padre"
+   ]
+  },
+  {
+   "id": "EX02-D02",
+   "dif": "dificil",
+   "ref": "Éx 2:3",
+   "pregunta": "¿Con qué calafateó la madre la arquilla?",
+   "explicacion": "Así quedaba impermeable.",
+   "verificar": [
+    {
+     "ref": "2:3",
+     "contiene": [
+      "la calafateó con asfalto y brea"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con asfalto y brea",
+    "Con barro y paja",
+    "Con cera y miel",
+    "Con aceite y resina"
+   ]
+  },
+  {
+   "id": "EX02-D03",
+   "dif": "dificil",
+   "ref": "Éx 2:3",
+   "pregunta": "¿En qué lugar de la orilla del río puso la madre la arquilla? (una palabra)",
+   "explicacion": "Allí la vieron desde la ribera.",
+   "verificar": [
+    {
+     "ref": "2:3",
+     "contiene": [
+      "lo puso en un carrizal a la orilla del río"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "carrizal",
+    "un carrizal",
+    "en un carrizal",
+    "el carrizal"
+   ],
+   "mostrar": "En un carrizal"
+  },
+  {
+   "id": "EX02-D04",
+   "dif": "dificil",
+   "ref": "Éx 2:5",
+   "pregunta": "¿A quién enviaron a tomar la arquilla?",
+   "explicacion": "La trajo para que la abrieran.",
+   "verificar": [
+    {
+     "ref": "2:5",
+     "contiene": [
+      "envió una criada suya a que la tomase"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A una criada",
+    "A un soldado",
+    "A un pescador",
+    "A la hermana del niño"
+   ]
+  },
+  {
+   "id": "EX02-D05",
+   "dif": "dificil",
+   "ref": "Éx 2:7",
+   "pregunta": "¿A quién se ofrecieron a llamar para el niño hallado?",
+   "explicacion": "Fue una propuesta muy hábil.",
+   "verificar": [
+    {
+     "ref": "2:7",
+     "contiene": [
+      "¿Iré a llamarte una nodriza de las hebreas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A una nodriza hebrea",
+    "A un médico",
+    "A un sacerdote",
+    "A una partera egipcia"
+   ]
+  },
+  {
+   "id": "EX02-D06",
+   "dif": "dificil",
+   "ref": "Éx 2:9",
+   "pregunta": "¿Qué se le prometió a la mujer que criaría al niño?",
+   "explicacion": "No sabía de quién se trataba.",
+   "verificar": [
+    {
+     "ref": "2:9",
+     "contiene": [
+      "críamelo, y yo te lo pagaré"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Pagarle",
+    "Darle libertad",
+    "Darle tierras",
+    "Llevarla a palacio"
+   ]
+  },
+  {
+   "id": "EX02-D07",
+   "dif": "dificil",
+   "ref": "Éx 2:12",
+   "pregunta": "¿Dónde escondió Moisés el cuerpo del hombre que mató?",
+   "explicacion": "Creyó que nadie lo había visto.",
+   "verificar": [
+    {
+     "ref": "2:12",
+     "contiene": [
+      "lo escondió en la arena"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En la arena",
+    "En el río",
+    "En una cueva",
+    "En un pozo"
+   ]
+  },
+  {
+   "id": "EX02-D08",
+   "dif": "dificil",
+   "ref": "Éx 2:13",
+   "pregunta": "¿A quiénes vio Moisés reñir al día siguiente?",
+   "explicacion": "Reprendió al que maltrataba al otro.",
+   "verificar": [
+    {
+     "ref": "2:13",
+     "contiene": [
+      "vio a dos hebreos que reñían"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A dos hebreos",
+    "A dos egipcios",
+    "A dos pastores",
+    "A dos soldados"
+   ]
+  },
+  {
+   "id": "EX02-D09",
+   "dif": "dificil",
+   "ref": "Éx 2:14",
+   "pregunta": "¿Qué le reprochó a Moisés el hombre al que reprendió?",
+   "explicacion": "Rechazó su autoridad.",
+   "verificar": [
+    {
+     "ref": "2:14",
+     "contiene": [
+      "¿Quién te ha puesto a ti por príncipe y juez sobre nosotros?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que quisiera ser príncipe y juez",
+    "Que viviera en palacio",
+    "Que no hablara su lengua",
+    "Que hubiera abandonado a su madre"
+   ]
+  },
+  {
+   "id": "EX02-D10",
+   "dif": "dificil",
+   "ref": "Éx 2:16",
+   "pregunta": "¿Cuántas hijas tenía el sacerdote de Madián? (escribe el número)",
+   "explicacion": "Cuidaban las ovejas de su padre.",
+   "verificar": [
+    {
+     "ref": "2:16",
+     "contiene": [
+      "siete hijas que tenía el sacerdote de Madián"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "7",
+    "siete",
+    "siete hijas"
+   ],
+   "mostrar": "Siete"
+  },
+  {
+   "id": "EX02-D11",
+   "dif": "dificil",
+   "ref": "Éx 2:18",
+   "pregunta": "¿Con qué nombre aparece en este capítulo el padre de aquellas hijas? (un nombre)",
+   "explicacion": "Era sacerdote de Madián.",
+   "verificar": [
+    {
+     "ref": "2:18",
+     "contiene": [
+      "volviendo ellas a Reuel su padre"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "reuel"
+   ],
+   "mostrar": "Reuel"
+  },
+  {
+   "id": "EX02-D12",
+   "dif": "dificil",
+   "ref": "Éx 2:19",
+   "pregunta": "¿Cómo describieron las hijas a Moisés ante su padre?",
+   "explicacion": "No sabían quién era realmente.",
+   "verificar": [
+    {
+     "ref": "2:19",
+     "contiene": [
+      "Un varón egipcio nos defendió"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un varón egipcio",
+    "Un pastor hebreo",
+    "Un príncipe",
+    "Un viejo sacerdote"
+   ]
+  },
+  {
+   "id": "EX02-D13",
+   "dif": "dificil",
+   "ref": "Éx 2:20",
+   "pregunta": "¿Para qué mandó el sacerdote llamar a Moisés?",
+   "explicacion": "Quiso agradecerle su ayuda.",
+   "verificar": [
+    {
+     "ref": "2:20",
+     "contiene": [
+      "Llamadle para que coma"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para que comiera",
+    "Para que trabajara",
+    "Para interrogarlo",
+    "Para que se marchara"
+   ]
+  },
+  {
+   "id": "EX02-D14",
+   "dif": "dificil",
+   "ref": "Éx 2:22",
+   "pregunta": "¿Qué dijo Moisés de sí mismo al nombrar a su hijo?",
+   "explicacion": "El nombre recordaba su situación.",
+   "verificar": [
+    {
+     "ref": "2:22",
+     "contiene": [
+      "Forastero soy en tierra ajena"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que era forastero en tierra ajena",
+    "Que había olvidado su casa",
+    "Que Dios le había oído",
+    "Que era siervo de Faraón"
+   ]
+  },
+  {
+   "id": "EX02-D15",
+   "dif": "dificil",
+   "ref": "Éx 2:23",
+   "pregunta": "¿Quién murió después de muchos días?",
+   "explicacion": "El pueblo seguía sirviendo con dureza.",
+   "verificar": [
+    {
+     "ref": "2:23",
+     "contiene": [
+      "después de muchos días murió el rey de Egipto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El rey de Egipto",
+    "El padre de Moisés",
+    "El sacerdote de Madián",
+    "La hija de Faraón"
+   ]
+  },
+  {
+   "id": "EX02-D16",
+   "dif": "dificil",
+   "ref": "Éx 2:5",
+   "pregunta": "¿Quiénes se paseaban por la ribera cuando fue vista la arquilla?",
+   "explicacion": "Acompañaban a la que bajó a lavarse.",
+   "verificar": [
+    {
+     "ref": "2:5",
+     "contiene": [
+      "paseándose sus doncellas por la ribera del río"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las doncellas",
+    "Los guardias",
+    "Los pescadores",
+    "Los sacerdotes"
+   ]
+  },
+  {
+   "id": "EX02-D17",
+   "dif": "dificil",
+   "ref": "Éx 2:12",
+   "pregunta": "¿Qué hizo Moisés justo antes de atacar al hombre que golpeaba a un hebreo?",
+   "explicacion": "Quería asegurarse de que no hubiera nadie.",
+   "verificar": [
+    {
+     "ref": "2:12",
+     "contiene": [
+      "miró a todas partes, y viendo que no parecía nadie"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Miró a todas partes",
+    "Pidió ayuda",
+    "Oró a Dios",
+    "Se quitó el calzado"
+   ]
+  },
+  {
+   "id": "EX02-D18",
+   "dif": "dificil",
+   "ref": "Éx 2:18",
+   "pregunta": "¿Qué extrañó al padre de las jóvenes aquel día?",
+   "explicacion": "Ellas le contaron lo ocurrido.",
+   "verificar": [
+    {
+     "ref": "2:18",
+     "contiene": [
+      "¿Por qué habéis venido hoy tan pronto?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que volvieran tan pronto",
+    "Que volvieran sin ovejas",
+    "Que volvieran llorando",
+    "Que volvieran de noche"
+   ]
+  }
+ ]
+}
