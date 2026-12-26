@@ -1,0 +1,908 @@
+{
+ "libro": "Marcos",
+ "nivel": "Marcos 15",
+ "titulo": "Jesús ante Pilato, crucifixión y sepultura",
+ "capitulos": [
+  15
+ ],
+ "preguntas": [
+  {
+   "id": "MR15-F01",
+   "dif": "facil",
+   "ref": "Mr 15:1",
+   "pregunta": "¿A quién entregaron a Jesús muy de mañana?",
+   "explicacion": "El concilio lo llevó atado.",
+   "verificar": [
+    {
+     "ref": "15:1",
+     "contiene": [
+      "llevaron a Jesús atado, y le entregaron a Pilato"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A Pilato",
+    "A Festo",
+    "A César",
+    "A Félix"
+   ]
+  },
+  {
+   "id": "MR15-F02",
+   "dif": "facil",
+   "ref": "Mr 15:2",
+   "pregunta": "¿De quiénes preguntó el gobernador a Jesús si era rey?",
+   "explicacion": "Jesús respondió: «Tú lo dices».",
+   "verificar": [
+    {
+     "ref": "15:2",
+     "contiene": [
+      "Pilato le preguntó: ¿Eres tú el Rey de los judíos?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De los judíos",
+    "De los romanos",
+    "De los griegos",
+    "De los samaritanos"
+   ]
+  },
+  {
+   "id": "MR15-F03",
+   "dif": "facil",
+   "ref": "Mr 15:6",
+   "pregunta": "¿Qué solía hacer el gobernador en el día de la fiesta?",
+   "explicacion": "El pueblo escogía.",
+   "verificar": [
+    {
+     "ref": "15:6",
+     "contiene": [
+      "en el día de la fiesta les soltaba un preso, cualquiera que pidiesen"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Soltar un preso",
+    "Repartir pan",
+    "Ofrecer un sacrificio",
+    "Perdonar las deudas"
+   ]
+  },
+  {
+   "id": "MR15-F04",
+   "dif": "facil",
+   "ref": "Mr 15:11",
+   "pregunta": "¿A quién pidió la multitud que soltaran en lugar de Jesús? (un nombre)",
+   "explicacion": "Los sacerdotes incitaron a la gente.",
+   "verificar": [
+    {
+     "ref": "15:11",
+     "contiene": [
+      "incitaron a la multitud para que les soltase más bien a Barrabás"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "barrabas"
+   ],
+   "mostrar": "Barrabás"
+  },
+  {
+   "id": "MR15-F05",
+   "dif": "facil",
+   "ref": "Mr 15:13",
+   "pregunta": "¿Qué gritaba la gente contra Jesús?",
+   "explicacion": "Lo repitieron con más fuerza.",
+   "verificar": [
+    {
+     "ref": "15:13",
+     "contiene": [
+      "Y ellos volvieron a dar voces: ¡Crucifícale!"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "«¡Crucifícale!»",
+    "«¡Destiérrale!»",
+    "«¡Suéltale!»",
+    "«¡Enciérrale!»"
+   ]
+  },
+  {
+   "id": "MR15-F06",
+   "dif": "facil",
+   "ref": "Mr 15:15",
+   "pregunta": "¿Qué hicieron con Jesús antes de entregarlo a los soldados?",
+   "explicacion": "Se quería satisfacer al pueblo.",
+   "verificar": [
+    {
+     "ref": "15:15",
+     "contiene": [
+      "entregó a Jesús, después de azotarle, para que fuese crucificado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo azotaron",
+    "Lo perfumaron",
+    "Lo bañaron",
+    "Lo pesaron"
+   ]
+  },
+  {
+   "id": "MR15-F07",
+   "dif": "facil",
+   "ref": "Mr 15:17",
+   "pregunta": "¿De qué era la corona que pusieron a Jesús?",
+   "explicacion": "La tejieron los soldados.",
+   "verificar": [
+    {
+     "ref": "15:17",
+     "contiene": [
+      "poniéndole una corona tejida de espinas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De espinas",
+    "De laurel",
+    "De oro",
+    "De olivo"
+   ]
+  },
+  {
+   "id": "MR15-F08",
+   "dif": "facil",
+   "ref": "Mr 15:21",
+   "pregunta": "¿Qué obligaron a llevar a un hombre que pasaba?",
+   "explicacion": "Venía del campo.",
+   "verificar": [
+    {
+     "ref": "15:21",
+     "contiene": [
+      "a que le llevase la cruz"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La cruz de Jesús",
+    "Una lanza",
+    "El agua de los soldados",
+    "Los vestidos de Jesús"
+   ]
+  },
+  {
+   "id": "MR15-F09",
+   "dif": "facil",
+   "ref": "Mr 15:22",
+   "pregunta": "¿Cómo se llamaba el Lugar de la Calavera? (un nombre)",
+   "explicacion": "Marcos traduce el nombre.",
+   "verificar": [
+    {
+     "ref": "15:22",
+     "contiene": [
+      "un lugar llamado Gólgota, que traducido es: Lugar de la Calavera"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "golgota"
+   ],
+   "mostrar": "Gólgota"
+  },
+  {
+   "id": "MR15-F10",
+   "dif": "facil",
+   "ref": "Mr 15:24",
+   "pregunta": "¿Cómo se repartieron los soldados los vestidos de Jesús?",
+   "explicacion": "Lo hicieron tras crucificarlo.",
+   "verificar": [
+    {
+     "ref": "15:24",
+     "contiene": [
+      "repartieron entre sí sus vestidos, echando suertes sobre ellos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Echando suertes",
+    "Pagando por ellos",
+    "Por orden de edad",
+    "Con una carrera"
+   ]
+  },
+  {
+   "id": "MR15-F11",
+   "dif": "facil",
+   "ref": "Mr 15:27",
+   "pregunta": "¿Cuántos ladrones crucificaron con Jesús?",
+   "explicacion": "Se cumplió así la Escritura.",
+   "verificar": [
+    {
+     "ref": "15:27",
+     "contiene": [
+      "Crucificaron también con él a dos ladrones"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Dos",
+    "Uno",
+    "Tres",
+    "Cuatro"
+   ]
+  },
+  {
+   "id": "MR15-F12",
+   "dif": "facil",
+   "ref": "Mr 15:30",
+   "pregunta": "¿De dónde le decían a Jesús que descendiera?",
+   "explicacion": "Lo injuriaban al pasar.",
+   "verificar": [
+    {
+     "ref": "15:30",
+     "contiene": [
+      "sálvate a ti mismo, y desciende de la cruz"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De la cruz",
+    "Del monte",
+    "Del templo",
+    "Del cielo"
+   ]
+  },
+  {
+   "id": "MR15-F13",
+   "dif": "facil",
+   "ref": "Mr 15:33",
+   "pregunta": "¿Qué cubrió la tierra a partir de la hora sexta?",
+   "explicacion": "Jesús seguía en la cruz.",
+   "verificar": [
+    {
+     "ref": "15:33",
+     "contiene": [
+      "hubo tinieblas sobre toda la tierra hasta la hora novena"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tinieblas",
+    "Nieve",
+    "Humo",
+    "Agua"
+   ]
+  },
+  {
+   "id": "MR15-F14",
+   "dif": "facil",
+   "ref": "Mr 15:35",
+   "pregunta": "¿A qué profeta creyeron algunos que llamaba Jesús?",
+   "explicacion": "Habían entendido mal sus palabras.",
+   "verificar": [
+    {
+     "ref": "15:35",
+     "contiene": [
+      "decían, al oírlo: Mirad, llama a Elías"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A Elías",
+    "A Isaías",
+    "A Eliseo",
+    "A Jeremías"
+   ]
+  },
+  {
+   "id": "MR15-F15",
+   "dif": "facil",
+   "ref": "Mr 15:37",
+   "pregunta": "¿Qué hizo Jesús después de dar una gran voz?",
+   "explicacion": "Un centurión estaba frente a él.",
+   "verificar": [
+    {
+     "ref": "15:37",
+     "contiene": [
+      "Mas Jesús, dando una gran voz, expiró"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Expiró",
+    "Bajó de la cruz",
+    "Cantó un salmo",
+    "Se durmió"
+   ]
+  },
+  {
+   "id": "MR15-F16",
+   "dif": "facil",
+   "ref": "Mr 15:38",
+   "pregunta": "¿Qué se rasgó al morir Jesús?",
+   "explicacion": "Fue de arriba abajo.",
+   "verificar": [
+    {
+     "ref": "15:38",
+     "contiene": [
+      "el velo del templo se rasgó en dos, de arriba abajo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El velo del templo",
+    "El manto del sacerdote",
+    "La bandera romana",
+    "La ropa del centurión"
+   ]
+  },
+  {
+   "id": "MR15-F17",
+   "dif": "facil",
+   "ref": "Mr 15:39",
+   "pregunta": "¿Quién reconoció que Jesús era Hijo de Dios al verlo morir?",
+   "explicacion": "Estaba frente a él.",
+   "verificar": [
+    {
+     "ref": "15:39",
+     "contiene": [
+      "Verdaderamente este hombre era Hijo de Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El centurión",
+    "Un escriba",
+    "El sumo sacerdote",
+    "El gobernador"
+   ]
+  },
+  {
+   "id": "MR15-F18",
+   "dif": "facil",
+   "ref": "Mr 15:43",
+   "pregunta": "¿Quién pidió el cuerpo de Jesús al gobernador?",
+   "explicacion": "Lo hizo con valentía.",
+   "verificar": [
+    {
+     "ref": "15:43",
+     "contiene": [
+      "José de Arimatea, miembro noble del concilio"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "José de Arimatea",
+    "Simón Pedro",
+    "Jairo",
+    "Bartimeo"
+   ]
+  },
+  {
+   "id": "MR15-F19",
+   "dif": "facil",
+   "ref": "Mr 15:46",
+   "pregunta": "¿Dónde estaba cavado el sepulcro?",
+   "explicacion": "Allí pusieron el cuerpo.",
+   "verificar": [
+    {
+     "ref": "15:46",
+     "contiene": [
+      "lo puso en un sepulcro que estaba cavado en una peña"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En una peña",
+    "En la arena",
+    "Bajo el templo",
+    "En una viña"
+   ]
+  },
+  {
+   "id": "MR15-F20",
+   "dif": "facil",
+   "ref": "Mr 15:46",
+   "pregunta": "¿Con qué cerraron el sepulcro?",
+   "explicacion": "La hicieron rodar hasta la entrada.",
+   "verificar": [
+    {
+     "ref": "15:46",
+     "contiene": [
+      "hizo rodar una piedra a la entrada del sepulcro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con una piedra",
+    "Con una reja",
+    "Con ramas",
+    "Con una puerta de madera"
+   ]
+  },
+  {
+   "id": "MR15-D01",
+   "dif": "dificil",
+   "ref": "Mr 15:5",
+   "pregunta": "¿Cómo reaccionó el gobernador ante el silencio de Jesús?",
+   "explicacion": "Los sacerdotes lo acusaban mucho.",
+   "verificar": [
+    {
+     "ref": "15:5",
+     "contiene": [
+      "Jesús ni aun con eso respondió; de modo que Pilato se maravillaba"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se maravillaba",
+    "Se enfureció",
+    "Se reía",
+    "Se durmió"
+   ]
+  },
+  {
+   "id": "MR15-D02",
+   "dif": "dificil",
+   "ref": "Mr 15:7",
+   "pregunta": "¿Qué habían cometido los rebeldes encarcelados?",
+   "explicacion": "Eran compañeros de motín.",
+   "verificar": [
+    {
+     "ref": "15:7",
+     "contiene": [
+      "compañeros de motín que habían cometido homicidio en una revuelta"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Homicidio en una revuelta",
+    "Robo en el templo",
+    "Fraude con los tributos",
+    "Falso testimonio"
+   ]
+  },
+  {
+   "id": "MR15-D03",
+   "dif": "dificil",
+   "ref": "Mr 15:10",
+   "pregunta": "¿Por qué motivo sabía el gobernador que los sacerdotes entregaron a Jesús?",
+   "explicacion": "Por eso ofreció soltarlo.",
+   "verificar": [
+    {
+     "ref": "15:10",
+     "contiene": [
+      "conocía que por envidia le habían entregado los principales sacerdotes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por envidia",
+    "Por dinero",
+    "Por obediencia a César",
+    "Por error"
+   ]
+  },
+  {
+   "id": "MR15-D04",
+   "dif": "dificil",
+   "ref": "Mr 15:14",
+   "pregunta": "¿Qué preguntó el gobernador ante los gritos de la gente?",
+   "explicacion": "Ellos gritaron todavía más.",
+   "verificar": [
+    {
+     "ref": "15:14",
+     "contiene": [
+      "Pilato les decía: ¿Pues qué mal ha hecho?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "«¿Qué mal ha hecho?»",
+    "«¿De dónde viene?»",
+    "«¿Quién es su padre?»",
+    "«¿Cuántos le siguen?»"
+   ]
+  },
+  {
+   "id": "MR15-D05",
+   "dif": "dificil",
+   "ref": "Mr 15:16",
+   "pregunta": "¿Cómo se llama también el atrio adonde llevaron a Jesús?",
+   "explicacion": "Convocaron a toda la compañía.",
+   "verificar": [
+    {
+     "ref": "15:16",
+     "contiene": [
+      "le llevaron dentro del atrio, esto es, al pretorio"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Pretorio",
+    "Cenáculo",
+    "Areópago",
+    "Sanedrín"
+   ]
+  },
+  {
+   "id": "MR15-D06",
+   "dif": "dificil",
+   "ref": "Mr 15:17",
+   "pregunta": "¿De qué vistieron los soldados a Jesús, según Marcos?",
+   "explicacion": "Era una burla a su realeza.",
+   "verificar": [
+    {
+     "ref": "15:17",
+     "contiene": [
+      "Y le vistieron de púrpura"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De púrpura",
+    "De cilicio",
+    "De lino fino",
+    "De pieles"
+   ]
+  },
+  {
+   "id": "MR15-D07",
+   "dif": "dificil",
+   "ref": "Mr 15:19",
+   "pregunta": "¿Con qué golpeaban a Jesús en la cabeza?",
+   "explicacion": "También le escupían.",
+   "verificar": [
+    {
+     "ref": "15:19",
+     "contiene": [
+      "le golpeaban en la cabeza con una caña"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con una caña",
+    "Con una espada",
+    "Con una piedra",
+    "Con una cadena"
+   ]
+  },
+  {
+   "id": "MR15-D08",
+   "dif": "dificil",
+   "ref": "Mr 15:21",
+   "pregunta": "¿De dónde era Simón, el que ayudó a Jesús?",
+   "explicacion": "Pasaba por allí viniendo del campo.",
+   "verificar": [
+    {
+     "ref": "15:21",
+     "contiene": [
+      "obligaron a uno que pasaba, Simón de Cirene"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Cirene",
+    "De Betania",
+    "De Tarso",
+    "De Chipre"
+   ]
+  },
+  {
+   "id": "MR15-D09",
+   "dif": "dificil",
+   "ref": "Mr 15:21",
+   "pregunta": "¿Quiénes eran los hijos de Simón, según Marcos?",
+   "explicacion": "Solo este evangelio los nombra.",
+   "verificar": [
+    {
+     "ref": "15:21",
+     "contiene": [
+      "padre de Alejandro y de Rufo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Alejandro y Rufo",
+    "Jacobo y José",
+    "Leví y Judas",
+    "Marcos y Silas"
+   ]
+  },
+  {
+   "id": "MR15-D10",
+   "dif": "dificil",
+   "ref": "Mr 15:23",
+   "pregunta": "¿Con qué estaba mezclado el vino que ofrecieron a Jesús, según Marcos?",
+   "explicacion": "Él no lo tomó.",
+   "verificar": [
+    {
+     "ref": "15:23",
+     "contiene": [
+      "le dieron a beber vino mezclado con mirra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con mirra",
+    "Con miel",
+    "Con áloe",
+    "Con agua"
+   ]
+  },
+  {
+   "id": "MR15-D11",
+   "dif": "dificil",
+   "ref": "Mr 15:25",
+   "pregunta": "¿A qué hora crucificaron a Jesús, según Marcos?",
+   "explicacion": "Las tinieblas llegarían después.",
+   "verificar": [
+    {
+     "ref": "15:25",
+     "contiene": [
+      "Era la hora tercera cuando le crucificaron"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A la hora tercera",
+    "A la hora primera",
+    "A la hora décima",
+    "A la hora undécima"
+   ]
+  },
+  {
+   "id": "MR15-D12",
+   "dif": "dificil",
+   "ref": "Mr 15:28",
+   "pregunta": "¿Con quiénes fue contado Jesús, según la Escritura?",
+   "explicacion": "Lo rodeaban dos ladrones.",
+   "verificar": [
+    {
+     "ref": "15:28",
+     "contiene": [
+      "Y fue contado con los inicuos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con los inicuos",
+    "Con los justos",
+    "Con los reyes",
+    "Con los pobres"
+   ]
+  },
+  {
+   "id": "MR15-D13",
+   "dif": "dificil",
+   "ref": "Mr 15:31",
+   "pregunta": "¿Qué decían los sacerdotes que Jesús no podía hacer?",
+   "explicacion": "Reconocían que había ayudado a otros.",
+   "verificar": [
+    {
+     "ref": "15:31",
+     "contiene": [
+      "A otros salvó, a sí mismo no se puede salvar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Salvarse a sí mismo",
+    "Perdonar pecados",
+    "Hablar con Dios",
+    "Reedificar el templo"
+   ]
+  },
+  {
+   "id": "MR15-D14",
+   "dif": "dificil",
+   "ref": "Mr 15:34",
+   "pregunta": "¿A qué hora clamó Jesús «Eloi, Eloi»?",
+   "explicacion": "Clamó a gran voz.",
+   "verificar": [
+    {
+     "ref": "15:34",
+     "contiene": [
+      "a la hora novena Jesús clamó a gran voz, diciendo: Eloi, Eloi"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A la novena",
+    "A la segunda",
+    "A la cuarta",
+    "A la undécima"
+   ]
+  },
+  {
+   "id": "MR15-D15",
+   "dif": "dificil",
+   "ref": "Mr 15:36",
+   "pregunta": "¿En qué empaparon la esponja que dieron a Jesús?",
+   "explicacion": "La pusieron en una caña.",
+   "verificar": [
+    {
+     "ref": "15:36",
+     "contiene": [
+      "empapando una esponja en vinagre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En vinagre",
+    "En aceite",
+    "En agua",
+    "En leche"
+   ]
+  },
+  {
+   "id": "MR15-D16",
+   "dif": "dificil",
+   "ref": "Mr 15:40",
+   "pregunta": "¿Qué mujer nombra Marcos junto a las dos Marías que miraban de lejos?",
+   "explicacion": "Habían seguido a Jesús en Galilea.",
+   "verificar": [
+    {
+     "ref": "15:40",
+     "contiene": [
+      "María la madre de Jacobo el menor y de José, y Salomé"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Salomé",
+    "Marta",
+    "Ana",
+    "Elisabet"
+   ]
+  },
+  {
+   "id": "MR15-D17",
+   "dif": "dificil",
+   "ref": "Mr 15:42",
+   "pregunta": "¿De qué era víspera el día en que sepultaron a Jesús?",
+   "explicacion": "Se llamaba la preparación.",
+   "verificar": [
+    {
+     "ref": "15:42",
+     "contiene": [
+      "era la preparación, es decir, la víspera del día de reposo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Del día de reposo",
+    "De la luna nueva",
+    "Del año nuevo",
+    "Del día de expiación"
+   ]
+  },
+  {
+   "id": "MR15-D18",
+   "dif": "dificil",
+   "ref": "Mr 15:43",
+   "pregunta": "¿Qué esperaba el hombre que pidió el cuerpo de Jesús?",
+   "explicacion": "Era miembro noble del concilio.",
+   "verificar": [
+    {
+     "ref": "15:43",
+     "contiene": [
+      "que también esperaba el reino de Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El reino de Dios",
+    "Una recompensa",
+    "El fin de la fiesta",
+    "La llegada de Elías"
+   ]
+  },
+  {
+   "id": "MR15-D19",
+   "dif": "dificil",
+   "ref": "Mr 15:44",
+   "pregunta": "¿Qué sorprendió al gobernador cuando le pidieron el cuerpo?",
+   "explicacion": "Quiso confirmarlo con un oficial.",
+   "verificar": [
+    {
+     "ref": "15:44",
+     "contiene": [
+      "Pilato se sorprendió de que ya hubiese muerto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que ya hubiese muerto",
+    "Que fuese de noche",
+    "Que viniese un sacerdote",
+    "Que no trajesen dinero"
+   ]
+  },
+  {
+   "id": "MR15-D20",
+   "dif": "dificil",
+   "ref": "Mr 15:46",
+   "pregunta": "¿Qué compró el hombre que sepultó a Jesús?",
+   "explicacion": "Con ella envolvió el cuerpo.",
+   "verificar": [
+    {
+     "ref": "15:46",
+     "contiene": [
+      "el cual compró una sábana, y quitándolo, lo envolvió en la sábana"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Una sábana",
+    "Un campo",
+    "Una lámpara",
+    "Una vasija"
+   ]
+  },
+  {
+   "id": "MR15-D21",
+   "dif": "dificil",
+   "ref": "Mr 15:47",
+   "pregunta": "¿Qué hacían María Magdalena y la otra María en la sepultura?",
+   "explicacion": "Volverían pasado el día de reposo.",
+   "verificar": [
+    {
+     "ref": "15:47",
+     "contiene": [
+      "miraban dónde lo ponían"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Miraban dónde lo ponían",
+    "Tocaban la flauta",
+    "Discutían con los soldados",
+    "Encendían antorchas"
+   ]
+  }
+ ]
+}

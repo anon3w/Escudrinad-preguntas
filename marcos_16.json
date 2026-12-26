@@ -1,0 +1,714 @@
+{
+ "libro": "Marcos",
+ "nivel": "Marcos 16",
+ "titulo": "La resurrección y la ascensión",
+ "capitulos": [
+  16
+ ],
+ "preguntas": [
+  {
+   "id": "MR16-F01",
+   "dif": "facil",
+   "ref": "Mr 16:1",
+   "pregunta": "¿Qué compraron las mujeres para ungir a Jesús?",
+   "explicacion": "Esperaron a que pasara el día de reposo.",
+   "verificar": [
+    {
+     "ref": "16:1",
+     "contiene": [
+      "compraron especias aromáticas para ir a ungirle"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Especias aromáticas",
+    "Aceite de oliva",
+    "Lino fino",
+    "Vino nuevo"
+   ]
+  },
+  {
+   "id": "MR16-F02",
+   "dif": "facil",
+   "ref": "Mr 16:2",
+   "pregunta": "¿Qué día de la semana fueron las mujeres al sepulcro?",
+   "explicacion": "Era muy de mañana.",
+   "verificar": [
+    {
+     "ref": "16:2",
+     "contiene": [
+      "muy de mañana, el primer día de la semana, vinieron al sepulcro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El primero",
+    "El tercero",
+    "El cuarto",
+    "El último"
+   ]
+  },
+  {
+   "id": "MR16-F03",
+   "dif": "facil",
+   "ref": "Mr 16:3",
+   "pregunta": "¿Qué preocupaba a las mujeres de camino al sepulcro?",
+   "explicacion": "Al llegar hallaron resuelto el problema.",
+   "verificar": [
+    {
+     "ref": "16:3",
+     "contiene": [
+      "¿Quién nos removerá la piedra de la entrada del sepulcro?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Quién quitaría la piedra",
+    "Quién pagaría a los guardias",
+    "Dónde comerían",
+    "Cómo volverían de noche"
+   ]
+  },
+  {
+   "id": "MR16-F04",
+   "dif": "facil",
+   "ref": "Mr 16:5",
+   "pregunta": "¿A quién vieron las mujeres dentro del sepulcro?",
+   "explicacion": "Ellas se espantaron.",
+   "verificar": [
+    {
+     "ref": "16:5",
+     "contiene": [
+      "vieron a un joven sentado al lado derecho"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A un joven",
+    "A un anciano",
+    "A un soldado",
+    "A un sacerdote"
+   ]
+  },
+  {
+   "id": "MR16-F05",
+   "dif": "facil",
+   "ref": "Mr 16:6",
+   "pregunta": "¿Qué noticia oyeron las mujeres sobre Jesús?",
+   "explicacion": "Buscaban al que fue crucificado.",
+   "verificar": [
+    {
+     "ref": "16:6",
+     "contiene": [
+      "ha resucitado, no está aquí"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que había resucitado",
+    "Que lo habían robado",
+    "Que seguía preso",
+    "Que lo llevaron a Roma"
+   ]
+  },
+  {
+   "id": "MR16-F06",
+   "dif": "facil",
+   "ref": "Mr 16:7",
+   "pregunta": "¿A qué región iría Jesús delante de sus discípulos?",
+   "explicacion": "Allí le verían, como les había dicho.",
+   "verificar": [
+    {
+     "ref": "16:7",
+     "contiene": [
+      "él va delante de vosotros a Galilea"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Galilea",
+    "Samaria",
+    "Judea",
+    "Decápolis"
+   ]
+  },
+  {
+   "id": "MR16-F07",
+   "dif": "facil",
+   "ref": "Mr 16:8",
+   "pregunta": "¿Por qué no decían nada a nadie las mujeres?",
+   "explicacion": "Salieron huyendo del lugar.",
+   "verificar": [
+    {
+     "ref": "16:8",
+     "contiene": [
+      "ni decían nada a nadie, porque tenían miedo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tenían miedo",
+    "Se lo prohibieron",
+    "Lo olvidaron",
+    "No había nadie despierto"
+   ]
+  },
+  {
+   "id": "MR16-F08",
+   "dif": "facil",
+   "ref": "Mr 16:9",
+   "pregunta": "¿A qué María apareció Jesús primeramente? (escribe su sobrenombre)",
+   "explicacion": "Ella llevó la noticia a los demás.",
+   "verificar": [
+    {
+     "ref": "16:9",
+     "contiene": [
+      "apareció primeramente a María Magdalena"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "magdalena",
+    "maria magdalena",
+    "la magdalena"
+   ],
+   "mostrar": "Magdalena"
+  },
+  {
+   "id": "MR16-F09",
+   "dif": "facil",
+   "ref": "Mr 16:11",
+   "pregunta": "¿Cómo recibieron los discípulos la primera noticia de que Jesús vivía?",
+   "explicacion": "Seguían tristes y llorando.",
+   "verificar": [
+    {
+     "ref": "16:11",
+     "contiene": [
+      "cuando oyeron que vivía, y que había sido visto por ella, no lo creyeron"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No la creyeron",
+    "La celebraron",
+    "La escribieron",
+    "La contaron al rey"
+   ]
+  },
+  {
+   "id": "MR16-F10",
+   "dif": "facil",
+   "ref": "Mr 16:14",
+   "pregunta": "¿A cuántos discípulos juntos se apareció Jesús a la mesa?",
+   "explicacion": "Faltaba uno del grupo original.",
+   "verificar": [
+    {
+     "ref": "16:14",
+     "contiene": [
+      "se apareció a los once mismos, estando ellos sentados a la mesa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Once",
+    "Ocho",
+    "Tres",
+    "Cinco"
+   ]
+  },
+  {
+   "id": "MR16-F11",
+   "dif": "facil",
+   "ref": "Mr 16:15",
+   "pregunta": "¿Qué debían predicar los discípulos por todo el mundo?",
+   "explicacion": "El mensaje era para toda criatura.",
+   "verificar": [
+    {
+     "ref": "16:15",
+     "contiene": [
+      "Id por todo el mundo y predicad el evangelio a toda criatura"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El evangelio",
+    "La ley de Moisés",
+    "La guerra",
+    "El ayuno"
+   ]
+  },
+  {
+   "id": "MR16-F12",
+   "dif": "facil",
+   "ref": "Mr 16:16",
+   "pregunta": "¿Qué será del que creyere y fuere bautizado?",
+   "explicacion": "Al que no crea le espera lo contrario.",
+   "verificar": [
+    {
+     "ref": "16:16",
+     "contiene": [
+      "El que creyere y fuere bautizado, será salvo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Será salvo",
+    "Será rico",
+    "Será rey",
+    "Será olvidado"
+   ]
+  },
+  {
+   "id": "MR16-F13",
+   "dif": "facil",
+   "ref": "Mr 16:17",
+   "pregunta": "¿Qué nuevas cosas hablarán los que creen?",
+   "explicacion": "Es una de las señales que los seguirán.",
+   "verificar": [
+    {
+     "ref": "16:17",
+     "contiene": [
+      "hablarán nuevas lenguas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lenguas",
+    "Leyes",
+    "Parábolas",
+    "Canciones"
+   ]
+  },
+  {
+   "id": "MR16-F14",
+   "dif": "facil",
+   "ref": "Mr 16:18",
+   "pregunta": "¿Qué harán los que creen para que sanen los enfermos?",
+   "explicacion": "Es otra de las señales anunciadas.",
+   "verificar": [
+    {
+     "ref": "16:18",
+     "contiene": [
+      "sobre los enfermos pondrán sus manos, y sanarán"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Poner sus manos sobre ellos",
+    "Darles vino con mirra",
+    "Lavarlos en el Jordán",
+    "Llevarlos al templo"
+   ]
+  },
+  {
+   "id": "MR16-F15",
+   "dif": "facil",
+   "ref": "Mr 16:19",
+   "pregunta": "¿Dónde fue recibido Jesús después de hablarles?",
+   "explicacion": "Así termina su ministerio en la tierra.",
+   "verificar": [
+    {
+     "ref": "16:19",
+     "contiene": [
+      "después que les habló, fue recibido arriba en el cielo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el cielo",
+    "En el templo",
+    "En Betania",
+    "En casa de Pedro"
+   ]
+  },
+  {
+   "id": "MR16-D01",
+   "dif": "dificil",
+   "ref": "Mr 16:1",
+   "pregunta": "¿Quién fue al sepulcro con las dos Marías, según Marcos?",
+   "explicacion": "Las tres compraron lo necesario.",
+   "verificar": [
+    {
+     "ref": "16:1",
+     "contiene": [
+      "María la madre de Jacobo, y Salomé, compraron especias aromáticas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Salomé",
+    "Ana",
+    "Marta",
+    "Elisabet"
+   ]
+  },
+  {
+   "id": "MR16-D02",
+   "dif": "dificil",
+   "ref": "Mr 16:2",
+   "pregunta": "¿Cómo estaba el sol cuando llegaron las mujeres?",
+   "explicacion": "Era muy de mañana.",
+   "verificar": [
+    {
+     "ref": "16:2",
+     "contiene": [
+      "vinieron al sepulcro, ya salido el sol"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ya había salido",
+    "Se estaba poniendo",
+    "Estaba oscurecido",
+    "Aún faltaba mucho para salir"
+   ]
+  },
+  {
+   "id": "MR16-D03",
+   "dif": "dificil",
+   "ref": "Mr 16:4",
+   "pregunta": "¿Cómo describe Marcos la piedra que hallaron removida?",
+   "explicacion": "Ellas no habrían podido con ella.",
+   "verificar": [
+    {
+     "ref": "16:4",
+     "contiene": [
+      "vieron removida la piedra, que era muy grande"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Muy grande",
+    "Partida en dos",
+    "Blanca y lisa",
+    "Manchada de sangre"
+   ]
+  },
+  {
+   "id": "MR16-D04",
+   "dif": "dificil",
+   "ref": "Mr 16:5",
+   "pregunta": "¿A qué lado estaba sentado el que hablaba en el sepulcro?",
+   "explicacion": "Las mujeres lo vieron al entrar.",
+   "verificar": [
+    {
+     "ref": "16:5",
+     "contiene": [
+      "sentado al lado derecho"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al derecho",
+    "Al izquierdo",
+    "A la entrada",
+    "Al fondo"
+   ]
+  },
+  {
+   "id": "MR16-D05",
+   "dif": "dificil",
+   "ref": "Mr 16:5",
+   "pregunta": "¿Qué vestía el que estaba sentado en el sepulcro?",
+   "explicacion": "Las tranquilizó con sus palabras.",
+   "verificar": [
+    {
+     "ref": "16:5",
+     "contiene": [
+      "cubierto de una larga ropa blanca"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Una larga ropa blanca",
+    "Un manto de púrpura",
+    "Una armadura",
+    "Una piel de camello"
+   ]
+  },
+  {
+   "id": "MR16-D06",
+   "dif": "dificil",
+   "ref": "Mr 16:7",
+   "pregunta": "¿A qué discípulo había que avisar por nombre?",
+   "explicacion": "Marcos lo destaca entre todos.",
+   "verificar": [
+    {
+     "ref": "16:7",
+     "contiene": [
+      "id, decid a sus discípulos, y a Pedro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A Pedro",
+    "A Juan",
+    "A Tomás",
+    "A Andrés"
+   ]
+  },
+  {
+   "id": "MR16-D07",
+   "dif": "dificil",
+   "ref": "Mr 16:8",
+   "pregunta": "¿Qué les había tomado a las mujeres que huían?",
+   "explicacion": "No contaron nada en ese momento.",
+   "verificar": [
+    {
+     "ref": "16:8",
+     "contiene": [
+      "les había tomado temblor y espanto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Temblor y espanto",
+    "Risa y gozo",
+    "Fiebre y sueño",
+    "Ira y tristeza"
+   ]
+  },
+  {
+   "id": "MR16-D08",
+   "dif": "dificil",
+   "ref": "Mr 16:9",
+   "pregunta": "¿De cuántos espíritus malos había librado Jesús a la primera que lo vio? (escribe el número)",
+   "explicacion": "Después ella avisó a los demás.",
+   "verificar": [
+    {
+     "ref": "16:9",
+     "contiene": [
+      "de quien había echado siete demonios"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "7",
+    "siete",
+    "siete demonios"
+   ],
+   "mostrar": "Siete"
+  },
+  {
+   "id": "MR16-D09",
+   "dif": "dificil",
+   "ref": "Mr 16:10",
+   "pregunta": "¿Cómo estaban los que habían andado con Jesús al recibir el aviso?",
+   "explicacion": "Una mujer les llevó la noticia.",
+   "verificar": [
+    {
+     "ref": "16:10",
+     "contiene": [
+      "que estaban tristes y llorando"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tristes y llorando",
+    "Comiendo y bebiendo",
+    "Pescando de noche",
+    "Orando en el templo"
+   ]
+  },
+  {
+   "id": "MR16-D10",
+   "dif": "dificil",
+   "ref": "Mr 16:12",
+   "pregunta": "¿Adónde iban los dos a quienes apareció Jesús en otra forma?",
+   "explicacion": "Iban de camino.",
+   "verificar": [
+    {
+     "ref": "16:12",
+     "contiene": [
+      "apareció en otra forma a dos de ellos que iban de camino, yendo al campo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al campo",
+    "Al mar",
+    "Al templo",
+    "Al mercado"
+   ]
+  },
+  {
+   "id": "MR16-D11",
+   "dif": "dificil",
+   "ref": "Mr 16:13",
+   "pregunta": "¿Qué pasó cuando aquellos dos contaron que lo habían visto?",
+   "explicacion": "Ya era el segundo aviso.",
+   "verificar": [
+    {
+     "ref": "16:13",
+     "contiene": [
+      "lo hicieron saber a los otros; y ni aun a ellos creyeron"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tampoco les creyeron",
+    "Los echaron fuera",
+    "Todos salieron a buscarlo",
+    "Los apedrearon"
+   ]
+  },
+  {
+   "id": "MR16-D12",
+   "dif": "dificil",
+   "ref": "Mr 16:14",
+   "pregunta": "¿Qué reprochó Jesús a los suyos, además de su incredulidad?",
+   "explicacion": "No habían creído a los testigos.",
+   "verificar": [
+    {
+     "ref": "16:14",
+     "contiene": [
+      "les reprochó su incredulidad y dureza de corazón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su dureza de corazón",
+    "Su amor al dinero",
+    "Su pereza",
+    "Sus discusiones"
+   ]
+  },
+  {
+   "id": "MR16-D13",
+   "dif": "dificil",
+   "ref": "Mr 16:16",
+   "pregunta": "¿Qué será del que no creyere?",
+   "explicacion": "Jesús lo dijo al enviar a los suyos.",
+   "verificar": [
+    {
+     "ref": "16:16",
+     "contiene": [
+      "mas el que no creyere, será condenado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Será condenado",
+    "Será perdonado",
+    "Será enviado lejos",
+    "Será probado otra vez"
+   ]
+  },
+  {
+   "id": "MR16-D14",
+   "dif": "dificil",
+   "ref": "Mr 16:17",
+   "pregunta": "¿Qué echarán fuera en el nombre de Jesús los que creen?",
+   "explicacion": "Es la primera señal de la lista.",
+   "verificar": [
+    {
+     "ref": "16:17",
+     "contiene": [
+      "En mi nombre echarán fuera demonios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Demonios",
+    "Serpientes",
+    "Ladrones",
+    "Leones"
+   ]
+  },
+  {
+   "id": "MR16-D15",
+   "dif": "dificil",
+   "ref": "Mr 16:18",
+   "pregunta": "¿Qué tomarán en las manos los que creen?",
+   "explicacion": "Tampoco les dañará una bebida mortal.",
+   "verificar": [
+    {
+     "ref": "16:18",
+     "contiene": [
+      "tomarán en las manos serpientes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Serpientes",
+    "Brasas",
+    "Espadas",
+    "Escorpiones"
+   ]
+  },
+  {
+   "id": "MR16-D16",
+   "dif": "dificil",
+   "ref": "Mr 16:19",
+   "pregunta": "¿Dónde se sentó Jesús al ser recibido arriba?",
+   "explicacion": "Fue después de hablar a los suyos.",
+   "verificar": [
+    {
+     "ref": "16:19",
+     "contiene": [
+      "y se sentó a la diestra de Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A la diestra de Dios",
+    "Sobre las nubes",
+    "En el trono de David",
+    "Junto a Moisés y Elías"
+   ]
+  },
+  {
+   "id": "MR16-D17",
+   "dif": "dificil",
+   "ref": "Mr 16:20",
+   "pregunta": "¿Cómo confirmaba el Señor la palabra que predicaban?",
+   "explicacion": "Ellos salieron por todas partes.",
+   "verificar": [
+    {
+     "ref": "16:20",
+     "contiene": [
+      "confirmando la palabra con las señales que la seguían"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con señales",
+    "Con cartas",
+    "Con sueños",
+    "Con truenos"
+   ]
+  }
+ ]
+}
