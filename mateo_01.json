@@ -1,0 +1,777 @@
+{
+ "libro": "Mateo",
+ "nivel": "Mateo 1",
+ "titulo": "Genealogía y nacimiento de Jesús",
+ "capitulos": [
+  1
+ ],
+ "preguntas": [
+  {
+   "id": "MT01-F01",
+   "dif": "facil",
+   "ref": "Mt 1:1",
+   "pregunta": "¿De quién es hijo Jesucristo según el comienzo de Mateo?",
+   "explicacion": "Así comienza la genealogía.",
+   "verificar": [
+    {
+     "ref": "1:1",
+     "contiene": [
+      "hijo de David, hijo de Abraham"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De David y de Abraham",
+    "De Moisés y de Aarón",
+    "De Leví y de Samuel",
+    "De Elías y de Eliseo"
+   ]
+  },
+  {
+   "id": "MT01-F02",
+   "dif": "facil",
+   "ref": "Mt 1:18",
+   "pregunta": "¿Cómo se llamaba la madre de Jesús?",
+   "explicacion": "Estaba desposada con José.",
+   "verificar": [
+    {
+     "ref": "1:18",
+     "contiene": [
+      "Estando desposada María su madre con José"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "María",
+    "Elisabet",
+    "Ana",
+    "Marta"
+   ]
+  },
+  {
+   "id": "MT01-F03",
+   "dif": "facil",
+   "ref": "Mt 1:19",
+   "pregunta": "¿Cómo describe Mateo a José?",
+   "explicacion": "Por eso no quería infamar a su mujer.",
+   "verificar": [
+    {
+     "ref": "1:19",
+     "contiene": [
+      "José su marido, como era justo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como justo",
+    "Como sacerdote",
+    "Como escriba",
+    "Como pescador"
+   ]
+  },
+  {
+   "id": "MT01-F04",
+   "dif": "facil",
+   "ref": "Mt 1:21",
+   "pregunta": "¿Qué nombre mandó el ángel poner al hijo de María?",
+   "explicacion": "El nombre se relaciona con la salvación de su pueblo.",
+   "verificar": [
+    {
+     "ref": "1:21",
+     "contiene": [
+      "llamarás su nombre JESÚS"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Jesús",
+    "Juan",
+    "José",
+    "Jacob"
+   ]
+  },
+  {
+   "id": "MT01-F05",
+   "dif": "facil",
+   "ref": "Mt 1:23",
+   "pregunta": "¿Qué significa el nombre Emanuel?",
+   "explicacion": "Mateo da la traducción del nombre.",
+   "verificar": [
+    {
+     "ref": "1:23",
+     "contiene": [
+      "traducido es: Dios con nosotros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Dios con nosotros",
+    "Dios es mi fuerza",
+    "Dios ha oído",
+    "Dios es mi juez"
+   ]
+  },
+  {
+   "id": "MT01-F06",
+   "dif": "facil",
+   "ref": "Mt 1:16",
+   "pregunta": "¿Cómo se llamaba el marido de María?",
+   "explicacion": "Con él se cierra la lista antes de Jesús.",
+   "verificar": [
+    {
+     "ref": "1:16",
+     "contiene": [
+      "José, marido de María"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "José",
+    "Jacob",
+    "Zacarías",
+    "Simeón"
+   ]
+  },
+  {
+   "id": "MT01-F07",
+   "dif": "facil",
+   "ref": "Mt 1:18",
+   "pregunta": "¿De quién se halló que había concebido María? (dos palabras)",
+   "explicacion": "Ocurrió antes de que ella y José se juntasen.",
+   "verificar": [
+    {
+     "ref": "1:18",
+     "contiene": [
+      "se halló que había concebido del Espíritu Santo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "espiritu santo",
+    "el espiritu santo",
+    "del espiritu santo"
+   ],
+   "mostrar": "Del Espíritu Santo"
+  },
+  {
+   "id": "MT01-F08",
+   "dif": "facil",
+   "ref": "Mt 1:2",
+   "pregunta": "¿Con quién comienza la lista de los que engendraron?",
+   "explicacion": "Él engendró a Isaac.",
+   "verificar": [
+    {
+     "ref": "1:2",
+     "contiene": [
+      "Abraham engendró a Isaac"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con Abraham",
+    "Con Adán",
+    "Con Noé",
+    "Con David"
+   ]
+  },
+  {
+   "id": "MT01-F09",
+   "dif": "facil",
+   "ref": "Mt 1:17",
+   "pregunta": "¿Cuántas generaciones hay desde Abraham hasta David? (escribe el número)",
+   "explicacion": "Mateo divide la genealogía en tres grupos iguales.",
+   "verificar": [
+    {
+     "ref": "1:17",
+     "contiene": [
+      "desde Abraham hasta David son catorce"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "14",
+    "catorce",
+    "catorce generaciones"
+   ],
+   "mostrar": "Catorce"
+  },
+  {
+   "id": "MT01-F10",
+   "dif": "facil",
+   "ref": "Mt 1:6",
+   "pregunta": "¿Quién engendró al rey David?",
+   "explicacion": "Era hijo de Obed.",
+   "verificar": [
+    {
+     "ref": "1:6",
+     "contiene": [
+      "Isaí engendró al rey David"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Isaí",
+    "Obed",
+    "Booz",
+    "Salomón"
+   ]
+  },
+  {
+   "id": "MT01-F11",
+   "dif": "facil",
+   "ref": "Mt 1:6",
+   "pregunta": "¿Qué hijo del rey David aparece en la genealogía? (un nombre)",
+   "explicacion": "Por él continúa la lista de reyes.",
+   "verificar": [
+    {
+     "ref": "1:6",
+     "contiene": [
+      "el rey David engendró a Salomón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "salomon"
+   ],
+   "mostrar": "Salomón"
+  },
+  {
+   "id": "MT01-F12",
+   "dif": "facil",
+   "ref": "Mt 1:20",
+   "pregunta": "¿Quién se le apareció a José?",
+   "explicacion": "Le habló de la mujer y del hijo.",
+   "verificar": [
+    {
+     "ref": "1:20",
+     "contiene": [
+      "un ángel del Señor le apareció"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un ángel del Señor",
+    "El profeta Isaías",
+    "El rey David",
+    "Un sacerdote"
+   ]
+  },
+  {
+   "id": "MT01-F13",
+   "dif": "facil",
+   "ref": "Mt 1:20",
+   "pregunta": "¿Qué le dijo el ángel a José que no temiera?",
+   "explicacion": "Le explicó de dónde venía el niño.",
+   "verificar": [
+    {
+     "ref": "1:20",
+     "contiene": [
+      "no temas recibir a María tu mujer"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Recibir a María su mujer",
+    "Viajar a Belén",
+    "Hablar con el rey",
+    "Entrar en el templo"
+   ]
+  },
+  {
+   "id": "MT01-F14",
+   "dif": "facil",
+   "ref": "Mt 1:22",
+   "pregunta": "¿Para qué aconteció todo esto?",
+   "explicacion": "Mateo cita después las palabras anunciadas.",
+   "verificar": [
+    {
+     "ref": "1:22",
+     "contiene": [
+      "para que se cumpliese lo dicho por el Señor por medio del profeta"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para cumplir lo dicho por el profeta",
+    "Para honrar al rey",
+    "Para castigar a Judá",
+    "Para restaurar el templo"
+   ]
+  },
+  {
+   "id": "MT01-F15",
+   "dif": "facil",
+   "ref": "Mt 1:24",
+   "pregunta": "¿Qué hizo José al despertar del sueño?",
+   "explicacion": "Recibió a su mujer.",
+   "verificar": [
+    {
+     "ref": "1:24",
+     "contiene": [
+      "hizo como el ángel del Señor le había mandado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Obedeció al ángel",
+    "Dudó del ángel",
+    "Se marchó solo",
+    "Contó el sueño al rey"
+   ]
+  },
+  {
+   "id": "MT01-F16",
+   "dif": "facil",
+   "ref": "Mt 1:16",
+   "pregunta": "¿Cómo es llamado Jesús al final de la lista de sus antepasados?",
+   "explicacion": "Es el título que añade Mateo.",
+   "verificar": [
+    {
+     "ref": "1:16",
+     "contiene": [
+      "nació Jesús, llamado el Cristo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El Cristo",
+    "El Nazareno",
+    "El Profeta",
+    "El Maestro"
+   ]
+  },
+  {
+   "id": "MT01-D01",
+   "dif": "dificil",
+   "ref": "Mt 1:3",
+   "pregunta": "¿De qué mujer engendró Judá a Fares y a Zara?",
+   "explicacion": "Es la primera mujer nombrada en la lista.",
+   "verificar": [
+    {
+     "ref": "1:3",
+     "contiene": [
+      "Judá engendró de Tamar a Fares y a Zara"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Tamar",
+    "De Rahab",
+    "De Rut",
+    "De Raquel"
+   ]
+  },
+  {
+   "id": "MT01-D02",
+   "dif": "dificil",
+   "ref": "Mt 1:5",
+   "pregunta": "¿Quién fue la madre de Booz, según la genealogía?",
+   "explicacion": "Su padre fue Salmón.",
+   "verificar": [
+    {
+     "ref": "1:5",
+     "contiene": [
+      "Salmón engendró de Rahab a Booz"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Rahab",
+    "Rut",
+    "Tamar",
+    "María"
+   ]
+  },
+  {
+   "id": "MT01-D03",
+   "dif": "dificil",
+   "ref": "Mt 1:5",
+   "pregunta": "¿De qué mujer engendró Booz a Obed? (un nombre)",
+   "explicacion": "Obed fue abuelo del rey David.",
+   "verificar": [
+    {
+     "ref": "1:5",
+     "contiene": [
+      "Booz engendró de Rut a Obed"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "rut",
+    "de rut"
+   ],
+   "mostrar": "Rut"
+  },
+  {
+   "id": "MT01-D04",
+   "dif": "dificil",
+   "ref": "Mt 1:6",
+   "pregunta": "¿Cómo identifica Mateo a la mujer de quien David engendró al siguiente rey?",
+   "explicacion": "No la llama por su nombre.",
+   "verificar": [
+    {
+     "ref": "1:6",
+     "contiene": [
+      "a Salomón de la que fue mujer de Urías"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La que fue mujer de Urías",
+    "La hija de Faraón",
+    "La que vino de Moab",
+    "La hija de Aminadab"
+   ]
+  },
+  {
+   "id": "MT01-D05",
+   "dif": "dificil",
+   "ref": "Mt 1:11",
+   "pregunta": "¿En qué tiempo sitúa Mateo a Jeconías y a sus hermanos?",
+   "explicacion": "Es uno de los puntos que dividen la genealogía.",
+   "verificar": [
+    {
+     "ref": "1:11",
+     "contiene": [
+      "Jeconías y a sus hermanos, en el tiempo de la deportación a Babilonia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En la deportación a Babilonia",
+    "En la salida de Egipto",
+    "En el reinado de David",
+    "En los días de Herodes"
+   ]
+  },
+  {
+   "id": "MT01-D06",
+   "dif": "dificil",
+   "ref": "Mt 1:12",
+   "pregunta": "¿Quién fue el padre de Zorobabel en la genealogía?",
+   "explicacion": "Pertenece a los nombres posteriores a la deportación.",
+   "verificar": [
+    {
+     "ref": "1:12",
+     "contiene": [
+      "y Salatiel a Zorobabel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Salatiel",
+    "Jeconías",
+    "Abiud",
+    "Eliaquim"
+   ]
+  },
+  {
+   "id": "MT01-D07",
+   "dif": "dificil",
+   "ref": "Mt 1:19",
+   "pregunta": "¿Qué quiso hacer José al no querer infamar a María?",
+   "explicacion": "Buscaba no exponerla ante los demás.",
+   "verificar": [
+    {
+     "ref": "1:19",
+     "contiene": [
+      "no quería infamarla, quiso dejarla secretamente"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Dejarla secretamente",
+    "Denunciarla públicamente",
+    "Enviarla a Belén",
+    "Consultar a los sacerdotes"
+   ]
+  },
+  {
+   "id": "MT01-D08",
+   "dif": "dificil",
+   "ref": "Mt 1:20",
+   "pregunta": "¿En qué estado recibió José el mensaje del ángel? (una palabra)",
+   "explicacion": "José estaba pensando qué hacer.",
+   "verificar": [
+    {
+     "ref": "1:20",
+     "contiene": [
+      "le apareció en sueños"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "suenos",
+    "en suenos",
+    "sueno",
+    "en un sueno",
+    "dormido"
+   ],
+   "mostrar": "En sueños"
+  },
+  {
+   "id": "MT01-D09",
+   "dif": "dificil",
+   "ref": "Mt 1:21",
+   "pregunta": "¿De qué salvaría Jesús a su pueblo?",
+   "explicacion": "Es la explicación que acompaña a su nombre.",
+   "verificar": [
+    {
+     "ref": "1:21",
+     "contiene": [
+      "él salvará a su pueblo de sus pecados"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De sus pecados",
+    "De sus enemigos",
+    "Del hambre",
+    "De la deportación"
+   ]
+  },
+  {
+   "id": "MT01-D10",
+   "dif": "dificil",
+   "ref": "Mt 1:7",
+   "pregunta": "¿Quién engendró a Abías?",
+   "explicacion": "Era nieto del rey David.",
+   "verificar": [
+    {
+     "ref": "1:7",
+     "contiene": [
+      "Roboam a Abías"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Roboam",
+    "Asa",
+    "Josafat",
+    "Joram"
+   ]
+  },
+  {
+   "id": "MT01-D11",
+   "dif": "dificil",
+   "ref": "Mt 1:9",
+   "pregunta": "¿A quién engendró Acaz?",
+   "explicacion": "Su hijo engendró a Manasés.",
+   "verificar": [
+    {
+     "ref": "1:9",
+     "contiene": [
+      "Jotam a Acaz, y Acaz a Ezequías"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A Ezequías",
+    "A Jotam",
+    "A Uzías",
+    "A Manasés"
+   ]
+  },
+  {
+   "id": "MT01-D12",
+   "dif": "dificil",
+   "ref": "Mt 1:10",
+   "pregunta": "¿Quién fue el padre de Josías?",
+   "explicacion": "Era hijo de Manasés.",
+   "verificar": [
+    {
+     "ref": "1:10",
+     "contiene": [
+      "Manasés a Amón, y Amón a Josías"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Amón",
+    "Manasés",
+    "Ezequías",
+    "Joram"
+   ]
+  },
+  {
+   "id": "MT01-D13",
+   "dif": "dificil",
+   "ref": "Mt 1:16",
+   "pregunta": "¿Cómo se llamaba el padre de José en esta genealogía? (un nombre)",
+   "explicacion": "No es el patriarca, sino el hijo de Matán.",
+   "verificar": [
+    {
+     "ref": "1:16",
+     "contiene": [
+      "Jacob engendró a José, marido de María"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jacob"
+   ],
+   "mostrar": "Jacob"
+  },
+  {
+   "id": "MT01-D14",
+   "dif": "dificil",
+   "ref": "Mt 1:4",
+   "pregunta": "¿Quién engendró a Salmón?",
+   "explicacion": "Salmón engendró después a Booz.",
+   "verificar": [
+    {
+     "ref": "1:4",
+     "contiene": [
+      "Naasón a Salmón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Naasón",
+    "Aminadab",
+    "Aram",
+    "Esrom"
+   ]
+  },
+  {
+   "id": "MT01-D15",
+   "dif": "dificil",
+   "ref": "Mt 1:15",
+   "pregunta": "¿Quién fue el hijo de Eleazar en la genealogía?",
+   "explicacion": "Fue el abuelo de José.",
+   "verificar": [
+    {
+     "ref": "1:15",
+     "contiene": [
+      "Eleazar a Matán"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Matán",
+    "Aquim",
+    "Eliud",
+    "Sadoc"
+   ]
+  },
+  {
+   "id": "MT01-D16",
+   "dif": "dificil",
+   "ref": "Mt 1:20",
+   "pregunta": "¿Cómo llamó el ángel a José al hablarle?",
+   "explicacion": "Le recordó su linaje.",
+   "verificar": [
+    {
+     "ref": "1:20",
+     "contiene": [
+      "José, hijo de David, no temas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hijo de David",
+    "Hijo de Jacob",
+    "Siervo de Dios",
+    "Varón justo"
+   ]
+  },
+  {
+   "id": "MT01-D17",
+   "dif": "dificil",
+   "ref": "Mt 1:23",
+   "pregunta": "Según la profecía citada, ¿quién daría a luz un hijo?",
+   "explicacion": "Mateo aplica estas palabras al nacimiento de Jesús.",
+   "verificar": [
+    {
+     "ref": "1:23",
+     "contiene": [
+      "una virgen concebirá y dará a luz un hijo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Una virgen",
+    "Una reina",
+    "Una viuda",
+    "Una profetisa"
+   ]
+  },
+  {
+   "id": "MT01-D18",
+   "dif": "dificil",
+   "ref": "Mt 1:2",
+   "pregunta": "¿A quiénes nombra Mateo junto a Judá, sin decir sus nombres?",
+   "explicacion": "Se refiere a los demás hijos de Jacob.",
+   "verificar": [
+    {
+     "ref": "1:2",
+     "contiene": [
+      "Jacob a Judá y a sus hermanos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A sus hermanos",
+    "A sus siervos",
+    "A sus hijas",
+    "A sus padres"
+   ]
+  },
+  {
+   "id": "MT01-D19",
+   "dif": "dificil",
+   "ref": "Mt 1:25",
+   "pregunta": "¿Cómo se llama en el versículo 25 al hijo que dio a luz María?",
+   "explicacion": "José le puso el nombre indicado.",
+   "verificar": [
+    {
+     "ref": "1:25",
+     "contiene": [
+      "dio a luz a su hijo primogénito"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Primogénito",
+    "Unigénito",
+    "Escogido",
+    "Heredero"
+   ]
+  }
+ ]
+}

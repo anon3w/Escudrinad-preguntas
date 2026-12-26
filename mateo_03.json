@@ -1,0 +1,752 @@
+{
+ "libro": "Mateo",
+ "nivel": "Mateo 3",
+ "titulo": "Juan el Bautista y el bautismo de Jesús",
+ "capitulos": [
+  3
+ ],
+ "preguntas": [
+  {
+   "id": "MT03-F01",
+   "dif": "facil",
+   "ref": "Mt 3:1",
+   "pregunta": "¿Quién predicaba en el desierto de Judea?",
+   "explicacion": "Preparaba el camino del Señor.",
+   "verificar": [
+    {
+     "ref": "3:1",
+     "contiene": [
+      "vino Juan el Bautista predicando en el desierto de Judea"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Juan el Bautista",
+    "Pedro",
+    "Andrés",
+    "Felipe"
+   ]
+  },
+  {
+   "id": "MT03-F02",
+   "dif": "facil",
+   "ref": "Mt 3:2",
+   "pregunta": "¿Qué se había acercado, según la predicación de Juan?",
+   "explicacion": "Era la razón de su llamado.",
+   "verificar": [
+    {
+     "ref": "3:2",
+     "contiene": [
+      "el reino de los cielos se ha acercado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El reino de los cielos",
+    "La hora de la guerra",
+    "El fin de los romanos",
+    "El tiempo de la siega"
+   ]
+  },
+  {
+   "id": "MT03-F03",
+   "dif": "facil",
+   "ref": "Mt 3:2",
+   "pregunta": "¿Qué mandaba hacer Juan en su predicación? (una palabra)",
+   "explicacion": "Era el centro de su mensaje.",
+   "verificar": [
+    {
+     "ref": "3:2",
+     "contiene": [
+      "Arrepentíos, porque el reino de los cielos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "arrepentios",
+    "arrepentirse",
+    "arrepentimiento"
+   ],
+   "mostrar": "Arrepentíos"
+  },
+  {
+   "id": "MT03-F04",
+   "dif": "facil",
+   "ref": "Mt 3:4",
+   "pregunta": "¿De qué estaba vestido Juan?",
+   "explicacion": "Vestía con mucha sencillez.",
+   "verificar": [
+    {
+     "ref": "3:4",
+     "contiene": [
+      "Juan estaba vestido de pelo de camello"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De pelo de camello",
+    "De lino fino",
+    "De lana de oveja",
+    "De púrpura"
+   ]
+  },
+  {
+   "id": "MT03-F05",
+   "dif": "facil",
+   "ref": "Mt 3:4",
+   "pregunta": "¿Qué comía Juan el Bautista?",
+   "explicacion": "Vivía en el desierto.",
+   "verificar": [
+    {
+     "ref": "3:4",
+     "contiene": [
+      "su comida era langostas y miel silvestre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Langostas y miel silvestre",
+    "Pan y pescado",
+    "Frutos y leche",
+    "Higos y dátiles"
+   ]
+  },
+  {
+   "id": "MT03-F06",
+   "dif": "facil",
+   "ref": "Mt 3:6",
+   "pregunta": "¿En qué río eran bautizados los que acudían a Juan? (un nombre)",
+   "explicacion": "Confesaban allí sus pecados.",
+   "verificar": [
+    {
+     "ref": "3:6",
+     "contiene": [
+      "eran bautizados por él en el Jordán"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jordan",
+    "el jordan",
+    "en el jordan"
+   ],
+   "mostrar": "El Jordán"
+  },
+  {
+   "id": "MT03-F07",
+   "dif": "facil",
+   "ref": "Mt 3:6",
+   "pregunta": "¿Qué hacían las personas al ser bautizadas?",
+   "explicacion": "Acudían de toda la región.",
+   "verificar": [
+    {
+     "ref": "3:6",
+     "contiene": [
+      "confesando sus pecados"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Confesaban sus pecados",
+    "Ofrecían un cordero",
+    "Cantaban salmos",
+    "Pagaban el diezmo"
+   ]
+  },
+  {
+   "id": "MT03-F08",
+   "dif": "facil",
+   "ref": "Mt 3:7",
+   "pregunta": "¿Qué dos grupos religiosos vio Juan venir a su bautismo?",
+   "explicacion": "A ellos les habló con dureza.",
+   "verificar": [
+    {
+     "ref": "3:7",
+     "contiene": [
+      "muchos de los fariseos y de los saduceos venían a su bautismo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Fariseos y saduceos",
+    "Escribas y levitas",
+    "Samaritanos y gentiles",
+    "Sacerdotes y ancianos"
+   ]
+  },
+  {
+   "id": "MT03-F09",
+   "dif": "facil",
+   "ref": "Mt 3:8",
+   "pregunta": "¿Qué frutos pedía Juan?",
+   "explicacion": "No bastaba con ser descendiente de Abraham.",
+   "verificar": [
+    {
+     "ref": "3:8",
+     "contiene": [
+      "frutos dignos de arrepentimiento"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Dignos de arrepentimiento",
+    "De los primeros del campo",
+    "De la viña del Señor",
+    "Para los pobres"
+   ]
+  },
+  {
+   "id": "MT03-F10",
+   "dif": "facil",
+   "ref": "Mt 3:11",
+   "pregunta": "¿En qué bautizaba Juan? (una palabra)",
+   "explicacion": "El que venía tras él bautizaría de otro modo.",
+   "verificar": [
+    {
+     "ref": "3:11",
+     "contiene": [
+      "os bautizo en agua para arrepentimiento"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "agua",
+    "en agua"
+   ],
+   "mostrar": "En agua"
+  },
+  {
+   "id": "MT03-F11",
+   "dif": "facil",
+   "ref": "Mt 3:11",
+   "pregunta": "¿En qué bautizaría el que venía tras Juan?",
+   "explicacion": "Juan lo presentó como más poderoso que él.",
+   "verificar": [
+    {
+     "ref": "3:11",
+     "contiene": [
+      "él os bautizará en Espíritu Santo y fuego"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En Espíritu Santo y fuego",
+    "En aceite y vino",
+    "En agua y sal",
+    "En sangre y ceniza"
+   ]
+  },
+  {
+   "id": "MT03-F12",
+   "dif": "facil",
+   "ref": "Mt 3:13",
+   "pregunta": "¿Quién vino de Galilea para ser bautizado por Juan?",
+   "explicacion": "Fue a buscarlo al Jordán.",
+   "verificar": [
+    {
+     "ref": "3:13",
+     "contiene": [
+      "Jesús vino de Galilea a Juan al Jordán"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Jesús",
+    "Pedro",
+    "Jacobo",
+    "Mateo"
+   ]
+  },
+  {
+   "id": "MT03-F13",
+   "dif": "facil",
+   "ref": "Mt 3:14",
+   "pregunta": "¿Qué hizo Juan al principio cuando le pidieron bautizar al que venía de Galilea?",
+   "explicacion": "Creía que debía ser al revés.",
+   "verificar": [
+    {
+     "ref": "3:14",
+     "contiene": [
+      "Mas Juan se le oponía"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se opuso",
+    "Aceptó enseguida",
+    "Se marchó",
+    "Llamó a los fariseos"
+   ]
+  },
+  {
+   "id": "MT03-F14",
+   "dif": "facil",
+   "ref": "Mt 3:16",
+   "pregunta": "¿Como qué descendía el Espíritu de Dios?",
+   "explicacion": "Venía sobre Jesús.",
+   "verificar": [
+    {
+     "ref": "3:16",
+     "contiene": [
+      "descendía como paloma"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como paloma",
+    "Como fuego",
+    "Como lluvia",
+    "Como viento"
+   ]
+  },
+  {
+   "id": "MT03-F15",
+   "dif": "facil",
+   "ref": "Mt 3:17",
+   "pregunta": "¿Desde dónde se oyó una voz tras el bautismo?",
+   "explicacion": "Hablaba de Jesús.",
+   "verificar": [
+    {
+     "ref": "3:17",
+     "contiene": [
+      "hubo una voz de los cielos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Desde los cielos",
+    "Desde el desierto",
+    "Desde el río",
+    "Desde el monte"
+   ]
+  },
+  {
+   "id": "MT03-F16",
+   "dif": "facil",
+   "ref": "Mt 3:17",
+   "pregunta": "¿Cómo llamó la voz a Jesús?",
+   "explicacion": "Expresó su agrado en él.",
+   "verificar": [
+    {
+     "ref": "3:17",
+     "contiene": [
+      "Este es mi Hijo amado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Mi Hijo amado",
+    "Mi siervo fiel",
+    "Mi profeta",
+    "Mi rey ungido"
+   ]
+  },
+  {
+   "id": "MT03-F17",
+   "dif": "facil",
+   "ref": "Mt 3:10",
+   "pregunta": "¿Qué le ocurre al árbol que no da buen fruto?",
+   "explicacion": "Fue una advertencia de Juan.",
+   "verificar": [
+    {
+     "ref": "3:10",
+     "contiene": [
+      "es cortado y echado en el fuego"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Es cortado y echado en el fuego",
+    "Es trasplantado",
+    "Es regado de nuevo",
+    "Es podado cada año"
+   ]
+  },
+  {
+   "id": "MT03-D01",
+   "dif": "dificil",
+   "ref": "Mt 3:3",
+   "pregunta": "¿Qué profeta había hablado de Juan? (un nombre)",
+   "explicacion": "Anunció una voz que clama en el desierto.",
+   "verificar": [
+    {
+     "ref": "3:3",
+     "contiene": [
+      "aquel de quien habló el profeta Isaías"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "isaias"
+   ],
+   "mostrar": "Isaías"
+  },
+  {
+   "id": "MT03-D02",
+   "dif": "dificil",
+   "ref": "Mt 3:3",
+   "pregunta": "¿Qué había que enderezar, según la profecía?",
+   "explicacion": "También había que preparar su camino.",
+   "verificar": [
+    {
+     "ref": "3:3",
+     "contiene": [
+      "Enderezad sus sendas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las sendas del Señor",
+    "Las murallas",
+    "Los árboles torcidos",
+    "Las leyes del rey"
+   ]
+  },
+  {
+   "id": "MT03-D03",
+   "dif": "dificil",
+   "ref": "Mt 3:5",
+   "pregunta": "¿Quiénes salían a Juan, además de Jerusalén y toda Judea?",
+   "explicacion": "Su mensaje atrajo a mucha gente.",
+   "verificar": [
+    {
+     "ref": "3:5",
+     "contiene": [
+      "toda la provincia de alrededor del Jordán"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La provincia de alrededor del Jordán",
+    "Los de Samaria",
+    "Los de Egipto",
+    "Los de Siria"
+   ]
+  },
+  {
+   "id": "MT03-D04",
+   "dif": "dificil",
+   "ref": "Mt 3:4",
+   "pregunta": "¿Qué llevaba Juan alrededor de sus lomos?",
+   "explicacion": "Es parte de la descripción de su vestido.",
+   "verificar": [
+    {
+     "ref": "3:4",
+     "contiene": [
+      "tenía un cinto de cuero alrededor de sus lomos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un cinto de cuero",
+    "Una cuerda de lino",
+    "Una faja de lana",
+    "Un cordón de grana"
+   ]
+  },
+  {
+   "id": "MT03-D05",
+   "dif": "dificil",
+   "ref": "Mt 3:7",
+   "pregunta": "¿Cómo llamó Juan a los que venían a su bautismo sin arrepentirse?",
+   "explicacion": "Hablaba a hombres muy religiosos.",
+   "verificar": [
+    {
+     "ref": "3:7",
+     "contiene": [
+      "¡Generación de víboras!"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Generación de víboras",
+    "Lobos rapaces",
+    "Ovejas perdidas",
+    "Hijos de la noche"
+   ]
+  },
+  {
+   "id": "MT03-D06",
+   "dif": "dificil",
+   "ref": "Mt 3:7",
+   "pregunta": "¿De qué les preguntó Juan quién les había enseñado a huir?",
+   "explicacion": "Les advirtió con severidad.",
+   "verificar": [
+    {
+     "ref": "3:7",
+     "contiene": [
+      "¿Quién os enseñó a huir de la ira venidera?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De la ira venidera",
+    "De la ley de Moisés",
+    "De los romanos",
+    "De la muerte"
+   ]
+  },
+  {
+   "id": "MT03-D07",
+   "dif": "dificil",
+   "ref": "Mt 3:9",
+   "pregunta": "¿A quién no debían alegar que tenían por padre?",
+   "explicacion": "El linaje no bastaba.",
+   "verificar": [
+    {
+     "ref": "3:9",
+     "contiene": [
+      "A Abraham tenemos por padre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A Abraham",
+    "A Moisés",
+    "A David",
+    "A Leví"
+   ]
+  },
+  {
+   "id": "MT03-D08",
+   "dif": "dificil",
+   "ref": "Mt 3:9",
+   "pregunta": "¿De qué podía Dios levantar nuevos hijos, según Juan?",
+   "explicacion": "Les quitó así un motivo de orgullo.",
+   "verificar": [
+    {
+     "ref": "3:9",
+     "contiene": [
+      "Dios puede levantar hijos a Abraham aun de estas piedras"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De las piedras",
+    "De los árboles",
+    "De la arena",
+    "De las aguas"
+   ]
+  },
+  {
+   "id": "MT03-D09",
+   "dif": "dificil",
+   "ref": "Mt 3:10",
+   "pregunta": "¿Dónde estaba puesta ya el hacha?",
+   "explicacion": "La imagen indica un juicio cercano.",
+   "verificar": [
+    {
+     "ref": "3:10",
+     "contiene": [
+      "el hacha está puesta a la raíz de los árboles"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A la raíz de los árboles",
+    "Junto a la era",
+    "En las manos del segador",
+    "En la puerta del granero"
+   ]
+  },
+  {
+   "id": "MT03-D10",
+   "dif": "dificil",
+   "ref": "Mt 3:11",
+   "pregunta": "¿Qué no era digno Juan de llevar?",
+   "explicacion": "Reconoció así su grandeza.",
+   "verificar": [
+    {
+     "ref": "3:11",
+     "contiene": [
+      "cuyo calzado yo no soy digno de llevar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El calzado del que venía tras él",
+    "El arca del pacto",
+    "El libro de la ley",
+    "La corona del rey"
+   ]
+  },
+  {
+   "id": "MT03-D11",
+   "dif": "dificil",
+   "ref": "Mt 3:12",
+   "pregunta": "¿Qué tenía en su mano el que limpiaría la era?",
+   "explicacion": "Separaría el trigo de lo que no sirve.",
+   "verificar": [
+    {
+     "ref": "3:12",
+     "contiene": [
+      "Su aventador está en su mano"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su aventador",
+    "Una hoz",
+    "Un arado",
+    "Una red"
+   ]
+  },
+  {
+   "id": "MT03-D12",
+   "dif": "dificil",
+   "ref": "Mt 3:12",
+   "pregunta": "¿Dónde recogería el trigo?",
+   "explicacion": "Lo demás tendría otro destino.",
+   "verificar": [
+    {
+     "ref": "3:12",
+     "contiene": [
+      "recogerá su trigo en el granero"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el granero",
+    "En el templo",
+    "En costales",
+    "En la era"
+   ]
+  },
+  {
+   "id": "MT03-D13",
+   "dif": "dificil",
+   "ref": "Mt 3:12",
+   "pregunta": "¿Qué quemaría en fuego que nunca se apagará? (una palabra)",
+   "explicacion": "El trigo, en cambio, sería guardado.",
+   "verificar": [
+    {
+     "ref": "3:12",
+     "contiene": [
+      "quemará la paja en fuego que nunca se apagará"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "paja",
+    "la paja"
+   ],
+   "mostrar": "La paja"
+  },
+  {
+   "id": "MT03-D14",
+   "dif": "dificil",
+   "ref": "Mt 3:14",
+   "pregunta": "¿Qué dijo Juan que necesitaba?",
+   "explicacion": "No se consideraba digno de bautizarlo.",
+   "verificar": [
+    {
+     "ref": "3:14",
+     "contiene": [
+      "Yo necesito ser bautizado por ti"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ser bautizado por Jesús",
+    "Descansar",
+    "Volver a Jerusalén",
+    "Hablar con los fariseos"
+   ]
+  },
+  {
+   "id": "MT03-D15",
+   "dif": "dificil",
+   "ref": "Mt 3:15",
+   "pregunta": "¿Qué convenía que cumplieran, según Jesús?",
+   "explicacion": "Con esa respuesta Juan le dejó.",
+   "verificar": [
+    {
+     "ref": "3:15",
+     "contiene": [
+      "así conviene que cumplamos toda justicia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Toda justicia",
+    "Los diez mandamientos",
+    "Los días de ayuno",
+    "La orden de Herodes"
+   ]
+  },
+  {
+   "id": "MT03-D16",
+   "dif": "dificil",
+   "ref": "Mt 3:16",
+   "pregunta": "¿Qué ocurrió cuando Jesús subió del agua?",
+   "explicacion": "Vio entonces al Espíritu de Dios.",
+   "verificar": [
+    {
+     "ref": "3:16",
+     "contiene": [
+      "los cielos le fueron abiertos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los cielos fueron abiertos",
+    "El río se detuvo",
+    "Hubo un terremoto",
+    "El sol se oscureció"
+   ]
+  },
+  {
+   "id": "MT03-D17",
+   "dif": "dificil",
+   "ref": "Mt 3:17",
+   "pregunta": "Completa: «en quien tengo…» (una palabra)",
+   "explicacion": "Son las palabras dichas sobre Jesús.",
+   "verificar": [
+    {
+     "ref": "3:17",
+     "contiene": [
+      "en quien tengo complacencia"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "complacencia"
+   ],
+   "mostrar": "Complacencia"
+  }
+ ]
+}

@@ -1,0 +1,910 @@
+{
+ "libro": "Mateo",
+ "nivel": "Mateo 6",
+ "titulo": "La limosna, la oración y el ayuno",
+ "capitulos": [
+  6
+ ],
+ "preguntas": [
+  {
+   "id": "MT06-F01",
+   "dif": "facil",
+   "ref": "Mt 6:2",
+   "pregunta": "¿Qué hacían tocar los hipócritas al dar limosna?",
+   "explicacion": "Buscaban la alabanza de los hombres.",
+   "verificar": [
+    {
+     "ref": "6:2",
+     "contiene": [
+      "no hagas tocar trompeta delante de ti, como hacen los hipócritas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Trompeta",
+    "Campanas",
+    "Tambores",
+    "Flautas"
+   ]
+  },
+  {
+   "id": "MT06-F02",
+   "dif": "facil",
+   "ref": "Mt 6:4",
+   "pregunta": "¿Cómo debe ser la limosna?",
+   "explicacion": "El Padre ve lo que se hace así.",
+   "verificar": [
+    {
+     "ref": "6:4",
+     "contiene": [
+      "para que sea tu limosna en secreto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En secreto",
+    "En el templo",
+    "En grandes sumas",
+    "En día de fiesta"
+   ]
+  },
+  {
+   "id": "MT06-F03",
+   "dif": "facil",
+   "ref": "Mt 6:6",
+   "pregunta": "¿Dónde debe entrar uno para orar?",
+   "explicacion": "Allí se ora al Padre.",
+   "verificar": [
+    {
+     "ref": "6:6",
+     "contiene": [
+      "entra en tu aposento"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En su aposento",
+    "En el templo",
+    "En una cueva",
+    "En el huerto"
+   ]
+  },
+  {
+   "id": "MT06-F04",
+   "dif": "facil",
+   "ref": "Mt 6:9",
+   "pregunta": "¿Con qué palabras comienza la oración que Jesús enseñó?",
+   "explicacion": "Después pide que su nombre sea santificado.",
+   "verificar": [
+    {
+     "ref": "6:9",
+     "contiene": [
+      "Padre nuestro que estás en los cielos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Padre nuestro que estás en los cielos",
+    "Señor Dios de los ejércitos",
+    "Dios de Abraham y de Isaac",
+    "Escucha, oh Israel"
+   ]
+  },
+  {
+   "id": "MT06-F05",
+   "dif": "facil",
+   "ref": "Mt 6:11",
+   "pregunta": "¿Qué se pide «de cada día» en la oración? (una palabra)",
+   "explicacion": "Se pide para hoy.",
+   "verificar": [
+    {
+     "ref": "6:11",
+     "contiene": [
+      "El pan nuestro de cada día, dánoslo hoy"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "pan",
+    "el pan"
+   ],
+   "mostrar": "El pan"
+  },
+  {
+   "id": "MT06-F06",
+   "dif": "facil",
+   "ref": "Mt 6:10",
+   "pregunta": "¿Qué se pide que se haga en la tierra como en el cielo?",
+   "explicacion": "Es una de las primeras peticiones.",
+   "verificar": [
+    {
+     "ref": "6:10",
+     "contiene": [
+      "Hágase tu voluntad, como en el cielo, así también en la tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La voluntad del Padre",
+    "La justicia del rey",
+    "La paz de los pueblos",
+    "La fiesta solemne"
+   ]
+  },
+  {
+   "id": "MT06-F07",
+   "dif": "facil",
+   "ref": "Mt 6:13",
+   "pregunta": "¿De qué se pide ser librados?",
+   "explicacion": "También se pide no ser metidos en tentación.",
+   "verificar": [
+    {
+     "ref": "6:13",
+     "contiene": [
+      "mas líbranos del mal"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Del mal",
+    "Del hambre",
+    "De la guerra",
+    "De la enfermedad"
+   ]
+  },
+  {
+   "id": "MT06-F08",
+   "dif": "facil",
+   "ref": "Mt 6:14",
+   "pregunta": "¿Qué hará el Padre si perdonamos a los hombres?",
+   "explicacion": "Lo contrario ocurre si no se perdona.",
+   "verificar": [
+    {
+     "ref": "6:14",
+     "contiene": [
+      "os perdonará también a vosotros vuestro Padre celestial"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Perdonarnos también",
+    "Darnos riquezas",
+    "Alargarnos la vida",
+    "Hacernos jueces"
+   ]
+  },
+  {
+   "id": "MT06-F09",
+   "dif": "facil",
+   "ref": "Mt 6:16",
+   "pregunta": "¿Qué hacían los que demudaban sus rostros?",
+   "explicacion": "Querían que los demás lo notaran.",
+   "verificar": [
+    {
+     "ref": "6:16",
+     "contiene": [
+      "demudan sus rostros para mostrar a los hombres que ayunan"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ayunar",
+    "Danzar",
+    "Dar limosna",
+    "Ofrecer sacrificios"
+   ]
+  },
+  {
+   "id": "MT06-F10",
+   "dif": "facil",
+   "ref": "Mt 6:20",
+   "pregunta": "¿Dónde hay que hacerse tesoros?",
+   "explicacion": "Allí nada los corrompe.",
+   "verificar": [
+    {
+     "ref": "6:20",
+     "contiene": [
+      "haceos tesoros en el cielo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el cielo",
+    "En el templo",
+    "En la tierra",
+    "En los graneros"
+   ]
+  },
+  {
+   "id": "MT06-F11",
+   "dif": "facil",
+   "ref": "Mt 6:21",
+   "pregunta": "¿Qué estará donde esté el tesoro?",
+   "explicacion": "Muestra lo que uno valora de verdad.",
+   "verificar": [
+    {
+     "ref": "6:21",
+     "contiene": [
+      "allí estará también vuestro corazón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El corazón",
+    "La casa",
+    "El enemigo",
+    "La paz"
+   ]
+  },
+  {
+   "id": "MT06-F12",
+   "dif": "facil",
+   "ref": "Mt 6:24",
+   "pregunta": "¿A cuántos señores no puede servir nadie? (escribe el número)",
+   "explicacion": "Amaría a uno y aborrecería al otro.",
+   "verificar": [
+    {
+     "ref": "6:24",
+     "contiene": [
+      "Ninguno puede servir a dos señores"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "2",
+    "dos",
+    "a dos",
+    "dos senores"
+   ],
+   "mostrar": "A dos"
+  },
+  {
+   "id": "MT06-F13",
+   "dif": "facil",
+   "ref": "Mt 6:24",
+   "pregunta": "¿A qué no se puede servir si se sirve a Dios?",
+   "explicacion": "No es posible servir a ambos.",
+   "verificar": [
+    {
+     "ref": "6:24",
+     "contiene": [
+      "No podéis servir a Dios y a las riquezas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A las riquezas",
+    "A los padres",
+    "A los pobres",
+    "A los reyes"
+   ]
+  },
+  {
+   "id": "MT06-F14",
+   "dif": "facil",
+   "ref": "Mt 6:26",
+   "pregunta": "¿Qué animales alimenta el Padre aunque no siembran?",
+   "explicacion": "Jesús las puso como ejemplo contra el afán.",
+   "verificar": [
+    {
+     "ref": "6:26",
+     "contiene": [
+      "Mirad las aves del cielo, que no siembran"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las aves del cielo",
+    "Las ovejas del campo",
+    "Los peces del mar",
+    "Las bestias del desierto"
+   ]
+  },
+  {
+   "id": "MT06-F15",
+   "dif": "facil",
+   "ref": "Mt 6:28",
+   "pregunta": "¿Qué flores puso Jesús como ejemplo?",
+   "explicacion": "Crecen sin trabajar ni hilar.",
+   "verificar": [
+    {
+     "ref": "6:28",
+     "contiene": [
+      "Considerad los lirios del campo, cómo crecen"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los lirios del campo",
+    "Las rosas del valle",
+    "Las flores del almendro",
+    "Las azucenas del agua"
+   ]
+  },
+  {
+   "id": "MT06-F16",
+   "dif": "facil",
+   "ref": "Mt 6:33",
+   "pregunta": "¿Qué hay que buscar primeramente?",
+   "explicacion": "Lo demás será añadido.",
+   "verificar": [
+    {
+     "ref": "6:33",
+     "contiene": [
+      "buscad primeramente el reino de Dios y su justicia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El reino de Dios y su justicia",
+    "El pan y el vestido",
+    "La paz con los vecinos",
+    "La sabiduría de los ancianos"
+   ]
+  },
+  {
+   "id": "MT06-F17",
+   "dif": "facil",
+   "ref": "Mt 6:34",
+   "pregunta": "¿Por qué día no hay que afanarse?",
+   "explicacion": "Cada día trae su propio mal.",
+   "verificar": [
+    {
+     "ref": "6:34",
+     "contiene": [
+      "no os afanéis por el día de mañana"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por el día de mañana",
+    "Por el día de ayer",
+    "Por el día de reposo",
+    "Por el día de fiesta"
+   ]
+  },
+  {
+   "id": "MT06-F18",
+   "dif": "facil",
+   "ref": "Mt 6:1",
+   "pregunta": "¿Para qué no se debe hacer justicia delante de los hombres?",
+   "explicacion": "Así no habría recompensa del Padre.",
+   "verificar": [
+    {
+     "ref": "6:1",
+     "contiene": [
+      "delante de los hombres, para ser vistos de ellos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para ser vistos de ellos",
+    "Para ayudarlos",
+    "Para enseñarles",
+    "Para corregirlos"
+   ]
+  },
+  {
+   "id": "MT06-F19",
+   "dif": "facil",
+   "ref": "Mt 6:8",
+   "pregunta": "¿Qué sabe el Padre antes de que se le pida?",
+   "explicacion": "Por eso no hacen falta muchas palabras.",
+   "verificar": [
+    {
+     "ref": "6:8",
+     "contiene": [
+      "vuestro Padre sabe de qué cosas tenéis necesidad, antes que vosotros le pidáis"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De qué tenemos necesidad",
+    "Cuánto tenemos",
+    "Quién nos aborrece",
+    "Cuándo moriremos"
+   ]
+  },
+  {
+   "id": "MT06-F20",
+   "dif": "facil",
+   "ref": "Mt 6:9",
+   "pregunta": "¿Qué se pide que sea santificado?",
+   "explicacion": "Es la primera petición de la oración.",
+   "verificar": [
+    {
+     "ref": "6:9",
+     "contiene": [
+      "santificado sea tu nombre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El nombre del Padre",
+    "El día de reposo",
+    "El pueblo de Israel",
+    "El templo"
+   ]
+  },
+  {
+   "id": "MT06-F21",
+   "dif": "facil",
+   "ref": "Mt 6:25",
+   "pregunta": "¿Qué vale más que el alimento, según Jesús?",
+   "explicacion": "También el cuerpo es más que el vestido.",
+   "verificar": [
+    {
+     "ref": "6:25",
+     "contiene": [
+      "¿No es la vida más que el alimento"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La vida",
+    "El oro",
+    "El templo",
+    "La fama"
+   ]
+  },
+  {
+   "id": "MT06-D01",
+   "dif": "dificil",
+   "ref": "Mt 6:2",
+   "pregunta": "¿En qué lugares se hacían notar los hipócritas al dar limosna?",
+   "explicacion": "Lo hacían para ser alabados.",
+   "verificar": [
+    {
+     "ref": "6:2",
+     "contiene": [
+      "como hacen los hipócritas en las sinagogas y en las calles"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En las sinagogas y en las calles",
+    "En los hogares y en los campos",
+    "En los barcos y en los puertos",
+    "En los palacios y en las plazas"
+   ]
+  },
+  {
+   "id": "MT06-D02",
+   "dif": "dificil",
+   "ref": "Mt 6:3",
+   "pregunta": "¿Qué no debe saber la mano izquierda?",
+   "explicacion": "Es una forma de hablar de la discreción.",
+   "verificar": [
+    {
+     "ref": "6:3",
+     "contiene": [
+      "no sepa tu izquierda lo que hace tu derecha"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo que hace la derecha",
+    "Lo que guarda el corazón",
+    "Lo que ven los ojos",
+    "Lo que dice la boca"
+   ]
+  },
+  {
+   "id": "MT06-D03",
+   "dif": "dificil",
+   "ref": "Mt 6:5",
+   "pregunta": "¿En qué postura amaban orar los hipócritas?",
+   "explicacion": "Buscaban sitios donde todos los vieran.",
+   "verificar": [
+    {
+     "ref": "6:5",
+     "contiene": [
+      "ellos aman el orar en pie en las sinagogas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En pie",
+    "De rodillas",
+    "Sentados",
+    "Postrados"
+   ]
+  },
+  {
+   "id": "MT06-D04",
+   "dif": "dificil",
+   "ref": "Mt 6:5",
+   "pregunta": "Además de las sinagogas, ¿dónde les gustaba orar a los hipócritas?",
+   "explicacion": "Ya tenían su recompensa.",
+   "verificar": [
+    {
+     "ref": "6:5",
+     "contiene": [
+      "en las esquinas de las calles, para ser vistos de los hombres"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En las esquinas de las calles",
+    "En las azoteas",
+    "En los sepulcros",
+    "En las orillas del mar"
+   ]
+  },
+  {
+   "id": "MT06-D05",
+   "dif": "dificil",
+   "ref": "Mt 6:6",
+   "pregunta": "¿Qué hay que cerrar para orar?",
+   "explicacion": "Se ora así al Padre que está en secreto.",
+   "verificar": [
+    {
+     "ref": "6:6",
+     "contiene": [
+      "cerrada la puerta, ora a tu Padre que está en secreto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La puerta",
+    "Los ojos",
+    "El libro",
+    "La ventana"
+   ]
+  },
+  {
+   "id": "MT06-D06",
+   "dif": "dificil",
+   "ref": "Mt 6:7",
+   "pregunta": "¿Qué no hay que usar al orar, como los gentiles?",
+   "explicacion": "Pensaban ser oídos por su palabrería.",
+   "verificar": [
+    {
+     "ref": "6:7",
+     "contiene": [
+      "no uséis vanas repeticiones, como los gentiles"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Vanas repeticiones",
+    "Incienso extraño",
+    "Vestidos blancos",
+    "Palabras hebreas"
+   ]
+  },
+  {
+   "id": "MT06-D07",
+   "dif": "dificil",
+   "ref": "Mt 6:12",
+   "pregunta": "¿Cómo se llama en la oración a quienes perdonamos? (una palabra)",
+   "explicacion": "Se pide también perdón por las propias deudas.",
+   "verificar": [
+    {
+     "ref": "6:12",
+     "contiene": [
+      "perdonamos a nuestros deudores"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "deudores",
+    "a nuestros deudores",
+    "nuestros deudores"
+   ],
+   "mostrar": "Deudores"
+  },
+  {
+   "id": "MT06-D08",
+   "dif": "dificil",
+   "ref": "Mt 6:13",
+   "pregunta": "¿Qué tres cosas son del Padre «por todos los siglos»?",
+   "explicacion": "Así concluye la oración.",
+   "verificar": [
+    {
+     "ref": "6:13",
+     "contiene": [
+      "tuyo es el reino, y el poder, y la gloria, por todos los siglos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El reino, el poder y la gloria",
+    "La fe, la esperanza y el amor",
+    "La justicia, la paz y el gozo",
+    "El cielo, la tierra y el mar"
+   ]
+  },
+  {
+   "id": "MT06-D09",
+   "dif": "dificil",
+   "ref": "Mt 6:17",
+   "pregunta": "¿Qué se debe hacer con la cabeza al ayunar?",
+   "explicacion": "Así nadie notará el ayuno.",
+   "verificar": [
+    {
+     "ref": "6:17",
+     "contiene": [
+      "cuando ayunes, unge tu cabeza y lava tu rostro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ungirla",
+    "Cubrirla",
+    "Rasurarla",
+    "Inclinarla"
+   ]
+  },
+  {
+   "id": "MT06-D10",
+   "dif": "dificil",
+   "ref": "Mt 6:17",
+   "pregunta": "¿Qué hay que lavarse al ayunar? (una palabra)",
+   "explicacion": "El ayuno lo ve el Padre en lo secreto.",
+   "verificar": [
+    {
+     "ref": "6:17",
+     "contiene": [
+      "unge tu cabeza y lava tu rostro"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "rostro",
+    "el rostro",
+    "la cara",
+    "cara"
+   ],
+   "mostrar": "El rostro"
+  },
+  {
+   "id": "MT06-D11",
+   "dif": "dificil",
+   "ref": "Mt 6:19",
+   "pregunta": "¿Qué dos cosas corrompen los tesoros de la tierra?",
+   "explicacion": "Además, los ladrones pueden hurtarlos.",
+   "verificar": [
+    {
+     "ref": "6:19",
+     "contiene": [
+      "donde la polilla y el orín corrompen"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La polilla y el orín",
+    "El fuego y el agua",
+    "El viento y la lluvia",
+    "El polvo y la arena"
+   ]
+  },
+  {
+   "id": "MT06-D12",
+   "dif": "dificil",
+   "ref": "Mt 6:22",
+   "pregunta": "¿Qué es la lámpara del cuerpo? (una palabra)",
+   "explicacion": "De él depende que haya luz o tinieblas.",
+   "verificar": [
+    {
+     "ref": "6:22",
+     "contiene": [
+      "La lámpara del cuerpo es el ojo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ojo",
+    "el ojo"
+   ],
+   "mostrar": "El ojo"
+  },
+  {
+   "id": "MT06-D13",
+   "dif": "dificil",
+   "ref": "Mt 6:23",
+   "pregunta": "¿Cómo estará el cuerpo si su lámpara es maligna?",
+   "explicacion": "Lo contrario pasa si el ojo es bueno.",
+   "verificar": [
+    {
+     "ref": "6:23",
+     "contiene": [
+      "si tu ojo es maligno, todo tu cuerpo estará en tinieblas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En tinieblas",
+    "En reposo",
+    "En aflicción",
+    "En enfermedad"
+   ]
+  },
+  {
+   "id": "MT06-D14",
+   "dif": "dificil",
+   "ref": "Mt 6:26",
+   "pregunta": "¿Qué no hacen las aves, según Jesús?",
+   "explicacion": "Aun así reciben alimento.",
+   "verificar": [
+    {
+     "ref": "6:26",
+     "contiene": [
+      "que no siembran, ni siegan, ni recogen en graneros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Recoger en graneros",
+    "Hacer nidos",
+    "Cantar de noche",
+    "Volar lejos"
+   ]
+  },
+  {
+   "id": "MT06-D15",
+   "dif": "dificil",
+   "ref": "Mt 6:27",
+   "pregunta": "¿Qué medida no puede nadie añadir a su estatura por afanarse?",
+   "explicacion": "Muestra que el afán es inútil.",
+   "verificar": [
+    {
+     "ref": "6:27",
+     "contiene": [
+      "añadir a su estatura un codo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un codo",
+    "Una vara",
+    "Un palmo",
+    "Un dedo"
+   ]
+  },
+  {
+   "id": "MT06-D16",
+   "dif": "dificil",
+   "ref": "Mt 6:29",
+   "pregunta": "¿Qué rey no se vistió como uno de los lirios? (un nombre)",
+   "explicacion": "Era famoso por su gloria.",
+   "verificar": [
+    {
+     "ref": "6:29",
+     "contiene": [
+      "ni aun Salomón con toda su gloria se vistió así como uno de ellos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "salomon"
+   ],
+   "mostrar": "Salomón"
+  },
+  {
+   "id": "MT06-D17",
+   "dif": "dificil",
+   "ref": "Mt 6:30",
+   "pregunta": "¿Dónde se echa mañana la hierba del campo?",
+   "explicacion": "Aun así Dios la viste.",
+   "verificar": [
+    {
+     "ref": "6:30",
+     "contiene": [
+      "la hierba del campo que hoy es, y mañana se echa en el horno"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el horno",
+    "En el pesebre",
+    "En el río",
+    "En el granero"
+   ]
+  },
+  {
+   "id": "MT06-D18",
+   "dif": "dificil",
+   "ref": "Mt 6:30",
+   "pregunta": "¿Cómo llamó Jesús a los que se afanan por el vestido?",
+   "explicacion": "Dios haría mucho más por ellos.",
+   "verificar": [
+    {
+     "ref": "6:30",
+     "contiene": [
+      "¿no hará mucho más a vosotros, hombres de poca fe?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hombres de poca fe",
+    "Generación de víboras",
+    "Hipócritas",
+    "Hacedores de maldad"
+   ]
+  },
+  {
+   "id": "MT06-D19",
+   "dif": "dificil",
+   "ref": "Mt 6:32",
+   "pregunta": "¿Quiénes buscan qué comer, qué beber y qué vestir?",
+   "explicacion": "El Padre ya sabe lo que se necesita.",
+   "verificar": [
+    {
+     "ref": "6:32",
+     "contiene": [
+      "Porque los gentiles buscan todas estas cosas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los gentiles",
+    "Los escribas",
+    "Los fariseos",
+    "Los publicanos"
+   ]
+  },
+  {
+   "id": "MT06-D20",
+   "dif": "dificil",
+   "ref": "Mt 6:34",
+   "pregunta": "¿Qué le basta a cada día?",
+   "explicacion": "Es la frase final del capítulo.",
+   "verificar": [
+    {
+     "ref": "6:34",
+     "contiene": [
+      "Basta a cada día su propio mal"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su propio mal",
+    "Su propio pan",
+    "Su propia luz",
+    "Su propia fiesta"
+   ]
+  }
+ ]
+}

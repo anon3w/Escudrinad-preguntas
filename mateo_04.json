@@ -1,0 +1,754 @@
+{
+ "libro": "Mateo",
+ "nivel": "Mateo 4",
+ "titulo": "La tentación y los primeros discípulos",
+ "capitulos": [
+  4
+ ],
+ "preguntas": [
+  {
+   "id": "MT04-F01",
+   "dif": "facil",
+   "ref": "Mt 4:1",
+   "pregunta": "¿Adónde fue llevado Jesús para ser tentado?",
+   "explicacion": "Fue llevado por el Espíritu.",
+   "verificar": [
+    {
+     "ref": "4:1",
+     "contiene": [
+      "fue llevado por el Espíritu al desierto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al desierto",
+    "A Galilea",
+    "A Belén",
+    "Al Jordán"
+   ]
+  },
+  {
+   "id": "MT04-F02",
+   "dif": "facil",
+   "ref": "Mt 4:1",
+   "pregunta": "¿Quién quiso hacer caer a Jesús tras su ayuno?",
+   "explicacion": "Lo intentó tres veces.",
+   "verificar": [
+    {
+     "ref": "4:1",
+     "contiene": [
+      "para ser tentado por el diablo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El diablo",
+    "Un fariseo",
+    "Herodes",
+    "Un falso profeta"
+   ]
+  },
+  {
+   "id": "MT04-F03",
+   "dif": "facil",
+   "ref": "Mt 4:2",
+   "pregunta": "¿Cuántos días y noches ayunó Jesús? (escribe el número)",
+   "explicacion": "Después tuvo hambre.",
+   "verificar": [
+    {
+     "ref": "4:2",
+     "contiene": [
+      "ayunado cuarenta días y cuarenta noches"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "40",
+    "cuarenta",
+    "cuarenta dias",
+    "40 dias"
+   ],
+   "mostrar": "Cuarenta"
+  },
+  {
+   "id": "MT04-F04",
+   "dif": "facil",
+   "ref": "Mt 4:3",
+   "pregunta": "¿En qué le propuso el tentador convertir las piedras? (una palabra)",
+   "explicacion": "Jesús tenía hambre.",
+   "verificar": [
+    {
+     "ref": "4:3",
+     "contiene": [
+      "di que estas piedras se conviertan en pan"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "pan",
+    "en pan",
+    "panes"
+   ],
+   "mostrar": "En pan"
+  },
+  {
+   "id": "MT04-F05",
+   "dif": "facil",
+   "ref": "Mt 4:5",
+   "pregunta": "¿Sobre qué edificio fue puesto Jesús en la segunda tentación?",
+   "explicacion": "Estaba en la santa ciudad.",
+   "verificar": [
+    {
+     "ref": "4:5",
+     "contiene": [
+      "le puso sobre el pináculo del templo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sobre el templo",
+    "Sobre el palacio de Herodes",
+    "Sobre una sinagoga",
+    "Sobre la muralla"
+   ]
+  },
+  {
+   "id": "MT04-F06",
+   "dif": "facil",
+   "ref": "Mt 4:8",
+   "pregunta": "¿Qué se le mostró a Jesús desde un monte muy alto?",
+   "explicacion": "Se le ofrecieron con una condición.",
+   "verificar": [
+    {
+     "ref": "4:8",
+     "contiene": [
+      "todos los reinos del mundo y la gloria de ellos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los reinos del mundo y su gloria",
+    "Las doce tribus de Israel",
+    "Los ejércitos de Roma",
+    "Los tesoros de Salomón"
+   ]
+  },
+  {
+   "id": "MT04-F07",
+   "dif": "facil",
+   "ref": "Mt 4:9",
+   "pregunta": "¿Qué condición puso el tentador para dárselo todo a Jesús?",
+   "explicacion": "Jesús lo rechazó.",
+   "verificar": [
+    {
+     "ref": "4:9",
+     "contiene": [
+      "Todo esto te daré, si postrado me adorares"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que se postrara y le adorara",
+    "Que descendiera del monte",
+    "Que abandonara Galilea",
+    "Que callara para siempre"
+   ]
+  },
+  {
+   "id": "MT04-F08",
+   "dif": "facil",
+   "ref": "Mt 4:11",
+   "pregunta": "¿Quiénes servían a Jesús al terminar las tentaciones?",
+   "explicacion": "El tentador ya le había dejado.",
+   "verificar": [
+    {
+     "ref": "4:11",
+     "contiene": [
+      "vinieron ángeles y le servían"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ángeles",
+    "Discípulos",
+    "Sacerdotes",
+    "Pastores"
+   ]
+  },
+  {
+   "id": "MT04-F09",
+   "dif": "facil",
+   "ref": "Mt 4:12",
+   "pregunta": "¿Qué había sucedido con Juan cuando Jesús volvió a Galilea?",
+   "explicacion": "La noticia llegó a oídos de Jesús.",
+   "verificar": [
+    {
+     "ref": "4:12",
+     "contiene": [
+      "Jesús oyó que Juan estaba preso, volvió a Galilea"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Estaba preso",
+    "Había sido coronado",
+    "Se había ido a Egipto",
+    "Estaba enfermo"
+   ]
+  },
+  {
+   "id": "MT04-F10",
+   "dif": "facil",
+   "ref": "Mt 4:13",
+   "pregunta": "¿En qué ciudad marítima habitó Jesús? (un nombre)",
+   "explicacion": "Estaba en la región de Zabulón y Neftalí.",
+   "verificar": [
+    {
+     "ref": "4:13",
+     "contiene": [
+      "vino y habitó en Capernaum, ciudad marítima"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "capernaum",
+    "en capernaum"
+   ],
+   "mostrar": "Capernaum"
+  },
+  {
+   "id": "MT04-F11",
+   "dif": "facil",
+   "ref": "Mt 4:18",
+   "pregunta": "¿Junto a qué mar andaba Jesús cuando llamó a sus primeros discípulos?",
+   "explicacion": "Allí vio a dos parejas de hermanos.",
+   "verificar": [
+    {
+     "ref": "4:18",
+     "contiene": [
+      "Andando Jesús junto al mar de Galilea"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El mar de Galilea",
+    "El mar Rojo",
+    "El mar Grande",
+    "El mar Salado"
+   ]
+  },
+  {
+   "id": "MT04-F12",
+   "dif": "facil",
+   "ref": "Mt 4:18",
+   "pregunta": "¿Qué oficio tenían Simón y su hermano?",
+   "explicacion": "Estaban trabajando cuando Jesús los vio.",
+   "verificar": [
+    {
+     "ref": "4:18",
+     "contiene": [
+      "porque eran pescadores"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Pescadores",
+    "Pastores",
+    "Carpinteros",
+    "Labradores"
+   ]
+  },
+  {
+   "id": "MT04-F13",
+   "dif": "facil",
+   "ref": "Mt 4:19",
+   "pregunta": "¿Qué prometió Jesús hacer de Simón y su hermano?",
+   "explicacion": "Los invitó a ir en pos de él.",
+   "verificar": [
+    {
+     "ref": "4:19",
+     "contiene": [
+      "os haré pescadores de hombres"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Pescadores de hombres",
+    "Jefes de Israel",
+    "Maestros de la ley",
+    "Guardianes del templo"
+   ]
+  },
+  {
+   "id": "MT04-F14",
+   "dif": "facil",
+   "ref": "Mt 4:20",
+   "pregunta": "¿Qué dejaron Simón y su hermano para seguir a Jesús?",
+   "explicacion": "Lo hicieron al instante.",
+   "verificar": [
+    {
+     "ref": "4:20",
+     "contiene": [
+      "dejando al instante las redes, le siguieron"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las redes",
+    "Los rebaños",
+    "Las monedas",
+    "Los arados"
+   ]
+  },
+  {
+   "id": "MT04-F15",
+   "dif": "facil",
+   "ref": "Mt 4:23",
+   "pregunta": "¿En qué lugares enseñaba Jesús por toda Galilea?",
+   "explicacion": "También predicaba y sanaba.",
+   "verificar": [
+    {
+     "ref": "4:23",
+     "contiene": [
+      "enseñando en las sinagogas de ellos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En las sinagogas",
+    "En los palacios",
+    "En las fortalezas",
+    "En las cárceles"
+   ]
+  },
+  {
+   "id": "MT04-F16",
+   "dif": "facil",
+   "ref": "Mt 4:23",
+   "pregunta": "¿Qué predicaba Jesús?",
+   "explicacion": "Lo hacía recorriendo toda la región.",
+   "verificar": [
+    {
+     "ref": "4:23",
+     "contiene": [
+      "predicando el evangelio del reino"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El evangelio del reino",
+    "La caída de Roma",
+    "El fin del templo",
+    "La historia de los reyes"
+   ]
+  },
+  {
+   "id": "MT04-F17",
+   "dif": "facil",
+   "ref": "Mt 4:24",
+   "pregunta": "¿Qué hizo Jesús con los enfermos que le trajeron?",
+   "explicacion": "Padecían males muy distintos.",
+   "verificar": [
+    {
+     "ref": "4:24",
+     "contiene": [
+      "y los sanó"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los sanó",
+    "Los envió al Jordán",
+    "Los mandó al sacerdote",
+    "Los despidió"
+   ]
+  },
+  {
+   "id": "MT04-F18",
+   "dif": "facil",
+   "ref": "Mt 4:18",
+   "pregunta": "¿Qué hacían Simón y su hermano cuando Jesús los vio?",
+   "explicacion": "Jesús los llamó en pleno trabajo.",
+   "verificar": [
+    {
+     "ref": "4:18",
+     "contiene": [
+      "que echaban la red en el mar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Echaban la red en el mar",
+    "Contaban monedas",
+    "Vendían pescado",
+    "Dormían en la barca"
+   ]
+  },
+  {
+   "id": "MT04-D01",
+   "dif": "dificil",
+   "ref": "Mt 4:4",
+   "pregunta": "Según la respuesta de Jesús, ¿de qué más vive el hombre?",
+   "explicacion": "Jesús respondió citando la Escritura.",
+   "verificar": [
+    {
+     "ref": "4:4",
+     "contiene": [
+      "sino de toda palabra que sale de la boca de Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De toda palabra que sale de la boca de Dios",
+    "De las obras de sus manos",
+    "De los sacrificios del templo",
+    "De los frutos de la tierra"
+   ]
+  },
+  {
+   "id": "MT04-D02",
+   "dif": "dificil",
+   "ref": "Mt 4:5",
+   "pregunta": "¿Cómo llama Mateo a la ciudad adonde fue llevado Jesús?",
+   "explicacion": "Allí estaba el templo.",
+   "verificar": [
+    {
+     "ref": "4:5",
+     "contiene": [
+      "el diablo le llevó a la santa ciudad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La santa ciudad",
+    "La ciudad de David",
+    "La gran ciudad",
+    "La ciudad de paz"
+   ]
+  },
+  {
+   "id": "MT04-D03",
+   "dif": "dificil",
+   "ref": "Mt 4:6",
+   "pregunta": "Según la cita del tentador, ¿a quiénes mandaría Dios para sostener a Jesús?",
+   "explicacion": "Usó la Escritura para tentarlo.",
+   "verificar": [
+    {
+     "ref": "4:6",
+     "contiene": [
+      "A sus ángeles mandará acerca de ti"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A sus ángeles",
+    "A sus discípulos",
+    "A sus sacerdotes",
+    "A sus profetas"
+   ]
+  },
+  {
+   "id": "MT04-D04",
+   "dif": "dificil",
+   "ref": "Mt 4:6",
+   "pregunta": "¿Con qué no tropezaría el pie, según la cita del tentador?",
+   "explicacion": "Son palabras tomadas de la Escritura.",
+   "verificar": [
+    {
+     "ref": "4:6",
+     "contiene": [
+      "Para que no tropieces con tu pie en piedra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con piedra",
+    "Con espinas",
+    "Con serpientes",
+    "Con redes"
+   ]
+  },
+  {
+   "id": "MT04-D05",
+   "dif": "dificil",
+   "ref": "Mt 4:7",
+   "pregunta": "¿Qué respondió Jesús cuando se le propuso echarse abajo?",
+   "explicacion": "Contestó con otra frase de la Escritura.",
+   "verificar": [
+    {
+     "ref": "4:7",
+     "contiene": [
+      "No tentarás al Señor tu Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "«No tentarás al Señor tu Dios»",
+    "«Al Señor tu Dios adorarás»",
+    "«No sólo de pan vivirá el hombre»",
+    "«Arrepentíos»"
+   ]
+  },
+  {
+   "id": "MT04-D06",
+   "dif": "dificil",
+   "ref": "Mt 4:10",
+   "pregunta": "¿Con qué palabras echó Jesús al tentador?",
+   "explicacion": "Después el diablo le dejó.",
+   "verificar": [
+    {
+     "ref": "4:10",
+     "contiene": [
+      "Vete, Satanás, porque escrito está"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "«Vete, Satanás»",
+    "«Calla, enemigo»",
+    "«Apártate, serpiente»",
+    "«Huye, mentiroso»"
+   ]
+  },
+  {
+   "id": "MT04-D07",
+   "dif": "dificil",
+   "ref": "Mt 4:10",
+   "pregunta": "¿A quién sólo se ha de servir, según la respuesta de Jesús?",
+   "explicacion": "También a él se ha de adorar.",
+   "verificar": [
+    {
+     "ref": "4:10",
+     "contiene": [
+      "Al Señor tu Dios adorarás, y a él sólo servirás"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al Señor Dios",
+    "Al rey",
+    "Al sacerdote",
+    "Al prójimo"
+   ]
+  },
+  {
+   "id": "MT04-D08",
+   "dif": "dificil",
+   "ref": "Mt 4:13",
+   "pregunta": "¿Qué pueblo dejó Jesús para vivir junto al mar?",
+   "explicacion": "Se mudó a una ciudad marítima.",
+   "verificar": [
+    {
+     "ref": "4:13",
+     "contiene": [
+      "dejando a Nazaret"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Nazaret",
+    "Belén",
+    "Betania",
+    "Jericó"
+   ]
+  },
+  {
+   "id": "MT04-D09",
+   "dif": "dificil",
+   "ref": "Mt 4:15",
+   "pregunta": "¿Qué dos tribus dan nombre a las tierras de la profecía? (dos nombres)",
+   "explicacion": "La cita habla también de Galilea de los gentiles.",
+   "verificar": [
+    {
+     "ref": "4:15",
+     "contiene": [
+      "Tierra de Zabulón y tierra de Neftalí"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "zabulon neftali",
+    "zabulon y neftali"
+   ],
+   "mostrar": "Zabulón y Neftalí",
+   "conjunto": true
+  },
+  {
+   "id": "MT04-D10",
+   "dif": "dificil",
+   "ref": "Mt 4:16",
+   "pregunta": "¿Qué vio el pueblo asentado en tinieblas?",
+   "explicacion": "Mateo lo aplica a la llegada de Jesús.",
+   "verificar": [
+    {
+     "ref": "4:16",
+     "contiene": [
+      "El pueblo asentado en tinieblas vio gran luz"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Gran luz",
+    "Un arco",
+    "Una nube",
+    "Una espada"
+   ]
+  },
+  {
+   "id": "MT04-D11",
+   "dif": "dificil",
+   "ref": "Mt 4:18",
+   "pregunta": "¿Cómo se llamaba el hermano de Simón Pedro? (un nombre)",
+   "explicacion": "Ambos echaban la red en el mar.",
+   "verificar": [
+    {
+     "ref": "4:18",
+     "contiene": [
+      "Simón, llamado Pedro, y Andrés su hermano"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "andres"
+   ],
+   "mostrar": "Andrés"
+  },
+  {
+   "id": "MT04-D12",
+   "dif": "dificil",
+   "ref": "Mt 4:21",
+   "pregunta": "¿Cómo se llamaba el padre de Jacobo y Juan? (un nombre)",
+   "explicacion": "Estaba con ellos en la barca.",
+   "verificar": [
+    {
+     "ref": "4:21",
+     "contiene": [
+      "Jacobo hijo de Zebedeo, y Juan su hermano"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "zebedeo"
+   ],
+   "mostrar": "Zebedeo"
+  },
+  {
+   "id": "MT04-D13",
+   "dif": "dificil",
+   "ref": "Mt 4:21",
+   "pregunta": "¿Qué hacían Jacobo y Juan cuando Jesús los llamó?",
+   "explicacion": "Su padre estaba con ellos.",
+   "verificar": [
+    {
+     "ref": "4:21",
+     "contiene": [
+      "que remendaban sus redes; y los llamó"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Remendaban sus redes",
+    "Vendían pescado",
+    "Dormían en la orilla",
+    "Reparaban la vela"
+   ]
+  },
+  {
+   "id": "MT04-D14",
+   "dif": "dificil",
+   "ref": "Mt 4:22",
+   "pregunta": "¿Qué dejaron Jacobo y Juan para seguir a Jesús?",
+   "explicacion": "Respondieron al instante.",
+   "verificar": [
+    {
+     "ref": "4:22",
+     "contiene": [
+      "dejando al instante la barca y a su padre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La barca y a su padre",
+    "La casa y a su madre",
+    "El rebaño y a sus hermanos",
+    "Las viñas y a sus siervos"
+   ]
+  },
+  {
+   "id": "MT04-D15",
+   "dif": "dificil",
+   "ref": "Mt 4:24",
+   "pregunta": "¿Por toda qué región se difundió la fama de Jesús? (un nombre)",
+   "explicacion": "Le trajeron muchos enfermos.",
+   "verificar": [
+    {
+     "ref": "4:24",
+     "contiene": [
+      "se difundió su fama por toda Siria"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "siria",
+    "por siria",
+    "toda siria"
+   ],
+   "mostrar": "Siria"
+  },
+  {
+   "id": "MT04-D16",
+   "dif": "dificil",
+   "ref": "Mt 4:25",
+   "pregunta": "¿De cuál de estos lugares le siguió mucha gente, según este capítulo?",
+   "explicacion": "También acudieron de Judea y del otro lado del Jordán.",
+   "verificar": [
+    {
+     "ref": "4:25",
+     "contiene": [
+      "mucha gente de Galilea, de Decápolis, de Jerusalén"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Decápolis",
+    "De Damasco",
+    "De Roma",
+    "De Egipto"
+   ]
+  }
+ ]
+}

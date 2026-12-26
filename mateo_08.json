@@ -1,0 +1,884 @@
+{
+ "libro": "Mateo",
+ "nivel": "Mateo 8",
+ "titulo": "Sanidades y la tempestad calmada",
+ "capitulos": [
+  8
+ ],
+ "preguntas": [
+  {
+   "id": "MT08-F01",
+   "dif": "facil",
+   "ref": "Mt 8:1",
+   "pregunta": "¿Quiénes seguían a Jesús cuando descendió del monte?",
+   "explicacion": "Había terminado de enseñar.",
+   "verificar": [
+    {
+     "ref": "8:1",
+     "contiene": [
+      "Cuando descendió Jesús del monte, le seguía mucha gente"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Mucha gente",
+    "Solo dos discípulos",
+    "Los sacerdotes",
+    "Nadie"
+   ]
+  },
+  {
+   "id": "MT08-F02",
+   "dif": "facil",
+   "ref": "Mt 8:3",
+   "pregunta": "¿Qué enfermedad desapareció del hombre al que Jesús tocó diciendo «sé limpio»? (una palabra)",
+   "explicacion": "El hombre se había postrado ante él.",
+   "verificar": [
+    {
+     "ref": "8:3",
+     "contiene": [
+      "al instante su lepra desapareció"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "lepra",
+    "la lepra",
+    "su lepra"
+   ],
+   "mostrar": "La lepra"
+  },
+  {
+   "id": "MT08-F03",
+   "dif": "facil",
+   "ref": "Mt 8:3",
+   "pregunta": "¿Qué hizo Jesús al sanar al hombre que le pidió ser limpio?",
+   "explicacion": "Extendió la mano hacia él.",
+   "verificar": [
+    {
+     "ref": "8:3",
+     "contiene": [
+      "Jesús extendió la mano y le tocó"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Le tocó",
+    "Le lavó",
+    "Le ungió con aceite",
+    "Le mandó al río"
+   ]
+  },
+  {
+   "id": "MT08-F04",
+   "dif": "facil",
+   "ref": "Mt 8:5",
+   "pregunta": "¿Quién rogó a Jesús por su criado en Capernaum?",
+   "explicacion": "Tenía soldados bajo sus órdenes.",
+   "verificar": [
+    {
+     "ref": "8:5",
+     "contiene": [
+      "vino a él un centurión, rogándole"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un centurión",
+    "Un escriba",
+    "Un publicano",
+    "Un sacerdote"
+   ]
+  },
+  {
+   "id": "MT08-F05",
+   "dif": "facil",
+   "ref": "Mt 8:6",
+   "pregunta": "¿Qué le pasaba al criado enfermo?",
+   "explicacion": "Sufría gravemente.",
+   "verificar": [
+    {
+     "ref": "8:6",
+     "contiene": [
+      "mi criado está postrado en casa, paralítico"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Estaba paralítico",
+    "Estaba ciego",
+    "Era mudo",
+    "Tenía una herida"
+   ]
+  },
+  {
+   "id": "MT08-F06",
+   "dif": "facil",
+   "ref": "Mt 8:8",
+   "pregunta": "¿Qué bastaba para que el criado sanara, según su señor?",
+   "explicacion": "No se sentía digno de recibirlo en casa.",
+   "verificar": [
+    {
+     "ref": "8:8",
+     "contiene": [
+      "solamente di la palabra, y mi criado sanará"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que Jesús dijera la palabra",
+    "Que Jesús lo tocara",
+    "Que viniera un médico",
+    "Que orara un sacerdote"
+   ]
+  },
+  {
+   "id": "MT08-F07",
+   "dif": "facil",
+   "ref": "Mt 8:10",
+   "pregunta": "¿Qué admiró Jesús en el hombre que rogó por su criado?",
+   "explicacion": "Dijo no haber hallado otra igual.",
+   "verificar": [
+    {
+     "ref": "8:10",
+     "contiene": [
+      "ni aun en Israel he hallado tanta fe"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su fe",
+    "Su riqueza",
+    "Su valentía",
+    "Su sabiduría"
+   ]
+  },
+  {
+   "id": "MT08-F08",
+   "dif": "facil",
+   "ref": "Mt 8:14",
+   "pregunta": "¿A quién encontró Jesús con fiebre en casa de Pedro?",
+   "explicacion": "Estaba postrada en cama.",
+   "verificar": [
+    {
+     "ref": "8:14",
+     "contiene": [
+      "vio a la suegra de éste postrada en cama, con fiebre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A su suegra",
+    "A su padre",
+    "A su hija",
+    "A su hermano"
+   ]
+  },
+  {
+   "id": "MT08-F09",
+   "dif": "facil",
+   "ref": "Mt 8:15",
+   "pregunta": "¿Qué hizo la enferma de casa de Pedro al ser sanada?",
+   "explicacion": "Quedó sana en el acto.",
+   "verificar": [
+    {
+     "ref": "8:15",
+     "contiene": [
+      "ella se levantó, y les servía"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se levantó y les servía",
+    "Se fue al templo",
+    "Se echó a dormir",
+    "Salió a contarlo"
+   ]
+  },
+  {
+   "id": "MT08-F10",
+   "dif": "facil",
+   "ref": "Mt 8:16",
+   "pregunta": "¿A quiénes trajeron a Jesús al llegar la noche?",
+   "explicacion": "También sanó a todos los enfermos.",
+   "verificar": [
+    {
+     "ref": "8:16",
+     "contiene": [
+      "cuando llegó la noche, trajeron a él muchos endemoniados"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A muchos endemoniados",
+    "A unos ladrones",
+    "A sus hermanos",
+    "A los magos"
+   ]
+  },
+  {
+   "id": "MT08-F11",
+   "dif": "facil",
+   "ref": "Mt 8:20",
+   "pregunta": "¿Qué tienen las zorras, según Jesús?",
+   "explicacion": "El Hijo del Hombre no tiene dónde recostar su cabeza.",
+   "verificar": [
+    {
+     "ref": "8:20",
+     "contiene": [
+      "Las zorras tienen guaridas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Guaridas",
+    "Nidos",
+    "Rebaños",
+    "Pozos"
+   ]
+  },
+  {
+   "id": "MT08-F12",
+   "dif": "facil",
+   "ref": "Mt 8:24",
+   "pregunta": "¿Qué se levantó en el mar?",
+   "explicacion": "Las olas cubrían la barca.",
+   "verificar": [
+    {
+     "ref": "8:24",
+     "contiene": [
+      "se levantó en el mar una tempestad tan grande"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Una gran tempestad",
+    "Una espesa niebla",
+    "Un monstruo",
+    "Una columna de fuego"
+   ]
+  },
+  {
+   "id": "MT08-F13",
+   "dif": "facil",
+   "ref": "Mt 8:24",
+   "pregunta": "¿Qué hacía Jesús mientras las olas cubrían la barca?",
+   "explicacion": "Los discípulos tuvieron que despertarlo.",
+   "verificar": [
+    {
+     "ref": "8:24",
+     "contiene": [
+      "las olas cubrían la barca; pero él dormía"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Dormía",
+    "Remaba",
+    "Oraba en voz alta",
+    "Enseñaba"
+   ]
+  },
+  {
+   "id": "MT08-F14",
+   "dif": "facil",
+   "ref": "Mt 8:26",
+   "pregunta": "¿Qué ocurrió cuando Jesús reprendió a los vientos y al mar?",
+   "explicacion": "Los hombres se maravillaron.",
+   "verificar": [
+    {
+     "ref": "8:26",
+     "contiene": [
+      "reprendió a los vientos y al mar; y se hizo grande bonanza"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hubo grande bonanza",
+    "Creció la tormenta",
+    "La barca se hundió",
+    "Cayó granizo"
+   ]
+  },
+  {
+   "id": "MT08-F15",
+   "dif": "facil",
+   "ref": "Mt 8:28",
+   "pregunta": "¿Cuántos endemoniados salieron al encuentro de Jesús, según Mateo? (escribe el número)",
+   "explicacion": "Vivían entre los sepulcros.",
+   "verificar": [
+    {
+     "ref": "8:28",
+     "contiene": [
+      "vinieron a su encuentro dos endemoniados"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "2",
+    "dos"
+   ],
+   "mostrar": "Dos"
+  },
+  {
+   "id": "MT08-F16",
+   "dif": "facil",
+   "ref": "Mt 8:31",
+   "pregunta": "¿Adónde pidieron ir los demonios?",
+   "explicacion": "Jesús se lo permitió.",
+   "verificar": [
+    {
+     "ref": "8:31",
+     "contiene": [
+      "permítenos ir a aquel hato de cerdos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A un hato de cerdos",
+    "A un rebaño de ovejas",
+    "Al desierto",
+    "A la ciudad"
+   ]
+  },
+  {
+   "id": "MT08-F17",
+   "dif": "facil",
+   "ref": "Mt 8:32",
+   "pregunta": "¿En dónde se precipitaron los animales en que entraron los demonios? (una palabra)",
+   "explicacion": "Cayeron por un despeñadero.",
+   "verificar": [
+    {
+     "ref": "8:32",
+     "contiene": [
+      "todo el hato de cerdos se precipitó en el mar"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "mar",
+    "el mar",
+    "en el mar"
+   ],
+   "mostrar": "En el mar"
+  },
+  {
+   "id": "MT08-F18",
+   "dif": "facil",
+   "ref": "Mt 8:34",
+   "pregunta": "¿Qué rogó la ciudad a Jesús?",
+   "explicacion": "Salieron todos a su encuentro.",
+   "verificar": [
+    {
+     "ref": "8:34",
+     "contiene": [
+      "le rogaron que se fuera de sus contornos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que se fuera de sus contornos",
+    "Que se quedara a vivir",
+    "Que sanara a los enfermos",
+    "Que pagara los cerdos"
+   ]
+  },
+  {
+   "id": "MT08-F19",
+   "dif": "facil",
+   "ref": "Mt 8:25",
+   "pregunta": "¿Qué dijeron los discípulos al despertar a Jesús?",
+   "explicacion": "Tenían mucho miedo.",
+   "verificar": [
+    {
+     "ref": "8:25",
+     "contiene": [
+      "¡Señor, sálvanos, que perecemos!"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "«¡Señor, sálvanos, que perecemos!»",
+    "«¡Maestro, volvamos a casa!»",
+    "«¡Señor, hemos llegado!»",
+    "«¡Maestro, danos pan!»"
+   ]
+  },
+  {
+   "id": "MT08-F20",
+   "dif": "facil",
+   "ref": "Mt 8:13",
+   "pregunta": "¿Qué pasó con el criado cuando Jesús habló a su señor?",
+   "explicacion": "Se hizo conforme a lo que creyó.",
+   "verificar": [
+    {
+     "ref": "8:13",
+     "contiene": [
+      "su criado fue sanado en aquella misma hora"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Fue sanado en aquella misma hora",
+    "Sanó al día siguiente",
+    "Sanó a los siete días",
+    "Tuvo que ir al templo"
+   ]
+  },
+  {
+   "id": "MT08-D01",
+   "dif": "dificil",
+   "ref": "Mt 8:2",
+   "pregunta": "¿Con qué palabras pidió ayuda el primer enfermo?",
+   "explicacion": "Reconoció el poder de Jesús.",
+   "verificar": [
+    {
+     "ref": "8:2",
+     "contiene": [
+      "Señor, si quieres, puedes limpiarme"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "«Señor, si quieres, puedes limpiarme»",
+    "«Hijo de David, ten misericordia»",
+    "«Maestro, que recobre la vista»",
+    "«Señor, di la palabra»"
+   ]
+  },
+  {
+   "id": "MT08-D02",
+   "dif": "dificil",
+   "ref": "Mt 8:4",
+   "pregunta": "¿A quién debía mostrarse el primer hombre sanado?",
+   "explicacion": "No debía contarlo a nadie más.",
+   "verificar": [
+    {
+     "ref": "8:4",
+     "contiene": [
+      "ve, muéstrate al sacerdote"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al sacerdote",
+    "Al gobernador",
+    "Al centurión",
+    "Al escriba"
+   ]
+  },
+  {
+   "id": "MT08-D03",
+   "dif": "dificil",
+   "ref": "Mt 8:4",
+   "pregunta": "¿Quién había ordenado la ofrenda que debía presentar el hombre limpiado? (un nombre)",
+   "explicacion": "Serviría de testimonio.",
+   "verificar": [
+    {
+     "ref": "8:4",
+     "contiene": [
+      "presenta la ofrenda que ordenó Moisés"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "moises"
+   ],
+   "mostrar": "Moisés"
+  },
+  {
+   "id": "MT08-D04",
+   "dif": "dificil",
+   "ref": "Mt 8:8",
+   "pregunta": "¿De qué no se consideraba digno el que rogó por su criado?",
+   "explicacion": "Mostró gran humildad.",
+   "verificar": [
+    {
+     "ref": "8:8",
+     "contiene": [
+      "no soy digno de que entres bajo mi techo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De que Jesús entrara bajo su techo",
+    "De mandar soldados",
+    "De vivir en Capernaum",
+    "De hablar en la sinagoga"
+   ]
+  },
+  {
+   "id": "MT08-D05",
+   "dif": "dificil",
+   "ref": "Mt 8:9",
+   "pregunta": "¿A quiénes tenía el señor del criado bajo sus órdenes?",
+   "explicacion": "Así explicó que entendía la autoridad.",
+   "verificar": [
+    {
+     "ref": "8:9",
+     "contiene": [
+      "tengo bajo mis órdenes soldados"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A soldados",
+    "A sacerdotes",
+    "A pescadores",
+    "A escribas"
+   ]
+  },
+  {
+   "id": "MT08-D06",
+   "dif": "dificil",
+   "ref": "Mt 8:11",
+   "pregunta": "¿De dónde vendrán muchos a sentarse en el reino de los cielos?",
+   "explicacion": "Los hijos del reino, en cambio, serán echados.",
+   "verificar": [
+    {
+     "ref": "8:11",
+     "contiene": [
+      "vendrán muchos del oriente y del occidente"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Del oriente y del occidente",
+    "Del norte y del mar",
+    "De Judea y de Galilea",
+    "De Egipto y de Asiria"
+   ]
+  },
+  {
+   "id": "MT08-D07",
+   "dif": "dificil",
+   "ref": "Mt 8:11",
+   "pregunta": "¿Con quiénes se sentarán los que vengan de lejos?",
+   "explicacion": "Será en el reino de los cielos.",
+   "verificar": [
+    {
+     "ref": "8:11",
+     "contiene": [
+      "se sentarán con Abraham e Isaac y Jacob"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con Abraham, Isaac y Jacob",
+    "Con Moisés, Aarón y Josué",
+    "Con David, Salomón y Samuel",
+    "Con Elías, Eliseo e Isaías"
+   ]
+  },
+  {
+   "id": "MT08-D08",
+   "dif": "dificil",
+   "ref": "Mt 8:12",
+   "pregunta": "¿Qué habrá en las tinieblas de afuera?",
+   "explicacion": "Es una advertencia muy seria.",
+   "verificar": [
+    {
+     "ref": "8:12",
+     "contiene": [
+      "allí será el lloro y el crujir de dientes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lloro y crujir de dientes",
+    "Silencio y sueño",
+    "Hambre y sed",
+    "Fuego y azufre"
+   ]
+  },
+  {
+   "id": "MT08-D09",
+   "dif": "dificil",
+   "ref": "Mt 8:16",
+   "pregunta": "¿Con qué echó Jesús fuera a los demonios al llegar la noche?",
+   "explicacion": "También sanó a todos los enfermos.",
+   "verificar": [
+    {
+     "ref": "8:16",
+     "contiene": [
+      "con la palabra echó fuera a los demonios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con la palabra",
+    "Con aceite",
+    "Con una vara",
+    "Con incienso"
+   ]
+  },
+  {
+   "id": "MT08-D10",
+   "dif": "dificil",
+   "ref": "Mt 8:17",
+   "pregunta": "¿Qué profeta anunció que él tomaría nuestras enfermedades? (un nombre)",
+   "explicacion": "Mateo lo ve cumplido en las sanidades.",
+   "verificar": [
+    {
+     "ref": "8:17",
+     "contiene": [
+      "lo dicho por el profeta Isaías"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "isaias"
+   ],
+   "mostrar": "Isaías"
+  },
+  {
+   "id": "MT08-D11",
+   "dif": "dificil",
+   "ref": "Mt 8:19",
+   "pregunta": "¿Quién prometió seguir a Jesús adondequiera que fuera?",
+   "explicacion": "Lo llamó Maestro.",
+   "verificar": [
+    {
+     "ref": "8:19",
+     "contiene": [
+      "vino un escriba y le dijo: Maestro, te seguiré adondequiera que vayas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un escriba",
+    "Un fariseo",
+    "Un centurión",
+    "Un pescador"
+   ]
+  },
+  {
+   "id": "MT08-D12",
+   "dif": "dificil",
+   "ref": "Mt 8:21",
+   "pregunta": "¿Qué quería hacer primero uno de los discípulos?",
+   "explicacion": "Jesús le dijo que le siguiera.",
+   "verificar": [
+    {
+     "ref": "8:21",
+     "contiene": [
+      "permíteme que vaya primero y entierre a mi padre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Enterrar a su padre",
+    "Vender su barca",
+    "Despedirse de su mujer",
+    "Terminar la siega"
+   ]
+  },
+  {
+   "id": "MT08-D13",
+   "dif": "dificil",
+   "ref": "Mt 8:22",
+   "pregunta": "Según Jesús, ¿quiénes deben enterrar a los muertos?",
+   "explicacion": "Dio prioridad al seguimiento.",
+   "verificar": [
+    {
+     "ref": "8:22",
+     "contiene": [
+      "deja que los muertos entierren a sus muertos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los muertos",
+    "Los sacerdotes",
+    "Los hijos",
+    "Los siervos"
+   ]
+  },
+  {
+   "id": "MT08-D14",
+   "dif": "dificil",
+   "ref": "Mt 8:26",
+   "pregunta": "¿Cómo llamó Jesús a los discípulos asustados?",
+   "explicacion": "Les preguntó por qué temían.",
+   "verificar": [
+    {
+     "ref": "8:26",
+     "contiene": [
+      "¿Por qué teméis, hombres de poca fe?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hombres de poca fe",
+    "Hijos del trueno",
+    "Siervos perezosos",
+    "Hombres de guerra"
+   ]
+  },
+  {
+   "id": "MT08-D15",
+   "dif": "dificil",
+   "ref": "Mt 8:27",
+   "pregunta": "¿Qué se preguntaban los hombres de la barca?",
+   "explicacion": "Estaban maravillados.",
+   "verificar": [
+    {
+     "ref": "8:27",
+     "contiene": [
+      "¿Qué hombre es éste, que aun los vientos y el mar le obedecen?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Qué hombre era aquél a quien obedecía el mar",
+    "Quién había hecho la barca",
+    "Por qué dormía tanto",
+    "Cuándo llegarían a tierra"
+   ]
+  },
+  {
+   "id": "MT08-D16",
+   "dif": "dificil",
+   "ref": "Mt 8:28",
+   "pregunta": "¿A la tierra de quiénes llegó Jesús en la otra orilla?",
+   "explicacion": "Allí nadie podía pasar por cierto camino.",
+   "verificar": [
+    {
+     "ref": "8:28",
+     "contiene": [
+      "a la tierra de los gadarenos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De los gadarenos",
+    "De los samaritanos",
+    "De los filisteos",
+    "De los sidonios"
+   ]
+  },
+  {
+   "id": "MT08-D17",
+   "dif": "dificil",
+   "ref": "Mt 8:28",
+   "pregunta": "¿De dónde salían los endemoniados de la otra orilla?",
+   "explicacion": "Eran feroces en gran manera.",
+   "verificar": [
+    {
+     "ref": "8:28",
+     "contiene": [
+      "que salían de los sepulcros, feroces en gran manera"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De los sepulcros",
+    "De las cuevas del mar",
+    "De la sinagoga",
+    "Del bosque"
+   ]
+  },
+  {
+   "id": "MT08-D18",
+   "dif": "dificil",
+   "ref": "Mt 8:29",
+   "pregunta": "¿Cómo llamaron los endemoniados a Jesús?",
+   "explicacion": "Temían ser atormentados antes de tiempo.",
+   "verificar": [
+    {
+     "ref": "8:29",
+     "contiene": [
+      "¿Qué tienes con nosotros, Jesús, Hijo de Dios?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hijo de Dios",
+    "Hijo del carpintero",
+    "Rey de los judíos",
+    "Profeta de Galilea"
+   ]
+  },
+  {
+   "id": "MT08-D19",
+   "dif": "dificil",
+   "ref": "Mt 8:33",
+   "pregunta": "¿Qué hicieron los que apacentaban los animales?",
+   "explicacion": "Por ellos se enteró toda la ciudad.",
+   "verificar": [
+    {
+     "ref": "8:33",
+     "contiene": [
+      "los que los apacentaban huyeron, y viniendo a la ciudad, contaron todas las cosas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Huyeron y lo contaron en la ciudad",
+    "Persiguieron a Jesús",
+    "Se echaron al mar",
+    "Se hicieron discípulos"
+   ]
+  },
+  {
+   "id": "MT08-D20",
+   "dif": "dificil",
+   "ref": "Mt 8:10",
+   "pregunta": "¿Dónde no había hallado Jesús tanta fe? (un nombre)",
+   "explicacion": "Lo dijo maravillado de las palabras de un extranjero.",
+   "verificar": [
+    {
+     "ref": "8:10",
+     "contiene": [
+      "ni aun en Israel he hallado tanta fe"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "israel",
+    "en israel"
+   ],
+   "mostrar": "En Israel"
+  }
+ ]
+}

@@ -1,0 +1,917 @@
+{
+ "libro": "Mateo",
+ "nivel": "Mateo 5",
+ "titulo": "Las bienaventuranzas",
+ "capitulos": [
+  5
+ ],
+ "preguntas": [
+  {
+   "id": "MT05-F01",
+   "dif": "facil",
+   "ref": "Mt 5:1",
+   "pregunta": "¿Adónde subió Jesús al ver la multitud?",
+   "explicacion": "Allí se sentó para enseñar.",
+   "verificar": [
+    {
+     "ref": "5:1",
+     "contiene": [
+      "Viendo la multitud, subió al monte"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al monte",
+    "Al templo",
+    "A una barca",
+    "A una torre"
+   ]
+  },
+  {
+   "id": "MT05-F02",
+   "dif": "facil",
+   "ref": "Mt 5:3",
+   "pregunta": "¿De quiénes es el reino de los cielos en la primera bienaventuranza?",
+   "explicacion": "Con ellos comienza la enseñanza.",
+   "verificar": [
+    {
+     "ref": "5:3",
+     "contiene": [
+      "Bienaventurados los pobres en espíritu, porque de ellos es el reino de los cielos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De los pobres en espíritu",
+    "De los mansos",
+    "De los misericordiosos",
+    "De los que lloran"
+   ]
+  },
+  {
+   "id": "MT05-F03",
+   "dif": "facil",
+   "ref": "Mt 5:5",
+   "pregunta": "¿Quiénes recibirán la tierra por heredad?",
+   "explicacion": "Es una de las bienaventuranzas.",
+   "verificar": [
+    {
+     "ref": "5:5",
+     "contiene": [
+      "los mansos, porque ellos recibirán la tierra por heredad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los mansos",
+    "Los que lloran",
+    "Los pacificadores",
+    "Los misericordiosos"
+   ]
+  },
+  {
+   "id": "MT05-F04",
+   "dif": "facil",
+   "ref": "Mt 5:6",
+   "pregunta": "¿De qué tienen hambre y sed los que serán saciados?",
+   "explicacion": "Jesús los llamó bienaventurados.",
+   "verificar": [
+    {
+     "ref": "5:6",
+     "contiene": [
+      "los que tienen hambre y sed de justicia, porque ellos serán saciados"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De justicia",
+    "De sabiduría",
+    "De paz",
+    "De venganza"
+   ]
+  },
+  {
+   "id": "MT05-F05",
+   "dif": "facil",
+   "ref": "Mt 5:7",
+   "pregunta": "¿Quiénes alcanzarán misericordia?",
+   "explicacion": "Recibirán lo mismo que dan.",
+   "verificar": [
+    {
+     "ref": "5:7",
+     "contiene": [
+      "los misericordiosos, porque ellos alcanzarán misericordia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los misericordiosos",
+    "Los pobres en espíritu",
+    "Los que lloran",
+    "Los perseguidos"
+   ]
+  },
+  {
+   "id": "MT05-F06",
+   "dif": "facil",
+   "ref": "Mt 5:9",
+   "pregunta": "¿Cómo serán llamados los pacificadores?",
+   "explicacion": "Es la promesa para los que hacen la paz.",
+   "verificar": [
+    {
+     "ref": "5:9",
+     "contiene": [
+      "los pacificadores, porque ellos serán llamados hijos de Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hijos de Dios",
+    "Hijos de Abraham",
+    "Profetas",
+    "Siervos fieles"
+   ]
+  },
+  {
+   "id": "MT05-F07",
+   "dif": "facil",
+   "ref": "Mt 5:13",
+   "pregunta": "¿De qué dijo Jesús que sus discípulos eran la sal?",
+   "explicacion": "Advirtió de que la sal puede desvanecerse.",
+   "verificar": [
+    {
+     "ref": "5:13",
+     "contiene": [
+      "Vosotros sois la sal de la tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De la tierra",
+    "Del mar",
+    "Del templo",
+    "Del altar"
+   ]
+  },
+  {
+   "id": "MT05-F08",
+   "dif": "facil",
+   "ref": "Mt 5:14",
+   "pregunta": "¿Qué son los discípulos para el mundo, según Jesús?",
+   "explicacion": "No deben esconderse.",
+   "verificar": [
+    {
+     "ref": "5:14",
+     "contiene": [
+      "Vosotros sois la luz del mundo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La luz",
+    "El agua",
+    "El pan",
+    "La roca"
+   ]
+  },
+  {
+   "id": "MT05-F09",
+   "dif": "facil",
+   "ref": "Mt 5:15",
+   "pregunta": "¿Dónde se pone una lámpara para que alumbre a todos?",
+   "explicacion": "Así alumbra a todos los de la casa.",
+   "verificar": [
+    {
+     "ref": "5:15",
+     "contiene": [
+      "sino sobre el candelero"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sobre el candelero",
+    "En el suelo",
+    "Detrás de la puerta",
+    "En la ventana"
+   ]
+  },
+  {
+   "id": "MT05-F10",
+   "dif": "facil",
+   "ref": "Mt 5:16",
+   "pregunta": "¿A quién deben glorificar los que vean las buenas obras?",
+   "explicacion": "Hay que alumbrar delante de los hombres.",
+   "verificar": [
+    {
+     "ref": "5:16",
+     "contiene": [
+      "glorifiquen a vuestro Padre que está en los cielos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al Padre que está en los cielos",
+    "A los profetas",
+    "A los discípulos",
+    "A los sacerdotes"
+   ]
+  },
+  {
+   "id": "MT05-F11",
+   "dif": "facil",
+   "ref": "Mt 5:17",
+   "pregunta": "¿Para qué dijo Jesús que había venido respecto a la ley?",
+   "explicacion": "Habló de la ley y de los profetas.",
+   "verificar": [
+    {
+     "ref": "5:17",
+     "contiene": [
+      "no he venido para abrogar, sino para cumplir"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para cumplirla",
+    "Para abrogarla",
+    "Para cambiarla",
+    "Para escribirla"
+   ]
+  },
+  {
+   "id": "MT05-F12",
+   "dif": "facil",
+   "ref": "Mt 5:24",
+   "pregunta": "¿Qué hay que hacer antes de presentar la ofrenda?",
+   "explicacion": "La ofrenda se deja delante del altar.",
+   "verificar": [
+    {
+     "ref": "5:24",
+     "contiene": [
+      "reconcíliate primero con tu hermano"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Reconciliarse con el hermano",
+    "Ayunar un día",
+    "Lavarse los pies",
+    "Pagar el diezmo"
+   ]
+  },
+  {
+   "id": "MT05-F13",
+   "dif": "facil",
+   "ref": "Mt 5:28",
+   "pregunta": "¿Dónde comete ya adulterio el que mira para codiciar?",
+   "explicacion": "Jesús habla también del deseo.",
+   "verificar": [
+    {
+     "ref": "5:28",
+     "contiene": [
+      "ya adulteró con ella en su corazón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En su corazón",
+    "En sus sueños",
+    "En su casa",
+    "En su memoria"
+   ]
+  },
+  {
+   "id": "MT05-F14",
+   "dif": "facil",
+   "ref": "Mt 5:37",
+   "pregunta": "¿Cómo debe ser el hablar, según Jesús?",
+   "explicacion": "Lo que es más de esto procede de mal.",
+   "verificar": [
+    {
+     "ref": "5:37",
+     "contiene": [
+      "sea vuestro hablar: Sí, sí; no, no"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sí, sí; no, no",
+    "Poco y en voz baja",
+    "Siempre con juramento",
+    "Con muchas palabras"
+   ]
+  },
+  {
+   "id": "MT05-F15",
+   "dif": "facil",
+   "ref": "Mt 5:39",
+   "pregunta": "¿Qué enseñó Jesús a quien fuera herido en una mejilla?",
+   "explicacion": "Contrasta con el «ojo por ojo».",
+   "verificar": [
+    {
+     "ref": "5:39",
+     "contiene": [
+      "vuélvele también la otra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Volver también la otra",
+    "Devolver el golpe",
+    "Huir del lugar",
+    "Llamar al juez"
+   ]
+  },
+  {
+   "id": "MT05-F16",
+   "dif": "facil",
+   "ref": "Mt 5:44",
+   "pregunta": "¿A quiénes mandó Jesús amar?",
+   "explicacion": "También mandó orar por los que persiguen.",
+   "verificar": [
+    {
+     "ref": "5:44",
+     "contiene": [
+      "Amad a vuestros enemigos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los enemigos",
+    "Solo a los vecinos",
+    "Solo a los discípulos",
+    "Solo a los parientes"
+   ]
+  },
+  {
+   "id": "MT05-F17",
+   "dif": "facil",
+   "ref": "Mt 5:48",
+   "pregunta": "¿Cómo deben ser los oyentes, a semejanza del Padre?",
+   "explicacion": "Con esa frase termina el capítulo.",
+   "verificar": [
+    {
+     "ref": "5:48",
+     "contiene": [
+      "Sed, pues, vosotros perfectos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Perfectos",
+    "Poderosos",
+    "Famosos",
+    "Ricos"
+   ]
+  },
+  {
+   "id": "MT05-F18",
+   "dif": "facil",
+   "ref": "Mt 5:4",
+   "pregunta": "¿Qué recibirán los que lloran?",
+   "explicacion": "Es la segunda bienaventuranza.",
+   "verificar": [
+    {
+     "ref": "5:4",
+     "contiene": [
+      "los que lloran, porque ellos recibirán consolación"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Consolación",
+    "La tierra por heredad",
+    "Un gran galardón",
+    "El reino de los cielos"
+   ]
+  },
+  {
+   "id": "MT05-F19",
+   "dif": "facil",
+   "ref": "Mt 5:12",
+   "pregunta": "¿Dónde es grande el galardón de los perseguidos por causa de Jesús?",
+   "explicacion": "Por eso los invita a alegrarse.",
+   "verificar": [
+    {
+     "ref": "5:12",
+     "contiene": [
+      "vuestro galardón es grande en los cielos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En los cielos",
+    "En Jerusalén",
+    "En el templo",
+    "En la tierra"
+   ]
+  },
+  {
+   "id": "MT05-F20",
+   "dif": "facil",
+   "ref": "Mt 5:21",
+   "pregunta": "¿Qué mandamiento antiguo recordó Jesús antes de hablar del enojo?",
+   "explicacion": "Jesús fue más allá de ese mandamiento.",
+   "verificar": [
+    {
+     "ref": "5:21",
+     "contiene": [
+      "No matarás; y cualquiera que matare será culpable de juicio"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No matarás",
+    "No hurtarás",
+    "No mentirás",
+    "No codiciarás"
+   ]
+  },
+  {
+   "id": "MT05-D01",
+   "dif": "dificil",
+   "ref": "Mt 5:8",
+   "pregunta": "¿Quiénes verán a Dios?",
+   "explicacion": "Es una de las bienaventuranzas.",
+   "verificar": [
+    {
+     "ref": "5:8",
+     "contiene": [
+      "los de limpio corazón, porque ellos verán a Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los de limpio corazón",
+    "Los pobres en espíritu",
+    "Los pacificadores",
+    "Los mansos"
+   ]
+  },
+  {
+   "id": "MT05-D02",
+   "dif": "dificil",
+   "ref": "Mt 5:10",
+   "pregunta": "¿Con qué grupo se repite la promesa «de ellos es el reino de los cielos»?",
+   "explicacion": "La misma promesa aparece dos veces.",
+   "verificar": [
+    {
+     "ref": "5:10",
+     "contiene": [
+      "los que padecen persecución por causa de la justicia, porque de ellos es el reino de los cielos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con los perseguidos por la justicia",
+    "Con los que tienen hambre",
+    "Con los pacificadores",
+    "Con los de limpio corazón"
+   ]
+  },
+  {
+   "id": "MT05-D03",
+   "dif": "dificil",
+   "ref": "Mt 5:12",
+   "pregunta": "¿A quiénes persiguieron antes que a los discípulos?",
+   "explicacion": "Jesús los puso como ejemplo.",
+   "verificar": [
+    {
+     "ref": "5:12",
+     "contiene": [
+      "así persiguieron a los profetas que fueron antes de vosotros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los profetas",
+    "A los reyes",
+    "A los sacerdotes",
+    "A los escribas"
+   ]
+  },
+  {
+   "id": "MT05-D04",
+   "dif": "dificil",
+   "ref": "Mt 5:13",
+   "pregunta": "¿Qué le pasa a la sal que se desvanece?",
+   "explicacion": "Ya no sirve para nada.",
+   "verificar": [
+    {
+     "ref": "5:13",
+     "contiene": [
+      "ser echada fuera y hollada por los hombres"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Es echada fuera y hollada",
+    "Se vuelve a salar",
+    "Se disuelve en agua",
+    "Se usa para el fuego"
+   ]
+  },
+  {
+   "id": "MT05-D05",
+   "dif": "dificil",
+   "ref": "Mt 5:14",
+   "pregunta": "¿Qué no se puede esconder?",
+   "explicacion": "Es una comparación sobre los discípulos.",
+   "verificar": [
+    {
+     "ref": "5:14",
+     "contiene": [
+      "una ciudad asentada sobre un monte no se puede esconder"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Una ciudad sobre un monte",
+    "Un tesoro en el campo",
+    "Una torre en la viña",
+    "Una barca en el mar"
+   ]
+  },
+  {
+   "id": "MT05-D06",
+   "dif": "dificil",
+   "ref": "Mt 5:15",
+   "pregunta": "¿Debajo de qué no se pone una lámpara encendida, según este capítulo? (una palabra)",
+   "explicacion": "Allí no alumbraría a nadie.",
+   "verificar": [
+    {
+     "ref": "5:15",
+     "contiene": [
+      "se pone debajo de un almud"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "almud",
+    "un almud",
+    "de un almud"
+   ],
+   "mostrar": "Un almud"
+  },
+  {
+   "id": "MT05-D07",
+   "dif": "dificil",
+   "ref": "Mt 5:18",
+   "pregunta": "¿Qué dos signos pequeños no pasarán de la ley? (dos palabras)",
+   "explicacion": "Todo ha de cumplirse antes.",
+   "verificar": [
+    {
+     "ref": "5:18",
+     "contiene": [
+      "ni una jota ni una tilde pasará de la ley"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jota tilde",
+    "jota y tilde",
+    "una jota y una tilde",
+    "una jota ni una tilde",
+    "ni una jota ni una tilde",
+    "jota ni tilde"
+   ],
+   "mostrar": "Una jota y una tilde",
+   "conjunto": true
+  },
+  {
+   "id": "MT05-D08",
+   "dif": "dificil",
+   "ref": "Mt 5:20",
+   "pregunta": "¿La justicia de quiénes había que superar?",
+   "explicacion": "De otro modo no se entra en el reino de los cielos.",
+   "verificar": [
+    {
+     "ref": "5:20",
+     "contiene": [
+      "mayor que la de los escribas y fariseos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De los escribas y fariseos",
+    "De los publicanos y gentiles",
+    "De los sacerdotes y levitas",
+    "De los reyes y jueces"
+   ]
+  },
+  {
+   "id": "MT05-D09",
+   "dif": "dificil",
+   "ref": "Mt 5:22",
+   "pregunta": "¿A qué queda expuesto quien llama «Fatuo» a su hermano?",
+   "explicacion": "Jesús enseñó la gravedad de los insultos.",
+   "verificar": [
+    {
+     "ref": "5:22",
+     "contiene": [
+      "le diga: Fatuo, quedará expuesto al infierno de fuego"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al infierno de fuego",
+    "Al destierro",
+    "A los azotes",
+    "A la cárcel"
+   ]
+  },
+  {
+   "id": "MT05-D10",
+   "dif": "dificil",
+   "ref": "Mt 5:25",
+   "pregunta": "¿Con quién conviene ponerse de acuerdo en el camino?",
+   "explicacion": "Hay que hacerlo pronto.",
+   "verificar": [
+    {
+     "ref": "5:25",
+     "contiene": [
+      "Ponte de acuerdo con tu adversario pronto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con el adversario",
+    "Con el juez",
+    "Con el alguacil",
+    "Con el mercader"
+   ]
+  },
+  {
+   "id": "MT05-D11",
+   "dif": "dificil",
+   "ref": "Mt 5:26",
+   "pregunta": "¿Qué habría que pagar para salir de la cárcel?",
+   "explicacion": "No se sale hasta saldarlo todo.",
+   "verificar": [
+    {
+     "ref": "5:26",
+     "contiene": [
+      "hasta que pagues el último cuadrante"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El último cuadrante",
+    "Un talento de oro",
+    "Cien denarios",
+    "Una libra de plata"
+   ]
+  },
+  {
+   "id": "MT05-D12",
+   "dif": "dificil",
+   "ref": "Mt 5:29",
+   "pregunta": "¿Qué manda Jesús hacer si el ojo derecho es ocasión de caer?",
+   "explicacion": "Después habla también de la mano derecha.",
+   "verificar": [
+    {
+     "ref": "5:29",
+     "contiene": [
+      "tu ojo derecho te es ocasión de caer, sácalo, y échalo de ti"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sacarlo y echarlo de sí",
+    "Vendarlo",
+    "Lavarlo",
+    "Mantenerlo cerrado"
+   ]
+  },
+  {
+   "id": "MT05-D13",
+   "dif": "dificil",
+   "ref": "Mt 5:31",
+   "pregunta": "¿Qué debía dar el que repudiaba a su mujer, según lo dicho antiguamente?",
+   "explicacion": "Jesús añadió después su enseñanza.",
+   "verificar": [
+    {
+     "ref": "5:31",
+     "contiene": [
+      "dele carta de divorcio"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Carta de divorcio",
+    "Cien piezas de plata",
+    "Un campo",
+    "Una túnica nueva"
+   ]
+  },
+  {
+   "id": "MT05-D14",
+   "dif": "dificil",
+   "ref": "Mt 5:34",
+   "pregunta": "¿Qué es el cielo, al hablar Jesús de los juramentos?",
+   "explicacion": "Por eso no se debe jurar por él.",
+   "verificar": [
+    {
+     "ref": "5:34",
+     "contiene": [
+      "ni por el cielo, porque es el trono de Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El trono de Dios",
+    "La casa de los ángeles",
+    "El estrado de sus pies",
+    "El templo eterno"
+   ]
+  },
+  {
+   "id": "MT05-D15",
+   "dif": "dificil",
+   "ref": "Mt 5:35",
+   "pregunta": "¿Cómo llama Jesús a Jerusalén al hablar de los juramentos?",
+   "explicacion": "Tampoco se debe jurar por ella.",
+   "verificar": [
+    {
+     "ref": "5:35",
+     "contiene": [
+      "porque es la ciudad del gran Rey"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La ciudad del gran Rey",
+    "La ciudad de los profetas",
+    "La ciudad del templo",
+    "La ciudad de Moisés"
+   ]
+  },
+  {
+   "id": "MT05-D16",
+   "dif": "dificil",
+   "ref": "Mt 5:36",
+   "pregunta": "¿Qué no puede hacer uno con un solo cabello?",
+   "explicacion": "Por eso no hay que jurar por la cabeza.",
+   "verificar": [
+    {
+     "ref": "5:36",
+     "contiene": [
+      "no puedes hacer blanco o negro un solo cabello"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hacerlo blanco o negro",
+    "Contarlo",
+    "Arrancarlo",
+    "Cortarlo"
+   ]
+  },
+  {
+   "id": "MT05-D17",
+   "dif": "dificil",
+   "ref": "Mt 5:39",
+   "pregunta": "¿Qué mejilla recibe el golpe en el ejemplo de Jesús? (una palabra)",
+   "explicacion": "Es un ejemplo de no resistir al malo.",
+   "verificar": [
+    {
+     "ref": "5:39",
+     "contiene": [
+      "te hiera en la mejilla derecha"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "derecha",
+    "la derecha",
+    "la mejilla derecha"
+   ],
+   "mostrar": "La derecha"
+  },
+  {
+   "id": "MT05-D18",
+   "dif": "dificil",
+   "ref": "Mt 5:40",
+   "pregunta": "¿Qué hay que dejar también a quien quiera quitar la túnica?",
+   "explicacion": "Es otro ejemplo de no resistir al malo.",
+   "verificar": [
+    {
+     "ref": "5:40",
+     "contiene": [
+      "quitarte la túnica, déjale también la capa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La capa",
+    "El calzado",
+    "El cinto",
+    "El dinero"
+   ]
+  },
+  {
+   "id": "MT05-D19",
+   "dif": "dificil",
+   "ref": "Mt 5:41",
+   "pregunta": "Si obligan a llevar carga una milla, ¿cuántas hay que ir? (escribe el número)",
+   "explicacion": "Jesús pide hacer más de lo exigido.",
+   "verificar": [
+    {
+     "ref": "5:41",
+     "contiene": [
+      "te obligue a llevar carga por una milla, ve con él dos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "2",
+    "dos",
+    "dos millas",
+    "2 millas"
+   ],
+   "mostrar": "Dos"
+  },
+  {
+   "id": "MT05-D20",
+   "dif": "dificil",
+   "ref": "Mt 5:45",
+   "pregunta": "¿Sobre quiénes hace llover el Padre?",
+   "explicacion": "También hace salir su sol sobre todos.",
+   "verificar": [
+    {
+     "ref": "5:45",
+     "contiene": [
+      "hace llover sobre justos e injustos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sobre justos e injustos",
+    "Solo sobre los justos",
+    "Solo sobre los mansos",
+    "Solo sobre los que oran"
+   ]
+  },
+  {
+   "id": "MT05-D21",
+   "dif": "dificil",
+   "ref": "Mt 5:46",
+   "pregunta": "¿Quiénes aman también a los que los aman, según Jesús?",
+   "explicacion": "No hay mérito especial en ello.",
+   "verificar": [
+    {
+     "ref": "5:46",
+     "contiene": [
+      "¿No hacen también lo mismo los publicanos?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los publicanos",
+    "Los escribas",
+    "Los fariseos",
+    "Los samaritanos"
+   ]
+  }
+ ]
+}

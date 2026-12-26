@@ -1,0 +1,778 @@
+{
+ "libro": "Mateo",
+ "nivel": "Mateo 2",
+ "titulo": "Los magos y la huida a Egipto",
+ "capitulos": [
+  2
+ ],
+ "preguntas": [
+  {
+   "id": "MT02-F01",
+   "dif": "facil",
+   "ref": "Mt 2:1",
+   "pregunta": "¿Dónde nació Jesús?",
+   "explicacion": "Los sacerdotes conocían la profecía sobre ese lugar.",
+   "verificar": [
+    {
+     "ref": "2:1",
+     "contiene": [
+      "Jesús nació en Belén de Judea"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En Belén de Judea",
+    "En Nazaret de Galilea",
+    "En Jerusalén",
+    "En Capernaum"
+   ]
+  },
+  {
+   "id": "MT02-F02",
+   "dif": "facil",
+   "ref": "Mt 2:1",
+   "pregunta": "¿Quién era rey cuando nació Jesús, según Mateo?",
+   "explicacion": "En sus días llegaron los magos.",
+   "verificar": [
+    {
+     "ref": "2:1",
+     "contiene": [
+      "en días del rey Herodes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Herodes",
+    "Arquelao",
+    "Salomón",
+    "Ezequías"
+   ]
+  },
+  {
+   "id": "MT02-F03",
+   "dif": "facil",
+   "ref": "Mt 2:1",
+   "pregunta": "¿De dónde vinieron los magos?",
+   "explicacion": "Llegaron primero a Jerusalén.",
+   "verificar": [
+    {
+     "ref": "2:1",
+     "contiene": [
+      "vinieron del oriente a Jerusalén unos magos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Del oriente",
+    "Del norte",
+    "De Egipto",
+    "De Galilea"
+   ]
+  },
+  {
+   "id": "MT02-F04",
+   "dif": "facil",
+   "ref": "Mt 2:2",
+   "pregunta": "¿Qué habían visto los magos en su tierra?",
+   "explicacion": "La entendieron como señal de un nacimiento.",
+   "verificar": [
+    {
+     "ref": "2:2",
+     "contiene": [
+      "su estrella hemos visto en el oriente"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Una estrella",
+    "Una columna de fuego",
+    "Una nube brillante",
+    "Un ángel"
+   ]
+  },
+  {
+   "id": "MT02-F05",
+   "dif": "facil",
+   "ref": "Mt 2:2",
+   "pregunta": "¿Por quién preguntaban los magos?",
+   "explicacion": "Preguntaban dónde había nacido.",
+   "verificar": [
+    {
+     "ref": "2:2",
+     "contiene": [
+      "¿Dónde está el rey de los judíos, que ha nacido?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por el rey de los judíos",
+    "Por el sumo sacerdote",
+    "Por el profeta Isaías",
+    "Por Juan el Bautista"
+   ]
+  },
+  {
+   "id": "MT02-F06",
+   "dif": "facil",
+   "ref": "Mt 2:2",
+   "pregunta": "¿Para qué venían los magos?",
+   "explicacion": "Así lo dijeron al llegar.",
+   "verificar": [
+    {
+     "ref": "2:2",
+     "contiene": [
+      "venimos a adorarle"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para adorar al niño",
+    "Para comerciar",
+    "Para hacer un censo",
+    "Para firmar la paz"
+   ]
+  },
+  {
+   "id": "MT02-F07",
+   "dif": "facil",
+   "ref": "Mt 2:3",
+   "pregunta": "¿Cómo reaccionó el rey al oír a los magos?",
+   "explicacion": "Toda la ciudad se turbó con él.",
+   "verificar": [
+    {
+     "ref": "2:3",
+     "contiene": [
+      "el rey Herodes se turbó"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se turbó",
+    "Se alegró",
+    "Se rio",
+    "Se durmió"
+   ]
+  },
+  {
+   "id": "MT02-F08",
+   "dif": "facil",
+   "ref": "Mt 2:11",
+   "pregunta": "¿Con quién estaba el niño cuando los magos entraron en la casa?",
+   "explicacion": "Se postraron ante él.",
+   "verificar": [
+    {
+     "ref": "2:11",
+     "contiene": [
+      "vieron al niño con su madre María"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con su madre María",
+    "Con unos ancianos",
+    "Con los sacerdotes",
+    "Con unos soldados"
+   ]
+  },
+  {
+   "id": "MT02-F09",
+   "dif": "facil",
+   "ref": "Mt 2:11",
+   "pregunta": "¿Qué regalos ofrecieron los magos?",
+   "explicacion": "Los sacaron de sus tesoros.",
+   "verificar": [
+    {
+     "ref": "2:11",
+     "contiene": [
+      "presentes: oro, incienso y mirra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Oro, incienso y mirra",
+    "Plata, trigo y aceite",
+    "Oro, plata y bronce",
+    "Pan, vino y aceite"
+   ]
+  },
+  {
+   "id": "MT02-F10",
+   "dif": "facil",
+   "ref": "Mt 2:13",
+   "pregunta": "¿A qué país mandó el ángel huir a José? (un nombre)",
+   "explicacion": "Allí el niño estaría a salvo.",
+   "verificar": [
+    {
+     "ref": "2:13",
+     "contiene": [
+      "huye a Egipto"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "egipto",
+    "a egipto"
+   ],
+   "mostrar": "Egipto"
+  },
+  {
+   "id": "MT02-F11",
+   "dif": "facil",
+   "ref": "Mt 2:13",
+   "pregunta": "¿Por qué debía José huir con el niño?",
+   "explicacion": "El ángel se lo advirtió en sueños.",
+   "verificar": [
+    {
+     "ref": "2:13",
+     "contiene": [
+      "Herodes buscará al niño para matarlo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque Herodes quería matarlo",
+    "Porque había hambre",
+    "Porque venía una guerra",
+    "Porque los magos lo buscaban"
+   ]
+  },
+  {
+   "id": "MT02-F12",
+   "dif": "facil",
+   "ref": "Mt 2:16",
+   "pregunta": "¿Qué mandó hacer Herodes al verse burlado?",
+   "explicacion": "Se había enojado mucho.",
+   "verificar": [
+    {
+     "ref": "2:16",
+     "contiene": [
+      "mandó matar a todos los niños menores de dos años que había en Belén"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Matar a los niños de Belén",
+    "Encarcelar a los magos",
+    "Quemar el templo",
+    "Cerrar Jerusalén"
+   ]
+  },
+  {
+   "id": "MT02-F13",
+   "dif": "facil",
+   "ref": "Mt 2:19",
+   "pregunta": "¿A quién avisó el ángel de la muerte de Herodes?",
+   "explicacion": "Estaba todavía fuera de su tierra.",
+   "verificar": [
+    {
+     "ref": "2:19",
+     "contiene": [
+      "muerto Herodes, he aquí un ángel del Señor apareció en sueños a José"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A José",
+    "A María",
+    "A los magos",
+    "A los sacerdotes"
+   ]
+  },
+  {
+   "id": "MT02-F14",
+   "dif": "facil",
+   "ref": "Mt 2:20",
+   "pregunta": "¿Adónde debía volver José tras la muerte del rey?",
+   "explicacion": "Ya no había quien buscara matar al niño.",
+   "verificar": [
+    {
+     "ref": "2:20",
+     "contiene": [
+      "vete a tierra de Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A tierra de Israel",
+    "A Babilonia",
+    "A Siria",
+    "A la tierra de los magos"
+   ]
+  },
+  {
+   "id": "MT02-F15",
+   "dif": "facil",
+   "ref": "Mt 2:23",
+   "pregunta": "¿En qué ciudad habitó finalmente la familia? (un nombre)",
+   "explicacion": "Mateo lo relaciona con lo dicho por los profetas.",
+   "verificar": [
+    {
+     "ref": "2:23",
+     "contiene": [
+      "habitó en la ciudad que se llama Nazaret"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "nazaret",
+    "en nazaret"
+   ],
+   "mostrar": "Nazaret"
+  },
+  {
+   "id": "MT02-F16",
+   "dif": "facil",
+   "ref": "Mt 2:10",
+   "pregunta": "¿Qué sintieron los magos cuando volvieron a ver la señal del cielo?",
+   "explicacion": "Ella los guió hasta el niño.",
+   "verificar": [
+    {
+     "ref": "2:10",
+     "contiene": [
+      "se regocijaron con muy grande gozo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Gran gozo",
+    "Temor",
+    "Tristeza",
+    "Cansancio"
+   ]
+  },
+  {
+   "id": "MT02-F17",
+   "dif": "facil",
+   "ref": "Mt 2:5",
+   "pregunta": "¿Quién había escrito dónde nacería el Cristo, según los sacerdotes?",
+   "explicacion": "Los sacerdotes citaron la Escritura.",
+   "verificar": [
+    {
+     "ref": "2:5",
+     "contiene": [
+      "porque así está escrito por el profeta"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El profeta",
+    "El rey David",
+    "Un escriba de Herodes",
+    "Un mago"
+   ]
+  },
+  {
+   "id": "MT02-D01",
+   "dif": "dificil",
+   "ref": "Mt 2:3",
+   "pregunta": "¿Quiénes se turbaron junto con el rey?",
+   "explicacion": "La noticia inquietó a la ciudad.",
+   "verificar": [
+    {
+     "ref": "2:3",
+     "contiene": [
+      "y toda Jerusalén con él"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Toda Jerusalén",
+    "Solo sus soldados",
+    "Los magos",
+    "Los de Nazaret"
+   ]
+  },
+  {
+   "id": "MT02-D02",
+   "dif": "dificil",
+   "ref": "Mt 2:4",
+   "pregunta": "¿A quiénes convocó Herodes para preguntar por el nacimiento del Cristo?",
+   "explicacion": "Ellos conocían las Escrituras.",
+   "verificar": [
+    {
+     "ref": "2:4",
+     "contiene": [
+      "convocados todos los principales sacerdotes, y los escribas del pueblo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los principales sacerdotes y a los escribas",
+    "A los fariseos y a los saduceos",
+    "A los gobernadores y a los soldados",
+    "A los ancianos y a los publicanos"
+   ]
+  },
+  {
+   "id": "MT02-D03",
+   "dif": "dificil",
+   "ref": "Mt 2:6",
+   "pregunta": "¿Cómo habla la profecía de la ciudad donde nacería el guiador?",
+   "explicacion": "De ella saldría un guiador.",
+   "verificar": [
+    {
+     "ref": "2:6",
+     "contiene": [
+      "No eres la más pequeña entre los príncipes de Judá"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No es la más pequeña de Judá",
+    "Es la más rica de Judá",
+    "Es la más antigua de Judá",
+    "Es la más fuerte de Judá"
+   ]
+  },
+  {
+   "id": "MT02-D04",
+   "dif": "dificil",
+   "ref": "Mt 2:6",
+   "pregunta": "¿Qué haría el guiador anunciado con Israel?",
+   "explicacion": "Es una imagen de pastor.",
+   "verificar": [
+    {
+     "ref": "2:6",
+     "contiene": [
+      "Que apacentará a mi pueblo Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Apacentarlo",
+    "Castigarlo",
+    "Contarlo",
+    "Dispersarlo"
+   ]
+  },
+  {
+   "id": "MT02-D05",
+   "dif": "dificil",
+   "ref": "Mt 2:7",
+   "pregunta": "¿Qué indagó Herodes de los magos en secreto?",
+   "explicacion": "Usó ese dato más tarde.",
+   "verificar": [
+    {
+     "ref": "2:7",
+     "contiene": [
+      "indagó de ellos diligentemente el tiempo de la aparición de la estrella"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El tiempo de la aparición de la estrella",
+    "El número de sus siervos",
+    "El precio de sus regalos",
+    "El nombre de su rey"
+   ]
+  },
+  {
+   "id": "MT02-D06",
+   "dif": "dificil",
+   "ref": "Mt 2:8",
+   "pregunta": "¿Qué dijo Herodes que quería hacer cuando hallaran al niño?",
+   "explicacion": "Era un engaño.",
+   "verificar": [
+    {
+     "ref": "2:8",
+     "contiene": [
+      "para que yo también vaya y le adore"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ir también a adorarle",
+    "Llevarlo a palacio",
+    "Darle un regalo",
+    "Hablar con su padre"
+   ]
+  },
+  {
+   "id": "MT02-D07",
+   "dif": "dificil",
+   "ref": "Mt 2:9",
+   "pregunta": "¿Dónde se detuvo lo que guiaba a los magos?",
+   "explicacion": "Había ido delante de los magos.",
+   "verificar": [
+    {
+     "ref": "2:9",
+     "contiene": [
+      "se detuvo sobre donde estaba el niño"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sobre donde estaba el niño",
+    "Sobre el palacio",
+    "Sobre el templo",
+    "Sobre el Jordán"
+   ]
+  },
+  {
+   "id": "MT02-D08",
+   "dif": "dificil",
+   "ref": "Mt 2:12",
+   "pregunta": "¿Cómo volvieron los magos a su tierra?",
+   "explicacion": "Así evitaron ver de nuevo al rey.",
+   "verificar": [
+    {
+     "ref": "2:12",
+     "contiene": [
+      "regresaron a su tierra por otro camino"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por otro camino",
+    "Por el mismo camino",
+    "En barco",
+    "Con soldados de Herodes"
+   ]
+  },
+  {
+   "id": "MT02-D09",
+   "dif": "dificil",
+   "ref": "Mt 2:12",
+   "pregunta": "¿Cómo fueron avisados los magos de no volver al rey?",
+   "explicacion": "Obedecieron el aviso.",
+   "verificar": [
+    {
+     "ref": "2:12",
+     "contiene": [
+      "avisados por revelación en sueños que no volviesen a Herodes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por revelación en sueños",
+    "Por una carta",
+    "Por un sacerdote",
+    "Por María"
+   ]
+  },
+  {
+   "id": "MT02-D10",
+   "dif": "dificil",
+   "ref": "Mt 2:14",
+   "pregunta": "¿Cuándo partió José con el niño y su madre?",
+   "explicacion": "Salió en cuanto despertó.",
+   "verificar": [
+    {
+     "ref": "2:14",
+     "contiene": [
+      "tomó de noche al niño y a su madre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De noche",
+    "Al amanecer",
+    "Al mediodía",
+    "Después de una semana"
+   ]
+  },
+  {
+   "id": "MT02-D11",
+   "dif": "dificil",
+   "ref": "Mt 2:15",
+   "pregunta": "¿Hasta cuándo estuvo la familia fuera de su tierra?",
+   "explicacion": "Después recibieron un nuevo aviso.",
+   "verificar": [
+    {
+     "ref": "2:15",
+     "contiene": [
+      "estuvo allá hasta la muerte de Herodes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hasta la muerte de Herodes",
+    "Durante siete años",
+    "Hasta que acabó el hambre",
+    "Hasta que volvieron los magos"
+   ]
+  },
+  {
+   "id": "MT02-D12",
+   "dif": "dificil",
+   "ref": "Mt 2:16",
+   "pregunta": "¿Menores de cuántos años eran los niños que mandó matar Herodes? (escribe el número)",
+   "explicacion": "Se basó en lo que había inquirido de los magos.",
+   "verificar": [
+    {
+     "ref": "2:16",
+     "contiene": [
+      "niños menores de dos años"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "2",
+    "dos",
+    "dos anos",
+    "2 anos"
+   ],
+   "mostrar": "Dos años"
+  },
+  {
+   "id": "MT02-D13",
+   "dif": "dificil",
+   "ref": "Mt 2:17",
+   "pregunta": "¿Qué profeta había anunciado aquella lamentación por los niños?",
+   "explicacion": "Mateo vio cumplidas aquellas palabras.",
+   "verificar": [
+    {
+     "ref": "2:17",
+     "contiene": [
+      "lo que fue dicho por el profeta Jeremías"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Jeremías",
+    "Isaías",
+    "Miqueas",
+    "Oseas"
+   ]
+  },
+  {
+   "id": "MT02-D14",
+   "dif": "dificil",
+   "ref": "Mt 2:18",
+   "pregunta": "En la profecía, ¿quién llora a sus hijos?",
+   "explicacion": "No quiso ser consolada.",
+   "verificar": [
+    {
+     "ref": "2:18",
+     "contiene": [
+      "Raquel que llora a sus hijos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Raquel",
+    "Lea",
+    "Sara",
+    "Rebeca"
+   ]
+  },
+  {
+   "id": "MT02-D15",
+   "dif": "dificil",
+   "ref": "Mt 2:18",
+   "pregunta": "¿En qué lugar fue oída la voz de lamentación? (un nombre)",
+   "explicacion": "Es el lugar que nombra la cita.",
+   "verificar": [
+    {
+     "ref": "2:18",
+     "contiene": [
+      "Voz fue oída en Ramá"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "rama",
+    "en rama"
+   ],
+   "mostrar": "Ramá"
+  },
+  {
+   "id": "MT02-D16",
+   "dif": "dificil",
+   "ref": "Mt 2:22",
+   "pregunta": "¿Quién reinaba en Judea en lugar de Herodes?",
+   "explicacion": "Era hijo del rey anterior.",
+   "verificar": [
+    {
+     "ref": "2:22",
+     "contiene": [
+      "Arquelao reinaba en Judea en lugar de Herodes su padre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Arquelao",
+    "Agripa",
+    "Félix",
+    "Festo"
+   ]
+  },
+  {
+   "id": "MT02-D17",
+   "dif": "dificil",
+   "ref": "Mt 2:22",
+   "pregunta": "¿Por qué fue José a la región de Galilea?",
+   "explicacion": "Tenía temor de ir a Judea.",
+   "verificar": [
+    {
+     "ref": "2:22",
+     "contiene": [
+      "avisado por revelación en sueños, se fue a la región de Galilea"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por un aviso en sueños",
+    "Por orden del rey",
+    "Por falta de trabajo",
+    "Por invitación de los magos"
+   ]
+  },
+  {
+   "id": "MT02-D18",
+   "dif": "dificil",
+   "ref": "Mt 2:23",
+   "pregunta": "¿Cómo habría de ser llamado Jesús, según los profetas citados al final?",
+   "explicacion": "Se relaciona con la ciudad donde vivió.",
+   "verificar": [
+    {
+     "ref": "2:23",
+     "contiene": [
+      "habría de ser llamado nazareno"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Nazareno",
+    "Galileo",
+    "Siervo",
+    "Pastor"
+   ]
+  }
+ ]
+}
