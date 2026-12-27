@@ -1,0 +1,929 @@
+{
+ "libro": "Lucas",
+ "nivel": "Lucas 16",
+ "titulo": "El mayordomo; el rico y Lázaro",
+ "capitulos": [
+  16
+ ],
+ "preguntas": [
+  {
+   "id": "LC16-F01",
+   "dif": "facil",
+   "ref": "Lc 16:1",
+   "pregunta": "¿De qué fue acusado el mayordomo?",
+   "explicacion": "Servía a un hombre rico.",
+   "verificar": [
+    {
+     "ref": "16:1",
+     "contiene": [
+      "fue acusado ante él como disipador de sus bienes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De disipar los bienes",
+    "De matar a un siervo",
+    "De mentir al rey",
+    "De dormir en el trabajo"
+   ]
+  },
+  {
+   "id": "LC16-F02",
+   "dif": "facil",
+   "ref": "Lc 16:2",
+   "pregunta": "¿Qué le quitó su amo al mayordomo?",
+   "explicacion": "Antes le pidió cuentas.",
+   "verificar": [
+    {
+     "ref": "16:2",
+     "contiene": [
+      "ya no podrás más ser mayordomo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La mayordomía",
+    "La casa",
+    "La libertad",
+    "La familia"
+   ]
+  },
+  {
+   "id": "LC16-F03",
+   "dif": "facil",
+   "ref": "Lc 16:5",
+   "pregunta": "¿A quiénes llamó el mayordomo cuando supo que perdería su puesto?",
+   "explicacion": "Quería que le recibieran en sus casas.",
+   "verificar": [
+    {
+     "ref": "16:5",
+     "contiene": [
+      "llamando a cada uno de los deudores de su amo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los deudores de su amo",
+    "A sus hermanos",
+    "A los jueces",
+    "A los criados"
+   ]
+  },
+  {
+   "id": "LC16-F04",
+   "dif": "facil",
+   "ref": "Lc 16:8",
+   "pregunta": "¿Qué hizo el amo al saber lo que hizo el mayordomo?",
+   "explicacion": "Había actuado sagazmente.",
+   "verificar": [
+    {
+     "ref": "16:8",
+     "contiene": [
+      "alabó el amo al mayordomo malo por haber hecho sagazmente"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo alabó",
+    "Lo encarceló",
+    "Lo azotó",
+    "Lo perdonó llorando"
+   ]
+  },
+  {
+   "id": "LC16-F05",
+   "dif": "facil",
+   "ref": "Lc 16:10",
+   "pregunta": "¿En qué es fiel también el que es fiel en lo muy poco?",
+   "explicacion": "Lo mismo pasa con el injusto.",
+   "verificar": [
+    {
+     "ref": "16:10",
+     "contiene": [
+      "El que es fiel en lo muy poco, también en lo más es fiel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En lo más",
+    "En lo oculto",
+    "En lo ajeno",
+    "En nada"
+   ]
+  },
+  {
+   "id": "LC16-F06",
+   "dif": "facil",
+   "ref": "Lc 16:13",
+   "pregunta": "¿A cuántos señores no puede servir un siervo?",
+   "explicacion": "Amaría a uno y aborrecería al otro.",
+   "verificar": [
+    {
+     "ref": "16:13",
+     "contiene": [
+      "Ningún siervo puede servir a dos señores"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A dos",
+    "A uno",
+    "A tres",
+    "A diez"
+   ]
+  },
+  {
+   "id": "LC16-F07",
+   "dif": "facil",
+   "ref": "Lc 16:13",
+   "pregunta": "¿A qué no se puede servir junto con Dios?",
+   "explicacion": "Los fariseos se burlaron al oírlo.",
+   "verificar": [
+    {
+     "ref": "16:13",
+     "contiene": [
+      "No podéis servir a Dios y a las riquezas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A las riquezas",
+    "A los padres",
+    "A los reyes",
+    "A los pobres"
+   ]
+  },
+  {
+   "id": "LC16-F08",
+   "dif": "facil",
+   "ref": "Lc 16:19",
+   "pregunta": "¿De qué color era la ropa del rico?",
+   "explicacion": "También vestía lino fino.",
+   "verificar": [
+    {
+     "ref": "16:19",
+     "contiene": [
+      "se vestía de púrpura y de lino fino"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De púrpura",
+    "De blanco",
+    "De negro",
+    "De azul"
+   ]
+  },
+  {
+   "id": "LC16-F09",
+   "dif": "facil",
+   "ref": "Lc 16:20",
+   "pregunta": "¿Cómo se llamaba el mendigo de la puerta del rico?",
+   "explicacion": "Estaba lleno de llagas.",
+   "verificar": [
+    {
+     "ref": "16:20",
+     "contiene": [
+      "un mendigo llamado Lázaro"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "lazaro"
+   ],
+   "mostrar": "Lázaro"
+  },
+  {
+   "id": "LC16-F10",
+   "dif": "facil",
+   "ref": "Lc 16:20",
+   "pregunta": "¿De qué estaba lleno el mendigo?",
+   "explicacion": "Estaba echado a la puerta del rico.",
+   "verificar": [
+    {
+     "ref": "16:20",
+     "contiene": [
+      "echado a la puerta de aquél, lleno de llagas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De llagas",
+    "De polvo",
+    "De riquezas",
+    "De ira"
+   ]
+  },
+  {
+   "id": "LC16-F11",
+   "dif": "facil",
+   "ref": "Lc 16:21",
+   "pregunta": "¿Qué animales lamían las llagas del mendigo?",
+   "explicacion": "Él deseaba saciarse de unas migajas.",
+   "verificar": [
+    {
+     "ref": "16:21",
+     "contiene": [
+      "aun los perros venían y le lamían las llagas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "perros",
+    "los perros"
+   ],
+   "mostrar": "Los perros"
+  },
+  {
+   "id": "LC16-F12",
+   "dif": "facil",
+   "ref": "Lc 16:21",
+   "pregunta": "¿Con qué ansiaba saciarse el mendigo?",
+   "explicacion": "Caían de la mesa.",
+   "verificar": [
+    {
+     "ref": "16:21",
+     "contiene": [
+      "ansiaba saciarse de las migajas que caían de la mesa del rico"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con las migajas del rico",
+    "Con las algarrobas de los cerdos",
+    "Con espigas del campo",
+    "Con los panes del templo"
+   ]
+  },
+  {
+   "id": "LC16-F13",
+   "dif": "facil",
+   "ref": "Lc 16:22",
+   "pregunta": "¿Quiénes llevaron al mendigo cuando murió?",
+   "explicacion": "El rico también murió.",
+   "verificar": [
+    {
+     "ref": "16:22",
+     "contiene": [
+      "fue llevado por los ángeles"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los ángeles",
+    "Los perros",
+    "Sus hermanos",
+    "Los siervos del rico"
+   ]
+  },
+  {
+   "id": "LC16-F14",
+   "dif": "facil",
+   "ref": "Lc 16:22",
+   "pregunta": "¿Al seno de quién fue llevado el mendigo?",
+   "explicacion": "Allí lo vio el rico de lejos.",
+   "verificar": [
+    {
+     "ref": "16:22",
+     "contiene": [
+      "al seno de Abraham"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Abraham",
+    "De Moisés",
+    "De David",
+    "De Jacob"
+   ]
+  },
+  {
+   "id": "LC16-F15",
+   "dif": "facil",
+   "ref": "Lc 16:23",
+   "pregunta": "¿Dónde alzó sus ojos el rico después de morir?",
+   "explicacion": "Estaba en tormentos.",
+   "verificar": [
+    {
+     "ref": "16:23",
+     "contiene": [
+      "en el Hades alzó sus ojos, estando en tormentos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el Hades",
+    "En el templo",
+    "En el desierto",
+    "En el mar"
+   ]
+  },
+  {
+   "id": "LC16-F16",
+   "dif": "facil",
+   "ref": "Lc 16:24",
+   "pregunta": "¿Qué pidió el rico que Lázaro mojase en agua?",
+   "explicacion": "Quería refrescar su lengua.",
+   "verificar": [
+    {
+     "ref": "16:24",
+     "contiene": [
+      "moje la punta de su dedo en agua"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La punta de su dedo",
+    "Su manto",
+    "Un paño",
+    "Un pan"
+   ]
+  },
+  {
+   "id": "LC16-F17",
+   "dif": "facil",
+   "ref": "Lc 16:25",
+   "pregunta": "¿Cómo estaba Lázaro después de su muerte, según Abraham?",
+   "explicacion": "El rico, en cambio, sufría.",
+   "verificar": [
+    {
+     "ref": "16:25",
+     "contiene": [
+      "éste es consolado aquí, y tú atormentado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Consolado",
+    "Dormido",
+    "Olvidado",
+    "Atormentado"
+   ]
+  },
+  {
+   "id": "LC16-F18",
+   "dif": "facil",
+   "ref": "Lc 16:26",
+   "pregunta": "¿Qué había puesto entre el rico y Lázaro?",
+   "explicacion": "Nadie podía pasar.",
+   "verificar": [
+    {
+     "ref": "16:26",
+     "contiene": [
+      "una gran sima está puesta entre nosotros y vosotros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Una gran sima",
+    "Un río de fuego",
+    "Un muro alto",
+    "Una puerta cerrada"
+   ]
+  },
+  {
+   "id": "LC16-F19",
+   "dif": "facil",
+   "ref": "Lc 16:27",
+   "pregunta": "¿A dónde pidió el rico que enviaran a Lázaro?",
+   "explicacion": "Quería avisar a los suyos.",
+   "verificar": [
+    {
+     "ref": "16:27",
+     "contiene": [
+      "que le envíes a la casa de mi padre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A la casa de su padre",
+    "Al templo",
+    "A la ciudad de David",
+    "A la casa de su mujer"
+   ]
+  },
+  {
+   "id": "LC16-F20",
+   "dif": "facil",
+   "ref": "Lc 16:29",
+   "pregunta": "¿A quiénes debían oír los hermanos del rico?",
+   "explicacion": "Ya los tenían, dijo Abraham.",
+   "verificar": [
+    {
+     "ref": "16:29",
+     "contiene": [
+      "A Moisés y a los profetas tienen; óiganlos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A Moisés y a los profetas",
+    "A los ángeles",
+    "A los sacerdotes",
+    "A los reyes"
+   ]
+  },
+  {
+   "id": "LC16-F21",
+   "dif": "facil",
+   "ref": "Lc 16:14",
+   "pregunta": "¿Qué dice Lucas de los fariseos que se burlaban de Jesús?",
+   "explicacion": "Habían oído lo que dijo de las riquezas.",
+   "verificar": [
+    {
+     "ref": "16:14",
+     "contiene": [
+      "los fariseos, que eran avaros, y se burlaban de él"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que eran avaros",
+    "Que eran jóvenes",
+    "Que eran pobres",
+    "Que eran extranjeros"
+   ]
+  },
+  {
+   "id": "LC16-D01",
+   "dif": "dificil",
+   "ref": "Lc 16:3",
+   "pregunta": "¿Qué le daba vergüenza al mayordomo?",
+   "explicacion": "Se preguntaba qué haría sin su puesto.",
+   "verificar": [
+    {
+     "ref": "16:3",
+     "contiene": [
+      "mendigar, me da vergüenza"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Mendigar",
+    "Cavar",
+    "Robar",
+    "Llorar"
+   ]
+  },
+  {
+   "id": "LC16-D02",
+   "dif": "dificil",
+   "ref": "Lc 16:3",
+   "pregunta": "¿Qué dijo el mayordomo que no podía hacer?",
+   "explicacion": "Buscaba cómo vivir sin su cargo.",
+   "verificar": [
+    {
+     "ref": "16:3",
+     "contiene": [
+      "Cavar, no puedo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cavar",
+    "Leer",
+    "Contar",
+    "Viajar"
+   ]
+  },
+  {
+   "id": "LC16-D03",
+   "dif": "dificil",
+   "ref": "Lc 16:6",
+   "pregunta": "¿Qué debía el primer deudor?",
+   "explicacion": "El mayordomo le rebajó la cuenta.",
+   "verificar": [
+    {
+     "ref": "16:6",
+     "contiene": [
+      "Él dijo: Cien barriles de aceite"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cien barriles de aceite",
+    "Cien medidas de trigo",
+    "Cincuenta odres de vino",
+    "Quinientos denarios"
+   ]
+  },
+  {
+   "id": "LC16-D04",
+   "dif": "dificil",
+   "ref": "Lc 16:6",
+   "pregunta": "¿Qué cantidad escribió el primer deudor en su nueva cuenta? (escribe el número)",
+   "explicacion": "Era la mitad de lo que debía.",
+   "verificar": [
+    {
+     "ref": "16:6",
+     "contiene": [
+      "siéntate pronto, y escribe cincuenta"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cincuenta",
+    "50"
+   ],
+   "mostrar": "Cincuenta"
+  },
+  {
+   "id": "LC16-D05",
+   "dif": "dificil",
+   "ref": "Lc 16:7",
+   "pregunta": "¿Qué debía el segundo deudor?",
+   "explicacion": "Eran cien medidas.",
+   "verificar": [
+    {
+     "ref": "16:7",
+     "contiene": [
+      "Cien medidas de trigo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Trigo",
+    "Vino",
+    "Ganado",
+    "Plata"
+   ]
+  },
+  {
+   "id": "LC16-D06",
+   "dif": "dificil",
+   "ref": "Lc 16:7",
+   "pregunta": "¿Qué cantidad tuvo que escribir el segundo deudor? (escribe el número)",
+   "explicacion": "Debía cien medidas.",
+   "verificar": [
+    {
+     "ref": "16:7",
+     "contiene": [
+      "Toma tu cuenta, y escribe ochenta"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ochenta",
+    "80"
+   ],
+   "mostrar": "Ochenta"
+  },
+  {
+   "id": "LC16-D07",
+   "dif": "dificil",
+   "ref": "Lc 16:8",
+   "pregunta": "¿Quiénes son más sagaces con sus semejantes que los hijos de luz?",
+   "explicacion": "Jesús lo comentó tras la parábola.",
+   "verificar": [
+    {
+     "ref": "16:8",
+     "contiene": [
+      "los hijos de este siglo son más sagaces"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los hijos de este siglo",
+    "Los hijos de Leví",
+    "Los hijos de los profetas",
+    "Los hijos de la resurrección"
+   ]
+  },
+  {
+   "id": "LC16-D08",
+   "dif": "dificil",
+   "ref": "Lc 16:9",
+   "pregunta": "¿Por medio de qué invitó Jesús a ganar amigos?",
+   "explicacion": "Así serían recibidos en las moradas eternas.",
+   "verificar": [
+    {
+     "ref": "16:9",
+     "contiene": [
+      "Ganad amigos por medio de las riquezas injustas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De las riquezas injustas",
+    "De las buenas palabras",
+    "De los milagros",
+    "De los banquetes"
+   ]
+  },
+  {
+   "id": "LC16-D09",
+   "dif": "dificil",
+   "ref": "Lc 16:9",
+   "pregunta": "¿Cómo se llaman los lugares donde serán recibidos los que ganen amigos?",
+   "explicacion": "Sucederá cuando falten las riquezas.",
+   "verificar": [
+    {
+     "ref": "16:9",
+     "contiene": [
+      "os reciban en las moradas eternas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Moradas eternas",
+    "Atrios santos",
+    "Ciudades de refugio",
+    "Tiendas de paz"
+   ]
+  },
+  {
+   "id": "LC16-D10",
+   "dif": "dificil",
+   "ref": "Lc 16:12",
+   "pregunta": "¿En qué hay que ser fiel para recibir lo que es de uno?",
+   "explicacion": "Jesús lo planteó como una pregunta.",
+   "verificar": [
+    {
+     "ref": "16:12",
+     "contiene": [
+      "si en lo ajeno no fuisteis fieles, ¿quién os dará lo que es vuestro?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En lo ajeno",
+    "En lo secreto",
+    "En lo antiguo",
+    "En lo difícil"
+   ]
+  },
+  {
+   "id": "LC16-D11",
+   "dif": "dificil",
+   "ref": "Lc 16:15",
+   "pregunta": "¿Qué es ante Dios lo que los hombres tienen por sublime?",
+   "explicacion": "Dios conoce los corazones.",
+   "verificar": [
+    {
+     "ref": "16:15",
+     "contiene": [
+      "delante de Dios es abominación"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Abominación",
+    "Sabiduría",
+    "Vanidad",
+    "Ofrenda"
+   ]
+  },
+  {
+   "id": "LC16-D12",
+   "dif": "dificil",
+   "ref": "Lc 16:16",
+   "pregunta": "¿Hasta quién eran la ley y los profetas?",
+   "explicacion": "Desde entonces se anuncia el reino de Dios.",
+   "verificar": [
+    {
+     "ref": "16:16",
+     "contiene": [
+      "La ley y los profetas eran hasta Juan"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hasta Juan",
+    "Hasta Elías",
+    "Hasta David",
+    "Hasta Malaquías"
+   ]
+  },
+  {
+   "id": "LC16-D13",
+   "dif": "dificil",
+   "ref": "Lc 16:17",
+   "pregunta": "¿Qué parte mínima de la ley no se frustrará? (una palabra)",
+   "explicacion": "Antes pasarían el cielo y la tierra.",
+   "verificar": [
+    {
+     "ref": "16:17",
+     "contiene": [
+      "que se frustre una tilde de la ley"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tilde",
+    "una tilde"
+   ],
+   "mostrar": "Una tilde"
+  },
+  {
+   "id": "LC16-D14",
+   "dif": "dificil",
+   "ref": "Lc 16:18",
+   "pregunta": "¿Qué comete el que repudia a su mujer y se casa con otra?",
+   "explicacion": "Lo mismo dijo del que se casa con la repudiada.",
+   "verificar": [
+    {
+     "ref": "16:18",
+     "contiene": [
+      "Todo el que repudia a su mujer, y se casa con otra, adultera"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Adulterio",
+    "Hurto",
+    "Falso testimonio",
+    "Idolatría"
+   ]
+  },
+  {
+   "id": "LC16-D15",
+   "dif": "dificil",
+   "ref": "Lc 16:19",
+   "pregunta": "¿Con qué frecuencia hacía banquete el rico?",
+   "explicacion": "Lo hacía con esplendidez.",
+   "verificar": [
+    {
+     "ref": "16:19",
+     "contiene": [
+      "hacía cada día banquete con esplendidez"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cada día",
+    "Cada semana",
+    "En las fiestas",
+    "Una vez al año"
+   ]
+  },
+  {
+   "id": "LC16-D16",
+   "dif": "dificil",
+   "ref": "Lc 16:22",
+   "pregunta": "¿Qué se dice del rico cuando murió?",
+   "explicacion": "El mendigo murió antes que él.",
+   "verificar": [
+    {
+     "ref": "16:22",
+     "contiene": [
+      "murió también el rico, y fue sepultado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que fue sepultado",
+    "Que fue llorado por todos",
+    "Que fue embalsamado",
+    "Que fue olvidado"
+   ]
+  },
+  {
+   "id": "LC16-D17",
+   "dif": "dificil",
+   "ref": "Lc 16:24",
+   "pregunta": "¿Qué quería el rico que le refrescaran?",
+   "explicacion": "Decía estar atormentado en la llama.",
+   "verificar": [
+    {
+     "ref": "16:24",
+     "contiene": [
+      "refresque mi lengua"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La lengua",
+    "Las manos",
+    "Los pies",
+    "Los ojos"
+   ]
+  },
+  {
+   "id": "LC16-D18",
+   "dif": "dificil",
+   "ref": "Lc 16:28",
+   "pregunta": "¿Cuántos hermanos tenía el rico? (escribe el número)",
+   "explicacion": "No quería que fueran a aquel lugar.",
+   "verificar": [
+    {
+     "ref": "16:28",
+     "contiene": [
+      "porque tengo cinco hermanos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cinco",
+    "5",
+    "cinco hermanos",
+    "5 hermanos"
+   ],
+   "mostrar": "Cinco"
+  },
+  {
+   "id": "LC16-D19",
+   "dif": "dificil",
+   "ref": "Lc 16:30",
+   "pregunta": "¿Qué creía el rico que haría arrepentirse a sus hermanos?",
+   "explicacion": "Abraham no estuvo de acuerdo.",
+   "verificar": [
+    {
+     "ref": "16:30",
+     "contiene": [
+      "si alguno fuere a ellos de entre los muertos, se arrepentirán"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que alguien fuera a ellos de entre los muertos",
+    "Que perdieran sus riquezas",
+    "Que leyeran una carta suya",
+    "Que vieran un ángel"
+   ]
+  },
+  {
+   "id": "LC16-D20",
+   "dif": "dificil",
+   "ref": "Lc 16:31",
+   "pregunta": "¿Qué respondió Abraham sobre los que no oyen a Moisés y a los profetas?",
+   "explicacion": "Así termina la conversación con el rico.",
+   "verificar": [
+    {
+     "ref": "16:31",
+     "contiene": [
+      "tampoco se persuadirán aunque alguno se levantare de los muertos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tampoco creerían a un resucitado",
+    "Serían perdonados al final",
+    "Recibirían otra señal",
+    "Debían ir al templo"
+   ]
+  },
+  {
+   "id": "LC16-D21",
+   "dif": "dificil",
+   "ref": "Lc 16:25",
+   "pregunta": "¿Qué había recibido Lázaro en su vida, según Abraham?",
+   "explicacion": "El rico había recibido lo contrario.",
+   "verificar": [
+    {
+     "ref": "16:25",
+     "contiene": [
+      "recibiste tus bienes en tu vida, y Lázaro también males"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Males",
+    "Bienes",
+    "Honores",
+    "Promesas"
+   ]
+  }
+ ]
+}

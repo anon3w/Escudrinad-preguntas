@@ -1,0 +1,930 @@
+{
+ "libro": "Lucas",
+ "nivel": "Lucas 12",
+ "titulo": "El rico necio y los siervos vigilantes",
+ "capitulos": [
+  12
+ ],
+ "preguntas": [
+  {
+   "id": "LC12-F01",
+   "dif": "facil",
+   "ref": "Lc 12:1",
+   "pregunta": "¿Qué es la levadura de los fariseos?",
+   "explicacion": "Jesús advirtió primero a sus discípulos.",
+   "verificar": [
+    {
+     "ref": "12:1",
+     "contiene": [
+      "la levadura de los fariseos, que es la hipocresía"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La hipocresía",
+    "La riqueza",
+    "La pereza",
+    "La sabiduría"
+   ]
+  },
+  {
+   "id": "LC12-F02",
+   "dif": "facil",
+   "ref": "Lc 12:7",
+   "pregunta": "¿Qué está todo contado, según Jesús?",
+   "explicacion": "Quería que no temieran.",
+   "verificar": [
+    {
+     "ref": "12:7",
+     "contiene": [
+      "los cabellos de vuestra cabeza están todos contados"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los cabellos de la cabeza",
+    "Las estrellas del cielo",
+    "Las palabras de la ley",
+    "Los granos de arena"
+   ]
+  },
+  {
+   "id": "LC12-F03",
+   "dif": "facil",
+   "ref": "Lc 12:7",
+   "pregunta": "¿Más que qué valen los discípulos?",
+   "explicacion": "Dios no olvida ni a uno de esos animales.",
+   "verificar": [
+    {
+     "ref": "12:7",
+     "contiene": [
+      "más valéis vosotros que muchos pajarillos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que muchos pajarillos",
+    "Que todo el oro",
+    "Que los reyes",
+    "Que mil ovejas"
+   ]
+  },
+  {
+   "id": "LC12-F04",
+   "dif": "facil",
+   "ref": "Lc 12:12",
+   "pregunta": "¿Quién enseñará a los discípulos lo que deben decir ante las autoridades?",
+   "explicacion": "No debían preocuparse por la respuesta.",
+   "verificar": [
+    {
+     "ref": "12:12",
+     "contiene": [
+      "el Espíritu Santo os enseñará en la misma hora lo que debáis decir"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El Espíritu Santo",
+    "Un ángel",
+    "Un escriba",
+    "El sumo sacerdote"
+   ]
+  },
+  {
+   "id": "LC12-F05",
+   "dif": "facil",
+   "ref": "Lc 12:13",
+   "pregunta": "¿Qué quería uno de la multitud que su hermano partiera con él?",
+   "explicacion": "Jesús respondió que no era su juez.",
+   "verificar": [
+    {
+     "ref": "12:13",
+     "contiene": [
+      "di a mi hermano que parta conmigo la herencia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La herencia",
+    "El pan",
+    "El trabajo",
+    "La casa del padre"
+   ]
+  },
+  {
+   "id": "LC12-F06",
+   "dif": "facil",
+   "ref": "Lc 12:15",
+   "pregunta": "¿De qué hay que guardarse, según Jesús, ante los bienes?",
+   "explicacion": "La vida no consiste en lo que se posee.",
+   "verificar": [
+    {
+     "ref": "12:15",
+     "contiene": [
+      "guardaos de toda avaricia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De toda avaricia",
+    "De todo trabajo",
+    "De todo descanso",
+    "De toda limosna"
+   ]
+  },
+  {
+   "id": "LC12-F07",
+   "dif": "facil",
+   "ref": "Lc 12:18",
+   "pregunta": "¿Qué decidió derribar el rico de la parábola?",
+   "explicacion": "Los haría mayores para guardar sus frutos.",
+   "verificar": [
+    {
+     "ref": "12:18",
+     "contiene": [
+      "derribaré mis graneros, y los edificaré mayores"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sus graneros",
+    "Sus viñas",
+    "Sus muros",
+    "Sus ídolos"
+   ]
+  },
+  {
+   "id": "LC12-F08",
+   "dif": "facil",
+   "ref": "Lc 12:20",
+   "pregunta": "¿Qué palabra usó Dios para llamar al rico de la parábola?",
+   "explicacion": "Aquella noche le pedirían el alma.",
+   "verificar": [
+    {
+     "ref": "12:20",
+     "contiene": [
+      "Pero Dios le dijo: Necio"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "necio"
+   ],
+   "mostrar": "Necio"
+  },
+  {
+   "id": "LC12-F09",
+   "dif": "facil",
+   "ref": "Lc 12:24",
+   "pregunta": "¿Qué aves puso Jesús como ejemplo de que Dios las alimenta?",
+   "explicacion": "No tienen despensa ni granero.",
+   "verificar": [
+    {
+     "ref": "12:24",
+     "contiene": [
+      "Considerad los cuervos, que ni siembran, ni siegan"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los cuervos",
+    "Las águilas",
+    "Las palomas",
+    "Las golondrinas"
+   ]
+  },
+  {
+   "id": "LC12-F10",
+   "dif": "facil",
+   "ref": "Lc 12:27",
+   "pregunta": "¿Qué flores se visten mejor que Salomón?",
+   "explicacion": "No trabajan ni hilan.",
+   "verificar": [
+    {
+     "ref": "12:27",
+     "contiene": [
+      "Considerad los lirios, cómo crecen"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los lirios",
+    "Las rosas",
+    "Las flores del almendro",
+    "Las violetas"
+   ]
+  },
+  {
+   "id": "LC12-F11",
+   "dif": "facil",
+   "ref": "Lc 12:31",
+   "pregunta": "¿Qué hay que buscar para que lo demás sea añadido?",
+   "explicacion": "El Padre sabe lo que necesitamos.",
+   "verificar": [
+    {
+     "ref": "12:31",
+     "contiene": [
+      "buscad el reino de Dios, y todas estas cosas os serán añadidas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El reino de Dios",
+    "La sabiduría de Salomón",
+    "La paz con los hombres",
+    "El favor de los reyes"
+   ]
+  },
+  {
+   "id": "LC12-F12",
+   "dif": "facil",
+   "ref": "Lc 12:32",
+   "pregunta": "¿Cómo llamó Jesús a sus discípulos al decirles que no temieran?",
+   "explicacion": "Al Padre le ha placido darles el reino.",
+   "verificar": [
+    {
+     "ref": "12:32",
+     "contiene": [
+      "No temáis, manada pequeña"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Manada pequeña",
+    "Pueblo grande",
+    "Raza escogida",
+    "Casa rebelde"
+   ]
+  },
+  {
+   "id": "LC12-F13",
+   "dif": "facil",
+   "ref": "Lc 12:34",
+   "pregunta": "¿Qué parte de nosotros estará donde esté nuestro tesoro?",
+   "explicacion": "Jesús invitó a tener tesoro en los cielos.",
+   "verificar": [
+    {
+     "ref": "12:34",
+     "contiene": [
+      "donde está vuestro tesoro, allí estará también vuestro corazón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "corazon",
+    "el corazon",
+    "nuestro corazon",
+    "vuestro corazon"
+   ],
+   "mostrar": "El corazón"
+  },
+  {
+   "id": "LC12-F14",
+   "dif": "facil",
+   "ref": "Lc 12:35",
+   "pregunta": "¿Cómo deben estar las lámparas de los que esperan?",
+   "explicacion": "Los lomos deben estar ceñidos.",
+   "verificar": [
+    {
+     "ref": "12:35",
+     "contiene": [
+      "vuestras lámparas encendidas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Encendidas",
+    "Apagadas",
+    "Escondidas",
+    "Colgadas"
+   ]
+  },
+  {
+   "id": "LC12-F15",
+   "dif": "facil",
+   "ref": "Lc 12:36",
+   "pregunta": "¿De dónde regresa el señor al que aguardan sus siervos?",
+   "explicacion": "Deben abrirle en cuanto llame.",
+   "verificar": [
+    {
+     "ref": "12:36",
+     "contiene": [
+      "aguardan a que su señor regrese de las bodas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De las bodas",
+    "De la guerra",
+    "Del templo",
+    "Del mercado"
+   ]
+  },
+  {
+   "id": "LC12-F16",
+   "dif": "facil",
+   "ref": "Lc 12:39",
+   "pregunta": "¿Quién viene sin que el padre de familia sepa la hora?",
+   "explicacion": "Si lo supiera, velaría.",
+   "verificar": [
+    {
+     "ref": "12:39",
+     "contiene": [
+      "a qué hora el ladrón había de venir"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El ladrón",
+    "El mendigo",
+    "El recaudador",
+    "El médico"
+   ]
+  },
+  {
+   "id": "LC12-F17",
+   "dif": "facil",
+   "ref": "Lc 12:40",
+   "pregunta": "¿Cuándo vendrá el Hijo del Hombre?",
+   "explicacion": "Por eso hay que estar preparados.",
+   "verificar": [
+    {
+     "ref": "12:40",
+     "contiene": [
+      "a la hora que no penséis, el Hijo del Hombre vendrá"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A la hora que no pensemos",
+    "Al terminar la siega",
+    "Al comenzar la pascua",
+    "Al cumplirse cuarenta años"
+   ]
+  },
+  {
+   "id": "LC12-F18",
+   "dif": "facil",
+   "ref": "Lc 12:41",
+   "pregunta": "¿Qué discípulo preguntó a Jesús si la parábola era solo para ellos?",
+   "explicacion": "Jesús le respondió hablando de un mayordomo.",
+   "verificar": [
+    {
+     "ref": "12:41",
+     "contiene": [
+      "Entonces Pedro le dijo: Señor, ¿dices esta parábola a nosotros"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "pedro"
+   ],
+   "mostrar": "Pedro"
+  },
+  {
+   "id": "LC12-F19",
+   "dif": "facil",
+   "ref": "Lc 12:48",
+   "pregunta": "¿Qué se pedirá a quien se le ha dado mucho?",
+   "explicacion": "Lo dijo hablando de siervos que conocen o no la voluntad de su señor.",
+   "verificar": [
+    {
+     "ref": "12:48",
+     "contiene": [
+      "a todo aquel a quien se haya dado mucho, mucho se le demandará"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Mucho",
+    "Poco",
+    "Nada",
+    "Lo mismo que a todos"
+   ]
+  },
+  {
+   "id": "LC12-F20",
+   "dif": "facil",
+   "ref": "Lc 12:51",
+   "pregunta": "¿Qué dijo Jesús que había venido a dar, en vez de paz en la tierra?",
+   "explicacion": "Habría división hasta en las familias.",
+   "verificar": [
+    {
+     "ref": "12:51",
+     "contiene": [
+      "Os digo: No, sino disensión"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Disensión",
+    "Riqueza",
+    "Silencio",
+    "Descanso"
+   ]
+  },
+  {
+   "id": "LC12-F21",
+   "dif": "facil",
+   "ref": "Lc 12:54",
+   "pregunta": "¿Qué anuncia la nube que sale del poniente?",
+   "explicacion": "La gente sabía interpretar el aspecto del cielo.",
+   "verificar": [
+    {
+     "ref": "12:54",
+     "contiene": [
+      "Cuando veis la nube que sale del poniente, luego decís: Agua viene"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Agua",
+    "Calor",
+    "Viento",
+    "Frío"
+   ]
+  },
+  {
+   "id": "LC12-D01",
+   "dif": "dificil",
+   "ref": "Lc 12:1",
+   "pregunta": "¿Qué ocurría en la multitud cuando Jesús habló de la levadura?",
+   "explicacion": "Se habían juntado por millares.",
+   "verificar": [
+    {
+     "ref": "12:1",
+     "contiene": [
+      "tanto que unos a otros se atropellaban"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se atropellaban unos a otros",
+    "Se dormían en el suelo",
+    "Se marchaban a sus casas",
+    "Se burlaban de él"
+   ]
+  },
+  {
+   "id": "LC12-D02",
+   "dif": "dificil",
+   "ref": "Lc 12:3",
+   "pregunta": "¿Dónde se proclamará lo hablado al oído?",
+   "explicacion": "Nada hay oculto que no haya de saberse.",
+   "verificar": [
+    {
+     "ref": "12:3",
+     "contiene": [
+      "se proclamará en las azoteas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En las azoteas",
+    "En las sinagogas",
+    "En los caminos",
+    "En los montes"
+   ]
+  },
+  {
+   "id": "LC12-D03",
+   "dif": "dificil",
+   "ref": "Lc 12:5",
+   "pregunta": "¿A quién hay que temer, según Jesús?",
+   "explicacion": "No hay que temer a quienes solo pueden matar el cuerpo.",
+   "verificar": [
+    {
+     "ref": "12:5",
+     "contiene": [
+      "tiene poder de echar en el infierno"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al que puede echar en el infierno",
+    "Al que mata el cuerpo",
+    "Al que cobra los tributos",
+    "Al que gobierna la ciudad"
+   ]
+  },
+  {
+   "id": "LC12-D04",
+   "dif": "dificil",
+   "ref": "Lc 12:6",
+   "pregunta": "¿Cuántos pajarillos se venden por dos cuartos? (escribe el número)",
+   "explicacion": "Ni uno de ellos está olvidado delante de Dios.",
+   "verificar": [
+    {
+     "ref": "12:6",
+     "contiene": [
+      "¿No se venden cinco pajarillos por dos cuartos?"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cinco",
+    "5",
+    "cinco pajarillos"
+   ],
+   "mostrar": "Cinco"
+  },
+  {
+   "id": "LC12-D05",
+   "dif": "dificil",
+   "ref": "Lc 12:8",
+   "pregunta": "¿Delante de quiénes confesará el Hijo del Hombre al que le confiese?",
+   "explicacion": "El que le niegue será negado también allí.",
+   "verificar": [
+    {
+     "ref": "12:8",
+     "contiene": [
+      "el Hijo del Hombre le confesará delante de los ángeles de Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De los ángeles de Dios",
+    "De los reyes",
+    "De los doce apóstoles",
+    "De los profetas"
+   ]
+  },
+  {
+   "id": "LC12-D06",
+   "dif": "dificil",
+   "ref": "Lc 12:10",
+   "pregunta": "¿Contra quién es la blasfemia que no será perdonada?",
+   "explicacion": "Hablar contra el Hijo del Hombre sí puede ser perdonado.",
+   "verificar": [
+    {
+     "ref": "12:10",
+     "contiene": [
+      "al que blasfemare contra el Espíritu Santo, no le será perdonado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Contra el Espíritu Santo",
+    "Contra el Hijo del Hombre",
+    "Contra los ángeles",
+    "Contra Moisés"
+   ]
+  },
+  {
+   "id": "LC12-D07",
+   "dif": "dificil",
+   "ref": "Lc 12:14",
+   "pregunta": "¿Qué dijo Jesús que nadie le había puesto sobre los hermanos?",
+   "explicacion": "Uno le pedía que interviniera en un reparto.",
+   "verificar": [
+    {
+     "ref": "12:14",
+     "contiene": [
+      "¿quién me ha puesto sobre vosotros como juez o partidor?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Juez o partidor",
+    "Rey o sacerdote",
+    "Maestro o profeta",
+    "Testigo o escriba"
+   ]
+  },
+  {
+   "id": "LC12-D08",
+   "dif": "dificil",
+   "ref": "Lc 12:17",
+   "pregunta": "¿Qué problema tenía el rico de la parábola?",
+   "explicacion": "Su heredad había producido mucho.",
+   "verificar": [
+    {
+     "ref": "12:17",
+     "contiene": [
+      "no tengo dónde guardar mis frutos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No tenía dónde guardar sus frutos",
+    "No tenía siervos",
+    "No tenía agua para el campo",
+    "No tenía herederos"
+   ]
+  },
+  {
+   "id": "LC12-D09",
+   "dif": "dificil",
+   "ref": "Lc 12:19",
+   "pregunta": "¿A quién hablaba el rico al decir «repósate, come, bebe, regocíjate»?",
+   "explicacion": "Creía tener bienes para muchos años.",
+   "verificar": [
+    {
+     "ref": "12:19",
+     "contiene": [
+      "diré a mi alma: Alma, muchos bienes tienes guardados"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A su alma",
+    "A su hijo",
+    "A su siervo",
+    "A su mujer"
+   ]
+  },
+  {
+   "id": "LC12-D10",
+   "dif": "dificil",
+   "ref": "Lc 12:25",
+   "pregunta": "¿Qué medida no puede nadie añadir a su estatura con afanarse?",
+   "explicacion": "Jesús mostraba así la inutilidad del afán.",
+   "verificar": [
+    {
+     "ref": "12:25",
+     "contiene": [
+      "podrá con afanarse añadir a su estatura un codo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "codo",
+    "un codo"
+   ],
+   "mostrar": "Un codo"
+  },
+  {
+   "id": "LC12-D11",
+   "dif": "dificil",
+   "ref": "Lc 12:28",
+   "pregunta": "¿A dónde es echada mañana la hierba del campo?",
+   "explicacion": "Aun así, Dios la viste.",
+   "verificar": [
+    {
+     "ref": "12:28",
+     "contiene": [
+      "mañana es echada al horno"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al horno",
+    "Al río",
+    "Al camino",
+    "Al establo"
+   ]
+  },
+  {
+   "id": "LC12-D12",
+   "dif": "dificil",
+   "ref": "Lc 12:33",
+   "pregunta": "¿Qué no destruye el tesoro en los cielos, además de que no llega el ladrón?",
+   "explicacion": "Jesús invitó a dar limosna.",
+   "verificar": [
+    {
+     "ref": "12:33",
+     "contiene": [
+      "donde ladrón no llega, ni polilla destruye"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La polilla",
+    "El fuego",
+    "La langosta",
+    "El agua"
+   ]
+  },
+  {
+   "id": "LC12-D13",
+   "dif": "dificil",
+   "ref": "Lc 12:37",
+   "pregunta": "¿Qué hará el señor con los siervos que halle velando?",
+   "explicacion": "Se ceñirá para ello.",
+   "verificar": [
+    {
+     "ref": "12:37",
+     "contiene": [
+      "hará que se sienten a la mesa, y vendrá a servirles"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Les servirá a la mesa",
+    "Les dará la libertad",
+    "Les pagará doble",
+    "Les repartirá tierras"
+   ]
+  },
+  {
+   "id": "LC12-D14",
+   "dif": "dificil",
+   "ref": "Lc 12:38",
+   "pregunta": "¿Qué vigilias menciona Jesús al hablar del regreso del señor?",
+   "explicacion": "Bienaventurados los siervos hallados velando.",
+   "verificar": [
+    {
+     "ref": "12:38",
+     "contiene": [
+      "aunque venga a la segunda vigilia, y aunque venga a la tercera vigilia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La segunda y la tercera",
+    "La primera y la segunda",
+    "La primera y la cuarta",
+    "La tercera y la cuarta"
+   ]
+  },
+  {
+   "id": "LC12-D15",
+   "dif": "dificil",
+   "ref": "Lc 12:45",
+   "pregunta": "¿Qué hace el mal siervo al pensar que su señor tarda?",
+   "explicacion": "También come, bebe y se embriaga.",
+   "verificar": [
+    {
+     "ref": "12:45",
+     "contiene": [
+      "comenzare a golpear a los criados y a las criadas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Golpea a los criados",
+    "Huye con el dinero",
+    "Vende la casa",
+    "Entierra los bienes"
+   ]
+  },
+  {
+   "id": "LC12-D16",
+   "dif": "dificil",
+   "ref": "Lc 12:47",
+   "pregunta": "¿Qué recibirá el siervo que conocía la voluntad de su señor y no la hizo?",
+   "explicacion": "El que no la conocía será castigado menos.",
+   "verificar": [
+    {
+     "ref": "12:47",
+     "contiene": [
+      "recibirá muchos azotes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Muchos azotes",
+    "Pocos azotes",
+    "Una multa",
+    "El destierro"
+   ]
+  },
+  {
+   "id": "LC12-D17",
+   "dif": "dificil",
+   "ref": "Lc 12:49",
+   "pregunta": "¿Qué vino Jesús a echar en la tierra, según Lucas 12?",
+   "explicacion": "Lo dijo antes de hablar de un bautismo.",
+   "verificar": [
+    {
+     "ref": "12:49",
+     "contiene": [
+      "Fuego vine a echar en la tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Fuego",
+    "Semilla",
+    "Agua",
+    "Sal"
+   ]
+  },
+  {
+   "id": "LC12-D18",
+   "dif": "dificil",
+   "ref": "Lc 12:52",
+   "pregunta": "¿Cuántos de una familia estarían divididos? (escribe el número)",
+   "explicacion": "Se enfrentarían tres contra dos.",
+   "verificar": [
+    {
+     "ref": "12:52",
+     "contiene": [
+      "cinco en una familia estarán divididos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cinco",
+    "5"
+   ],
+   "mostrar": "Cinco"
+  },
+  {
+   "id": "LC12-D19",
+   "dif": "dificil",
+   "ref": "Lc 12:53",
+   "pregunta": "¿Contra quién estará dividida la suegra?",
+   "explicacion": "Es una de las divisiones familiares que anunció Jesús.",
+   "verificar": [
+    {
+     "ref": "12:53",
+     "contiene": [
+      "la suegra contra su nuera"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Contra su nuera",
+    "Contra su hijo",
+    "Contra su marido",
+    "Contra su hermana"
+   ]
+  },
+  {
+   "id": "LC12-D20",
+   "dif": "dificil",
+   "ref": "Lc 12:55",
+   "pregunta": "¿Qué anuncia el viento del sur?",
+   "explicacion": "Jesús les reprochó no distinguir aquel tiempo.",
+   "verificar": [
+    {
+     "ref": "12:55",
+     "contiene": [
+      "cuando sopla el viento del sur, decís: Hará calor"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Calor",
+    "Lluvia",
+    "Nieve",
+    "Tempestad"
+   ]
+  },
+  {
+   "id": "LC12-D21",
+   "dif": "dificil",
+   "ref": "Lc 12:59",
+   "pregunta": "¿Qué moneda es la última que hay que pagar para salir de la cárcel?",
+   "explicacion": "Conviene arreglarse antes con el adversario.",
+   "verificar": [
+    {
+     "ref": "12:59",
+     "contiene": [
+      "hasta que hayas pagado aun la última blanca"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "blanca",
+    "la blanca",
+    "la ultima blanca",
+    "una blanca"
+   ],
+   "mostrar": "La blanca"
+  }
+ ]
+}

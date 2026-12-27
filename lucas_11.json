@@ -1,0 +1,933 @@
+{
+ "libro": "Lucas",
+ "nivel": "Lucas 11",
+ "titulo": "La oración y la señal de Jonás",
+ "capitulos": [
+  11
+ ],
+ "preguntas": [
+  {
+   "id": "LC11-F01",
+   "dif": "facil",
+   "ref": "Lc 11:1",
+   "pregunta": "¿Qué pidió un discípulo a Jesús cuando terminó de orar?",
+   "explicacion": "Juan también lo había hecho con los suyos.",
+   "verificar": [
+    {
+     "ref": "11:1",
+     "contiene": [
+      "Señor, enséñanos a orar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que les enseñara a orar",
+    "Que les diera pan",
+    "Que les mostrara al Padre",
+    "Que les explicara la ley"
+   ]
+  },
+  {
+   "id": "LC11-F02",
+   "dif": "facil",
+   "ref": "Lc 11:2",
+   "pregunta": "¿Con qué palabras comienza la oración que enseñó Jesús?",
+   "explicacion": "Es la respuesta a la petición de un discípulo.",
+   "verificar": [
+    {
+     "ref": "11:2",
+     "contiene": [
+      "decid: Padre nuestro que estás en los cielos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Padre nuestro",
+    "Señor de los ejércitos",
+    "Dios de Abraham",
+    "Santo, Santo, Santo"
+   ]
+  },
+  {
+   "id": "LC11-F03",
+   "dif": "facil",
+   "ref": "Lc 11:3",
+   "pregunta": "¿Qué se pide para cada día en la oración que enseñó Jesús?",
+   "explicacion": "Se pide para hoy.",
+   "verificar": [
+    {
+     "ref": "11:3",
+     "contiene": [
+      "El pan nuestro de cada día, dánoslo hoy"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El pan",
+    "El vino",
+    "La paz",
+    "La lluvia"
+   ]
+  },
+  {
+   "id": "LC11-F04",
+   "dif": "facil",
+   "ref": "Lc 11:5",
+   "pregunta": "En la comparación de Jesús, ¿cuántos panes pide prestados el amigo? (escribe el número)",
+   "explicacion": "Había recibido una visita inesperada.",
+   "verificar": [
+    {
+     "ref": "11:5",
+     "contiene": [
+      "Amigo, préstame tres panes"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tres",
+    "3",
+    "tres panes",
+    "3 panes"
+   ],
+   "mostrar": "Tres"
+  },
+  {
+   "id": "LC11-F05",
+   "dif": "facil",
+   "ref": "Lc 11:5",
+   "pregunta": "¿A qué hora va el amigo a pedir los panes?",
+   "explicacion": "La puerta estaba ya cerrada.",
+   "verificar": [
+    {
+     "ref": "11:5",
+     "contiene": [
+      "va a él a medianoche"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A medianoche",
+    "Al amanecer",
+    "Al mediodía",
+    "Al ponerse el sol"
+   ]
+  },
+  {
+   "id": "LC11-F06",
+   "dif": "facil",
+   "ref": "Lc 11:9",
+   "pregunta": "¿Qué le sucederá al que busca?",
+   "explicacion": "También se dará al que pide y se abrirá al que llama.",
+   "verificar": [
+    {
+     "ref": "11:9",
+     "contiene": [
+      "buscad, y hallaréis"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hallará",
+    "Se cansará",
+    "Se perderá",
+    "Será buscado"
+   ]
+  },
+  {
+   "id": "LC11-F07",
+   "dif": "facil",
+   "ref": "Lc 11:11",
+   "pregunta": "¿Qué no dará un padre al hijo que le pide pan?",
+   "explicacion": "Jesús hablaba de la bondad del Padre celestial.",
+   "verificar": [
+    {
+     "ref": "11:11",
+     "contiene": [
+      "si su hijo le pide pan, le dará una piedra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Una piedra",
+    "Una moneda",
+    "Una rama",
+    "Un puñado de tierra"
+   ]
+  },
+  {
+   "id": "LC11-F08",
+   "dif": "facil",
+   "ref": "Lc 11:13",
+   "pregunta": "¿Qué dará el Padre celestial a los que se lo pidan?",
+   "explicacion": "Jesús lo comparó con los padres terrenales.",
+   "verificar": [
+    {
+     "ref": "11:13",
+     "contiene": [
+      "vuestro Padre celestial dará el Espíritu Santo a los que se lo pidan"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El Espíritu Santo",
+    "Riquezas",
+    "Larga vida",
+    "Autoridad sobre los reyes"
+   ]
+  },
+  {
+   "id": "LC11-F09",
+   "dif": "facil",
+   "ref": "Lc 11:14",
+   "pregunta": "¿Qué hizo el mudo cuando salió el demonio?",
+   "explicacion": "La gente se maravilló.",
+   "verificar": [
+    {
+     "ref": "11:14",
+     "contiene": [
+      "salido el demonio, el mudo habló"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Habló",
+    "Cantó",
+    "Lloró",
+    "Huyó"
+   ]
+  },
+  {
+   "id": "LC11-F10",
+   "dif": "facil",
+   "ref": "Lc 11:15",
+   "pregunta": "¿Por qué príncipe de los demonios decían algunos que Jesús los echaba fuera?",
+   "explicacion": "Jesús respondió hablando de un reino dividido.",
+   "verificar": [
+    {
+     "ref": "11:15",
+     "contiene": [
+      "Por Beelzebú, príncipe de los demonios, echa fuera los demonios"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "beelzebu"
+   ],
+   "mostrar": "Beelzebú"
+  },
+  {
+   "id": "LC11-F11",
+   "dif": "facil",
+   "ref": "Lc 11:17",
+   "pregunta": "¿Qué le pasa a una casa dividida contra sí misma?",
+   "explicacion": "Un reino dividido también es asolado.",
+   "verificar": [
+    {
+     "ref": "11:17",
+     "contiene": [
+      "una casa dividida contra sí misma, cae"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cae",
+    "Se fortalece",
+    "Se vende",
+    "Crece"
+   ]
+  },
+  {
+   "id": "LC11-F12",
+   "dif": "facil",
+   "ref": "Lc 11:28",
+   "pregunta": "¿A quiénes llamó Jesús bienaventurados al responder a la mujer de la multitud?",
+   "explicacion": "Ella había bendecido a su madre.",
+   "verificar": [
+    {
+     "ref": "11:28",
+     "contiene": [
+      "bienaventurados los que oyen la palabra de Dios, y la guardan"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los que oyen y guardan la palabra",
+    "A los que tienen muchos hijos",
+    "A los que ven señales",
+    "A los que ayunan dos veces"
+   ]
+  },
+  {
+   "id": "LC11-F13",
+   "dif": "facil",
+   "ref": "Lc 11:29",
+   "pregunta": "¿De qué profeta es la única señal que se daría a aquella generación?",
+   "explicacion": "Aquella generación demandaba señal.",
+   "verificar": [
+    {
+     "ref": "11:29",
+     "contiene": [
+      "sino la señal de Jonás"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jonas"
+   ],
+   "mostrar": "Jonás"
+  },
+  {
+   "id": "LC11-F14",
+   "dif": "facil",
+   "ref": "Lc 11:31",
+   "pregunta": "¿Para oír la sabiduría de quién vino la reina del Sur?",
+   "explicacion": "Vino de los fines de la tierra.",
+   "verificar": [
+    {
+     "ref": "11:31",
+     "contiene": [
+      "para oír la sabiduría de Salomón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Salomón",
+    "De David",
+    "De Daniel",
+    "De Moisés"
+   ]
+  },
+  {
+   "id": "LC11-F15",
+   "dif": "facil",
+   "ref": "Lc 11:34",
+   "pregunta": "¿Cuál es la lámpara del cuerpo?",
+   "explicacion": "Si es bueno, todo el cuerpo está lleno de luz.",
+   "verificar": [
+    {
+     "ref": "11:34",
+     "contiene": [
+      "La lámpara del cuerpo es el ojo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El ojo",
+    "El corazón",
+    "La mano",
+    "La boca"
+   ]
+  },
+  {
+   "id": "LC11-F16",
+   "dif": "facil",
+   "ref": "Lc 11:37",
+   "pregunta": "¿Quién rogó a Jesús que comiese con él después de hablar a la multitud?",
+   "explicacion": "Jesús entró y se sentó a la mesa.",
+   "verificar": [
+    {
+     "ref": "11:37",
+     "contiene": [
+      "le rogó un fariseo que comiese con él"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un fariseo",
+    "Un saduceo",
+    "Un publicano",
+    "Un centurión"
+   ]
+  },
+  {
+   "id": "LC11-F17",
+   "dif": "facil",
+   "ref": "Lc 11:38",
+   "pregunta": "¿De qué se extrañó el que había invitado a Jesús?",
+   "explicacion": "Jesús le habló de la limpieza interior.",
+   "verificar": [
+    {
+     "ref": "11:38",
+     "contiene": [
+      "se extrañó de que no se hubiese lavado antes de comer"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De que no se lavara antes de comer",
+    "De que no bendijera el pan",
+    "De que comiera con pecadores",
+    "De que llegara tarde"
+   ]
+  },
+  {
+   "id": "LC11-F18",
+   "dif": "facil",
+   "ref": "Lc 11:39",
+   "pregunta": "¿Qué limpiaban los fariseos, según Jesús?",
+   "explicacion": "Por dentro estaban llenos de maldad.",
+   "verificar": [
+    {
+     "ref": "11:39",
+     "contiene": [
+      "limpiáis lo de fuera del vaso y del plato"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo de fuera del vaso y del plato",
+    "Los sepulcros de los reyes",
+    "El altar del templo",
+    "Las calles de la ciudad"
+   ]
+  },
+  {
+   "id": "LC11-F19",
+   "dif": "facil",
+   "ref": "Lc 11:43",
+   "pregunta": "¿Qué sillas amaban los fariseos en las sinagogas?",
+   "explicacion": "También amaban los saludos en las plazas.",
+   "verificar": [
+    {
+     "ref": "11:43",
+     "contiene": [
+      "amáis las primeras sillas en las sinagogas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las primeras",
+    "Las últimas",
+    "Las más cómodas",
+    "Las de la puerta"
+   ]
+  },
+  {
+   "id": "LC11-F20",
+   "dif": "facil",
+   "ref": "Lc 11:46",
+   "pregunta": "¿Qué hacían los intérpretes de la ley con los hombres?",
+   "explicacion": "Ellos ni con un dedo las tocaban.",
+   "verificar": [
+    {
+     "ref": "11:46",
+     "contiene": [
+      "cargáis a los hombres con cargas que no pueden llevar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los cargaban con cargas pesadas",
+    "Les perdonaban las deudas",
+    "Les enseñaban a leer",
+    "Los sanaban"
+   ]
+  },
+  {
+   "id": "LC11-F21",
+   "dif": "facil",
+   "ref": "Lc 11:54",
+   "pregunta": "¿Para qué acechaban a Jesús los escribas y fariseos?",
+   "explicacion": "Le provocaban a hablar de muchas cosas.",
+   "verificar": [
+    {
+     "ref": "11:54",
+     "contiene": [
+      "procurando cazar alguna palabra de su boca para acusarle"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para acusarle por sus palabras",
+    "Para aprender a orar",
+    "Para pedirle pan",
+    "Para llevarlo a Galilea"
+   ]
+  },
+  {
+   "id": "LC11-D01",
+   "dif": "dificil",
+   "ref": "Lc 11:1",
+   "pregunta": "¿Quién había enseñado también a orar a sus discípulos?",
+   "explicacion": "Un discípulo lo puso de ejemplo.",
+   "verificar": [
+    {
+     "ref": "11:1",
+     "contiene": [
+      "como también Juan enseñó a sus discípulos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Juan",
+    "Moisés",
+    "Elías",
+    "Samuel"
+   ]
+  },
+  {
+   "id": "LC11-D02",
+   "dif": "dificil",
+   "ref": "Lc 11:7",
+   "pregunta": "¿Quiénes estaban en cama con el amigo que no quería levantarse?",
+   "explicacion": "Respondió desde adentro.",
+   "verificar": [
+    {
+     "ref": "11:7",
+     "contiene": [
+      "mis niños están conmigo en cama"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sus niños",
+    "Sus siervos",
+    "Sus huéspedes",
+    "Sus hermanos"
+   ]
+  },
+  {
+   "id": "LC11-D03",
+   "dif": "dificil",
+   "ref": "Lc 11:8",
+   "pregunta": "¿Por qué se levantará el amigo a dar los panes? (una palabra: «por su…»)",
+   "explicacion": "No lo hará solo por la amistad.",
+   "verificar": [
+    {
+     "ref": "11:8",
+     "contiene": [
+      "por su importunidad se levantará y le dará todo lo que necesite"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "importunidad",
+    "su importunidad",
+    "por su importunidad"
+   ],
+   "mostrar": "Por su importunidad"
+  },
+  {
+   "id": "LC11-D04",
+   "dif": "dificil",
+   "ref": "Lc 11:12",
+   "pregunta": "¿Qué no dará un padre al hijo que le pide un huevo?",
+   "explicacion": "Es el último ejemplo de una serie de tres.",
+   "verificar": [
+    {
+     "ref": "11:12",
+     "contiene": [
+      "si le pide un huevo, le dará un escorpión"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un escorpión",
+    "Una serpiente",
+    "Una piedra",
+    "Una langosta"
+   ]
+  },
+  {
+   "id": "LC11-D05",
+   "dif": "dificil",
+   "ref": "Lc 11:16",
+   "pregunta": "¿Qué pedían a Jesús algunos para tentarle?",
+   "explicacion": "Otros le acusaban de obrar con ayuda de los demonios.",
+   "verificar": [
+    {
+     "ref": "11:16",
+     "contiene": [
+      "para tentarle, le pedían señal del cielo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Señal del cielo",
+    "Una moneda",
+    "Su nombre",
+    "Pan para todos"
+   ]
+  },
+  {
+   "id": "LC11-D06",
+   "dif": "dificil",
+   "ref": "Lc 11:20",
+   "pregunta": "¿Por medio de qué decía Jesús echar fuera los demonios, según Lucas?",
+   "explicacion": "Era prueba de que el reino había llegado.",
+   "verificar": [
+    {
+     "ref": "11:20",
+     "contiene": [
+      "si por el dedo de Dios echo yo fuera los demonios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Del dedo de Dios",
+    "De la vara de Moisés",
+    "De la voz del cielo",
+    "De los ángeles"
+   ]
+  },
+  {
+   "id": "LC11-D07",
+   "dif": "dificil",
+   "ref": "Lc 11:21",
+   "pregunta": "¿Qué guarda el hombre fuerte armado?",
+   "explicacion": "Mientras lo guarda, sus bienes están en paz.",
+   "verificar": [
+    {
+     "ref": "11:21",
+     "contiene": [
+      "Cuando el hombre fuerte armado guarda su palacio"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su palacio",
+    "Su viña",
+    "Su rebaño",
+    "Su barca"
+   ]
+  },
+  {
+   "id": "LC11-D08",
+   "dif": "dificil",
+   "ref": "Lc 11:22",
+   "pregunta": "¿Qué quita el más fuerte al hombre armado cuando le vence?",
+   "explicacion": "Después reparte el botín.",
+   "verificar": [
+    {
+     "ref": "11:22",
+     "contiene": [
+      "le quita todas sus armas en que confiaba"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las armas",
+    "La corona",
+    "Los hijos",
+    "El caballo"
+   ]
+  },
+  {
+   "id": "LC11-D09",
+   "dif": "dificil",
+   "ref": "Lc 11:23",
+   "pregunta": "¿Qué hace el que no recoge con Jesús?",
+   "explicacion": "Quien no está con él, está contra él.",
+   "verificar": [
+    {
+     "ref": "11:23",
+     "contiene": [
+      "el que conmigo no recoge, desparrama"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Desparrama",
+    "Descansa",
+    "Roba",
+    "Se esconde"
+   ]
+  },
+  {
+   "id": "LC11-D10",
+   "dif": "dificil",
+   "ref": "Lc 11:24",
+   "pregunta": "¿Por dónde anda el espíritu inmundo cuando sale del hombre?",
+   "explicacion": "Busca reposo y no lo halla.",
+   "verificar": [
+    {
+     "ref": "11:24",
+     "contiene": [
+      "anda por lugares secos, buscando reposo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por lugares secos",
+    "Por los montes altos",
+    "Por las aguas",
+    "Por las plazas"
+   ]
+  },
+  {
+   "id": "LC11-D11",
+   "dif": "dificil",
+   "ref": "Lc 11:26",
+   "pregunta": "¿Cuántos espíritus peores toma consigo el espíritu que regresa? (escribe el número)",
+   "explicacion": "El estado final del hombre es peor que el primero.",
+   "verificar": [
+    {
+     "ref": "11:26",
+     "contiene": [
+      "toma otros siete espíritus peores que él"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "siete",
+    "7",
+    "otros siete",
+    "siete espiritus"
+   ],
+   "mostrar": "Siete"
+  },
+  {
+   "id": "LC11-D12",
+   "dif": "dificil",
+   "ref": "Lc 11:25",
+   "pregunta": "¿Cómo halla el espíritu inmundo su casa al volver?",
+   "explicacion": "Regresa por no haber encontrado reposo.",
+   "verificar": [
+    {
+     "ref": "11:25",
+     "contiene": [
+      "la halla barrida y adornada"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Barrida y adornada",
+    "Cerrada y oscura",
+    "Quemada y en ruinas",
+    "Llena de gente"
+   ]
+  },
+  {
+   "id": "LC11-D13",
+   "dif": "dificil",
+   "ref": "Lc 11:32",
+   "pregunta": "¿Quiénes se arrepintieron a la predicación de Jonás?",
+   "explicacion": "Se levantarán en el juicio con aquella generación.",
+   "verificar": [
+    {
+     "ref": "11:32",
+     "contiene": [
+      "Los hombres de Nínive se levantarán en el juicio",
+      "a la predicación de Jonás se arrepintieron"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los hombres de Nínive",
+    "Los hombres de Sodoma",
+    "Los hombres de Tiro",
+    "Los hombres de Jope"
+   ]
+  },
+  {
+   "id": "LC11-D14",
+   "dif": "dificil",
+   "ref": "Lc 11:33",
+   "pregunta": "¿Debajo de qué no se pone la luz encendida?",
+   "explicacion": "Ha de ponerse en el candelero.",
+   "verificar": [
+    {
+     "ref": "11:33",
+     "contiene": [
+      "ni debajo del almud, sino en el candelero"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Del almud",
+    "De la mesa",
+    "Del manto",
+    "Del tejado"
+   ]
+  },
+  {
+   "id": "LC11-D15",
+   "dif": "dificil",
+   "ref": "Lc 11:41",
+   "pregunta": "¿Qué debían dar los fariseos para que todo les fuera limpio?",
+   "explicacion": "Debían dar de lo que tenían.",
+   "verificar": [
+    {
+     "ref": "11:41",
+     "contiene": [
+      "dad limosna de lo que tenéis, y entonces todo os será limpio"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Limosna",
+    "Diezmos",
+    "Primicias",
+    "Holocaustos"
+   ]
+  },
+  {
+   "id": "LC11-D16",
+   "dif": "dificil",
+   "ref": "Lc 11:42",
+   "pregunta": "¿Qué plantas diezmaban los fariseos, además de toda hortaliza, según Lucas?",
+   "explicacion": "Olvidaban la justicia y el amor de Dios.",
+   "verificar": [
+    {
+     "ref": "11:42",
+     "contiene": [
+      "diezmáis la menta, y la ruda, y toda hortaliza"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Menta y ruda",
+    "Hisopo y mirra",
+    "Cilantro y mostaza",
+    "Puerros y ajos"
+   ]
+  },
+  {
+   "id": "LC11-D17",
+   "dif": "dificil",
+   "ref": "Lc 11:44",
+   "pregunta": "¿Con qué comparó Jesús a los escribas y fariseos durante aquella comida?",
+   "explicacion": "Los hombres andan encima sin saberlo.",
+   "verificar": [
+    {
+     "ref": "11:44",
+     "contiene": [
+      "sois como sepulcros que no se ven"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con sepulcros que no se ven",
+    "Con pozos sin agua",
+    "Con higueras sin fruto",
+    "Con perros mudos"
+   ]
+  },
+  {
+   "id": "LC11-D18",
+   "dif": "dificil",
+   "ref": "Lc 11:47",
+   "pregunta": "¿Qué edificaban aquellos a quienes Jesús reprendía?",
+   "explicacion": "Sus padres los habían matado.",
+   "verificar": [
+    {
+     "ref": "11:47",
+     "contiene": [
+      "edificáis los sepulcros de los profetas a quienes mataron vuestros padres"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los sepulcros de los profetas",
+    "Los muros de Jerusalén",
+    "Los graneros del templo",
+    "Las casas de las viudas"
+   ]
+  },
+  {
+   "id": "LC11-D19",
+   "dif": "dificil",
+   "ref": "Lc 11:45",
+   "pregunta": "¿Quién dijo a Jesús que con sus palabras también los afrentaba a ellos?",
+   "explicacion": "Jesús respondió dirigiendo también a ellos sus ayes.",
+   "verificar": [
+    {
+     "ref": "11:45",
+     "contiene": [
+      "Respondiendo uno de los intérpretes de la ley",
+      "también nos afrentas a nosotros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un intérprete de la ley",
+    "Un discípulo",
+    "Un soldado",
+    "Un saduceo"
+   ]
+  },
+  {
+   "id": "LC11-D20",
+   "dif": "dificil",
+   "ref": "Lc 11:51",
+   "pregunta": "¿Desde la sangre de qué hombre hasta la de Zacarías se demandaría a aquella generación?",
+   "explicacion": "Zacarías murió entre el altar y el templo.",
+   "verificar": [
+    {
+     "ref": "11:51",
+     "contiene": [
+      "desde la sangre de Abel hasta la sangre de Zacarías"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "abel",
+    "de abel"
+   ],
+   "mostrar": "Abel"
+  },
+  {
+   "id": "LC11-D21",
+   "dif": "dificil",
+   "ref": "Lc 11:52",
+   "pregunta": "¿Qué habían quitado los intérpretes de la ley?",
+   "explicacion": "Ni entraban ni dejaban entrar.",
+   "verificar": [
+    {
+     "ref": "11:52",
+     "contiene": [
+      "habéis quitado la llave de la ciencia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La llave de la ciencia",
+    "El arca del pacto",
+    "El libro de la ley",
+    "La puerta del templo"
+   ]
+  }
+ ]
+}

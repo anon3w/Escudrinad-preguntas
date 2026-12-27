@@ -1,0 +1,936 @@
+{
+ "libro": "Lucas",
+ "nivel": "Lucas 15",
+ "titulo": "La oveja, la dracma y el hijo pródigo",
+ "capitulos": [
+  15
+ ],
+ "preguntas": [
+  {
+   "id": "LC15-F01",
+   "dif": "facil",
+   "ref": "Lc 15:1",
+   "pregunta": "¿Quiénes se acercaban a Jesús para oírle?",
+   "explicacion": "Eso molestaba a los fariseos y escribas.",
+   "verificar": [
+    {
+     "ref": "15:1",
+     "contiene": [
+      "Se acercaban a Jesús todos los publicanos y pecadores para oírle"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Publicanos y pecadores",
+    "Reyes y príncipes",
+    "Soldados y marineros",
+    "Sacerdotes y levitas"
+   ]
+  },
+  {
+   "id": "LC15-F02",
+   "dif": "facil",
+   "ref": "Lc 15:2",
+   "pregunta": "¿Qué criticaban de Jesús los fariseos y escribas?",
+   "explicacion": "Además comía con ellos.",
+   "verificar": [
+    {
+     "ref": "15:2",
+     "contiene": [
+      "Este a los pecadores recibe, y con ellos come"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que recibía a pecadores",
+    "Que no pagaba tributo",
+    "Que enseñaba de noche",
+    "Que no iba al templo"
+   ]
+  },
+  {
+   "id": "LC15-F03",
+   "dif": "facil",
+   "ref": "Lc 15:4",
+   "pregunta": "¿Cuántas ovejas tenía el hombre de la parábola? (escribe el número)",
+   "explicacion": "Perdió una y fue tras ella.",
+   "verificar": [
+    {
+     "ref": "15:4",
+     "contiene": [
+      "teniendo cien ovejas, si pierde una de ellas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cien",
+    "100",
+    "cien ovejas",
+    "100 ovejas"
+   ],
+   "mostrar": "Cien"
+  },
+  {
+   "id": "LC15-F04",
+   "dif": "facil",
+   "ref": "Lc 15:5",
+   "pregunta": "¿Dónde pone el hombre la oveja al encontrarla?",
+   "explicacion": "Lo hace gozoso.",
+   "verificar": [
+    {
+     "ref": "15:5",
+     "contiene": [
+      "la pone sobre sus hombros gozoso"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sobre sus hombros",
+    "En un carro",
+    "En el redil del vecino",
+    "Junto al agua"
+   ]
+  },
+  {
+   "id": "LC15-F05",
+   "dif": "facil",
+   "ref": "Lc 15:7",
+   "pregunta": "¿Por quién hay más gozo en el cielo?",
+   "explicacion": "Más que por muchos justos.",
+   "verificar": [
+    {
+     "ref": "15:7",
+     "contiene": [
+      "más gozo en el cielo por un pecador que se arrepiente"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por un pecador que se arrepiente",
+    "Por un justo que ayuna",
+    "Por un rico que da limosna",
+    "Por un rey que perdona"
+   ]
+  },
+  {
+   "id": "LC15-F06",
+   "dif": "facil",
+   "ref": "Lc 15:8",
+   "pregunta": "¿Qué perdió la mujer de la parábola?",
+   "explicacion": "La buscó con diligencia.",
+   "verificar": [
+    {
+     "ref": "15:8",
+     "contiene": [
+      "si pierde una dracma"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Una dracma",
+    "Un anillo",
+    "Una lámpara",
+    "Una perla"
+   ]
+  },
+  {
+   "id": "LC15-F07",
+   "dif": "facil",
+   "ref": "Lc 15:11",
+   "pregunta": "¿Cuántos hijos tenía el hombre de la última parábola?",
+   "explicacion": "Se comportaron de forma muy distinta.",
+   "verificar": [
+    {
+     "ref": "15:11",
+     "contiene": [
+      "Un hombre tenía dos hijos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Dos",
+    "Tres",
+    "Siete",
+    "Doce"
+   ]
+  },
+  {
+   "id": "LC15-F08",
+   "dif": "facil",
+   "ref": "Lc 15:12",
+   "pregunta": "¿Qué pidió el hijo menor a su padre?",
+   "explicacion": "El padre repartió entre ellos.",
+   "verificar": [
+    {
+     "ref": "15:12",
+     "contiene": [
+      "dame la parte de los bienes que me corresponde"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su parte de los bienes",
+    "Un becerro",
+    "Permiso para casarse",
+    "Un anillo"
+   ]
+  },
+  {
+   "id": "LC15-F09",
+   "dif": "facil",
+   "ref": "Lc 15:13",
+   "pregunta": "¿Cómo desperdició sus bienes el hijo menor?",
+   "explicacion": "Se había ido a una provincia apartada.",
+   "verificar": [
+    {
+     "ref": "15:13",
+     "contiene": [
+      "desperdició sus bienes viviendo perdidamente"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Viviendo perdidamente",
+    "Prestando a los vecinos",
+    "Comprando tierras",
+    "Pagando tributos"
+   ]
+  },
+  {
+   "id": "LC15-F10",
+   "dif": "facil",
+   "ref": "Lc 15:15",
+   "pregunta": "¿Qué animales tuvo que apacentar el hijo menor?",
+   "explicacion": "Trabajó para un ciudadano de aquella tierra.",
+   "verificar": [
+    {
+     "ref": "15:15",
+     "contiene": [
+      "para que apacentase cerdos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cerdos",
+    "los cerdos"
+   ],
+   "mostrar": "Cerdos"
+  },
+  {
+   "id": "LC15-F11",
+   "dif": "facil",
+   "ref": "Lc 15:14",
+   "pregunta": "¿Qué hubo en la provincia cuando el hijo menor lo había gastado todo?",
+   "explicacion": "Comenzó a faltarle.",
+   "verificar": [
+    {
+     "ref": "15:14",
+     "contiene": [
+      "vino una gran hambre en aquella provincia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Una gran hambre",
+    "Una guerra",
+    "Una inundación",
+    "Una peste"
+   ]
+  },
+  {
+   "id": "LC15-F12",
+   "dif": "facil",
+   "ref": "Lc 15:18",
+   "pregunta": "¿Contra quién dijo el hijo menor que había pecado?",
+   "explicacion": "Decidió levantarse y volver.",
+   "verificar": [
+    {
+     "ref": "15:18",
+     "contiene": [
+      "Padre, he pecado contra el cielo y contra ti"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Contra el cielo y contra su padre",
+    "Contra su hermano",
+    "Contra los jornaleros",
+    "Contra la ley y los profetas"
+   ]
+  },
+  {
+   "id": "LC15-F13",
+   "dif": "facil",
+   "ref": "Lc 15:20",
+   "pregunta": "¿Qué hizo el padre al ver llegar a su hijo?",
+   "explicacion": "Lo vio cuando aún estaba lejos.",
+   "verificar": [
+    {
+     "ref": "15:20",
+     "contiene": [
+      "corrió, y se echó sobre su cuello, y le besó"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Corrió y le besó",
+    "Cerró la puerta",
+    "Llamó a los jueces",
+    "Esperó sentado"
+   ]
+  },
+  {
+   "id": "LC15-F14",
+   "dif": "facil",
+   "ref": "Lc 15:22",
+   "pregunta": "¿Qué mandó el padre poner en la mano de su hijo?",
+   "explicacion": "También le dieron vestido y calzado.",
+   "verificar": [
+    {
+     "ref": "15:22",
+     "contiene": [
+      "poned un anillo en su mano"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un anillo",
+    "Una moneda",
+    "Un cetro",
+    "Un pan"
+   ]
+  },
+  {
+   "id": "LC15-F15",
+   "dif": "facil",
+   "ref": "Lc 15:23",
+   "pregunta": "¿Qué animal mandó matar el padre para la fiesta?",
+   "explicacion": "Quería celebrar la vuelta de su hijo.",
+   "verificar": [
+    {
+     "ref": "15:23",
+     "contiene": [
+      "traed el becerro gordo y matadlo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El becerro gordo",
+    "Un cabrito",
+    "Un cordero",
+    "Un carnero"
+   ]
+  },
+  {
+   "id": "LC15-F16",
+   "dif": "facil",
+   "ref": "Lc 15:24",
+   "pregunta": "¿Qué dijo el padre de su hijo menor al recuperarlo?",
+   "explicacion": "Se había perdido y fue hallado.",
+   "verificar": [
+    {
+     "ref": "15:24",
+     "contiene": [
+      "este mi hijo muerto era, y ha revivido"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que era muerto y ha revivido",
+    "Que debía pagar lo perdido",
+    "Que sería jornalero",
+    "Que ya no era su hijo"
+   ]
+  },
+  {
+   "id": "LC15-F17",
+   "dif": "facil",
+   "ref": "Lc 15:25",
+   "pregunta": "¿Dónde estaba el hijo mayor cuando volvió su hermano?",
+   "explicacion": "Al acercarse oyó la fiesta.",
+   "verificar": [
+    {
+     "ref": "15:25",
+     "contiene": [
+      "su hijo mayor estaba en el campo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el campo",
+    "En la ciudad",
+    "En el templo",
+    "En la casa"
+   ]
+  },
+  {
+   "id": "LC15-F18",
+   "dif": "facil",
+   "ref": "Lc 15:28",
+   "pregunta": "¿Cómo reaccionó el hijo mayor al saber el motivo de la fiesta?",
+   "explicacion": "Su padre salió a rogarle.",
+   "verificar": [
+    {
+     "ref": "15:28",
+     "contiene": [
+      "se enojó, y no quería entrar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se enojó y no quería entrar",
+    "Corrió a abrazar a su hermano",
+    "Se puso a bailar",
+    "Se marchó a otra provincia"
+   ]
+  },
+  {
+   "id": "LC15-F19",
+   "dif": "facil",
+   "ref": "Lc 15:31",
+   "pregunta": "¿Qué respondió el padre a su hijo mayor sobre sus bienes?",
+   "explicacion": "Le recordó que siempre estaba con él.",
+   "verificar": [
+    {
+     "ref": "15:31",
+     "contiene": [
+      "todas mis cosas son tuyas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Todas mis cosas son tuyas",
+    "Ya no queda nada",
+    "Los repartiré de nuevo",
+    "Pregunta a tu hermano"
+   ]
+  },
+  {
+   "id": "LC15-F20",
+   "dif": "facil",
+   "ref": "Lc 15:6",
+   "pregunta": "¿Qué había encontrado el hombre que pidió a sus vecinos que se gozaran con él?",
+   "explicacion": "Reunió en casa también a sus amigos.",
+   "verificar": [
+    {
+     "ref": "15:6",
+     "contiene": [
+      "he encontrado mi oveja que se había perdido"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "oveja",
+    "su oveja",
+    "la oveja",
+    "una oveja",
+    "mi oveja"
+   ],
+   "mostrar": "Su oveja"
+  },
+  {
+   "id": "LC15-F21",
+   "dif": "facil",
+   "ref": "Lc 15:8",
+   "pregunta": "¿Qué enciende la mujer para buscar lo que perdió?",
+   "explicacion": "También barre la casa.",
+   "verificar": [
+    {
+     "ref": "15:8",
+     "contiene": [
+      "enciende la lámpara, y barre la casa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La lámpara",
+    "El horno",
+    "El incienso",
+    "Una hoguera"
+   ]
+  },
+  {
+   "id": "LC15-D01",
+   "dif": "dificil",
+   "ref": "Lc 15:4",
+   "pregunta": "¿Dónde deja el hombre las ovejas que no se perdieron, según Lucas?",
+   "explicacion": "Va tras la perdida hasta encontrarla.",
+   "verificar": [
+    {
+     "ref": "15:4",
+     "contiene": [
+      "deja las noventa y nueve en el desierto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el desierto",
+    "En el redil",
+    "En casa del vecino",
+    "Junto al río"
+   ]
+  },
+  {
+   "id": "LC15-D02",
+   "dif": "dificil",
+   "ref": "Lc 15:8",
+   "pregunta": "¿Cuántas dracmas tenía la mujer al principio? (escribe el número)",
+   "explicacion": "Perdió una de ellas.",
+   "verificar": [
+    {
+     "ref": "15:8",
+     "contiene": [
+      "mujer que tiene diez dracmas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "diez",
+    "10",
+    "diez dracmas",
+    "10 dracmas"
+   ],
+   "mostrar": "Diez"
+  },
+  {
+   "id": "LC15-D03",
+   "dif": "dificil",
+   "ref": "Lc 15:9",
+   "pregunta": "¿A quiénes reúne la mujer cuando encuentra la dracma?",
+   "explicacion": "Les pide que se gocen con ella.",
+   "verificar": [
+    {
+     "ref": "15:9",
+     "contiene": [
+      "reúne a sus amigas y vecinas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A sus amigas y vecinas",
+    "A sus hijos y nietos",
+    "A los ancianos",
+    "A los pobres del lugar"
+   ]
+  },
+  {
+   "id": "LC15-D04",
+   "dif": "dificil",
+   "ref": "Lc 15:10",
+   "pregunta": "¿Delante de quiénes hay gozo por un pecador que se arrepiente?",
+   "explicacion": "Lo dijo al acabar la segunda parábola.",
+   "verificar": [
+    {
+     "ref": "15:10",
+     "contiene": [
+      "hay gozo delante de los ángeles de Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De los ángeles de Dios",
+    "De los profetas",
+    "De los justos",
+    "De los ancianos"
+   ]
+  },
+  {
+   "id": "LC15-D05",
+   "dif": "dificil",
+   "ref": "Lc 15:13",
+   "pregunta": "¿A dónde se fue el hijo menor con sus bienes?",
+   "explicacion": "Se marchó pocos días después del reparto.",
+   "verificar": [
+    {
+     "ref": "15:13",
+     "contiene": [
+      "se fue lejos a una provincia apartada"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A una provincia apartada",
+    "A la capital del reino",
+    "A una isla",
+    "A la casa de un amigo"
+   ]
+  },
+  {
+   "id": "LC15-D06",
+   "dif": "dificil",
+   "ref": "Lc 15:16",
+   "pregunta": "¿Con qué deseaba llenar su vientre el hijo menor? (una palabra)",
+   "explicacion": "Nadie le daba.",
+   "verificar": [
+    {
+     "ref": "15:16",
+     "contiene": [
+      "deseaba llenar su vientre de las algarrobas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "algarrobas",
+    "las algarrobas"
+   ],
+   "mostrar": "Algarrobas"
+  },
+  {
+   "id": "LC15-D07",
+   "dif": "dificil",
+   "ref": "Lc 15:17",
+   "pregunta": "¿Quiénes tenían abundancia de pan en casa del padre?",
+   "explicacion": "El hijo lo recordó cuando pasaba hambre.",
+   "verificar": [
+    {
+     "ref": "15:17",
+     "contiene": [
+      "¡Cuántos jornaleros en casa de mi padre tienen abundancia de pan"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los jornaleros",
+    "Los vecinos",
+    "Los músicos",
+    "Los cerdos"
+   ]
+  },
+  {
+   "id": "LC15-D08",
+   "dif": "dificil",
+   "ref": "Lc 15:19",
+   "pregunta": "¿Como a quién pensaba pedir el hijo menor que le tratara su padre?",
+   "explicacion": "No se sentía digno de ser llamado hijo.",
+   "verificar": [
+    {
+     "ref": "15:19",
+     "contiene": [
+      "hazme como a uno de tus jornaleros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como a un jornalero",
+    "Como a un huésped",
+    "Como a un extranjero",
+    "Como a un amigo"
+   ]
+  },
+  {
+   "id": "LC15-D09",
+   "dif": "dificil",
+   "ref": "Lc 15:20",
+   "pregunta": "¿A qué fue movido el padre al ver a su hijo de lejos?",
+   "explicacion": "Corrió hacia él.",
+   "verificar": [
+    {
+     "ref": "15:20",
+     "contiene": [
+      "lo vio su padre, y fue movido a misericordia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A misericordia",
+    "A enojo",
+    "A temor",
+    "A risa"
+   ]
+  },
+  {
+   "id": "LC15-D10",
+   "dif": "dificil",
+   "ref": "Lc 15:22",
+   "pregunta": "¿Qué mandó el padre poner en los pies de su hijo?",
+   "explicacion": "Fue una de las tres cosas que mandó traer para él.",
+   "verificar": [
+    {
+     "ref": "15:22",
+     "contiene": [
+      "calzado en sus pies"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Calzado",
+    "Perfume",
+    "Vendas",
+    "Cadenas de plata"
+   ]
+  },
+  {
+   "id": "LC15-D11",
+   "dif": "dificil",
+   "ref": "Lc 15:22",
+   "pregunta": "¿Qué vestido mandó sacar el padre para el hijo?",
+   "explicacion": "Se lo ordenó a sus siervos.",
+   "verificar": [
+    {
+     "ref": "15:22",
+     "contiene": [
+      "Sacad el mejor vestido, y vestidle"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El mejor",
+    "El de su hermano",
+    "El de fiesta de sus siervos",
+    "El más sencillo"
+   ]
+  },
+  {
+   "id": "LC15-D12",
+   "dif": "dificil",
+   "ref": "Lc 15:25",
+   "pregunta": "¿Qué oyó el hijo mayor al llegar cerca de la casa?",
+   "explicacion": "Quiso saber qué pasaba.",
+   "verificar": [
+    {
+     "ref": "15:25",
+     "contiene": [
+      "oyó la música y las danzas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La música y las danzas",
+    "El llanto de su padre",
+    "Los gritos de los siervos",
+    "El sonido de trompetas"
+   ]
+  },
+  {
+   "id": "LC15-D13",
+   "dif": "dificil",
+   "ref": "Lc 15:26",
+   "pregunta": "¿A quién preguntó el hijo mayor qué era aquello?",
+   "explicacion": "Le contó que su hermano había venido.",
+   "verificar": [
+    {
+     "ref": "15:26",
+     "contiene": [
+      "llamando a uno de los criados, le preguntó qué era aquello"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A uno de los criados",
+    "A su padre",
+    "A su hermano",
+    "A un vecino"
+   ]
+  },
+  {
+   "id": "LC15-D14",
+   "dif": "dificil",
+   "ref": "Lc 15:27",
+   "pregunta": "¿Por qué se hacía la fiesta, según explicaron al hijo mayor?",
+   "explicacion": "El becerro ya había sido sacrificado.",
+   "verificar": [
+    {
+     "ref": "15:27",
+     "contiene": [
+      "por haberle recibido bueno y sano"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por haber recibido al hermano bueno y sano",
+    "Por el fin de la cosecha",
+    "Por la boda del hermano",
+    "Por el cumpleaños del padre"
+   ]
+  },
+  {
+   "id": "LC15-D15",
+   "dif": "dificil",
+   "ref": "Lc 15:29",
+   "pregunta": "¿Qué animal dijo el hijo mayor que nunca le habían dado para una fiesta?",
+   "explicacion": "Quería gozarse con sus amigos.",
+   "verificar": [
+    {
+     "ref": "15:29",
+     "contiene": [
+      "nunca me has dado ni un cabrito"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cabrito",
+    "un cabrito",
+    "ni un cabrito"
+   ],
+   "mostrar": "Un cabrito"
+  },
+  {
+   "id": "LC15-D16",
+   "dif": "dificil",
+   "ref": "Lc 15:29",
+   "pregunta": "¿De qué presumía el hijo mayor ante su padre?",
+   "explicacion": "Llevaba muchos años sirviéndole.",
+   "verificar": [
+    {
+     "ref": "15:29",
+     "contiene": [
+      "no habiéndote desobedecido jamás"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De no haberle desobedecido jamás",
+    "De haber ganado mucho dinero",
+    "De ser el primogénito",
+    "De haber buscado a su hermano"
+   ]
+  },
+  {
+   "id": "LC15-D17",
+   "dif": "dificil",
+   "ref": "Lc 15:30",
+   "pregunta": "¿Con quiénes dijo el hijo mayor que su hermano consumió los bienes?",
+   "explicacion": "Lo reprochó a su padre.",
+   "verificar": [
+    {
+     "ref": "15:30",
+     "contiene": [
+      "ha consumido tus bienes con rameras"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con rameras",
+    "Con ladrones",
+    "Con jugadores",
+    "Con mercaderes"
+   ]
+  },
+  {
+   "id": "LC15-D18",
+   "dif": "dificil",
+   "ref": "Lc 15:30",
+   "pregunta": "¿Cómo se refirió el hijo mayor a su hermano ante el padre?",
+   "explicacion": "El padre, al contestar, dijo «este tu hermano».",
+   "verificar": [
+    {
+     "ref": "15:30",
+     "contiene": [
+      "cuando vino este tu hijo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Este tu hijo",
+    "Mi hermano menor",
+    "Aquel siervo",
+    "El extranjero"
+   ]
+  },
+  {
+   "id": "LC15-D19",
+   "dif": "dificil",
+   "ref": "Lc 15:28",
+   "pregunta": "¿Quién salió a rogar al hijo mayor que entrase?",
+   "explicacion": "Él se había quedado fuera.",
+   "verificar": [
+    {
+     "ref": "15:28",
+     "contiene": [
+      "Salió por tanto su padre, y le rogaba que entrase"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su padre",
+    "Su hermano",
+    "Su madre",
+    "Un criado"
+   ]
+  },
+  {
+   "id": "LC15-D20",
+   "dif": "dificil",
+   "ref": "Lc 15:32",
+   "pregunta": "¿Qué dijo el padre que era necesario hacer?",
+   "explicacion": "Explicó el motivo a su hijo mayor.",
+   "verificar": [
+    {
+     "ref": "15:32",
+     "contiene": [
+      "era necesario hacer fiesta y regocijarnos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Fiesta y regocijarse",
+    "Ayuno y oración",
+    "Un nuevo reparto",
+    "Un sacrificio"
+   ]
+  },
+  {
+   "id": "LC15-D21",
+   "dif": "dificil",
+   "ref": "Lc 15:7",
+   "pregunta": "¿Por cuántos justos hay menos gozo que por un pecador arrepentido?",
+   "explicacion": "Son justos que no necesitan de arrepentimiento.",
+   "verificar": [
+    {
+     "ref": "15:7",
+     "contiene": [
+      "que por noventa y nueve justos que no necesitan de arrepentimiento"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Noventa y nueve",
+    "Cincuenta",
+    "Diez",
+    "Mil"
+   ]
+  }
+ ]
+}

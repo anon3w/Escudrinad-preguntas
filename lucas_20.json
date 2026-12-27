@@ -1,0 +1,932 @@
+{
+ "libro": "Lucas",
+ "nivel": "Lucas 20",
+ "titulo": "Preguntas a Jesús en el templo",
+ "capitulos": [
+  20
+ ],
+ "preguntas": [
+  {
+   "id": "LC20-F01",
+   "dif": "facil",
+   "ref": "Lc 20:1",
+   "pregunta": "¿Dónde enseñaba Jesús cuando le preguntaron por su autoridad?",
+   "explicacion": "También anunciaba el evangelio.",
+   "verificar": [
+    {
+     "ref": "20:1",
+     "contiene": [
+      "enseñando Jesús al pueblo en el templo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el templo",
+    "En una barca",
+    "En una casa",
+    "En el monte"
+   ]
+  },
+  {
+   "id": "LC20-F02",
+   "dif": "facil",
+   "ref": "Lc 20:2",
+   "pregunta": "¿Qué le preguntaron a Jesús los principales sacerdotes?",
+   "explicacion": "Querían saber quién se la había dado.",
+   "verificar": [
+    {
+     "ref": "20:2",
+     "contiene": [
+      "¿con qué autoridad haces estas cosas?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con qué autoridad obraba",
+    "De qué ciudad venía",
+    "Cuántos discípulos tenía",
+    "Por qué no ayunaba"
+   ]
+  },
+  {
+   "id": "LC20-F03",
+   "dif": "facil",
+   "ref": "Lc 20:4",
+   "pregunta": "¿Sobre el bautismo de quién les preguntó Jesús?",
+   "explicacion": "No quisieron responder con claridad.",
+   "verificar": [
+    {
+     "ref": "20:4",
+     "contiene": [
+      "El bautismo de Juan, ¿era del cielo, o de los hombres?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Juan",
+    "De Elías",
+    "De Moisés",
+    "De Pedro"
+   ]
+  },
+  {
+   "id": "LC20-F04",
+   "dif": "facil",
+   "ref": "Lc 20:9",
+   "pregunta": "¿Qué plantó el hombre de la parábola?",
+   "explicacion": "La arrendó y se ausentó.",
+   "verificar": [
+    {
+     "ref": "20:9",
+     "contiene": [
+      "Un hombre plantó una viña, la arrendó a labradores"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Una viña",
+    "Un olivar",
+    "Un huerto de higueras",
+    "Un campo de trigo"
+   ]
+  },
+  {
+   "id": "LC20-F05",
+   "dif": "facil",
+   "ref": "Lc 20:10",
+   "pregunta": "¿Qué hicieron los labradores con el primer siervo?",
+   "explicacion": "Volvió con las manos vacías.",
+   "verificar": [
+    {
+     "ref": "20:10",
+     "contiene": [
+      "los labradores le golpearon, y le enviaron con las manos vacías"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo golpearon",
+    "Le dieron el fruto",
+    "Lo escondieron",
+    "Lo hicieron su jefe"
+   ]
+  },
+  {
+   "id": "LC20-F06",
+   "dif": "facil",
+   "ref": "Lc 20:13",
+   "pregunta": "¿A quién envió por último el señor de la viña?",
+   "explicacion": "Esperaba que le respetaran.",
+   "verificar": [
+    {
+     "ref": "20:13",
+     "contiene": [
+      "Enviaré a mi hijo amado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A su hijo amado",
+    "A su mayordomo",
+    "A un juez",
+    "A unos soldados"
+   ]
+  },
+  {
+   "id": "LC20-F07",
+   "dif": "facil",
+   "ref": "Lc 20:15",
+   "pregunta": "¿Qué hicieron los labradores con el heredero?",
+   "explicacion": "Querían quedarse con la heredad.",
+   "verificar": [
+    {
+     "ref": "20:15",
+     "contiene": [
+      "le echaron fuera de la viña, y le mataron"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo mataron",
+    "Le obedecieron",
+    "Lo vendieron",
+    "Lo encerraron"
+   ]
+  },
+  {
+   "id": "LC20-F08",
+   "dif": "facil",
+   "ref": "Lc 20:17",
+   "pregunta": "¿Qué ha venido a ser la piedra desechada?",
+   "explicacion": "La desecharon los edificadores.",
+   "verificar": [
+    {
+     "ref": "20:17",
+     "contiene": [
+      "Ha venido a ser cabeza del ángulo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cabeza del ángulo",
+    "Piedra de molino",
+    "Mojón del camino",
+    "Altar de sacrificio"
+   ]
+  },
+  {
+   "id": "LC20-F09",
+   "dif": "facil",
+   "ref": "Lc 20:22",
+   "pregunta": "¿Qué preguntaron los espías a Jesús?",
+   "explicacion": "Buscaban sorprenderle.",
+   "verificar": [
+    {
+     "ref": "20:22",
+     "contiene": [
+      "¿Nos es lícito dar tributo a César, o no?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Si era lícito dar tributo a César",
+    "Si era lícito sanar de noche",
+    "Si vendría pronto el reino",
+    "Si él era Elías"
+   ]
+  },
+  {
+   "id": "LC20-F10",
+   "dif": "facil",
+   "ref": "Lc 20:24",
+   "pregunta": "¿Qué pidió Jesús que le mostraran?",
+   "explicacion": "Preguntó por su imagen e inscripción.",
+   "verificar": [
+    {
+     "ref": "20:24",
+     "contiene": [
+      "Mostradme la moneda"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Una moneda",
+    "Un pergamino",
+    "Una espada",
+    "Un pan"
+   ]
+  },
+  {
+   "id": "LC20-F11",
+   "dif": "facil",
+   "ref": "Lc 20:19",
+   "pregunta": "¿A quién temieron los principales sacerdotes cuando quisieron echar mano a Jesús?",
+   "explicacion": "Habían comprendido que la parábola iba contra ellos.",
+   "verificar": [
+    {
+     "ref": "20:19",
+     "contiene": [
+      "pero temieron al pueblo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "pueblo",
+    "al pueblo",
+    "el pueblo"
+   ],
+   "mostrar": "Al pueblo"
+  },
+  {
+   "id": "LC20-F12",
+   "dif": "facil",
+   "ref": "Lc 20:8",
+   "pregunta": "¿Qué respondió al final Jesús a los que preguntaban por su autoridad?",
+   "explicacion": "Ellos habían evitado contestar a su pregunta.",
+   "verificar": [
+    {
+     "ref": "20:8",
+     "contiene": [
+      "Yo tampoco os diré con qué autoridad hago estas cosas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que tampoco él se lo diría",
+    "Que la recibió de Moisés",
+    "Que preguntaran a César",
+    "Que lo sabrían al tercer día"
+   ]
+  },
+  {
+   "id": "LC20-F13",
+   "dif": "facil",
+   "ref": "Lc 20:27",
+   "pregunta": "¿Qué grupo negaba que hubiera resurrección?",
+   "explicacion": "Preguntaron a Jesús por una mujer.",
+   "verificar": [
+    {
+     "ref": "20:27",
+     "contiene": [
+      "los saduceos, los cuales niegan haber resurrección"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "saduceos",
+    "los saduceos"
+   ],
+   "mostrar": "Los saduceos"
+  },
+  {
+   "id": "LC20-F14",
+   "dif": "facil",
+   "ref": "Lc 20:29",
+   "pregunta": "¿Cuántos hermanos había en el caso que plantearon a Jesús? (escribe el número)",
+   "explicacion": "Todos se casaron con la misma mujer.",
+   "verificar": [
+    {
+     "ref": "20:29",
+     "contiene": [
+      "Hubo, pues, siete hermanos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "siete",
+    "7",
+    "siete hermanos"
+   ],
+   "mostrar": "Siete"
+  },
+  {
+   "id": "LC20-F15",
+   "dif": "facil",
+   "ref": "Lc 20:35",
+   "pregunta": "¿Qué no harán los que alcancen la resurrección?",
+   "explicacion": "Así respondió Jesús a la pregunta sobre la mujer.",
+   "verificar": [
+    {
+     "ref": "20:35",
+     "contiene": [
+      "ni se casan, ni se dan en casamiento"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Casarse",
+    "Alabar a Dios",
+    "Vivir",
+    "Conocer a Dios"
+   ]
+  },
+  {
+   "id": "LC20-F16",
+   "dif": "facil",
+   "ref": "Lc 20:36",
+   "pregunta": "¿A quiénes son iguales los hijos de la resurrección?",
+   "explicacion": "Ya no pueden morir.",
+   "verificar": [
+    {
+     "ref": "20:36",
+     "contiene": [
+      "son iguales a los ángeles"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los ángeles",
+    "A los profetas",
+    "A los niños",
+    "A los reyes"
+   ]
+  },
+  {
+   "id": "LC20-F17",
+   "dif": "facil",
+   "ref": "Lc 20:38",
+   "pregunta": "¿De quiénes es Dios, según Jesús?",
+   "explicacion": "Para él todos viven.",
+   "verificar": [
+    {
+     "ref": "20:38",
+     "contiene": [
+      "Dios no es Dios de muertos, sino de vivos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De vivos",
+    "De muertos",
+    "De reyes",
+    "De sabios"
+   ]
+  },
+  {
+   "id": "LC20-F18",
+   "dif": "facil",
+   "ref": "Lc 20:41",
+   "pregunta": "¿De quién decían que es hijo el Cristo?",
+   "explicacion": "Jesús citó un salmo sobre ello.",
+   "verificar": [
+    {
+     "ref": "20:41",
+     "contiene": [
+      "¿Cómo dicen que el Cristo es hijo de David?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De David",
+    "De Moisés",
+    "De Leví",
+    "De Salomón"
+   ]
+  },
+  {
+   "id": "LC20-F19",
+   "dif": "facil",
+   "ref": "Lc 20:46",
+   "pregunta": "¿De quiénes mandó Jesús guardarse por gustar de ropas largas?",
+   "explicacion": "También aman las salutaciones en las plazas.",
+   "verificar": [
+    {
+     "ref": "20:46",
+     "contiene": [
+      "Guardaos de los escribas, que gustan de andar con ropas largas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De los escribas",
+    "De los publicanos",
+    "De los soldados",
+    "De los mercaderes"
+   ]
+  },
+  {
+   "id": "LC20-F20",
+   "dif": "facil",
+   "ref": "Lc 20:47",
+   "pregunta": "¿Las casas de quiénes devoraban aquellos de los que Jesús advirtió?",
+   "explicacion": "Recibirán mayor condenación.",
+   "verificar": [
+    {
+     "ref": "20:47",
+     "contiene": [
+      "devoran las casas de las viudas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De las viudas",
+    "De los reyes",
+    "De los soldados",
+    "De los sacerdotes"
+   ]
+  },
+  {
+   "id": "LC20-F21",
+   "dif": "facil",
+   "ref": "Lc 20:47",
+   "pregunta": "¿Qué hacían por pretexto los que recibirán mayor condenación?",
+   "explicacion": "Jesús hablaba oyéndole todo el pueblo.",
+   "verificar": [
+    {
+     "ref": "20:47",
+     "contiene": [
+      "por pretexto hacen largas oraciones"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Largas oraciones",
+    "Grandes banquetes",
+    "Muchos ayunos",
+    "Viajes al desierto"
+   ]
+  },
+  {
+   "id": "LC20-D01",
+   "dif": "dificil",
+   "ref": "Lc 20:1",
+   "pregunta": "¿Con quiénes llegaron los principales sacerdotes y escribas ante Jesús?",
+   "explicacion": "Venían a preguntarle por su autoridad.",
+   "verificar": [
+    {
+     "ref": "20:1",
+     "contiene": [
+      "los principales sacerdotes y los escribas, con los ancianos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con los ancianos",
+    "Con los soldados",
+    "Con los herodianos",
+    "Con los levitas"
+   ]
+  },
+  {
+   "id": "LC20-D02",
+   "dif": "dificil",
+   "ref": "Lc 20:6",
+   "pregunta": "¿Qué temían que hiciera el pueblo si decían que el bautismo era de los hombres?",
+   "explicacion": "El pueblo tenía a Juan por profeta.",
+   "verificar": [
+    {
+     "ref": "20:6",
+     "contiene": [
+      "todo el pueblo nos apedreará"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Apedrearlos",
+    "Echarlos del templo",
+    "Entregarlos a Pilato",
+    "Burlarse de ellos"
+   ]
+  },
+  {
+   "id": "LC20-D03",
+   "dif": "dificil",
+   "ref": "Lc 20:7",
+   "pregunta": "¿Qué contestaron a la pregunta de Jesús sobre el bautismo?",
+   "explicacion": "Entonces él tampoco respondió a la suya.",
+   "verificar": [
+    {
+     "ref": "20:7",
+     "contiene": [
+      "respondieron que no sabían de dónde fuese"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que no lo sabían",
+    "Que era del cielo",
+    "Que era de los hombres",
+    "Que debían consultarlo"
+   ]
+  },
+  {
+   "id": "LC20-D04",
+   "dif": "dificil",
+   "ref": "Lc 20:9",
+   "pregunta": "¿Cuánto tiempo se ausentó el dueño de la viña?",
+   "explicacion": "La había arrendado a labradores.",
+   "verificar": [
+    {
+     "ref": "20:9",
+     "contiene": [
+      "se ausentó por mucho tiempo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Mucho tiempo",
+    "Tres días",
+    "Solo una noche",
+    "Un mes"
+   ]
+  },
+  {
+   "id": "LC20-D05",
+   "dif": "dificil",
+   "ref": "Lc 20:12",
+   "pregunta": "¿Cuántos siervos envió el dueño de la viña antes que a su hijo, según Lucas? (escribe el número)",
+   "explicacion": "El último fue echado fuera, herido.",
+   "verificar": [
+    {
+     "ref": "20:12",
+     "contiene": [
+      "Volvió a enviar un tercer siervo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tres",
+    "3",
+    "tres siervos"
+   ],
+   "mostrar": "Tres"
+  },
+  {
+   "id": "LC20-D06",
+   "dif": "dificil",
+   "ref": "Lc 20:14",
+   "pregunta": "¿Para qué quisieron los labradores matar al hijo?",
+   "explicacion": "Sabían que era el heredero.",
+   "verificar": [
+    {
+     "ref": "20:14",
+     "contiene": [
+      "matémosle, para que la heredad sea nuestra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para quedarse con la heredad",
+    "Para vengar a un compañero",
+    "Para no pagar tributo",
+    "Para asustar al dueño"
+   ]
+  },
+  {
+   "id": "LC20-D07",
+   "dif": "dificil",
+   "ref": "Lc 20:16",
+   "pregunta": "¿Qué haría el señor de la viña con ella después de destruir a los labradores?",
+   "explicacion": "Los oyentes se asustaron al oírlo.",
+   "verificar": [
+    {
+     "ref": "20:16",
+     "contiene": [
+      "dará su viña a otros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Darla a otros",
+    "Quemarla",
+    "Venderla",
+    "Dejarla desierta"
+   ]
+  },
+  {
+   "id": "LC20-D08",
+   "dif": "dificil",
+   "ref": "Lc 20:16",
+   "pregunta": "¿Qué exclamaron los oyentes al oír el final de la parábola?",
+   "explicacion": "Jesús los miró y citó la Escritura.",
+   "verificar": [
+    {
+     "ref": "20:16",
+     "contiene": [
+      "¡Dios nos libre!"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "¡Dios nos libre!",
+    "¡Así sea!",
+    "¡Bendito el rey!",
+    "¡Hosanna!"
+   ]
+  },
+  {
+   "id": "LC20-D09",
+   "dif": "dificil",
+   "ref": "Lc 20:18",
+   "pregunta": "¿Qué le pasará a aquel sobre quien caiga la piedra?",
+   "explicacion": "El que caiga sobre ella será quebrantado.",
+   "verificar": [
+    {
+     "ref": "20:18",
+     "contiene": [
+      "sobre quien ella cayere, le desmenuzará"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Será desmenuzado",
+    "Será sepultado",
+    "Será sanado",
+    "Será despertado"
+   ]
+  },
+  {
+   "id": "LC20-D10",
+   "dif": "dificil",
+   "ref": "Lc 20:20",
+   "pregunta": "¿Qué fingían ser los espías enviados a Jesús?",
+   "explicacion": "Querían entregarle al gobernador.",
+   "verificar": [
+    {
+     "ref": "20:20",
+     "contiene": [
+      "enviaron espías que se simulasen justos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Justos",
+    "Enfermos",
+    "Extranjeros",
+    "Pobres"
+   ]
+  },
+  {
+   "id": "LC20-D11",
+   "dif": "dificil",
+   "ref": "Lc 20:20",
+   "pregunta": "¿A qué autoridad querían entregar a Jesús los que enviaron espías?",
+   "explicacion": "Buscaban sorprenderle en alguna palabra.",
+   "verificar": [
+    {
+     "ref": "20:20",
+     "contiene": [
+      "para entregarle al poder y autoridad del gobernador"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al gobernador",
+    "Al sumo sacerdote",
+    "A Herodes",
+    "A César en Roma"
+   ]
+  },
+  {
+   "id": "LC20-D12",
+   "dif": "dificil",
+   "ref": "Lc 20:21",
+   "pregunta": "¿Qué dijeron los espías que enseñaba Jesús con verdad?",
+   "explicacion": "Le halagaban antes de preguntarle.",
+   "verificar": [
+    {
+     "ref": "20:21",
+     "contiene": [
+      "enseñas el camino de Dios con verdad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El camino de Dios",
+    "La historia de Israel",
+    "Las leyes de Roma",
+    "Los secretos del templo"
+   ]
+  },
+  {
+   "id": "LC20-D13",
+   "dif": "dificil",
+   "ref": "Lc 20:26",
+   "pregunta": "¿Cómo quedaron los espías ante la respuesta de Jesús?",
+   "explicacion": "No pudieron sorprenderle ante el pueblo.",
+   "verificar": [
+    {
+     "ref": "20:26",
+     "contiene": [
+      "maravillados de su respuesta, callaron"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Maravillados y callados",
+    "Enojados y a gritos",
+    "Tristes y llorando",
+    "Alegres y convencidos"
+   ]
+  },
+  {
+   "id": "LC20-D14",
+   "dif": "dificil",
+   "ref": "Lc 20:28",
+   "pregunta": "¿Quién escribió lo de casarse con la mujer del hermano muerto?",
+   "explicacion": "Lo citaron los que negaban la resurrección.",
+   "verificar": [
+    {
+     "ref": "20:28",
+     "contiene": [
+      "Moisés nos escribió: Si el hermano de alguno muriere"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Moisés",
+    "David",
+    "Isaías",
+    "Salomón"
+   ]
+  },
+  {
+   "id": "LC20-D15",
+   "dif": "dificil",
+   "ref": "Lc 20:28",
+   "pregunta": "¿Para qué debía casarse el hermano con la viuda, según la ley citada?",
+   "explicacion": "El muerto no había dejado hijos.",
+   "verificar": [
+    {
+     "ref": "20:28",
+     "contiene": [
+      "que su hermano se case con ella, y levante descendencia a su hermano"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para levantar descendencia a su hermano",
+    "Para heredar el campo",
+    "Para pagar las deudas",
+    "Para evitar una guerra"
+   ]
+  },
+  {
+   "id": "LC20-D16",
+   "dif": "dificil",
+   "ref": "Lc 20:37",
+   "pregunta": "¿En el pasaje de qué planta enseñó Moisés que los muertos resucitan? (una palabra)",
+   "explicacion": "Allí llama al Señor Dios de Abraham, de Isaac y de Jacob.",
+   "verificar": [
+    {
+     "ref": "20:37",
+     "contiene": [
+      "aun Moisés lo enseñó en el pasaje de la zarza"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "zarza",
+    "la zarza",
+    "de la zarza"
+   ],
+   "mostrar": "La zarza"
+  },
+  {
+   "id": "LC20-D17",
+   "dif": "dificil",
+   "ref": "Lc 20:39",
+   "pregunta": "¿Quiénes dijeron a Jesús «Maestro, bien has dicho»?",
+   "explicacion": "Después nadie osó preguntarle nada más.",
+   "verificar": [
+    {
+     "ref": "20:39",
+     "contiene": [
+      "Respondiéndole algunos de los escribas, dijeron: Maestro, bien has dicho"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Algunos escribas",
+    "Algunos saduceos",
+    "Los discípulos",
+    "Los espías"
+   ]
+  },
+  {
+   "id": "LC20-D18",
+   "dif": "dificil",
+   "ref": "Lc 20:42",
+   "pregunta": "¿De qué libro son las palabras de David que citó Jesús?",
+   "explicacion": "Habla del Señor sentado a la diestra.",
+   "verificar": [
+    {
+     "ref": "20:42",
+     "contiene": [
+      "el mismo David dice en el libro de los Salmos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De los Salmos",
+    "De los Proverbios",
+    "De Isaías",
+    "De Samuel"
+   ]
+  },
+  {
+   "id": "LC20-D19",
+   "dif": "dificil",
+   "ref": "Lc 20:43",
+   "pregunta": "¿Qué serán los enemigos del que se sienta a la diestra?",
+   "explicacion": "Jesús lo citó al hablar del Cristo.",
+   "verificar": [
+    {
+     "ref": "20:43",
+     "contiene": [
+      "ponga a tus enemigos por estrado de tus pies"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Estrado de sus pies",
+    "Polvo del camino",
+    "Siervos de su casa",
+    "Leña para el fuego"
+   ]
+  },
+  {
+   "id": "LC20-D20",
+   "dif": "dificil",
+   "ref": "Lc 20:44",
+   "pregunta": "¿Con qué título llama David al Cristo, según Jesús? (una palabra)",
+   "explicacion": "Jesús lo planteó como una pregunta sin responder.",
+   "verificar": [
+    {
+     "ref": "20:44",
+     "contiene": [
+      "David, pues, le llama Señor; ¿cómo entonces es su hijo?"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "senor",
+    "mi senor"
+   ],
+   "mostrar": "Señor"
+  },
+  {
+   "id": "LC20-D21",
+   "dif": "dificil",
+   "ref": "Lc 20:46",
+   "pregunta": "¿Qué asientos aman los escribas en las cenas?",
+   "explicacion": "Jesús avisó de ellos a sus discípulos.",
+   "verificar": [
+    {
+     "ref": "20:46",
+     "contiene": [
+      "y los primeros asientos en las cenas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los primeros",
+    "Los últimos",
+    "Los de los extremos",
+    "Los más apartados"
+   ]
+  }
+ ]
+}

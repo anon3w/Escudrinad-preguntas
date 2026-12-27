@@ -1,0 +1,931 @@
+{
+ "libro": "Lucas",
+ "nivel": "Lucas 17",
+ "titulo": "Los diez leprosos y la venida del reino",
+ "capitulos": [
+  17
+ ],
+ "preguntas": [
+  {
+   "id": "LC17-F01",
+   "dif": "facil",
+   "ref": "Lc 17:3",
+   "pregunta": "¿Qué hay que hacer si el hermano que pecó se arrepiente?",
+   "explicacion": "Jesús mandó a los discípulos mirar por sí mismos.",
+   "verificar": [
+    {
+     "ref": "17:3",
+     "contiene": [
+      "si se arrepintiere, perdónale"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Perdonarle",
+    "Ignorarle",
+    "Llevarlo al juez",
+    "Pedirle un pago"
+   ]
+  },
+  {
+   "id": "LC17-F02",
+   "dif": "facil",
+   "ref": "Lc 17:5",
+   "pregunta": "¿Qué pidieron los apóstoles al Señor?",
+   "explicacion": "Jesús respondió hablando de un grano.",
+   "verificar": [
+    {
+     "ref": "17:5",
+     "contiene": [
+      "Auméntanos la fe"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que les aumentara la fe",
+    "Que les diera riquezas",
+    "Que les mostrara el cielo",
+    "Que les cambiara el nombre"
+   ]
+  },
+  {
+   "id": "LC17-F03",
+   "dif": "facil",
+   "ref": "Lc 17:6",
+   "pregunta": "¿Como un grano de qué bastaría tener fe?",
+   "explicacion": "Con ella un árbol obedecería.",
+   "verificar": [
+    {
+     "ref": "17:6",
+     "contiene": [
+      "Si tuvierais fe como un grano de mostaza"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "mostaza",
+    "de mostaza",
+    "grano de mostaza"
+   ],
+   "mostrar": "Mostaza"
+  },
+  {
+   "id": "LC17-F04",
+   "dif": "facil",
+   "ref": "Lc 17:12",
+   "pregunta": "¿Cuántos leprosos salieron al encuentro de Jesús? (escribe el número)",
+   "explicacion": "Se pararon de lejos.",
+   "verificar": [
+    {
+     "ref": "17:12",
+     "contiene": [
+      "diez hombres leprosos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "diez",
+    "10",
+    "diez leprosos"
+   ],
+   "mostrar": "Diez"
+  },
+  {
+   "id": "LC17-F05",
+   "dif": "facil",
+   "ref": "Lc 17:13",
+   "pregunta": "¿Qué pidieron a gritos los leprosos?",
+   "explicacion": "Lo llamaron Maestro.",
+   "verificar": [
+    {
+     "ref": "17:13",
+     "contiene": [
+      "¡Jesús, Maestro, ten misericordia de nosotros!"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que tuviera misericordia de ellos",
+    "Que les diera pan",
+    "Que los llevara al templo",
+    "Que se alejara"
+   ]
+  },
+  {
+   "id": "LC17-F06",
+   "dif": "facil",
+   "ref": "Lc 17:14",
+   "pregunta": "¿Cuándo quedaron limpios los leprosos?",
+   "explicacion": "Jesús los había enviado a mostrarse.",
+   "verificar": [
+    {
+     "ref": "17:14",
+     "contiene": [
+      "mientras iban, fueron limpiados"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Mientras iban",
+    "Al día siguiente",
+    "Al lavarse en el Jordán",
+    "Al tocar a Jesús"
+   ]
+  },
+  {
+   "id": "LC17-F07",
+   "dif": "facil",
+   "ref": "Lc 17:15",
+   "pregunta": "¿Cuántos leprosos volvieron a dar gracias?",
+   "explicacion": "Glorificaba a Dios a gran voz.",
+   "verificar": [
+    {
+     "ref": "17:15",
+     "contiene": [
+      "uno de ellos, viendo que había sido sanado, volvió"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Uno",
+    "Dos",
+    "Nueve",
+    "Ninguno"
+   ]
+  },
+  {
+   "id": "LC17-F08",
+   "dif": "facil",
+   "ref": "Lc 17:16",
+   "pregunta": "¿De dónde era el leproso agradecido?",
+   "explicacion": "Jesús lo llamó extranjero.",
+   "verificar": [
+    {
+     "ref": "17:16",
+     "contiene": [
+      "dándole gracias; y éste era samaritano"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Samaria",
+    "De Judea",
+    "De Siria",
+    "De Tiro"
+   ]
+  },
+  {
+   "id": "LC17-F09",
+   "dif": "facil",
+   "ref": "Lc 17:3",
+   "pregunta": "¿Qué hay que hacer primero con el hermano que peca contra uno?",
+   "explicacion": "Después, si cambia, hay que mostrarle gracia.",
+   "verificar": [
+    {
+     "ref": "17:3",
+     "contiene": [
+      "Si tu hermano pecare contra ti, repréndele"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Reprenderle",
+    "Evitarle",
+    "Denunciarle",
+    "Imitarle"
+   ]
+  },
+  {
+   "id": "LC17-F10",
+   "dif": "facil",
+   "ref": "Lc 17:19",
+   "pregunta": "¿Qué dijo Jesús al leproso que volvió?",
+   "explicacion": "Le mandó levantarse e irse.",
+   "verificar": [
+    {
+     "ref": "17:19",
+     "contiene": [
+      "Levántate, vete; tu fe te ha salvado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tu fe te ha salvado",
+    "Ve y ofrece un cordero",
+    "No lo digas a nadie",
+    "Quédate conmigo"
+   ]
+  },
+  {
+   "id": "LC17-F11",
+   "dif": "facil",
+   "ref": "Lc 17:20",
+   "pregunta": "¿Qué preguntaron los fariseos a Jesús?",
+   "explicacion": "Les dijo que no vendría con advertencia.",
+   "verificar": [
+    {
+     "ref": "17:20",
+     "contiene": [
+      "cuándo había de venir el reino de Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cuándo vendría el reino de Dios",
+    "Por qué sanaba leprosos",
+    "Si era lícito el divorcio",
+    "Quién era su padre"
+   ]
+  },
+  {
+   "id": "LC17-F12",
+   "dif": "facil",
+   "ref": "Lc 17:21",
+   "pregunta": "¿Dónde está el reino de Dios, según respondió Jesús a los fariseos?",
+   "explicacion": "No dirán: helo aquí, o helo allí.",
+   "verificar": [
+    {
+     "ref": "17:21",
+     "contiene": [
+      "el reino de Dios está entre vosotros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Entre ellos",
+    "En Roma",
+    "En el desierto",
+    "Más allá del mar"
+   ]
+  },
+  {
+   "id": "LC17-F13",
+   "dif": "facil",
+   "ref": "Lc 17:26",
+   "pregunta": "¿Los días de qué personaje del arca puso Jesús como ejemplo?",
+   "explicacion": "La gente comía y bebía sin esperar el desastre.",
+   "verificar": [
+    {
+     "ref": "17:26",
+     "contiene": [
+      "Como fue en los días de Noé"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "noe"
+   ],
+   "mostrar": "Noé"
+  },
+  {
+   "id": "LC17-F14",
+   "dif": "facil",
+   "ref": "Lc 17:27",
+   "pregunta": "¿Qué destruyó a la gente en tiempos del arca?",
+   "explicacion": "Hasta ese día se casaban y se daban en casamiento.",
+   "verificar": [
+    {
+     "ref": "17:27",
+     "contiene": [
+      "vino el diluvio y los destruyó a todos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El diluvio",
+    "El fuego",
+    "Una peste",
+    "Un terremoto"
+   ]
+  },
+  {
+   "id": "LC17-F15",
+   "dif": "facil",
+   "ref": "Lc 17:29",
+   "pregunta": "¿Qué llovió del cielo cuando Lot salió de su ciudad?",
+   "explicacion": "Los destruyó a todos.",
+   "verificar": [
+    {
+     "ref": "17:29",
+     "contiene": [
+      "llovió del cielo fuego y azufre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Fuego y azufre",
+    "Granizo y sangre",
+    "Maná",
+    "Ceniza y sal"
+   ]
+  },
+  {
+   "id": "LC17-F16",
+   "dif": "facil",
+   "ref": "Lc 17:32",
+   "pregunta": "¿A quién mandó Jesús recordar?",
+   "explicacion": "Lo dijo al avisar de que nadie volviera atrás.",
+   "verificar": [
+    {
+     "ref": "17:32",
+     "contiene": [
+      "Acordaos de la mujer de Lot"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A la mujer de Lot",
+    "A la hija de Jefté",
+    "A la reina del Sur",
+    "A la viuda de Sarepta"
+   ]
+  },
+  {
+   "id": "LC17-F17",
+   "dif": "facil",
+   "ref": "Lc 17:33",
+   "pregunta": "¿Qué le ocurrirá al que procure salvar su vida, según dijo al hablar de su día?",
+   "explicacion": "Y el que la pierda, la salvará.",
+   "verificar": [
+    {
+     "ref": "17:33",
+     "contiene": [
+      "Todo el que procure salvar su vida, la perderá"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La perderá",
+    "La alargará",
+    "La ganará",
+    "La cambiará"
+   ]
+  },
+  {
+   "id": "LC17-F18",
+   "dif": "facil",
+   "ref": "Lc 17:24",
+   "pregunta": "¿A qué se parecerá el Hijo del Hombre en su día?",
+   "explicacion": "Resplandece de un extremo del cielo al otro.",
+   "verificar": [
+    {
+     "ref": "17:24",
+     "contiene": [
+      "como el relámpago que al fulgurar resplandece"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A un relámpago",
+    "A una nube oscura",
+    "A un río crecido",
+    "A una estrella"
+   ]
+  },
+  {
+   "id": "LC17-F19",
+   "dif": "facil",
+   "ref": "Lc 17:1",
+   "pregunta": "¿Qué es imposible que no vengan, según Jesús?",
+   "explicacion": "Pero lamentó la suerte de quien los trae.",
+   "verificar": [
+    {
+     "ref": "17:1",
+     "contiene": [
+      "Imposible es que no vengan tropiezos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tropiezos",
+    "Guerras",
+    "Lluvias",
+    "Profetas"
+   ]
+  },
+  {
+   "id": "LC17-F20",
+   "dif": "facil",
+   "ref": "Lc 17:10",
+   "pregunta": "¿Qué clase de siervos deben decir que son los que cumplen lo ordenado?",
+   "explicacion": "Solo han hecho lo que debían.",
+   "verificar": [
+    {
+     "ref": "17:10",
+     "contiene": [
+      "decid: Siervos inútiles somos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Inútiles",
+    "Buenos",
+    "Fieles",
+    "Libres"
+   ]
+  },
+  {
+   "id": "LC17-F21",
+   "dif": "facil",
+   "ref": "Lc 17:12",
+   "pregunta": "¿A qué clase de lugar entraba Jesús cuando le salieron al encuentro los leprosos?",
+   "explicacion": "Ellos se quedaron a distancia.",
+   "verificar": [
+    {
+     "ref": "17:12",
+     "contiene": [
+      "al entrar en una aldea, le salieron al encuentro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A una aldea",
+    "A una sinagoga",
+    "A un huerto",
+    "A un palacio"
+   ]
+  },
+  {
+   "id": "LC17-D01",
+   "dif": "dificil",
+   "ref": "Lc 17:2",
+   "pregunta": "¿Qué atarían al cuello del que hace tropezar a un pequeñito?",
+   "explicacion": "Jesús dijo que eso le sería mejor.",
+   "verificar": [
+    {
+     "ref": "17:2",
+     "contiene": [
+      "se le atase al cuello una piedra de molino"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Una piedra de molino",
+    "Una cadena de hierro",
+    "Un yugo de madera",
+    "Un ancla"
+   ]
+  },
+  {
+   "id": "LC17-D02",
+   "dif": "dificil",
+   "ref": "Lc 17:4",
+   "pregunta": "¿Cuántas veces al día menciona Jesús que puede pecar el hermano y ser perdonado?",
+   "explicacion": "Cada vez debe volver arrepentido.",
+   "verificar": [
+    {
+     "ref": "17:4",
+     "contiene": [
+      "si siete veces al día pecare contra ti"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Siete",
+    "Tres",
+    "Diez",
+    "Doce"
+   ]
+  },
+  {
+   "id": "LC17-D03",
+   "dif": "dificil",
+   "ref": "Lc 17:6",
+   "pregunta": "¿A qué árbol se podría mandar desarraigarse, según Lucas?",
+   "explicacion": "Obedecería a quien tuviera un poco de fe.",
+   "verificar": [
+    {
+     "ref": "17:6",
+     "contiene": [
+      "podríais decir a este sicómoro: Desarráigate"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sicomoro",
+    "al sicomoro",
+    "un sicomoro",
+    "a un sicomoro"
+   ],
+   "mostrar": "Al sicómoro"
+  },
+  {
+   "id": "LC17-D04",
+   "dif": "dificil",
+   "ref": "Lc 17:6",
+   "pregunta": "¿Dónde se plantaría el árbol que obedeciera a la fe?",
+   "explicacion": "Jesús habló así tras la petición de los apóstoles.",
+   "verificar": [
+    {
+     "ref": "17:6",
+     "contiene": [
+      "Desarráigate, y plántate en el mar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el mar",
+    "En el desierto",
+    "En el monte",
+    "En el huerto"
+   ]
+  },
+  {
+   "id": "LC17-D05",
+   "dif": "dificil",
+   "ref": "Lc 17:7",
+   "pregunta": "¿De qué trabajo vuelve el siervo del ejemplo de Jesús?",
+   "explicacion": "Al volver aún debe servir a su señor.",
+   "verificar": [
+    {
+     "ref": "17:7",
+     "contiene": [
+      "teniendo un siervo que ara o apacienta ganado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De arar o apacentar ganado",
+    "De pescar o remar",
+    "De edificar o cavar",
+    "De comprar o vender"
+   ]
+  },
+  {
+   "id": "LC17-D06",
+   "dif": "dificil",
+   "ref": "Lc 17:8",
+   "pregunta": "¿Qué le pide el señor al siervo que vuelve del campo?",
+   "explicacion": "El siervo comerá después.",
+   "verificar": [
+    {
+     "ref": "17:8",
+     "contiene": [
+      "Prepárame la cena, cíñete, y sírveme"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que le prepare la cena",
+    "Que descanse",
+    "Que cuente el ganado",
+    "Que traiga leña"
+   ]
+  },
+  {
+   "id": "LC17-D07",
+   "dif": "dificil",
+   "ref": "Lc 17:9",
+   "pregunta": "¿Por qué no da gracias el señor a su siervo?",
+   "explicacion": "Jesús lo aplicó a los discípulos.",
+   "verificar": [
+    {
+     "ref": "17:9",
+     "contiene": [
+      "¿Acaso da gracias al siervo porque hizo lo que se le había mandado?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque hizo lo mandado",
+    "Porque llegó tarde",
+    "Porque rompió un plato",
+    "Porque es extranjero"
+   ]
+  },
+  {
+   "id": "LC17-D08",
+   "dif": "dificil",
+   "ref": "Lc 17:11",
+   "pregunta": "¿Entre qué dos regiones pasaba Jesús al encontrar a los leprosos?",
+   "explicacion": "Se dirigía a Jerusalén.",
+   "verificar": [
+    {
+     "ref": "17:11",
+     "contiene": [
+      "pasaba entre Samaria y Galilea"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Samaria y Galilea",
+    "Judea e Idumea",
+    "Perea y Decápolis",
+    "Siria y Fenicia"
+   ]
+  },
+  {
+   "id": "LC17-D09",
+   "dif": "dificil",
+   "ref": "Lc 17:14",
+   "pregunta": "¿A quiénes mandó Jesús que se mostraran los leprosos?",
+   "explicacion": "Obedecieron antes de verse limpios.",
+   "verificar": [
+    {
+     "ref": "17:14",
+     "contiene": [
+      "Id, mostraos a los sacerdotes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los sacerdotes",
+    "A sus familias",
+    "A los fariseos",
+    "A los ancianos"
+   ]
+  },
+  {
+   "id": "LC17-D10",
+   "dif": "dificil",
+   "ref": "Lc 17:16",
+   "pregunta": "¿Cómo dio gracias el leproso que volvió?",
+   "explicacion": "Venía glorificando a Dios.",
+   "verificar": [
+    {
+     "ref": "17:16",
+     "contiene": [
+      "se postró rostro en tierra a sus pies, dándole gracias"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Postrado a los pies de Jesús",
+    "De pie y en silencio",
+    "Con una ofrenda de aves",
+    "Cantando en la sinagoga"
+   ]
+  },
+  {
+   "id": "LC17-D11",
+   "dif": "dificil",
+   "ref": "Lc 17:18",
+   "pregunta": "¿Cómo llamó Jesús al que volvió a dar gloria a Dios?",
+   "explicacion": "Le sorprendió que no volvieran los demás.",
+   "verificar": [
+    {
+     "ref": "17:18",
+     "contiene": [
+      "sino este extranjero"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Extranjero",
+    "Amigo",
+    "Hijo",
+    "Siervo fiel"
+   ]
+  },
+  {
+   "id": "LC17-D12",
+   "dif": "dificil",
+   "ref": "Lc 17:22",
+   "pregunta": "¿Qué desearían ver los discípulos, sin lograrlo?",
+   "explicacion": "Jesús les avisó de que ese tiempo vendría.",
+   "verificar": [
+    {
+     "ref": "17:22",
+     "contiene": [
+      "desearéis ver uno de los días del Hijo del Hombre, y no lo veréis"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Uno de los días del Hijo del Hombre",
+    "La caída de Roma",
+    "El arca del pacto",
+    "La gloria de Salomón"
+   ]
+  },
+  {
+   "id": "LC17-D13",
+   "dif": "dificil",
+   "ref": "Lc 17:23",
+   "pregunta": "¿Qué debían hacer los discípulos si les decían «Helo aquí, o helo allí»?",
+   "explicacion": "La venida será visible como un relámpago.",
+   "verificar": [
+    {
+     "ref": "17:23",
+     "contiene": [
+      "No vayáis, ni los sigáis"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No ir ni seguirlos",
+    "Avisar a los demás",
+    "Ir de prisa",
+    "Preguntar a los sacerdotes"
+   ]
+  },
+  {
+   "id": "LC17-D14",
+   "dif": "dificil",
+   "ref": "Lc 17:25",
+   "pregunta": "¿Qué debía ocurrirle antes al Hijo del Hombre?",
+   "explicacion": "Lo desecharía aquella generación.",
+   "verificar": [
+    {
+     "ref": "17:25",
+     "contiene": [
+      "primero es necesario que padezca mucho, y sea desechado por esta generación"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Padecer mucho y ser desechado",
+    "Reinar en Jerusalén",
+    "Viajar a Samaria",
+    "Juzgar a las naciones"
+   ]
+  },
+  {
+   "id": "LC17-D15",
+   "dif": "dificil",
+   "ref": "Lc 17:28",
+   "pregunta": "Además de comer, beber, comprar y vender, ¿qué hacían en los días de Lot?",
+   "explicacion": "Vivían sin esperar lo que iba a pasar.",
+   "verificar": [
+    {
+     "ref": "17:28",
+     "contiene": [
+      "compraban, vendían, plantaban, edificaban"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Plantaban y edificaban",
+    "Ayunaban y oraban",
+    "Pescaban y remaban",
+    "Lloraban y gemían"
+   ]
+  },
+  {
+   "id": "LC17-D16",
+   "dif": "dificil",
+   "ref": "Lc 17:29",
+   "pregunta": "¿De qué ciudad salió Lot?",
+   "explicacion": "Aquel mismo día fue destruida.",
+   "verificar": [
+    {
+     "ref": "17:29",
+     "contiene": [
+      "el día en que Lot salió de Sodoma"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sodoma",
+    "de sodoma"
+   ],
+   "mostrar": "Sodoma"
+  },
+  {
+   "id": "LC17-D17",
+   "dif": "dificil",
+   "ref": "Lc 17:31",
+   "pregunta": "¿Qué no debe hacer en aquel día el que esté en la azotea?",
+   "explicacion": "El que esté en el campo no debe volver atrás.",
+   "verificar": [
+    {
+     "ref": "17:31",
+     "contiene": [
+      "no descienda a tomarlos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Bajar a tomar sus bienes",
+    "Mirar al cielo",
+    "Encender una lámpara",
+    "Llamar a sus vecinos"
+   ]
+  },
+  {
+   "id": "LC17-D18",
+   "dif": "dificil",
+   "ref": "Lc 17:34",
+   "pregunta": "¿Cuántos estarán en una cama aquella noche, según Jesús? (escribe el número)",
+   "explicacion": "Uno será tomado y el otro dejado.",
+   "verificar": [
+    {
+     "ref": "17:34",
+     "contiene": [
+      "en aquella noche estarán dos en una cama"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "dos",
+    "2"
+   ],
+   "mostrar": "Dos"
+  },
+  {
+   "id": "LC17-D19",
+   "dif": "dificil",
+   "ref": "Lc 17:35",
+   "pregunta": "¿Qué estarán haciendo dos mujeres juntas en aquel día?",
+   "explicacion": "Una será tomada y la otra dejada.",
+   "verificar": [
+    {
+     "ref": "17:35",
+     "contiene": [
+      "Dos mujeres estarán moliendo juntas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Moliendo",
+    "Hilando",
+    "Cocinando",
+    "Sacando agua"
+   ]
+  },
+  {
+   "id": "LC17-D20",
+   "dif": "dificil",
+   "ref": "Lc 17:37",
+   "pregunta": "¿Qué se juntará donde estuviere el cuerpo?",
+   "explicacion": "Respondía a la pregunta «¿Dónde, Señor?».",
+   "verificar": [
+    {
+     "ref": "17:37",
+     "contiene": [
+      "Donde estuviere el cuerpo, allí se juntarán también las águilas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las águilas",
+    "Los perros",
+    "Los leones",
+    "Los cuervos"
+   ]
+  },
+  {
+   "id": "LC17-D21",
+   "dif": "dificil",
+   "ref": "Lc 17:12",
+   "pregunta": "¿Dónde se pararon los leprosos al ver a Jesús?",
+   "explicacion": "Desde allí alzaron la voz.",
+   "verificar": [
+    {
+     "ref": "17:12",
+     "contiene": [
+      "los cuales se pararon de lejos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De lejos",
+    "A la puerta de la casa",
+    "A sus pies",
+    "Junto a un pozo"
+   ]
+  }
+ ]
+}

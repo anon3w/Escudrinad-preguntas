@@ -1,0 +1,933 @@
+{
+ "libro": "Lucas",
+ "nivel": "Lucas 13",
+ "titulo": "La higuera y la puerta angosta",
+ "capitulos": [
+  13
+ ],
+ "preguntas": [
+  {
+   "id": "LC13-F01",
+   "dif": "facil",
+   "ref": "Lc 13:1",
+   "pregunta": "¿Quién mezcló la sangre de unos galileos con sus sacrificios?",
+   "explicacion": "Se lo contaron a Jesús.",
+   "verificar": [
+    {
+     "ref": "13:1",
+     "contiene": [
+      "los galileos cuya sangre Pilato había mezclado con los sacrificios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Pilato",
+    "Herodes",
+    "Caifás",
+    "César"
+   ]
+  },
+  {
+   "id": "LC13-F02",
+   "dif": "facil",
+   "ref": "Lc 13:3",
+   "pregunta": "¿Qué pasará si no nos arrepentimos, según Jesús?",
+   "explicacion": "Lo dijo dos veces en esta conversación.",
+   "verificar": [
+    {
+     "ref": "13:3",
+     "contiene": [
+      "si no os arrepentís, todos pereceréis igualmente"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Pereceremos igualmente",
+    "Seremos desterrados",
+    "Perderemos los bienes",
+    "Quedaremos ciegos"
+   ]
+  },
+  {
+   "id": "LC13-F03",
+   "dif": "facil",
+   "ref": "Lc 13:6",
+   "pregunta": "¿Qué árbol sin fruto había en la viña de la parábola?",
+   "explicacion": "El dueño fue a buscar fruto y no halló.",
+   "verificar": [
+    {
+     "ref": "13:6",
+     "contiene": [
+      "Tenía un hombre una higuera plantada en su viña"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Una higuera",
+    "Un olivo",
+    "Un sicómoro",
+    "Una palmera"
+   ]
+  },
+  {
+   "id": "LC13-F04",
+   "dif": "facil",
+   "ref": "Lc 13:7",
+   "pregunta": "¿Qué mandó el dueño hacer con el árbol sin fruto?",
+   "explicacion": "Decía que inutilizaba la tierra.",
+   "verificar": [
+    {
+     "ref": "13:7",
+     "contiene": [
+      "córtala; ¿para qué inutiliza también la tierra?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cortarlo",
+    "Podarlo",
+    "Regarlo",
+    "Venderlo"
+   ]
+  },
+  {
+   "id": "LC13-F05",
+   "dif": "facil",
+   "ref": "Lc 13:8",
+   "pregunta": "¿Cuánto tiempo más pidió el viñador para el árbol?",
+   "explicacion": "Quería cuidarlo antes de cortarlo.",
+   "verificar": [
+    {
+     "ref": "13:8",
+     "contiene": [
+      "Señor, déjala todavía este año"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un año",
+    "Un mes",
+    "Tres años",
+    "Siete días"
+   ]
+  },
+  {
+   "id": "LC13-F06",
+   "dif": "facil",
+   "ref": "Lc 13:10",
+   "pregunta": "¿Dónde enseñaba Jesús cuando sanó a la mujer encorvada?",
+   "explicacion": "Era día de reposo.",
+   "verificar": [
+    {
+     "ref": "13:10",
+     "contiene": [
+      "Enseñaba Jesús en una sinagoga en el día de reposo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En una sinagoga",
+    "En el templo",
+    "En una barca",
+    "En una casa"
+   ]
+  },
+  {
+   "id": "LC13-F07",
+   "dif": "facil",
+   "ref": "Lc 13:11",
+   "pregunta": "¿Qué le ocurría a la mujer de la sinagoga?",
+   "explicacion": "No se podía enderezar.",
+   "verificar": [
+    {
+     "ref": "13:11",
+     "contiene": [
+      "andaba encorvada, y en ninguna manera se podía enderezar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Andaba encorvada",
+    "No podía hablar",
+    "Estaba ciega",
+    "Tenía fiebre"
+   ]
+  },
+  {
+   "id": "LC13-F08",
+   "dif": "facil",
+   "ref": "Lc 13:12",
+   "pregunta": "¿Qué dijo Jesús a la mujer encorvada?",
+   "explicacion": "Luego puso las manos sobre ella.",
+   "verificar": [
+    {
+     "ref": "13:12",
+     "contiene": [
+      "Mujer, eres libre de tu enfermedad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Eres libre de tu enfermedad",
+    "Ve y lávate en el estanque",
+    "Tus lágrimas te han salvado",
+    "Vuelve mañana"
+   ]
+  },
+  {
+   "id": "LC13-F09",
+   "dif": "facil",
+   "ref": "Lc 13:14",
+   "pregunta": "¿Quién se enojó por la sanidad de la mujer encorvada?",
+   "explicacion": "Decía que se viniera a sanar en los otros días.",
+   "verificar": [
+    {
+     "ref": "13:14",
+     "contiene": [
+      "el principal de la sinagoga, enojado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El principal de la sinagoga",
+    "El sumo sacerdote",
+    "El marido de la mujer",
+    "El gobernador"
+   ]
+  },
+  {
+   "id": "LC13-F10",
+   "dif": "facil",
+   "ref": "Lc 13:14",
+   "pregunta": "¿Por qué molestó que Jesús sanara a aquella mujer?",
+   "explicacion": "Hay seis días para trabajar, le dijeron a la gente.",
+   "verificar": [
+    {
+     "ref": "13:14",
+     "contiene": [
+      "enojado de que Jesús hubiese sanado en el día de reposo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque era día de reposo",
+    "Porque era extranjera",
+    "Porque no pagó",
+    "Porque era de noche"
+   ]
+  },
+  {
+   "id": "LC13-F11",
+   "dif": "facil",
+   "ref": "Lc 13:19",
+   "pregunta": "¿A qué grano es semejante el reino de Dios?",
+   "explicacion": "Creció hasta hacerse árbol grande.",
+   "verificar": [
+    {
+     "ref": "13:19",
+     "contiene": [
+      "Es semejante al grano de mostaza"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al de mostaza",
+    "Al de trigo",
+    "Al de cebada",
+    "Al de cilantro"
+   ]
+  },
+  {
+   "id": "LC13-F12",
+   "dif": "facil",
+   "ref": "Lc 13:21",
+   "pregunta": "¿Qué escondió una mujer en la harina, en la comparación de Jesús?",
+   "explicacion": "Todo quedó fermentado.",
+   "verificar": [
+    {
+     "ref": "13:21",
+     "contiene": [
+      "Es semejante a la levadura, que una mujer tomó y escondió"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "levadura",
+    "la levadura"
+   ],
+   "mostrar": "Levadura"
+  },
+  {
+   "id": "LC13-F13",
+   "dif": "facil",
+   "ref": "Lc 13:22",
+   "pregunta": "¿Hacia qué ciudad se encaminaba Jesús mientras enseñaba?",
+   "explicacion": "Pasaba por ciudades y aldeas.",
+   "verificar": [
+    {
+     "ref": "13:22",
+     "contiene": [
+      "encaminándose a Jerusalén"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jerusalen",
+    "a jerusalen"
+   ],
+   "mostrar": "Jerusalén"
+  },
+  {
+   "id": "LC13-F14",
+   "dif": "facil",
+   "ref": "Lc 13:23",
+   "pregunta": "¿Qué preguntó alguien a Jesús por el camino?",
+   "explicacion": "Jesús respondió hablando de una puerta.",
+   "verificar": [
+    {
+     "ref": "13:23",
+     "contiene": [
+      "Señor, ¿son pocos los que se salvan?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Si son pocos los que se salvan",
+    "Quién es el mayor en el reino",
+    "Si debían pagar tributo",
+    "Cuándo caería la ciudad"
+   ]
+  },
+  {
+   "id": "LC13-F15",
+   "dif": "facil",
+   "ref": "Lc 13:24",
+   "pregunta": "¿Por qué puerta hay que esforzarse a entrar?",
+   "explicacion": "Muchos procurarán entrar y no podrán.",
+   "verificar": [
+    {
+     "ref": "13:24",
+     "contiene": [
+      "Esforzaos a entrar por la puerta angosta"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por la angosta",
+    "Por la ancha",
+    "Por la hermosa",
+    "Por la de las ovejas"
+   ]
+  },
+  {
+   "id": "LC13-F16",
+   "dif": "facil",
+   "ref": "Lc 13:30",
+   "pregunta": "¿Qué serán algunos postreros?",
+   "explicacion": "Y habrá primeros que serán postreros.",
+   "verificar": [
+    {
+     "ref": "13:30",
+     "contiene": [
+      "hay postreros que serán primeros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Primeros",
+    "Olvidados",
+    "Siervos",
+    "Jueces"
+   ]
+  },
+  {
+   "id": "LC13-F17",
+   "dif": "facil",
+   "ref": "Lc 13:31",
+   "pregunta": "¿Quién quería matar a Jesús, según unos fariseos?",
+   "explicacion": "Le aconsejaron que se fuera de allí.",
+   "verificar": [
+    {
+     "ref": "13:31",
+     "contiene": [
+      "porque Herodes te quiere matar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Herodes",
+    "Pilato",
+    "Anás",
+    "Barrabás"
+   ]
+  },
+  {
+   "id": "LC13-F18",
+   "dif": "facil",
+   "ref": "Lc 13:32",
+   "pregunta": "¿Con qué animal llamó Jesús a Herodes?",
+   "explicacion": "Le mandó decir que seguiría con su obra.",
+   "verificar": [
+    {
+     "ref": "13:32",
+     "contiene": [
+      "decid a aquella zorra"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "zorra",
+    "una zorra",
+    "aquella zorra"
+   ],
+   "mostrar": "Zorra"
+  },
+  {
+   "id": "LC13-F19",
+   "dif": "facil",
+   "ref": "Lc 13:34",
+   "pregunta": "¿Qué ave usó Jesús para hablar de su deseo de juntar a los hijos de Jerusalén?",
+   "explicacion": "Ellos no quisieron.",
+   "verificar": [
+    {
+     "ref": "13:34",
+     "contiene": [
+      "como la gallina a sus polluelos debajo de sus alas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La gallina",
+    "El águila",
+    "La paloma",
+    "La cigüeña"
+   ]
+  },
+  {
+   "id": "LC13-F20",
+   "dif": "facil",
+   "ref": "Lc 13:34",
+   "pregunta": "¿Qué hace Jerusalén con los profetas, según el lamento de Jesús?",
+   "explicacion": "También apedrea a los que le son enviados.",
+   "verificar": [
+    {
+     "ref": "13:34",
+     "contiene": [
+      "Jerusalén, que matas a los profetas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los mata",
+    "Los honra",
+    "Los escucha",
+    "Los corona"
+   ]
+  },
+  {
+   "id": "LC13-F21",
+   "dif": "facil",
+   "ref": "Lc 13:29",
+   "pregunta": "¿Dónde se sentarán los que vengan de todas partes?",
+   "explicacion": "Vendrán de los cuatro puntos cardinales.",
+   "verificar": [
+    {
+     "ref": "13:29",
+     "contiene": [
+      "se sentarán a la mesa en el reino de Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A la mesa en el reino de Dios",
+    "A la puerta de la ciudad",
+    "En las sillas de los jueces",
+    "En el atrio del templo"
+   ]
+  },
+  {
+   "id": "LC13-D01",
+   "dif": "dificil",
+   "ref": "Lc 13:4",
+   "pregunta": "¿En qué lugar cayó una torre que mató a varios hombres?",
+   "explicacion": "Jesús dijo que no eran más culpables que otros.",
+   "verificar": [
+    {
+     "ref": "13:4",
+     "contiene": [
+      "cayó la torre en Siloé"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "siloe",
+    "en siloe"
+   ],
+   "mostrar": "Siloé"
+  },
+  {
+   "id": "LC13-D02",
+   "dif": "dificil",
+   "ref": "Lc 13:4",
+   "pregunta": "¿A cuántos mató la torre que cayó?",
+   "explicacion": "Jesús usó el suceso para llamar al arrepentimiento.",
+   "verificar": [
+    {
+     "ref": "13:4",
+     "contiene": [
+      "aquellos dieciocho sobre los cuales cayó la torre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A dieciocho",
+    "A doce",
+    "A veinte",
+    "A treinta"
+   ]
+  },
+  {
+   "id": "LC13-D03",
+   "dif": "dificil",
+   "ref": "Lc 13:7",
+   "pregunta": "¿Cuántos años llevaba el dueño buscando fruto en su árbol? (escribe el número)",
+   "explicacion": "Por eso mandó cortarlo.",
+   "verificar": [
+    {
+     "ref": "13:7",
+     "contiene": [
+      "hace tres años que vengo a buscar fruto"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tres",
+    "3",
+    "tres anos",
+    "3 anos"
+   ],
+   "mostrar": "Tres"
+  },
+  {
+   "id": "LC13-D04",
+   "dif": "dificil",
+   "ref": "Lc 13:8",
+   "pregunta": "¿Qué haría el viñador para que el árbol diera fruto?",
+   "explicacion": "Si aun así no daba fruto, se cortaría.",
+   "verificar": [
+    {
+     "ref": "13:8",
+     "contiene": [
+      "hasta que yo cave alrededor de ella, y la abone"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cavar alrededor y abonarlo",
+    "Cambiarlo de lugar",
+    "Quitarle las hojas",
+    "Cercarlo con piedras"
+   ]
+  },
+  {
+   "id": "LC13-D05",
+   "dif": "dificil",
+   "ref": "Lc 13:11",
+   "pregunta": "¿Cuántos años llevaba enferma la mujer encorvada? (escribe el número)",
+   "explicacion": "Quedó derecha cuando Jesús puso las manos sobre ella.",
+   "verificar": [
+    {
+     "ref": "13:11",
+     "contiene": [
+      "desde hacía dieciocho años tenía espíritu de enfermedad"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "dieciocho",
+    "18",
+    "dieciocho anos",
+    "18 anos"
+   ],
+   "mostrar": "Dieciocho"
+  },
+  {
+   "id": "LC13-D06",
+   "dif": "dificil",
+   "ref": "Lc 13:13",
+   "pregunta": "¿Qué hizo la mujer encorvada al enderezarse?",
+   "explicacion": "Jesús había puesto las manos sobre ella.",
+   "verificar": [
+    {
+     "ref": "13:13",
+     "contiene": [
+      "ella se enderezó luego, y glorificaba a Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Glorificaba a Dios",
+    "Salió corriendo",
+    "Pidió de comer",
+    "Les servía"
+   ]
+  },
+  {
+   "id": "LC13-D07",
+   "dif": "dificil",
+   "ref": "Lc 13:15",
+   "pregunta": "¿Qué animales se desatan en día de reposo para llevarlos a beber?",
+   "explicacion": "Jesús respondió así al que se había enojado.",
+   "verificar": [
+    {
+     "ref": "13:15",
+     "contiene": [
+      "su buey o su asno del pesebre y lo lleva a beber"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El buey o el asno",
+    "La oveja o la cabra",
+    "El camello o el caballo",
+    "El perro o el cordero"
+   ]
+  },
+  {
+   "id": "LC13-D08",
+   "dif": "dificil",
+   "ref": "Lc 13:16",
+   "pregunta": "¿Cómo llamó Jesús a la mujer encorvada al defenderla?",
+   "explicacion": "Dijo que Satanás la había tenido atada.",
+   "verificar": [
+    {
+     "ref": "13:16",
+     "contiene": [
+      "a esta hija de Abraham, que Satanás había atado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hija de Abraham",
+    "Hija de Sion",
+    "Hija de Jerusalén",
+    "Hija de David"
+   ]
+  },
+  {
+   "id": "LC13-D09",
+   "dif": "dificil",
+   "ref": "Lc 13:17",
+   "pregunta": "¿Cómo reaccionó el pueblo ante las obras de Jesús en la sinagoga?",
+   "explicacion": "Los adversarios, en cambio, se avergonzaban.",
+   "verificar": [
+    {
+     "ref": "13:17",
+     "contiene": [
+      "todo el pueblo se regocijaba por todas las cosas gloriosas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se regocijaba",
+    "Se avergonzaba",
+    "Se marchó",
+    "Se enojó"
+   ]
+  },
+  {
+   "id": "LC13-D10",
+   "dif": "dificil",
+   "ref": "Lc 13:19",
+   "pregunta": "¿Dónde sembró el hombre el grano de mostaza, según Lucas?",
+   "explicacion": "Las aves anidaron en sus ramas.",
+   "verificar": [
+    {
+     "ref": "13:19",
+     "contiene": [
+      "que un hombre tomó y sembró en su huerto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En su huerto",
+    "Junto al camino",
+    "En su viña",
+    "En una maceta"
+   ]
+  },
+  {
+   "id": "LC13-D11",
+   "dif": "dificil",
+   "ref": "Lc 13:21",
+   "pregunta": "¿En cuántas medidas de harina se escondió la levadura?",
+   "explicacion": "Representa el reino de Dios.",
+   "verificar": [
+    {
+     "ref": "13:21",
+     "contiene": [
+      "escondió en tres medidas de harina"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En tres",
+    "En dos",
+    "En cinco",
+    "En siete"
+   ]
+  },
+  {
+   "id": "LC13-D12",
+   "dif": "dificil",
+   "ref": "Lc 13:25",
+   "pregunta": "¿Qué responderá el padre de familia a los que llamen a la puerta cerrada?",
+   "explicacion": "Ellos pedirán que les abra.",
+   "verificar": [
+    {
+     "ref": "13:25",
+     "contiene": [
+      "él respondiendo os dirá: No sé de dónde sois"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No sé de dónde sois",
+    "Ya es demasiado tarde",
+    "Mis niños están en cama",
+    "Volved al amanecer"
+   ]
+  },
+  {
+   "id": "LC13-D13",
+   "dif": "dificil",
+   "ref": "Lc 13:26",
+   "pregunta": "¿Qué dirán los que se queden fuera?",
+   "explicacion": "Dirán también que enseñó en sus plazas.",
+   "verificar": [
+    {
+     "ref": "13:26",
+     "contiene": [
+      "Delante de ti hemos comido y bebido"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que comieron y bebieron delante de él",
+    "Que pagaron sus tributos",
+    "Que guardaron la ley",
+    "Que dieron diezmos de todo"
+   ]
+  },
+  {
+   "id": "LC13-D14",
+   "dif": "dificil",
+   "ref": "Lc 13:27",
+   "pregunta": "¿Cómo llamará el padre de familia a los que se queden fuera?",
+   "explicacion": "Les mandará apartarse de él.",
+   "verificar": [
+    {
+     "ref": "13:27",
+     "contiene": [
+      "apartaos de mí todos vosotros, hacedores de maldad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hacedores de maldad",
+    "Siervos inútiles",
+    "Hijos de ira",
+    "Guías ciegos"
+   ]
+  },
+  {
+   "id": "LC13-D15",
+   "dif": "dificil",
+   "ref": "Lc 13:28",
+   "pregunta": "¿A qué tres patriarcas verán en el reino de Dios los excluidos?",
+   "explicacion": "También verán a todos los profetas.",
+   "verificar": [
+    {
+     "ref": "13:28",
+     "contiene": [
+      "cuando veáis a Abraham, a Isaac, a Jacob y a todos los profetas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "abraham isaac jacob",
+    "abraham isaac y jacob"
+   ],
+   "mostrar": "Abraham, Isaac y Jacob",
+   "conjunto": true
+  },
+  {
+   "id": "LC13-D16",
+   "dif": "dificil",
+   "ref": "Lc 13:28",
+   "pregunta": "¿Qué habrá allí donde queden los excluidos?",
+   "explicacion": "Verán a los patriarcas en el reino.",
+   "verificar": [
+    {
+     "ref": "13:28",
+     "contiene": [
+      "Allí será el llanto y el crujir de dientes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Llanto y crujir de dientes",
+    "Hambre y sed",
+    "Silencio y olvido",
+    "Frío y desnudez"
+   ]
+  },
+  {
+   "id": "LC13-D17",
+   "dif": "dificil",
+   "ref": "Lc 13:31",
+   "pregunta": "¿Quiénes avisaron a Jesús de que se fuera?",
+   "explicacion": "Le hablaron de una amenaza de muerte.",
+   "verificar": [
+    {
+     "ref": "13:31",
+     "contiene": [
+      "llegaron unos fariseos, diciéndole: Sal, y vete de aquí"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Unos fariseos",
+    "Unos soldados",
+    "Sus hermanos",
+    "Unos samaritanos"
+   ]
+  },
+  {
+   "id": "LC13-D18",
+   "dif": "dificil",
+   "ref": "Lc 13:32",
+   "pregunta": "¿Cuándo terminaría Jesús su obra, según su mensaje a Herodes?",
+   "explicacion": "Antes haría curaciones hoy y mañana.",
+   "verificar": [
+    {
+     "ref": "13:32",
+     "contiene": [
+      "al tercer día termino mi obra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al tercer día",
+    "Al séptimo día",
+    "Al día siguiente",
+    "Al cabo de un año"
+   ]
+  },
+  {
+   "id": "LC13-D19",
+   "dif": "dificil",
+   "ref": "Lc 13:33",
+   "pregunta": "¿Qué dijo Jesús que no es posible que ocurra fuera de Jerusalén?",
+   "explicacion": "Por eso debía seguir su camino.",
+   "verificar": [
+    {
+     "ref": "13:33",
+     "contiene": [
+      "no es posible que un profeta muera fuera de Jerusalén"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que muera un profeta",
+    "Que nazca un rey",
+    "Que se ofrezca un sacrificio",
+    "Que se celebre la pascua"
+   ]
+  },
+  {
+   "id": "LC13-D20",
+   "dif": "dificil",
+   "ref": "Lc 13:35",
+   "pregunta": "¿Qué dirán cuando vuelvan a ver a Jesús, según su lamento?",
+   "explicacion": "Hasta entonces no le verían.",
+   "verificar": [
+    {
+     "ref": "13:35",
+     "contiene": [
+      "Bendito el que viene en nombre del Señor"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Bendito el que viene en nombre del Señor",
+    "Gloria a Dios en las alturas",
+    "Este es el heredero",
+    "Ten misericordia de nosotros"
+   ]
+  },
+  {
+   "id": "LC13-D21",
+   "dif": "dificil",
+   "ref": "Lc 13:35",
+   "pregunta": "¿Cómo sería dejada la casa de Jerusalén?",
+   "explicacion": "Lo dijo al lamentarse por la ciudad.",
+   "verificar": [
+    {
+     "ref": "13:35",
+     "contiene": [
+      "vuestra casa os es dejada desierta"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Desierta",
+    "Limpia",
+    "Cerrada con llave",
+    "Llena de oro"
+   ]
+  }
+ ]
+}

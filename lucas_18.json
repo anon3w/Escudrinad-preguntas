@@ -1,0 +1,930 @@
+{
+ "libro": "Lucas",
+ "nivel": "Lucas 18",
+ "titulo": "La viuda, el publicano y el ciego",
+ "capitulos": [
+  18
+ ],
+ "preguntas": [
+  {
+   "id": "LC18-F01",
+   "dif": "facil",
+   "ref": "Lc 18:1",
+   "pregunta": "¿Qué enseña la parábola de la viuda y el juez?",
+   "explicacion": "Lucas lo dice antes de contarla.",
+   "verificar": [
+    {
+     "ref": "18:1",
+     "contiene": [
+      "la necesidad de orar siempre, y no desmayar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A orar siempre y no desmayar",
+    "A pagar las deudas",
+    "A respetar a los jueces",
+    "A dar limosna"
+   ]
+  },
+  {
+   "id": "LC18-F02",
+   "dif": "facil",
+   "ref": "Lc 18:3",
+   "pregunta": "¿Qué pedía la viuda al juez?",
+   "explicacion": "Tenía un adversario.",
+   "verificar": [
+    {
+     "ref": "18:3",
+     "contiene": [
+      "Hazme justicia de mi adversario"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Justicia",
+    "Dinero",
+    "Trabajo",
+    "Un marido"
+   ]
+  },
+  {
+   "id": "LC18-F03",
+   "dif": "facil",
+   "ref": "Lc 18:10",
+   "pregunta": "¿A qué subieron dos hombres al templo?",
+   "explicacion": "Jesús contó cómo lo hizo cada uno.",
+   "verificar": [
+    {
+     "ref": "18:10",
+     "contiene": [
+      "Dos hombres subieron al templo a orar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A orar",
+    "A vender",
+    "A enseñar",
+    "A pagar un voto"
+   ]
+  },
+  {
+   "id": "LC18-F04",
+   "dif": "facil",
+   "ref": "Lc 18:10",
+   "pregunta": "Uno de los dos hombres del templo era fariseo. ¿Qué era el otro?",
+   "explicacion": "Cada uno oró de forma muy distinta.",
+   "verificar": [
+    {
+     "ref": "18:10",
+     "contiene": [
+      "uno era fariseo, y el otro publicano"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "publicano",
+    "un publicano"
+   ],
+   "mostrar": "Publicano"
+  },
+  {
+   "id": "LC18-F05",
+   "dif": "facil",
+   "ref": "Lc 18:13",
+   "pregunta": "¿Qué hacía el publicano mientras oraba?",
+   "explicacion": "No quería ni alzar los ojos.",
+   "verificar": [
+    {
+     "ref": "18:13",
+     "contiene": [
+      "se golpeaba el pecho"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se golpeaba el pecho",
+    "Alzaba las manos",
+    "Rasgaba su manto",
+    "Cantaba salmos"
+   ]
+  },
+  {
+   "id": "LC18-F06",
+   "dif": "facil",
+   "ref": "Lc 18:13",
+   "pregunta": "¿Cómo se llamó a sí mismo el publicano ante Dios?",
+   "explicacion": "Pidió a Dios que le fuera propicio.",
+   "verificar": [
+    {
+     "ref": "18:13",
+     "contiene": [
+      "Dios, sé propicio a mí, pecador"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Pecador",
+    "Justo",
+    "Siervo",
+    "Hijo"
+   ]
+  },
+  {
+   "id": "LC18-F07",
+   "dif": "facil",
+   "ref": "Lc 18:14",
+   "pregunta": "¿Quién volvió a casa justificado del templo?",
+   "explicacion": "Se había humillado ante Dios.",
+   "verificar": [
+    {
+     "ref": "18:14",
+     "contiene": [
+      "éste descendió a su casa justificado antes que el otro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El publicano",
+    "El fariseo",
+    "Los dos",
+    "Ninguno"
+   ]
+  },
+  {
+   "id": "LC18-F08",
+   "dif": "facil",
+   "ref": "Lc 18:15",
+   "pregunta": "¿A quiénes reprendieron los discípulos por acercarse a Jesús?",
+   "explicacion": "Querían que los tocase.",
+   "verificar": [
+    {
+     "ref": "18:15",
+     "contiene": [
+      "Traían a él los niños para que los tocase"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los que traían niños",
+    "A los que traían enfermos",
+    "A unos samaritanos",
+    "A unos fariseos"
+   ]
+  },
+  {
+   "id": "LC18-F09",
+   "dif": "facil",
+   "ref": "Lc 18:16",
+   "pregunta": "¿De quiénes es el reino de Dios, según dijo Jesús tras la reprensión de los discípulos?",
+   "explicacion": "Pidió que no se lo impidieran.",
+   "verificar": [
+    {
+     "ref": "18:16",
+     "contiene": [
+      "Dejad a los niños venir a mí, y no se lo impidáis; porque de los tales es el reino de Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De los que son como niños",
+    "De los que más saben",
+    "De los que ayunan",
+    "De los que mandan"
+   ]
+  },
+  {
+   "id": "LC18-F10",
+   "dif": "facil",
+   "ref": "Lc 18:18",
+   "pregunta": "¿Qué quería heredar el hombre principal?",
+   "explicacion": "Llamó a Jesús «Maestro bueno».",
+   "verificar": [
+    {
+     "ref": "18:18",
+     "contiene": [
+      "¿qué haré para heredar la vida eterna?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La vida eterna",
+    "La casa de su padre",
+    "Un reino terrenal",
+    "El campo de su vecino"
+   ]
+  },
+  {
+   "id": "LC18-F11",
+   "dif": "facil",
+   "ref": "Lc 18:22",
+   "pregunta": "¿Qué le faltaba hacer al hombre principal?",
+   "explicacion": "Después debía seguir a Jesús.",
+   "verificar": [
+    {
+     "ref": "18:22",
+     "contiene": [
+      "vende todo lo que tienes, y dalo a los pobres"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Vender todo y darlo a los pobres",
+    "Bautizarse en el Jordán",
+    "Ofrecer un becerro",
+    "Aprender los mandamientos"
+   ]
+  },
+  {
+   "id": "LC18-F12",
+   "dif": "facil",
+   "ref": "Lc 18:23",
+   "pregunta": "¿Por qué se entristeció el hombre principal?",
+   "explicacion": "Le costaba dejar lo que tenía.",
+   "verificar": [
+    {
+     "ref": "18:23",
+     "contiene": [
+      "se puso muy triste, porque era muy rico"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque era muy rico",
+    "Porque era muy viejo",
+    "Porque estaba enfermo",
+    "Porque no tenía hijos"
+   ]
+  },
+  {
+   "id": "LC18-F13",
+   "dif": "facil",
+   "ref": "Lc 18:25",
+   "pregunta": "¿Qué animal pasaría más fácilmente por el ojo de una aguja?",
+   "explicacion": "Jesús hablaba de los ricos y el reino.",
+   "verificar": [
+    {
+     "ref": "18:25",
+     "contiene": [
+      "más fácil pasar un camello por el ojo de una aguja"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "camello",
+    "un camello",
+    "el camello"
+   ],
+   "mostrar": "Un camello"
+  },
+  {
+   "id": "LC18-F14",
+   "dif": "facil",
+   "ref": "Lc 18:27",
+   "pregunta": "¿Para quién es posible lo que es imposible para los hombres?",
+   "explicacion": "Preguntaban quién podría ser salvo.",
+   "verificar": [
+    {
+     "ref": "18:27",
+     "contiene": [
+      "Lo que es imposible para los hombres, es posible para Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para Dios",
+    "Para los ángeles",
+    "Para los reyes",
+    "Para los profetas"
+   ]
+  },
+  {
+   "id": "LC18-F15",
+   "dif": "facil",
+   "ref": "Lc 18:33",
+   "pregunta": "¿Qué anunció Jesús que haría al tercer día?",
+   "explicacion": "Antes le matarían.",
+   "verificar": [
+    {
+     "ref": "18:33",
+     "contiene": [
+      "le matarán; mas al tercer día resucitará"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Resucitar",
+    "Entrar en Jericó",
+    "Subir al templo",
+    "Volver a Galilea"
+   ]
+  },
+  {
+   "id": "LC18-F16",
+   "dif": "facil",
+   "ref": "Lc 18:35",
+   "pregunta": "¿Cerca de qué ciudad mendigaba un ciego?",
+   "explicacion": "Estaba sentado junto al camino.",
+   "verificar": [
+    {
+     "ref": "18:35",
+     "contiene": [
+      "acercándose Jesús a Jericó, un ciego estaba sentado junto al camino"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jerico"
+   ],
+   "mostrar": "Jericó"
+  },
+  {
+   "id": "LC18-F17",
+   "dif": "facil",
+   "ref": "Lc 18:38",
+   "pregunta": "¿Cómo llamó el ciego a Jesús al gritar?",
+   "explicacion": "Le pidió misericordia.",
+   "verificar": [
+    {
+     "ref": "18:38",
+     "contiene": [
+      "¡Jesús, Hijo de David, ten misericordia de mí!"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hijo de David",
+    "Hijo de José",
+    "Cordero de Dios",
+    "Rey de Israel"
+   ]
+  },
+  {
+   "id": "LC18-F18",
+   "dif": "facil",
+   "ref": "Lc 18:41",
+   "pregunta": "¿Qué pidió el ciego a Jesús?",
+   "explicacion": "Jesús le había preguntado qué quería.",
+   "verificar": [
+    {
+     "ref": "18:41",
+     "contiene": [
+      "Señor, que reciba la vista"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Recibir la vista",
+    "Una limosna",
+    "Entrar en su casa",
+    "Ser su discípulo"
+   ]
+  },
+  {
+   "id": "LC18-F19",
+   "dif": "facil",
+   "ref": "Lc 18:42",
+   "pregunta": "¿Qué le dijo Jesús al ciego al sanarlo?",
+   "explicacion": "Al momento pudo ver.",
+   "verificar": [
+    {
+     "ref": "18:42",
+     "contiene": [
+      "Recíbela, tu fe te ha salvado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tu fe te ha salvado",
+    "Ve al estanque",
+    "Muéstrate al sacerdote",
+    "No peques más"
+   ]
+  },
+  {
+   "id": "LC18-F20",
+   "dif": "facil",
+   "ref": "Lc 18:43",
+   "pregunta": "¿Qué hizo el ciego cuando recibió la vista?",
+   "explicacion": "Iba glorificando a Dios.",
+   "verificar": [
+    {
+     "ref": "18:43",
+     "contiene": [
+      "luego vio, y le seguía, glorificando a Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Siguió a Jesús",
+    "Corrió a su casa",
+    "Fue al templo",
+    "Siguió mendigando"
+   ]
+  },
+  {
+   "id": "LC18-F21",
+   "dif": "facil",
+   "ref": "Lc 18:39",
+   "pregunta": "¿Qué hizo el ciego cuando le mandaron callar?",
+   "explicacion": "Insistió hasta que Jesús se detuvo.",
+   "verificar": [
+    {
+     "ref": "18:39",
+     "contiene": [
+      "pero él clamaba mucho más"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Clamó mucho más",
+    "Se quedó callado",
+    "Se marchó",
+    "Pidió perdón"
+   ]
+  },
+  {
+   "id": "LC18-D01",
+   "dif": "dificil",
+   "ref": "Lc 18:2",
+   "pregunta": "¿Cómo era el juez de la parábola?",
+   "explicacion": "Él mismo lo reconoció.",
+   "verificar": [
+    {
+     "ref": "18:2",
+     "contiene": [
+      "un juez, que ni temía a Dios, ni respetaba a hombre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No temía a Dios ni respetaba a hombre",
+    "Era justo, pero muy lento",
+    "Aceptaba regalos de los ricos",
+    "Era ciego y anciano"
+   ]
+  },
+  {
+   "id": "LC18-D02",
+   "dif": "dificil",
+   "ref": "Lc 18:5",
+   "pregunta": "¿Por qué hizo justicia el juez a la viuda?",
+   "explicacion": "No quería que le agotara la paciencia.",
+   "verificar": [
+    {
+     "ref": "18:5",
+     "contiene": [
+      "porque esta viuda me es molesta, le haré justicia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque le era molesta",
+    "Porque le dio dinero",
+    "Porque temía al rey",
+    "Porque era su parienta"
+   ]
+  },
+  {
+   "id": "LC18-D03",
+   "dif": "dificil",
+   "ref": "Lc 18:7",
+   "pregunta": "¿Cuándo claman a Dios sus escogidos, según Jesús?",
+   "explicacion": "Dios les hará justicia pronto.",
+   "verificar": [
+    {
+     "ref": "18:7",
+     "contiene": [
+      "sus escogidos, que claman a él día y noche"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Día y noche",
+    "Al amanecer",
+    "En las fiestas",
+    "Una vez al año"
+   ]
+  },
+  {
+   "id": "LC18-D04",
+   "dif": "dificil",
+   "ref": "Lc 18:8",
+   "pregunta": "¿Qué se preguntó Jesús si hallará el Hijo del Hombre en la tierra?",
+   "explicacion": "Lo dijo al terminar la parábola de la viuda.",
+   "verificar": [
+    {
+     "ref": "18:8",
+     "contiene": [
+      "cuando venga el Hijo del Hombre, ¿hallará fe en la tierra?"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "fe",
+    "la fe"
+   ],
+   "mostrar": "Fe"
+  },
+  {
+   "id": "LC18-D05",
+   "dif": "dificil",
+   "ref": "Lc 18:9",
+   "pregunta": "¿A quiénes dirigió Jesús la parábola de los dos que oraban?",
+   "explicacion": "Menospreciaban a los otros.",
+   "verificar": [
+    {
+     "ref": "18:9",
+     "contiene": [
+      "A unos que confiaban en sí mismos como justos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los que confiaban en sí mismos",
+    "A los que no iban al templo",
+    "A los que pedían señales",
+    "A los que cobraban tributos"
+   ]
+  },
+  {
+   "id": "LC18-D06",
+   "dif": "dificil",
+   "ref": "Lc 18:11",
+   "pregunta": "¿Por qué daba gracias a Dios el fariseo?",
+   "explicacion": "Se comparaba incluso con el que oraba cerca.",
+   "verificar": [
+    {
+     "ref": "18:11",
+     "contiene": [
+      "te doy gracias porque no soy como los otros hombres"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque no era como los otros hombres",
+    "Porque había sanado",
+    "Porque tenía muchos hijos",
+    "Porque había ganado un pleito"
+   ]
+  },
+  {
+   "id": "LC18-D07",
+   "dif": "dificil",
+   "ref": "Lc 18:12",
+   "pregunta": "¿Cuántas veces ayunaba el fariseo a la semana? (escribe el número)",
+   "explicacion": "Lo contaba en su oración.",
+   "verificar": [
+    {
+     "ref": "18:12",
+     "contiene": [
+      "ayuno dos veces a la semana"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "dos",
+    "2",
+    "dos veces",
+    "2 veces"
+   ],
+   "mostrar": "Dos"
+  },
+  {
+   "id": "LC18-D08",
+   "dif": "dificil",
+   "ref": "Lc 18:12",
+   "pregunta": "¿De qué daba diezmos el fariseo?",
+   "explicacion": "Lo mencionó junto a sus ayunos.",
+   "verificar": [
+    {
+     "ref": "18:12",
+     "contiene": [
+      "doy diezmos de todo lo que gano"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De todo lo que ganaba",
+    "Solo del trigo",
+    "De su ganado",
+    "De la herencia"
+   ]
+  },
+  {
+   "id": "LC18-D09",
+   "dif": "dificil",
+   "ref": "Lc 18:13",
+   "pregunta": "¿Qué no quería alzar al cielo el publicano?",
+   "explicacion": "Estaba lejos.",
+   "verificar": [
+    {
+     "ref": "18:13",
+     "contiene": [
+      "no quería ni aun alzar los ojos al cielo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los ojos",
+    "Las manos",
+    "La voz",
+    "La ofrenda"
+   ]
+  },
+  {
+   "id": "LC18-D10",
+   "dif": "dificil",
+   "ref": "Lc 18:19",
+   "pregunta": "¿Quién es el único bueno, según respondió Jesús?",
+   "explicacion": "El hombre principal le había llamado bueno.",
+   "verificar": [
+    {
+     "ref": "18:19",
+     "contiene": [
+      "Ninguno hay bueno, sino sólo Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Dios",
+    "Moisés",
+    "Abraham",
+    "El sumo sacerdote"
+   ]
+  },
+  {
+   "id": "LC18-D11",
+   "dif": "dificil",
+   "ref": "Lc 18:20",
+   "pregunta": "¿Cuál es el primer mandamiento que citó Jesús al hombre principal, según Lucas?",
+   "explicacion": "Enumeró cinco.",
+   "verificar": [
+    {
+     "ref": "18:20",
+     "contiene": [
+      "Los mandamientos sabes: No adulterarás; no matarás"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No adulterarás",
+    "No matarás",
+    "No hurtarás",
+    "Honra a tu padre y a tu madre"
+   ]
+  },
+  {
+   "id": "LC18-D12",
+   "dif": "dificil",
+   "ref": "Lc 18:21",
+   "pregunta": "¿Desde cuándo guardaba los mandamientos el hombre principal?",
+   "explicacion": "Jesús le dijo que aún le faltaba algo.",
+   "verificar": [
+    {
+     "ref": "18:21",
+     "contiene": [
+      "Todo esto lo he guardado desde mi juventud"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Desde su juventud",
+    "Desde su bautismo",
+    "Desde su boda",
+    "Desde aquel año"
+   ]
+  },
+  {
+   "id": "LC18-D13",
+   "dif": "dificil",
+   "ref": "Lc 18:28",
+   "pregunta": "¿Quién dijo que ellos habían dejado sus posesiones para seguir a Jesús?",
+   "explicacion": "Jesús prometió una recompensa.",
+   "verificar": [
+    {
+     "ref": "18:28",
+     "contiene": [
+      "Pedro dijo: He aquí, nosotros hemos dejado nuestras posesiones"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Pedro",
+    "Juan",
+    "Mateo",
+    "Andrés"
+   ]
+  },
+  {
+   "id": "LC18-D14",
+   "dif": "dificil",
+   "ref": "Lc 18:30",
+   "pregunta": "¿Qué recibirán en el siglo venidero los que dejaron todo por el reino?",
+   "explicacion": "En este tiempo recibirán mucho más de lo que dejaron.",
+   "verificar": [
+    {
+     "ref": "18:30",
+     "contiene": [
+      "en el siglo venidero la vida eterna"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La vida eterna",
+    "Una casa mayor",
+    "Un reino terrenal",
+    "Una corona de oro"
+   ]
+  },
+  {
+   "id": "LC18-D15",
+   "dif": "dificil",
+   "ref": "Lc 18:31",
+   "pregunta": "¿Quiénes habían escrito lo que se cumpliría en el Hijo del Hombre?",
+   "explicacion": "Se lo dijo a los doce aparte.",
+   "verificar": [
+    {
+     "ref": "18:31",
+     "contiene": [
+      "todas las cosas escritas por los profetas acerca del Hijo del Hombre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los profetas",
+    "Los reyes",
+    "Los escribas",
+    "Los ángeles"
+   ]
+  },
+  {
+   "id": "LC18-D16",
+   "dif": "dificil",
+   "ref": "Lc 18:32",
+   "pregunta": "¿A quiénes sería entregado el Hijo del Hombre, según este anuncio?",
+   "explicacion": "Sería escarnecido, afrentado y escupido.",
+   "verificar": [
+    {
+     "ref": "18:32",
+     "contiene": [
+      "será entregado a los gentiles"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los gentiles",
+    "A los samaritanos",
+    "A los publicanos",
+    "A los galileos"
+   ]
+  },
+  {
+   "id": "LC18-D17",
+   "dif": "dificil",
+   "ref": "Lc 18:34",
+   "pregunta": "¿Cómo recibieron los doce el anuncio de la muerte de Jesús?",
+   "explicacion": "Aquella palabra les era encubierta.",
+   "verificar": [
+    {
+     "ref": "18:34",
+     "contiene": [
+      "ellos nada comprendieron de estas cosas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No comprendieron nada",
+    "Se enojaron mucho",
+    "Se alegraron",
+    "Lo escribieron"
+   ]
+  },
+  {
+   "id": "LC18-D18",
+   "dif": "dificil",
+   "ref": "Lc 18:36",
+   "pregunta": "¿Por qué preguntó el ciego qué ocurría?",
+   "explicacion": "Le dijeron quién pasaba.",
+   "verificar": [
+    {
+     "ref": "18:36",
+     "contiene": [
+      "al oír a la multitud que pasaba, preguntó qué era aquello"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Oyó pasar a la multitud",
+    "Sintió temblar la tierra",
+    "Alguien tropezó con él",
+    "Oyó una trompeta"
+   ]
+  },
+  {
+   "id": "LC18-D19",
+   "dif": "dificil",
+   "ref": "Lc 18:39",
+   "pregunta": "¿Quiénes reprendían al ciego para que callase?",
+   "explicacion": "Él no les hizo caso.",
+   "verificar": [
+    {
+     "ref": "18:39",
+     "contiene": [
+      "los que iban delante le reprendían para que callase"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los que iban delante",
+    "Los soldados",
+    "Los sacerdotes",
+    "Los otros mendigos"
+   ]
+  },
+  {
+   "id": "LC18-D20",
+   "dif": "dificil",
+   "ref": "Lc 18:43",
+   "pregunta": "¿Qué hizo el pueblo al ver sano al ciego?",
+   "explicacion": "Todos lo habían visto.",
+   "verificar": [
+    {
+     "ref": "18:43",
+     "contiene": [
+      "todo el pueblo, cuando vio aquello, dio alabanza a Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Dio alabanza a Dios",
+    "Le dio limosna",
+    "Se llenó de ira",
+    "Se marchó en silencio"
+   ]
+  },
+  {
+   "id": "LC18-D21",
+   "dif": "dificil",
+   "ref": "Lc 18:37",
+   "pregunta": "¿Con qué gentilicio nombraron a Jesús cuando dijeron al ciego quién pasaba?",
+   "explicacion": "Entonces el ciego empezó a dar voces.",
+   "verificar": [
+    {
+     "ref": "18:37",
+     "contiene": [
+      "le dijeron que pasaba Jesús nazareno"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "nazareno",
+    "el nazareno"
+   ],
+   "mostrar": "Nazareno"
+  }
+ ]
+}
