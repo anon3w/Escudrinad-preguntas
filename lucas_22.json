@@ -1,0 +1,891 @@
+{
+ "libro": "Lucas",
+ "nivel": "Lucas 22",
+ "titulo": "La última cena, el arresto y la negación de Pedro",
+ "capitulos": [
+  22
+ ],
+ "preguntas": [
+  {
+   "id": "LC22-F01",
+   "dif": "facil",
+   "ref": "Lc 22:1",
+   "pregunta": "¿Con qué otro nombre se conocía la fiesta de los panes sin levadura?",
+   "explicacion": "Estaba cerca.",
+   "verificar": [
+    {
+     "ref": "22:1",
+     "contiene": [
+      "la fiesta de los panes sin levadura, que se llama la pascua"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La pascua",
+    "Pentecostés",
+    "Los tabernáculos",
+    "Las trompetas"
+   ]
+  },
+  {
+   "id": "LC22-F02",
+   "dif": "facil",
+   "ref": "Lc 22:3",
+   "pregunta": "¿En quién entró Satanás?",
+   "explicacion": "Su sobrenombre era Iscariote.",
+   "verificar": [
+    {
+     "ref": "22:3",
+     "contiene": [
+      "Y entró Satanás en Judas, por sobrenombre Iscariote"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En Judas",
+    "En Pedro",
+    "En Tomás",
+    "En Pilato"
+   ]
+  },
+  {
+   "id": "LC22-F03",
+   "dif": "facil",
+   "ref": "Lc 22:5",
+   "pregunta": "¿Qué acordaron dar los sacerdotes al traidor?",
+   "explicacion": "Se alegraron de su propuesta.",
+   "verificar": [
+    {
+     "ref": "22:5",
+     "contiene": [
+      "Ellos se alegraron, y convinieron en darle dinero"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Dinero",
+    "Un campo",
+    "Una casa",
+    "Un cargo"
+   ]
+  },
+  {
+   "id": "LC22-F04",
+   "dif": "facil",
+   "ref": "Lc 22:8",
+   "pregunta": "¿A quiénes envió Jesús a preparar la cena?",
+   "explicacion": "Lucas da sus nombres.",
+   "verificar": [
+    {
+     "ref": "22:8",
+     "contiene": [
+      "Y Jesús envió a Pedro y a Juan"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A Pedro y a Juan",
+    "A Jacobo y a Andrés",
+    "A Felipe y a Tomás",
+    "A Mateo y a Tadeo"
+   ]
+  },
+  {
+   "id": "LC22-F05",
+   "dif": "facil",
+   "ref": "Lc 22:19",
+   "pregunta": "¿Qué dijo Jesús que era el pan que repartió?",
+   "explicacion": "Era dado por ellos.",
+   "verificar": [
+    {
+     "ref": "22:19",
+     "contiene": [
+      "Esto es mi cuerpo, que por vosotros es dado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su cuerpo",
+    "Su herencia",
+    "Su doctrina",
+    "Su salario"
+   ]
+  },
+  {
+   "id": "LC22-F06",
+   "dif": "facil",
+   "ref": "Lc 22:19",
+   "pregunta": "¿Para qué debían repetir lo que hizo Jesús con el pan?",
+   "explicacion": "Es un encargo dado durante la cena.",
+   "verificar": [
+    {
+     "ref": "22:19",
+     "contiene": [
+      "haced esto en memoria de mí"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En memoria de él",
+    "Para saciar el hambre",
+    "Para cumplir un voto",
+    "En honor de Moisés"
+   ]
+  },
+  {
+   "id": "LC22-F07",
+   "dif": "facil",
+   "ref": "Lc 22:24",
+   "pregunta": "¿Sobre qué disputaron los apóstoles en la mesa?",
+   "explicacion": "Jesús les habló entonces de servir.",
+   "verificar": [
+    {
+     "ref": "22:24",
+     "contiene": [
+      "una disputa sobre quién de ellos sería el mayor"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Quién sería el mayor",
+    "Quién pagaría la cena",
+    "Quién iría a Galilea",
+    "Quién lavaría los platos"
+   ]
+  },
+  {
+   "id": "LC22-F08",
+   "dif": "facil",
+   "ref": "Lc 22:27",
+   "pregunta": "¿Cómo estaba Jesús entre los suyos?",
+   "explicacion": "Les dio un ejemplo contrario al de los reyes.",
+   "verificar": [
+    {
+     "ref": "22:27",
+     "contiene": [
+      "yo estoy entre vosotros como el que sirve"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como el que sirve",
+    "Como el que manda",
+    "Como el que juzga",
+    "Como el que enseña a reyes"
+   ]
+  },
+  {
+   "id": "LC22-F09",
+   "dif": "facil",
+   "ref": "Lc 22:34",
+   "pregunta": "¿Qué haría Pedro tres veces aquella noche?",
+   "explicacion": "Se lo anunció el Señor.",
+   "verificar": [
+    {
+     "ref": "22:34",
+     "contiene": [
+      "antes que tú niegues tres veces que me conoces"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Negar que conocía a Jesús",
+    "Orar en el templo",
+    "Echar la red",
+    "Despertar a los demás"
+   ]
+  },
+  {
+   "id": "LC22-F10",
+   "dif": "facil",
+   "ref": "Lc 22:41",
+   "pregunta": "¿Cómo se puso Jesús para orar en el monte?",
+   "explicacion": "Se apartó un poco de los suyos.",
+   "verificar": [
+    {
+     "ref": "22:41",
+     "contiene": [
+      "y puesto de rodillas oró"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De rodillas",
+    "De pie",
+    "Sentado",
+    "Con la cabeza cubierta"
+   ]
+  },
+  {
+   "id": "LC22-F11",
+   "dif": "facil",
+   "ref": "Lc 22:42",
+   "pregunta": "¿Qué voluntad pidió Jesús que se hiciera?",
+   "explicacion": "Pidió que pasara de él la copa.",
+   "verificar": [
+    {
+     "ref": "22:42",
+     "contiene": [
+      "no se haga mi voluntad, sino la tuya"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La de su Padre",
+    "La suya propia",
+    "La de los discípulos",
+    "La del pueblo"
+   ]
+  },
+  {
+   "id": "LC22-F12",
+   "dif": "facil",
+   "ref": "Lc 22:43",
+   "pregunta": "¿Quién se apareció a Jesús para fortalecerle?",
+   "explicacion": "Vino del cielo.",
+   "verificar": [
+    {
+     "ref": "22:43",
+     "contiene": [
+      "se le apareció un ángel del cielo para fortalecerle"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un ángel",
+    "Moisés",
+    "Elías",
+    "Juan el Bautista"
+   ]
+  },
+  {
+   "id": "LC22-F13",
+   "dif": "facil",
+   "ref": "Lc 22:45",
+   "pregunta": "¿Qué hacían los discípulos cuando Jesús terminó de orar?",
+   "explicacion": "Estaban agotados.",
+   "verificar": [
+    {
+     "ref": "22:45",
+     "contiene": [
+      "los halló durmiendo a causa de la tristeza"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Dormían",
+    "Vigilaban",
+    "Comían",
+    "Huían"
+   ]
+  },
+  {
+   "id": "LC22-F14",
+   "dif": "facil",
+   "ref": "Lc 22:48",
+   "pregunta": "¿Con qué gesto entregó el traidor a Jesús?",
+   "explicacion": "Jesús se lo hizo notar.",
+   "verificar": [
+    {
+     "ref": "22:48",
+     "contiene": [
+      "¿con un beso entregas al Hijo del Hombre?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con un beso",
+    "Con un abrazo",
+    "Con una reverencia",
+    "Con un apretón de manos"
+   ]
+  },
+  {
+   "id": "LC22-F15",
+   "dif": "facil",
+   "ref": "Lc 22:51",
+   "pregunta": "¿Qué hizo Jesús con el siervo herido?",
+   "explicacion": "Bastó con que lo tocara.",
+   "verificar": [
+    {
+     "ref": "22:51",
+     "contiene": [
+      "Y tocando su oreja, le sanó"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Le sanó la oreja",
+    "Lo mandó atar",
+    "Lo despidió",
+    "Le vendó la mano"
+   ]
+  },
+  {
+   "id": "LC22-F16",
+   "dif": "facil",
+   "ref": "Lc 22:54",
+   "pregunta": "¿Cómo siguió Pedro a Jesús después del arresto?",
+   "explicacion": "Llegó hasta el patio de la casa.",
+   "verificar": [
+    {
+     "ref": "22:54",
+     "contiene": [
+      "Y Pedro le seguía de lejos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De lejos",
+    "Atado con él",
+    "Montado en un asno",
+    "Corriendo a su lado"
+   ]
+  },
+  {
+   "id": "LC22-F17",
+   "dif": "facil",
+   "ref": "Lc 22:60",
+   "pregunta": "¿Qué se oyó mientras el discípulo negaba por última vez?",
+   "explicacion": "Sucedió en seguida.",
+   "verificar": [
+    {
+     "ref": "22:60",
+     "contiene": [
+      "mientras él todavía hablaba, el gallo cantó"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El canto del gallo",
+    "Una trompeta",
+    "Un trueno",
+    "El llanto de una mujer"
+   ]
+  },
+  {
+   "id": "LC22-F18",
+   "dif": "facil",
+   "ref": "Lc 22:62",
+   "pregunta": "¿Qué hizo Pedro al salir fuera?",
+   "explicacion": "Acababa de recordar las palabras del Señor.",
+   "verificar": [
+    {
+     "ref": "22:62",
+     "contiene": [
+      "Y Pedro, saliendo fuera, lloró amargamente"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lloró amargamente",
+    "Volvió a pescar",
+    "Se escondió en el templo",
+    "Buscó a sus hermanos"
+   ]
+  },
+  {
+   "id": "LC22-F19",
+   "dif": "facil",
+   "ref": "Lc 22:66",
+   "pregunta": "¿Adónde llevaron a Jesús al hacerse de día?",
+   "explicacion": "Se juntaron ancianos, sacerdotes y escribas.",
+   "verificar": [
+    {
+     "ref": "22:66",
+     "contiene": [
+      "Cuando era de día, se juntaron los ancianos del pueblo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al concilio",
+    "Al mercado",
+    "A la sinagoga de Nazaret",
+    "Al puerto"
+   ]
+  },
+  {
+   "id": "LC22-D01",
+   "dif": "dificil",
+   "ref": "Lc 22:4",
+   "pregunta": "¿Con quiénes habló el traidor, además de los principales sacerdotes?",
+   "explicacion": "Trató con ellos cómo lo entregaría.",
+   "verificar": [
+    {
+     "ref": "22:4",
+     "contiene": [
+      "con los jefes de la guardia, de cómo se lo entregaría"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con los jefes de la guardia",
+    "Con los soldados de Herodes",
+    "Con los publicanos",
+    "Con los saduceos"
+   ]
+  },
+  {
+   "id": "LC22-D02",
+   "dif": "dificil",
+   "ref": "Lc 22:6",
+   "pregunta": "¿Cómo quería el traidor entregar a Jesús?",
+   "explicacion": "Buscaba una oportunidad.",
+   "verificar": [
+    {
+     "ref": "22:6",
+     "contiene": [
+      "buscaba una oportunidad para entregárselo a espaldas del pueblo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A espaldas del pueblo",
+    "En medio de la fiesta",
+    "Delante de Pilato",
+    "En la sinagoga"
+   ]
+  },
+  {
+   "id": "LC22-D03",
+   "dif": "dificil",
+   "ref": "Lc 22:10",
+   "pregunta": "¿Qué llevaba el hombre que los guiaría hasta la casa?",
+   "explicacion": "Lo encontrarían al entrar en la ciudad.",
+   "verificar": [
+    {
+     "ref": "22:10",
+     "contiene": [
+      "un hombre que lleva un cántaro de agua"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un cántaro de agua",
+    "Una cesta de pan",
+    "Un haz de leña",
+    "Una lámpara"
+   ]
+  },
+  {
+   "id": "LC22-D04",
+   "dif": "dificil",
+   "ref": "Lc 22:12",
+   "pregunta": "¿Cómo era el lugar dispuesto para la pascua?",
+   "explicacion": "Se lo mostraría el padre de familia.",
+   "verificar": [
+    {
+     "ref": "22:12",
+     "contiene": [
+      "os mostrará un gran aposento alto ya dispuesto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un gran aposento alto",
+    "Un patio cubierto",
+    "Una bodega",
+    "Un huerto cercado"
+   ]
+  },
+  {
+   "id": "LC22-D05",
+   "dif": "dificil",
+   "ref": "Lc 22:15",
+   "pregunta": "¿Antes de qué había deseado Jesús comer aquella pascua?",
+   "explicacion": "Se lo dijo a los apóstoles en la mesa.",
+   "verificar": [
+    {
+     "ref": "22:15",
+     "contiene": [
+      "comer con vosotros esta pascua antes que padezca"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De padecer",
+    "De viajar a Roma",
+    "De ver a su madre",
+    "De subir al templo"
+   ]
+  },
+  {
+   "id": "LC22-D06",
+   "dif": "dificil",
+   "ref": "Lc 22:20",
+   "pregunta": "¿Qué dijo Jesús que era la copa después de la cena?",
+   "explicacion": "Era derramada por ellos.",
+   "verificar": [
+    {
+     "ref": "22:20",
+     "contiene": [
+      "Esta copa es el nuevo pacto en mi sangre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El nuevo pacto en su sangre",
+    "La alegría del reino",
+    "El precio del perdón",
+    "La señal de Jonás"
+   ]
+  },
+  {
+   "id": "LC22-D07",
+   "dif": "dificil",
+   "ref": "Lc 22:25",
+   "pregunta": "¿Cómo son llamados los que tienen autoridad sobre las naciones?",
+   "explicacion": "Entre los discípulos debía ser distinto.",
+   "verificar": [
+    {
+     "ref": "22:25",
+     "contiene": [
+      "los que sobre ellas tienen autoridad son llamados bienhechores"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Bienhechores",
+    "Pastores",
+    "Ungidos",
+    "Libertadores"
+   ]
+  },
+  {
+   "id": "LC22-D08",
+   "dif": "dificil",
+   "ref": "Lc 22:26",
+   "pregunta": "¿Como quién debe ser el mayor entre los discípulos?",
+   "explicacion": "Y el que dirige, como un servidor.",
+   "verificar": [
+    {
+     "ref": "22:26",
+     "contiene": [
+      "sea el mayor entre vosotros como el más joven"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como el más joven",
+    "Como el más sabio",
+    "Como el más fuerte",
+    "Como el más anciano"
+   ]
+  },
+  {
+   "id": "LC22-D09",
+   "dif": "dificil",
+   "ref": "Lc 22:30",
+   "pregunta": "¿A quiénes juzgarán los apóstoles sentados en tronos?",
+   "explicacion": "También comerán a la mesa de Jesús.",
+   "verificar": [
+    {
+     "ref": "22:30",
+     "contiene": [
+      "os sentéis en tronos juzgando a las doce tribus de Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A las doce tribus de Israel",
+    "A los reyes de la tierra",
+    "A los ángeles",
+    "A los ejércitos de Roma"
+   ]
+  },
+  {
+   "id": "LC22-D10",
+   "dif": "dificil",
+   "ref": "Lc 22:31",
+   "pregunta": "¿Como a qué pidió Satanás zarandear a los discípulos? (una palabra)",
+   "explicacion": "Jesús avisó de ello a Simón.",
+   "verificar": [
+    {
+     "ref": "22:31",
+     "contiene": [
+      "Satanás os ha pedido para zarandearos como a trigo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "trigo",
+    "como a trigo",
+    "como trigo",
+    "al trigo"
+   ],
+   "mostrar": "Trigo"
+  },
+  {
+   "id": "LC22-D11",
+   "dif": "dificil",
+   "ref": "Lc 22:32",
+   "pregunta": "¿Qué debía hacer Simón una vez vuelto?",
+   "explicacion": "Jesús había rogado por su fe.",
+   "verificar": [
+    {
+     "ref": "22:32",
+     "contiene": [
+      "y tú, una vez vuelto, confirma a tus hermanos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Confirmar a sus hermanos",
+    "Edificar un altar",
+    "Regresar a su barca",
+    "Escribir lo ocurrido"
+   ]
+  },
+  {
+   "id": "LC22-D12",
+   "dif": "dificil",
+   "ref": "Lc 22:36",
+   "pregunta": "¿Qué debía vender el que no tuviera espada?",
+   "explicacion": "Así podría comprar una.",
+   "verificar": [
+    {
+     "ref": "22:36",
+     "contiene": [
+      "el que no tiene espada, venda su capa y compre una"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su capa",
+    "Su barca",
+    "Su casa",
+    "Su bolsa"
+   ]
+  },
+  {
+   "id": "LC22-D13",
+   "dif": "dificil",
+   "ref": "Lc 22:38",
+   "pregunta": "¿Cuántas espadas tenían los discípulos? (escribe el número)",
+   "explicacion": "Jesús respondió: «Basta».",
+   "verificar": [
+    {
+     "ref": "22:38",
+     "contiene": [
+      "Señor, aquí hay dos espadas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "2",
+    "dos",
+    "dos espadas"
+   ],
+   "mostrar": "Dos"
+  },
+  {
+   "id": "LC22-D14",
+   "dif": "dificil",
+   "ref": "Lc 22:41",
+   "pregunta": "¿A qué distancia se apartó Jesús para orar?",
+   "explicacion": "Solo Lucas lo precisa así.",
+   "verificar": [
+    {
+     "ref": "22:41",
+     "contiene": [
+      "a distancia como de un tiro de piedra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como un tiro de piedra",
+    "Como un tiro de arco",
+    "Como un día de camino",
+    "Como cien pasos"
+   ]
+  },
+  {
+   "id": "LC22-D15",
+   "dif": "dificil",
+   "ref": "Lc 22:44",
+   "pregunta": "¿Como qué era el sudor de Jesús en su agonía?",
+   "explicacion": "Caía hasta la tierra.",
+   "verificar": [
+    {
+     "ref": "22:44",
+     "contiene": [
+      "era su sudor como grandes gotas de sangre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como gotas de sangre",
+    "Como agua de lluvia",
+    "Como aceite",
+    "Como rocío"
+   ]
+  },
+  {
+   "id": "LC22-D16",
+   "dif": "dificil",
+   "ref": "Lc 22:45",
+   "pregunta": "¿Por qué se habían dormido los discípulos, según Lucas?",
+   "explicacion": "Jesús los mandó levantarse y orar.",
+   "verificar": [
+    {
+     "ref": "22:45",
+     "contiene": [
+      "los halló durmiendo a causa de la tristeza"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por la tristeza",
+    "Por el vino",
+    "Por el calor",
+    "Por la larga cena"
+   ]
+  },
+  {
+   "id": "LC22-D17",
+   "dif": "dificil",
+   "ref": "Lc 22:50",
+   "pregunta": "¿Qué oreja le cortaron al siervo?",
+   "explicacion": "Era siervo del sumo sacerdote.",
+   "verificar": [
+    {
+     "ref": "22:50",
+     "contiene": [
+      "y le cortó la oreja derecha"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La derecha",
+    "La izquierda",
+    "Las dos",
+    "Ninguna, solo la rozó"
+   ]
+  },
+  {
+   "id": "LC22-D18",
+   "dif": "dificil",
+   "ref": "Lc 22:59",
+   "pregunta": "¿Cuánto tiempo pasó entre la segunda y la tercera acusación contra Pedro?",
+   "explicacion": "Lo delató ser galileo.",
+   "verificar": [
+    {
+     "ref": "22:59",
+     "contiene": [
+      "Como una hora después, otro afirmaba"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como una hora",
+    "Como un día",
+    "Como tres horas",
+    "Un instante"
+   ]
+  },
+  {
+   "id": "LC22-D19",
+   "dif": "dificil",
+   "ref": "Lc 22:61",
+   "pregunta": "¿Qué hizo el Señor justo después del canto del gallo?",
+   "explicacion": "Entonces el discípulo se acordó.",
+   "verificar": [
+    {
+     "ref": "22:61",
+     "contiene": [
+      "vuelto el Señor, miró a Pedro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Miró a Pedro",
+    "Llamó a Pedro",
+    "Cerró los ojos",
+    "Habló a la criada"
+   ]
+  },
+  {
+   "id": "LC22-D20",
+   "dif": "dificil",
+   "ref": "Lc 22:64",
+   "pregunta": "¿Qué hicieron los guardias a Jesús antes de decirle «Profetiza»?",
+   "explicacion": "Se burlaban y lo golpeaban.",
+   "verificar": [
+    {
+     "ref": "22:64",
+     "contiene": [
+      "vendándole los ojos, le golpeaban el rostro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Le vendaron los ojos",
+    "Le ataron los pies",
+    "Le dieron vinagre",
+    "Le cortaron el cabello"
+   ]
+  },
+  {
+   "id": "LC22-D21",
+   "dif": "dificil",
+   "ref": "Lc 22:69",
+   "pregunta": "¿Dónde se sentaría el Hijo del Hombre desde entonces?",
+   "explicacion": "Se lo dijo al concilio.",
+   "verificar": [
+    {
+     "ref": "22:69",
+     "contiene": [
+      "se sentará a la diestra del poder de Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A la diestra del poder de Dios",
+    "En el trono de Herodes",
+    "A la puerta del templo",
+    "En la silla de Moisés"
+   ]
+  }
+ ]
+}

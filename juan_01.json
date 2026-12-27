@@ -1,0 +1,801 @@
+{
+ "libro": "Juan",
+ "nivel": "Juan 1",
+ "titulo": "El Verbo hecho carne y los primeros discípulos",
+ "capitulos": [
+  1
+ ],
+ "preguntas": [
+  {
+   "id": "JN01-F01",
+   "dif": "facil",
+   "ref": "Jn 1:1",
+   "pregunta": "¿Quién era en el principio con Dios?",
+   "explicacion": "Así comienza este evangelio.",
+   "verificar": [
+    {
+     "ref": "1:1",
+     "contiene": [
+      "En el principio era el Verbo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El Verbo",
+    "Un profeta",
+    "Un ángel",
+    "Adán"
+   ]
+  },
+  {
+   "id": "JN01-F02",
+   "dif": "facil",
+   "ref": "Jn 1:5",
+   "pregunta": "¿Dónde resplandece la luz?",
+   "explicacion": "Nada pudo prevalecer contra ella.",
+   "verificar": [
+    {
+     "ref": "1:5",
+     "contiene": [
+      "La luz en las tinieblas resplandece"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En las tinieblas",
+    "En el templo",
+    "En los montes",
+    "En las estrellas"
+   ]
+  },
+  {
+   "id": "JN01-F03",
+   "dif": "facil",
+   "ref": "Jn 1:6",
+   "pregunta": "¿Cómo se llamaba el hombre enviado para dar testimonio de la luz? (un nombre)",
+   "explicacion": "No era él la luz.",
+   "verificar": [
+    {
+     "ref": "1:6",
+     "contiene": [
+      "un hombre enviado de Dios, el cual se llamaba Juan"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "juan",
+    "juan el bautista",
+    "juan bautista"
+   ],
+   "mostrar": "Juan"
+  },
+  {
+   "id": "JN01-F04",
+   "dif": "facil",
+   "ref": "Jn 1:12",
+   "pregunta": "¿Qué pueden ser hechos los que reciben a Jesús?",
+   "explicacion": "Son los que creen en su nombre.",
+   "verificar": [
+    {
+     "ref": "1:12",
+     "contiene": [
+      "les dio potestad de ser hechos hijos de Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hijos de Dios",
+    "Reyes de Israel",
+    "Maestros de la ley",
+    "Ángeles del cielo"
+   ]
+  },
+  {
+   "id": "JN01-F05",
+   "dif": "facil",
+   "ref": "Jn 1:14",
+   "pregunta": "¿Qué fue hecho aquel que era Dios?",
+   "explicacion": "Habitó entre nosotros.",
+   "verificar": [
+    {
+     "ref": "1:14",
+     "contiene": [
+      "Y aquel Verbo fue hecho carne, y habitó entre nosotros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Carne",
+    "Piedra",
+    "Fuego",
+    "Viento"
+   ]
+  },
+  {
+   "id": "JN01-F06",
+   "dif": "facil",
+   "ref": "Jn 1:17",
+   "pregunta": "¿Por medio de quién fue dada la ley?",
+   "explicacion": "La gracia y la verdad vinieron después.",
+   "verificar": [
+    {
+     "ref": "1:17",
+     "contiene": [
+      "Pues la ley por medio de Moisés fue dada"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Moisés",
+    "Abraham",
+    "David",
+    "Isaías"
+   ]
+  },
+  {
+   "id": "JN01-F07",
+   "dif": "facil",
+   "ref": "Jn 1:20",
+   "pregunta": "¿Qué aclaró el enviado a los que le preguntaron quién era?",
+   "explicacion": "Lo confesó sin negar.",
+   "verificar": [
+    {
+     "ref": "1:20",
+     "contiene": [
+      "Yo no soy el Cristo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que no era el Cristo",
+    "Que era Elías",
+    "Que era sacerdote",
+    "Que no tenía nombre"
+   ]
+  },
+  {
+   "id": "JN01-F08",
+   "dif": "facil",
+   "ref": "Jn 1:26",
+   "pregunta": "¿Con qué bautizaba el hombre enviado de Dios?",
+   "explicacion": "Anunciaba a otro mayor que él.",
+   "verificar": [
+    {
+     "ref": "1:26",
+     "contiene": [
+      "Yo bautizo con agua"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con agua",
+    "Con aceite",
+    "Con fuego",
+    "Con ceniza"
+   ]
+  },
+  {
+   "id": "JN01-F09",
+   "dif": "facil",
+   "ref": "Jn 1:29",
+   "pregunta": "¿Qué título recibió Jesús cuando lo vieron venir junto al Jordán?",
+   "explicacion": "Venía a quitar el pecado del mundo.",
+   "verificar": [
+    {
+     "ref": "1:29",
+     "contiene": [
+      "He aquí el Cordero de Dios, que quita el pecado del mundo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cordero de Dios",
+    "León de Judá",
+    "Vara de Isaí",
+    "Estrella de Jacob"
+   ]
+  },
+  {
+   "id": "JN01-F10",
+   "dif": "facil",
+   "ref": "Jn 1:32",
+   "pregunta": "¿Como qué descendió el Espíritu sobre Jesús?",
+   "explicacion": "Permaneció sobre él.",
+   "verificar": [
+    {
+     "ref": "1:32",
+     "contiene": [
+      "Vi al Espíritu que descendía del cielo como paloma"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como paloma",
+    "Como águila",
+    "Como lluvia",
+    "Como nube"
+   ]
+  },
+  {
+   "id": "JN01-F11",
+   "dif": "facil",
+   "ref": "Jn 1:37",
+   "pregunta": "¿Qué hicieron dos discípulos al oír hablar de Jesús?",
+   "explicacion": "Eran discípulos de otro maestro.",
+   "verificar": [
+    {
+     "ref": "1:37",
+     "contiene": [
+      "Le oyeron hablar los dos discípulos, y siguieron a Jesús"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo siguieron",
+    "Se burlaron",
+    "Huyeron",
+    "Volvieron a pescar"
+   ]
+  },
+  {
+   "id": "JN01-F12",
+   "dif": "facil",
+   "ref": "Jn 1:41",
+   "pregunta": "¿A quién llevó Andrés hasta Jesús?",
+   "explicacion": "Le dijo que habían hallado al Mesías.",
+   "verificar": [
+    {
+     "ref": "1:41",
+     "contiene": [
+      "Este halló primero a su hermano Simón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A su hermano",
+    "A su padre",
+    "A su vecino",
+    "A su maestro"
+   ]
+  },
+  {
+   "id": "JN01-F13",
+   "dif": "facil",
+   "ref": "Jn 1:42",
+   "pregunta": "¿Qué nombre nuevo recibiría Simón?",
+   "explicacion": "Quiere decir Pedro.",
+   "verificar": [
+    {
+     "ref": "1:42",
+     "contiene": [
+      "tú serás llamado Cefas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cefas",
+    "Boanerges",
+    "Bernabé",
+    "Israel"
+   ]
+  },
+  {
+   "id": "JN01-F14",
+   "dif": "facil",
+   "ref": "Jn 1:43",
+   "pregunta": "¿Qué dijo Jesús a Felipe al hallarlo?",
+   "explicacion": "Fue al querer ir a Galilea.",
+   "verificar": [
+    {
+     "ref": "1:43",
+     "contiene": [
+      "halló a Felipe, y le dijo: Sígueme"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "«Sígueme»",
+    "«Levántate»",
+    "«Vuelve a casa»",
+    "«No temas»"
+   ]
+  },
+  {
+   "id": "JN01-F15",
+   "dif": "facil",
+   "ref": "Jn 1:45",
+   "pregunta": "¿A quién fue a buscar Felipe para hablarle de Jesús?",
+   "explicacion": "Le dijo que habían hallado al anunciado por Moisés.",
+   "verificar": [
+    {
+     "ref": "1:45",
+     "contiene": [
+      "Felipe halló a Natanael, y le dijo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A Natanael",
+    "A Tomás",
+    "A Mateo",
+    "A Nicodemo"
+   ]
+  },
+  {
+   "id": "JN01-F16",
+   "dif": "facil",
+   "ref": "Jn 1:46",
+   "pregunta": "¿De qué ciudad dudaba un israelita que saliera algo bueno?",
+   "explicacion": "Le contestaron: «Ven y ve».",
+   "verificar": [
+    {
+     "ref": "1:46",
+     "contiene": [
+      "¿De Nazaret puede salir algo de bueno?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Nazaret",
+    "De Belén",
+    "De Jericó",
+    "De Betania"
+   ]
+  },
+  {
+   "id": "JN01-F17",
+   "dif": "facil",
+   "ref": "Jn 1:48",
+   "pregunta": "¿Debajo de qué árbol vio Jesús al amigo de Felipe? (una palabra)",
+   "explicacion": "Lo vio antes de que lo llamaran.",
+   "verificar": [
+    {
+     "ref": "1:48",
+     "contiene": [
+      "cuando estabas debajo de la higuera, te vi"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "higuera",
+    "la higuera",
+    "una higuera",
+    "de la higuera"
+   ],
+   "mostrar": "Higuera"
+  },
+  {
+   "id": "JN01-F18",
+   "dif": "facil",
+   "ref": "Jn 1:51",
+   "pregunta": "¿Qué verían abierto los discípulos?",
+   "explicacion": "Habría ángeles subiendo y descendiendo.",
+   "verificar": [
+    {
+     "ref": "1:51",
+     "contiene": [
+      "De aquí adelante veréis el cielo abierto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El cielo",
+    "El mar",
+    "El sepulcro",
+    "El arca"
+   ]
+  },
+  {
+   "id": "JN01-D01",
+   "dif": "dificil",
+   "ref": "Jn 1:3",
+   "pregunta": "¿Qué fue hecho sin el Verbo?",
+   "explicacion": "Todas las cosas fueron hechas por él.",
+   "verificar": [
+    {
+     "ref": "1:3",
+     "contiene": [
+      "sin él nada de lo que ha sido hecho, fue hecho"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Nada",
+    "Las tinieblas",
+    "La ley",
+    "El desierto"
+   ]
+  },
+  {
+   "id": "JN01-D02",
+   "dif": "dificil",
+   "ref": "Jn 1:4",
+   "pregunta": "¿Qué era la luz de los hombres?",
+   "explicacion": "Estaba en el Verbo.",
+   "verificar": [
+    {
+     "ref": "1:4",
+     "contiene": [
+      "la vida era la luz de los hombres"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La vida",
+    "La ley",
+    "El templo",
+    "La sabiduría"
+   ]
+  },
+  {
+   "id": "JN01-D03",
+   "dif": "dificil",
+   "ref": "Jn 1:11",
+   "pregunta": "¿Cómo trataron a Jesús «los suyos» cuando vino?",
+   "explicacion": "El mundo tampoco lo conoció.",
+   "verificar": [
+    {
+     "ref": "1:11",
+     "contiene": [
+      "A lo suyo vino, y los suyos no le recibieron"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No le recibieron",
+    "Lo coronaron",
+    "Lo escondieron",
+    "Le dieron regalos"
+   ]
+  },
+  {
+   "id": "JN01-D04",
+   "dif": "dificil",
+   "ref": "Jn 1:13",
+   "pregunta": "¿De quién son engendrados los que creen?",
+   "explicacion": "Juan descarta el origen humano.",
+   "verificar": [
+    {
+     "ref": "1:13",
+     "contiene": [
+      "ni de voluntad de varón, sino de Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Dios",
+    "De sangre",
+    "De voluntad de varón",
+    "De voluntad de carne"
+   ]
+  },
+  {
+   "id": "JN01-D05",
+   "dif": "dificil",
+   "ref": "Jn 1:14",
+   "pregunta": "¿De qué estaba lleno el que habitó entre nosotros?",
+   "explicacion": "Se vio su gloria.",
+   "verificar": [
+    {
+     "ref": "1:14",
+     "contiene": [
+      "lleno de gracia y de verdad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De gracia y de verdad",
+    "De poder y riquezas",
+    "De celo e ira",
+    "De años y experiencia"
+   ]
+  },
+  {
+   "id": "JN01-D06",
+   "dif": "dificil",
+   "ref": "Jn 1:18",
+   "pregunta": "¿Quién ha visto a Dios jamás, según el evangelista?",
+   "explicacion": "El unigénito Hijo lo ha dado a conocer.",
+   "verificar": [
+    {
+     "ref": "1:18",
+     "contiene": [
+      "A Dios nadie le vio jamás"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Nadie",
+    "Moisés",
+    "Elías",
+    "Abraham"
+   ]
+  },
+  {
+   "id": "JN01-D07",
+   "dif": "dificil",
+   "ref": "Jn 1:19",
+   "pregunta": "¿A quiénes enviaron los judíos de Jerusalén a interrogar al que bautizaba?",
+   "explicacion": "Debían llevar una respuesta.",
+   "verificar": [
+    {
+     "ref": "1:19",
+     "contiene": [
+      "enviaron de Jerusalén sacerdotes y levitas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A sacerdotes y levitas",
+    "A soldados y alguaciles",
+    "A ancianos y herodianos",
+    "A publicanos y cambistas"
+   ]
+  },
+  {
+   "id": "JN01-D08",
+   "dif": "dificil",
+   "ref": "Jn 1:21",
+   "pregunta": "¿Qué profeta antiguo le preguntaron si era? (un nombre)",
+   "explicacion": "Respondió que no.",
+   "verificar": [
+    {
+     "ref": "1:21",
+     "contiene": [
+      "¿Eres tú Elías? Dijo: No soy"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "elias"
+   ],
+   "mostrar": "Elías"
+  },
+  {
+   "id": "JN01-D09",
+   "dif": "dificil",
+   "ref": "Jn 1:23",
+   "pregunta": "¿Qué dijo de sí mismo el que bautizaba?",
+   "explicacion": "Citó al profeta Isaías.",
+   "verificar": [
+    {
+     "ref": "1:23",
+     "contiene": [
+      "Yo soy la voz de uno que clama en el desierto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que era la voz de uno que clama",
+    "Que era la luz verdadera",
+    "Que era el esposo",
+    "Que era un segador"
+   ]
+  },
+  {
+   "id": "JN01-D10",
+   "dif": "dificil",
+   "ref": "Jn 1:27",
+   "pregunta": "¿Qué no era digno de desatar el que bautizaba?",
+   "explicacion": "Hablaba del que venía después de él.",
+   "verificar": [
+    {
+     "ref": "1:27",
+     "contiene": [
+      "no soy digno de desatar la correa del calzado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La correa del calzado",
+    "El cinto de cuero",
+    "La cuerda del asno",
+    "El nudo del manto"
+   ]
+  },
+  {
+   "id": "JN01-D11",
+   "dif": "dificil",
+   "ref": "Jn 1:28",
+   "pregunta": "¿Dónde sucedió el interrogatorio al que bautizaba?",
+   "explicacion": "Está al otro lado del Jordán.",
+   "verificar": [
+    {
+     "ref": "1:28",
+     "contiene": [
+      "Estas cosas sucedieron en Betábara, al otro lado del Jordán"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En Betábara",
+    "En Betesda",
+    "En Siquem",
+    "En Gadara"
+   ]
+  },
+  {
+   "id": "JN01-D12",
+   "dif": "dificil",
+   "ref": "Jn 1:33",
+   "pregunta": "¿Con qué bautiza aquel sobre quien permaneció el Espíritu?",
+   "explicacion": "Así fue anunciado al que lo vio.",
+   "verificar": [
+    {
+     "ref": "1:33",
+     "contiene": [
+      "ése es el que bautiza con el Espíritu Santo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con el Espíritu Santo",
+    "Con aceite puro",
+    "Con agua del Jordán",
+    "Con vino nuevo"
+   ]
+  },
+  {
+   "id": "JN01-D13",
+   "dif": "dificil",
+   "ref": "Jn 1:38",
+   "pregunta": "¿Qué preguntaron a Jesús los dos que iban tras él?",
+   "explicacion": "Lo llamaron Rabí.",
+   "verificar": [
+    {
+     "ref": "1:38",
+     "contiene": [
+      "Rabí (que traducido es, Maestro), ¿dónde moras?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Dónde moraba",
+    "Qué comía",
+    "Cuándo reinaría",
+    "Quién era su padre"
+   ]
+  },
+  {
+   "id": "JN01-D14",
+   "dif": "dificil",
+   "ref": "Jn 1:39",
+   "pregunta": "¿Qué hora era cuando los dos se quedaron con Jesús?",
+   "explicacion": "Pasaron con él aquel día.",
+   "verificar": [
+    {
+     "ref": "1:39",
+     "contiene": [
+      "porque era como la hora décima"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como la décima",
+    "Como la tercera",
+    "Como la sexta",
+    "Como la novena"
+   ]
+  },
+  {
+   "id": "JN01-D15",
+   "dif": "dificil",
+   "ref": "Jn 1:42",
+   "pregunta": "¿De quién era hijo Simón, según le dijo Jesús?",
+   "explicacion": "Jesús lo miró al decírselo.",
+   "verificar": [
+    {
+     "ref": "1:42",
+     "contiene": [
+      "Tú eres Simón, hijo de Jonás"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Jonás",
+    "De Zebedeo",
+    "De Alfeo",
+    "De Timeo"
+   ]
+  },
+  {
+   "id": "JN01-D16",
+   "dif": "dificil",
+   "ref": "Jn 1:44",
+   "pregunta": "¿De qué ciudad era Felipe?",
+   "explicacion": "Era también la ciudad de Andrés.",
+   "verificar": [
+    {
+     "ref": "1:44",
+     "contiene": [
+      "Y Felipe era de Betsaida"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Betsaida",
+    "De Caná",
+    "De Magdala",
+    "De Corazín"
+   ]
+  },
+  {
+   "id": "JN01-D17",
+   "dif": "dificil",
+   "ref": "Jn 1:47",
+   "pregunta": "¿Qué no había en el «verdadero israelita», según Jesús?",
+   "explicacion": "Lo dijo al verlo acercarse.",
+   "verificar": [
+    {
+     "ref": "1:47",
+     "contiene": [
+      "He aquí un verdadero israelita, en quien no hay engaño"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Engaño",
+    "Miedo",
+    "Tristeza",
+    "Pereza"
+   ]
+  },
+  {
+   "id": "JN01-D18",
+   "dif": "dificil",
+   "ref": "Jn 1:49",
+   "pregunta": "¿De quién dijo el amigo de Felipe que Jesús era Rey?",
+   "explicacion": "También lo llamó Hijo de Dios.",
+   "verificar": [
+    {
+     "ref": "1:49",
+     "contiene": [
+      "tú eres el Rey de Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Israel",
+    "De las naciones",
+    "De Judea",
+    "De Galilea"
+   ]
+  }
+ ]
+}

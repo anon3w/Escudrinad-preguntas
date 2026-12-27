@@ -1,0 +1,778 @@
+{
+ "libro": "Juan",
+ "nivel": "Juan 4",
+ "titulo": "La mujer samaritana y el hijo del oficial",
+ "capitulos": [
+  4
+ ],
+ "preguntas": [
+  {
+   "id": "JN04-F01",
+   "dif": "facil",
+   "ref": "Jn 4:4",
+   "pregunta": "¿Por qué región tenía que pasar Jesús?",
+   "explicacion": "Iba de Judea a Galilea.",
+   "verificar": [
+    {
+     "ref": "4:4",
+     "contiene": [
+      "Y le era necesario pasar por Samaria"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Samaria",
+    "Fenicia",
+    "Decápolis",
+    "Idumea"
+   ]
+  },
+  {
+   "id": "JN04-F02",
+   "dif": "facil",
+   "ref": "Jn 4:6",
+   "pregunta": "¿Junto a qué se sentó Jesús, cansado del camino?",
+   "explicacion": "Era como la hora sexta.",
+   "verificar": [
+    {
+     "ref": "4:6",
+     "contiene": [
+      "cansado del camino, se sentó así junto al pozo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Junto al pozo",
+    "Junto al mar",
+    "Junto a un olivo",
+    "Junto a la puerta"
+   ]
+  },
+  {
+   "id": "JN04-F03",
+   "dif": "facil",
+   "ref": "Jn 4:7",
+   "pregunta": "¿Qué pidió Jesús a la mujer?",
+   "explicacion": "Ella se sorprendió.",
+   "verificar": [
+    {
+     "ref": "4:7",
+     "contiene": [
+      "Jesús le dijo: Dame de beber"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que le diera de beber",
+    "Que le diera pan",
+    "Que le indicara el camino",
+    "Que llamara a los ancianos"
+   ]
+  },
+  {
+   "id": "JN04-F04",
+   "dif": "facil",
+   "ref": "Jn 4:8",
+   "pregunta": "¿Qué habían ido a comprar los discípulos a la ciudad?",
+   "explicacion": "Por eso Jesús estaba solo.",
+   "verificar": [
+    {
+     "ref": "4:8",
+     "contiene": [
+      "habían ido a la ciudad a comprar de comer"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Comida",
+    "Vestidos",
+    "Lámparas",
+    "Redes"
+   ]
+  },
+  {
+   "id": "JN04-F05",
+   "dif": "facil",
+   "ref": "Jn 4:10",
+   "pregunta": "¿Qué clase de agua ofreció Jesús?",
+   "explicacion": "Ella pensó en el pozo hondo.",
+   "verificar": [
+    {
+     "ref": "4:10",
+     "contiene": [
+      "tú le pedirías, y él te daría agua viva"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Agua viva",
+    "Agua dulce",
+    "Agua de lluvia",
+    "Agua del Jordán"
+   ]
+  },
+  {
+   "id": "JN04-F06",
+   "dif": "facil",
+   "ref": "Jn 4:14",
+   "pregunta": "¿Qué le pasará al que beba del agua que da Jesús?",
+   "explicacion": "Será en él una fuente.",
+   "verificar": [
+    {
+     "ref": "4:14",
+     "contiene": [
+      "el que bebiere del agua que yo le daré, no tendrá sed jamás"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No tendrá sed jamás",
+    "Vivirá cien años",
+    "Tendrá más fuerza",
+    "Hablará lenguas"
+   ]
+  },
+  {
+   "id": "JN04-F07",
+   "dif": "facil",
+   "ref": "Jn 4:16",
+   "pregunta": "¿A quién mandó Jesús llamar a la mujer?",
+   "explicacion": "Ella contestó que no tenía.",
+   "verificar": [
+    {
+     "ref": "4:16",
+     "contiene": [
+      "Ve, llama a tu marido, y ven acá"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A su marido",
+    "A su padre",
+    "A su hermana",
+    "A sus hijos"
+   ]
+  },
+  {
+   "id": "JN04-F08",
+   "dif": "facil",
+   "ref": "Jn 4:19",
+   "pregunta": "¿Qué le pareció a la mujer que era Jesús?",
+   "explicacion": "Le había hablado de su vida.",
+   "verificar": [
+    {
+     "ref": "4:19",
+     "contiene": [
+      "Señor, me parece que tú eres profeta"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un profeta",
+    "Un mercader",
+    "Un soldado",
+    "Un levita"
+   ]
+  },
+  {
+   "id": "JN04-F09",
+   "dif": "facil",
+   "ref": "Jn 4:24",
+   "pregunta": "¿Qué es Dios, según dijo Jesús a la mujer?",
+   "explicacion": "Habló de cómo adorarlo.",
+   "verificar": [
+    {
+     "ref": "4:24",
+     "contiene": [
+      "Dios es Espíritu"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Espíritu",
+    "Fuego",
+    "Viento",
+    "Roca"
+   ]
+  },
+  {
+   "id": "JN04-F10",
+   "dif": "facil",
+   "ref": "Jn 4:26",
+   "pregunta": "¿Quién dijo Jesús a la mujer que era él?",
+   "explicacion": "Ella esperaba al que declararía todas las cosas.",
+   "verificar": [
+    {
+     "ref": "4:26",
+     "contiene": [
+      "Yo soy, el que habla contigo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El Mesías",
+    "El profeta Elías",
+    "Un hijo de Jacob",
+    "Un enviado de Juan"
+   ]
+  },
+  {
+   "id": "JN04-F11",
+   "dif": "facil",
+   "ref": "Jn 4:28",
+   "pregunta": "¿Qué dejó la mujer cuando volvió a la ciudad? (una palabra)",
+   "explicacion": "Fue a avisar a los hombres.",
+   "verificar": [
+    {
+     "ref": "4:28",
+     "contiene": [
+      "Entonces la mujer dejó su cántaro"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cantaro",
+    "su cantaro",
+    "el cantaro"
+   ],
+   "mostrar": "Cántaro"
+  },
+  {
+   "id": "JN04-F12",
+   "dif": "facil",
+   "ref": "Jn 4:29",
+   "pregunta": "¿Qué contó la mujer de Jesús a los hombres?",
+   "explicacion": "Se preguntó si sería el Cristo.",
+   "verificar": [
+    {
+     "ref": "4:29",
+     "contiene": [
+      "un hombre que me ha dicho todo cuanto he hecho"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que le dijo todo lo que había hecho",
+    "Que le compró agua",
+    "Que venía de Egipto",
+    "Que era un rey rico"
+   ]
+  },
+  {
+   "id": "JN04-F13",
+   "dif": "facil",
+   "ref": "Jn 4:31",
+   "pregunta": "¿Qué rogaban los discípulos a Jesús?",
+   "explicacion": "Lo llamaron Rabí.",
+   "verificar": [
+    {
+     "ref": "4:31",
+     "contiene": [
+      "los discípulos le rogaban, diciendo: Rabí, come"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que comiera",
+    "Que durmiera",
+    "Que se marcharan pronto",
+    "Que no hablara"
+   ]
+  },
+  {
+   "id": "JN04-F14",
+   "dif": "facil",
+   "ref": "Jn 4:42",
+   "pregunta": "¿Qué dijeron los de la ciudad que era Jesús?",
+   "explicacion": "Lo habían oído ellos mismos.",
+   "verificar": [
+    {
+     "ref": "4:42",
+     "contiene": [
+      "verdaderamente éste es el Salvador del mundo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El Salvador del mundo",
+    "El rey de Samaria",
+    "El hijo de Moisés",
+    "El sumo sacerdote"
+   ]
+  },
+  {
+   "id": "JN04-F15",
+   "dif": "facil",
+   "ref": "Jn 4:46",
+   "pregunta": "¿Quién estaba enfermo en Capernaum?",
+   "explicacion": "El padre fue a buscar a Jesús.",
+   "verificar": [
+    {
+     "ref": "4:46",
+     "contiene": [
+      "un oficial del rey, cuyo hijo estaba enfermo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El hijo de un oficial",
+    "La esposa de un escriba",
+    "El padre de un sacerdote",
+    "La hija de un levita"
+   ]
+  },
+  {
+   "id": "JN04-F16",
+   "dif": "facil",
+   "ref": "Jn 4:50",
+   "pregunta": "¿Qué dijo Jesús al padre del enfermo?",
+   "explicacion": "El hombre le creyó y se fue.",
+   "verificar": [
+    {
+     "ref": "4:50",
+     "contiene": [
+      "Jesús le dijo: Ve, tu hijo vive"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "«Ve, tu hijo vive»",
+    "«Tráelo aquí»",
+    "«Vuelve mañana»",
+    "«Llévalo al estanque»"
+   ]
+  },
+  {
+   "id": "JN04-F17",
+   "dif": "facil",
+   "ref": "Jn 4:53",
+   "pregunta": "¿Quiénes creyeron junto con el oficial?",
+   "explicacion": "Comprobó la hora de la sanidad.",
+   "verificar": [
+    {
+     "ref": "4:53",
+     "contiene": [
+      "y creyó él con toda su casa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Toda su casa",
+    "Los soldados",
+    "Los sacerdotes",
+    "Nadie más"
+   ]
+  },
+  {
+   "id": "JN04-D01",
+   "dif": "dificil",
+   "ref": "Jn 4:2",
+   "pregunta": "¿Quiénes bautizaban, en vez de Jesús?",
+   "explicacion": "El evangelista lo aclara entre paréntesis.",
+   "verificar": [
+    {
+     "ref": "4:2",
+     "contiene": [
+      "aunque Jesús no bautizaba, sino sus discípulos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sus discípulos",
+    "Los fariseos",
+    "Los levitas",
+    "Sus hermanos"
+   ]
+  },
+  {
+   "id": "JN04-D02",
+   "dif": "dificil",
+   "ref": "Jn 4:5",
+   "pregunta": "¿Cómo se llamaba la ciudad adonde llegó Jesús? (un nombre)",
+   "explicacion": "Estaba junto a la heredad de José.",
+   "verificar": [
+    {
+     "ref": "4:5",
+     "contiene": [
+      "a una ciudad de Samaria llamada Sicar"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sicar"
+   ],
+   "mostrar": "Sicar"
+  },
+  {
+   "id": "JN04-D03",
+   "dif": "dificil",
+   "ref": "Jn 4:5",
+   "pregunta": "¿Quién había dado aquella heredad a José?",
+   "explicacion": "También tenía allí un pozo.",
+   "verificar": [
+    {
+     "ref": "4:5",
+     "contiene": [
+      "junto a la heredad que Jacob dio a su hijo José"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Jacob",
+    "Isaac",
+    "Judá",
+    "Abraham"
+   ]
+  },
+  {
+   "id": "JN04-D04",
+   "dif": "dificil",
+   "ref": "Jn 4:9",
+   "pregunta": "¿Por qué se extrañó la mujer de que Jesús le hablara?",
+   "explicacion": "Él le había hecho una petición sencilla.",
+   "verificar": [
+    {
+     "ref": "4:9",
+     "contiene": [
+      "Porque judíos y samaritanos no se tratan entre sí"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Judíos y samaritanos no se trataban",
+    "Era ya de noche",
+    "Él llevaba el rostro cubierto",
+    "Ella era sorda"
+   ]
+  },
+  {
+   "id": "JN04-D05",
+   "dif": "dificil",
+   "ref": "Jn 4:11",
+   "pregunta": "¿Qué le faltaba a Jesús, según la mujer, para obtener agua?",
+   "explicacion": "El pozo era hondo.",
+   "verificar": [
+    {
+     "ref": "4:11",
+     "contiene": [
+      "Señor, no tienes con qué sacarla, y el pozo es hondo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con qué sacarla",
+    "Permiso del dueño",
+    "Dinero",
+    "Fuerza"
+   ]
+  },
+  {
+   "id": "JN04-D06",
+   "dif": "dificil",
+   "ref": "Jn 4:14",
+   "pregunta": "¿En qué se convierte el agua que da Jesús dentro del que la bebe?",
+   "explicacion": "Salta para vida eterna.",
+   "verificar": [
+    {
+     "ref": "4:14",
+     "contiene": [
+      "será en él una fuente de agua que salte para vida eterna"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En una fuente",
+    "En un río helado",
+    "En un pozo",
+    "En un mar"
+   ]
+  },
+  {
+   "id": "JN04-D07",
+   "dif": "dificil",
+   "ref": "Jn 4:18",
+   "pregunta": "¿Cuántos maridos había tenido la mujer? (escribe el número)",
+   "explicacion": "El hombre con quien estaba no era su marido.",
+   "verificar": [
+    {
+     "ref": "4:18",
+     "contiene": [
+      "porque cinco maridos has tenido"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "5",
+    "cinco",
+    "cinco maridos"
+   ],
+   "mostrar": "Cinco"
+  },
+  {
+   "id": "JN04-D08",
+   "dif": "dificil",
+   "ref": "Jn 4:20",
+   "pregunta": "¿Dónde habían adorado los padres de la mujer?",
+   "explicacion": "Jesús anunció un cambio.",
+   "verificar": [
+    {
+     "ref": "4:20",
+     "contiene": [
+      "Nuestros padres adoraron en este monte"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En aquel monte",
+    "En Jerusalén",
+    "En el valle",
+    "En la orilla del mar"
+   ]
+  },
+  {
+   "id": "JN04-D09",
+   "dif": "dificil",
+   "ref": "Jn 4:22",
+   "pregunta": "¿De quiénes viene la salvación, según Jesús?",
+   "explicacion": "Dijo que ellos adoraban lo que sabían.",
+   "verificar": [
+    {
+     "ref": "4:22",
+     "contiene": [
+      "porque la salvación viene de los judíos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De los judíos",
+    "De los romanos",
+    "De los griegos",
+    "De los samaritanos"
+   ]
+  },
+  {
+   "id": "JN04-D10",
+   "dif": "dificil",
+   "ref": "Jn 4:23",
+   "pregunta": "¿Cómo adorarán al Padre los verdaderos adoradores?",
+   "explicacion": "El Padre los busca.",
+   "verificar": [
+    {
+     "ref": "4:23",
+     "contiene": [
+      "adorarán al Padre en espíritu y en verdad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En espíritu y en verdad",
+    "En silencio y ayuno",
+    "En el templo y el monte",
+    "Con incienso y oro"
+   ]
+  },
+  {
+   "id": "JN04-D11",
+   "dif": "dificil",
+   "ref": "Jn 4:27",
+   "pregunta": "¿De qué se maravillaron los discípulos al volver?",
+   "explicacion": "Ninguno preguntó nada.",
+   "verificar": [
+    {
+     "ref": "4:27",
+     "contiene": [
+      "se maravillaron de que hablaba con una mujer"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De que hablaba con una mujer",
+    "De que no estaba allí",
+    "De que dormía",
+    "De que había sacado agua"
+   ]
+  },
+  {
+   "id": "JN04-D12",
+   "dif": "dificil",
+   "ref": "Jn 4:34",
+   "pregunta": "¿Cuál era la comida de Jesús?",
+   "explicacion": "También quería acabar su obra.",
+   "verificar": [
+    {
+     "ref": "4:34",
+     "contiene": [
+      "Mi comida es que haga la voluntad del que me envió"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hacer la voluntad del que lo envió",
+    "Pan sin levadura",
+    "Miel del campo",
+    "El maná"
+   ]
+  },
+  {
+   "id": "JN04-D13",
+   "dif": "dificil",
+   "ref": "Jn 4:35",
+   "pregunta": "¿Cuántos meses decían que faltaban para la siega?",
+   "explicacion": "Jesús veía los campos ya blancos.",
+   "verificar": [
+    {
+     "ref": "4:35",
+     "contiene": [
+      "Aún faltan cuatro meses para que llegue la siega"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cuatro",
+    "Dos",
+    "Seis",
+    "Nueve"
+   ]
+  },
+  {
+   "id": "JN04-D14",
+   "dif": "dificil",
+   "ref": "Jn 4:40",
+   "pregunta": "¿Cuántos días se quedó Jesús con los samaritanos?",
+   "explicacion": "Ellos se lo habían rogado.",
+   "verificar": [
+    {
+     "ref": "4:40",
+     "contiene": [
+      "y se quedó allí dos días"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Dos",
+    "Siete",
+    "Tres",
+    "Cuarenta"
+   ]
+  },
+  {
+   "id": "JN04-D15",
+   "dif": "dificil",
+   "ref": "Jn 4:44",
+   "pregunta": "¿Dónde no tiene honra el profeta, según había dicho Jesús?",
+   "explicacion": "Aun así, los galileos lo recibieron.",
+   "verificar": [
+    {
+     "ref": "4:44",
+     "contiene": [
+      "el profeta no tiene honra en su propia tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En su propia tierra",
+    "En el templo",
+    "En Samaria",
+    "En el extranjero"
+   ]
+  },
+  {
+   "id": "JN04-D16",
+   "dif": "dificil",
+   "ref": "Jn 4:46",
+   "pregunta": "¿En qué lugar estaba Jesús cuando lo buscó el oficial?",
+   "explicacion": "Allí había hecho su primera señal.",
+   "verificar": [
+    {
+     "ref": "4:46",
+     "contiene": [
+      "Vino, pues, Jesús otra vez a Caná de Galilea"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En Caná",
+    "En Betania",
+    "En Sicar",
+    "En Jericó"
+   ]
+  },
+  {
+   "id": "JN04-D17",
+   "dif": "dificil",
+   "ref": "Jn 4:52",
+   "pregunta": "¿A qué hora dejó la fiebre al hijo del oficial?",
+   "explicacion": "Se lo dijeron los siervos en el camino.",
+   "verificar": [
+    {
+     "ref": "4:52",
+     "contiene": [
+      "Ayer a las siete le dejó la fiebre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ayer a las siete",
+    "Ayer a las tres",
+    "Hoy al amanecer",
+    "Hoy a las doce"
+   ]
+  },
+  {
+   "id": "JN04-D18",
+   "dif": "dificil",
+   "ref": "Jn 4:54",
+   "pregunta": "¿Qué número de señal fue la sanidad del hijo del oficial?",
+   "explicacion": "La hizo al ir de Judea a Galilea.",
+   "verificar": [
+    {
+     "ref": "4:54",
+     "contiene": [
+      "Esta segunda señal hizo Jesús"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La segunda",
+    "La primera",
+    "La cuarta",
+    "La décima"
+   ]
+  }
+ ]
+}

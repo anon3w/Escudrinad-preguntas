@@ -1,0 +1,713 @@
+{
+ "libro": "Juan",
+ "nivel": "Juan 3",
+ "titulo": "Jesús y Nicodemo; el testimonio de Juan",
+ "capitulos": [
+  3
+ ],
+ "preguntas": [
+  {
+   "id": "JN03-F01",
+   "dif": "facil",
+   "ref": "Jn 3:1",
+   "pregunta": "¿Cómo se llamaba el fariseo que visitó a Jesús?",
+   "explicacion": "Era un principal entre los judíos.",
+   "verificar": [
+    {
+     "ref": "3:1",
+     "contiene": [
+      "un hombre de los fariseos que se llamaba Nicodemo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Nicodemo",
+    "Gamaliel",
+    "Jairo",
+    "Simón"
+   ]
+  },
+  {
+   "id": "JN03-F02",
+   "dif": "facil",
+   "ref": "Jn 3:2",
+   "pregunta": "¿Cuándo vino el fariseo a hablar con Jesús?",
+   "explicacion": "Lo llamó Rabí.",
+   "verificar": [
+    {
+     "ref": "3:2",
+     "contiene": [
+      "Este vino a Jesús de noche"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De noche",
+    "Al mediodía",
+    "De madrugada",
+    "En la hora novena"
+   ]
+  },
+  {
+   "id": "JN03-F03",
+   "dif": "facil",
+   "ref": "Jn 3:3",
+   "pregunta": "¿Qué hay que hacer para ver el reino de Dios?",
+   "explicacion": "El visitante no lo entendió.",
+   "verificar": [
+    {
+     "ref": "3:3",
+     "contiene": [
+      "el que no naciere de nuevo, no puede ver el reino de Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Nacer de nuevo",
+    "Subir a un monte",
+    "Aprender la ley de memoria",
+    "Vivir en Jerusalén"
+   ]
+  },
+  {
+   "id": "JN03-F04",
+   "dif": "facil",
+   "ref": "Jn 3:8",
+   "pregunta": "¿Qué sopla de donde quiere?",
+   "explicacion": "Se oye, pero no se sabe de dónde viene.",
+   "verificar": [
+    {
+     "ref": "3:8",
+     "contiene": [
+      "El viento sopla de donde quiere"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El viento",
+    "El fuego",
+    "El humo",
+    "El polvo"
+   ]
+  },
+  {
+   "id": "JN03-F05",
+   "dif": "facil",
+   "ref": "Jn 3:14",
+   "pregunta": "¿Qué animal levantó Moisés en el desierto? (una palabra)",
+   "explicacion": "Jesús lo comparó con lo que le pasaría a él.",
+   "verificar": [
+    {
+     "ref": "3:14",
+     "contiene": [
+      "como Moisés levantó la serpiente en el desierto"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "serpiente",
+    "la serpiente",
+    "una serpiente"
+   ],
+   "mostrar": "Serpiente"
+  },
+  {
+   "id": "JN03-F06",
+   "dif": "facil",
+   "ref": "Jn 3:16",
+   "pregunta": "¿A quién ha dado Dios por amor al mundo?",
+   "explicacion": "El que cree en él no se pierde.",
+   "verificar": [
+    {
+     "ref": "3:16",
+     "contiene": [
+      "que ha dado a su Hijo unigénito"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A su Hijo unigénito",
+    "A sus profetas",
+    "A sus ángeles",
+    "A un rey justo"
+   ]
+  },
+  {
+   "id": "JN03-F07",
+   "dif": "facil",
+   "ref": "Jn 3:16",
+   "pregunta": "¿Qué tiene todo aquel que cree en el enviado de Dios?",
+   "explicacion": "No se pierde.",
+   "verificar": [
+    {
+     "ref": "3:16",
+     "contiene": [
+      "no se pierda, mas tenga vida eterna"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Vida eterna",
+    "Muchas riquezas",
+    "Larga vejez",
+    "Un trono"
+   ]
+  },
+  {
+   "id": "JN03-F08",
+   "dif": "facil",
+   "ref": "Jn 3:17",
+   "pregunta": "¿Para qué fue enviado Jesús al mundo?",
+   "explicacion": "No vino como juez.",
+   "verificar": [
+    {
+     "ref": "3:17",
+     "contiene": [
+      "sino para que el mundo sea salvo por él"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para salvarlo",
+    "Para condenarlo",
+    "Para conquistarlo",
+    "Para abandonarlo"
+   ]
+  },
+  {
+   "id": "JN03-F09",
+   "dif": "facil",
+   "ref": "Jn 3:19",
+   "pregunta": "¿Qué amaron los hombres más que la luz?",
+   "explicacion": "Sus obras eran malas.",
+   "verificar": [
+    {
+     "ref": "3:19",
+     "contiene": [
+      "los hombres amaron más las tinieblas que la luz"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las tinieblas",
+    "El oro",
+    "Los banquetes",
+    "La fama"
+   ]
+  },
+  {
+   "id": "JN03-F10",
+   "dif": "facil",
+   "ref": "Jn 3:22",
+   "pregunta": "¿A qué tierra fue Jesús con sus discípulos después?",
+   "explicacion": "Estuvo allí con ellos.",
+   "verificar": [
+    {
+     "ref": "3:22",
+     "contiene": [
+      "vino Jesús con sus discípulos a la tierra de Judea"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A Judea",
+    "A Egipto",
+    "A Siria",
+    "A Moab"
+   ]
+  },
+  {
+   "id": "JN03-F11",
+   "dif": "facil",
+   "ref": "Jn 3:23",
+   "pregunta": "¿Qué hacía Juan en Enón?",
+   "explicacion": "Había allí muchas aguas.",
+   "verificar": [
+    {
+     "ref": "3:23",
+     "contiene": [
+      "Juan bautizaba también en Enón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Bautizaba",
+    "Pescaba",
+    "Ayunaba solo",
+    "Edificaba una casa"
+   ]
+  },
+  {
+   "id": "JN03-F12",
+   "dif": "facil",
+   "ref": "Jn 3:28",
+   "pregunta": "¿Qué recordó Juan a sus discípulos que ya había dicho?",
+   "explicacion": "Había sido enviado delante.",
+   "verificar": [
+    {
+     "ref": "3:28",
+     "contiene": [
+      "Yo no soy el Cristo, sino que soy enviado delante de él"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que él no era el Cristo",
+    "Que él era Elías",
+    "Que se iría a Roma",
+    "Que tendría un hijo"
+   ]
+  },
+  {
+   "id": "JN03-F13",
+   "dif": "facil",
+   "ref": "Jn 3:30",
+   "pregunta": "¿Qué era necesario que hiciera Jesús mientras Juan menguaba?",
+   "explicacion": "Juan aceptaba su lugar.",
+   "verificar": [
+    {
+     "ref": "3:30",
+     "contiene": [
+      "Es necesario que él crezca, pero que yo mengüe"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Crecer",
+    "Callar",
+    "Esperar",
+    "Alejarse"
+   ]
+  },
+  {
+   "id": "JN03-F14",
+   "dif": "facil",
+   "ref": "Jn 3:35",
+   "pregunta": "¿A quién ama el Padre y le ha entregado todo?",
+   "explicacion": "Lo puso en su mano.",
+   "verificar": [
+    {
+     "ref": "3:35",
+     "contiene": [
+      "El Padre ama al Hijo, y todas las cosas ha entregado en su mano"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al Hijo",
+    "A Moisés",
+    "A Juan",
+    "A Israel"
+   ]
+  },
+  {
+   "id": "JN03-F15",
+   "dif": "facil",
+   "ref": "Jn 3:36",
+   "pregunta": "¿Qué está sobre el que rehúsa creer?",
+   "explicacion": "No verá la vida.",
+   "verificar": [
+    {
+     "ref": "3:36",
+     "contiene": [
+      "la ira de Dios está sobre él"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La ira de Dios",
+    "La sombra del templo",
+    "La mano de César",
+    "La bendición de Abraham"
+   ]
+  },
+  {
+   "id": "JN03-D01",
+   "dif": "dificil",
+   "ref": "Jn 3:2",
+   "pregunta": "¿Cómo reconocía el visitante que Jesús venía de Dios?",
+   "explicacion": "Dijo que Dios tenía que estar con él.",
+   "verificar": [
+    {
+     "ref": "3:2",
+     "contiene": [
+      "nadie puede hacer estas señales que tú haces, si no está Dios con él"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por las señales que hacía",
+    "Por su vestido",
+    "Por su edad",
+    "Por una carta"
+   ]
+  },
+  {
+   "id": "JN03-D02",
+   "dif": "dificil",
+   "ref": "Jn 3:4",
+   "pregunta": "¿Qué objeción puso el visitante a lo que oyó?",
+   "explicacion": "Pensó en el vientre de su madre.",
+   "verificar": [
+    {
+     "ref": "3:4",
+     "contiene": [
+      "¿Cómo puede un hombre nacer siendo viejo?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que un viejo no puede volver a nacer",
+    "Que la ley lo prohibía",
+    "Que hacía falta un sacrificio",
+    "Que no era de la tribu de Leví"
+   ]
+  },
+  {
+   "id": "JN03-D03",
+   "dif": "dificil",
+   "ref": "Jn 3:5",
+   "pregunta": "¿De qué hay que nacer para entrar en el reino?",
+   "explicacion": "Lo nacido de la carne es carne.",
+   "verificar": [
+    {
+     "ref": "3:5",
+     "contiene": [
+      "el que no naciere de agua y del Espíritu"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De agua y del Espíritu",
+    "De sangre y de fuego",
+    "De tierra y de cielo",
+    "De padres judíos"
+   ]
+  },
+  {
+   "id": "JN03-D04",
+   "dif": "dificil",
+   "ref": "Jn 3:10",
+   "pregunta": "¿Con qué título se dirigió Jesús al que no entendía?",
+   "explicacion": "Se extrañó de que no supiera aquello.",
+   "verificar": [
+    {
+     "ref": "3:10",
+     "contiene": [
+      "¿Eres tú maestro de Israel, y no sabes esto?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Maestro de Israel",
+    "Siervo del templo",
+    "Príncipe de Judá",
+    "Doctor de Roma"
+   ]
+  },
+  {
+   "id": "JN03-D05",
+   "dif": "dificil",
+   "ref": "Jn 3:12",
+   "pregunta": "¿Qué clase de cosas había dicho Jesús y no eran creídas?",
+   "explicacion": "Menos creerían las celestiales.",
+   "verificar": [
+    {
+     "ref": "3:12",
+     "contiene": [
+      "Si os he dicho cosas terrenales, y no creéis"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cosas terrenales",
+    "Cosas secretas",
+    "Cosas antiguas",
+    "Cosas escritas"
+   ]
+  },
+  {
+   "id": "JN03-D06",
+   "dif": "dificil",
+   "ref": "Jn 3:13",
+   "pregunta": "¿Quién subió al cielo, según Jesús?",
+   "explicacion": "Hablaba del Hijo del Hombre.",
+   "verificar": [
+    {
+     "ref": "3:13",
+     "contiene": [
+      "Nadie subió al cielo, sino el que descendió del cielo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El que descendió del cielo",
+    "El que guardó la ley",
+    "El que edificó el templo",
+    "El que venció a los reyes"
+   ]
+  },
+  {
+   "id": "JN03-D07",
+   "dif": "dificil",
+   "ref": "Jn 3:18",
+   "pregunta": "¿Por qué está ya condenado el que no cree?",
+   "explicacion": "El que cree no es condenado.",
+   "verificar": [
+    {
+     "ref": "3:18",
+     "contiene": [
+      "porque no ha creído en el nombre del unigénito Hijo de Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por no creer en el nombre del Hijo",
+    "Por no pagar el diezmo",
+    "Por no conocer a Moisés",
+    "Por no ser bautizado por Juan"
+   ]
+  },
+  {
+   "id": "JN03-D08",
+   "dif": "dificil",
+   "ref": "Jn 3:20",
+   "pregunta": "¿Por qué no viene a la luz el que hace lo malo?",
+   "explicacion": "Aborrece la luz.",
+   "verificar": [
+    {
+     "ref": "3:20",
+     "contiene": [
+      "no viene a la luz, para que sus obras no sean reprendidas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para que no se reprendan sus obras",
+    "Para poder descansar",
+    "Para no ver a sus vecinos",
+    "Para guardar un secreto ajeno"
+   ]
+  },
+  {
+   "id": "JN03-D09",
+   "dif": "dificil",
+   "ref": "Jn 3:21",
+   "pregunta": "¿Quién viene a la luz?",
+   "explicacion": "Sus obras son hechas en Dios.",
+   "verificar": [
+    {
+     "ref": "3:21",
+     "contiene": [
+      "el que practica la verdad viene a la luz"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El que practica la verdad",
+    "El que conoce la ley",
+    "El que tiene hijos",
+    "El que ayuna"
+   ]
+  },
+  {
+   "id": "JN03-D10",
+   "dif": "dificil",
+   "ref": "Jn 3:23",
+   "pregunta": "¿Junto a qué lugar estaba Enón? (un nombre)",
+   "explicacion": "Acudían allí por la abundancia de agua.",
+   "verificar": [
+    {
+     "ref": "3:23",
+     "contiene": [
+      "en Enón, junto a Salim, porque había allí muchas aguas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "salim",
+    "junto a salim"
+   ],
+   "mostrar": "Salim"
+  },
+  {
+   "id": "JN03-D11",
+   "dif": "dificil",
+   "ref": "Jn 3:24",
+   "pregunta": "¿Qué no le había ocurrido todavía a Juan?",
+   "explicacion": "El evangelista lo aclara.",
+   "verificar": [
+    {
+     "ref": "3:24",
+     "contiene": [
+      "Porque Juan no había sido aún encarcelado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ser encarcelado",
+    "Ser bautizado",
+    "Tener discípulos",
+    "Hablar en público"
+   ]
+  },
+  {
+   "id": "JN03-D12",
+   "dif": "dificil",
+   "ref": "Jn 3:25",
+   "pregunta": "¿Acerca de qué discutieron los discípulos de Juan con los judíos?",
+   "explicacion": "Después fueron a hablar con su maestro.",
+   "verificar": [
+    {
+     "ref": "3:25",
+     "contiene": [
+      "los discípulos de Juan y los judíos acerca de la purificación"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De la purificación",
+    "Del tributo",
+    "Del matrimonio",
+    "De la circuncisión"
+   ]
+  },
+  {
+   "id": "JN03-D13",
+   "dif": "dificil",
+   "ref": "Jn 3:26",
+   "pregunta": "¿De qué se quejaron a Juan sus discípulos?",
+   "explicacion": "Hablaban del que estuvo con él al otro lado del Jordán.",
+   "verificar": [
+    {
+     "ref": "3:26",
+     "contiene": [
+      "bautiza, y todos vienen a él"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De que todos iban a Jesús",
+    "De que faltaba agua",
+    "De que pasaban hambre",
+    "De que los fariseos los echaban"
+   ]
+  },
+  {
+   "id": "JN03-D14",
+   "dif": "dificil",
+   "ref": "Jn 3:27",
+   "pregunta": "¿De dónde le es dado al hombre lo que recibe?",
+   "explicacion": "Así respondió Juan a la queja.",
+   "verificar": [
+    {
+     "ref": "3:27",
+     "contiene": [
+      "No puede el hombre recibir nada, si no le fuere dado del cielo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Del cielo",
+    "De sus padres",
+    "De su trabajo",
+    "Del rey"
+   ]
+  },
+  {
+   "id": "JN03-D15",
+   "dif": "dificil",
+   "ref": "Jn 3:29",
+   "pregunta": "¿Con quién se comparó Juan?",
+   "explicacion": "Se gozaba al oír su voz.",
+   "verificar": [
+    {
+     "ref": "3:29",
+     "contiene": [
+      "mas el amigo del esposo, que está a su lado y le oye, se goza"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con el amigo del esposo",
+    "Con el padre de la esposa",
+    "Con el dueño de la viña",
+    "Con el portero de la casa"
+   ]
+  },
+  {
+   "id": "JN03-D16",
+   "dif": "dificil",
+   "ref": "Jn 3:33",
+   "pregunta": "¿Qué atestigua el que recibe el testimonio del enviado?",
+   "explicacion": "Pocos lo recibían.",
+   "verificar": [
+    {
+     "ref": "3:33",
+     "contiene": [
+      "éste atestigua que Dios es veraz"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que Dios es veraz",
+    "Que la ley ha terminado",
+    "Que Juan es Elías",
+    "Que el templo es santo"
+   ]
+  },
+  {
+   "id": "JN03-D17",
+   "dif": "dificil",
+   "ref": "Jn 3:34",
+   "pregunta": "¿Cómo da Dios el Espíritu al que envió?",
+   "explicacion": "El enviado habla las palabras de Dios.",
+   "verificar": [
+    {
+     "ref": "3:34",
+     "contiene": [
+      "Dios no da el Espíritu por medida"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No por medida",
+    "Una vez al año",
+    "A cambio de ofrendas",
+    "Solo de noche"
+   ]
+  }
+ ]
+}

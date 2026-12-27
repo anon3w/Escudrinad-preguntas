@@ -1,0 +1,866 @@
+{
+ "libro": "Lucas",
+ "nivel": "Lucas 24",
+ "titulo": "La resurrección y el camino de Emaús",
+ "capitulos": [
+  24
+ ],
+ "preguntas": [
+  {
+   "id": "LC24-F01",
+   "dif": "facil",
+   "ref": "Lc 24:2",
+   "pregunta": "¿Cómo hallaron las mujeres la piedra del sepulcro?",
+   "explicacion": "Llegaron muy de mañana.",
+   "verificar": [
+    {
+     "ref": "24:2",
+     "contiene": [
+      "hallaron removida la piedra del sepulcro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Removida",
+    "Partida",
+    "Sellada",
+    "Pintada"
+   ]
+  },
+  {
+   "id": "LC24-F02",
+   "dif": "facil",
+   "ref": "Lc 24:3",
+   "pregunta": "¿Qué no hallaron las mujeres al entrar?",
+   "explicacion": "Quedaron perplejas.",
+   "verificar": [
+    {
+     "ref": "24:3",
+     "contiene": [
+      "entrando, no hallaron el cuerpo del Señor Jesús"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El cuerpo de Jesús",
+    "La entrada",
+    "Los lienzos",
+    "La luz"
+   ]
+  },
+  {
+   "id": "LC24-F03",
+   "dif": "facil",
+   "ref": "Lc 24:5",
+   "pregunta": "¿Qué pregunta hicieron a las mujeres en el sepulcro?",
+   "explicacion": "Ellas bajaron el rostro a tierra.",
+   "verificar": [
+    {
+     "ref": "24:5",
+     "contiene": [
+      "¿Por qué buscáis entre los muertos al que vive?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por qué buscaban entre los muertos al que vive",
+    "Por qué lloraban tan temprano",
+    "Quién las había enviado",
+    "Cómo habían quitado la piedra"
+   ]
+  },
+  {
+   "id": "LC24-F04",
+   "dif": "facil",
+   "ref": "Lc 24:6",
+   "pregunta": "¿Por qué ya no estaba Jesús en el sepulcro?",
+   "explicacion": "Él mismo lo había anunciado.",
+   "verificar": [
+    {
+     "ref": "24:6",
+     "contiene": [
+      "No está aquí, sino que ha resucitado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque había resucitado",
+    "Porque lo habían trasladado",
+    "Porque lo guardaba Pilato",
+    "Porque nunca estuvo allí"
+   ]
+  },
+  {
+   "id": "LC24-F05",
+   "dif": "facil",
+   "ref": "Lc 24:12",
+   "pregunta": "¿Quién corrió al sepulcro después de oír a las mujeres?",
+   "explicacion": "Se fue a casa maravillado.",
+   "verificar": [
+    {
+     "ref": "24:12",
+     "contiene": [
+      "Pero levantándose Pedro, corrió al sepulcro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Pedro",
+    "Mateo",
+    "Tomás",
+    "Andrés"
+   ]
+  },
+  {
+   "id": "LC24-F06",
+   "dif": "facil",
+   "ref": "Lc 24:13",
+   "pregunta": "¿A qué aldea iban dos discípulos?",
+   "explicacion": "Era el mismo día de la resurrección.",
+   "verificar": [
+    {
+     "ref": "24:13",
+     "contiene": [
+      "iban el mismo día a una aldea llamada Emaús"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Emaús",
+    "Betania",
+    "Jericó",
+    "Nazaret"
+   ]
+  },
+  {
+   "id": "LC24-F07",
+   "dif": "facil",
+   "ref": "Lc 24:15",
+   "pregunta": "¿Quién se acercó a los dos que iban de camino?",
+   "explicacion": "Ellos hablaban de lo sucedido.",
+   "verificar": [
+    {
+     "ref": "24:15",
+     "contiene": [
+      "Jesús mismo se acercó, y caminaba con ellos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Jesús",
+    "Un ángel",
+    "Un escriba",
+    "Un soldado"
+   ]
+  },
+  {
+   "id": "LC24-F08",
+   "dif": "facil",
+   "ref": "Lc 24:17",
+   "pregunta": "¿Cómo estaban los dos caminantes mientras conversaban?",
+   "explicacion": "El desconocido les preguntó el motivo.",
+   "verificar": [
+    {
+     "ref": "24:17",
+     "contiene": [
+      "mientras camináis, y por qué estáis tristes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tristes",
+    "Contentos",
+    "Enfadados",
+    "Enfermos"
+   ]
+  },
+  {
+   "id": "LC24-F09",
+   "dif": "facil",
+   "ref": "Lc 24:29",
+   "pregunta": "¿Qué pidieron los dos discípulos a su acompañante?",
+   "explicacion": "Se hacía tarde.",
+   "verificar": [
+    {
+     "ref": "24:29",
+     "contiene": [
+      "Quédate con nosotros, porque se hace tarde"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que se quedara con ellos",
+    "Que les diera dinero",
+    "Que caminara más deprisa",
+    "Que volviera otro día"
+   ]
+  },
+  {
+   "id": "LC24-F10",
+   "dif": "facil",
+   "ref": "Lc 24:30",
+   "pregunta": "¿Qué hizo Jesús con el pan en la mesa de los caminantes?",
+   "explicacion": "Entonces se dieron cuenta de quién era.",
+   "verificar": [
+    {
+     "ref": "24:30",
+     "contiene": [
+      "tomó el pan y lo bendijo, lo partió, y les dio"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo bendijo, lo partió y les dio",
+    "Lo guardó en una cesta",
+    "Lo dejó sin tocar",
+    "Lo repartió entre los pobres"
+   ]
+  },
+  {
+   "id": "LC24-F11",
+   "dif": "facil",
+   "ref": "Lc 24:31",
+   "pregunta": "¿Qué ocurrió cuando los dos reconocieron a su huésped?",
+   "explicacion": "Antes les fueron abiertos los ojos.",
+   "verificar": [
+    {
+     "ref": "24:31",
+     "contiene": [
+      "le reconocieron; mas él se desapareció de su vista"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Desapareció de su vista",
+    "Les pidió agua",
+    "Subió a una barca",
+    "Se durmió"
+   ]
+  },
+  {
+   "id": "LC24-F12",
+   "dif": "facil",
+   "ref": "Lc 24:33",
+   "pregunta": "¿A qué ciudad volvieron en seguida los dos discípulos?",
+   "explicacion": "Allí hallaron reunidos a los demás.",
+   "verificar": [
+    {
+     "ref": "24:33",
+     "contiene": [
+      "levantándose en la misma hora, volvieron a Jerusalén"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A Jerusalén",
+    "A Capernaum",
+    "A Jericó",
+    "A Belén"
+   ]
+  },
+  {
+   "id": "LC24-F13",
+   "dif": "facil",
+   "ref": "Lc 24:36",
+   "pregunta": "¿Qué saludo dio Jesús al ponerse en medio de los suyos?",
+   "explicacion": "Todavía hablaban de lo ocurrido.",
+   "verificar": [
+    {
+     "ref": "24:36",
+     "contiene": [
+      "se puso en medio de ellos, y les dijo: Paz a vosotros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "«Paz a vosotros»",
+    "«Gloria a Dios»",
+    "«No lloréis más»",
+    "«Venid y ved»"
+   ]
+  },
+  {
+   "id": "LC24-F14",
+   "dif": "facil",
+   "ref": "Lc 24:37",
+   "pregunta": "¿Qué pensaban ver los discípulos al aparecer Jesús?",
+   "explicacion": "Estaban atemorizados.",
+   "verificar": [
+    {
+     "ref": "24:37",
+     "contiene": [
+      "espantados y atemorizados, pensaban que veían espíritu"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un espíritu",
+    "Un profeta antiguo",
+    "Un ladrón",
+    "Un mensajero romano"
+   ]
+  },
+  {
+   "id": "LC24-F15",
+   "dif": "facil",
+   "ref": "Lc 24:40",
+   "pregunta": "¿Qué mostró Jesús a los discípulos para que creyeran?",
+   "explicacion": "Los invitó a palpar.",
+   "verificar": [
+    {
+     "ref": "24:40",
+     "contiene": [
+      "les mostró las manos y los pies"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las manos y los pies",
+    "Un rollo escrito",
+    "La sábana",
+    "La corona"
+   ]
+  },
+  {
+   "id": "LC24-F16",
+   "dif": "facil",
+   "ref": "Lc 24:41",
+   "pregunta": "¿Qué pidió Jesús a los discípulos reunidos?",
+   "explicacion": "Aún no acababan de creerlo, de tanto gozo.",
+   "verificar": [
+    {
+     "ref": "24:41",
+     "contiene": [
+      "les dijo: ¿Tenéis aquí algo de comer?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Algo de comer",
+    "Un manto",
+    "Un lugar para dormir",
+    "Agua para lavarse"
+   ]
+  },
+  {
+   "id": "LC24-F17",
+   "dif": "facil",
+   "ref": "Lc 24:48",
+   "pregunta": "¿Qué serían los discípulos de todas estas cosas?",
+   "explicacion": "El mensaje llegaría a todas las naciones.",
+   "verificar": [
+    {
+     "ref": "24:48",
+     "contiene": [
+      "Y vosotros sois testigos de estas cosas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Testigos",
+    "Jueces",
+    "Dueños",
+    "Guardianes"
+   ]
+  },
+  {
+   "id": "LC24-F18",
+   "dif": "facil",
+   "ref": "Lc 24:51",
+   "pregunta": "¿Adónde fue llevado Jesús mientras los bendecía?",
+   "explicacion": "Se separó de ellos.",
+   "verificar": [
+    {
+     "ref": "24:51",
+     "contiene": [
+      "se separó de ellos, y fue llevado arriba al cielo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al cielo",
+    "Al desierto",
+    "Al templo",
+    "Al monte Sinaí"
+   ]
+  },
+  {
+   "id": "LC24-F19",
+   "dif": "facil",
+   "ref": "Lc 24:53",
+   "pregunta": "¿Dónde estaban siempre los discípulos después?",
+   "explicacion": "Alababan y bendecían a Dios.",
+   "verificar": [
+    {
+     "ref": "24:53",
+     "contiene": [
+      "y estaban siempre en el templo, alabando y bendiciendo a Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el templo",
+    "En el sepulcro",
+    "En la barca",
+    "En casa de Zaqueo"
+   ]
+  },
+  {
+   "id": "LC24-D01",
+   "dif": "dificil",
+   "ref": "Lc 24:4",
+   "pregunta": "¿Cómo eran las vestiduras de los dos varones del sepulcro?",
+   "explicacion": "Se pararon junto a las mujeres.",
+   "verificar": [
+    {
+     "ref": "24:4",
+     "contiene": [
+      "dos varones con vestiduras resplandecientes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Resplandecientes",
+    "De púrpura",
+    "De pelo de camello",
+    "Rasgadas"
+   ]
+  },
+  {
+   "id": "LC24-D02",
+   "dif": "dificil",
+   "ref": "Lc 24:7",
+   "pregunta": "¿Qué día debía resucitar el Hijo del Hombre?",
+   "explicacion": "Se lo recordaron a las mujeres.",
+   "verificar": [
+    {
+     "ref": "24:7",
+     "contiene": [
+      "y que sea crucificado, y resucite al tercer día"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El tercero",
+    "El segundo",
+    "El séptimo",
+    "El cuadragésimo"
+   ]
+  },
+  {
+   "id": "LC24-D03",
+   "dif": "dificil",
+   "ref": "Lc 24:10",
+   "pregunta": "¿Qué mujer nombra Lucas junto a las dos Marías que avisaron a los apóstoles?",
+   "explicacion": "Había otras más con ellas.",
+   "verificar": [
+    {
+     "ref": "24:10",
+     "contiene": [
+      "Eran María Magdalena, y Juana, y María madre de Jacobo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Juana",
+    "Marta",
+    "Elisabet",
+    "Ana"
+   ]
+  },
+  {
+   "id": "LC24-D04",
+   "dif": "dificil",
+   "ref": "Lc 24:11",
+   "pregunta": "¿Qué les parecieron a los apóstoles las palabras de las mujeres?",
+   "explicacion": "No las creían.",
+   "verificar": [
+    {
+     "ref": "24:11",
+     "contiene": [
+      "les parecían locura las palabras de ellas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Locura",
+    "Una trampa",
+    "Una profecía",
+    "Un secreto"
+   ]
+  },
+  {
+   "id": "LC24-D05",
+   "dif": "dificil",
+   "ref": "Lc 24:12",
+   "pregunta": "¿Qué vio el discípulo que miró dentro del sepulcro?",
+   "explicacion": "Se fue maravillado.",
+   "verificar": [
+    {
+     "ref": "24:12",
+     "contiene": [
+      "cuando miró dentro, vio los lienzos solos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los lienzos solos",
+    "Dos lámparas encendidas",
+    "Las especias derramadas",
+    "Un rollo sellado"
+   ]
+  },
+  {
+   "id": "LC24-D06",
+   "dif": "dificil",
+   "ref": "Lc 24:13",
+   "pregunta": "¿A cuántos estadios de la ciudad estaba la aldea de los caminantes?",
+   "explicacion": "Hicieron el camino a pie.",
+   "verificar": [
+    {
+     "ref": "24:13",
+     "contiene": [
+      "que estaba a sesenta estadios de Jerusalén"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sesenta",
+    "Quince",
+    "Treinta",
+    "Cien"
+   ]
+  },
+  {
+   "id": "LC24-D07",
+   "dif": "dificil",
+   "ref": "Lc 24:16",
+   "pregunta": "¿Por qué no conocieron los dos discípulos a Jesús?",
+   "explicacion": "Lo supieron más tarde, en la mesa.",
+   "verificar": [
+    {
+     "ref": "24:16",
+     "contiene": [
+      "los ojos de ellos estaban velados, para que no le conociesen"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sus ojos estaban velados",
+    "Era noche cerrada",
+    "Llevaba el rostro cubierto",
+    "Hablaba otra lengua"
+   ]
+  },
+  {
+   "id": "LC24-D08",
+   "dif": "dificil",
+   "ref": "Lc 24:18",
+   "pregunta": "¿Cómo se llamaba uno de los dos caminantes? (un nombre)",
+   "explicacion": "Preguntó si Jesús era el único forastero que no sabía lo ocurrido.",
+   "verificar": [
+    {
+     "ref": "24:18",
+     "contiene": [
+      "uno de ellos, que se llamaba Cleofas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cleofas"
+   ],
+   "mostrar": "Cleofas"
+  },
+  {
+   "id": "LC24-D09",
+   "dif": "dificil",
+   "ref": "Lc 24:21",
+   "pregunta": "¿Qué esperaban los caminantes que hiciera Jesús?",
+   "explicacion": "Ya era el tercer día.",
+   "verificar": [
+    {
+     "ref": "24:21",
+     "contiene": [
+      "esperábamos que él era el que había de redimir a Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Redimir a Israel",
+    "Reedificar el templo",
+    "Vencer a Herodes",
+    "Repartir las tierras"
+   ]
+  },
+  {
+   "id": "LC24-D10",
+   "dif": "dificil",
+   "ref": "Lc 24:25",
+   "pregunta": "¿Cómo llamó Jesús a los dos que no entendían lo ocurrido?",
+   "explicacion": "No habían creído lo dicho por los profetas.",
+   "verificar": [
+    {
+     "ref": "24:25",
+     "contiene": [
+      "¡Oh insensatos, y tardos de corazón para creer"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Insensatos y tardos de corazón",
+    "Hombres de poca fe",
+    "Hijos del trueno",
+    "Siervos perezosos"
+   ]
+  },
+  {
+   "id": "LC24-D11",
+   "dif": "dificil",
+   "ref": "Lc 24:27",
+   "pregunta": "¿Desde quién comenzó Jesús a explicar las Escrituras?",
+   "explicacion": "Siguió por todos los profetas.",
+   "verificar": [
+    {
+     "ref": "24:27",
+     "contiene": [
+      "Y comenzando desde Moisés, y siguiendo por todos los profetas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Desde Moisés",
+    "Desde David",
+    "Desde Noé",
+    "Desde Samuel"
+   ]
+  },
+  {
+   "id": "LC24-D12",
+   "dif": "dificil",
+   "ref": "Lc 24:28",
+   "pregunta": "¿Qué hizo Jesús al llegar a la aldea?",
+   "explicacion": "Ellos insistieron en que entrara.",
+   "verificar": [
+    {
+     "ref": "24:28",
+     "contiene": [
+      "él hizo como que iba más lejos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como que iba más lejos",
+    "Llamó a una puerta",
+    "Se sentó junto al pozo",
+    "Se despidió con un beso"
+   ]
+  },
+  {
+   "id": "LC24-D13",
+   "dif": "dificil",
+   "ref": "Lc 24:32",
+   "pregunta": "¿Qué sentían los dos mientras Jesús les hablaba en el camino?",
+   "explicacion": "Lo comentaron después entre ellos.",
+   "verificar": [
+    {
+     "ref": "24:32",
+     "contiene": [
+      "¿No ardía nuestro corazón en nosotros, mientras nos hablaba en el camino"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que ardía su corazón",
+    "Que temblaban sus manos",
+    "Que les faltaba el aire",
+    "Que se cansaban sus pies"
+   ]
+  },
+  {
+   "id": "LC24-D14",
+   "dif": "dificil",
+   "ref": "Lc 24:34",
+   "pregunta": "¿A quién había aparecido el Señor, según los once?",
+   "explicacion": "Lo contaban cuando llegaron los dos.",
+   "verificar": [
+    {
+     "ref": "24:34",
+     "contiene": [
+      "Ha resucitado el Señor verdaderamente, y ha aparecido a Simón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A Simón",
+    "A Mateo",
+    "A Felipe",
+    "A Cornelio"
+   ]
+  },
+  {
+   "id": "LC24-D15",
+   "dif": "dificil",
+   "ref": "Lc 24:39",
+   "pregunta": "¿Qué no tiene un espíritu, según dijo Jesús?",
+   "explicacion": "Por eso los invitó a tocarlo.",
+   "verificar": [
+    {
+     "ref": "24:39",
+     "contiene": [
+      "un espíritu no tiene carne ni huesos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Carne ni huesos",
+    "Voz ni nombre",
+    "Casa ni descanso",
+    "Principio ni fin"
+   ]
+  },
+  {
+   "id": "LC24-D16",
+   "dif": "dificil",
+   "ref": "Lc 24:42",
+   "pregunta": "¿Qué le dieron a Jesús para que comiera?",
+   "explicacion": "Lo comió delante de ellos.",
+   "verificar": [
+    {
+     "ref": "24:42",
+     "contiene": [
+      "le dieron parte de un pez asado, y un panal de miel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Pez asado y miel",
+    "Pan y vino",
+    "Higos y pasas",
+    "Cordero y hierbas"
+   ]
+  },
+  {
+   "id": "LC24-D17",
+   "dif": "dificil",
+   "ref": "Lc 24:44",
+   "pregunta": "Además de la ley y los profetas, ¿dónde estaba escrito acerca de Jesús?",
+   "explicacion": "Todo aquello tenía que cumplirse.",
+   "verificar": [
+    {
+     "ref": "24:44",
+     "contiene": [
+      "en la ley de Moisés, en los profetas y en los salmos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En los salmos",
+    "En los proverbios",
+    "En las crónicas",
+    "En las cartas"
+   ]
+  },
+  {
+   "id": "LC24-D18",
+   "dif": "dificil",
+   "ref": "Lc 24:47",
+   "pregunta": "¿Qué se predicaría en nombre del Cristo, además del perdón de pecados?",
+   "explicacion": "Se empezaría por Jerusalén.",
+   "verificar": [
+    {
+     "ref": "24:47",
+     "contiene": [
+      "se predicase en su nombre el arrepentimiento y el perdón de pecados"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El arrepentimiento",
+    "El ayuno",
+    "El tributo",
+    "El descanso"
+   ]
+  },
+  {
+   "id": "LC24-D19",
+   "dif": "dificil",
+   "ref": "Lc 24:49",
+   "pregunta": "¿Hasta cuándo debían quedarse los discípulos en la ciudad?",
+   "explicacion": "Jesús enviaría la promesa del Padre.",
+   "verificar": [
+    {
+     "ref": "24:49",
+     "contiene": [
+      "hasta que seáis investidos de poder desde lo alto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hasta recibir poder desde lo alto",
+    "Hasta la siguiente pascua",
+    "Hasta la muerte de Herodes",
+    "Hasta que Pedro volviera"
+   ]
+  },
+  {
+   "id": "LC24-D20",
+   "dif": "dificil",
+   "ref": "Lc 24:50",
+   "pregunta": "¿Hasta dónde sacó Jesús a los discípulos antes de bendecirlos?",
+   "explicacion": "Alzó sus manos sobre ellos.",
+   "verificar": [
+    {
+     "ref": "24:50",
+     "contiene": [
+      "los sacó fuera hasta Betania, y alzando sus manos, los bendijo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hasta Betania",
+    "Hasta Belén",
+    "Hasta Samaria",
+    "Hasta Cesarea"
+   ]
+  }
+ ]
+}

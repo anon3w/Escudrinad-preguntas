@@ -1,0 +1,868 @@
+{
+ "libro": "Lucas",
+ "nivel": "Lucas 23",
+ "titulo": "Pilato y Herodes, la crucifixión y la sepultura",
+ "capitulos": [
+  23
+ ],
+ "preguntas": [
+  {
+   "id": "LC23-F01",
+   "dif": "facil",
+   "ref": "Lc 23:1",
+   "pregunta": "¿A quién llevó primero la muchedumbre a Jesús?",
+   "explicacion": "Allí comenzaron a acusarlo.",
+   "verificar": [
+    {
+     "ref": "23:1",
+     "contiene": [
+      "llevaron a Jesús a Pilato"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A Pilato",
+    "A César",
+    "A Félix",
+    "A Nicodemo"
+   ]
+  },
+  {
+   "id": "LC23-F02",
+   "dif": "facil",
+   "ref": "Lc 23:4",
+   "pregunta": "¿Qué delito halló el gobernador en Jesús?",
+   "explicacion": "Lo dijo a los sacerdotes y a la gente.",
+   "verificar": [
+    {
+     "ref": "23:4",
+     "contiene": [
+      "Ningún delito hallo en este hombre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ninguno",
+    "Robo",
+    "Homicidio",
+    "Mentira"
+   ]
+  },
+  {
+   "id": "LC23-F03",
+   "dif": "facil",
+   "ref": "Lc 23:7",
+   "pregunta": "¿A qué gobernante enviaron a Jesús por ser galileo? (un nombre)",
+   "explicacion": "Estaba en Jerusalén aquellos días.",
+   "verificar": [
+    {
+     "ref": "23:7",
+     "contiene": [
+      "le remitió a Herodes"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "herodes",
+    "a herodes",
+    "herodes antipas"
+   ],
+   "mostrar": "Herodes"
+  },
+  {
+   "id": "LC23-F04",
+   "dif": "facil",
+   "ref": "Lc 23:9",
+   "pregunta": "¿Qué respondió Jesús a las muchas preguntas del que quería ver una señal?",
+   "explicacion": "Los sacerdotes lo acusaban con vehemencia.",
+   "verificar": [
+    {
+     "ref": "23:9",
+     "contiene": [
+      "Y le hacía muchas preguntas, pero él nada le respondió"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Nada",
+    "Con una parábola",
+    "Con un salmo",
+    "Que era profeta"
+   ]
+  },
+  {
+   "id": "LC23-F05",
+   "dif": "facil",
+   "ref": "Lc 23:18",
+   "pregunta": "¿A quién pidió la multitud que soltaran?",
+   "explicacion": "Lo gritaron todos a una.",
+   "verificar": [
+    {
+     "ref": "23:18",
+     "contiene": [
+      "¡Fuera con éste, y suéltanos a Barrabás!"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A Barrabás",
+    "A Dimas",
+    "A Simón",
+    "A Judas"
+   ]
+  },
+  {
+   "id": "LC23-F06",
+   "dif": "facil",
+   "ref": "Lc 23:21",
+   "pregunta": "¿Qué castigo pedía a gritos la gente?",
+   "explicacion": "Sus voces prevalecieron.",
+   "verificar": [
+    {
+     "ref": "23:21",
+     "contiene": [
+      "diciendo: ¡Crucifícale, crucifícale!"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que fuese crucificado",
+    "Que fuese apedreado",
+    "Que fuese desterrado",
+    "Que fuese encadenado"
+   ]
+  },
+  {
+   "id": "LC23-F07",
+   "dif": "facil",
+   "ref": "Lc 23:26",
+   "pregunta": "¿Qué le pusieron encima a Simón de Cirene?",
+   "explicacion": "La llevó tras Jesús.",
+   "verificar": [
+    {
+     "ref": "23:26",
+     "contiene": [
+      "le pusieron encima la cruz para que la llevase tras Jesús"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La cruz",
+    "Un manto",
+    "Una corona",
+    "Un saco"
+   ]
+  },
+  {
+   "id": "LC23-F08",
+   "dif": "facil",
+   "ref": "Lc 23:28",
+   "pregunta": "¿Por quiénes debían llorar las mujeres, según Jesús?",
+   "explicacion": "Las llamó hijas de Jerusalén.",
+   "verificar": [
+    {
+     "ref": "23:28",
+     "contiene": [
+      "llorad por vosotras mismas y por vuestros hijos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por ellas y por sus hijos",
+    "Por los soldados",
+    "Por los sacerdotes",
+    "Por los malhechores"
+   ]
+  },
+  {
+   "id": "LC23-F09",
+   "dif": "facil",
+   "ref": "Lc 23:33",
+   "pregunta": "¿Cómo se llamaba el lugar donde crucificaron a Jesús?",
+   "explicacion": "Allí crucificaron también a otros dos.",
+   "verificar": [
+    {
+     "ref": "23:33",
+     "contiene": [
+      "llegaron al lugar llamado de la Calavera, le crucificaron allí"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La Calavera",
+    "Getsemaní",
+    "Emaús",
+    "Betesda"
+   ]
+  },
+  {
+   "id": "LC23-F10",
+   "dif": "facil",
+   "ref": "Lc 23:34",
+   "pregunta": "¿Qué pidió Jesús al Padre para los que lo crucificaban?",
+   "explicacion": "No sabían lo que hacían.",
+   "verificar": [
+    {
+     "ref": "23:34",
+     "contiene": [
+      "Padre, perdónalos, porque no saben lo que hacen"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que los perdonara",
+    "Que los castigara",
+    "Que los cegara",
+    "Que los alejara"
+   ]
+  },
+  {
+   "id": "LC23-F11",
+   "dif": "facil",
+   "ref": "Lc 23:36",
+   "pregunta": "¿Qué presentaban los soldados a Jesús al burlarse?",
+   "explicacion": "Le decían que se salvara a sí mismo.",
+   "verificar": [
+    {
+     "ref": "23:36",
+     "contiene": [
+      "acercándose y presentándole vinagre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Vinagre",
+    "Leche",
+    "Miel",
+    "Pan"
+   ]
+  },
+  {
+   "id": "LC23-F12",
+   "dif": "facil",
+   "ref": "Lc 23:42",
+   "pregunta": "¿Qué pidió a Jesús uno de los malhechores?",
+   "explicacion": "Pensaba en el reino de Jesús.",
+   "verificar": [
+    {
+     "ref": "23:42",
+     "contiene": [
+      "Acuérdate de mí cuando vengas en tu reino"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que se acordara de él",
+    "Que lo bajara de la cruz",
+    "Que avisara a su madre",
+    "Que le diera agua"
+   ]
+  },
+  {
+   "id": "LC23-F13",
+   "dif": "facil",
+   "ref": "Lc 23:43",
+   "pregunta": "¿Dónde estaría aquel mismo día el malhechor con Jesús? (una palabra)",
+   "explicacion": "Fue la respuesta a su ruego.",
+   "verificar": [
+    {
+     "ref": "23:43",
+     "contiene": [
+      "hoy estarás conmigo en el paraíso"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "paraiso",
+    "en el paraiso",
+    "el paraiso"
+   ],
+   "mostrar": "Paraíso"
+  },
+  {
+   "id": "LC23-F14",
+   "dif": "facil",
+   "ref": "Lc 23:44",
+   "pregunta": "¿Qué hubo sobre la tierra hasta la hora novena?",
+   "explicacion": "Comenzó como a la hora sexta.",
+   "verificar": [
+    {
+     "ref": "23:44",
+     "contiene": [
+      "hubo tinieblas sobre toda la tierra hasta la hora novena"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tinieblas",
+    "Granizo",
+    "Niebla blanca",
+    "Fuego"
+   ]
+  },
+  {
+   "id": "LC23-F15",
+   "dif": "facil",
+   "ref": "Lc 23:45",
+   "pregunta": "¿Qué se rasgó por la mitad en el templo?",
+   "explicacion": "El sol se había oscurecido.",
+   "verificar": [
+    {
+     "ref": "23:45",
+     "contiene": [
+      "el velo del templo se rasgó por la mitad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El velo",
+    "El altar",
+    "El techo",
+    "La puerta"
+   ]
+  },
+  {
+   "id": "LC23-F16",
+   "dif": "facil",
+   "ref": "Lc 23:46",
+   "pregunta": "¿En manos de quién encomendó Jesús su espíritu?",
+   "explicacion": "Fueron sus últimas palabras en Lucas.",
+   "verificar": [
+    {
+     "ref": "23:46",
+     "contiene": [
+      "Padre, en tus manos encomiendo mi espíritu"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De su Padre",
+    "De los ángeles",
+    "De su madre",
+    "De los discípulos"
+   ]
+  },
+  {
+   "id": "LC23-F17",
+   "dif": "facil",
+   "ref": "Lc 23:50",
+   "pregunta": "¿De dónde era José, el miembro del concilio?",
+   "explicacion": "Era varón bueno y justo.",
+   "verificar": [
+    {
+     "ref": "23:50",
+     "contiene": [
+      "un varón llamado José, de Arimatea, ciudad de Judea"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Arimatea",
+    "De Nazaret",
+    "De Cirene",
+    "De Belén"
+   ]
+  },
+  {
+   "id": "LC23-F18",
+   "dif": "facil",
+   "ref": "Lc 23:52",
+   "pregunta": "¿Qué pidió José al gobernador?",
+   "explicacion": "Quería darle sepultura.",
+   "verificar": [
+    {
+     "ref": "23:52",
+     "contiene": [
+      "fue a Pilato, y pidió el cuerpo de Jesús"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El cuerpo de Jesús",
+    "El título de la cruz",
+    "La libertad de Pedro",
+    "Una guardia"
+   ]
+  },
+  {
+   "id": "LC23-F19",
+   "dif": "facil",
+   "ref": "Lc 23:56",
+   "pregunta": "¿Qué hicieron las mujeres el día de reposo?",
+   "explicacion": "Cumplieron el mandamiento.",
+   "verificar": [
+    {
+     "ref": "23:56",
+     "contiene": [
+      "descansaron el día de reposo, conforme al mandamiento"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Descansaron",
+    "Fueron al sepulcro",
+    "Compraron telas",
+    "Viajaron a Galilea"
+   ]
+  },
+  {
+   "id": "LC23-D01",
+   "dif": "dificil",
+   "ref": "Lc 23:2",
+   "pregunta": "¿Qué dijeron falsamente que Jesús prohibía?",
+   "explicacion": "Fue una de las acusaciones iniciales.",
+   "verificar": [
+    {
+     "ref": "23:2",
+     "contiene": [
+      "que prohibe dar tributo a César"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Dar tributo a César",
+    "Subir al templo",
+    "Comer con gentiles",
+    "Trabajar la tierra"
+   ]
+  },
+  {
+   "id": "LC23-D02",
+   "dif": "dificil",
+   "ref": "Lc 23:5",
+   "pregunta": "¿Desde dónde decían que Jesús había empezado a alborotar?",
+   "explicacion": "Al oírlo, el gobernador preguntó por su origen.",
+   "verificar": [
+    {
+     "ref": "23:5",
+     "contiene": [
+      "comenzando desde Galilea hasta aquí"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Desde Galilea",
+    "Desde Samaria",
+    "Desde Egipto",
+    "Desde Perea"
+   ]
+  },
+  {
+   "id": "LC23-D03",
+   "dif": "dificil",
+   "ref": "Lc 23:8",
+   "pregunta": "¿Qué esperaba el tetrarca al ver a Jesús?",
+   "explicacion": "Se alegró mucho de tenerlo delante.",
+   "verificar": [
+    {
+     "ref": "23:8",
+     "contiene": [
+      "esperaba verle hacer alguna señal"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Verle hacer alguna señal",
+    "Oírle cantar un salmo",
+    "Recibir un tributo",
+    "Conocer a sus discípulos"
+   ]
+  },
+  {
+   "id": "LC23-D04",
+   "dif": "dificil",
+   "ref": "Lc 23:11",
+   "pregunta": "¿Con qué vistieron a Jesús los que lo escarnecieron antes de devolverlo?",
+   "explicacion": "Lo enviaron otra vez al gobernador.",
+   "verificar": [
+    {
+     "ref": "23:11",
+     "contiene": [
+      "vistiéndole de una ropa espléndida; y volvió a enviarle a Pilato"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con una ropa espléndida",
+    "Con un saco viejo",
+    "Con pieles de cabra",
+    "Con una armadura"
+   ]
+  },
+  {
+   "id": "LC23-D05",
+   "dif": "dificil",
+   "ref": "Lc 23:12",
+   "pregunta": "¿Qué pasó entre los dos gobernantes aquel día?",
+   "explicacion": "Antes estaban enemistados.",
+   "verificar": [
+    {
+     "ref": "23:12",
+     "contiene": [
+      "se hicieron amigos Pilato y Herodes aquel día"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se hicieron amigos",
+    "Se declararon la guerra",
+    "Intercambiaron presos",
+    "Se repartieron Judea"
+   ]
+  },
+  {
+   "id": "LC23-D06",
+   "dif": "dificil",
+   "ref": "Lc 23:16",
+   "pregunta": "¿Qué propuso el gobernador hacer con Jesús antes de soltarlo?",
+   "explicacion": "No hallaba en él nada digno de muerte.",
+   "verificar": [
+    {
+     "ref": "23:16",
+     "contiene": [
+      "Le soltaré, pues, después de castigarle"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Castigarle",
+    "Enviarlo a Roma",
+    "Preguntar a su mujer",
+    "Pedirle dinero"
+   ]
+  },
+  {
+   "id": "LC23-D07",
+   "dif": "dificil",
+   "ref": "Lc 23:19",
+   "pregunta": "¿Por qué estaba preso el hombre que pidió la multitud?",
+   "explicacion": "Había ocurrido en la ciudad.",
+   "verificar": [
+    {
+     "ref": "23:19",
+     "contiene": [
+      "echado en la cárcel por sedición en la ciudad, y por un homicidio"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por sedición y homicidio",
+    "Por deudas",
+    "Por blasfemia",
+    "Por no pagar tributo"
+   ]
+  },
+  {
+   "id": "LC23-D08",
+   "dif": "dificil",
+   "ref": "Lc 23:22",
+   "pregunta": "¿Por qué vez habló el gobernador al preguntar qué mal había hecho Jesús?",
+   "explicacion": "La gente no cedió.",
+   "verificar": [
+    {
+     "ref": "23:22",
+     "contiene": [
+      "Él les dijo por tercera vez"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por tercera vez",
+    "Por primera vez",
+    "Por quinta vez",
+    "Por séptima vez"
+   ]
+  },
+  {
+   "id": "LC23-D09",
+   "dif": "dificil",
+   "ref": "Lc 23:29",
+   "pregunta": "¿A quiénes llamarán bienaventuradas en los días que vendrán?",
+   "explicacion": "Jesús se lo dijo a las que lloraban.",
+   "verificar": [
+    {
+     "ref": "23:29",
+     "contiene": [
+      "Bienaventuradas las estériles, y los vientres que no concibieron"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A las estériles",
+    "A las reinas",
+    "A las viudas",
+    "A las ancianas"
+   ]
+  },
+  {
+   "id": "LC23-D10",
+   "dif": "dificil",
+   "ref": "Lc 23:30",
+   "pregunta": "¿A quiénes pedirán que caigan sobre ellos?",
+   "explicacion": "A los collados pedirán que los cubran.",
+   "verificar": [
+    {
+     "ref": "23:30",
+     "contiene": [
+      "comenzarán a decir a los montes: Caed sobre nosotros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los montes",
+    "A los cielos",
+    "A los muros",
+    "A las estrellas"
+   ]
+  },
+  {
+   "id": "LC23-D11",
+   "dif": "dificil",
+   "ref": "Lc 23:31",
+   "pregunta": "¿Con qué árbol comparó Jesús lo que sucedía entonces?",
+   "explicacion": "Preguntó qué se haría en el otro caso.",
+   "verificar": [
+    {
+     "ref": "23:31",
+     "contiene": [
+      "si en el árbol verde hacen estas cosas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con el verde",
+    "Con el seco",
+    "Con el caído",
+    "Con el quemado"
+   ]
+  },
+  {
+   "id": "LC23-D12",
+   "dif": "dificil",
+   "ref": "Lc 23:35",
+   "pregunta": "¿Cómo se burlaban los gobernantes de Jesús?",
+   "explicacion": "Reconocían que a otros había salvado.",
+   "verificar": [
+    {
+     "ref": "23:35",
+     "contiene": [
+      "A otros salvó; sálvese a sí mismo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Diciendo que se salvase a sí mismo",
+    "Pidiéndole que cantara",
+    "Tirándole monedas",
+    "Llamándolo Elías"
+   ]
+  },
+  {
+   "id": "LC23-D13",
+   "dif": "dificil",
+   "ref": "Lc 23:38",
+   "pregunta": "¿En qué lenguas estaba escrito el título sobre Jesús, además de la latina?",
+   "explicacion": "Decía que era el Rey de los judíos.",
+   "verificar": [
+    {
+     "ref": "23:38",
+     "contiene": [
+      "escrito con letras griegas, latinas y hebreas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Griega y hebrea",
+    "Siria y egipcia",
+    "Persa y árabe",
+    "Caldea y fenicia"
+   ]
+  },
+  {
+   "id": "LC23-D14",
+   "dif": "dificil",
+   "ref": "Lc 23:40",
+   "pregunta": "¿Qué preguntó un malhechor al otro para reprenderlo?",
+   "explicacion": "Los dos sufrían la misma condenación.",
+   "verificar": [
+    {
+     "ref": "23:40",
+     "contiene": [
+      "¿Ni aun temes tú a Dios, estando en la misma condenación?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Si no temía a Dios",
+    "Si no tenía familia",
+    "Si no sentía dolor",
+    "Si no conocía la ley"
+   ]
+  },
+  {
+   "id": "LC23-D15",
+   "dif": "dificil",
+   "ref": "Lc 23:47",
+   "pregunta": "¿Qué dijo el centurión de Jesús, según Lucas?",
+   "explicacion": "Dio gloria a Dios al ver lo ocurrido.",
+   "verificar": [
+    {
+     "ref": "23:47",
+     "contiene": [
+      "Verdaderamente este hombre era justo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que era justo",
+    "Que era inocente de deudas",
+    "Que era un rey vencido",
+    "Que era muy joven"
+   ]
+  },
+  {
+   "id": "LC23-D16",
+   "dif": "dificil",
+   "ref": "Lc 23:48",
+   "pregunta": "¿Qué hacía la multitud al volverse?",
+   "explicacion": "Habían presenciado todo.",
+   "verificar": [
+    {
+     "ref": "23:48",
+     "contiene": [
+      "se volvían golpeándose el pecho"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se golpeaba el pecho",
+    "Se tapaba los oídos",
+    "Cantaba un himno",
+    "Rasgaba sus vestidos"
+   ]
+  },
+  {
+   "id": "LC23-D17",
+   "dif": "dificil",
+   "ref": "Lc 23:51",
+   "pregunta": "¿Qué no había hecho el hombre que sepultó a Jesús?",
+   "explicacion": "Era miembro del concilio.",
+   "verificar": [
+    {
+     "ref": "23:51",
+     "contiene": [
+      "no había consentido en el acuerdo ni en los hechos de ellos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Consentir en el acuerdo",
+    "Oír sus enseñanzas",
+    "Visitar el templo",
+    "Leer la ley"
+   ]
+  },
+  {
+   "id": "LC23-D18",
+   "dif": "dificil",
+   "ref": "Lc 23:53",
+   "pregunta": "¿Quién había sido puesto antes en aquel sepulcro?",
+   "explicacion": "Estaba abierto en una peña.",
+   "verificar": [
+    {
+     "ref": "23:53",
+     "contiene": [
+      "en el cual aún no se había puesto a nadie"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Nadie",
+    "Un profeta",
+    "El padre de José",
+    "Un soldado"
+   ]
+  },
+  {
+   "id": "LC23-D19",
+   "dif": "dificil",
+   "ref": "Lc 23:54",
+   "pregunta": "¿Qué estaba para comenzar cuando sepultaron a Jesús?",
+   "explicacion": "Era el día de la preparación.",
+   "verificar": [
+    {
+     "ref": "23:54",
+     "contiene": [
+      "estaba para comenzar el día de reposo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El día de reposo",
+    "La fiesta de Pentecostés",
+    "El año nuevo",
+    "La siega"
+   ]
+  },
+  {
+   "id": "LC23-D20",
+   "dif": "dificil",
+   "ref": "Lc 23:56",
+   "pregunta": "¿Qué prepararon las mujeres al volver del sepulcro?",
+   "explicacion": "Las llevarían el primer día de la semana.",
+   "verificar": [
+    {
+     "ref": "23:56",
+     "contiene": [
+      "prepararon especias aromáticas y ungüentos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Especias y ungüentos",
+    "Panes sin levadura",
+    "Coronas de flores",
+    "Lámparas de aceite"
+   ]
+  }
+ ]
+}
