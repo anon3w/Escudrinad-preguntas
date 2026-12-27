@@ -1,0 +1,691 @@
+{
+ "libro": "Juan",
+ "nivel": "Juan 9",
+ "titulo": "El ciego de nacimiento",
+ "capitulos": [
+  9
+ ],
+ "preguntas": [
+  {
+   "id": "JN09-F01",
+   "dif": "facil",
+   "ref": "Jn 9:1",
+   "pregunta": "¿Qué le pasaba desde su nacimiento al hombre que vio Jesús?",
+   "explicacion": "Jesús lo vio al pasar.",
+   "verificar": [
+    {
+     "ref": "9:1",
+     "contiene": [
+      "vio a un hombre ciego de nacimiento"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Era ciego",
+    "Era cojo",
+    "Era sordo",
+    "Era mudo"
+   ]
+  },
+  {
+   "id": "JN09-F02",
+   "dif": "facil",
+   "ref": "Jn 9:2",
+   "pregunta": "¿Qué preguntaron los discípulos sobre aquel hombre?",
+   "explicacion": "Pensaban en él o en sus padres.",
+   "verificar": [
+    {
+     "ref": "9:2",
+     "contiene": [
+      "Rabí, ¿quién pecó, éste o sus padres"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Quién había pecado",
+    "Cuántos años tenía",
+    "Dónde vivía",
+    "Si tenía dinero"
+   ]
+  },
+  {
+   "id": "JN09-F03",
+   "dif": "facil",
+   "ref": "Jn 9:6",
+   "pregunta": "¿Qué puso Jesús en los ojos del hombre?",
+   "explicacion": "Lo hizo con saliva y tierra.",
+   "verificar": [
+    {
+     "ref": "9:6",
+     "contiene": [
+      "untó con el lodo los ojos del ciego"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lodo",
+    "Aceite",
+    "Miel",
+    "Vino"
+   ]
+  },
+  {
+   "id": "JN09-F04",
+   "dif": "facil",
+   "ref": "Jn 9:7",
+   "pregunta": "¿A qué estanque lo envió Jesús a lavarse? (un nombre)",
+   "explicacion": "El nombre significa Enviado.",
+   "verificar": [
+    {
+     "ref": "9:7",
+     "contiene": [
+      "Ve a lavarte en el estanque de Siloé"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "siloe",
+    "al estanque de siloe"
+   ],
+   "mostrar": "Siloé"
+  },
+  {
+   "id": "JN09-F05",
+   "dif": "facil",
+   "ref": "Jn 9:7",
+   "pregunta": "¿Cómo regresó el hombre después de lavarse?",
+   "explicacion": "Había obedecido a Jesús.",
+   "verificar": [
+    {
+     "ref": "9:7",
+     "contiene": [
+      "Fue entonces, y se lavó, y regresó viendo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Viendo",
+    "Llorando",
+    "Herido",
+    "Dormido"
+   ]
+  },
+  {
+   "id": "JN09-F06",
+   "dif": "facil",
+   "ref": "Jn 9:8",
+   "pregunta": "¿Qué hacía antes aquel hombre para vivir?",
+   "explicacion": "Lo reconocieron sus vecinos.",
+   "verificar": [
+    {
+     "ref": "9:8",
+     "contiene": [
+      "¿No es éste el que se sentaba y mendigaba?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Mendigaba",
+    "Pescaba",
+    "Vendía telas",
+    "Cuidaba ovejas"
+   ]
+  },
+  {
+   "id": "JN09-F07",
+   "dif": "facil",
+   "ref": "Jn 9:13",
+   "pregunta": "¿Ante quiénes llevaron al hombre sanado?",
+   "explicacion": "Le preguntaron cómo había ocurrido.",
+   "verificar": [
+    {
+     "ref": "9:13",
+     "contiene": [
+      "Llevaron ante los fariseos al que había sido ciego"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ante los fariseos",
+    "Ante los soldados",
+    "Ante Herodes",
+    "Ante los doce"
+   ]
+  },
+  {
+   "id": "JN09-F08",
+   "dif": "facil",
+   "ref": "Jn 9:14",
+   "pregunta": "¿En qué día había hecho Jesús esta sanidad?",
+   "explicacion": "Algunos lo criticaron por eso.",
+   "verificar": [
+    {
+     "ref": "9:14",
+     "contiene": [
+      "Y era día de reposo cuando Jesús había hecho el lodo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En día de reposo",
+    "En la pascua",
+    "En día de ayuno",
+    "En la luna nueva"
+   ]
+  },
+  {
+   "id": "JN09-F09",
+   "dif": "facil",
+   "ref": "Jn 9:17",
+   "pregunta": "¿Qué dijo el hombre que era Jesús, cuando le preguntaron?",
+   "explicacion": "Aún no lo conocía bien.",
+   "verificar": [
+    {
+     "ref": "9:17",
+     "contiene": [
+      "Y él dijo: Que es profeta"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un profeta",
+    "Un médico",
+    "Un pecador",
+    "Un extranjero"
+   ]
+  },
+  {
+   "id": "JN09-F10",
+   "dif": "facil",
+   "ref": "Jn 9:18",
+   "pregunta": "¿A quiénes llamaron para confirmar que había nacido así?",
+   "explicacion": "No creían su historia.",
+   "verificar": [
+    {
+     "ref": "9:18",
+     "contiene": [
+      "hasta que llamaron a los padres del que había recibido la vista"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A sus padres",
+    "A sus hijos",
+    "A sus maestros",
+    "A sus hermanos"
+   ]
+  },
+  {
+   "id": "JN09-F11",
+   "dif": "facil",
+   "ref": "Jn 9:22",
+   "pregunta": "¿Por qué no quisieron dar más explicaciones los llamados a declarar?",
+   "explicacion": "Podían ser expulsados.",
+   "verificar": [
+    {
+     "ref": "9:22",
+     "contiene": [
+      "porque tenían miedo de los judíos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tenían miedo",
+    "Tenían prisa",
+    "No oían bien",
+    "Estaban enfadados"
+   ]
+  },
+  {
+   "id": "JN09-F12",
+   "dif": "facil",
+   "ref": "Jn 9:25",
+   "pregunta": "¿Qué dijo el hombre que sí sabía con certeza?",
+   "explicacion": "No quiso opinar sobre si Jesús era pecador.",
+   "verificar": [
+    {
+     "ref": "9:25",
+     "contiene": [
+      "habiendo yo sido ciego, ahora veo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que antes no veía y ahora sí",
+    "Que Jesús era de Belén",
+    "Que era día de fiesta",
+    "Que sus padres mentían"
+   ]
+  },
+  {
+   "id": "JN09-F13",
+   "dif": "facil",
+   "ref": "Jn 9:28",
+   "pregunta": "¿De quién decían ser discípulos los que lo injuriaron?",
+   "explicacion": "Lo acusaron de seguir a Jesús.",
+   "verificar": [
+    {
+     "ref": "9:28",
+     "contiene": [
+      "pero nosotros, discípulos de Moisés somos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Moisés",
+    "De Juan",
+    "De Elías",
+    "De Abraham"
+   ]
+  },
+  {
+   "id": "JN09-F14",
+   "dif": "facil",
+   "ref": "Jn 9:34",
+   "pregunta": "¿Qué hicieron finalmente con el hombre sanado?",
+   "explicacion": "No aceptaron que les enseñara.",
+   "verificar": [
+    {
+     "ref": "9:34",
+     "contiene": [
+      "¿y nos enseñas a nosotros? Y le expulsaron"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo expulsaron",
+    "Lo premiaron",
+    "Lo azotaron",
+    "Lo nombraron escriba"
+   ]
+  },
+  {
+   "id": "JN09-F15",
+   "dif": "facil",
+   "ref": "Jn 9:38",
+   "pregunta": "¿Qué hizo el hombre al saber quién era Jesús?",
+   "explicacion": "Jesús lo había buscado.",
+   "verificar": [
+    {
+     "ref": "9:38",
+     "contiene": [
+      "Y él dijo: Creo, Señor; y le adoró"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Creyó y le adoró",
+    "Se fue triste",
+    "Pidió una señal",
+    "Volvió a mendigar"
+   ]
+  },
+  {
+   "id": "JN09-D01",
+   "dif": "dificil",
+   "ref": "Jn 9:3",
+   "pregunta": "¿Para qué había nacido así, según Jesús?",
+   "explicacion": "No era por el pecado de nadie.",
+   "verificar": [
+    {
+     "ref": "9:3",
+     "contiene": [
+      "para que las obras de Dios se manifiesten en él"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para que se vieran las obras de Dios",
+    "Por el pecado de sus padres",
+    "Para probar a los médicos",
+    "Para aprender a mendigar"
+   ]
+  },
+  {
+   "id": "JN09-D02",
+   "dif": "dificil",
+   "ref": "Jn 9:4",
+   "pregunta": "¿Qué viene cuando nadie puede trabajar?",
+   "explicacion": "Hay que hacer las obras mientras dura el día.",
+   "verificar": [
+    {
+     "ref": "9:4",
+     "contiene": [
+      "la noche viene, cuando nadie puede trabajar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La noche",
+    "La lluvia",
+    "La fiesta",
+    "El invierno"
+   ]
+  },
+  {
+   "id": "JN09-D03",
+   "dif": "dificil",
+   "ref": "Jn 9:6",
+   "pregunta": "¿Con qué hizo Jesús el barro?",
+   "explicacion": "Escupió en tierra.",
+   "verificar": [
+    {
+     "ref": "9:6",
+     "contiene": [
+      "escupió en tierra, e hizo lodo con la saliva"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con saliva",
+    "Con agua del pozo",
+    "Con vino",
+    "Con rocío"
+   ]
+  },
+  {
+   "id": "JN09-D04",
+   "dif": "dificil",
+   "ref": "Jn 9:7",
+   "pregunta": "¿Qué significa el nombre del estanque al que fue?",
+   "explicacion": "El evangelista lo traduce.",
+   "verificar": [
+    {
+     "ref": "9:7",
+     "contiene": [
+      "el estanque de Siloé (que traducido es, Enviado)"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Enviado",
+    "Escogido",
+    "Perdonado",
+    "Profundo"
+   ]
+  },
+  {
+   "id": "JN09-D05",
+   "dif": "dificil",
+   "ref": "Jn 9:9",
+   "pregunta": "¿Qué decía él cuando dudaban de quién era?",
+   "explicacion": "Algunos pensaban que solo se le parecía.",
+   "verificar": [
+    {
+     "ref": "9:9",
+     "contiene": [
+      "y otros: A él se parece. El decía: Yo soy"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "«Yo soy»",
+    "«Os equivocáis»",
+    "«Soy su hermano»",
+    "«No me conocéis»"
+   ]
+  },
+  {
+   "id": "JN09-D06",
+   "dif": "dificil",
+   "ref": "Jn 9:12",
+   "pregunta": "¿Qué contestó cuando le preguntaron dónde estaba Jesús?",
+   "explicacion": "Él no lo había visto.",
+   "verificar": [
+    {
+     "ref": "9:12",
+     "contiene": [
+      "¿Dónde está él? El dijo: No sé"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que no lo sabía",
+    "Que en el templo",
+    "Que en Betania",
+    "Que se había marchado a Galilea"
+   ]
+  },
+  {
+   "id": "JN09-D07",
+   "dif": "dificil",
+   "ref": "Jn 9:16",
+   "pregunta": "¿Por qué decían algunos que Jesús no procedía de Dios?",
+   "explicacion": "Otros se extrañaban de las señales.",
+   "verificar": [
+    {
+     "ref": "9:16",
+     "contiene": [
+      "Ese hombre no procede de Dios, porque no guarda el día de reposo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No guardaba el día de reposo",
+    "Era de Samaria",
+    "No sabía leer",
+    "No ofrecía sacrificios"
+   ]
+  },
+  {
+   "id": "JN09-D08",
+   "dif": "dificil",
+   "ref": "Jn 9:21",
+   "pregunta": "¿Qué razón dieron los padres para que preguntaran a su hijo?",
+   "explicacion": "No quisieron comprometerse.",
+   "verificar": [
+    {
+     "ref": "9:21",
+     "contiene": [
+      "edad tiene, preguntadle a él"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que tenía edad",
+    "Que era el mayor",
+    "Que sabía la ley",
+    "Que vivía solo"
+   ]
+  },
+  {
+   "id": "JN09-D09",
+   "dif": "dificil",
+   "ref": "Jn 9:22",
+   "pregunta": "¿Qué castigo habían acordado para quien confesara a Jesús como Mesías?",
+   "explicacion": "Por eso callaban los padres.",
+   "verificar": [
+    {
+     "ref": "9:22",
+     "contiene": [
+      "si alguno confesase que Jesús era el Mesías, fuera expulsado de la sinagoga"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Expulsarlo de la sinagoga",
+    "Quitarle su casa",
+    "Darle cuarenta azotes",
+    "Enviarlo a Roma"
+   ]
+  },
+  {
+   "id": "JN09-D10",
+   "dif": "dificil",
+   "ref": "Jn 9:24",
+   "pregunta": "¿Qué dijeron saber los judíos acerca de Jesús?",
+   "explicacion": "Mandaron al hombre dar gloria a Dios.",
+   "verificar": [
+    {
+     "ref": "9:24",
+     "contiene": [
+      "nosotros sabemos que ese hombre es pecador"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que era pecador",
+    "Que era profeta",
+    "Que era rey",
+    "Que era de Nazaret"
+   ]
+  },
+  {
+   "id": "JN09-D11",
+   "dif": "dificil",
+   "ref": "Jn 9:27",
+   "pregunta": "¿Qué preguntó el hombre con ironía a los que insistían?",
+   "explicacion": "Ya se lo había contado una vez.",
+   "verificar": [
+    {
+     "ref": "9:27",
+     "contiene": [
+      "¿Queréis también vosotros haceros sus discípulos?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Si querían ser discípulos de Jesús",
+    "Si también eran mendigos",
+    "Si sabían escribir",
+    "Si querían lavarse"
+   ]
+  },
+  {
+   "id": "JN09-D12",
+   "dif": "dificil",
+   "ref": "Jn 9:31",
+   "pregunta": "¿A quién oye Dios, según aquel hombre?",
+   "explicacion": "Debe ser temeroso de Dios.",
+   "verificar": [
+    {
+     "ref": "9:31",
+     "contiene": [
+      "si alguno es temeroso de Dios, y hace su voluntad, a ése oye"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al que hace su voluntad",
+    "Al que da más ofrendas",
+    "Al que habla más alto",
+    "Al que conoce la ley"
+   ]
+  },
+  {
+   "id": "JN09-D13",
+   "dif": "dificil",
+   "ref": "Jn 9:32",
+   "pregunta": "¿Qué no se había oído decir desde el principio?",
+   "explicacion": "Era un argumento a favor de Jesús.",
+   "verificar": [
+    {
+     "ref": "9:32",
+     "contiene": [
+      "no se ha oído decir que alguno abriese los ojos a uno que nació ciego"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que se abrieran los ojos a uno que nació ciego",
+    "Que un mendigo enseñara",
+    "Que un profeta viniera de Belén",
+    "Que unos padres callaran"
+   ]
+  },
+  {
+   "id": "JN09-D14",
+   "dif": "dificil",
+   "ref": "Jn 9:35",
+   "pregunta": "¿Qué preguntó Jesús al hombre cuando volvió a encontrarlo?",
+   "explicacion": "Se había enterado de lo sucedido.",
+   "verificar": [
+    {
+     "ref": "9:35",
+     "contiene": [
+      "le dijo: ¿Crees tú en el Hijo de Dios?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Si creía en el Hijo de Dios",
+    "Si tenía trabajo",
+    "Si sus padres vivían",
+    "Si quería volver al templo"
+   ]
+  },
+  {
+   "id": "JN09-D15",
+   "dif": "dificil",
+   "ref": "Jn 9:39",
+   "pregunta": "¿Para qué dijo Jesús que había venido a este mundo?",
+   "explicacion": "Los que no ven verían.",
+   "verificar": [
+    {
+     "ref": "9:39",
+     "contiene": [
+      "Para juicio he venido yo a este mundo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para juicio",
+    "Para descanso",
+    "Para gobernar",
+    "Para edificar"
+   ]
+  },
+  {
+   "id": "JN09-D16",
+   "dif": "dificil",
+   "ref": "Jn 9:41",
+   "pregunta": "¿Por qué permanecía el pecado de los fariseos?",
+   "explicacion": "Si fueran ciegos no lo tendrían.",
+   "verificar": [
+    {
+     "ref": "9:41",
+     "contiene": [
+      "porque decís: Vemos, vuestro pecado permanece"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque decían que veían",
+    "Porque no ayunaban",
+    "Porque eran ricos",
+    "Porque no conocían a Moisés"
+   ]
+  }
+ ]
+}

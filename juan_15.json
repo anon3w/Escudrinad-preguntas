@@ -1,0 +1,583 @@
+{
+ "libro": "Juan",
+ "nivel": "Juan 15",
+ "titulo": "La vid verdadera",
+ "capitulos": [
+  15
+ ],
+ "preguntas": [
+  {
+   "id": "JN15-F01",
+   "dif": "facil",
+   "ref": "Jn 15:1",
+   "pregunta": "¿Quién es el labrador en la comparación de Jesús?",
+   "explicacion": "Jesús es la planta.",
+   "verificar": [
+    {
+     "ref": "15:1",
+     "contiene": [
+      "y mi Padre es el labrador"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El Padre",
+    "Pedro",
+    "Moisés",
+    "Juan"
+   ]
+  },
+  {
+   "id": "JN15-F02",
+   "dif": "facil",
+   "ref": "Jn 15:2",
+   "pregunta": "¿Qué hace el labrador con la rama que no lleva fruto?",
+   "explicacion": "A la que da fruto la limpia.",
+   "verificar": [
+    {
+     "ref": "15:2",
+     "contiene": [
+      "Todo pámpano que en mí no lleva fruto, lo quitará"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La quita",
+    "La riega",
+    "La ata",
+    "La vende"
+   ]
+  },
+  {
+   "id": "JN15-F03",
+   "dif": "facil",
+   "ref": "Jn 15:5",
+   "pregunta": "¿Qué planta dijo Jesús que era él? (una palabra)",
+   "explicacion": "Sus discípulos son las ramas.",
+   "verificar": [
+    {
+     "ref": "15:5",
+     "contiene": [
+      "Yo soy la vid"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "vid",
+    "la vid",
+    "la vid verdadera",
+    "vid verdadera"
+   ],
+   "mostrar": "Vid"
+  },
+  {
+   "id": "JN15-F04",
+   "dif": "facil",
+   "ref": "Jn 15:5",
+   "pregunta": "¿Qué pueden hacer los discípulos separados de Jesús?",
+   "explicacion": "El que permanece en él da fruto.",
+   "verificar": [
+    {
+     "ref": "15:5",
+     "contiene": [
+      "porque separados de mí nada podéis hacer"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Nada",
+    "Muy poco",
+    "La mitad",
+    "Lo mismo"
+   ]
+  },
+  {
+   "id": "JN15-F05",
+   "dif": "facil",
+   "ref": "Jn 15:6",
+   "pregunta": "¿Dónde echan las ramas secas?",
+   "explicacion": "Las recogen antes.",
+   "verificar": [
+    {
+     "ref": "15:6",
+     "contiene": [
+      "y los recogen, y los echan en el fuego, y arden"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el fuego",
+    "En el río",
+    "En el camino",
+    "En el establo"
+   ]
+  },
+  {
+   "id": "JN15-F06",
+   "dif": "facil",
+   "ref": "Jn 15:9",
+   "pregunta": "¿En qué debían permanecer los discípulos?",
+   "explicacion": "Él los amó como el Padre a él.",
+   "verificar": [
+    {
+     "ref": "15:9",
+     "contiene": [
+      "permaneced en mi amor"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el amor de Jesús",
+    "En la ciudad",
+    "En silencio",
+    "En el monte"
+   ]
+  },
+  {
+   "id": "JN15-F07",
+   "dif": "facil",
+   "ref": "Jn 15:12",
+   "pregunta": "¿Cómo deben amarse los discípulos?",
+   "explicacion": "Es su mandamiento.",
+   "verificar": [
+    {
+     "ref": "15:12",
+     "contiene": [
+      "Que os améis unos a otros, como yo os he amado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como Jesús los amó",
+    "Como se aman los reyes",
+    "Como manda César",
+    "Como aman los niños"
+   ]
+  },
+  {
+   "id": "JN15-F08",
+   "dif": "facil",
+   "ref": "Jn 15:13",
+   "pregunta": "¿Cuál es el mayor amor?",
+   "explicacion": "Jesús lo haría pronto.",
+   "verificar": [
+    {
+     "ref": "15:13",
+     "contiene": [
+      "que uno ponga su vida por sus amigos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Poner la vida por los amigos",
+    "Dar los bienes a los pobres",
+    "Dejar la casa paterna",
+    "Ayunar por otros"
+   ]
+  },
+  {
+   "id": "JN15-F09",
+   "dif": "facil",
+   "ref": "Jn 15:15",
+   "pregunta": "¿Cómo llamó Jesús a los discípulos en lugar de siervos?",
+   "explicacion": "Les dio a conocer lo oído del Padre.",
+   "verificar": [
+    {
+     "ref": "15:15",
+     "contiene": [
+      "pero os he llamado amigos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Amigos",
+    "Soldados",
+    "Reyes",
+    "Huéspedes"
+   ]
+  },
+  {
+   "id": "JN15-F10",
+   "dif": "facil",
+   "ref": "Jn 15:16",
+   "pregunta": "¿Quién eligió a quién?",
+   "explicacion": "Los puso para que fuesen y diesen fruto.",
+   "verificar": [
+    {
+     "ref": "15:16",
+     "contiene": [
+      "No me elegisteis vosotros a mí, sino que yo os elegí a vosotros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Jesús a los discípulos",
+    "Los discípulos a Jesús",
+    "El pueblo a los doce",
+    "Juan a Pedro"
+   ]
+  },
+  {
+   "id": "JN15-F11",
+   "dif": "facil",
+   "ref": "Jn 15:18",
+   "pregunta": "¿A quién aborreció el mundo antes que a los discípulos?",
+   "explicacion": "Debían recordarlo en la prueba.",
+   "verificar": [
+    {
+     "ref": "15:18",
+     "contiene": [
+      "sabed que a mí me ha aborrecido antes que a vosotros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A Jesús",
+    "A Abraham",
+    "A Noé",
+    "A David"
+   ]
+  },
+  {
+   "id": "JN15-F12",
+   "dif": "facil",
+   "ref": "Jn 15:26",
+   "pregunta": "¿Quién dará testimonio acerca de Jesús cuando venga?",
+   "explicacion": "Procede del Padre.",
+   "verificar": [
+    {
+     "ref": "15:26",
+     "contiene": [
+      "cuando venga el Consolador, a quien yo os enviaré del Padre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El Consolador",
+    "El sumo sacerdote",
+    "El profeta Elías",
+    "El rey Herodes"
+   ]
+  },
+  {
+   "id": "JN15-D01",
+   "dif": "dificil",
+   "ref": "Jn 15:2",
+   "pregunta": "¿Para qué limpia el labrador la rama buena?",
+   "explicacion": "A la otra la quita.",
+   "verificar": [
+    {
+     "ref": "15:2",
+     "contiene": [
+      "lo limpiará, para que lleve más fruto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para que lleve más fruto",
+    "Para que dé sombra",
+    "Para que parezca nueva",
+    "Para plantarla en otro sitio"
+   ]
+  },
+  {
+   "id": "JN15-D02",
+   "dif": "dificil",
+   "ref": "Jn 15:3",
+   "pregunta": "¿Por qué estaban ya limpios los discípulos?",
+   "explicacion": "Él se la había hablado.",
+   "verificar": [
+    {
+     "ref": "15:3",
+     "contiene": [
+      "Ya vosotros estáis limpios por la palabra que os he hablado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por la palabra de Jesús",
+    "Por el agua del Jordán",
+    "Por sus ayunos",
+    "Por los sacrificios"
+   ]
+  },
+  {
+   "id": "JN15-D03",
+   "dif": "dificil",
+   "ref": "Jn 15:5",
+   "pregunta": "¿Qué nombre reciben los discípulos en la comparación?",
+   "explicacion": "Dependen de la planta para dar fruto.",
+   "verificar": [
+    {
+     "ref": "15:5",
+     "contiene": [
+      "Yo soy la vid, vosotros los pámpanos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Pámpanos",
+    "Raíces",
+    "Racimos",
+    "Viñadores"
+   ]
+  },
+  {
+   "id": "JN15-D04",
+   "dif": "dificil",
+   "ref": "Jn 15:7",
+   "pregunta": "¿Qué debe permanecer en los discípulos para recibir lo que pidan?",
+   "explicacion": "Ellos también deben permanecer en él.",
+   "verificar": [
+    {
+     "ref": "15:7",
+     "contiene": [
+      "y mis palabras permanecen en vosotros, pedid todo lo que queréis"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las palabras de Jesús",
+    "El temor de los hombres",
+    "La memoria de los padres",
+    "La alegría de la fiesta"
+   ]
+  },
+  {
+   "id": "JN15-D05",
+   "dif": "dificil",
+   "ref": "Jn 15:8",
+   "pregunta": "¿En qué es glorificado el Padre?",
+   "explicacion": "Así serían discípulos de Jesús.",
+   "verificar": [
+    {
+     "ref": "15:8",
+     "contiene": [
+      "En esto es glorificado mi Padre, en que llevéis mucho fruto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En que lleven mucho fruto",
+    "En que guarden silencio",
+    "En que suban al templo",
+    "En que sean conocidos"
+   ]
+  },
+  {
+   "id": "JN15-D06",
+   "dif": "dificil",
+   "ref": "Jn 15:11",
+   "pregunta": "¿Para qué habló Jesús de estas cosas?",
+   "explicacion": "Quería que su gozo estuviera en ellos.",
+   "verificar": [
+    {
+     "ref": "15:11",
+     "contiene": [
+      "para que mi gozo esté en vosotros, y vuestro gozo sea cumplido"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para que su gozo fuera cumplido",
+    "Para que tuvieran miedo",
+    "Para que escribieran un libro",
+    "Para que volvieran a Galilea"
+   ]
+  },
+  {
+   "id": "JN15-D07",
+   "dif": "dificil",
+   "ref": "Jn 15:14",
+   "pregunta": "¿Quiénes son amigos de Jesús?",
+   "explicacion": "No basta con decirlo.",
+   "verificar": [
+    {
+     "ref": "15:14",
+     "contiene": [
+      "Vosotros sois mis amigos, si hacéis lo que yo os mando"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los que hacen lo que él manda",
+    "Los que son de su pueblo",
+    "Los que lo invitan a comer",
+    "Los que conocen a su familia"
+   ]
+  },
+  {
+   "id": "JN15-D08",
+   "dif": "dificil",
+   "ref": "Jn 15:15",
+   "pregunta": "¿Qué no sabe el siervo?",
+   "explicacion": "Por eso Jesús ya no los llamaba así.",
+   "verificar": [
+    {
+     "ref": "15:15",
+     "contiene": [
+      "el siervo no sabe lo que hace su señor"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo que hace su señor",
+    "Dónde vive",
+    "Leer la ley",
+    "Cuánto gana"
+   ]
+  },
+  {
+   "id": "JN15-D09",
+   "dif": "dificil",
+   "ref": "Jn 15:19",
+   "pregunta": "¿Por qué aborrece el mundo a los discípulos?",
+   "explicacion": "Jesús los eligió de entre él.",
+   "verificar": [
+    {
+     "ref": "15:19",
+     "contiene": [
+      "porque no sois del mundo, antes yo os elegí del mundo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No son del mundo",
+    "Son muy pobres",
+    "Vienen de Galilea",
+    "No pagan tributo"
+   ]
+  },
+  {
+   "id": "JN15-D10",
+   "dif": "dificil",
+   "ref": "Jn 15:20",
+   "pregunta": "¿Qué harían a los discípulos los que persiguieron a Jesús?",
+   "explicacion": "Un siervo no es mayor que su señor.",
+   "verificar": [
+    {
+     "ref": "15:20",
+     "contiene": [
+      "Si a mí me han perseguido, también a vosotros os perseguirán"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "También los perseguirían",
+    "Los premiarían",
+    "Los olvidarían",
+    "Los harían jueces"
+   ]
+  },
+  {
+   "id": "JN15-D11",
+   "dif": "dificil",
+   "ref": "Jn 15:22",
+   "pregunta": "¿Qué no tienen los que oyeron a Jesús y lo rechazaron?",
+   "explicacion": "Él vino y les habló.",
+   "verificar": [
+    {
+     "ref": "15:22",
+     "contiene": [
+      "pero ahora no tienen excusa por su pecado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Excusa por su pecado",
+    "Tierra propia",
+    "Maestro",
+    "Sacrificios"
+   ]
+  },
+  {
+   "id": "JN15-D12",
+   "dif": "dificil",
+   "ref": "Jn 15:23",
+   "pregunta": "¿A quién aborrece también el que aborrece a Jesús?",
+   "explicacion": "Han visto sus obras.",
+   "verificar": [
+    {
+     "ref": "15:23",
+     "contiene": [
+      "El que me aborrece a mí, también a mi Padre aborrece"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A su Padre",
+    "A su propia familia",
+    "A César",
+    "A los profetas"
+   ]
+  },
+  {
+   "id": "JN15-D13",
+   "dif": "dificil",
+   "ref": "Jn 15:25",
+   "pregunta": "¿Cómo aborrecieron a Jesús, según lo escrito en la ley?",
+   "explicacion": "Tenía que cumplirse esa palabra.",
+   "verificar": [
+    {
+     "ref": "15:25",
+     "contiene": [
+      "que está escrita en su ley: Sin causa me aborrecieron"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sin causa",
+    "En secreto",
+    "Por dinero",
+    "Desde niño"
+   ]
+  },
+  {
+   "id": "JN15-D14",
+   "dif": "dificil",
+   "ref": "Jn 15:27",
+   "pregunta": "¿Por qué podían los discípulos dar testimonio de Jesús?",
+   "explicacion": "Lo harían junto al Espíritu.",
+   "verificar": [
+    {
+     "ref": "15:27",
+     "contiene": [
+      "porque habéis estado conmigo desde el principio"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Estaban con él desde el principio",
+    "Sabían muchas lenguas",
+    "Eran sacerdotes",
+    "Tenían autoridad de Roma"
+   ]
+  }
+ ]
+}

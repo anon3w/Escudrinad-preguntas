@@ -1,0 +1,733 @@
+{
+ "libro": "Juan",
+ "nivel": "Juan 8",
+ "titulo": "La mujer adúltera y la luz del mundo",
+ "capitulos": [
+  8
+ ],
+ "preguntas": [
+  {
+   "id": "JN08-F01",
+   "dif": "facil",
+   "ref": "Jn 8:1",
+   "pregunta": "¿A qué monte se fue Jesús?",
+   "explicacion": "Los demás se fueron a sus casas.",
+   "verificar": [
+    {
+     "ref": "8:1",
+     "contiene": [
+      "y Jesús se fue al monte de los Olivos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al de los Olivos",
+    "Al Sinaí",
+    "Al Carmelo",
+    "Al Hermón"
+   ]
+  },
+  {
+   "id": "JN08-F02",
+   "dif": "facil",
+   "ref": "Jn 8:2",
+   "pregunta": "¿Adónde volvió Jesús por la mañana?",
+   "explicacion": "Todo el pueblo vino a él.",
+   "verificar": [
+    {
+     "ref": "8:2",
+     "contiene": [
+      "Y por la mañana volvió al templo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al templo",
+    "Al mar",
+    "A la sinagoga de Nazaret",
+    "A Betania"
+   ]
+  },
+  {
+   "id": "JN08-F03",
+   "dif": "facil",
+   "ref": "Jn 8:5",
+   "pregunta": "¿Qué castigo mandaba la ley de Moisés para la mujer acusada?",
+   "explicacion": "Preguntaron a Jesús su opinión.",
+   "verificar": [
+    {
+     "ref": "8:5",
+     "contiene": [
+      "en la ley nos mandó Moisés apedrear a tales mujeres"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Apedrearla",
+    "Azotarla",
+    "Desterrarla",
+    "Encerrarla"
+   ]
+  },
+  {
+   "id": "JN08-F04",
+   "dif": "facil",
+   "ref": "Jn 8:6",
+   "pregunta": "¿Con qué escribía Jesús en tierra?",
+   "explicacion": "Estaba inclinado hacia el suelo.",
+   "verificar": [
+    {
+     "ref": "8:6",
+     "contiene": [
+      "escribía en tierra con el dedo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con el dedo",
+    "Con una caña",
+    "Con una piedra",
+    "Con una rama"
+   ]
+  },
+  {
+   "id": "JN08-F05",
+   "dif": "facil",
+   "ref": "Jn 8:7",
+   "pregunta": "¿Quién podía arrojar la primera piedra?",
+   "explicacion": "Así respondió Jesús a los que insistían.",
+   "verificar": [
+    {
+     "ref": "8:7",
+     "contiene": [
+      "El que de vosotros esté sin pecado sea el primero en arrojar la piedra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El que estuviera sin pecado",
+    "El más anciano",
+    "El marido",
+    "El sacerdote"
+   ]
+  },
+  {
+   "id": "JN08-F06",
+   "dif": "facil",
+   "ref": "Jn 8:9",
+   "pregunta": "¿Qué hicieron los acusadores al oír a Jesús?",
+   "explicacion": "Los acusaba su conciencia.",
+   "verificar": [
+    {
+     "ref": "8:9",
+     "contiene": [
+      "acusados por su conciencia, salían uno a uno"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Salieron uno a uno",
+    "Lanzaron piedras",
+    "Pidieron perdón a gritos",
+    "Llamaron a los guardias"
+   ]
+  },
+  {
+   "id": "JN08-F07",
+   "dif": "facil",
+   "ref": "Jn 8:11",
+   "pregunta": "¿Qué dijo Jesús a la mujer al despedirla?",
+   "explicacion": "Él tampoco la condenó.",
+   "verificar": [
+    {
+     "ref": "8:11",
+     "contiene": [
+      "Ni yo te condeno; vete, y no peques más"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que no pecara más",
+    "Que pagara una multa",
+    "Que buscara a sus acusadores",
+    "Que se escondiera"
+   ]
+  },
+  {
+   "id": "JN08-F08",
+   "dif": "facil",
+   "ref": "Jn 8:12",
+   "pregunta": "¿Qué dijo Jesús que era él para el mundo?",
+   "explicacion": "El que lo sigue no andará en tinieblas.",
+   "verificar": [
+    {
+     "ref": "8:12",
+     "contiene": [
+      "Yo soy la luz del mundo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La luz",
+    "El juez",
+    "El sello",
+    "La torre"
+   ]
+  },
+  {
+   "id": "JN08-F09",
+   "dif": "facil",
+   "ref": "Jn 8:20",
+   "pregunta": "¿Dónde enseñaba Jesús estas cosas?",
+   "explicacion": "Nadie le prendió.",
+   "verificar": [
+    {
+     "ref": "8:20",
+     "contiene": [
+      "Estas palabras habló Jesús en el lugar de las ofrendas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el lugar de las ofrendas",
+    "En casa de Marta",
+    "En la orilla del Jordán",
+    "En el palacio de Herodes"
+   ]
+  },
+  {
+   "id": "JN08-F10",
+   "dif": "facil",
+   "ref": "Jn 8:32",
+   "pregunta": "¿Qué hará libres a los que permanecen en la palabra de Jesús?",
+   "explicacion": "Primero hay que conocerla.",
+   "verificar": [
+    {
+     "ref": "8:32",
+     "contiene": [
+      "conoceréis la verdad, y la verdad os hará libres"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La verdad",
+    "La riqueza",
+    "La fuerza",
+    "La edad"
+   ]
+  },
+  {
+   "id": "JN08-F11",
+   "dif": "facil",
+   "ref": "Jn 8:34",
+   "pregunta": "¿En qué se convierte el que hace pecado, según Jesús?",
+   "explicacion": "Los oyentes decían ser libres.",
+   "verificar": [
+    {
+     "ref": "8:34",
+     "contiene": [
+      "todo aquel que hace pecado, esclavo es del pecado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En esclavo",
+    "En extranjero",
+    "En huésped",
+    "En soldado"
+   ]
+  },
+  {
+   "id": "JN08-F12",
+   "dif": "facil",
+   "ref": "Jn 8:39",
+   "pregunta": "¿Quién decían los judíos que era su padre? (un nombre)",
+   "explicacion": "Jesús dijo que no hacían sus obras.",
+   "verificar": [
+    {
+     "ref": "8:39",
+     "contiene": [
+      "Nuestro padre es Abraham"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "abraham"
+   ],
+   "mostrar": "Abraham"
+  },
+  {
+   "id": "JN08-F13",
+   "dif": "facil",
+   "ref": "Jn 8:44",
+   "pregunta": "¿Quién es padre de mentira?",
+   "explicacion": "No hay verdad en él.",
+   "verificar": [
+    {
+     "ref": "8:44",
+     "contiene": [
+      "porque es mentiroso, y padre de mentira"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El diablo",
+    "Caín",
+    "Faraón",
+    "Herodes"
+   ]
+  },
+  {
+   "id": "JN08-F14",
+   "dif": "facil",
+   "ref": "Jn 8:51",
+   "pregunta": "¿Qué no verá el que guarda la palabra de Jesús?",
+   "explicacion": "Los judíos no lo aceptaron.",
+   "verificar": [
+    {
+     "ref": "8:51",
+     "contiene": [
+      "el que guarda mi palabra, nunca verá muerte"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La muerte",
+    "La guerra",
+    "La vejez",
+    "El templo"
+   ]
+  },
+  {
+   "id": "JN08-F15",
+   "dif": "facil",
+   "ref": "Jn 8:58",
+   "pregunta": "¿Qué respondió Jesús al hablar de su edad?",
+   "explicacion": "Por eso quisieron apedrearlo.",
+   "verificar": [
+    {
+     "ref": "8:58",
+     "contiene": [
+      "Antes que Abraham fuese, yo soy"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que existía antes que el patriarca",
+    "Que tenía sesenta años",
+    "Que nació en Egipto",
+    "Que no lo recordaba"
+   ]
+  },
+  {
+   "id": "JN08-F16",
+   "dif": "facil",
+   "ref": "Jn 8:59",
+   "pregunta": "¿Qué tomaron los judíos al final para arrojar a Jesús?",
+   "explicacion": "Él salió del templo.",
+   "verificar": [
+    {
+     "ref": "8:59",
+     "contiene": [
+      "Tomaron entonces piedras para arrojárselas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Piedras",
+    "Lanzas",
+    "Antorchas",
+    "Flechas"
+   ]
+  },
+  {
+   "id": "JN08-D01",
+   "dif": "dificil",
+   "ref": "Jn 8:3",
+   "pregunta": "¿En qué falta fue sorprendida la mujer que llevaron a Jesús? (una palabra)",
+   "explicacion": "La trajeron escribas y fariseos.",
+   "verificar": [
+    {
+     "ref": "8:3",
+     "contiene": [
+      "una mujer sorprendida en adulterio"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "adulterio",
+    "en adulterio"
+   ],
+   "mostrar": "Adulterio"
+  },
+  {
+   "id": "JN08-D02",
+   "dif": "dificil",
+   "ref": "Jn 8:6",
+   "pregunta": "¿Con qué intención llevaron a la mujer ante Jesús?",
+   "explicacion": "Era una prueba.",
+   "verificar": [
+    {
+     "ref": "8:6",
+     "contiene": [
+      "esto decían tentándole, para poder acusarle"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para poder acusarle",
+    "Para que la sanara",
+    "Para salvarla",
+    "Para aprender de él"
+   ]
+  },
+  {
+   "id": "JN08-D03",
+   "dif": "dificil",
+   "ref": "Jn 8:9",
+   "pregunta": "¿Quiénes se marcharon primero?",
+   "explicacion": "Al final quedó Jesús con la mujer.",
+   "verificar": [
+    {
+     "ref": "8:9",
+     "contiene": [
+      "comenzando desde los más viejos hasta los postreros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los más viejos",
+    "Los más jóvenes",
+    "Los levitas",
+    "Los soldados"
+   ]
+  },
+  {
+   "id": "JN08-D04",
+   "dif": "dificil",
+   "ref": "Jn 8:15",
+   "pregunta": "¿Según qué juzgaban los fariseos?",
+   "explicacion": "Jesús no juzgaba a nadie de ese modo.",
+   "verificar": [
+    {
+     "ref": "8:15",
+     "contiene": [
+      "Vosotros juzgáis según la carne"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Según la carne",
+    "Según el Espíritu",
+    "Según las estrellas",
+    "Según los romanos"
+   ]
+  },
+  {
+   "id": "JN08-D05",
+   "dif": "dificil",
+   "ref": "Jn 8:17",
+   "pregunta": "¿El testimonio de cuántos hombres es verdadero, según la ley? (escribe el número)",
+   "explicacion": "Jesús señaló que el Padre también testificaba.",
+   "verificar": [
+    {
+     "ref": "8:17",
+     "contiene": [
+      "el testimonio de dos hombres es verdadero"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "2",
+    "dos",
+    "dos hombres"
+   ],
+   "mostrar": "Dos"
+  },
+  {
+   "id": "JN08-D06",
+   "dif": "dificil",
+   "ref": "Jn 8:19",
+   "pregunta": "¿Qué preguntaron los fariseos sobre el Padre de Jesús?",
+   "explicacion": "No conocían a ninguno de los dos.",
+   "verificar": [
+    {
+     "ref": "8:19",
+     "contiene": [
+      "Ellos le dijeron: ¿Dónde está tu Padre?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Dónde estaba",
+    "Cuántos años tenía",
+    "Cuál era su oficio",
+    "Quién lo había visto"
+   ]
+  },
+  {
+   "id": "JN08-D07",
+   "dif": "dificil",
+   "ref": "Jn 8:22",
+   "pregunta": "¿Qué pensaron los judíos cuando Jesús dijo que se iba?",
+   "explicacion": "No podían ir adonde él iba.",
+   "verificar": [
+    {
+     "ref": "8:22",
+     "contiene": [
+      "¿Acaso se matará a sí mismo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que se mataría",
+    "Que huiría a Tiro",
+    "Que se haría rey",
+    "Que volvería a Nazaret"
+   ]
+  },
+  {
+   "id": "JN08-D08",
+   "dif": "dificil",
+   "ref": "Jn 8:23",
+   "pregunta": "¿De dónde dijo Jesús que eran sus oyentes?",
+   "explicacion": "Él no era de este mundo.",
+   "verificar": [
+    {
+     "ref": "8:23",
+     "contiene": [
+      "Vosotros sois de abajo, yo soy de arriba"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De abajo",
+    "De arriba",
+    "De Babilonia",
+    "De otro redil"
+   ]
+  },
+  {
+   "id": "JN08-D09",
+   "dif": "dificil",
+   "ref": "Jn 8:28",
+   "pregunta": "¿Cuándo conocerían quién era Jesús?",
+   "explicacion": "Hablaba del Hijo del Hombre.",
+   "verificar": [
+    {
+     "ref": "8:28",
+     "contiene": [
+      "Cuando hayáis levantado al Hijo del Hombre, entonces conoceréis que yo soy"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al haberlo levantado",
+    "Al cruzar el Jordán",
+    "Al caer Roma",
+    "Al terminar el año"
+   ]
+  },
+  {
+   "id": "JN08-D10",
+   "dif": "dificil",
+   "ref": "Jn 8:29",
+   "pregunta": "¿Por qué no ha dejado solo el Padre a Jesús?",
+   "explicacion": "El Padre está con él.",
+   "verificar": [
+    {
+     "ref": "8:29",
+     "contiene": [
+      "porque yo hago siempre lo que le agrada"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hace siempre lo que le agrada",
+    "Es el más joven",
+    "Tiene muchos enemigos",
+    "Se lo pidió su madre"
+   ]
+  },
+  {
+   "id": "JN08-D11",
+   "dif": "dificil",
+   "ref": "Jn 8:33",
+   "pregunta": "¿De qué se jactaron los que oyeron hablar de libertad?",
+   "explicacion": "Invocaron su linaje.",
+   "verificar": [
+    {
+     "ref": "8:33",
+     "contiene": [
+      "jamás hemos sido esclavos de nadie"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De no haber sido esclavos",
+    "De haber vencido a Roma",
+    "De conocer a Moisés",
+    "De sus riquezas"
+   ]
+  },
+  {
+   "id": "JN08-D12",
+   "dif": "dificil",
+   "ref": "Jn 8:35",
+   "pregunta": "¿Quién queda en la casa para siempre?",
+   "explicacion": "Jesús comparó dos situaciones.",
+   "verificar": [
+    {
+     "ref": "8:35",
+     "contiene": [
+      "el hijo sí queda para siempre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El hijo",
+    "El esclavo",
+    "El huésped",
+    "El jornalero"
+   ]
+  },
+  {
+   "id": "JN08-D13",
+   "dif": "dificil",
+   "ref": "Jn 8:44",
+   "pregunta": "¿Qué ha sido el diablo desde el principio, según Jesús?",
+   "explicacion": "No permaneció en la verdad.",
+   "verificar": [
+    {
+     "ref": "8:44",
+     "contiene": [
+      "El ha sido homicida desde el principio"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Homicida",
+    "Mensajero",
+    "Rey",
+    "Juez"
+   ]
+  },
+  {
+   "id": "JN08-D14",
+   "dif": "dificil",
+   "ref": "Jn 8:48",
+   "pregunta": "¿Qué insulto dirigieron los judíos a Jesús, además de decir que tenía demonio?",
+   "explicacion": "Él respondió que honraba a su Padre.",
+   "verificar": [
+    {
+     "ref": "8:48",
+     "contiene": [
+      "que tú eres samaritano, y que tienes demonio"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Samaritano",
+    "Publicano",
+    "Romano",
+    "Egipcio"
+   ]
+  },
+  {
+   "id": "JN08-D15",
+   "dif": "dificil",
+   "ref": "Jn 8:56",
+   "pregunta": "¿Cómo reaccionó el patriarca al ver el día de Jesús?",
+   "explicacion": "Los judíos no lo entendieron.",
+   "verificar": [
+    {
+     "ref": "8:56",
+     "contiene": [
+      "se gozó de que había de ver mi día; y lo vio, y se gozó"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se gozó",
+    "Lloró",
+    "Tuvo miedo",
+    "Se durmió"
+   ]
+  },
+  {
+   "id": "JN08-D16",
+   "dif": "dificil",
+   "ref": "Jn 8:57",
+   "pregunta": "¿Qué edad dijeron los judíos que Jesús aún no tenía?",
+   "explicacion": "Les extrañaba que hubiera visto al patriarca.",
+   "verificar": [
+    {
+     "ref": "8:57",
+     "contiene": [
+      "Aún no tienes cincuenta años"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cincuenta años",
+    "Treinta años",
+    "Cuarenta años",
+    "Setenta años"
+   ]
+  },
+  {
+   "id": "JN08-D17",
+   "dif": "dificil",
+   "ref": "Jn 8:59",
+   "pregunta": "¿Cómo salió Jesús del templo ante el peligro?",
+   "explicacion": "Antes se había escondido.",
+   "verificar": [
+    {
+     "ref": "8:59",
+     "contiene": [
+      "y atravesando por en medio de ellos, se fue"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Atravesando por en medio de ellos",
+    "Por una ventana",
+    "Rodeado de discípulos armados",
+    "Dentro de una cesta"
+   ]
+  }
+ ]
+}

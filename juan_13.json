@@ -1,0 +1,626 @@
+{
+ "libro": "Juan",
+ "nivel": "Juan 13",
+ "titulo": "Jesús lava los pies a sus discípulos",
+ "capitulos": [
+  13
+ ],
+ "preguntas": [
+  {
+   "id": "JN13-F01",
+   "dif": "facil",
+   "ref": "Jn 13:1",
+   "pregunta": "¿Hasta cuándo amó Jesús a los suyos?",
+   "explicacion": "Sabía que había llegado su hora.",
+   "verificar": [
+    {
+     "ref": "13:1",
+     "contiene": [
+      "los amó hasta el fin"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hasta el fin",
+    "Hasta la pascua",
+    "Hasta la noche",
+    "Hasta ser arrestado"
+   ]
+  },
+  {
+   "id": "JN13-F02",
+   "dif": "facil",
+   "ref": "Jn 13:4",
+   "pregunta": "¿Qué se ciñó Jesús al levantarse de la mesa?",
+   "explicacion": "Antes se quitó el manto.",
+   "verificar": [
+    {
+     "ref": "13:4",
+     "contiene": [
+      "y tomando una toalla, se la ciñó"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Una toalla",
+    "Una espada",
+    "Un cinto de cuero",
+    "Una cuerda"
+   ]
+  },
+  {
+   "id": "JN13-F03",
+   "dif": "facil",
+   "ref": "Jn 13:5",
+   "pregunta": "¿Qué lavó Jesús a sus discípulos?",
+   "explicacion": "Puso agua en un recipiente.",
+   "verificar": [
+    {
+     "ref": "13:5",
+     "contiene": [
+      "comenzó a lavar los pies de los discípulos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los pies",
+    "Las manos",
+    "La cabeza",
+    "Los vestidos"
+   ]
+  },
+  {
+   "id": "JN13-F04",
+   "dif": "facil",
+   "ref": "Jn 13:8",
+   "pregunta": "¿Quién no quería que Jesús lo lavara?",
+   "explicacion": "Cambió de opinión en seguida.",
+   "verificar": [
+    {
+     "ref": "13:8",
+     "contiene": [
+      "Pedro le dijo: No me lavarás los pies jamás"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Pedro",
+    "Tomás",
+    "Felipe",
+    "Andrés"
+   ]
+  },
+  {
+   "id": "JN13-F05",
+   "dif": "facil",
+   "ref": "Jn 13:13",
+   "pregunta": "¿Cómo llamaban los discípulos a Jesús, además de Señor?",
+   "explicacion": "Él dijo que decían bien.",
+   "verificar": [
+    {
+     "ref": "13:13",
+     "contiene": [
+      "Vosotros me llamáis Maestro, y Señor"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Maestro",
+    "Juez",
+    "Capitán",
+    "Padre"
+   ]
+  },
+  {
+   "id": "JN13-F06",
+   "dif": "facil",
+   "ref": "Jn 13:15",
+   "pregunta": "¿Qué dio Jesús a los discípulos con lo que hizo?",
+   "explicacion": "Ellos debían hacer lo mismo.",
+   "verificar": [
+    {
+     "ref": "13:15",
+     "contiene": [
+      "Porque ejemplo os he dado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un ejemplo",
+    "Una orden secreta",
+    "Una herencia",
+    "Un castigo"
+   ]
+  },
+  {
+   "id": "JN13-F07",
+   "dif": "facil",
+   "ref": "Jn 13:16",
+   "pregunta": "¿Quién no es mayor que su señor?",
+   "explicacion": "Tampoco el enviado lo es.",
+   "verificar": [
+    {
+     "ref": "13:16",
+     "contiene": [
+      "El siervo no es mayor que su señor"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El siervo",
+    "El rey",
+    "El juez",
+    "El anciano"
+   ]
+  },
+  {
+   "id": "JN13-F08",
+   "dif": "facil",
+   "ref": "Jn 13:21",
+   "pregunta": "¿Qué anunció Jesús, conmovido, en la cena?",
+   "explicacion": "Los discípulos dudaban de quién hablaba.",
+   "verificar": [
+    {
+     "ref": "13:21",
+     "contiene": [
+      "uno de vosotros me va a entregar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que uno lo entregaría",
+    "Que habría guerra",
+    "Que el templo caería",
+    "Que irían a Betania"
+   ]
+  },
+  {
+   "id": "JN13-F09",
+   "dif": "facil",
+   "ref": "Jn 13:26",
+   "pregunta": "¿A quién dio Jesús el pan mojado?",
+   "explicacion": "Era la señal que había anunciado.",
+   "verificar": [
+    {
+     "ref": "13:26",
+     "contiene": [
+      "Y mojando el pan, lo dio a Judas Iscariote"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A Judas Iscariote",
+    "A Simón Pedro",
+    "A Tomás",
+    "A Bartolomé"
+   ]
+  },
+  {
+   "id": "JN13-F10",
+   "dif": "facil",
+   "ref": "Jn 13:27",
+   "pregunta": "¿Quién entró en el que recibió el bocado?",
+   "explicacion": "Jesús le dijo que lo hiciera pronto.",
+   "verificar": [
+    {
+     "ref": "13:27",
+     "contiene": [
+      "Y después del bocado, Satanás entró en él"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Satanás",
+    "El Espíritu",
+    "Un ángel",
+    "El sueño"
+   ]
+  },
+  {
+   "id": "JN13-F11",
+   "dif": "facil",
+   "ref": "Jn 13:30",
+   "pregunta": "¿Qué momento del día era cuando salió el traidor? (una palabra)",
+   "explicacion": "Salió en cuanto tomó el bocado.",
+   "verificar": [
+    {
+     "ref": "13:30",
+     "contiene": [
+      "luego salió; y era ya de noche"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "noche",
+    "de noche",
+    "la noche"
+   ],
+   "mostrar": "Noche"
+  },
+  {
+   "id": "JN13-F12",
+   "dif": "facil",
+   "ref": "Jn 13:34",
+   "pregunta": "¿Cuál es el mandamiento nuevo?",
+   "explicacion": "La medida es el amor de Jesús.",
+   "verificar": [
+    {
+     "ref": "13:34",
+     "contiene": [
+      "Un mandamiento nuevo os doy: Que os améis unos a otros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Amarse unos a otros",
+    "Ayunar cada semana",
+    "Subir a Jerusalén",
+    "Repartir los bienes"
+   ]
+  },
+  {
+   "id": "JN13-F13",
+   "dif": "facil",
+   "ref": "Jn 13:37",
+   "pregunta": "¿Qué ofreció un discípulo poner por Jesús?",
+   "explicacion": "Jesús le anunció otra cosa.",
+   "verificar": [
+    {
+     "ref": "13:37",
+     "contiene": [
+      "Mi vida pondré por ti"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su vida",
+    "Su barca",
+    "Su casa",
+    "Su espada"
+   ]
+  },
+  {
+   "id": "JN13-F14",
+   "dif": "facil",
+   "ref": "Jn 13:38",
+   "pregunta": "¿Qué animal no cantaría antes de las tres negaciones?",
+   "explicacion": "Se lo dijo Jesús a su discípulo.",
+   "verificar": [
+    {
+     "ref": "13:38",
+     "contiene": [
+      "No cantará el gallo, sin que me hayas negado tres veces"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El gallo",
+    "La tórtola",
+    "El cuervo",
+    "El gorrión"
+   ]
+  },
+  {
+   "id": "JN13-D01",
+   "dif": "dificil",
+   "ref": "Jn 13:2",
+   "pregunta": "¿Quién puso en el corazón del traidor la idea de entregar a Jesús?",
+   "explicacion": "Ocurrió ya durante la cena.",
+   "verificar": [
+    {
+     "ref": "13:2",
+     "contiene": [
+      "el diablo ya había puesto en el corazón de Judas Iscariote"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El diablo",
+    "Caifás",
+    "Pilato",
+    "Un fariseo"
+   ]
+  },
+  {
+   "id": "JN13-D02",
+   "dif": "dificil",
+   "ref": "Jn 13:5",
+   "pregunta": "¿En qué recipiente puso Jesús el agua? (una palabra)",
+   "explicacion": "Después secó con la toalla.",
+   "verificar": [
+    {
+     "ref": "13:5",
+     "contiene": [
+      "Luego puso agua en un lebrillo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "lebrillo",
+    "un lebrillo",
+    "en un lebrillo"
+   ],
+   "mostrar": "Lebrillo"
+  },
+  {
+   "id": "JN13-D03",
+   "dif": "dificil",
+   "ref": "Jn 13:7",
+   "pregunta": "¿Cuándo entendería Pedro lo que hacía Jesús?",
+   "explicacion": "En ese momento no lo comprendía.",
+   "verificar": [
+    {
+     "ref": "13:7",
+     "contiene": [
+      "tú no lo comprendes ahora; mas lo entenderás después"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Después",
+    "Al instante",
+    "Nunca",
+    "Al amanecer"
+   ]
+  },
+  {
+   "id": "JN13-D04",
+   "dif": "dificil",
+   "ref": "Jn 13:8",
+   "pregunta": "¿Qué no tendría el discípulo si Jesús no lo lavaba?",
+   "explicacion": "Entonces pidió que lo lavara más.",
+   "verificar": [
+    {
+     "ref": "13:8",
+     "contiene": [
+      "Si no te lavare, no tendrás parte conmigo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Parte con él",
+    "Lugar en la mesa",
+    "Permiso para hablar",
+    "Perdón de los demás"
+   ]
+  },
+  {
+   "id": "JN13-D05",
+   "dif": "dificil",
+   "ref": "Jn 13:9",
+   "pregunta": "¿Qué más pidió el discípulo que le lavara Jesús?",
+   "explicacion": "Pasó de negarse a pedir más.",
+   "verificar": [
+    {
+     "ref": "13:9",
+     "contiene": [
+      "no sólo mis pies, sino también las manos y la cabeza"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las manos y la cabeza",
+    "El manto y el calzado",
+    "Los ojos y la boca",
+    "La espalda y el pecho"
+   ]
+  },
+  {
+   "id": "JN13-D06",
+   "dif": "dificil",
+   "ref": "Jn 13:10",
+   "pregunta": "¿Quiénes estaban limpios, según Jesús?",
+   "explicacion": "Sabía quién lo iba a entregar.",
+   "verificar": [
+    {
+     "ref": "13:10",
+     "contiene": [
+      "y vosotros limpios estáis, aunque no todos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los discípulos, aunque no todos",
+    "Todos sin excepción",
+    "Solo Juan",
+    "Ninguno de ellos"
+   ]
+  },
+  {
+   "id": "JN13-D07",
+   "dif": "dificil",
+   "ref": "Jn 13:18",
+   "pregunta": "¿Qué levantó contra Jesús el que comía pan con él, según la Escritura?",
+   "explicacion": "Tenía que cumplirse lo escrito.",
+   "verificar": [
+    {
+     "ref": "13:18",
+     "contiene": [
+      "El que come pan conmigo, levantó contra mí su calcañar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su calcañar",
+    "Su mano",
+    "Su voz",
+    "Su vara"
+   ]
+  },
+  {
+   "id": "JN13-D08",
+   "dif": "dificil",
+   "ref": "Jn 13:20",
+   "pregunta": "¿A quién recibe el que recibe a un enviado de Jesús?",
+   "explicacion": "Y recibe también al que lo envió.",
+   "verificar": [
+    {
+     "ref": "13:20",
+     "contiene": [
+      "El que recibe al que yo enviare, me recibe a mí"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A Jesús",
+    "A un profeta",
+    "A un ángel",
+    "A un rey"
+   ]
+  },
+  {
+   "id": "JN13-D09",
+   "dif": "dificil",
+   "ref": "Jn 13:23",
+   "pregunta": "¿Quién estaba recostado al lado de Jesús?",
+   "explicacion": "El evangelio no da su nombre.",
+   "verificar": [
+    {
+     "ref": "13:23",
+     "contiene": [
+      "uno de sus discípulos, al cual Jesús amaba, estaba recostado al lado de Jesús"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El discípulo a quien él amaba",
+    "El dueño de la casa",
+    "El hermano de Andrés",
+    "El más anciano"
+   ]
+  },
+  {
+   "id": "JN13-D10",
+   "dif": "dificil",
+   "ref": "Jn 13:24",
+   "pregunta": "¿Quién hizo señas para que preguntasen a Jesús por el traidor?",
+   "explicacion": "Se las hizo al que estaba más cerca.",
+   "verificar": [
+    {
+     "ref": "13:24",
+     "contiene": [
+      "A éste, pues, hizo señas Simón Pedro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Simón Pedro",
+    "Felipe",
+    "Tadeo",
+    "Mateo"
+   ]
+  },
+  {
+   "id": "JN13-D11",
+   "dif": "dificil",
+   "ref": "Jn 13:29",
+   "pregunta": "¿Por qué pensaron algunos que Jesús mandaba comprar algo?",
+   "explicacion": "También pensaron en los pobres.",
+   "verificar": [
+    {
+     "ref": "13:29",
+     "contiene": [
+      "puesto que Judas tenía la bolsa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El discípulo tenía la bolsa",
+    "Faltaba el vino",
+    "Era día de mercado",
+    "Había invitados"
+   ]
+  },
+  {
+   "id": "JN13-D12",
+   "dif": "dificil",
+   "ref": "Jn 13:31",
+   "pregunta": "¿Quién fue glorificado, según Jesús, cuando salió el traidor?",
+   "explicacion": "Dios es glorificado en él.",
+   "verificar": [
+    {
+     "ref": "13:31",
+     "contiene": [
+      "Ahora es glorificado el Hijo del Hombre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El Hijo del Hombre",
+    "El rey David",
+    "El pueblo de Israel",
+    "El profeta Elías"
+   ]
+  },
+  {
+   "id": "JN13-D13",
+   "dif": "dificil",
+   "ref": "Jn 13:33",
+   "pregunta": "¿Con qué palabra cariñosa se dirigió Jesús a los discípulos?",
+   "explicacion": "Les dijo que estaría poco tiempo con ellos.",
+   "verificar": [
+    {
+     "ref": "13:33",
+     "contiene": [
+      "Hijitos, aún estaré con vosotros un poco"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hijitos",
+    "Ovejitas",
+    "Hermanos míos",
+    "Pequeñuelos"
+   ]
+  },
+  {
+   "id": "JN13-D14",
+   "dif": "dificil",
+   "ref": "Jn 13:35",
+   "pregunta": "¿Cómo conocerán todos a los discípulos de Jesús?",
+   "explicacion": "Tiene que ver con el mandamiento nuevo.",
+   "verificar": [
+    {
+     "ref": "13:35",
+     "contiene": [
+      "si tuviereis amor los unos con los otros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por el amor entre ellos",
+    "Por su vestido",
+    "Por sus largas oraciones",
+    "Por su saludo"
+   ]
+  }
+ ]
+}

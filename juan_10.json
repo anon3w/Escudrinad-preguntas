@@ -1,0 +1,690 @@
+{
+ "libro": "Juan",
+ "nivel": "Juan 10",
+ "titulo": "El buen pastor",
+ "capitulos": [
+  10
+ ],
+ "preguntas": [
+  {
+   "id": "JN10-F01",
+   "dif": "facil",
+   "ref": "Jn 10:1",
+   "pregunta": "¿Qué es el que entra en el redil por otra parte?",
+   "explicacion": "No usa la entrada.",
+   "verificar": [
+    {
+     "ref": "10:1",
+     "contiene": [
+      "sino que sube por otra parte, ése es ladrón y salteador"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ladrón y salteador",
+    "Pastor",
+    "Portero",
+    "Dueño"
+   ]
+  },
+  {
+   "id": "JN10-F02",
+   "dif": "facil",
+   "ref": "Jn 10:3",
+   "pregunta": "¿Cómo llama el pastor a sus ovejas?",
+   "explicacion": "Después las saca fuera.",
+   "verificar": [
+    {
+     "ref": "10:3",
+     "contiene": [
+      "y a sus ovejas llama por nombre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por nombre",
+    "Con una flauta",
+    "Con una campana",
+    "Por número"
+   ]
+  },
+  {
+   "id": "JN10-F03",
+   "dif": "facil",
+   "ref": "Jn 10:4",
+   "pregunta": "¿Por qué siguen las ovejas al pastor?",
+   "explicacion": "Él va delante de ellas.",
+   "verificar": [
+    {
+     "ref": "10:4",
+     "contiene": [
+      "las ovejas le siguen, porque conocen su voz"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Conocen su voz",
+    "Lleva comida",
+    "Tienen miedo",
+    "Ven su vara"
+   ]
+  },
+  {
+   "id": "JN10-F04",
+   "dif": "facil",
+   "ref": "Jn 10:5",
+   "pregunta": "¿Qué harán las ovejas ante un extraño?",
+   "explicacion": "No reconocen al que las llama.",
+   "verificar": [
+    {
+     "ref": "10:5",
+     "contiene": [
+      "Mas al extraño no seguirán, sino huirán de él"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Huir",
+    "Seguirlo",
+    "Dormirse",
+    "Rodearlo"
+   ]
+  },
+  {
+   "id": "JN10-F05",
+   "dif": "facil",
+   "ref": "Jn 10:9",
+   "pregunta": "¿Qué será el que entre por Jesús, la puerta?",
+   "explicacion": "Entrará, saldrá y hallará pastos.",
+   "verificar": [
+    {
+     "ref": "10:9",
+     "contiene": [
+      "Yo soy la puerta; el que por mí entrare, será salvo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Salvo",
+    "Rico",
+    "Juez",
+    "Pastor"
+   ]
+  },
+  {
+   "id": "JN10-F06",
+   "dif": "facil",
+   "ref": "Jn 10:10",
+   "pregunta": "¿Para qué vino Jesús?",
+   "explicacion": "El ladrón hace lo contrario.",
+   "verificar": [
+    {
+     "ref": "10:10",
+     "contiene": [
+      "yo he venido para que tengan vida, y para que la tengan en abundancia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para que tengan vida en abundancia",
+    "Para contar el rebaño",
+    "Para cerrar el redil",
+    "Para castigar a los extraños"
+   ]
+  },
+  {
+   "id": "JN10-F07",
+   "dif": "facil",
+   "ref": "Jn 10:11",
+   "pregunta": "¿Qué da el buen pastor por las ovejas?",
+   "explicacion": "Jesús hablaba de sí mismo.",
+   "verificar": [
+    {
+     "ref": "10:11",
+     "contiene": [
+      "el buen pastor su vida da por las ovejas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su vida",
+    "Su manto",
+    "Su casa",
+    "Su dinero"
+   ]
+  },
+  {
+   "id": "JN10-F08",
+   "dif": "facil",
+   "ref": "Jn 10:12",
+   "pregunta": "¿Qué animal arrebata y dispersa las ovejas? (una palabra)",
+   "explicacion": "El asalariado huye al verlo.",
+   "verificar": [
+    {
+     "ref": "10:12",
+     "contiene": [
+      "y el lobo arrebata las ovejas y las dispersa"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "lobo",
+    "el lobo"
+   ],
+   "mostrar": "Lobo"
+  },
+  {
+   "id": "JN10-F09",
+   "dif": "facil",
+   "ref": "Jn 10:13",
+   "pregunta": "¿Quién huye porque no le importan las ovejas?",
+   "explicacion": "No son suyas.",
+   "verificar": [
+    {
+     "ref": "10:13",
+     "contiene": [
+      "Así que el asalariado huye, porque es asalariado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El asalariado",
+    "El portero",
+    "El dueño",
+    "El hijo del pastor"
+   ]
+  },
+  {
+   "id": "JN10-F10",
+   "dif": "facil",
+   "ref": "Jn 10:16",
+   "pregunta": "¿Qué habrá cuando Jesús traiga a sus otras ovejas?",
+   "explicacion": "También ellas oirán su voz.",
+   "verificar": [
+    {
+     "ref": "10:16",
+     "contiene": [
+      "y habrá un rebaño, y un pastor"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un rebaño y un pastor",
+    "Dos rebaños distintos",
+    "Doce rediles",
+    "Un gran mercado"
+   ]
+  },
+  {
+   "id": "JN10-F11",
+   "dif": "facil",
+   "ref": "Jn 10:18",
+   "pregunta": "¿Quién puede quitarle a Jesús lo que él entrega de sí mismo?",
+   "explicacion": "Tiene poder para volverla a tomar.",
+   "verificar": [
+    {
+     "ref": "10:18",
+     "contiene": [
+      "Nadie me la quita, sino que yo de mí mismo la pongo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Nadie",
+    "Los romanos",
+    "El lobo",
+    "Los sacerdotes"
+   ]
+  },
+  {
+   "id": "JN10-F12",
+   "dif": "facil",
+   "ref": "Jn 10:28",
+   "pregunta": "¿Qué da Jesús a los que oyen su voz?",
+   "explicacion": "No perecerán jamás.",
+   "verificar": [
+    {
+     "ref": "10:28",
+     "contiene": [
+      "y yo les doy vida eterna; y no perecerán jamás"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Vida eterna",
+    "Muchas tierras",
+    "Fama",
+    "Descanso por un año"
+   ]
+  },
+  {
+   "id": "JN10-F13",
+   "dif": "facil",
+   "ref": "Jn 10:30",
+   "pregunta": "¿Qué dijo Jesús de él y del Padre?",
+   "explicacion": "Los judíos se indignaron.",
+   "verificar": [
+    {
+     "ref": "10:30",
+     "contiene": [
+      "Yo y el Padre uno somos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que son uno",
+    "Que están lejos",
+    "Que se verán pronto",
+    "Que hablan poco"
+   ]
+  },
+  {
+   "id": "JN10-F14",
+   "dif": "facil",
+   "ref": "Jn 10:31",
+   "pregunta": "¿Qué tomaron los judíos contra Jesús?",
+   "explicacion": "No era la primera vez.",
+   "verificar": [
+    {
+     "ref": "10:31",
+     "contiene": [
+      "volvieron a tomar piedras para apedrearle"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Piedras",
+    "Espadas",
+    "Palos",
+    "Cuerdas"
+   ]
+  },
+  {
+   "id": "JN10-F15",
+   "dif": "facil",
+   "ref": "Jn 10:39",
+   "pregunta": "¿Qué ocurrió cuando procuraron prender a Jesús?",
+   "explicacion": "Después cruzó el Jordán.",
+   "verificar": [
+    {
+     "ref": "10:39",
+     "contiene": [
+      "Procuraron otra vez prenderle, pero él se escapó de sus manos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Escapó de sus manos",
+    "Se entregó",
+    "Lo defendió Pedro",
+    "Lo ataron"
+   ]
+  },
+  {
+   "id": "JN10-D01",
+   "dif": "dificil",
+   "ref": "Jn 10:3",
+   "pregunta": "¿Quién abre al pastor?",
+   "explicacion": "Las ovejas oyen entonces su voz.",
+   "verificar": [
+    {
+     "ref": "10:3",
+     "contiene": [
+      "A éste abre el portero"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El portero",
+    "El asalariado",
+    "El dueño del campo",
+    "Un siervo joven"
+   ]
+  },
+  {
+   "id": "JN10-D02",
+   "dif": "dificil",
+   "ref": "Jn 10:6",
+   "pregunta": "¿Cómo llama el evangelista a esta enseñanza de Jesús?",
+   "explicacion": "Los oyentes no la entendieron.",
+   "verificar": [
+    {
+     "ref": "10:6",
+     "contiene": [
+      "Esta alegoría les dijo Jesús"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Alegoría",
+    "Proverbio",
+    "Cántico",
+    "Profecía"
+   ]
+  },
+  {
+   "id": "JN10-D03",
+   "dif": "dificil",
+   "ref": "Jn 10:9",
+   "pregunta": "¿Qué hallará el que entre por Jesús, además de salvación?",
+   "explicacion": "Entrará y saldrá.",
+   "verificar": [
+    {
+     "ref": "10:9",
+     "contiene": [
+      "y entrará, y saldrá, y hallará pastos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Pastos",
+    "Oro",
+    "Leña",
+    "Un pozo"
+   ]
+  },
+  {
+   "id": "JN10-D04",
+   "dif": "dificil",
+   "ref": "Jn 10:10",
+   "pregunta": "¿A qué viene el ladrón, además de a hurtar y matar?",
+   "explicacion": "Jesús viene a lo contrario.",
+   "verificar": [
+    {
+     "ref": "10:10",
+     "contiene": [
+      "no viene sino para hurtar y matar y destruir"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A destruir",
+    "A dormir",
+    "A engañar al portero",
+    "A contar las ovejas"
+   ]
+  },
+  {
+   "id": "JN10-D05",
+   "dif": "dificil",
+   "ref": "Jn 10:17",
+   "pregunta": "¿Por qué ama el Padre a Jesús, según este pasaje?",
+   "explicacion": "La pone para volverla a tomar.",
+   "verificar": [
+    {
+     "ref": "10:17",
+     "contiene": [
+      "Por eso me ama el Padre, porque yo pongo mi vida"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque pone su vida",
+    "Porque ayuna mucho",
+    "Porque guarda el templo",
+    "Porque enseña de noche"
+   ]
+  },
+  {
+   "id": "JN10-D06",
+   "dif": "dificil",
+   "ref": "Jn 10:20",
+   "pregunta": "¿Qué decían muchos judíos para no oír a Jesús?",
+   "explicacion": "Lo acusaron de tener demonio.",
+   "verificar": [
+    {
+     "ref": "10:20",
+     "contiene": [
+      "Demonio tiene, y está fuera de sí; ¿por qué le oís?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que estaba fuera de sí",
+    "Que hablaba muy bajo",
+    "Que era muy joven",
+    "Que venía de lejos"
+   ]
+  },
+  {
+   "id": "JN10-D07",
+   "dif": "dificil",
+   "ref": "Jn 10:21",
+   "pregunta": "¿Qué obra de Jesús recordaron los que lo defendían?",
+   "explicacion": "Decían que un demonio no podría hacerla.",
+   "verificar": [
+    {
+     "ref": "10:21",
+     "contiene": [
+      "¿Puede acaso el demonio abrir los ojos de los ciegos?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Abrir los ojos de los ciegos",
+    "Multiplicar los panes",
+    "Calmar el mar",
+    "Limpiar el templo"
+   ]
+  },
+  {
+   "id": "JN10-D08",
+   "dif": "dificil",
+   "ref": "Jn 10:22",
+   "pregunta": "¿Qué fiesta se celebraba en Jerusalén?",
+   "explicacion": "Hacía frío en aquella época.",
+   "verificar": [
+    {
+     "ref": "10:22",
+     "contiene": [
+      "Celebrábase en Jerusalén la fiesta de la dedicación"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La de la dedicación",
+    "La de los tabernáculos",
+    "La de Pentecostés",
+    "La de las trompetas"
+   ]
+  },
+  {
+   "id": "JN10-D09",
+   "dif": "dificil",
+   "ref": "Jn 10:22",
+   "pregunta": "¿Qué estación del año era cuando Jesús andaba por el templo? (una palabra)",
+   "explicacion": "Se celebraba una fiesta en Jerusalén.",
+   "verificar": [
+    {
+     "ref": "10:22",
+     "contiene": [
+      "la fiesta de la dedicación. Era invierno"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "invierno",
+    "el invierno"
+   ],
+   "mostrar": "Invierno"
+  },
+  {
+   "id": "JN10-D10",
+   "dif": "dificil",
+   "ref": "Jn 10:23",
+   "pregunta": "¿Por qué lugar del templo andaba Jesús?",
+   "explicacion": "Allí lo rodearon.",
+   "verificar": [
+    {
+     "ref": "10:23",
+     "contiene": [
+      "Jesús andaba en el templo por el pórtico de Salomón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por el pórtico de Salomón",
+    "Por la puerta Hermosa",
+    "Por el lugar santísimo",
+    "Por el atrio de las mujeres"
+   ]
+  },
+  {
+   "id": "JN10-D11",
+   "dif": "dificil",
+   "ref": "Jn 10:24",
+   "pregunta": "¿Qué exigieron a Jesús los que lo rodearon?",
+   "explicacion": "Querían que hablara abiertamente.",
+   "verificar": [
+    {
+     "ref": "10:24",
+     "contiene": [
+      "Si tú eres el Cristo, dínoslo abiertamente"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que dijera si era el Cristo",
+    "Que mostrara sus manos",
+    "Que saliera del templo",
+    "Que pagara el tributo"
+   ]
+  },
+  {
+   "id": "JN10-D12",
+   "dif": "dificil",
+   "ref": "Jn 10:26",
+   "pregunta": "¿Por qué no creían aquellos judíos, según Jesús?",
+   "explicacion": "Ya se lo había dicho.",
+   "verificar": [
+    {
+     "ref": "10:26",
+     "contiene": [
+      "vosotros no creéis, porque no sois de mis ovejas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No eran de sus ovejas",
+    "No habían visto señales",
+    "No sabían leer",
+    "No eran de Jerusalén"
+   ]
+  },
+  {
+   "id": "JN10-D13",
+   "dif": "dificil",
+   "ref": "Jn 10:33",
+   "pregunta": "¿De qué acusaron a Jesús los que querían apedrearlo?",
+   "explicacion": "Dijeron que se hacía Dios.",
+   "verificar": [
+    {
+     "ref": "10:33",
+     "contiene": [
+      "no te apedreamos, sino por la blasfemia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De blasfemia",
+    "De robo",
+    "De mentir a César",
+    "De no ayunar"
+   ]
+  },
+  {
+   "id": "JN10-D14",
+   "dif": "dificil",
+   "ref": "Jn 10:34",
+   "pregunta": "¿Qué palabra de la ley citó Jesús para responder?",
+   "explicacion": "La Escritura no puede ser quebrantada.",
+   "verificar": [
+    {
+     "ref": "10:34",
+     "contiene": [
+      "Yo dije, dioses sois"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "«Dioses sois»",
+    "«Sed santos»",
+    "«No robarás»",
+    "«Oye, Israel»"
+   ]
+  },
+  {
+   "id": "JN10-D15",
+   "dif": "dificil",
+   "ref": "Jn 10:40",
+   "pregunta": "¿Al lugar de quién se fue Jesús, al otro lado del Jordán?",
+   "explicacion": "Se quedó allí un tiempo.",
+   "verificar": [
+    {
+     "ref": "10:40",
+     "contiene": [
+      "al lugar donde primero había estado bautizando Juan"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al de los primeros bautismos de Juan",
+    "Al de la tumba de Moisés",
+    "Al de la casa de Eliseo",
+    "Al del altar de Josué"
+   ]
+  },
+  {
+   "id": "JN10-D16",
+   "dif": "dificil",
+   "ref": "Jn 10:41",
+   "pregunta": "¿Qué decía la gente que Juan no había hecho?",
+   "explicacion": "Pero reconocían que dijo la verdad sobre Jesús.",
+   "verificar": [
+    {
+     "ref": "10:41",
+     "contiene": [
+      "Juan, a la verdad, ninguna señal hizo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ninguna señal",
+    "Ningún discípulo",
+    "Ningún viaje",
+    "Ninguna oración"
+   ]
+  }
+ ]
+}
