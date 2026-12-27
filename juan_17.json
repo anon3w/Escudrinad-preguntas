@@ -1,0 +1,471 @@
+{
+ "libro": "Juan",
+ "nivel": "Juan 17",
+ "titulo": "Jesús ora por sus discípulos",
+ "capitulos": [
+  17
+ ],
+ "preguntas": [
+  {
+   "id": "JN17-F01",
+   "dif": "facil",
+   "ref": "Jn 17:1",
+   "pregunta": "¿Adónde levantó Jesús los ojos al orar?",
+   "explicacion": "Dijo que la hora había llegado.",
+   "verificar": [
+    {
+     "ref": "17:1",
+     "contiene": [
+      "levantando los ojos al cielo, dijo: Padre, la hora ha llegado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al cielo",
+    "Al templo",
+    "A los montes",
+    "A sus discípulos"
+   ]
+  },
+  {
+   "id": "JN17-F02",
+   "dif": "facil",
+   "ref": "Jn 17:3",
+   "pregunta": "¿Qué es la vida eterna, según esta oración?",
+   "explicacion": "Jesús habla del único Dios verdadero.",
+   "verificar": [
+    {
+     "ref": "17:3",
+     "contiene": [
+      "que te conozcan a ti, el único Dios verdadero, y a Jesucristo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Conocer a Dios y a Jesucristo",
+    "Vivir muchos años",
+    "Guardar las fiestas",
+    "No enfermar nunca"
+   ]
+  },
+  {
+   "id": "JN17-F03",
+   "dif": "facil",
+   "ref": "Jn 17:4",
+   "pregunta": "¿Qué había acabado Jesús en la tierra?",
+   "explicacion": "Con ello glorificó al Padre.",
+   "verificar": [
+    {
+     "ref": "17:4",
+     "contiene": [
+      "he acabado la obra que me diste que hiciese"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La obra que el Padre le dio",
+    "La lectura de la ley",
+    "La edificación del templo",
+    "Un ayuno de siete días"
+   ]
+  },
+  {
+   "id": "JN17-F04",
+   "dif": "facil",
+   "ref": "Jn 17:9",
+   "pregunta": "¿Por quiénes dijo Jesús que rogaba?",
+   "explicacion": "No rogaba en ese momento por el mundo.",
+   "verificar": [
+    {
+     "ref": "17:9",
+     "contiene": [
+      "no ruego por el mundo, sino por los que me diste"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por los que el Padre le dio",
+    "Por los gobernantes",
+    "Por los soldados",
+    "Por los sacerdotes"
+   ]
+  },
+  {
+   "id": "JN17-F05",
+   "dif": "facil",
+   "ref": "Jn 17:12",
+   "pregunta": "¿Quién se perdió de los que Jesús guardaba?",
+   "explicacion": "Se cumplió la Escritura.",
+   "verificar": [
+    {
+     "ref": "17:12",
+     "contiene": [
+      "ninguno de ellos se perdió, sino el hijo de perdición"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El hijo de perdición",
+    "El hijo pródigo",
+    "El hijo del trueno",
+    "El hijo de la viuda"
+   ]
+  },
+  {
+   "id": "JN17-F06",
+   "dif": "facil",
+   "ref": "Jn 17:14",
+   "pregunta": "¿Qué hizo el mundo con los que recibieron la palabra?",
+   "explicacion": "No pertenecen a él.",
+   "verificar": [
+    {
+     "ref": "17:14",
+     "contiene": [
+      "Yo les he dado tu palabra; y el mundo los aborreció"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los aborreció",
+    "Los honró",
+    "Los olvidó",
+    "Los coronó"
+   ]
+  },
+  {
+   "id": "JN17-F07",
+   "dif": "facil",
+   "ref": "Jn 17:15",
+   "pregunta": "¿De qué pidió Jesús que fueran guardados los suyos?",
+   "explicacion": "No pidió que los sacaran de donde estaban.",
+   "verificar": [
+    {
+     "ref": "17:15",
+     "contiene": [
+      "No ruego que los quites del mundo, sino que los guardes del mal"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Del mal",
+    "Del frío",
+    "Del trabajo",
+    "De los viajes"
+   ]
+  },
+  {
+   "id": "JN17-F08",
+   "dif": "facil",
+   "ref": "Jn 17:17",
+   "pregunta": "¿Qué es la palabra del Padre, según Jesús? (una palabra)",
+   "explicacion": "Con ella pidió santificar a los suyos.",
+   "verificar": [
+    {
+     "ref": "17:17",
+     "contiene": [
+      "Santifícalos en tu verdad; tu palabra es verdad"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "verdad",
+    "la verdad"
+   ],
+   "mostrar": "Verdad"
+  },
+  {
+   "id": "JN17-F09",
+   "dif": "facil",
+   "ref": "Jn 17:20",
+   "pregunta": "¿Por quiénes más pidió Jesús, además de por los que estaban con él?",
+   "explicacion": "Creerían por medio de la palabra de ellos.",
+   "verificar": [
+    {
+     "ref": "17:20",
+     "contiene": [
+      "también por los que han de creer en mí por la palabra de ellos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por los que creerían después",
+    "Por los profetas antiguos",
+    "Por los reyes de Israel",
+    "Por los ángeles"
+   ]
+  },
+  {
+   "id": "JN17-F10",
+   "dif": "facil",
+   "ref": "Jn 17:21",
+   "pregunta": "¿Qué deseaba Jesús para todos los creyentes?",
+   "explicacion": "Así el mundo creería.",
+   "verificar": [
+    {
+     "ref": "17:21",
+     "contiene": [
+      "para que todos sean uno; como tú, oh Padre, en mí"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que fueran uno",
+    "Que fueran ricos",
+    "Que fueran sacerdotes",
+    "Que vivieran juntos en Jerusalén"
+   ]
+  },
+  {
+   "id": "JN17-D01",
+   "dif": "dificil",
+   "ref": "Jn 17:2",
+   "pregunta": "¿Sobre qué recibió Jesús potestad?",
+   "explicacion": "La recibió para dar vida eterna.",
+   "verificar": [
+    {
+     "ref": "17:2",
+     "contiene": [
+      "como le has dado potestad sobre toda carne"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sobre toda carne",
+    "Sobre los mares",
+    "Sobre los reyes de Judá",
+    "Sobre las estrellas"
+   ]
+  },
+  {
+   "id": "JN17-D02",
+   "dif": "dificil",
+   "ref": "Jn 17:5",
+   "pregunta": "¿Desde cuándo tuvo Jesús gloria junto al Padre?",
+   "explicacion": "Pidió volver a tenerla a su lado.",
+   "verificar": [
+    {
+     "ref": "17:5",
+     "contiene": [
+      "con aquella gloria que tuve contigo antes que el mundo fuese"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Desde antes que el mundo fuese",
+    "Desde su bautismo",
+    "Desde los días de Moisés",
+    "Desde su nacimiento"
+   ]
+  },
+  {
+   "id": "JN17-D03",
+   "dif": "dificil",
+   "ref": "Jn 17:6",
+   "pregunta": "¿Qué manifestó Jesús a los que el Padre le dio?",
+   "explicacion": "Ellos guardaron la palabra.",
+   "verificar": [
+    {
+     "ref": "17:6",
+     "contiene": [
+      "He manifestado tu nombre a los hombres que del mundo me diste"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El nombre del Padre",
+    "El día del juicio",
+    "El camino a Roma",
+    "Los secretos de los reyes"
+   ]
+  },
+  {
+   "id": "JN17-D04",
+   "dif": "dificil",
+   "ref": "Jn 17:11",
+   "pregunta": "¿Con qué título se dirige Jesús a Dios al pedir que los guarde?",
+   "explicacion": "Los discípulos se quedaban en el mundo.",
+   "verificar": [
+    {
+     "ref": "17:11",
+     "contiene": [
+      "Padre santo, a los que me has dado, guárdalos en tu nombre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Padre santo",
+    "Señor de los ejércitos",
+    "Rey de gloria",
+    "Juez de vivos"
+   ]
+  },
+  {
+   "id": "JN17-D05",
+   "dif": "dificil",
+   "ref": "Jn 17:13",
+   "pregunta": "¿Qué quería Jesús que los suyos tuvieran cumplido en sí mismos?",
+   "explicacion": "Por eso hablaba así antes de irse.",
+   "verificar": [
+    {
+     "ref": "17:13",
+     "contiene": [
+      "para que tengan mi gozo cumplido en sí mismos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su gozo",
+    "Su descanso",
+    "Su herencia",
+    "Su voto"
+   ]
+  },
+  {
+   "id": "JN17-D06",
+   "dif": "dificil",
+   "ref": "Jn 17:18",
+   "pregunta": "¿Qué hizo Jesús con los suyos, igual que el Padre con él?",
+   "explicacion": "Hay un paralelo entre los dos envíos.",
+   "verificar": [
+    {
+     "ref": "17:18",
+     "contiene": [
+      "Como tú me enviaste al mundo, así yo los he enviado al mundo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Enviarlos al mundo",
+    "Llevarlos al desierto",
+    "Ungirlos con aceite",
+    "Ponerles otro nombre"
+   ]
+  },
+  {
+   "id": "JN17-D07",
+   "dif": "dificil",
+   "ref": "Jn 17:19",
+   "pregunta": "¿Para qué se santificaba Jesús a sí mismo?",
+   "explicacion": "Lo hacía por los suyos.",
+   "verificar": [
+    {
+     "ref": "17:19",
+     "contiene": [
+      "yo me santifico a mí mismo, para que también ellos sean santificados"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para que ellos fueran santificados",
+    "Para entrar en el templo",
+    "Para celebrar la fiesta",
+    "Para cumplir un voto"
+   ]
+  },
+  {
+   "id": "JN17-D08",
+   "dif": "dificil",
+   "ref": "Jn 17:22",
+   "pregunta": "¿Qué había dado Jesús a los suyos, recibido del Padre?",
+   "explicacion": "Era para que hubiese unidad.",
+   "verificar": [
+    {
+     "ref": "17:22",
+     "contiene": [
+      "La gloria que me diste, yo les he dado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La gloria",
+    "El trono",
+    "La espada",
+    "El sello"
+   ]
+  },
+  {
+   "id": "JN17-D09",
+   "dif": "dificil",
+   "ref": "Jn 17:24",
+   "pregunta": "¿Dónde quería Jesús que estuvieran los que el Padre le dio?",
+   "explicacion": "Así verían su gloria.",
+   "verificar": [
+    {
+     "ref": "17:24",
+     "contiene": [
+      "quiero que donde yo estoy, también ellos estén conmigo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Donde él está",
+    "En Galilea",
+    "En el huerto",
+    "En el aposento alto"
+   ]
+  },
+  {
+   "id": "JN17-D10",
+   "dif": "dificil",
+   "ref": "Jn 17:25",
+   "pregunta": "¿Quién no ha conocido al Padre, según esta oración?",
+   "explicacion": "Jesús lo llama Padre justo.",
+   "verificar": [
+    {
+     "ref": "17:25",
+     "contiene": [
+      "Padre justo, el mundo no te ha conocido"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El mundo",
+    "Los discípulos",
+    "Los ángeles",
+    "Juan"
+   ]
+  },
+  {
+   "id": "JN17-D11",
+   "dif": "dificil",
+   "ref": "Jn 17:26",
+   "pregunta": "¿Qué quería Jesús que estuviera en los suyos?",
+   "explicacion": "Por eso seguiría dando a conocer su nombre.",
+   "verificar": [
+    {
+     "ref": "17:26",
+     "contiene": [
+      "para que el amor con que me has amado, esté en ellos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El amor del Padre",
+    "El temor de los reyes",
+    "El saber de los escribas",
+    "La fuerza de Sansón"
+   ]
+  }
+ ]
+}
