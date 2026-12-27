@@ -1,0 +1,929 @@
+{
+ "libro": "Lucas",
+ "nivel": "Lucas 6",
+ "titulo": "Los doce y el sermón en el llano",
+ "capitulos": [
+  6
+ ],
+ "preguntas": [
+  {
+   "id": "LC06-F01",
+   "dif": "facil",
+   "ref": "Lc 6:1",
+   "pregunta": "¿Qué arrancaban los discípulos en los sembrados?",
+   "explicacion": "Las restregaban con las manos y comían.",
+   "verificar": [
+    {
+     "ref": "6:1",
+     "contiene": [
+      "sus discípulos arrancaban espigas y comían"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Espigas",
+    "Uvas",
+    "Higos",
+    "Lentejas"
+   ]
+  },
+  {
+   "id": "LC06-F02",
+   "dif": "facil",
+   "ref": "Lc 6:3",
+   "pregunta": "¿Qué personaje puso Jesús como ejemplo de comer cuando tuvo hambre?",
+   "explicacion": "Entró en la casa de Dios con los que le acompañaban.",
+   "verificar": [
+    {
+     "ref": "6:3",
+     "contiene": [
+      "lo que hizo David cuando tuvo hambre"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "david",
+    "el rey david"
+   ],
+   "mostrar": "David"
+  },
+  {
+   "id": "LC06-F03",
+   "dif": "facil",
+   "ref": "Lc 6:5",
+   "pregunta": "¿De qué dijo Jesús que es Señor el Hijo del Hombre?",
+   "explicacion": "Respondía a la crítica de unos fariseos.",
+   "verificar": [
+    {
+     "ref": "6:5",
+     "contiene": [
+      "El Hijo del Hombre es Señor aun del día de reposo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Del día de reposo",
+    "De los sembrados",
+    "De la sinagoga",
+    "De los ayunos"
+   ]
+  },
+  {
+   "id": "LC06-F04",
+   "dif": "facil",
+   "ref": "Lc 6:6",
+   "pregunta": "¿Qué tenía seca el hombre de la sinagoga?",
+   "explicacion": "Jesús lo sanó en día de reposo.",
+   "verificar": [
+    {
+     "ref": "6:6",
+     "contiene": [
+      "un hombre que tenía seca la mano derecha"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La mano",
+    "La pierna",
+    "La lengua",
+    "El pie"
+   ]
+  },
+  {
+   "id": "LC06-F05",
+   "dif": "facil",
+   "ref": "Lc 6:10",
+   "pregunta": "¿Qué le mandó hacer Jesús para sanar al hombre de la sinagoga?",
+   "explicacion": "Obedeció y quedó restaurado.",
+   "verificar": [
+    {
+     "ref": "6:10",
+     "contiene": [
+      "Extiende tu mano"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Extender la mano",
+    "Lavarse",
+    "Tomar su lecho",
+    "Mostrarse al sacerdote"
+   ]
+  },
+  {
+   "id": "LC06-F06",
+   "dif": "facil",
+   "ref": "Lc 6:12",
+   "pregunta": "¿Qué hizo Jesús toda la noche en el monte?",
+   "explicacion": "Fue antes de elegir a los apóstoles.",
+   "verificar": [
+    {
+     "ref": "6:12",
+     "contiene": [
+      "pasó la noche orando a Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Orar",
+    "Dormir",
+    "Enseñar",
+    "Vigilar el camino"
+   ]
+  },
+  {
+   "id": "LC06-F07",
+   "dif": "facil",
+   "ref": "Lc 6:13",
+   "pregunta": "¿Cuántos discípulos escogió Jesús como apóstoles? (escribe el número)",
+   "explicacion": "Los eligió cuando se hizo de día.",
+   "verificar": [
+    {
+     "ref": "6:13",
+     "contiene": [
+      "escogió a doce de ellos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "doce",
+    "12"
+   ],
+   "mostrar": "Doce"
+  },
+  {
+   "id": "LC06-F08",
+   "dif": "facil",
+   "ref": "Lc 6:14",
+   "pregunta": "¿Qué nombre dio Jesús a Simón, hermano de Andrés?",
+   "explicacion": "Es el primero de la lista de apóstoles.",
+   "verificar": [
+    {
+     "ref": "6:14",
+     "contiene": [
+      "a Simón, a quien también llamó Pedro"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "pedro"
+   ],
+   "mostrar": "Pedro"
+  },
+  {
+   "id": "LC06-F09",
+   "dif": "facil",
+   "ref": "Lc 6:16",
+   "pregunta": "¿Qué apóstol llegó a ser el traidor?",
+   "explicacion": "Figura el último de la lista.",
+   "verificar": [
+    {
+     "ref": "6:16",
+     "contiene": [
+      "Judas Iscariote, que llegó a ser el traidor"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Judas Iscariote",
+    "Simón Zelote",
+    "Tomás",
+    "Bartolomé"
+   ]
+  },
+  {
+   "id": "LC06-F10",
+   "dif": "facil",
+   "ref": "Lc 6:20",
+   "pregunta": "¿De quiénes dijo Jesús que es el reino de Dios?",
+   "explicacion": "Es la primera de las bienaventuranzas de este sermón.",
+   "verificar": [
+    {
+     "ref": "6:20",
+     "contiene": [
+      "Bienaventurados vosotros los pobres, porque vuestro es el reino de Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De los pobres",
+    "De los sabios",
+    "De los reyes",
+    "De los ancianos"
+   ]
+  },
+  {
+   "id": "LC06-F11",
+   "dif": "facil",
+   "ref": "Lc 6:21",
+   "pregunta": "¿Qué les pasará a los que ahora lloran?",
+   "explicacion": "Jesús los llamó bienaventurados.",
+   "verificar": [
+    {
+     "ref": "6:21",
+     "contiene": [
+      "Bienaventurados los que ahora lloráis, porque reiréis"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Reirán",
+    "Serán olvidados",
+    "Gobernarán",
+    "Dormirán"
+   ]
+  },
+  {
+   "id": "LC06-F12",
+   "dif": "facil",
+   "ref": "Lc 6:27",
+   "pregunta": "¿A quiénes mandó amar Jesús, además de hacer bien a quienes nos aborrecen?",
+   "explicacion": "No basta con amar a los que nos aman.",
+   "verificar": [
+    {
+     "ref": "6:27",
+     "contiene": [
+      "Amad a vuestros enemigos, haced bien a los que os aborrecen"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los enemigos",
+    "A los gobernantes",
+    "A los maestros",
+    "A los viajeros"
+   ]
+  },
+  {
+   "id": "LC06-F13",
+   "dif": "facil",
+   "ref": "Lc 6:29",
+   "pregunta": "¿Qué hacer con quien te hiere en una mejilla?",
+   "explicacion": "Jesús enseñó a no devolver el mal.",
+   "verificar": [
+    {
+     "ref": "6:29",
+     "contiene": [
+      "preséntale también la otra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Presentarle también la otra",
+    "Llevarlo al juez",
+    "Devolverle el golpe",
+    "Huir a otra ciudad"
+   ]
+  },
+  {
+   "id": "LC06-F14",
+   "dif": "facil",
+   "ref": "Lc 6:31",
+   "pregunta": "¿Cómo debemos tratar a los demás?",
+   "explicacion": "Es una de las enseñanzas más conocidas de Jesús.",
+   "verificar": [
+    {
+     "ref": "6:31",
+     "contiene": [
+      "como queréis que hagan los hombres con vosotros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como queremos que nos traten",
+    "Según su riqueza",
+    "Como ellos nos tratan",
+    "Con temor y distancia"
+   ]
+  },
+  {
+   "id": "LC06-F15",
+   "dif": "facil",
+   "ref": "Lc 6:37",
+   "pregunta": "¿Qué les ocurrirá a los que perdonen?",
+   "explicacion": "Jesús también dijo que no juzgáramos.",
+   "verificar": [
+    {
+     "ref": "6:37",
+     "contiene": [
+      "perdonad, y seréis perdonados"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Serán perdonados",
+    "Serán enriquecidos",
+    "Serán temidos",
+    "Serán burlados"
+   ]
+  },
+  {
+   "id": "LC06-F16",
+   "dif": "facil",
+   "ref": "Lc 6:39",
+   "pregunta": "¿Dónde caerán los dos ciegos si uno guía al otro?",
+   "explicacion": "Jesús lo dijo como parábola.",
+   "verificar": [
+    {
+     "ref": "6:39",
+     "contiene": [
+      "¿No caerán ambos en el hoyo?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el hoyo",
+    "En el río",
+    "En la red",
+    "En el pozo de Jacob"
+   ]
+  },
+  {
+   "id": "LC06-F17",
+   "dif": "facil",
+   "ref": "Lc 6:41",
+   "pregunta": "¿Qué hay en el ojo del que mira la paja en el ajeno?",
+   "explicacion": "Primero debe sacarla.",
+   "verificar": [
+    {
+     "ref": "6:41",
+     "contiene": [
+      "no echas de ver la viga que está en tu propio ojo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Una viga",
+    "Una piedra",
+    "Una espina",
+    "Un velo"
+   ]
+  },
+  {
+   "id": "LC06-F18",
+   "dif": "facil",
+   "ref": "Lc 6:44",
+   "pregunta": "¿Por qué se conoce a cada árbol?",
+   "explicacion": "Así también se conoce a las personas.",
+   "verificar": [
+    {
+     "ref": "6:44",
+     "contiene": [
+      "cada árbol se conoce por su fruto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por su fruto",
+    "Por sus hojas",
+    "Por su altura",
+    "Por su sombra"
+   ]
+  },
+  {
+   "id": "LC06-F19",
+   "dif": "facil",
+   "ref": "Lc 6:45",
+   "pregunta": "¿De qué abundancia habla la boca?",
+   "explicacion": "El hombre bueno saca lo bueno de su tesoro.",
+   "verificar": [
+    {
+     "ref": "6:45",
+     "contiene": [
+      "de la abundancia del corazón habla la boca"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De la del corazón",
+    "De la de la mesa",
+    "De la de los bienes",
+    "De la de la ciencia"
+   ]
+  },
+  {
+   "id": "LC06-F20",
+   "dif": "facil",
+   "ref": "Lc 6:48",
+   "pregunta": "¿Sobre qué puso el fundamento el que oye y hace? (una palabra)",
+   "explicacion": "Cavó y ahondó antes de edificar.",
+   "verificar": [
+    {
+     "ref": "6:48",
+     "contiene": [
+      "puso el fundamento sobre la roca"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "roca",
+    "la roca",
+    "sobre la roca"
+   ],
+   "mostrar": "La roca"
+  },
+  {
+   "id": "LC06-F21",
+   "dif": "facil",
+   "ref": "Lc 6:49",
+   "pregunta": "¿Qué le ocurrió a la casa edificada sin fundamento?",
+   "explicacion": "Fue grande su ruina.",
+   "verificar": [
+    {
+     "ref": "6:49",
+     "contiene": [
+      "luego cayó, y fue grande la ruina de aquella casa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cayó",
+    "Se quemó",
+    "Resistió",
+    "Quedó vacía"
+   ]
+  },
+  {
+   "id": "LC06-D01",
+   "dif": "dificil",
+   "ref": "Lc 6:1",
+   "pregunta": "¿Cómo preparaban los discípulos las espigas antes de comerlas?",
+   "explicacion": "Unos fariseos les reprocharon hacerlo en día de reposo.",
+   "verificar": [
+    {
+     "ref": "6:1",
+     "contiene": [
+      "comían, restregándolas con las manos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Restregándolas con las manos",
+    "Tostándolas al fuego",
+    "Moliéndolas con piedras",
+    "Mojándolas en agua"
+   ]
+  },
+  {
+   "id": "LC06-D02",
+   "dif": "dificil",
+   "ref": "Lc 6:4",
+   "pregunta": "¿Qué panes comió David en la casa de Dios?",
+   "explicacion": "Solo a los sacerdotes les era lícito comerlos.",
+   "verificar": [
+    {
+     "ref": "6:4",
+     "contiene": [
+      "tomó los panes de la proposición"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los de la proposición",
+    "Los de las primicias",
+    "Los de la pascua",
+    "Los de cebada"
+   ]
+  },
+  {
+   "id": "LC06-D03",
+   "dif": "dificil",
+   "ref": "Lc 6:8",
+   "pregunta": "¿Dónde mandó Jesús ponerse al hombre al que iba a sanar en la sinagoga?",
+   "explicacion": "Así todos pudieron ver lo que hacía.",
+   "verificar": [
+    {
+     "ref": "6:8",
+     "contiene": [
+      "Levántate, y ponte en medio"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En medio",
+    "A su derecha",
+    "Junto a la puerta",
+    "Detrás de los escribas"
+   ]
+  },
+  {
+   "id": "LC06-D04",
+   "dif": "dificil",
+   "ref": "Lc 6:7",
+   "pregunta": "¿Para qué acechaban los escribas y fariseos a Jesús en la sinagoga?",
+   "explicacion": "Querían ver si sanaría en día de reposo.",
+   "verificar": [
+    {
+     "ref": "6:7",
+     "contiene": [
+      "a fin de hallar de qué acusarle"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para hallar de qué acusarle",
+    "Para pedirle una señal",
+    "Para aprender de él",
+    "Para hacerle rey"
+   ]
+  },
+  {
+   "id": "LC06-D05",
+   "dif": "dificil",
+   "ref": "Lc 6:11",
+   "pregunta": "¿De qué se llenaron los adversarios al ver sanada la mano?",
+   "explicacion": "Hablaban de qué podrían hacer contra él.",
+   "verificar": [
+    {
+     "ref": "6:11",
+     "contiene": [
+      "ellos se llenaron de furor"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De furor",
+    "De alegría",
+    "De vergüenza",
+    "De compasión"
+   ]
+  },
+  {
+   "id": "LC06-D06",
+   "dif": "dificil",
+   "ref": "Lc 6:15",
+   "pregunta": "¿Qué sobrenombre llevaba el segundo Simón de la lista de apóstoles?",
+   "explicacion": "Se distingue así del hermano de Andrés.",
+   "verificar": [
+    {
+     "ref": "6:15",
+     "contiene": [
+      "Simón llamado Zelote"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Zelote",
+    "Justo",
+    "Niger",
+    "Curtidor"
+   ]
+  },
+  {
+   "id": "LC06-D07",
+   "dif": "dificil",
+   "ref": "Lc 6:15",
+   "pregunta": "¿Cómo se llamaba el padre del apóstol Jacobo que se nombra junto a Mateo y Tomás?",
+   "explicacion": "Hay otro Jacobo en la lista, nombrado con Juan.",
+   "verificar": [
+    {
+     "ref": "6:15",
+     "contiene": [
+      "Jacobo hijo de Alfeo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Alfeo",
+    "Zebedeo",
+    "Jonás",
+    "Elí"
+   ]
+  },
+  {
+   "id": "LC06-D08",
+   "dif": "dificil",
+   "ref": "Lc 6:17",
+   "pregunta": "¿Dónde se detuvo Jesús al descender con los doce?",
+   "explicacion": "Le esperaba una gran multitud.",
+   "verificar": [
+    {
+     "ref": "6:17",
+     "contiene": [
+      "se detuvo en un lugar llano"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En un lugar llano",
+    "A la orilla del lago",
+    "En la sinagoga",
+    "En el huerto"
+   ]
+  },
+  {
+   "id": "LC06-D09",
+   "dif": "dificil",
+   "ref": "Lc 6:17",
+   "pregunta": "¿De la costa de qué ciudades había venido gente a oír a Jesús?",
+   "explicacion": "También había gente de Judea y Jerusalén.",
+   "verificar": [
+    {
+     "ref": "6:17",
+     "contiene": [
+      "de la costa de Tiro y de Sidón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tiro y Sidón",
+    "Jope y Cesarea",
+    "Corinto y Éfeso",
+    "Sodoma y Gomorra"
+   ]
+  },
+  {
+   "id": "LC06-D10",
+   "dif": "dificil",
+   "ref": "Lc 6:19",
+   "pregunta": "¿Por qué procuraba la gente tocar a Jesús?",
+   "explicacion": "Sanaba a todos.",
+   "verificar": [
+    {
+     "ref": "6:19",
+     "contiene": [
+      "porque poder salía de él y sanaba a todos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque de él salía poder",
+    "Porque repartía pan",
+    "Porque querían detenerlo",
+    "Porque llevaba un manto real"
+   ]
+  },
+  {
+   "id": "LC06-D11",
+   "dif": "dificil",
+   "ref": "Lc 6:23",
+   "pregunta": "¿A quiénes habían tratado igual los padres de los que aborrecen?",
+   "explicacion": "Por eso los discípulos debían alegrarse.",
+   "verificar": [
+    {
+     "ref": "6:23",
+     "contiene": [
+      "así hacían sus padres con los profetas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los profetas",
+    "A los reyes",
+    "A los extranjeros",
+    "A los levitas"
+   ]
+  },
+  {
+   "id": "LC06-D12",
+   "dif": "dificil",
+   "ref": "Lc 6:24",
+   "pregunta": "¿Por qué dijo Jesús «¡ay de vosotros, ricos!»?",
+   "explicacion": "Contrasta con lo dicho a los pobres.",
+   "verificar": [
+    {
+     "ref": "6:24",
+     "contiene": [
+      "¡ay de vosotros, ricos! porque ya tenéis vuestro consuelo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque ya tienen su consuelo",
+    "Porque perderán su casa",
+    "Porque no ayunan",
+    "Porque no pagan tributo"
+   ]
+  },
+  {
+   "id": "LC06-D13",
+   "dif": "dificil",
+   "ref": "Lc 6:26",
+   "pregunta": "¿De quiénes hablaban bien los padres en el pasado?",
+   "explicacion": "Es una advertencia para cuando todos hablen bien de uno.",
+   "verificar": [
+    {
+     "ref": "6:26",
+     "contiene": [
+      "así hacían sus padres con los falsos profetas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De los falsos profetas",
+    "De los publicanos",
+    "De los gentiles",
+    "De los apóstoles"
+   ]
+  },
+  {
+   "id": "LC06-D14",
+   "dif": "dificil",
+   "ref": "Lc 6:29",
+   "pregunta": "Si alguien te quita la capa, ¿qué prenda no debes negarle?",
+   "explicacion": "Jesús enseñó a dar con generosidad.",
+   "verificar": [
+    {
+     "ref": "6:29",
+     "contiene": [
+      "al que te quite la capa, ni aun la túnica le niegues"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tunica",
+    "la tunica"
+   ],
+   "mostrar": "La túnica"
+  },
+  {
+   "id": "LC06-D15",
+   "dif": "dificil",
+   "ref": "Lc 6:34",
+   "pregunta": "¿Para qué prestan los pecadores a los pecadores?",
+   "explicacion": "Jesús enseñó a prestar sin esperar nada.",
+   "verificar": [
+    {
+     "ref": "6:34",
+     "contiene": [
+      "prestan a los pecadores, para recibir otro tanto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para recibir otro tanto",
+    "Para hacer amigos",
+    "Para ganar fama",
+    "Para evitar pleitos"
+   ]
+  },
+  {
+   "id": "LC06-D16",
+   "dif": "dificil",
+   "ref": "Lc 6:35",
+   "pregunta": "¿De quién serán hijos los que aman a sus enemigos?",
+   "explicacion": "Dios es benigno con ingratos y malos.",
+   "verificar": [
+    {
+     "ref": "6:35",
+     "contiene": [
+      "seréis hijos del Altísimo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Del Altísimo",
+    "De Abraham",
+    "De la luz",
+    "De los profetas"
+   ]
+  },
+  {
+   "id": "LC06-D17",
+   "dif": "dificil",
+   "ref": "Lc 6:36",
+   "pregunta": "¿Cómo pidió Jesús que fuéramos, igual que el Padre?",
+   "explicacion": "Lo dijo tras hablar de amar a los enemigos.",
+   "verificar": [
+    {
+     "ref": "6:36",
+     "contiene": [
+      "Sed, pues, misericordiosos, como también vuestro Padre es misericordioso"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Misericordiosos",
+    "Poderosos",
+    "Severos",
+    "Silenciosos"
+   ]
+  },
+  {
+   "id": "LC06-D18",
+   "dif": "dificil",
+   "ref": "Lc 6:38",
+   "pregunta": "¿Cómo será la medida que darán a los que dan?",
+   "explicacion": "Con la medida con que medimos nos medirán.",
+   "verificar": [
+    {
+     "ref": "6:38",
+     "contiene": [
+      "medida buena, apretada, remecida y rebosando"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Apretada, remecida y rebosando",
+    "Justa, pesada y sellada",
+    "Pequeña, pero segura",
+    "Doble y cubierta de oro"
+   ]
+  },
+  {
+   "id": "LC06-D19",
+   "dif": "dificil",
+   "ref": "Lc 6:40",
+   "pregunta": "¿Cómo será el discípulo que fuere perfeccionado?",
+   "explicacion": "No es superior a quien le enseña.",
+   "verificar": [
+    {
+     "ref": "6:40",
+     "contiene": [
+      "todo el que fuere perfeccionado, será como su maestro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como su maestro",
+    "Mayor que su maestro",
+    "Como un niño",
+    "Como un profeta"
+   ]
+  },
+  {
+   "id": "LC06-D20",
+   "dif": "dificil",
+   "ref": "Lc 6:44",
+   "pregunta": "¿Qué no se cosecha de los espinos, según Lucas?",
+   "explicacion": "Tampoco se vendimian uvas de las zarzas.",
+   "verificar": [
+    {
+     "ref": "6:44",
+     "contiene": [
+      "no se cosechan higos de los espinos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Higos",
+    "Olivas",
+    "Granadas",
+    "Trigo"
+   ]
+  },
+  {
+   "id": "LC06-D21",
+   "dif": "dificil",
+   "ref": "Lc 6:46",
+   "pregunta": "¿Qué reprochó Jesús a los que le llaman «Señor, Señor»?",
+   "explicacion": "Después contó la comparación de las dos casas.",
+   "verificar": [
+    {
+     "ref": "6:46",
+     "contiene": [
+      "¿Por qué me llamáis, Señor, Señor, y no hacéis lo que yo digo?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que no hacen lo que él dice",
+    "Que hablan demasiado alto",
+    "Que oran en público",
+    "Que no conocen la ley"
+   ]
+  }
+ ]
+}

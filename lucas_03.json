@@ -1,0 +1,936 @@
+{
+ "libro": "Lucas",
+ "nivel": "Lucas 3",
+ "titulo": "Predicación de Juan el Bautista",
+ "capitulos": [
+  3
+ ],
+ "preguntas": [
+  {
+   "id": "LC03-F01",
+   "dif": "facil",
+   "ref": "Lc 3:1",
+   "pregunta": "¿Quién era gobernador de Judea cuando Juan empezó a predicar?",
+   "explicacion": "Lucas sitúa así el comienzo del ministerio de Juan.",
+   "verificar": [
+    {
+     "ref": "3:1",
+     "contiene": [
+      "siendo gobernador de Judea Poncio Pilato"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Poncio Pilato",
+    "Cirenio",
+    "Festo",
+    "Lisanias"
+   ]
+  },
+  {
+   "id": "LC03-F02",
+   "dif": "facil",
+   "ref": "Lc 3:2",
+   "pregunta": "¿Quién era el padre de Juan?",
+   "explicacion": "A Juan le vino palabra de Dios.",
+   "verificar": [
+    {
+     "ref": "3:2",
+     "contiene": [
+      "vino palabra de Dios a Juan, hijo de Zacarías"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "zacarias"
+   ],
+   "mostrar": "Zacarías"
+  },
+  {
+   "id": "LC03-F03",
+   "dif": "facil",
+   "ref": "Lc 3:2",
+   "pregunta": "¿Dónde estaba Juan cuando le vino palabra de Dios?",
+   "explicacion": "Después recorrió la región del Jordán.",
+   "verificar": [
+    {
+     "ref": "3:2",
+     "contiene": [
+      "a Juan, hijo de Zacarías, en el desierto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el desierto",
+    "En el templo",
+    "En Jerusalén",
+    "En Nazaret"
+   ]
+  },
+  {
+   "id": "LC03-F04",
+   "dif": "facil",
+   "ref": "Lc 3:3",
+   "pregunta": "¿Junto a qué río predicaba Juan?",
+   "explicacion": "Fue por toda la región contigua.",
+   "verificar": [
+    {
+     "ref": "3:3",
+     "contiene": [
+      "por toda la región contigua al Jordán"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jordan",
+    "el jordan",
+    "rio jordan"
+   ],
+   "mostrar": "Jordán"
+  },
+  {
+   "id": "LC03-F05",
+   "dif": "facil",
+   "ref": "Lc 3:3",
+   "pregunta": "¿Qué bautismo predicaba Juan?",
+   "explicacion": "Era para perdón de pecados.",
+   "verificar": [
+    {
+     "ref": "3:3",
+     "contiene": [
+      "predicando el bautismo del arrepentimiento"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El del arrepentimiento",
+    "El de la alianza",
+    "El de los sacerdotes",
+    "El de la circuncisión"
+   ]
+  },
+  {
+   "id": "LC03-F06",
+   "dif": "facil",
+   "ref": "Lc 3:4",
+   "pregunta": "¿En el libro de qué profeta estaba escrito lo de la voz que clama en el desierto?",
+   "explicacion": "Hablaba de preparar el camino del Señor.",
+   "verificar": [
+    {
+     "ref": "3:4",
+     "contiene": [
+      "las palabras del profeta Isaías"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "isaias"
+   ],
+   "mostrar": "Isaías"
+  },
+  {
+   "id": "LC03-F07",
+   "dif": "facil",
+   "ref": "Lc 3:4",
+   "pregunta": "¿Qué pedía la voz que clama en el desierto?",
+   "explicacion": "También pedía enderezar sus sendas.",
+   "verificar": [
+    {
+     "ref": "3:4",
+     "contiene": [
+      "Preparad el camino del Señor"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Preparar el camino del Señor",
+    "Edificar una ciudad",
+    "Ofrecer sacrificios",
+    "Huir a los montes"
+   ]
+  },
+  {
+   "id": "LC03-F08",
+   "dif": "facil",
+   "ref": "Lc 3:7",
+   "pregunta": "¿Cómo llamó Juan a las multitudes que salían a bautizarse?",
+   "explicacion": "Les preguntó quién les había enseñado a huir de la ira.",
+   "verificar": [
+    {
+     "ref": "3:7",
+     "contiene": [
+      "¡Oh generación de víboras!"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Generación de víboras",
+    "Ovejas sin pastor",
+    "Hijos de la luz",
+    "Pueblo escogido"
+   ]
+  },
+  {
+   "id": "LC03-F09",
+   "dif": "facil",
+   "ref": "Lc 3:8",
+   "pregunta": "¿De quién presumían ser hijos los que escuchaban a Juan?",
+   "explicacion": "Juan les pidió frutos dignos de arrepentimiento.",
+   "verificar": [
+    {
+     "ref": "3:8",
+     "contiene": [
+      "Tenemos a Abraham por padre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Abraham",
+    "De Moisés",
+    "De David",
+    "De Jacob"
+   ]
+  },
+  {
+   "id": "LC03-F10",
+   "dif": "facil",
+   "ref": "Lc 3:9",
+   "pregunta": "¿Qué le ocurre al árbol que no da buen fruto?",
+   "explicacion": "Juan usó esta imagen para llamar al arrepentimiento.",
+   "verificar": [
+    {
+     "ref": "3:9",
+     "contiene": [
+      "se corta y se echa en el fuego"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se corta y se echa en el fuego",
+    "Se trasplanta",
+    "Se poda y se abona",
+    "Se vende"
+   ]
+  },
+  {
+   "id": "LC03-F11",
+   "dif": "facil",
+   "ref": "Lc 3:11",
+   "pregunta": "¿Qué debe hacer el que tiene dos túnicas?",
+   "explicacion": "Lo mismo debía hacer quien tuviera comida.",
+   "verificar": [
+    {
+     "ref": "3:11",
+     "contiene": [
+      "El que tiene dos túnicas, dé al que no tiene"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Dar al que no tiene",
+    "Vender una",
+    "Guardarlas para el invierno",
+    "Llevar una al templo"
+   ]
+  },
+  {
+   "id": "LC03-F12",
+   "dif": "facil",
+   "ref": "Lc 3:16",
+   "pregunta": "¿Con qué bautizaba Juan?",
+   "explicacion": "Anunció a otro más poderoso que él.",
+   "verificar": [
+    {
+     "ref": "3:16",
+     "contiene": [
+      "Yo a la verdad os bautizo en agua"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con agua",
+    "Con aceite",
+    "Con fuego",
+    "Con vino"
+   ]
+  },
+  {
+   "id": "LC03-F13",
+   "dif": "facil",
+   "ref": "Lc 3:16",
+   "pregunta": "¿En qué bautizaría el que venía después de Juan?",
+   "explicacion": "Juan no se sentía digno ni de desatar su calzado.",
+   "verificar": [
+    {
+     "ref": "3:16",
+     "contiene": [
+      "él os bautizará en Espíritu Santo y fuego"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En Espíritu Santo y fuego",
+    "En agua y sal",
+    "En aceite y mirra",
+    "En sangre y ceniza"
+   ]
+  },
+  {
+   "id": "LC03-F14",
+   "dif": "facil",
+   "ref": "Lc 3:15",
+   "pregunta": "¿Quién se preguntaba el pueblo si sería Juan?",
+   "explicacion": "Juan les respondió hablando de otro mayor.",
+   "verificar": [
+    {
+     "ref": "3:15",
+     "contiene": [
+      "si acaso Juan sería el Cristo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El Cristo",
+    "El rey de Roma",
+    "El sumo sacerdote",
+    "El profeta Jeremías"
+   ]
+  },
+  {
+   "id": "LC03-F15",
+   "dif": "facil",
+   "ref": "Lc 3:20",
+   "pregunta": "¿Qué hizo Herodes con Juan?",
+   "explicacion": "Juan le había reprendido por sus maldades.",
+   "verificar": [
+    {
+     "ref": "3:20",
+     "contiene": [
+      "encerró a Juan en la cárcel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo encerró en la cárcel",
+    "Lo nombró consejero",
+    "Lo envió a Roma",
+    "Lo desterró a Siria"
+   ]
+  },
+  {
+   "id": "LC03-F16",
+   "dif": "facil",
+   "ref": "Lc 3:21",
+   "pregunta": "¿Qué hacía Jesús cuando se abrió el cielo?",
+   "explicacion": "Acababa de ser bautizado.",
+   "verificar": [
+    {
+     "ref": "3:21",
+     "contiene": [
+      "y orando, el cielo se abrió"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Oraba",
+    "Predicaba",
+    "Dormía",
+    "Comía"
+   ]
+  },
+  {
+   "id": "LC03-F17",
+   "dif": "facil",
+   "ref": "Lc 3:22",
+   "pregunta": "¿Con forma de qué ave descendió el Espíritu Santo?",
+   "explicacion": "Descendió sobre Jesús en forma corporal.",
+   "verificar": [
+    {
+     "ref": "3:22",
+     "contiene": [
+      "en forma corporal, como paloma"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "paloma",
+    "una paloma",
+    "como paloma",
+    "de paloma"
+   ],
+   "mostrar": "Paloma"
+  },
+  {
+   "id": "LC03-F18",
+   "dif": "facil",
+   "ref": "Lc 3:22",
+   "pregunta": "¿De dónde vino la voz que habló a Jesús tras el bautismo?",
+   "explicacion": "Le llamó Hijo amado.",
+   "verificar": [
+    {
+     "ref": "3:22",
+     "contiene": [
+      "vino una voz del cielo que decía"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Del cielo",
+    "Del templo",
+    "Del desierto",
+    "De la multitud"
+   ]
+  },
+  {
+   "id": "LC03-F19",
+   "dif": "facil",
+   "ref": "Lc 3:23",
+   "pregunta": "¿Qué edad tenía más o menos Jesús al comenzar su ministerio?",
+   "explicacion": "A continuación Lucas presenta su genealogía.",
+   "verificar": [
+    {
+     "ref": "3:23",
+     "contiene": [
+      "al comenzar su ministerio era como de treinta años"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Treinta años",
+    "Veinte años",
+    "Cuarenta años",
+    "Doce años"
+   ]
+  },
+  {
+   "id": "LC03-F20",
+   "dif": "facil",
+   "ref": "Lc 3:23",
+   "pregunta": "¿De quién se creía que Jesús era hijo?",
+   "explicacion": "Con él comienza la genealogía.",
+   "verificar": [
+    {
+     "ref": "3:23",
+     "contiene": [
+      "hijo, según se creía, de José"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De José",
+    "De Zacarías",
+    "De Simeón",
+    "De Felipe"
+   ]
+  },
+  {
+   "id": "LC03-F21",
+   "dif": "facil",
+   "ref": "Lc 3:38",
+   "pregunta": "¿Con qué hombre termina la genealogía, antes de nombrar a Dios?",
+   "explicacion": "Lucas remonta la lista hasta el principio.",
+   "verificar": [
+    {
+     "ref": "3:38",
+     "contiene": [
+      "hijo de Adán, hijo de Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Adán",
+    "Noé",
+    "Abraham",
+    "Enoc"
+   ]
+  },
+  {
+   "id": "LC03-D01",
+   "dif": "dificil",
+   "ref": "Lc 3:1",
+   "pregunta": "¿En qué año del imperio de Tiberio César comenzó Juan?",
+   "explicacion": "Lucas da varios datos para fijar la fecha.",
+   "verificar": [
+    {
+     "ref": "3:1",
+     "contiene": [
+      "En el año decimoquinto del imperio de Tiberio César"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El decimoquinto",
+    "El décimo",
+    "El duodécimo",
+    "El vigésimo"
+   ]
+  },
+  {
+   "id": "LC03-D02",
+   "dif": "dificil",
+   "ref": "Lc 3:1",
+   "pregunta": "¿De dónde era tetrarca Lisanias?",
+   "explicacion": "Es uno de los gobernantes que enumera Lucas.",
+   "verificar": [
+    {
+     "ref": "3:1",
+     "contiene": [
+      "Lisanias tetrarca de Abilinia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Abilinia",
+    "De Galilea",
+    "De Iturea",
+    "De Judea"
+   ]
+  },
+  {
+   "id": "LC03-D03",
+   "dif": "dificil",
+   "ref": "Lc 3:1",
+   "pregunta": "¿Quién era tetrarca de Iturea y de Traconite?",
+   "explicacion": "Era hermano de Herodes.",
+   "verificar": [
+    {
+     "ref": "3:1",
+     "contiene": [
+      "su hermano Felipe tetrarca de Iturea y de la provincia de Traconite"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Felipe",
+    "Herodes",
+    "Lisanias",
+    "Pilato"
+   ]
+  },
+  {
+   "id": "LC03-D04",
+   "dif": "dificil",
+   "ref": "Lc 3:2",
+   "pregunta": "¿Qué dos sumos sacerdotes nombra Lucas al comenzar el ministerio de Juan?",
+   "explicacion": "Los menciona después de los gobernantes.",
+   "verificar": [
+    {
+     "ref": "3:2",
+     "contiene": [
+      "siendo sumos sacerdotes Anás y Caifás"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "anas caifas",
+    "anas y caifas"
+   ],
+   "mostrar": "Anás y Caifás",
+   "conjunto": true
+  },
+  {
+   "id": "LC03-D05",
+   "dif": "dificil",
+   "ref": "Lc 3:5",
+   "pregunta": "Según el profeta, ¿qué pasaría con todo valle?",
+   "explicacion": "Montes y collados, en cambio, serían bajados.",
+   "verificar": [
+    {
+     "ref": "3:5",
+     "contiene": [
+      "Todo valle se rellenará"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se rellenará",
+    "Se secará",
+    "Se inundará",
+    "Se sembrará"
+   ]
+  },
+  {
+   "id": "LC03-D06",
+   "dif": "dificil",
+   "ref": "Lc 3:5",
+   "pregunta": "¿Qué pasaría con los caminos ásperos?",
+   "explicacion": "Los torcidos serían enderezados.",
+   "verificar": [
+    {
+     "ref": "3:5",
+     "contiene": [
+      "los caminos ásperos allanados"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Serían allanados",
+    "Serían cerrados",
+    "Serían cubiertos de arena",
+    "Serían olvidados"
+   ]
+  },
+  {
+   "id": "LC03-D07",
+   "dif": "dificil",
+   "ref": "Lc 3:6",
+   "pregunta": "¿Qué verá toda carne, según la profecía?",
+   "explicacion": "Así acaba la cita del profeta.",
+   "verificar": [
+    {
+     "ref": "3:6",
+     "contiene": [
+      "verá toda carne la salvación de Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La salvación de Dios",
+    "La caída de Roma",
+    "El arca del pacto",
+    "El trono de David"
+   ]
+  },
+  {
+   "id": "LC03-D08",
+   "dif": "dificil",
+   "ref": "Lc 3:8",
+   "pregunta": "¿De qué dijo Juan que Dios podía levantar hijos a Abraham?",
+   "explicacion": "No bastaba con presumir de linaje.",
+   "verificar": [
+    {
+     "ref": "3:8",
+     "contiene": [
+      "Dios puede levantar hijos a Abraham aun de estas piedras"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De piedras",
+    "De árboles",
+    "Del polvo",
+    "De huesos secos"
+   ]
+  },
+  {
+   "id": "LC03-D09",
+   "dif": "dificil",
+   "ref": "Lc 3:9",
+   "pregunta": "¿Qué herramienta estaba puesta a la raíz de los árboles?",
+   "explicacion": "Era una advertencia para los que no daban fruto.",
+   "verificar": [
+    {
+     "ref": "3:9",
+     "contiene": [
+      "el hacha está puesta a la raíz de los árboles"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "hacha",
+    "el hacha",
+    "un hacha"
+   ],
+   "mostrar": "El hacha"
+  },
+  {
+   "id": "LC03-D10",
+   "dif": "dificil",
+   "ref": "Lc 3:12",
+   "pregunta": "¿Cómo llamaron los publicanos a Juan al preguntarle?",
+   "explicacion": "Habían ido para ser bautizados.",
+   "verificar": [
+    {
+     "ref": "3:12",
+     "contiene": [
+      "le dijeron: Maestro, ¿qué haremos?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Maestro",
+    "Profeta",
+    "Señor",
+    "Padre"
+   ]
+  },
+  {
+   "id": "LC03-D11",
+   "dif": "dificil",
+   "ref": "Lc 3:13",
+   "pregunta": "¿Qué mandó Juan a los publicanos?",
+   "explicacion": "No les pidió abandonar su trabajo.",
+   "verificar": [
+    {
+     "ref": "3:13",
+     "contiene": [
+      "No exijáis más de lo que os está ordenado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No exigir más de lo ordenado",
+    "Dejar su oficio",
+    "Devolver cuatro veces lo robado",
+    "Dar la mitad a los pobres"
+   ]
+  },
+  {
+   "id": "LC03-D12",
+   "dif": "dificil",
+   "ref": "Lc 3:14",
+   "pregunta": "¿Con qué debían contentarse los soldados?",
+   "explicacion": "Tampoco debían hacer extorsión ni calumniar.",
+   "verificar": [
+    {
+     "ref": "3:14",
+     "contiene": [
+      "contentaos con vuestro salario"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con su salario",
+    "Con su rango",
+    "Con su espada",
+    "Con su botín"
+   ]
+  },
+  {
+   "id": "LC03-D13",
+   "dif": "dificil",
+   "ref": "Lc 3:16",
+   "pregunta": "¿Qué no se sentía digno Juan de desatar?",
+   "explicacion": "Hablaba de uno más poderoso que él.",
+   "verificar": [
+    {
+     "ref": "3:16",
+     "contiene": [
+      "no soy digno de desatar la correa de su calzado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La correa del calzado",
+    "El cinto",
+    "El manto",
+    "La venda"
+   ]
+  },
+  {
+   "id": "LC03-D14",
+   "dif": "dificil",
+   "ref": "Lc 3:17",
+   "pregunta": "¿Qué tenía en su mano el que había de venir, según Juan?",
+   "explicacion": "Con él limpiaría su era.",
+   "verificar": [
+    {
+     "ref": "3:17",
+     "contiene": [
+      "Su aventador está en su mano"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su aventador",
+    "Su cayado",
+    "Su cetro",
+    "Su red"
+   ]
+  },
+  {
+   "id": "LC03-D15",
+   "dif": "dificil",
+   "ref": "Lc 3:17",
+   "pregunta": "¿Qué se quemaría en fuego que nunca se apagará?",
+   "explicacion": "El trigo, en cambio, iría al granero.",
+   "verificar": [
+    {
+     "ref": "3:17",
+     "contiene": [
+      "quemará la paja en fuego que nunca se apagará"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La paja",
+    "La cizaña",
+    "Las espinas",
+    "Los sarmientos"
+   ]
+  },
+  {
+   "id": "LC03-D16",
+   "dif": "dificil",
+   "ref": "Lc 3:19",
+   "pregunta": "¿A causa de qué mujer reprendió Juan a Herodes?",
+   "explicacion": "Era mujer de su hermano Felipe.",
+   "verificar": [
+    {
+     "ref": "3:19",
+     "contiene": [
+      "siendo reprendido por Juan a causa de Herodías"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "herodias",
+    "herodias"
+   ],
+   "mostrar": "Herodías"
+  },
+  {
+   "id": "LC03-D17",
+   "dif": "dificil",
+   "ref": "Lc 3:23",
+   "pregunta": "En esta genealogía, ¿de quién era hijo José?",
+   "explicacion": "Es el nombre que sigue al de José en Lucas.",
+   "verificar": [
+    {
+     "ref": "3:23",
+     "contiene": [
+      "de José, hijo de Elí"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Elí",
+    "De Er",
+    "De Booz",
+    "De Esrom"
+   ]
+  },
+  {
+   "id": "LC03-D18",
+   "dif": "dificil",
+   "ref": "Lc 3:31",
+   "pregunta": "¿Por qué hijo de David pasa la genealogía de Lucas?",
+   "explicacion": "Figura justo antes de David en la lista.",
+   "verificar": [
+    {
+     "ref": "3:31",
+     "contiene": [
+      "hijo de Natán"
+     ]
+    },
+    {
+     "ref": "3:32",
+     "contiene": [
+      "hijo de David"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Natán",
+    "Adonías",
+    "Absalón",
+    "Amnón"
+   ]
+  },
+  {
+   "id": "LC03-D19",
+   "dif": "dificil",
+   "ref": "Lc 3:32",
+   "pregunta": "En la genealogía, ¿quién es el padre de Obed?",
+   "explicacion": "La lista asciende de hijos a padres.",
+   "verificar": [
+    {
+     "ref": "3:32",
+     "contiene": [
+      "hijo de Obed, hijo de Booz"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Booz",
+    "Isaí",
+    "Salmón",
+    "Naasón"
+   ]
+  },
+  {
+   "id": "LC03-D20",
+   "dif": "dificil",
+   "ref": "Lc 3:36",
+   "pregunta": "En la genealogía, ¿de quién era hijo Sem?",
+   "explicacion": "Por él la lista llega a los tiempos del diluvio.",
+   "verificar": [
+    {
+     "ref": "3:36",
+     "contiene": [
+      "hijo de Sem, hijo de Noé"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Noé",
+    "De Lamec",
+    "De Arfaxad",
+    "De Matusalén"
+   ]
+  },
+  {
+   "id": "LC03-D21",
+   "dif": "dificil",
+   "ref": "Lc 3:37",
+   "pregunta": "En la genealogía, ¿de quién era hijo Matusalén?",
+   "explicacion": "Está entre los últimos nombres de la lista.",
+   "verificar": [
+    {
+     "ref": "3:37",
+     "contiene": [
+      "hijo de Matusalén, hijo de Enoc"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Enoc",
+    "De Jared",
+    "De Lamec",
+    "De Set"
+   ]
+  }
+ ]
+}

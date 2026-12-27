@@ -1,0 +1,936 @@
+{
+ "libro": "Lucas",
+ "nivel": "Lucas 4",
+ "titulo": "La tentación, Nazaret y Capernaum",
+ "capitulos": [
+  4
+ ],
+ "preguntas": [
+  {
+   "id": "LC04-F01",
+   "dif": "facil",
+   "ref": "Lc 4:1",
+   "pregunta": "¿Quién llevó a Jesús al desierto?",
+   "explicacion": "Volvía del Jordán, lleno del Espíritu Santo.",
+   "verificar": [
+    {
+     "ref": "4:1",
+     "contiene": [
+      "fue llevado por el Espíritu al desierto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El Espíritu",
+    "Juan",
+    "Un ángel",
+    "Sus discípulos"
+   ]
+  },
+  {
+   "id": "LC04-F02",
+   "dif": "facil",
+   "ref": "Lc 4:2",
+   "pregunta": "¿Cuántos días estuvo Jesús en el desierto? (escribe el número)",
+   "explicacion": "No comió nada en aquellos días.",
+   "verificar": [
+    {
+     "ref": "4:2",
+     "contiene": [
+      "por cuarenta días, y era tentado por el diablo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cuarenta",
+    "40",
+    "cuarenta dias",
+    "40 dias"
+   ],
+   "mostrar": "Cuarenta"
+  },
+  {
+   "id": "LC04-F03",
+   "dif": "facil",
+   "ref": "Lc 4:3",
+   "pregunta": "¿En qué pidió el diablo que Jesús convirtiera una piedra?",
+   "explicacion": "Jesús tenía hambre.",
+   "verificar": [
+    {
+     "ref": "4:3",
+     "contiene": [
+      "di a esta piedra que se convierta en pan"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En pan",
+    "En oro",
+    "En agua",
+    "En pez"
+   ]
+  },
+  {
+   "id": "LC04-F04",
+   "dif": "facil",
+   "ref": "Lc 4:4",
+   "pregunta": "¿De qué no vivirá solo el hombre, según respondió Jesús?",
+   "explicacion": "También necesita toda palabra de Dios.",
+   "verificar": [
+    {
+     "ref": "4:4",
+     "contiene": [
+      "No sólo de pan vivirá el hombre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De pan",
+    "De agua",
+    "De leche",
+    "De vino"
+   ]
+  },
+  {
+   "id": "LC04-F05",
+   "dif": "facil",
+   "ref": "Lc 4:5",
+   "pregunta": "¿Qué mostró el diablo a Jesús desde un alto monte?",
+   "explicacion": "Se los mostró en un momento.",
+   "verificar": [
+    {
+     "ref": "4:5",
+     "contiene": [
+      "le mostró en un momento todos los reinos de la tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los reinos de la tierra",
+    "Las puertas del cielo",
+    "El mar de Galilea",
+    "Las legiones de ángeles"
+   ]
+  },
+  {
+   "id": "LC04-F06",
+   "dif": "facil",
+   "ref": "Lc 4:9",
+   "pregunta": "¿Sobre qué parte del templo puso el diablo a Jesús?",
+   "explicacion": "Le pidió que se echara abajo.",
+   "verificar": [
+    {
+     "ref": "4:9",
+     "contiene": [
+      "le puso sobre el pináculo del templo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El pináculo",
+    "El altar",
+    "La puerta oriental",
+    "El atrio"
+   ]
+  },
+  {
+   "id": "LC04-F07",
+   "dif": "facil",
+   "ref": "Lc 4:12",
+   "pregunta": "¿Qué respondió Jesús cuando el diablo le pidió echarse abajo?",
+   "explicacion": "El diablo había citado antes la Escritura.",
+   "verificar": [
+    {
+     "ref": "4:12",
+     "contiene": [
+      "No tentarás al Señor tu Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No tentarás al Señor tu Dios",
+    "No matarás",
+    "Honra a tu padre y a tu madre",
+    "No hurtarás"
+   ]
+  },
+  {
+   "id": "LC04-F08",
+   "dif": "facil",
+   "ref": "Lc 4:16",
+   "pregunta": "¿En qué ciudad se había criado Jesús?",
+   "explicacion": "Entró allí en la sinagoga.",
+   "verificar": [
+    {
+     "ref": "4:16",
+     "contiene": [
+      "Vino a Nazaret, donde se había criado"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "nazaret",
+    "en nazaret"
+   ],
+   "mostrar": "Nazaret"
+  },
+  {
+   "id": "LC04-F09",
+   "dif": "facil",
+   "ref": "Lc 4:16",
+   "pregunta": "¿Para qué se levantó Jesús en la sinagoga de Nazaret?",
+   "explicacion": "Era día de reposo.",
+   "verificar": [
+    {
+     "ref": "4:16",
+     "contiene": [
+      "entró en la sinagoga, conforme a su costumbre, y se levantó a leer"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para leer",
+    "Para cantar",
+    "Para marcharse",
+    "Para ofrecer incienso"
+   ]
+  },
+  {
+   "id": "LC04-F10",
+   "dif": "facil",
+   "ref": "Lc 4:17",
+   "pregunta": "¿Qué libro dieron a Jesús en la sinagoga?",
+   "explicacion": "Lo abrió y halló el pasaje.",
+   "verificar": [
+    {
+     "ref": "4:17",
+     "contiene": [
+      "se le dio el libro del profeta Isaías"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El de Isaías",
+    "El de Jeremías",
+    "El de los Salmos",
+    "El de Daniel"
+   ]
+  },
+  {
+   "id": "LC04-F11",
+   "dif": "facil",
+   "ref": "Lc 4:18",
+   "pregunta": "¿A quiénes debía dar buenas nuevas el ungido, según la lectura?",
+   "explicacion": "También pregonaría libertad a los cautivos.",
+   "verificar": [
+    {
+     "ref": "4:18",
+     "contiene": [
+      "me ha ungido para dar buenas nuevas a los pobres"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los pobres",
+    "A los reyes",
+    "A los sacerdotes",
+    "A los soldados"
+   ]
+  },
+  {
+   "id": "LC04-F12",
+   "dif": "facil",
+   "ref": "Lc 4:21",
+   "pregunta": "¿Qué dijo Jesús de la Escritura que acababa de leer?",
+   "explicacion": "Todos tenían los ojos fijos en él.",
+   "verificar": [
+    {
+     "ref": "4:21",
+     "contiene": [
+      "Hoy se ha cumplido esta Escritura delante de vosotros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que se había cumplido hoy",
+    "Que se cumpliría al fin del mundo",
+    "Que era solo para los sacerdotes",
+    "Que nadie podía entenderla"
+   ]
+  },
+  {
+   "id": "LC04-F13",
+   "dif": "facil",
+   "ref": "Lc 4:24",
+   "pregunta": "¿Dónde no es acepto ningún profeta?",
+   "explicacion": "Lo dijo ante la gente de Nazaret.",
+   "verificar": [
+    {
+     "ref": "4:24",
+     "contiene": [
+      "ningún profeta es acepto en su propia tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En su propia tierra",
+    "En el templo",
+    "Entre los gentiles",
+    "En el desierto"
+   ]
+  },
+  {
+   "id": "LC04-F14",
+   "dif": "facil",
+   "ref": "Lc 4:28",
+   "pregunta": "¿De qué se llenaron los de la sinagoga al oír a Jesús hablar de Elías y Eliseo?",
+   "explicacion": "Lo echaron fuera de la ciudad.",
+   "verificar": [
+    {
+     "ref": "4:28",
+     "contiene": [
+      "todos en la sinagoga se llenaron de ira"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De ira",
+    "De gozo",
+    "De tristeza",
+    "De sueño"
+   ]
+  },
+  {
+   "id": "LC04-F15",
+   "dif": "facil",
+   "ref": "Lc 4:30",
+   "pregunta": "¿Cómo escapó Jesús de los que querían despeñarle?",
+   "explicacion": "Luego descendió a Capernaum.",
+   "verificar": [
+    {
+     "ref": "4:30",
+     "contiene": [
+      "Mas él pasó por en medio de ellos, y se fue"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Pasó por en medio de ellos",
+    "Se escondió en una cueva",
+    "Huyó en una barca",
+    "Lo defendieron sus discípulos"
+   ]
+  },
+  {
+   "id": "LC04-F16",
+   "dif": "facil",
+   "ref": "Lc 4:31",
+   "pregunta": "¿A qué ciudad de Galilea descendió Jesús tras salir de Nazaret?",
+   "explicacion": "Allí enseñaba en los días de reposo.",
+   "verificar": [
+    {
+     "ref": "4:31",
+     "contiene": [
+      "Descendió Jesús a Capernaum, ciudad de Galilea"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "capernaum",
+    "cafarnaum",
+    "cafarnaum",
+    "a capernaum"
+   ],
+   "mostrar": "Capernaum"
+  },
+  {
+   "id": "LC04-F17",
+   "dif": "facil",
+   "ref": "Lc 4:33",
+   "pregunta": "¿Qué tenía el hombre que gritó en la sinagoga de Capernaum?",
+   "explicacion": "Exclamó a gran voz.",
+   "verificar": [
+    {
+     "ref": "4:33",
+     "contiene": [
+      "un hombre que tenía un espíritu de demonio inmundo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un espíritu de demonio inmundo",
+    "Una mano seca",
+    "Lepra",
+    "Ceguera"
+   ]
+  },
+  {
+   "id": "LC04-F18",
+   "dif": "facil",
+   "ref": "Lc 4:35",
+   "pregunta": "¿Qué ordenó Jesús al demonio?",
+   "explicacion": "El hombre no sufrió daño alguno.",
+   "verificar": [
+    {
+     "ref": "4:35",
+     "contiene": [
+      "Cállate, y sal de él"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cállate, y sal de él",
+    "Vete a los cerdos",
+    "Di cuál es tu nombre",
+    "Vuelve al abismo"
+   ]
+  },
+  {
+   "id": "LC04-F19",
+   "dif": "facil",
+   "ref": "Lc 4:38",
+   "pregunta": "¿A quién sanó Jesús de una gran fiebre?",
+   "explicacion": "Estaba en casa de Simón.",
+   "verificar": [
+    {
+     "ref": "4:38",
+     "contiene": [
+      "La suegra de Simón tenía una gran fiebre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A la suegra de Simón",
+    "A la hija de Jairo",
+    "Al hijo de una viuda",
+    "Al siervo de un centurión"
+   ]
+  },
+  {
+   "id": "LC04-F20",
+   "dif": "facil",
+   "ref": "Lc 4:40",
+   "pregunta": "¿Qué hacía Jesús con cada enfermo para sanarlo al ponerse el sol?",
+   "explicacion": "Le llevaban enfermos de diversas enfermedades.",
+   "verificar": [
+    {
+     "ref": "4:40",
+     "contiene": [
+      "poniendo las manos sobre cada uno de ellos, los sanaba"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ponía las manos sobre él",
+    "Lo ungía con aceite",
+    "Lo mandaba al Jordán",
+    "Le daba pan"
+   ]
+  },
+  {
+   "id": "LC04-F21",
+   "dif": "facil",
+   "ref": "Lc 4:43",
+   "pregunta": "¿Qué debía anunciar Jesús también a otras ciudades?",
+   "explicacion": "Dijo que para eso había sido enviado.",
+   "verificar": [
+    {
+     "ref": "4:43",
+     "contiene": [
+      "a otras ciudades anuncie el evangelio del reino de Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El evangelio del reino de Dios",
+    "La destrucción del templo",
+    "El año del censo",
+    "La llegada de Elías"
+   ]
+  },
+  {
+   "id": "LC04-D01",
+   "dif": "dificil",
+   "ref": "Lc 4:1",
+   "pregunta": "¿De dónde volvía Jesús cuando fue al desierto?",
+   "explicacion": "Iba lleno del Espíritu Santo.",
+   "verificar": [
+    {
+     "ref": "4:1",
+     "contiene": [
+      "Jesús, lleno del Espíritu Santo, volvió del Jordán"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Del Jordán",
+    "De Jerusalén",
+    "De Capernaum",
+    "De Belén"
+   ]
+  },
+  {
+   "id": "LC04-D02",
+   "dif": "dificil",
+   "ref": "Lc 4:6",
+   "pregunta": "¿Qué dijo el diablo sobre la potestad de los reinos?",
+   "explicacion": "Decía poder darla a quien quisiera.",
+   "verificar": [
+    {
+     "ref": "4:6",
+     "contiene": [
+      "porque a mí me ha sido entregada, y a quien quiero la doy"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que a él le había sido entregada",
+    "Que pertenecía a César",
+    "Que nadie la quería",
+    "Que duraría poco tiempo"
+   ]
+  },
+  {
+   "id": "LC04-D03",
+   "dif": "dificil",
+   "ref": "Lc 4:7",
+   "pregunta": "¿Qué debía hacer Jesús para recibir los reinos, según el diablo?",
+   "explicacion": "Jesús respondió que solo se adora a Dios.",
+   "verificar": [
+    {
+     "ref": "4:7",
+     "contiene": [
+      "Si tú postrado me adorares, todos serán tuyos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Postrarse y adorarle",
+    "Echarse abajo",
+    "Convertir piedras",
+    "Guardar silencio"
+   ]
+  },
+  {
+   "id": "LC04-D04",
+   "dif": "dificil",
+   "ref": "Lc 4:10",
+   "pregunta": "¿A quiénes dijo el diablo que Dios mandaría para guardar a Jesús?",
+   "explicacion": "Citó lo que estaba escrito.",
+   "verificar": [
+    {
+     "ref": "4:10",
+     "contiene": [
+      "A sus ángeles mandará acerca de ti, que te guarden"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A sus ángeles",
+    "A sus profetas",
+    "A sus siervos",
+    "A sus ejércitos"
+   ]
+  },
+  {
+   "id": "LC04-D05",
+   "dif": "dificil",
+   "ref": "Lc 4:11",
+   "pregunta": "Según la cita del diablo, ¿con qué no tropezaría el pie?",
+   "explicacion": "Los ángeles lo sostendrían en sus manos.",
+   "verificar": [
+    {
+     "ref": "4:11",
+     "contiene": [
+      "no tropieces con tu pie en piedra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con piedra",
+    "Con espinas",
+    "Con raíces",
+    "Con una serpiente"
+   ]
+  },
+  {
+   "id": "LC04-D06",
+   "dif": "dificil",
+   "ref": "Lc 4:13",
+   "pregunta": "¿Cómo se apartó el diablo de Jesús?",
+   "explicacion": "Antes había acabado toda tentación.",
+   "verificar": [
+    {
+     "ref": "4:13",
+     "contiene": [
+      "se apartó de él por un tiempo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por un tiempo",
+    "Para siempre",
+    "Hasta el día siguiente",
+    "Durante cuarenta días"
+   ]
+  },
+  {
+   "id": "LC04-D07",
+   "dif": "dificil",
+   "ref": "Lc 4:19",
+   "pregunta": "¿Qué año debía predicar el ungido, según la lectura?",
+   "explicacion": "Con esas palabras terminó Jesús la lectura.",
+   "verificar": [
+    {
+     "ref": "4:19",
+     "contiene": [
+      "A predicar el año agradable del Señor"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El año agradable del Señor",
+    "El año del jubileo",
+    "El año de la siega",
+    "El año del rey"
+   ]
+  },
+  {
+   "id": "LC04-D08",
+   "dif": "dificil",
+   "ref": "Lc 4:20",
+   "pregunta": "¿A quién devolvió Jesús el libro después de leer?",
+   "explicacion": "Después se sentó.",
+   "verificar": [
+    {
+     "ref": "4:20",
+     "contiene": [
+      "enrollando el libro, lo dio al ministro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al ministro",
+    "Al sumo sacerdote",
+    "A Simón",
+    "A un escriba"
+   ]
+  },
+  {
+   "id": "LC04-D09",
+   "dif": "dificil",
+   "ref": "Lc 4:22",
+   "pregunta": "¿Qué se preguntaban de Jesús en Nazaret?",
+   "explicacion": "Estaban maravillados de sus palabras.",
+   "verificar": [
+    {
+     "ref": "4:22",
+     "contiene": [
+      "¿No es éste el hijo de José?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Si no era el hijo de José",
+    "Si no era Elías",
+    "Si no era discípulo de Juan",
+    "Si no era galileo"
+   ]
+  },
+  {
+   "id": "LC04-D10",
+   "dif": "dificil",
+   "ref": "Lc 4:23",
+   "pregunta": "¿Qué refrán pensó Jesús que le dirían en Nazaret?",
+   "explicacion": "Querían ver lo que se había hecho en Capernaum.",
+   "verificar": [
+    {
+     "ref": "4:23",
+     "contiene": [
+      "me diréis este refrán: Médico, cúrate a ti mismo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Médico, cúrate a ti mismo",
+    "El discípulo no es más que su maestro",
+    "De tal árbol, tal fruto",
+    "Uno siembra y otro siega"
+   ]
+  },
+  {
+   "id": "LC04-D11",
+   "dif": "dificil",
+   "ref": "Lc 4:25",
+   "pregunta": "¿Cuánto tiempo estuvo cerrado el cielo en días de Elías?",
+   "explicacion": "Hubo gran hambre en toda la tierra.",
+   "verificar": [
+    {
+     "ref": "4:25",
+     "contiene": [
+      "el cielo fue cerrado por tres años y seis meses"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tres años y seis meses",
+    "Siete años",
+    "Dos años y tres meses",
+    "Cuarenta días"
+   ]
+  },
+  {
+   "id": "LC04-D12",
+   "dif": "dificil",
+   "ref": "Lc 4:26",
+   "pregunta": "¿En qué lugar de Sidón vivía la viuda a la que fue enviado Elías?",
+   "explicacion": "Había muchas viudas en Israel, pero fue enviado a ella.",
+   "verificar": [
+    {
+     "ref": "4:26",
+     "contiene": [
+      "una mujer viuda en Sarepta de Sidón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sarepta",
+    "en sarepta",
+    "sarepta de sidon"
+   ],
+   "mostrar": "Sarepta"
+  },
+  {
+   "id": "LC04-D13",
+   "dif": "dificil",
+   "ref": "Lc 4:27",
+   "pregunta": "¿Qué leproso fue limpiado en tiempo de Eliseo? (un nombre)",
+   "explicacion": "Ninguno de los leprosos de Israel fue limpiado.",
+   "verificar": [
+    {
+     "ref": "4:27",
+     "contiene": [
+      "sino Naamán el sirio"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "naaman",
+    "naaman el sirio",
+    "naaman el sirio"
+   ],
+   "mostrar": "Naamán"
+  },
+  {
+   "id": "LC04-D14",
+   "dif": "dificil",
+   "ref": "Lc 4:29",
+   "pregunta": "¿A dónde llevaron a Jesús los de Nazaret para despeñarle?",
+   "explicacion": "Sobre ese monte estaba edificada la ciudad.",
+   "verificar": [
+    {
+     "ref": "4:29",
+     "contiene": [
+      "le llevaron hasta la cumbre del monte"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A la cumbre del monte",
+    "Al muro de la ciudad",
+    "A la torre de la sinagoga",
+    "Al borde del mar"
+   ]
+  },
+  {
+   "id": "LC04-D15",
+   "dif": "dificil",
+   "ref": "Lc 4:32",
+   "pregunta": "¿Por qué se admiraban de su doctrina en Capernaum?",
+   "explicacion": "Enseñaba en los días de reposo.",
+   "verificar": [
+    {
+     "ref": "4:32",
+     "contiene": [
+      "se admiraban de su doctrina, porque su palabra era con autoridad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su palabra era con autoridad",
+    "Hablaba en muchas lenguas",
+    "Nunca citaba la ley",
+    "Enseñaba solo de noche"
+   ]
+  },
+  {
+   "id": "LC04-D16",
+   "dif": "dificil",
+   "ref": "Lc 4:34",
+   "pregunta": "¿Cómo llamó a Jesús el demonio de la sinagoga?",
+   "explicacion": "Dijo que sabía quién era.",
+   "verificar": [
+    {
+     "ref": "4:34",
+     "contiene": [
+      "Yo te conozco quién eres, el Santo de Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El Santo de Dios",
+    "El Cordero de Dios",
+    "El Rey de Israel",
+    "El Hijo del Hombre"
+   ]
+  },
+  {
+   "id": "LC04-D17",
+   "dif": "dificil",
+   "ref": "Lc 4:35",
+   "pregunta": "¿Qué hizo el demonio al hombre antes de salir?",
+   "explicacion": "No le hizo daño alguno.",
+   "verificar": [
+    {
+     "ref": "4:35",
+     "contiene": [
+      "derribándole en medio de ellos, salió de él"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo derribó en medio de ellos",
+    "Lo arrojó al fuego",
+    "Lo dejó mudo",
+    "Le rasgó la ropa"
+   ]
+  },
+  {
+   "id": "LC04-D18",
+   "dif": "dificil",
+   "ref": "Lc 4:39",
+   "pregunta": "¿Qué hizo la suegra de Simón en cuanto se le quitó la fiebre?",
+   "explicacion": "Se levantó al instante.",
+   "verificar": [
+    {
+     "ref": "4:39",
+     "contiene": [
+      "levantándose ella al instante, les servía"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Les servía",
+    "Fue al templo",
+    "Se durmió",
+    "Salió a contarlo"
+   ]
+  },
+  {
+   "id": "LC04-D19",
+   "dif": "dificil",
+   "ref": "Lc 4:41",
+   "pregunta": "¿Qué gritaban los demonios que salían de muchos?",
+   "explicacion": "Jesús no les dejaba hablar.",
+   "verificar": [
+    {
+     "ref": "4:41",
+     "contiene": [
+      "Tú eres el Hijo de Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tú eres el Hijo de Dios",
+    "Crucifícale",
+    "No hay más Dios que César",
+    "Ten misericordia de Israel"
+   ]
+  },
+  {
+   "id": "LC04-D20",
+   "dif": "dificil",
+   "ref": "Lc 4:42",
+   "pregunta": "¿A qué clase de lugar se fue Jesús cuando ya era de día? (una palabra)",
+   "explicacion": "La gente lo buscó hasta encontrarlo.",
+   "verificar": [
+    {
+     "ref": "4:42",
+     "contiene": [
+      "salió y se fue a un lugar desierto"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "desierto",
+    "lugar desierto",
+    "un lugar desierto",
+    "a un lugar desierto"
+   ],
+   "mostrar": "Desierto"
+  },
+  {
+   "id": "LC04-D21",
+   "dif": "dificil",
+   "ref": "Lc 4:42",
+   "pregunta": "¿Para qué detenía la gente a Jesús cuando lo encontró?",
+   "explicacion": "Él respondió que debía ir a otras ciudades.",
+   "verificar": [
+    {
+     "ref": "4:42",
+     "contiene": [
+      "le detenían para que no se fuera de ellos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para que no se fuera de ellos",
+    "Para hacerle rey",
+    "Para llevarlo ante Herodes",
+    "Para que les diera pan"
+   ]
+  }
+ ]
+}

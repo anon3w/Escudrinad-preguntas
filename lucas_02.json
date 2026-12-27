@@ -1,0 +1,935 @@
+{
+ "libro": "Lucas",
+ "nivel": "Lucas 2",
+ "titulo": "Nacimiento y niñez de Jesús",
+ "capitulos": [
+  2
+ ],
+ "preguntas": [
+  {
+   "id": "LC02-F01",
+   "dif": "facil",
+   "ref": "Lc 2:1",
+   "pregunta": "¿Quién promulgó el edicto de empadronamiento?",
+   "explicacion": "Mandaba que todo el mundo fuese empadronado.",
+   "verificar": [
+    {
+     "ref": "2:1",
+     "contiene": [
+      "un edicto de parte de Augusto César"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Augusto César",
+    "Tiberio César",
+    "Herodes",
+    "Poncio Pilato"
+   ]
+  },
+  {
+   "id": "LC02-F02",
+   "dif": "facil",
+   "ref": "Lc 2:4",
+   "pregunta": "¿A qué ciudad de Judea subió José para empadronarse?",
+   "explicacion": "Fue allí porque era de la familia de David.",
+   "verificar": [
+    {
+     "ref": "2:4",
+     "contiene": [
+      "a la ciudad de David, que se llama Belén"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "belen",
+    "a belen"
+   ],
+   "mostrar": "Belén"
+  },
+  {
+   "id": "LC02-F03",
+   "dif": "facil",
+   "ref": "Lc 2:7",
+   "pregunta": "¿Dónde acostó María a su hijo recién nacido?",
+   "explicacion": "Antes lo envolvió en pañales.",
+   "verificar": [
+    {
+     "ref": "2:7",
+     "contiene": [
+      "lo acostó en un pesebre"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "pesebre",
+    "en un pesebre",
+    "un pesebre",
+    "el pesebre",
+    "en el pesebre"
+   ],
+   "mostrar": "En un pesebre"
+  },
+  {
+   "id": "LC02-F04",
+   "dif": "facil",
+   "ref": "Lc 2:7",
+   "pregunta": "¿Dónde no había lugar para José y María?",
+   "explicacion": "Por eso el niño fue puesto en un pesebre.",
+   "verificar": [
+    {
+     "ref": "2:7",
+     "contiene": [
+      "no había lugar para ellos en el mesón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el mesón",
+    "En el templo",
+    "En la sinagoga",
+    "En casa de Zacarías"
+   ]
+  },
+  {
+   "id": "LC02-F05",
+   "dif": "facil",
+   "ref": "Lc 2:8",
+   "pregunta": "¿Quiénes velaban de noche en la región de Belén?",
+   "explicacion": "Guardaban su rebaño.",
+   "verificar": [
+    {
+     "ref": "2:8",
+     "contiene": [
+      "Había pastores en la misma región, que velaban"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Unos pastores",
+    "Unos soldados",
+    "Unos pescadores",
+    "Unos sacerdotes"
+   ]
+  },
+  {
+   "id": "LC02-F06",
+   "dif": "facil",
+   "ref": "Lc 2:10",
+   "pregunta": "¿Qué les dijo primero el ángel a los pastores?",
+   "explicacion": "Les traía nuevas de gran gozo.",
+   "verificar": [
+    {
+     "ref": "2:10",
+     "contiene": [
+      "Pero el ángel les dijo: No temáis"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No temáis",
+    "Levantaos y huid",
+    "Quitad vuestro calzado",
+    "Guardad silencio"
+   ]
+  },
+  {
+   "id": "LC02-F07",
+   "dif": "facil",
+   "ref": "Lc 2:12",
+   "pregunta": "¿Qué señal dio el ángel a los pastores?",
+   "explicacion": "Lo encontrarían acostado en un pesebre.",
+   "verificar": [
+    {
+     "ref": "2:12",
+     "contiene": [
+      "Hallaréis al niño envuelto en pañales"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un niño envuelto en pañales",
+    "Una estrella sobre una casa",
+    "Una zarza ardiendo",
+    "Un cordero junto a un altar"
+   ]
+  },
+  {
+   "id": "LC02-F08",
+   "dif": "facil",
+   "ref": "Lc 2:13-14",
+   "pregunta": "¿Qué hacía la multitud que apareció con el ángel?",
+   "explicacion": "Proclamaba gloria a Dios en las alturas.",
+   "verificar": [
+    {
+     "ref": "2:13-14",
+     "contiene": [
+      "una multitud de las huestes celestiales, que alababan a Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Alababa a Dios",
+    "Tocaba trompetas",
+    "Llevaba lámparas",
+    "Guardaba silencio"
+   ]
+  },
+  {
+   "id": "LC02-F09",
+   "dif": "facil",
+   "ref": "Lc 2:19",
+   "pregunta": "¿Qué hacía María con todas estas cosas?",
+   "explicacion": "Lo hizo tras la visita de los pastores.",
+   "verificar": [
+    {
+     "ref": "2:19",
+     "contiene": [
+      "guardaba todas estas cosas, meditándolas en su corazón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las meditaba en su corazón",
+    "Las escribía en un libro",
+    "Las contaba en la sinagoga",
+    "Las ocultaba a José"
+   ]
+  },
+  {
+   "id": "LC02-F10",
+   "dif": "facil",
+   "ref": "Lc 2:22",
+   "pregunta": "¿A qué ciudad llevaron al niño para presentarlo al Señor?",
+   "explicacion": "Cumplían así la ley de Moisés.",
+   "verificar": [
+    {
+     "ref": "2:22",
+     "contiene": [
+      "le trajeron a Jerusalén para presentarle al Señor"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Jerusalén",
+    "Nazaret",
+    "Jericó",
+    "Capernaum"
+   ]
+  },
+  {
+   "id": "LC02-F11",
+   "dif": "facil",
+   "ref": "Lc 2:25",
+   "pregunta": "¿Qué hombre justo y piadoso esperaba la consolación de Israel?",
+   "explicacion": "El Espíritu Santo estaba sobre él.",
+   "verificar": [
+    {
+     "ref": "2:25",
+     "contiene": [
+      "un hombre llamado Simeón, y este hombre, justo y piadoso"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Simeón",
+    "Zacarías",
+    "Fanuel",
+    "Cirenio"
+   ]
+  },
+  {
+   "id": "LC02-F12",
+   "dif": "facil",
+   "ref": "Lc 2:28",
+   "pregunta": "¿Qué hizo Simeón al ver al niño en el templo?",
+   "explicacion": "Luego bendijo a Dios.",
+   "verificar": [
+    {
+     "ref": "2:28",
+     "contiene": [
+      "él le tomó en sus brazos, y bendijo a Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo tomó en sus brazos",
+    "Le dio oro",
+    "Se cubrió el rostro",
+    "Le lavó los pies"
+   ]
+  },
+  {
+   "id": "LC02-F13",
+   "dif": "facil",
+   "ref": "Lc 2:36",
+   "pregunta": "¿Cómo se llamaba la profetisa que estaba en el templo?",
+   "explicacion": "Daba gracias a Dios y hablaba del niño.",
+   "verificar": [
+    {
+     "ref": "2:36",
+     "contiene": [
+      "Estaba también allí Ana, profetisa"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ana"
+   ],
+   "mostrar": "Ana"
+  },
+  {
+   "id": "LC02-F14",
+   "dif": "facil",
+   "ref": "Lc 2:41",
+   "pregunta": "¿Para qué fiesta iban los padres de Jesús cada año a Jerusalén?",
+   "explicacion": "Era su costumbre.",
+   "verificar": [
+    {
+     "ref": "2:41",
+     "contiene": [
+      "todos los años a Jerusalén en la fiesta de la pascua"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La pascua",
+    "Pentecostés",
+    "Los tabernáculos",
+    "La dedicación"
+   ]
+  },
+  {
+   "id": "LC02-F15",
+   "dif": "facil",
+   "ref": "Lc 2:42",
+   "pregunta": "¿Cuántos años tenía Jesús cuando se quedó en Jerusalén sin que sus padres lo supieran?",
+   "explicacion": "Habían subido como solían hacer para la fiesta.",
+   "verificar": [
+    {
+     "ref": "2:42",
+     "contiene": [
+      "cuando tuvo doce años, subieron a Jerusalén"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "doce",
+    "12",
+    "doce anos",
+    "12 anos"
+   ],
+   "mostrar": "Doce"
+  },
+  {
+   "id": "LC02-F16",
+   "dif": "facil",
+   "ref": "Lc 2:46",
+   "pregunta": "¿Dónde encontraron a Jesús sus padres?",
+   "explicacion": "Escuchaba y hacía preguntas.",
+   "verificar": [
+    {
+     "ref": "2:46",
+     "contiene": [
+      "le hallaron en el templo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el templo",
+    "En el mercado",
+    "En casa de unos parientes",
+    "Junto al Jordán"
+   ]
+  },
+  {
+   "id": "LC02-F17",
+   "dif": "facil",
+   "ref": "Lc 2:46",
+   "pregunta": "¿Con quiénes estaba sentado Jesús cuando lo hallaron?",
+   "explicacion": "Los oía y les preguntaba.",
+   "verificar": [
+    {
+     "ref": "2:46",
+     "contiene": [
+      "sentado en medio de los doctores de la ley"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con los doctores de la ley",
+    "Con los soldados",
+    "Con los mercaderes",
+    "Con otros niños"
+   ]
+  },
+  {
+   "id": "LC02-F18",
+   "dif": "facil",
+   "ref": "Lc 2:47",
+   "pregunta": "¿De qué se maravillaban los que oían a Jesús en Jerusalén?",
+   "explicacion": "Era todavía un muchacho.",
+   "verificar": [
+    {
+     "ref": "2:47",
+     "contiene": [
+      "se maravillaban de su inteligencia y de sus respuestas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De su inteligencia y sus respuestas",
+    "De su voz y sus cantos",
+    "De sus milagros",
+    "De sus vestidos"
+   ]
+  },
+  {
+   "id": "LC02-F19",
+   "dif": "facil",
+   "ref": "Lc 2:49",
+   "pregunta": "¿Dónde dijo Jesús a sus padres que le era necesario estar?",
+   "explicacion": "Ellos no entendieron esas palabras.",
+   "verificar": [
+    {
+     "ref": "2:49",
+     "contiene": [
+      "en los negocios de mi Padre me es necesario estar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En los negocios de su Padre",
+    "En la casa de David",
+    "En la escuela de los escribas",
+    "En la compañía de los suyos"
+   ]
+  },
+  {
+   "id": "LC02-F20",
+   "dif": "facil",
+   "ref": "Lc 2:51",
+   "pregunta": "¿A dónde volvió Jesús con José y María después de aquella fiesta?",
+   "explicacion": "Allí estaba sujeto a ellos.",
+   "verificar": [
+    {
+     "ref": "2:51",
+     "contiene": [
+      "volvió a Nazaret, y estaba sujeto a ellos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A Nazaret",
+    "A Belén",
+    "A Egipto",
+    "A Betania"
+   ]
+  },
+  {
+   "id": "LC02-F21",
+   "dif": "facil",
+   "ref": "Lc 2:16",
+   "pregunta": "¿Cómo fueron los pastores a Belén?",
+   "explicacion": "Querían ver lo que el Señor les había manifestado.",
+   "verificar": [
+    {
+     "ref": "2:16",
+     "contiene": [
+      "Vinieron, pues, apresuradamente"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Apresuradamente",
+    "Al día siguiente, con calma",
+    "De uno en uno",
+    "Con miedo y a escondidas"
+   ]
+  },
+  {
+   "id": "LC02-D01",
+   "dif": "dificil",
+   "ref": "Lc 2:2",
+   "pregunta": "¿Quién era gobernador de Siria cuando se hizo el primer censo?",
+   "explicacion": "Lucas sitúa así el momento del nacimiento.",
+   "verificar": [
+    {
+     "ref": "2:2",
+     "contiene": [
+      "siendo Cirenio gobernador de Siria"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cirenio",
+    "Lisanias",
+    "Félix",
+    "Pilato"
+   ]
+  },
+  {
+   "id": "LC02-D02",
+   "dif": "dificil",
+   "ref": "Lc 2:4",
+   "pregunta": "¿Por qué le correspondía a José empadronarse en Belén?",
+   "explicacion": "Cada uno iba a su ciudad.",
+   "verificar": [
+    {
+     "ref": "2:4",
+     "contiene": [
+      "por cuanto era de la casa y familia de David"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Era de la casa de David",
+    "Tenía allí un campo",
+    "Había nacido allí María",
+    "Trabajaba para el gobernador"
+   ]
+  },
+  {
+   "id": "LC02-D03",
+   "dif": "dificil",
+   "ref": "Lc 2:9",
+   "pregunta": "¿Qué rodeó de resplandor a los pastores?",
+   "explicacion": "Tuvieron gran temor.",
+   "verificar": [
+    {
+     "ref": "2:9",
+     "contiene": [
+      "la gloria del Señor los rodeó de resplandor"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La gloria del Señor",
+    "La luz de una estrella",
+    "Una columna de fuego",
+    "Un carro de fuego"
+   ]
+  },
+  {
+   "id": "LC02-D04",
+   "dif": "dificil",
+   "ref": "Lc 2:14",
+   "pregunta": "¿Qué anunciaron las huestes celestiales para la tierra?",
+   "explicacion": "Y buena voluntad para con los hombres.",
+   "verificar": [
+    {
+     "ref": "2:14",
+     "contiene": [
+      "Y en la tierra paz, buena voluntad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Paz",
+    "Juicio",
+    "Abundancia",
+    "Fuego"
+   ]
+  },
+  {
+   "id": "LC02-D05",
+   "dif": "dificil",
+   "ref": "Lc 2:18",
+   "pregunta": "¿Cómo reaccionaron los que oyeron a los pastores?",
+   "explicacion": "Los pastores contaron lo que se les había dicho del niño.",
+   "verificar": [
+    {
+     "ref": "2:18",
+     "contiene": [
+      "se maravillaron de lo que los pastores les decían"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se maravillaron",
+    "Se burlaron",
+    "Se enojaron",
+    "Se durmieron"
+   ]
+  },
+  {
+   "id": "LC02-D06",
+   "dif": "dificil",
+   "ref": "Lc 2:21",
+   "pregunta": "¿Cuántos días se cumplieron para circuncidar al niño Jesús? (escribe el número)",
+   "explicacion": "Entonces le pusieron el nombre que había dado el ángel.",
+   "verificar": [
+    {
+     "ref": "2:21",
+     "contiene": [
+      "Cumplidos los ocho días para circuncidar al niño"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ocho",
+    "8",
+    "ocho dias",
+    "8 dias"
+   ],
+   "mostrar": "Ocho"
+  },
+  {
+   "id": "LC02-D07",
+   "dif": "dificil",
+   "ref": "Lc 2:24",
+   "pregunta": "¿Qué ofrenda menciona la ley del Señor en este pasaje?",
+   "explicacion": "Se ofrecía en Jerusalén, al presentar al niño.",
+   "verificar": [
+    {
+     "ref": "2:24",
+     "contiene": [
+      "Un par de tórtolas, o dos palominos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un par de tórtolas o dos palominos",
+    "Un cordero sin defecto",
+    "Un becerro y un carnero",
+    "Flor de harina con aceite"
+   ]
+  },
+  {
+   "id": "LC02-D08",
+   "dif": "dificil",
+   "ref": "Lc 2:26",
+   "pregunta": "¿Qué le había revelado el Espíritu Santo a Simeón?",
+   "explicacion": "Por eso dijo que ya podía ser despedido en paz.",
+   "verificar": [
+    {
+     "ref": "2:26",
+     "contiene": [
+      "no vería la muerte antes que viese al Ungido del Señor"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que vería al Ungido antes de morir",
+    "Que sería padre en su vejez",
+    "Que el templo sería destruido",
+    "Que Herodes moriría pronto"
+   ]
+  },
+  {
+   "id": "LC02-D09",
+   "dif": "dificil",
+   "ref": "Lc 2:32",
+   "pregunta": "Según Simeón, ¿para quiénes sería luz para revelación el niño?",
+   "explicacion": "Y sería gloria de Israel.",
+   "verificar": [
+    {
+     "ref": "2:32",
+     "contiene": [
+      "Luz para revelación a los gentiles"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los gentiles",
+    "Los levitas",
+    "Los reyes",
+    "Los ancianos"
+   ]
+  },
+  {
+   "id": "LC02-D10",
+   "dif": "dificil",
+   "ref": "Lc 2:35",
+   "pregunta": "¿Qué dijo Simeón que traspasaría el alma de María?",
+   "explicacion": "Serían revelados los pensamientos de muchos.",
+   "verificar": [
+    {
+     "ref": "2:35",
+     "contiene": [
+      "una espada traspasará tu misma alma"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Una espada",
+    "Una lanza",
+    "Una saeta",
+    "Un clavo"
+   ]
+  },
+  {
+   "id": "LC02-D11",
+   "dif": "dificil",
+   "ref": "Lc 2:34",
+   "pregunta": "¿Para qué dijo Simeón que estaba puesto el niño en Israel?",
+   "explicacion": "También sería señal que será contradicha.",
+   "verificar": [
+    {
+     "ref": "2:34",
+     "contiene": [
+      "para caída y para levantamiento de muchos en Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para caída y levantamiento de muchos",
+    "Para juzgar a los reyes",
+    "Para reedificar el templo",
+    "Para vencer a los romanos"
+   ]
+  },
+  {
+   "id": "LC02-D12",
+   "dif": "dificil",
+   "ref": "Lc 2:36",
+   "pregunta": "¿Cómo se llamaba el padre de la profetisa Ana?",
+   "explicacion": "Lucas da también el nombre de su tribu.",
+   "verificar": [
+    {
+     "ref": "2:36",
+     "contiene": [
+      "hija de Fanuel"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "fanuel"
+   ],
+   "mostrar": "Fanuel"
+  },
+  {
+   "id": "LC02-D13",
+   "dif": "dificil",
+   "ref": "Lc 2:36",
+   "pregunta": "¿De qué tribu era la profetisa Ana?",
+   "explicacion": "Era de edad muy avanzada.",
+   "verificar": [
+    {
+     "ref": "2:36",
+     "contiene": [
+      "de la tribu de Aser"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Aser",
+    "Judá",
+    "Leví",
+    "Neftalí"
+   ]
+  },
+  {
+   "id": "LC02-D14",
+   "dif": "dificil",
+   "ref": "Lc 2:36",
+   "pregunta": "¿Cuántos años había vivido Ana con su marido? (escribe el número)",
+   "explicacion": "Desde entonces permanecía viuda.",
+   "verificar": [
+    {
+     "ref": "2:36",
+     "contiene": [
+      "había vivido con su marido siete años"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "siete",
+    "7",
+    "siete anos",
+    "7 anos"
+   ],
+   "mostrar": "Siete"
+  },
+  {
+   "id": "LC02-D15",
+   "dif": "dificil",
+   "ref": "Lc 2:37",
+   "pregunta": "¿Qué número de años da el texto al hablar de la viudez de Ana?",
+   "explicacion": "No se apartaba del templo.",
+   "verificar": [
+    {
+     "ref": "2:37",
+     "contiene": [
+      "era viuda hacía ochenta y cuatro años"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ochenta y cuatro",
+    "Setenta",
+    "Cuarenta y ocho",
+    "Sesenta y seis"
+   ]
+  },
+  {
+   "id": "LC02-D16",
+   "dif": "dificil",
+   "ref": "Lc 2:37",
+   "pregunta": "¿Con qué servía Ana de noche y de día en el templo?",
+   "explicacion": "Permanecía siempre allí.",
+   "verificar": [
+    {
+     "ref": "2:37",
+     "contiene": [
+      "sirviendo de noche y de día con ayunos y oraciones"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con ayunos y oraciones",
+    "Con cánticos y danzas",
+    "Con incienso y aceite",
+    "Con ofrendas y diezmos"
+   ]
+  },
+  {
+   "id": "LC02-D17",
+   "dif": "dificil",
+   "ref": "Lc 2:44",
+   "pregunta": "¿Cuánto camino anduvieron los padres de Jesús antes de echarlo en falta?",
+   "explicacion": "Pensaban que iba con la compañía.",
+   "verificar": [
+    {
+     "ref": "2:44",
+     "contiene": [
+      "anduvieron camino de un día"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un día",
+    "Medio día",
+    "Dos días",
+    "Tres días"
+   ]
+  },
+  {
+   "id": "LC02-D18",
+   "dif": "dificil",
+   "ref": "Lc 2:44",
+   "pregunta": "¿Entre quiénes buscaron primero sus padres a Jesús?",
+   "explicacion": "Al no hallarlo, regresaron a la ciudad.",
+   "verificar": [
+    {
+     "ref": "2:44",
+     "contiene": [
+      "le buscaban entre los parientes y los conocidos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Entre los parientes y conocidos",
+    "Entre los sacerdotes",
+    "Entre los soldados",
+    "Entre los pastores"
+   ]
+  },
+  {
+   "id": "LC02-D19",
+   "dif": "dificil",
+   "ref": "Lc 2:46",
+   "pregunta": "¿Después de cuántos días hallaron a Jesús sus padres? (escribe el número)",
+   "explicacion": "Su madre le dijo que lo habían buscado con angustia.",
+   "verificar": [
+    {
+     "ref": "2:46",
+     "contiene": [
+      "tres días después le hallaron"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tres",
+    "3",
+    "tres dias",
+    "3 dias"
+   ],
+   "mostrar": "Tres"
+  },
+  {
+   "id": "LC02-D20",
+   "dif": "dificil",
+   "ref": "Lc 2:48",
+   "pregunta": "¿Cómo dijo María que habían buscado a Jesús ella y su padre?",
+   "explicacion": "Le preguntó por qué les había hecho aquello.",
+   "verificar": [
+    {
+     "ref": "2:48",
+     "contiene": [
+      "tu padre y yo te hemos buscado con angustia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con angustia",
+    "Con ira",
+    "Con esperanza",
+    "Con antorchas"
+   ]
+  },
+  {
+   "id": "LC02-D21",
+   "dif": "dificil",
+   "ref": "Lc 2:52",
+   "pregunta": "¿En qué crecía Jesús, además de en estatura y en gracia?",
+   "explicacion": "Así termina el relato de su niñez.",
+   "verificar": [
+    {
+     "ref": "2:52",
+     "contiene": [
+      "Jesús crecía en sabiduría y en estatura, y en gracia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En sabiduría",
+    "En riquezas",
+    "En fama",
+    "En fuerza"
+   ]
+  }
+ ]
+}

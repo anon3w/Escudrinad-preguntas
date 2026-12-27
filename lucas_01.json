@@ -1,0 +1,942 @@
+{
+ "libro": "Lucas",
+ "nivel": "Lucas 1",
+ "titulo": "Anuncios y nacimiento de Juan",
+ "capitulos": [
+  1
+ ],
+ "preguntas": [
+  {
+   "id": "LC01-F01",
+   "dif": "facil",
+   "ref": "Lc 1:3",
+   "pregunta": "¿A quién dirige Lucas su escrito? (un nombre)",
+   "explicacion": "Lucas quiere que conozca bien la verdad de lo que se le ha enseñado.",
+   "verificar": [
+    {
+     "ref": "1:3",
+     "contiene": [
+      "oh excelentísimo Teófilo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "teofilo",
+    "excelentisimo teofilo",
+    "a teofilo"
+   ],
+   "mostrar": "Teófilo"
+  },
+  {
+   "id": "LC01-F02",
+   "dif": "facil",
+   "ref": "Lc 1:5",
+   "pregunta": "¿Qué oficio tenía Zacarías?",
+   "explicacion": "Pertenecía a la clase de Abías.",
+   "verificar": [
+    {
+     "ref": "1:5",
+     "contiene": [
+      "un sacerdote llamado Zacarías"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sacerdote",
+    "Publicano",
+    "Pescador",
+    "Escriba"
+   ]
+  },
+  {
+   "id": "LC01-F03",
+   "dif": "facil",
+   "ref": "Lc 1:5",
+   "pregunta": "¿Cómo se llamaba la mujer de Zacarías?",
+   "explicacion": "Era de las hijas de Aarón.",
+   "verificar": [
+    {
+     "ref": "1:5",
+     "contiene": [
+      "y se llamaba Elisabet"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "elisabet",
+    "elizabet",
+    "elisabeth",
+    "elizabeth"
+   ],
+   "mostrar": "Elisabet"
+  },
+  {
+   "id": "LC01-F04",
+   "dif": "facil",
+   "ref": "Lc 1:7",
+   "pregunta": "¿Por qué no tenían hijos Zacarías y su mujer?",
+   "explicacion": "Además, los dos eran ya de edad avanzada.",
+   "verificar": [
+    {
+     "ref": "1:7",
+     "contiene": [
+      "no tenían hijo, porque Elisabet era estéril"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque ella era estéril",
+    "Porque se habían casado hacía poco",
+    "Porque vivían separados",
+    "Porque él había hecho un voto"
+   ]
+  },
+  {
+   "id": "LC01-F05",
+   "dif": "facil",
+   "ref": "Lc 1:9-11",
+   "pregunta": "¿Dónde estaba Zacarías cuando se le apareció el ángel?",
+   "explicacion": "Había entrado a ofrecer el incienso.",
+   "verificar": [
+    {
+     "ref": "1:9-11",
+     "contiene": [
+      "entrando en el santuario del Señor",
+      "se le apareció un ángel del Señor"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el santuario",
+    "En su casa",
+    "En el campo",
+    "En el camino a Nazaret"
+   ]
+  },
+  {
+   "id": "LC01-F06",
+   "dif": "facil",
+   "ref": "Lc 1:13",
+   "pregunta": "¿Qué nombre mandó el ángel poner al hijo de Zacarías?",
+   "explicacion": "El ángel le anunció que su oración había sido oída.",
+   "verificar": [
+    {
+     "ref": "1:13",
+     "contiene": [
+      "y llamarás su nombre Juan"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "juan"
+   ],
+   "mostrar": "Juan"
+  },
+  {
+   "id": "LC01-F07",
+   "dif": "facil",
+   "ref": "Lc 1:19",
+   "pregunta": "¿Cómo se llamaba el ángel que habló con Zacarías?",
+   "explicacion": "Dijo que estaba delante de Dios.",
+   "verificar": [
+    {
+     "ref": "1:19",
+     "contiene": [
+      "Yo soy Gabriel, que estoy delante de Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Gabriel",
+    "Miguel",
+    "Rafael",
+    "Uriel"
+   ]
+  },
+  {
+   "id": "LC01-F08",
+   "dif": "facil",
+   "ref": "Lc 1:20",
+   "pregunta": "¿Qué le ocurrió a Zacarías por no creer al ángel?",
+   "explicacion": "Estaría así hasta que se cumpliera lo anunciado.",
+   "verificar": [
+    {
+     "ref": "1:20",
+     "contiene": [
+      "ahora quedarás mudo y no podrás hablar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Quedó mudo",
+    "Quedó ciego",
+    "Quedó leproso",
+    "Quedó cojo"
+   ]
+  },
+  {
+   "id": "LC01-F09",
+   "dif": "facil",
+   "ref": "Lc 1:26",
+   "pregunta": "¿A qué ciudad de Galilea fue enviado el ángel Gabriel?",
+   "explicacion": "Allí vivía María.",
+   "verificar": [
+    {
+     "ref": "1:26",
+     "contiene": [
+      "una ciudad de Galilea, llamada Nazaret"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "nazaret",
+    "a nazaret"
+   ],
+   "mostrar": "Nazaret"
+  },
+  {
+   "id": "LC01-F10",
+   "dif": "facil",
+   "ref": "Lc 1:27",
+   "pregunta": "¿Con quién estaba desposada María?",
+   "explicacion": "Era un varón de la casa de David.",
+   "verificar": [
+    {
+     "ref": "1:27",
+     "contiene": [
+      "desposada con un varón que se llamaba José"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con José",
+    "Con Zacarías",
+    "Con Simeón",
+    "Con Teófilo"
+   ]
+  },
+  {
+   "id": "LC01-F11",
+   "dif": "facil",
+   "ref": "Lc 1:31",
+   "pregunta": "¿Qué nombre debía poner María a su hijo?",
+   "explicacion": "El ángel se lo dijo antes de que concibiera.",
+   "verificar": [
+    {
+     "ref": "1:31",
+     "contiene": [
+      "y llamarás su nombre JESÚS"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Jesús",
+    "José",
+    "David",
+    "Jacob"
+   ]
+  },
+  {
+   "id": "LC01-F12",
+   "dif": "facil",
+   "ref": "Lc 1:32",
+   "pregunta": "¿El trono de quién daría Dios al hijo de María?",
+   "explicacion": "El ángel añadió que su reino no tendría fin.",
+   "verificar": [
+    {
+     "ref": "1:32",
+     "contiene": [
+      "el Señor Dios le dará el trono de David su padre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De David",
+    "De Salomón",
+    "De Moisés",
+    "De Herodes"
+   ]
+  },
+  {
+   "id": "LC01-F13",
+   "dif": "facil",
+   "ref": "Lc 1:36",
+   "pregunta": "¿Qué relación tenía Elisabet con María, según el ángel?",
+   "explicacion": "También ella había concebido, en su vejez.",
+   "verificar": [
+    {
+     "ref": "1:36",
+     "contiene": [
+      "tu parienta Elisabet"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Era su parienta",
+    "Era su vecina",
+    "Era su criada",
+    "Era su madre"
+   ]
+  },
+  {
+   "id": "LC01-F14",
+   "dif": "facil",
+   "ref": "Lc 1:37",
+   "pregunta": "¿Qué dijo el ángel que nada hay para Dios?",
+   "explicacion": "Lo dijo después de hablar del embarazo de Elisabet.",
+   "verificar": [
+    {
+     "ref": "1:37",
+     "contiene": [
+      "nada hay imposible para Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Imposible",
+    "Oculto",
+    "Pequeño",
+    "Eterno"
+   ]
+  },
+  {
+   "id": "LC01-F15",
+   "dif": "facil",
+   "ref": "Lc 1:38",
+   "pregunta": "¿Cómo se llamó María a sí misma al responder al ángel?",
+   "explicacion": "Aceptó que se hiciera conforme a lo dicho.",
+   "verificar": [
+    {
+     "ref": "1:38",
+     "contiene": [
+      "He aquí la sierva del Señor"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La sierva del Señor",
+    "La hija de Sion",
+    "La madre del Rey",
+    "La más pequeña de Israel"
+   ]
+  },
+  {
+   "id": "LC01-F16",
+   "dif": "facil",
+   "ref": "Lc 1:41",
+   "pregunta": "¿Qué hizo la criatura de Elisabet cuando ella oyó el saludo de María?",
+   "explicacion": "Elisabet explicó que había sido de alegría.",
+   "verificar": [
+    {
+     "ref": "1:41",
+     "contiene": [
+      "la criatura saltó en su vientre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Saltó en su vientre",
+    "Lloró en su vientre",
+    "Nació en aquel momento",
+    "Se quedó quieta"
+   ]
+  },
+  {
+   "id": "LC01-F17",
+   "dif": "facil",
+   "ref": "Lc 1:46",
+   "pregunta": "¿Quién dijo: «Engrandece mi alma al Señor»?",
+   "explicacion": "Así comienza su cántico en casa de Zacarías.",
+   "verificar": [
+    {
+     "ref": "1:46",
+     "contiene": [
+      "Entonces María dijo: Engrandece mi alma al Señor"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "María",
+    "Elisabet",
+    "Zacarías",
+    "El ángel"
+   ]
+  },
+  {
+   "id": "LC01-F18",
+   "dif": "facil",
+   "ref": "Lc 1:59",
+   "pregunta": "¿Qué nombre querían ponerle los demás al hijo de Elisabet?",
+   "explicacion": "Era el nombre de su padre, pero su madre se opuso.",
+   "verificar": [
+    {
+     "ref": "1:59",
+     "contiene": [
+      "le llamaban con el nombre de su padre, Zacarías"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Zacarías",
+    "Abías",
+    "Aarón",
+    "Elías"
+   ]
+  },
+  {
+   "id": "LC01-F19",
+   "dif": "facil",
+   "ref": "Lc 1:63",
+   "pregunta": "¿Dónde escribió Zacarías el nombre de su hijo?",
+   "explicacion": "La pidió porque no podía hablar.",
+   "verificar": [
+    {
+     "ref": "1:63",
+     "contiene": [
+      "Y pidiendo una tablilla, escribió"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En una tablilla",
+    "En un pergamino",
+    "En la tierra",
+    "En una piedra del altar"
+   ]
+  },
+  {
+   "id": "LC01-F20",
+   "dif": "facil",
+   "ref": "Lc 1:64",
+   "pregunta": "¿Qué hizo Zacarías en cuanto recuperó el habla?",
+   "explicacion": "Su lengua fue suelta al momento.",
+   "verificar": [
+    {
+     "ref": "1:64",
+     "contiene": [
+      "habló bendiciendo a Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Bendijo a Dios",
+    "Llamó a los vecinos",
+    "Pidió perdón a su mujer",
+    "Volvió al santuario"
+   ]
+  },
+  {
+   "id": "LC01-F21",
+   "dif": "facil",
+   "ref": "Lc 1:80",
+   "pregunta": "¿Dónde estuvo Juan hasta su manifestación a Israel?",
+   "explicacion": "Allí crecía y se fortalecía en espíritu.",
+   "verificar": [
+    {
+     "ref": "1:80",
+     "contiene": [
+      "estuvo en lugares desiertos hasta el día de su manifestación"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En lugares desiertos",
+    "En el templo",
+    "En Nazaret",
+    "En Egipto"
+   ]
+  },
+  {
+   "id": "LC01-D01",
+   "dif": "dificil",
+   "ref": "Lc 1:5",
+   "pregunta": "¿De qué clase sacerdotal era Zacarías? (un nombre)",
+   "explicacion": "Ejercía el sacerdocio según el orden de su clase.",
+   "verificar": [
+    {
+     "ref": "1:5",
+     "contiene": [
+      "de la clase de Abías"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "abias",
+    "de abias",
+    "clase de abias"
+   ],
+   "mostrar": "Abías"
+  },
+  {
+   "id": "LC01-D02",
+   "dif": "dificil",
+   "ref": "Lc 1:5",
+   "pregunta": "¿De quién era descendiente la mujer de Zacarías?",
+   "explicacion": "También ella procedía de familia sacerdotal.",
+   "verificar": [
+    {
+     "ref": "1:5",
+     "contiene": [
+      "su mujer era de las hijas de Aarón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Aarón",
+    "De David",
+    "De Aser",
+    "De Benjamín"
+   ]
+  },
+  {
+   "id": "LC01-D03",
+   "dif": "dificil",
+   "ref": "Lc 1:9",
+   "pregunta": "¿Cómo se decidió que Zacarías ofreciera el incienso?",
+   "explicacion": "Era la costumbre del sacerdocio.",
+   "verificar": [
+    {
+     "ref": "1:9",
+     "contiene": [
+      "le tocó en suerte ofrecer el incienso"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por suerte",
+    "Por edad",
+    "Por orden de Herodes",
+    "Por petición del pueblo"
+   ]
+  },
+  {
+   "id": "LC01-D04",
+   "dif": "dificil",
+   "ref": "Lc 1:10",
+   "pregunta": "¿Qué hacía la multitud fuera a la hora del incienso?",
+   "explicacion": "Estaba todo el pueblo reunido fuera.",
+   "verificar": [
+    {
+     "ref": "1:10",
+     "contiene": [
+      "estaba fuera orando a la hora del incienso"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Oraba",
+    "Cantaba",
+    "Ayunaba",
+    "Ofrecía palomas"
+   ]
+  },
+  {
+   "id": "LC01-D05",
+   "dif": "dificil",
+   "ref": "Lc 1:11",
+   "pregunta": "¿En qué lugar estaba el ángel respecto al altar del incienso?",
+   "explicacion": "Zacarías se turbó al verle.",
+   "verificar": [
+    {
+     "ref": "1:11",
+     "contiene": [
+      "puesto en pie a la derecha del altar del incienso"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A la derecha",
+    "A la izquierda",
+    "Detrás",
+    "Encima"
+   ]
+  },
+  {
+   "id": "LC01-D06",
+   "dif": "dificil",
+   "ref": "Lc 1:15",
+   "pregunta": "Además de vino, ¿qué no bebería Juan?",
+   "explicacion": "Sería lleno del Espíritu Santo desde el vientre de su madre.",
+   "verificar": [
+    {
+     "ref": "1:15",
+     "contiene": [
+      "No beberá vino ni sidra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sidra",
+    "Leche",
+    "Vinagre",
+    "Mosto"
+   ]
+  },
+  {
+   "id": "LC01-D07",
+   "dif": "dificil",
+   "ref": "Lc 1:17",
+   "pregunta": "¿Con el espíritu y el poder de qué profeta iría Juan delante del Señor?",
+   "explicacion": "Su tarea sería preparar un pueblo bien dispuesto.",
+   "verificar": [
+    {
+     "ref": "1:17",
+     "contiene": [
+      "con el espíritu y el poder de Elías"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "elias",
+    "de elias"
+   ],
+   "mostrar": "Elías"
+  },
+  {
+   "id": "LC01-D08",
+   "dif": "dificil",
+   "ref": "Lc 1:22",
+   "pregunta": "¿Qué comprendió el pueblo al ver que Zacarías no podía hablar?",
+   "explicacion": "Él se comunicaba con ellos por señas.",
+   "verificar": [
+    {
+     "ref": "1:22",
+     "contiene": [
+      "comprendieron que había visto visión en el santuario"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que había visto visión",
+    "Que estaba enfermo",
+    "Que había pecado",
+    "Que estaba ayunando"
+   ]
+  },
+  {
+   "id": "LC01-D09",
+   "dif": "dificil",
+   "ref": "Lc 1:24",
+   "pregunta": "¿Cuántos meses se recluyó Elisabet en casa después de concebir? (escribe el número)",
+   "explicacion": "Decía que el Señor había quitado su afrenta.",
+   "verificar": [
+    {
+     "ref": "1:24",
+     "contiene": [
+      "se recluyó en casa por cinco meses"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cinco",
+    "5",
+    "cinco meses",
+    "5 meses"
+   ],
+   "mostrar": "Cinco"
+  },
+  {
+   "id": "LC01-D10",
+   "dif": "dificil",
+   "ref": "Lc 1:26",
+   "pregunta": "¿En qué mes fue enviado Gabriel a María, contando desde el embarazo de Elisabet?",
+   "explicacion": "El propio ángel se lo confirmó después a María.",
+   "verificar": [
+    {
+     "ref": "1:26",
+     "contiene": [
+      "Al sexto mes el ángel Gabriel fue enviado"
+     ]
+    },
+    {
+     "ref": "1:36",
+     "contiene": [
+      "este es el sexto mes para ella"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El sexto",
+    "El tercero",
+    "El quinto",
+    "El noveno"
+   ]
+  },
+  {
+   "id": "LC01-D11",
+   "dif": "dificil",
+   "ref": "Lc 1:28",
+   "pregunta": "¿Con qué palabras saludó el ángel a María?",
+   "explicacion": "Ella se preguntaba qué clase de saludo era aquel.",
+   "verificar": [
+    {
+     "ref": "1:28",
+     "contiene": [
+      "¡Salve, muy favorecida!"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "¡Salve, muy favorecida!",
+    "¡Paz a esta casa!",
+    "¡Alégrate, hija de Sion!",
+    "¡Bienaventurada la que creyó!"
+   ]
+  },
+  {
+   "id": "LC01-D12",
+   "dif": "dificil",
+   "ref": "Lc 1:33",
+   "pregunta": "¿Sobre la casa de quién reinaría para siempre el hijo de María?",
+   "explicacion": "Su reino no tendría fin.",
+   "verificar": [
+    {
+     "ref": "1:33",
+     "contiene": [
+      "reinará sobre la casa de Jacob para siempre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Jacob",
+    "De Leví",
+    "De José",
+    "De Aarón"
+   ]
+  },
+  {
+   "id": "LC01-D13",
+   "dif": "dificil",
+   "ref": "Lc 1:35",
+   "pregunta": "¿Qué dijo el ángel que cubriría a María con su sombra?",
+   "explicacion": "Así respondió a su pregunta de cómo sería aquello.",
+   "verificar": [
+    {
+     "ref": "1:35",
+     "contiene": [
+      "el poder del Altísimo te cubrirá con su sombra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El poder del Altísimo",
+    "Una nube del cielo",
+    "La gloria del templo",
+    "Las alas de los ángeles"
+   ]
+  },
+  {
+   "id": "LC01-D14",
+   "dif": "dificil",
+   "ref": "Lc 1:39",
+   "pregunta": "¿A dónde fue María de prisa después de la visita del ángel?",
+   "explicacion": "Allí estaba la casa de Zacarías.",
+   "verificar": [
+    {
+     "ref": "1:39",
+     "contiene": [
+      "fue de prisa a la montaña, a una ciudad de Judá"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A una ciudad de Judá, en la montaña",
+    "A una ciudad de Samaria",
+    "A Jerusalén, al templo",
+    "A Capernaum, junto al mar"
+   ]
+  },
+  {
+   "id": "LC01-D15",
+   "dif": "dificil",
+   "ref": "Lc 1:43",
+   "pregunta": "¿Cómo llamó Elisabet a María cuando la recibió?",
+   "explicacion": "Se preguntaba por qué se le concedía aquella visita.",
+   "verificar": [
+    {
+     "ref": "1:43",
+     "contiene": [
+      "que la madre de mi Señor venga a mí"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La madre de mi Señor",
+    "La hija de David",
+    "La sierva del Altísimo",
+    "La reina de Israel"
+   ]
+  },
+  {
+   "id": "LC01-D16",
+   "dif": "dificil",
+   "ref": "Lc 1:53",
+   "pregunta": "Según el cántico de María, ¿cómo envió Dios a los ricos?",
+   "explicacion": "En cambio, a los hambrientos los colmó de bienes.",
+   "verificar": [
+    {
+     "ref": "1:53",
+     "contiene": [
+      "a los ricos envió vacíos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Vacíos",
+    "Heridos",
+    "Desnudos",
+    "Cautivos"
+   ]
+  },
+  {
+   "id": "LC01-D17",
+   "dif": "dificil",
+   "ref": "Lc 1:56",
+   "pregunta": "¿Cuántos meses, más o menos, se quedó María con Elisabet? (escribe el número)",
+   "explicacion": "Después volvió a su casa.",
+   "verificar": [
+    {
+     "ref": "1:56",
+     "contiene": [
+      "se quedó María con ella como tres meses"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tres",
+    "3",
+    "tres meses",
+    "3 meses",
+    "como tres meses",
+    "unos tres meses"
+   ],
+   "mostrar": "Tres"
+  },
+  {
+   "id": "LC01-D18",
+   "dif": "dificil",
+   "ref": "Lc 1:59",
+   "pregunta": "¿En qué día fueron a circuncidar al hijo de Elisabet?",
+   "explicacion": "Ese día se decidió también su nombre.",
+   "verificar": [
+    {
+     "ref": "1:59",
+     "contiene": [
+      "al octavo día vinieron para circuncidar al niño"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El octavo",
+    "El tercero",
+    "El séptimo",
+    "El décimo"
+   ]
+  },
+  {
+   "id": "LC01-D19",
+   "dif": "dificil",
+   "ref": "Lc 1:61",
+   "pregunta": "¿Qué objeción pusieron al nombre que eligió la madre?",
+   "explicacion": "Por eso preguntaron por señas al padre.",
+   "verificar": [
+    {
+     "ref": "1:61",
+     "contiene": [
+      "No hay nadie en tu parentela que se llame con ese nombre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Nadie en su parentela se llamaba así",
+    "Era un nombre extranjero",
+    "Lo llevaba ya un vecino",
+    "El sacerdote no lo aprobaba"
+   ]
+  },
+  {
+   "id": "LC01-D20",
+   "dif": "dificil",
+   "ref": "Lc 1:73",
+   "pregunta": "En su profecía, ¿a quién dijo Zacarías que Dios había hecho un juramento?",
+   "explicacion": "Habló también del santo pacto de Dios.",
+   "verificar": [
+    {
+     "ref": "1:73",
+     "contiene": [
+      "Del juramento que hizo a Abraham nuestro padre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A Abraham",
+    "A Moisés",
+    "A Noé",
+    "A Isaac"
+   ]
+  },
+  {
+   "id": "LC01-D21",
+   "dif": "dificil",
+   "ref": "Lc 1:76",
+   "pregunta": "¿Cómo dijo Zacarías que sería llamado su hijo?",
+   "explicacion": "Iría delante del Señor para preparar sus caminos.",
+   "verificar": [
+    {
+     "ref": "1:76",
+     "contiene": [
+      "profeta del Altísimo serás llamado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Profeta del Altísimo",
+    "Sacerdote del Señor",
+    "Siervo de Israel",
+    "Luz de los gentiles"
+   ]
+  }
+ ]
+}

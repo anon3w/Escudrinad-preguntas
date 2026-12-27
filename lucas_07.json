@@ -1,0 +1,930 @@
+{
+ "libro": "Lucas",
+ "nivel": "Lucas 7",
+ "titulo": "El centurión, Naín y la pecadora",
+ "capitulos": [
+  7
+ ],
+ "preguntas": [
+  {
+   "id": "LC07-F01",
+   "dif": "facil",
+   "ref": "Lc 7:2",
+   "pregunta": "¿Quién estaba a punto de morir en Capernaum?",
+   "explicacion": "Su amo lo quería mucho.",
+   "verificar": [
+    {
+     "ref": "7:2",
+     "contiene": [
+      "el siervo de un centurión, a quien éste quería mucho, estaba enfermo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El siervo de un centurión",
+    "La hija de un sacerdote",
+    "El hermano de Leví",
+    "Un ciego"
+   ]
+  },
+  {
+   "id": "LC07-F02",
+   "dif": "facil",
+   "ref": "Lc 7:5",
+   "pregunta": "¿Qué había edificado el centurión para los judíos?",
+   "explicacion": "Por eso los ancianos lo consideraban digno.",
+   "verificar": [
+    {
+     "ref": "7:5",
+     "contiene": [
+      "nos edificó una sinagoga"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Una sinagoga",
+    "Un muro",
+    "Un mercado",
+    "Un palacio"
+   ]
+  },
+  {
+   "id": "LC07-F03",
+   "dif": "facil",
+   "ref": "Lc 7:6",
+   "pregunta": "¿De qué no se sentía digno el centurión?",
+   "explicacion": "Mandó a unos amigos a decírselo.",
+   "verificar": [
+    {
+     "ref": "7:6",
+     "contiene": [
+      "no soy digno de que entres bajo mi techo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De que Jesús entrara bajo su techo",
+    "De tener soldados",
+    "De vivir en Capernaum",
+    "De hablar con los ancianos"
+   ]
+  },
+  {
+   "id": "LC07-F04",
+   "dif": "facil",
+   "ref": "Lc 7:9",
+   "pregunta": "¿Qué dijo Jesús que no había hallado ni en Israel?",
+   "explicacion": "Se maravilló del centurión.",
+   "verificar": [
+    {
+     "ref": "7:9",
+     "contiene": [
+      "ni aun en Israel he hallado tanta fe"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tanta fe",
+    "Tanta riqueza",
+    "Tanto dolor",
+    "Tanta obediencia"
+   ]
+  },
+  {
+   "id": "LC07-F05",
+   "dif": "facil",
+   "ref": "Lc 7:11",
+   "pregunta": "¿En qué ciudad resucitó Jesús al hijo de una viuda?",
+   "explicacion": "Lo llevaban a enterrar.",
+   "verificar": [
+    {
+     "ref": "7:11",
+     "contiene": [
+      "la ciudad que se llama Naín"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "nain",
+    "en nain"
+   ],
+   "mostrar": "Naín"
+  },
+  {
+   "id": "LC07-F06",
+   "dif": "facil",
+   "ref": "Lc 7:13",
+   "pregunta": "¿Qué le dijo Jesús a la viuda al verla?",
+   "explicacion": "El Señor se compadeció de ella.",
+   "verificar": [
+    {
+     "ref": "7:13",
+     "contiene": [
+      "se compadeció de ella, y le dijo: No llores"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No llores",
+    "Ten paciencia",
+    "Vuelve a tu casa",
+    "Ora sin cesar"
+   ]
+  },
+  {
+   "id": "LC07-F07",
+   "dif": "facil",
+   "ref": "Lc 7:14",
+   "pregunta": "¿Qué mandó Jesús al joven muerto?",
+   "explicacion": "Antes había tocado el féretro.",
+   "verificar": [
+    {
+     "ref": "7:14",
+     "contiene": [
+      "Joven, a ti te digo, levántate"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Levántate",
+    "Sal fuera",
+    "Abre los ojos",
+    "Vete en paz"
+   ]
+  },
+  {
+   "id": "LC07-F08",
+   "dif": "facil",
+   "ref": "Lc 7:15",
+   "pregunta": "¿Qué hizo el joven tras incorporarse?",
+   "explicacion": "Jesús lo entregó a su madre.",
+   "verificar": [
+    {
+     "ref": "7:15",
+     "contiene": [
+      "se incorporó el que había muerto, y comenzó a hablar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Comenzó a hablar",
+    "Pidió agua",
+    "Salió corriendo",
+    "Se postró ante el féretro"
+   ]
+  },
+  {
+   "id": "LC07-F09",
+   "dif": "facil",
+   "ref": "Lc 7:16",
+   "pregunta": "¿Qué decía la gente al ver resucitado al joven?",
+   "explicacion": "Todos glorificaban a Dios.",
+   "verificar": [
+    {
+     "ref": "7:16",
+     "contiene": [
+      "Un gran profeta se ha levantado entre nosotros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un gran profeta se ha levantado",
+    "Este es el rey de Roma",
+    "No era más que un sueño",
+    "El fin ha llegado"
+   ]
+  },
+  {
+   "id": "LC07-F10",
+   "dif": "facil",
+   "ref": "Lc 7:19",
+   "pregunta": "¿Quién envió mensajeros a preguntar si Jesús era el que había de venir?",
+   "explicacion": "Eran dos de sus discípulos.",
+   "verificar": [
+    {
+     "ref": "7:20",
+     "contiene": [
+      "Juan el Bautista nos ha enviado a ti"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Juan el Bautista",
+    "Herodes",
+    "El centurión",
+    "El sumo sacerdote"
+   ]
+  },
+  {
+   "id": "LC07-F11",
+   "dif": "facil",
+   "ref": "Lc 7:22",
+   "pregunta": "¿Qué se anuncia a los pobres, según Jesús?",
+   "explicacion": "Lo mencionó entre las obras que debían contar a Juan.",
+   "verificar": [
+    {
+     "ref": "7:22",
+     "contiene": [
+      "a los pobres es anunciado el evangelio"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El evangelio",
+    "El año del censo",
+    "La guerra",
+    "El juicio"
+   ]
+  },
+  {
+   "id": "LC07-F12",
+   "dif": "facil",
+   "ref": "Lc 7:26",
+   "pregunta": "¿Qué dijo Jesús que era Juan?",
+   "explicacion": "Preguntó a la gente qué había salido a ver.",
+   "verificar": [
+    {
+     "ref": "7:26",
+     "contiene": [
+      "¿A un profeta? Sí, os digo, y más que profeta"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Más que profeta",
+    "Menos que un profeta",
+    "Un simple maestro",
+    "Un ángel del cielo"
+   ]
+  },
+  {
+   "id": "LC07-F13",
+   "dif": "facil",
+   "ref": "Lc 7:36",
+   "pregunta": "¿Quién invitó a Jesús a comer en su casa?",
+   "explicacion": "Jesús entró y se sentó a la mesa.",
+   "verificar": [
+    {
+     "ref": "7:36",
+     "contiene": [
+      "Uno de los fariseos rogó a Jesús que comiese con él"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un fariseo",
+    "Un publicano",
+    "Un centurión",
+    "Un escriba de Jerusalén"
+   ]
+  },
+  {
+   "id": "LC07-F14",
+   "dif": "facil",
+   "ref": "Lc 7:37",
+   "pregunta": "¿Qué llevó la mujer pecadora a la casa?",
+   "explicacion": "Era de alabastro.",
+   "verificar": [
+    {
+     "ref": "7:37",
+     "contiene": [
+      "trajo un frasco de alabastro con perfume"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un frasco con perfume",
+    "Una cesta de pan",
+    "Una vasija de agua",
+    "Un manto nuevo"
+   ]
+  },
+  {
+   "id": "LC07-F15",
+   "dif": "facil",
+   "ref": "Lc 7:38",
+   "pregunta": "¿Con qué regó la mujer los pies de Jesús?",
+   "explicacion": "Estaba detrás de él, llorando.",
+   "verificar": [
+    {
+     "ref": "7:38",
+     "contiene": [
+      "comenzó a regar con lágrimas sus pies"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con lágrimas",
+    "Con agua del pozo",
+    "Con vino",
+    "Con aceite"
+   ]
+  },
+  {
+   "id": "LC07-F16",
+   "dif": "facil",
+   "ref": "Lc 7:38",
+   "pregunta": "¿Con qué enjugó la mujer los pies de Jesús?",
+   "explicacion": "Además los besaba.",
+   "verificar": [
+    {
+     "ref": "7:38",
+     "contiene": [
+      "los enjugaba con sus cabellos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con sus cabellos",
+    "Con una toalla",
+    "Con su manto",
+    "Con un lienzo de lino"
+   ]
+  },
+  {
+   "id": "LC07-F17",
+   "dif": "facil",
+   "ref": "Lc 7:40",
+   "pregunta": "¿Cómo se llamaba el dueño de la casa donde comía Jesús?",
+   "explicacion": "Jesús le dijo que tenía algo que decirle.",
+   "verificar": [
+    {
+     "ref": "7:40",
+     "contiene": [
+      "le dijo: Simón, una cosa tengo que decirte"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "simon"
+   ],
+   "mostrar": "Simón"
+  },
+  {
+   "id": "LC07-F18",
+   "dif": "facil",
+   "ref": "Lc 7:41",
+   "pregunta": "En la parábola del acreedor, ¿cuántos deudores había? (escribe el número)",
+   "explicacion": "Ninguno podía pagar.",
+   "verificar": [
+    {
+     "ref": "7:41",
+     "contiene": [
+      "Un acreedor tenía dos deudores"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "dos",
+    "2",
+    "dos deudores"
+   ],
+   "mostrar": "Dos"
+  },
+  {
+   "id": "LC07-F19",
+   "dif": "facil",
+   "ref": "Lc 7:42",
+   "pregunta": "¿Qué hizo el acreedor con los deudores?",
+   "explicacion": "No tenían con qué pagar.",
+   "verificar": [
+    {
+     "ref": "7:42",
+     "contiene": [
+      "no teniendo ellos con qué pagar, perdonó a ambos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los perdonó a ambos",
+    "Los metió en la cárcel",
+    "Les dio más tiempo",
+    "Perdonó solo a uno"
+   ]
+  },
+  {
+   "id": "LC07-F20",
+   "dif": "facil",
+   "ref": "Lc 7:48",
+   "pregunta": "¿Qué dijo Jesús a la mujer sobre sus pecados?",
+   "explicacion": "Los demás convidados se sorprendieron.",
+   "verificar": [
+    {
+     "ref": "7:48",
+     "contiene": [
+      "Tus pecados te son perdonados"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que le eran perdonados",
+    "Que debía pagarlos",
+    "Que los contara al sacerdote",
+    "Que nadie los conocía"
+   ]
+  },
+  {
+   "id": "LC07-F21",
+   "dif": "facil",
+   "ref": "Lc 7:50",
+   "pregunta": "¿Qué salvó a la mujer, según Jesús?",
+   "explicacion": "La despidió en paz.",
+   "verificar": [
+    {
+     "ref": "7:50",
+     "contiene": [
+      "Tu fe te ha salvado, ve en paz"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su fe",
+    "Su perfume",
+    "Su llanto",
+    "Su ayuno"
+   ]
+  },
+  {
+   "id": "LC07-D01",
+   "dif": "dificil",
+   "ref": "Lc 7:3",
+   "pregunta": "¿A quiénes envió primero el centurión a Jesús?",
+   "explicacion": "Rogaron a Jesús con solicitud.",
+   "verificar": [
+    {
+     "ref": "7:3",
+     "contiene": [
+      "le envió unos ancianos de los judíos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A unos ancianos de los judíos",
+    "A unos soldados",
+    "A sus hijos",
+    "A unos sacerdotes"
+   ]
+  },
+  {
+   "id": "LC07-D02",
+   "dif": "dificil",
+   "ref": "Lc 7:6",
+   "pregunta": "¿A quiénes envió el centurión cuando Jesús ya estaba cerca?",
+   "explicacion": "Le transmitieron que no se molestara.",
+   "verificar": [
+    {
+     "ref": "7:6",
+     "contiene": [
+      "el centurión envió a él unos amigos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A unos amigos",
+    "A dos siervos",
+    "A su mujer",
+    "A los escribas"
+   ]
+  },
+  {
+   "id": "LC07-D03",
+   "dif": "dificil",
+   "ref": "Lc 7:7",
+   "pregunta": "¿Qué bastaba para sanar al enfermo, según el centurión?",
+   "explicacion": "Confiaba en la autoridad de Jesús.",
+   "verificar": [
+    {
+     "ref": "7:7",
+     "contiene": [
+      "di la palabra, y mi siervo será sano"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que Jesús dijera la palabra",
+    "Que Jesús lo tocara",
+    "Que lo lavaran en el Jordán",
+    "Que ayunaran un día"
+   ]
+  },
+  {
+   "id": "LC07-D04",
+   "dif": "dificil",
+   "ref": "Lc 7:8",
+   "pregunta": "¿Con qué comparó el centurión la autoridad de Jesús?",
+   "explicacion": "Él ordenaba y le obedecían.",
+   "verificar": [
+    {
+     "ref": "7:8",
+     "contiene": [
+      "tengo soldados bajo mis órdenes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con la suya sobre sus soldados",
+    "Con la de César sobre Roma",
+    "Con la de un padre sobre sus hijos",
+    "Con la de un pastor sobre ovejas"
+   ]
+  },
+  {
+   "id": "LC07-D05",
+   "dif": "dificil",
+   "ref": "Lc 7:12",
+   "pregunta": "¿Dónde se cruzó Jesús con el entierro?",
+   "explicacion": "Acompañaba a la madre mucha gente.",
+   "verificar": [
+    {
+     "ref": "7:12",
+     "contiene": [
+      "Cuando llegó cerca de la puerta de la ciudad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cerca de la puerta de la ciudad",
+    "Junto al lago",
+    "En medio de la plaza",
+    "A la entrada del sepulcro"
+   ]
+  },
+  {
+   "id": "LC07-D06",
+   "dif": "dificil",
+   "ref": "Lc 7:12",
+   "pregunta": "¿Qué dice Lucas del joven al que llevaban a enterrar?",
+   "explicacion": "Su madre era viuda.",
+   "verificar": [
+    {
+     "ref": "7:12",
+     "contiene": [
+      "un difunto, hijo único de su madre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que era hijo único",
+    "Que era el mayor de siete",
+    "Que era recién casado",
+    "Que era soldado"
+   ]
+  },
+  {
+   "id": "LC07-D07",
+   "dif": "dificil",
+   "ref": "Lc 7:14",
+   "pregunta": "¿Qué tocó Jesús para que se detuvieran los que llevaban al muerto?",
+   "explicacion": "Después habló al joven.",
+   "verificar": [
+    {
+     "ref": "7:14",
+     "contiene": [
+      "acercándose, tocó el féretro"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "feretro",
+    "el feretro"
+   ],
+   "mostrar": "El féretro"
+  },
+  {
+   "id": "LC07-D08",
+   "dif": "dificil",
+   "ref": "Lc 7:18",
+   "pregunta": "¿A cuántos de sus discípulos envió Juan a Jesús? (escribe el número)",
+   "explicacion": "Le habían contado lo que Jesús hacía.",
+   "verificar": [
+    {
+     "ref": "7:18",
+     "contiene": [
+      "llamó Juan a dos de sus discípulos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "dos",
+    "2",
+    "a dos"
+   ],
+   "mostrar": "Dos"
+  },
+  {
+   "id": "LC07-D09",
+   "dif": "dificil",
+   "ref": "Lc 7:23",
+   "pregunta": "¿A quién llamó Jesús bienaventurado al responder a los mensajeros?",
+   "explicacion": "Fue la última frase de su respuesta a Juan.",
+   "verificar": [
+    {
+     "ref": "7:23",
+     "contiene": [
+      "bienaventurado es aquel que no halle tropiezo en mí"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al que no halle tropiezo en él",
+    "Al que ayune con Juan",
+    "Al que venda sus bienes",
+    "Al que guarde silencio"
+   ]
+  },
+  {
+   "id": "LC07-D10",
+   "dif": "dificil",
+   "ref": "Lc 7:24",
+   "pregunta": "¿Qué imagen usó Jesús al preguntar qué habían ido a ver al desierto?",
+   "explicacion": "Hablaba de Juan a la gente.",
+   "verificar": [
+    {
+     "ref": "7:24",
+     "contiene": [
+      "¿Una caña sacudida por el viento?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Una caña sacudida por el viento",
+    "Un árbol sin hojas",
+    "Una lámpara encendida",
+    "Un león rugiente"
+   ]
+  },
+  {
+   "id": "LC07-D11",
+   "dif": "dificil",
+   "ref": "Lc 7:25",
+   "pregunta": "¿Dónde están los que visten ropa preciosa y viven en deleites?",
+   "explicacion": "Juan no era uno de ellos.",
+   "verificar": [
+    {
+     "ref": "7:25",
+     "contiene": [
+      "en los palacios de los reyes están"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En los palacios de los reyes",
+    "En las sinagogas",
+    "En las plazas",
+    "En las puertas de la ciudad"
+   ]
+  },
+  {
+   "id": "LC07-D12",
+   "dif": "dificil",
+   "ref": "Lc 7:28",
+   "pregunta": "¿Quién es mayor que Juan, según Jesús?",
+   "explicacion": "Entre los nacidos de mujeres no hay mayor profeta que él.",
+   "verificar": [
+    {
+     "ref": "7:28",
+     "contiene": [
+      "el más pequeño en el reino de Dios es mayor que él"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El más pequeño en el reino de Dios",
+    "El sumo sacerdote",
+    "El rey David",
+    "El profeta Elías"
+   ]
+  },
+  {
+   "id": "LC07-D13",
+   "dif": "dificil",
+   "ref": "Lc 7:30",
+   "pregunta": "¿Quiénes desecharon los designios de Dios al no bautizarse?",
+   "explicacion": "El pueblo, en cambio, justificó a Dios.",
+   "verificar": [
+    {
+     "ref": "7:30",
+     "contiene": [
+      "los fariseos y los intérpretes de la ley desecharon los designios de Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los fariseos e intérpretes de la ley",
+    "Los publicanos y soldados",
+    "Los pescadores y pastores",
+    "Los samaritanos y griegos"
+   ]
+  },
+  {
+   "id": "LC07-D14",
+   "dif": "dificil",
+   "ref": "Lc 7:32",
+   "pregunta": "¿Dónde estaban sentados los muchachos de la comparación de Jesús?",
+   "explicacion": "Se daban voces unos a otros.",
+   "verificar": [
+    {
+     "ref": "7:32",
+     "contiene": [
+      "los muchachos sentados en la plaza"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En la plaza",
+    "En el templo",
+    "En la viña",
+    "Junto al camino"
+   ]
+  },
+  {
+   "id": "LC07-D15",
+   "dif": "dificil",
+   "ref": "Lc 7:32",
+   "pregunta": "¿Qué instrumento tocaron los muchachos sin que nadie bailara?",
+   "explicacion": "Tampoco lloraron cuando endecharon.",
+   "verificar": [
+    {
+     "ref": "7:32",
+     "contiene": [
+      "Os tocamos flauta, y no bailasteis"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "flauta",
+    "la flauta"
+   ],
+   "mostrar": "Flauta"
+  },
+  {
+   "id": "LC07-D16",
+   "dif": "dificil",
+   "ref": "Lc 7:33",
+   "pregunta": "¿Qué decían de Juan porque no comía pan ni bebía vino?",
+   "explicacion": "De Jesús decían, en cambio, que era comilón.",
+   "verificar": [
+    {
+     "ref": "7:33",
+     "contiene": [
+      "ni comía pan ni bebía vino, y decís: Demonio tiene"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Demonio tiene",
+    "Es un santo",
+    "Es un avaro",
+    "Está enfermo"
+   ]
+  },
+  {
+   "id": "LC07-D17",
+   "dif": "dificil",
+   "ref": "Lc 7:35",
+   "pregunta": "¿Por quiénes es justificada la sabiduría?",
+   "explicacion": "Con esa frase cerró Jesús la comparación.",
+   "verificar": [
+    {
+     "ref": "7:35",
+     "contiene": [
+      "la sabiduría es justificada por todos sus hijos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por todos sus hijos",
+    "Por los ancianos",
+    "Por los escribas",
+    "Por los reyes"
+   ]
+  },
+  {
+   "id": "LC07-D18",
+   "dif": "dificil",
+   "ref": "Lc 7:39",
+   "pregunta": "¿Qué pensó el fariseo que Jesús sabría si fuera profeta?",
+   "explicacion": "Jesús respondió a ese pensamiento con una parábola.",
+   "verificar": [
+    {
+     "ref": "7:39",
+     "contiene": [
+      "conocería quién y qué clase de mujer es la que le toca"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Qué clase de mujer le tocaba",
+    "Cuánto costaba el perfume",
+    "Quién le iba a traicionar",
+    "Cuándo llegaría el reino"
+   ]
+  },
+  {
+   "id": "LC07-D19",
+   "dif": "dificil",
+   "ref": "Lc 7:41",
+   "pregunta": "¿Cuántos denarios debía el que más debía? (escribe el número)",
+   "explicacion": "El otro debía mucho menos.",
+   "verificar": [
+    {
+     "ref": "7:41",
+     "contiene": [
+      "el uno le debía quinientos denarios"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "quinientos",
+    "500",
+    "quinientos denarios",
+    "500 denarios"
+   ],
+   "mostrar": "Quinientos"
+  },
+  {
+   "id": "LC07-D20",
+   "dif": "dificil",
+   "ref": "Lc 7:45",
+   "pregunta": "¿Qué saludo echó en falta Jesús del dueño de la casa?",
+   "explicacion": "La mujer, en cambio, no cesó de besar sus pies.",
+   "verificar": [
+    {
+     "ref": "7:45",
+     "contiene": [
+      "No me diste beso"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un beso",
+    "Un abrazo",
+    "Una reverencia",
+    "Una bendición"
+   ]
+  },
+  {
+   "id": "LC07-D21",
+   "dif": "dificil",
+   "ref": "Lc 7:47",
+   "pregunta": "¿Qué ocurre con aquel a quien se le perdona poco?",
+   "explicacion": "A la mujer se le perdonó mucho porque amó mucho.",
+   "verificar": [
+    {
+     "ref": "7:47",
+     "contiene": [
+      "aquel a quien se le perdona poco, poco ama"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Poco ama",
+    "Mucho teme",
+    "Nada espera",
+    "Pronto olvida"
+   ]
+  }
+ ]
+}
