@@ -1,0 +1,556 @@
+{
+ "libro": "Hechos de los Apóstoles",
+ "nivel": "Hechos de los Apóstoles 12",
+ "titulo": "Pedro librado de la cárcel y muerte de Herodes",
+ "capitulos": [
+  12
+ ],
+ "preguntas": [
+  {
+   "id": "HCH12-F01",
+   "dif": "facil",
+   "ref": "Hch 12:1",
+   "pregunta": "¿Qué rey maltrató a algunos de la iglesia?",
+   "explicacion": "Quería agradar a los judíos.",
+   "verificar": [
+    {
+     "ref": "12:1",
+     "contiene": [
+      "el rey Herodes echó mano a algunos de la iglesia para maltratarles"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Herodes",
+    "Claudio",
+    "Félix",
+    "Aretas"
+   ]
+  },
+  {
+   "id": "HCH12-F02",
+   "dif": "facil",
+   "ref": "Hch 12:2",
+   "pregunta": "¿A quién mató el rey a espada?",
+   "explicacion": "Era hermano de Juan.",
+   "verificar": [
+    {
+     "ref": "12:2",
+     "contiene": [
+      "Y mató a espada a Jacobo, hermano de Juan"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A Jacobo",
+    "A Andrés",
+    "A Felipe",
+    "A Bernabé"
+   ]
+  },
+  {
+   "id": "HCH12-F03",
+   "dif": "facil",
+   "ref": "Hch 12:5",
+   "pregunta": "¿Qué hacía la iglesia por Pedro mientras estaba preso?",
+   "explicacion": "Estaba muy vigilado.",
+   "verificar": [
+    {
+     "ref": "12:5",
+     "contiene": [
+      "la iglesia hacía sin cesar oración a Dios por él"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Orar sin cesar",
+    "Juntar un rescate",
+    "Preparar una huida",
+    "Escribir a Roma"
+   ]
+  },
+  {
+   "id": "HCH12-F04",
+   "dif": "facil",
+   "ref": "Hch 12:6",
+   "pregunta": "¿Qué hacía Pedro la noche antes de ser sacado al pueblo?",
+   "explicacion": "Tenía soldados a su lado.",
+   "verificar": [
+    {
+     "ref": "12:6",
+     "contiene": [
+      "estaba Pedro durmiendo entre dos soldados"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Dormía",
+    "Cantaba",
+    "Lloraba",
+    "Escribía"
+   ]
+  },
+  {
+   "id": "HCH12-F05",
+   "dif": "facil",
+   "ref": "Hch 12:7",
+   "pregunta": "¿Quién despertó a Pedro en la cárcel?",
+   "explicacion": "Una luz resplandeció.",
+   "verificar": [
+    {
+     "ref": "12:7",
+     "contiene": [
+      "se presentó un ángel del Señor, y una luz resplandeció en la cárcel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un ángel",
+    "Un guarda",
+    "Marcos",
+    "Un terremoto"
+   ]
+  },
+  {
+   "id": "HCH12-F06",
+   "dif": "facil",
+   "ref": "Hch 12:7",
+   "pregunta": "¿Qué se le cayó a Pedro de las manos?",
+   "explicacion": "Debía levantarse pronto.",
+   "verificar": [
+    {
+     "ref": "12:7",
+     "contiene": [
+      "Y las cadenas se le cayeron de las manos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las cadenas",
+    "Un rollo",
+    "Las sandalias",
+    "Un cántaro"
+   ]
+  },
+  {
+   "id": "HCH12-F07",
+   "dif": "facil",
+   "ref": "Hch 12:10",
+   "pregunta": "¿Cómo se abrió la puerta de hierro?",
+   "explicacion": "Daba a la ciudad.",
+   "verificar": [
+    {
+     "ref": "12:10",
+     "contiene": [
+      "la cual se les abrió por sí misma"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por sí misma",
+    "Con una llave",
+    "A golpes",
+    "Con una cuerda"
+   ]
+  },
+  {
+   "id": "HCH12-F08",
+   "dif": "facil",
+   "ref": "Hch 12:12",
+   "pregunta": "¿A casa de quién llegó Pedro al quedar libre?",
+   "explicacion": "Muchos estaban reunidos allí.",
+   "verificar": [
+    {
+     "ref": "12:12",
+     "contiene": [
+      "llegó a casa de María la madre de Juan, el que tenía por sobrenombre Marcos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De María, madre de Marcos",
+    "De Simón el curtidor",
+    "De Cornelio",
+    "De Lidia"
+   ]
+  },
+  {
+   "id": "HCH12-F09",
+   "dif": "facil",
+   "ref": "Hch 12:13",
+   "pregunta": "¿Cómo se llamaba la muchacha que salió a escuchar? (un nombre)",
+   "explicacion": "Reconoció la voz de Pedro.",
+   "verificar": [
+    {
+     "ref": "12:13",
+     "contiene": [
+      "salió a escuchar una muchacha llamada Rode"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "rode"
+   ],
+   "mostrar": "Rode"
+  },
+  {
+   "id": "HCH12-F10",
+   "dif": "facil",
+   "ref": "Hch 12:14",
+   "pregunta": "¿Qué hizo la muchacha al reconocer la voz de Pedro?",
+   "explicacion": "Fue por el gozo que sintió.",
+   "verificar": [
+    {
+     "ref": "12:14",
+     "contiene": [
+      "de gozo no abrió la puerta, sino que corriendo adentro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Corrió adentro sin abrir",
+    "Abrió en seguida",
+    "Gritó de miedo",
+    "Se desmayó"
+   ]
+  },
+  {
+   "id": "HCH12-F11",
+   "dif": "facil",
+   "ref": "Hch 12:22",
+   "pregunta": "¿Qué gritaba el pueblo al oír al rey?",
+   "explicacion": "No dio la gloria a Dios.",
+   "verificar": [
+    {
+     "ref": "12:22",
+     "contiene": [
+      "¡Voz de Dios, y no de hombre!"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que era voz de Dios",
+    "Que se callara",
+    "Que era un traidor",
+    "Que repartiera pan"
+   ]
+  },
+  {
+   "id": "HCH12-F12",
+   "dif": "facil",
+   "ref": "Hch 12:24",
+   "pregunta": "¿Qué crecía y se multiplicaba, a pesar de todo?",
+   "explicacion": "Los perseguidores no pudieron frenarla.",
+   "verificar": [
+    {
+     "ref": "12:24",
+     "contiene": [
+      "Pero la palabra del Señor crecía y se multiplicaba"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La palabra del Señor",
+    "El reino del tirano",
+    "La hierba del campo",
+    "El precio del pan"
+   ]
+  },
+  {
+   "id": "HCH12-D01",
+   "dif": "dificil",
+   "ref": "Hch 12:3",
+   "pregunta": "¿En qué días fue preso Pedro?",
+   "explicacion": "Vio que agradaba a los judíos.",
+   "verificar": [
+    {
+     "ref": "12:3",
+     "contiene": [
+      "Eran entonces los días de los panes sin levadura"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En los de los panes sin levadura",
+    "En los de Pentecostés",
+    "En los de los tabernáculos",
+    "En los de la siega"
+   ]
+  },
+  {
+   "id": "HCH12-D02",
+   "dif": "dificil",
+   "ref": "Hch 12:4",
+   "pregunta": "¿Cuántos soldados tenía cada uno de los grupos que custodiaban a Pedro?",
+   "explicacion": "Se turnaban para vigilarlo.",
+   "verificar": [
+    {
+     "ref": "12:4",
+     "contiene": [
+      "entregándole a cuatro grupos de cuatro soldados cada uno"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cuatro",
+    "Diez",
+    "Dos",
+    "Siete"
+   ]
+  },
+  {
+   "id": "HCH12-D03",
+   "dif": "dificil",
+   "ref": "Hch 12:6",
+   "pregunta": "¿Con cuántas cadenas estaba sujeto Pedro?",
+   "explicacion": "Había guardas ante la puerta.",
+   "verificar": [
+    {
+     "ref": "12:6",
+     "contiene": [
+      "sujeto con dos cadenas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Dos",
+    "Una",
+    "Tres",
+    "Cuatro"
+   ]
+  },
+  {
+   "id": "HCH12-D04",
+   "dif": "dificil",
+   "ref": "Hch 12:8",
+   "pregunta": "¿Qué le mandó atarse el que lo liberó?",
+   "explicacion": "También debía ceñirse.",
+   "verificar": [
+    {
+     "ref": "12:8",
+     "contiene": [
+      "Cíñete, y átate las sandalias"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las sandalias",
+    "El manto",
+    "Los cabellos",
+    "La bolsa"
+   ]
+  },
+  {
+   "id": "HCH12-D05",
+   "dif": "dificil",
+   "ref": "Hch 12:9",
+   "pregunta": "¿Qué pensaba Pedro mientras salía?",
+   "explicacion": "No sabía que era verdad.",
+   "verificar": [
+    {
+     "ref": "12:9",
+     "contiene": [
+      "sino que pensaba que veía una visión"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que veía una visión",
+    "Que iba a morir",
+    "Que lo seguían",
+    "Que era de día"
+   ]
+  },
+  {
+   "id": "HCH12-D06",
+   "dif": "dificil",
+   "ref": "Hch 12:10",
+   "pregunta": "¿Cuántas guardias pasaron antes de llegar a la salida?",
+   "explicacion": "Luego recorrieron una calle.",
+   "verificar": [
+    {
+     "ref": "12:10",
+     "contiene": [
+      "Habiendo pasado la primera y la segunda guardia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Dos",
+    "Cuatro",
+    "Siete",
+    "Ninguna"
+   ]
+  },
+  {
+   "id": "HCH12-D07",
+   "dif": "dificil",
+   "ref": "Hch 12:15",
+   "pregunta": "¿Qué dijeron primero a la muchacha los reunidos?",
+   "explicacion": "Ella aseguraba que era cierto.",
+   "verificar": [
+    {
+     "ref": "12:15",
+     "contiene": [
+      "Y ellos le dijeron: Estás loca"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que estaba loca",
+    "Que cerrase bien",
+    "Que se fuera a dormir",
+    "Que era valiente"
+   ]
+  },
+  {
+   "id": "HCH12-D08",
+   "dif": "dificil",
+   "ref": "Hch 12:17",
+   "pregunta": "¿A quién debían contar lo ocurrido, además de a los hermanos?",
+   "explicacion": "Después se fue a otro lugar.",
+   "verificar": [
+    {
+     "ref": "12:17",
+     "contiene": [
+      "Haced saber esto a Jacobo y a los hermanos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A Jacobo",
+    "A Saulo",
+    "A Gamaliel",
+    "A Tomás"
+   ]
+  },
+  {
+   "id": "HCH12-D09",
+   "dif": "dificil",
+   "ref": "Hch 12:19",
+   "pregunta": "¿Qué ordenó el rey hacer con los guardas?",
+   "explicacion": "El preso no aparecía.",
+   "verificar": [
+    {
+     "ref": "12:19",
+     "contiene": [
+      "después de interrogar a los guardas, ordenó llevarlos a la muerte"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Llevarlos a la muerte",
+    "Subirles el salario",
+    "Enviarlos a Tiro",
+    "Encerrar a sus familias"
+   ]
+  },
+  {
+   "id": "HCH12-D10",
+   "dif": "dificil",
+   "ref": "Hch 12:20",
+   "pregunta": "¿Contra los de qué ciudades estaba enojado el rey?",
+   "explicacion": "Dependían de él para el alimento.",
+   "verificar": [
+    {
+     "ref": "12:20",
+     "contiene": [
+      "Herodes estaba enojado contra los de Tiro y de Sidón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tiro y Sidón",
+    "Jope y Lida",
+    "Iconio y Listra",
+    "Corinto y Atenas"
+   ]
+  },
+  {
+   "id": "HCH12-D11",
+   "dif": "dificil",
+   "ref": "Hch 12:20",
+   "pregunta": "¿Cómo se llamaba el camarero mayor del rey? (un nombre)",
+   "explicacion": "Fue sobornado para pedir paz.",
+   "verificar": [
+    {
+     "ref": "12:20",
+     "contiene": [
+      "y sobornado Blasto, que era camarero mayor del rey"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "blasto"
+   ],
+   "mostrar": "Blasto"
+  },
+  {
+   "id": "HCH12-D12",
+   "dif": "dificil",
+   "ref": "Hch 12:23",
+   "pregunta": "¿De qué murió el rey?",
+   "explicacion": "Lo hirió un ángel.",
+   "verificar": [
+    {
+     "ref": "12:23",
+     "contiene": [
+      "y expiró comido de gusanos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Comido de gusanos",
+    "Ahogado en el mar",
+    "Herido en batalla",
+    "De una caída"
+   ]
+  },
+  {
+   "id": "HCH12-D13",
+   "dif": "dificil",
+   "ref": "Hch 12:25",
+   "pregunta": "¿Desde dónde volvieron Bernabé y Saulo, cumplido su servicio?",
+   "explicacion": "Llevaron consigo a Juan Marcos.",
+   "verificar": [
+    {
+     "ref": "12:25",
+     "contiene": [
+      "Bernabé y Saulo, cumplido su servicio, volvieron de Jerusalén"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Desde Jerusalén",
+    "Desde Roma",
+    "Desde Chipre",
+    "Desde Tarso"
+   ]
+  }
+ ]
+}

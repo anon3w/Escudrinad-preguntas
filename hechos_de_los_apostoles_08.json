@@ -1,0 +1,602 @@
+{
+ "libro": "Hechos de los Apóstoles",
+ "nivel": "Hechos de los Apóstoles 8",
+ "titulo": "Felipe en Samaria y el eunuco etíope",
+ "capitulos": [
+  8
+ ],
+ "preguntas": [
+  {
+   "id": "HCH08-F01",
+   "dif": "facil",
+   "ref": "Hch 8:3",
+   "pregunta": "¿Quién entregaba en la cárcel a hombres y mujeres de la iglesia?",
+   "explicacion": "Entraba casa por casa.",
+   "verificar": [
+    {
+     "ref": "8:3",
+     "contiene": [
+      "Y Saulo asolaba la iglesia, y entrando casa por casa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Saulo",
+    "Cornelio",
+    "Gamaliel",
+    "Simón"
+   ]
+  },
+  {
+   "id": "HCH08-F02",
+   "dif": "facil",
+   "ref": "Hch 8:4",
+   "pregunta": "¿Qué hacían los que fueron esparcidos?",
+   "explicacion": "Iban por todas partes.",
+   "verificar": [
+    {
+     "ref": "8:4",
+     "contiene": [
+      "los que fueron esparcidos iban por todas partes anunciando el evangelio"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Anunciaban el evangelio",
+    "Se escondían en cuevas",
+    "Volvían a Egipto",
+    "Compraban tierras"
+   ]
+  },
+  {
+   "id": "HCH08-F03",
+   "dif": "facil",
+   "ref": "Hch 8:5",
+   "pregunta": "¿Quién predicó a Cristo en la ciudad de Samaria?",
+   "explicacion": "La gente lo escuchaba unánime.",
+   "verificar": [
+    {
+     "ref": "8:5",
+     "contiene": [
+      "Entonces Felipe, descendiendo a la ciudad de Samaria"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Felipe",
+    "Tomás",
+    "Esteban",
+    "Matías"
+   ]
+  },
+  {
+   "id": "HCH08-F04",
+   "dif": "facil",
+   "ref": "Hch 8:8",
+   "pregunta": "¿Qué hubo en aquella ciudad por las sanidades?",
+   "explicacion": "Muchos fueron liberados.",
+   "verificar": [
+    {
+     "ref": "8:8",
+     "contiene": [
+      "así que había gran gozo en aquella ciudad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Gran gozo",
+    "Gran miedo",
+    "Un incendio",
+    "Una guerra"
+   ]
+  },
+  {
+   "id": "HCH08-F05",
+   "dif": "facil",
+   "ref": "Hch 8:9",
+   "pregunta": "¿Qué ejercía Simón en la ciudad?",
+   "explicacion": "Tenía engañada a la gente.",
+   "verificar": [
+    {
+     "ref": "8:9",
+     "contiene": [
+      "llamado Simón, que antes ejercía la magia en aquella ciudad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La magia",
+    "La medicina",
+    "La pesca",
+    "El comercio de telas"
+   ]
+  },
+  {
+   "id": "HCH08-F06",
+   "dif": "facil",
+   "ref": "Hch 8:18",
+   "pregunta": "¿Qué ofreció Simón a los apóstoles?",
+   "explicacion": "Quería conseguir un poder.",
+   "verificar": [
+    {
+     "ref": "8:18",
+     "contiene": [
+      "se daba el Espíritu Santo, les ofreció dinero"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Dinero",
+    "Una casa",
+    "Un caballo",
+    "Un banquete"
+   ]
+  },
+  {
+   "id": "HCH08-F07",
+   "dif": "facil",
+   "ref": "Hch 8:27",
+   "pregunta": "¿De dónde era el eunuco que volvía de adorar?",
+   "explicacion": "Era funcionario de una reina.",
+   "verificar": [
+    {
+     "ref": "8:27",
+     "contiene": [
+      "un etíope, eunuco, funcionario de Candace reina de los etíopes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Etiopía",
+    "De Persia",
+    "De Arabia",
+    "De Grecia"
+   ]
+  },
+  {
+   "id": "HCH08-F08",
+   "dif": "facil",
+   "ref": "Hch 8:28",
+   "pregunta": "¿A qué profeta leía el viajero? (un nombre)",
+   "explicacion": "Iba sentado en su carro.",
+   "verificar": [
+    {
+     "ref": "8:28",
+     "contiene": [
+      "volvía sentado en su carro, y leyendo al profeta Isaías"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "isaias",
+    "al profeta isaias"
+   ],
+   "mostrar": "Isaías"
+  },
+  {
+   "id": "HCH08-F09",
+   "dif": "facil",
+   "ref": "Hch 8:30",
+   "pregunta": "¿Qué preguntó el evangelista al viajero?",
+   "explicacion": "Lo había oído leer.",
+   "verificar": [
+    {
+     "ref": "8:30",
+     "contiene": [
+      "y dijo: Pero ¿entiendes lo que lees?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Si entendía lo que leía",
+    "Si tenía hambre",
+    "Adónde iba",
+    "Cómo se llamaba"
+   ]
+  },
+  {
+   "id": "HCH08-F10",
+   "dif": "facil",
+   "ref": "Hch 8:36",
+   "pregunta": "¿Qué quiso hacer el viajero al ver agua en el camino?",
+   "explicacion": "Preguntó si algo lo impedía.",
+   "verificar": [
+    {
+     "ref": "8:36",
+     "contiene": [
+      "Aquí hay agua; ¿qué impide que yo sea bautizado?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Bautizarse",
+    "Beber",
+    "Lavar el carro",
+    "Descansar"
+   ]
+  },
+  {
+   "id": "HCH08-F11",
+   "dif": "facil",
+   "ref": "Hch 8:37",
+   "pregunta": "¿Qué confesó el viajero antes de bajar al agua?",
+   "explicacion": "Creía de todo corazón.",
+   "verificar": [
+    {
+     "ref": "8:37",
+     "contiene": [
+      "Creo que Jesucristo es el Hijo de Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que Jesucristo es el Hijo de Dios",
+    "Que era un pecador rico",
+    "Que conocía a Moisés",
+    "Que volvería a Jerusalén"
+   ]
+  },
+  {
+   "id": "HCH08-F12",
+   "dif": "facil",
+   "ref": "Hch 8:39",
+   "pregunta": "¿Cómo siguió su camino el eunuco?",
+   "explicacion": "Ya no volvió a ver a su maestro.",
+   "verificar": [
+    {
+     "ref": "8:39",
+     "contiene": [
+      "y el eunuco no le vio más, y siguió gozoso su camino"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Gozoso",
+    "Triste",
+    "Enfermo",
+    "Enojado"
+   ]
+  },
+  {
+   "id": "HCH08-D01",
+   "dif": "dificil",
+   "ref": "Hch 8:1",
+   "pregunta": "¿Quiénes no fueron esparcidos por la persecución?",
+   "explicacion": "Los demás fueron a Judea y Samaria.",
+   "verificar": [
+    {
+     "ref": "8:1",
+     "contiene": [
+      "todos fueron esparcidos por las tierras de Judea y de Samaria, salvo los apóstoles"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los apóstoles",
+    "Los ancianos",
+    "Los levitas",
+    "Las viudas"
+   ]
+  },
+  {
+   "id": "HCH08-D02",
+   "dif": "dificil",
+   "ref": "Hch 8:2",
+   "pregunta": "¿Quiénes enterraron a Esteban?",
+   "explicacion": "Hicieron gran llanto.",
+   "verificar": [
+    {
+     "ref": "8:2",
+     "contiene": [
+      "Y hombres piadosos llevaron a enterrar a Esteban"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hombres piadosos",
+    "Sus hijos",
+    "Unos soldados",
+    "Los sacerdotes"
+   ]
+  },
+  {
+   "id": "HCH08-D03",
+   "dif": "dificil",
+   "ref": "Hch 8:10",
+   "pregunta": "¿Qué decía la gente del mago?",
+   "explicacion": "Lo oían desde el menor hasta el mayor.",
+   "verificar": [
+    {
+     "ref": "8:10",
+     "contiene": [
+      "diciendo: Este es el gran poder de Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que era el gran poder de Dios",
+    "Que era Elías",
+    "Que era un rey caído",
+    "Que era hijo de Herodes"
+   ]
+  },
+  {
+   "id": "HCH08-D04",
+   "dif": "dificil",
+   "ref": "Hch 8:14",
+   "pregunta": "¿A quiénes enviaron los apóstoles a Samaria?",
+   "explicacion": "Oraron por los nuevos creyentes.",
+   "verificar": [
+    {
+     "ref": "8:14",
+     "contiene": [
+      "enviaron allá a Pedro y a Juan"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A Pedro y a Juan",
+    "A Bernabé y a Saulo",
+    "A Judas y a Silas",
+    "A Tomás y a Mateo"
+   ]
+  },
+  {
+   "id": "HCH08-D05",
+   "dif": "dificil",
+   "ref": "Hch 8:17",
+   "pregunta": "¿Cuándo recibían los samaritanos el Espíritu Santo?",
+   "explicacion": "Antes solo habían sido bautizados.",
+   "verificar": [
+    {
+     "ref": "8:17",
+     "contiene": [
+      "Entonces les imponían las manos, y recibían el Espíritu Santo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al imponerles las manos",
+    "Al cruzar el río",
+    "Al leer la ley",
+    "Al amanecer"
+   ]
+  },
+  {
+   "id": "HCH08-D06",
+   "dif": "dificil",
+   "ref": "Hch 8:20",
+   "pregunta": "¿Qué dijo Pedro del dinero que le ofrecieron?",
+   "explicacion": "El don de Dios no se compra.",
+   "verificar": [
+    {
+     "ref": "8:20",
+     "contiene": [
+      "Tu dinero perezca contigo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que pereciera con su dueño",
+    "Que lo diera a los pobres",
+    "Que era muy poco",
+    "Que lo guardara en el templo"
+   ]
+  },
+  {
+   "id": "HCH08-D07",
+   "dif": "dificil",
+   "ref": "Hch 8:21",
+   "pregunta": "¿Qué no era recto delante de Dios, según Pedro?",
+   "explicacion": "Le mandó arrepentirse.",
+   "verificar": [
+    {
+     "ref": "8:21",
+     "contiene": [
+      "porque tu corazón no es recto delante de Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El corazón de Simón",
+    "El camino a Gaza",
+    "El juicio del concilio",
+    "La ley de Roma"
+   ]
+  },
+  {
+   "id": "HCH08-D08",
+   "dif": "dificil",
+   "ref": "Hch 8:24",
+   "pregunta": "¿Qué pidió el mago después de ser reprendido?",
+   "explicacion": "Temía lo que le habían dicho.",
+   "verificar": [
+    {
+     "ref": "8:24",
+     "contiene": [
+      "Rogad vosotros por mí al Señor"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que rogaran por él",
+    "Que le devolvieran todo",
+    "Que lo bautizaran otra vez",
+    "Que lo dejaran marchar"
+   ]
+  },
+  {
+   "id": "HCH08-D09",
+   "dif": "dificil",
+   "ref": "Hch 8:26",
+   "pregunta": "¿Hacia qué ciudad iba el camino desierto que tomó el evangelista?",
+   "explicacion": "Un ángel le mandó ir hacia el sur.",
+   "verificar": [
+    {
+     "ref": "8:26",
+     "contiene": [
+      "por el camino que desciende de Jerusalén a Gaza, el cual es desierto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Gaza",
+    "Jope",
+    "Damasco",
+    "Tiro"
+   ]
+  },
+  {
+   "id": "HCH08-D10",
+   "dif": "dificil",
+   "ref": "Hch 8:27",
+   "pregunta": "¿Quién era Candace?",
+   "explicacion": "Su funcionario cuidaba sus tesoros.",
+   "verificar": [
+    {
+     "ref": "8:27",
+     "contiene": [
+      "funcionario de Candace reina de los etíopes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Una reina",
+    "Una profetisa",
+    "Una mercader",
+    "Una ciudad"
+   ]
+  },
+  {
+   "id": "HCH08-D11",
+   "dif": "dificil",
+   "ref": "Hch 8:27",
+   "pregunta": "¿Sobre qué estaba el funcionario?",
+   "explicacion": "Había venido a adorar.",
+   "verificar": [
+    {
+     "ref": "8:27",
+     "contiene": [
+      "el cual estaba sobre todos sus tesoros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sobre todos los tesoros",
+    "Sobre los ejércitos",
+    "Sobre los graneros",
+    "Sobre los barcos"
+   ]
+  },
+  {
+   "id": "HCH08-D12",
+   "dif": "dificil",
+   "ref": "Hch 8:32",
+   "pregunta": "¿Como qué fue llevado a la muerte aquel del que hablaba el pasaje?",
+   "explicacion": "No abrió su boca.",
+   "verificar": [
+    {
+     "ref": "8:32",
+     "contiene": [
+      "Como oveja a la muerte fue llevado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como oveja",
+    "Como buey",
+    "Como león",
+    "Como paloma"
+   ]
+  },
+  {
+   "id": "HCH08-D13",
+   "dif": "dificil",
+   "ref": "Hch 8:34",
+   "pregunta": "¿Qué duda tenía el viajero sobre el pasaje?",
+   "explicacion": "Así pudo oír de Jesús.",
+   "verificar": [
+    {
+     "ref": "8:34",
+     "contiene": [
+      "¿de quién dice el profeta esto; de sí mismo, o de algún otro?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De quién hablaba el profeta",
+    "Cuándo se escribió",
+    "En qué lengua estaba",
+    "Quién se lo vendió"
+   ]
+  },
+  {
+   "id": "HCH08-D14",
+   "dif": "dificil",
+   "ref": "Hch 8:40",
+   "pregunta": "¿En qué lugar se encontró Felipe después de ser arrebatado? (un nombre)",
+   "explicacion": "Siguió anunciando el evangelio.",
+   "verificar": [
+    {
+     "ref": "8:40",
+     "contiene": [
+      "Pero Felipe se encontró en Azoto"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "azoto",
+    "en azoto"
+   ],
+   "mostrar": "Azoto"
+  },
+  {
+   "id": "HCH08-D15",
+   "dif": "dificil",
+   "ref": "Hch 8:40",
+   "pregunta": "¿Hasta qué ciudad llegó Felipe predicando?",
+   "explicacion": "Pasó antes por todas las ciudades.",
+   "verificar": [
+    {
+     "ref": "8:40",
+     "contiene": [
+      "anunciaba el evangelio en todas las ciudades, hasta que llegó a Cesarea"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cesarea",
+    "Corinto",
+    "Jericó",
+    "Sidón"
+   ]
+  }
+ ]
+}
