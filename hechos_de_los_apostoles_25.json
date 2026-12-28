@@ -1,0 +1,940 @@
+{
+ "libro": "Hechos de los Apóstoles",
+ "nivel": "Hechos 25",
+ "titulo": "Pablo apela a César",
+ "capitulos": [
+  25
+ ],
+ "preguntas": [
+  {
+   "id": "HCH25-F01",
+   "dif": "facil",
+   "ref": "Hch 25:21",
+   "pregunta": "¿Qué mandó Festo hacer con Pablo hasta enviarlo a César?",
+   "explicacion": "Pablo había apelado.",
+   "verificar": [
+    {
+     "ref": "25:21",
+     "contiene": [
+      "mandé que le custodiasen hasta que le enviara yo a César"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Custodiarlo",
+    "Soltarlo",
+    "Azotarlo",
+    "Llevarlo a Jerusalén"
+   ]
+  },
+  {
+   "id": "HCH25-F02",
+   "dif": "facil",
+   "ref": "Hch 25:3",
+   "pregunta": "¿Adónde pedían los judíos que Festo trajera a Pablo?",
+   "explicacion": "Lo pedían como un favor.",
+   "verificar": [
+    {
+     "ref": "25:3",
+     "contiene": [
+      "que le hiciese traer a Jerusalén"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A Jerusalén",
+    "A Samaria",
+    "A Antioquía",
+    "A Jope"
+   ]
+  },
+  {
+   "id": "HCH25-F03",
+   "dif": "facil",
+   "ref": "Hch 25:3",
+   "pregunta": "¿Qué preparaban contra Pablo en el camino?",
+   "explicacion": "Por eso insistían en el traslado.",
+   "verificar": [
+    {
+     "ref": "25:3",
+     "contiene": [
+      "preparando ellos una celada para matarle en el camino"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Una celada para matarle",
+    "Un rescate",
+    "Un banquete",
+    "Un juicio justo"
+   ]
+  },
+  {
+   "id": "HCH25-F04",
+   "dif": "facil",
+   "ref": "Hch 25:4",
+   "pregunta": "¿Dónde estaba custodiado Pablo?",
+   "explicacion": "Festo pensaba ir allí en breve.",
+   "verificar": [
+    {
+     "ref": "25:4",
+     "contiene": [
+      "Pablo estaba custodiado en Cesarea"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En Cesarea",
+    "En Tiro",
+    "En Damasco",
+    "En Roma"
+   ]
+  },
+  {
+   "id": "HCH25-F05",
+   "dif": "facil",
+   "ref": "Hch 25:7",
+   "pregunta": "¿Qué ocurría con las acusaciones presentadas contra Pablo?",
+   "explicacion": "Eran muchas y graves.",
+   "verificar": [
+    {
+     "ref": "25:7",
+     "contiene": [
+      "presentando contra él muchas y graves acusaciones, las cuales no podían probar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No las podían probar",
+    "Todas eran ciertas",
+    "Pablo las confesó",
+    "Nadie las oyó"
+   ]
+  },
+  {
+   "id": "HCH25-F06",
+   "dif": "facil",
+   "ref": "Hch 25:8",
+   "pregunta": "¿Contra qué ley dijo Pablo no haber pecado?",
+   "explicacion": "Tampoco contra el templo ni contra César.",
+   "verificar": [
+    {
+     "ref": "25:8",
+     "contiene": [
+      "Ni contra la ley de los judíos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La de los judíos",
+    "La de los persas",
+    "La de los griegos",
+    "La de los egipcios"
+   ]
+  },
+  {
+   "id": "HCH25-F07",
+   "dif": "facil",
+   "ref": "Hch 25:9",
+   "pregunta": "¿A quiénes quería agradar Festo?",
+   "explicacion": "Por eso propuso cambiar el lugar del juicio.",
+   "verificar": [
+    {
+     "ref": "25:9",
+     "contiene": [
+      "Festo, queriendo congraciarse con los judíos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los judíos",
+    "A los soldados",
+    "A los discípulos",
+    "A los griegos"
+   ]
+  },
+  {
+   "id": "HCH25-F08",
+   "dif": "facil",
+   "ref": "Hch 25:10",
+   "pregunta": "¿Ante qué tribunal dijo Pablo que debía ser juzgado?",
+   "explicacion": "No aceptó ir a Jerusalén.",
+   "verificar": [
+    {
+     "ref": "25:10",
+     "contiene": [
+      "Ante el tribunal de César estoy, donde debo ser juzgado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El de César",
+    "El del concilio",
+    "El de Herodes",
+    "El de los ancianos"
+   ]
+  },
+  {
+   "id": "HCH25-F09",
+   "dif": "facil",
+   "ref": "Hch 25:11",
+   "pregunta": "¿A quién apeló Pablo?",
+   "explicacion": "Con ello evitó ser entregado a sus acusadores.",
+   "verificar": [
+    {
+     "ref": "25:11",
+     "contiene": [
+      "A César apelo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "a cesar",
+    "cesar",
+    "al cesar",
+    "augusto",
+    "a augusto"
+   ],
+   "mostrar": "A César"
+  },
+  {
+   "id": "HCH25-F10",
+   "dif": "facil",
+   "ref": "Hch 25:12",
+   "pregunta": "¿Qué respondió Festo a la apelación de Pablo?",
+   "explicacion": "Consultó antes con el consejo.",
+   "verificar": [
+    {
+     "ref": "25:12",
+     "contiene": [
+      "A César has apelado; a César irás"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que iría a César",
+    "Que quedaba libre",
+    "Que sería azotado",
+    "Que esperase un año"
+   ]
+  },
+  {
+   "id": "HCH25-F11",
+   "dif": "facil",
+   "ref": "Hch 25:13",
+   "pregunta": "¿Qué rey vino a saludar a Festo?",
+   "explicacion": "No vino solo.",
+   "verificar": [
+    {
+     "ref": "25:13",
+     "contiene": [
+      "el rey Agripa y Berenice vinieron a Cesarea para saludar a Festo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Agripa",
+    "Aretas",
+    "Saúl",
+    "Ezequías"
+   ]
+  },
+  {
+   "id": "HCH25-F12",
+   "dif": "facil",
+   "ref": "Hch 25:14",
+   "pregunta": "¿Quién había dejado preso a Pablo, según Festo?",
+   "explicacion": "Se lo explicó al rey.",
+   "verificar": [
+    {
+     "ref": "25:14",
+     "contiene": [
+      "Un hombre ha sido dejado preso por Félix"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Félix",
+    "Lisias",
+    "Ananías",
+    "Pilato"
+   ]
+  },
+  {
+   "id": "HCH25-F13",
+   "dif": "facil",
+   "ref": "Hch 25:19",
+   "pregunta": "¿Qué afirmaba Pablo de Jesús, según Festo?",
+   "explicacion": "Festo lo daba por muerto.",
+   "verificar": [
+    {
+     "ref": "25:19",
+     "contiene": [
+      "un cierto Jesús, ya muerto, el que Pablo afirmaba estar vivo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que estaba vivo",
+    "Que era romano",
+    "Que volvería a Egipto",
+    "Que nunca nació"
+   ]
+  },
+  {
+   "id": "HCH25-F14",
+   "dif": "facil",
+   "ref": "Hch 25:22",
+   "pregunta": "¿Qué dijo el rey visitante al oír hablar de Pablo?",
+   "explicacion": "Se lo concedieron para el día siguiente.",
+   "verificar": [
+    {
+     "ref": "25:22",
+     "contiene": [
+      "Yo también quisiera oír a ese hombre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que quería oírle",
+    "Que debía morir",
+    "Que no le interesaba",
+    "Que le conocía bien"
+   ]
+  },
+  {
+   "id": "HCH25-F15",
+   "dif": "facil",
+   "ref": "Hch 25:23",
+   "pregunta": "¿Cómo entraron el rey y su acompañante en la audiencia?",
+   "explicacion": "Estaban los principales de la ciudad.",
+   "verificar": [
+    {
+     "ref": "25:23",
+     "contiene": [
+      "viniendo Agripa y Berenice con mucha pompa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con mucha pompa",
+    "En secreto",
+    "Con vestidos de luto",
+    "A pie y sin séquito"
+   ]
+  },
+  {
+   "id": "HCH25-F16",
+   "dif": "facil",
+   "ref": "Hch 25:24",
+   "pregunta": "¿Qué gritaba la multitud acerca de Pablo?",
+   "explicacion": "Festo lo contó en la audiencia.",
+   "verificar": [
+    {
+     "ref": "25:24",
+     "contiene": [
+      "dando voces que no debe vivir más"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que no debía vivir más",
+    "Que era inocente",
+    "Que fuera rey",
+    "Que sanara enfermos"
+   ]
+  },
+  {
+   "id": "HCH25-F17",
+   "dif": "facil",
+   "ref": "Hch 25:25",
+   "pregunta": "¿Qué halló Festo en Pablo?",
+   "explicacion": "Aun así, lo enviaría a Roma por su apelación.",
+   "verificar": [
+    {
+     "ref": "25:25",
+     "contiene": [
+      "hallando que ninguna cosa digna de muerte ha hecho"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Nada digno de muerte",
+    "Un gran crimen",
+    "Mucho dinero",
+    "Una espada oculta"
+   ]
+  },
+  {
+   "id": "HCH25-F18",
+   "dif": "facil",
+   "ref": "Hch 25:26",
+   "pregunta": "¿Para qué quiso Festo que examinaran a Pablo ante el rey?",
+   "explicacion": "No tenía cosa cierta que decir a su señor.",
+   "verificar": [
+    {
+     "ref": "25:26",
+     "contiene": [
+      "para que después de examinarle, tenga yo qué escribir"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para tener qué escribir",
+    "Para poder soltarlo",
+    "Para cobrar una multa",
+    "Para aprender la ley"
+   ]
+  },
+  {
+   "id": "HCH25-F19",
+   "dif": "facil",
+   "ref": "Hch 25:6",
+   "pregunta": "¿Dónde se sentó Festo cuando mandó traer a Pablo?",
+   "explicacion": "Fue al día siguiente de llegar a Cesarea.",
+   "verificar": [
+    {
+     "ref": "25:6",
+     "contiene": [
+      "al siguiente día se sentó en el tribunal, y mandó que fuese traído Pablo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el tribunal",
+    "En el templo",
+    "En la fortaleza",
+    "En el teatro"
+   ]
+  },
+  {
+   "id": "HCH25-F20",
+   "dif": "facil",
+   "ref": "Hch 25:11",
+   "pregunta": "¿Qué dijo Pablo si hubiera hecho algo digno de muerte?",
+   "explicacion": "Afirmaba no haber agraviado a nadie.",
+   "verificar": [
+    {
+     "ref": "25:11",
+     "contiene": [
+      "cosa alguna digna de muerte he hecho, no rehúso morir"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que no rehusaba morir",
+    "Que huiría",
+    "Que pagaría rescate",
+    "Que pediría perdón a Félix"
+   ]
+  },
+  {
+   "id": "HCH25-F21",
+   "dif": "facil",
+   "ref": "Hch 25:27",
+   "pregunta": "¿Qué le parecía fuera de razón a Festo?",
+   "explicacion": "Lo dijo ante toda la audiencia.",
+   "verificar": [
+    {
+     "ref": "25:27",
+     "contiene": [
+      "me parece fuera de razón enviar un preso, y no informar de los cargos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Enviar un preso sin informar los cargos",
+    "Escuchar a un judío",
+    "Viajar en invierno",
+    "Soltar a un romano"
+   ]
+  },
+  {
+   "id": "HCH25-D01",
+   "dif": "dificil",
+   "ref": "Hch 25:1",
+   "pregunta": "¿Cuántos días después de llegar subió Festo a Jerusalén? (escribe el número)",
+   "explicacion": "Salió desde Cesarea.",
+   "verificar": [
+    {
+     "ref": "25:1",
+     "contiene": [
+      "subió de Cesarea a Jerusalén tres días después"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "3",
+    "tres",
+    "tres dias",
+    "tres dias despues"
+   ],
+   "mostrar": "Tres"
+  },
+  {
+   "id": "HCH25-D02",
+   "dif": "dificil",
+   "ref": "Hch 25:2",
+   "pregunta": "¿Quiénes se presentaron ante Festo junto a los principales sacerdotes?",
+   "explicacion": "Hablaron contra Pablo.",
+   "verificar": [
+    {
+     "ref": "25:2",
+     "contiene": [
+      "los principales sacerdotes y los más influyentes de los judíos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los más influyentes de los judíos",
+    "Los ancianos de Éfeso",
+    "Los tribunos de Roma",
+    "Los discípulos de Juan"
+   ]
+  },
+  {
+   "id": "HCH25-D03",
+   "dif": "dificil",
+   "ref": "Hch 25:5",
+   "pregunta": "¿A quiénes invitó Festo a descender con él?",
+   "explicacion": "Podrían presentar allí sus cargos.",
+   "verificar": [
+    {
+     "ref": "25:5",
+     "contiene": [
+      "Los que de vosotros puedan, dijo, desciendan conmigo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los que pudieran acusar a Pablo",
+    "A los amigos de Pablo",
+    "A los soldados enfermos",
+    "A los parientes de Agripa"
+   ]
+  },
+  {
+   "id": "HCH25-D04",
+   "dif": "dificil",
+   "ref": "Hch 25:6",
+   "pregunta": "¿Cuántos días, como mucho, se detuvo Festo entre los judíos en Jerusalén?",
+   "explicacion": "Luego volvió a Cesarea.",
+   "verificar": [
+    {
+     "ref": "25:6",
+     "contiene": [
+      "deteniéndose entre ellos no más de ocho o diez días"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ocho o diez",
+    "Dos o tres",
+    "Treinta o cuarenta",
+    "Quince o veinte"
+   ]
+  },
+  {
+   "id": "HCH25-D05",
+   "dif": "dificil",
+   "ref": "Hch 25:9",
+   "pregunta": "¿Qué propuso Festo a Pablo?",
+   "explicacion": "El juicio sería delante del propio gobernador.",
+   "verificar": [
+    {
+     "ref": "25:9",
+     "contiene": [
+      "¿Quieres subir a Jerusalén, y allá ser juzgado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ser juzgado en Jerusalén",
+    "Ser soltado esa noche",
+    "Pagar una fianza",
+    "Hablar con Félix"
+   ]
+  },
+  {
+   "id": "HCH25-D06",
+   "dif": "dificil",
+   "ref": "Hch 25:10",
+   "pregunta": "¿Qué dijo Pablo que Festo sabía muy bien?",
+   "explicacion": "Lo dijo al rechazar la propuesta.",
+   "verificar": [
+    {
+     "ref": "25:10",
+     "contiene": [
+      "A los judíos no les he hecho ningún agravio, como tú sabes muy bien"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que no había agraviado a los judíos",
+    "Que era fariseo",
+    "Que tenía dinero",
+    "Que Félix le odiaba"
+   ]
+  },
+  {
+   "id": "HCH25-D07",
+   "dif": "dificil",
+   "ref": "Hch 25:12",
+   "pregunta": "¿Con quién habló Festo antes de aceptar la apelación?",
+   "explicacion": "Luego dio su respuesta.",
+   "verificar": [
+    {
+     "ref": "25:12",
+     "contiene": [
+      "Entonces Festo, habiendo hablado con el consejo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con el consejo",
+    "Con el sumo sacerdote",
+    "Con Berenice",
+    "Con el centurión"
+   ]
+  },
+  {
+   "id": "HCH25-D08",
+   "dif": "dificil",
+   "ref": "Hch 25:13",
+   "pregunta": "¿Quién acompañaba al rey Agripa en Cesarea?",
+   "explicacion": "También entró con él en la audiencia.",
+   "verificar": [
+    {
+     "ref": "25:13",
+     "contiene": [
+      "el rey Agripa y Berenice vinieron a Cesarea"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "berenice"
+   ],
+   "mostrar": "Berenice"
+  },
+  {
+   "id": "HCH25-D09",
+   "dif": "dificil",
+   "ref": "Hch 25:15",
+   "pregunta": "¿Qué pidieron los sacerdotes y ancianos a Festo en Jerusalén?",
+   "explicacion": "Festo se lo contó al rey.",
+   "verificar": [
+    {
+     "ref": "25:15",
+     "contiene": [
+      "pidiendo condenación contra él"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Condenación contra Pablo",
+    "Permiso para un voto",
+    "Dinero para el templo",
+    "La libertad de un preso"
+   ]
+  },
+  {
+   "id": "HCH25-D10",
+   "dif": "dificil",
+   "ref": "Hch 25:16",
+   "pregunta": "¿Qué costumbre romana explicó Festo?",
+   "explicacion": "Así podía defenderse.",
+   "verificar": [
+    {
+     "ref": "25:16",
+     "contiene": [
+      "antes que el acusado tenga delante a sus acusadores"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que el acusado tenga delante a sus acusadores",
+    "Que se suelte un preso en la fiesta",
+    "Que se azote antes de juzgar",
+    "Que juzgue el sacerdote"
+   ]
+  },
+  {
+   "id": "HCH25-D11",
+   "dif": "dificil",
+   "ref": "Hch 25:17",
+   "pregunta": "¿Cuándo mandó Festo traer a Pablo una vez reunidos los acusadores?",
+   "explicacion": "No quiso dilatar el asunto.",
+   "verificar": [
+    {
+     "ref": "25:17",
+     "contiene": [
+      "sin ninguna dilación, al día siguiente, sentado en el tribunal, mandé traer al hombre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al día siguiente",
+    "Al cabo de un mes",
+    "Tras dos años",
+    "Esa misma noche"
+   ]
+  },
+  {
+   "id": "HCH25-D12",
+   "dif": "dificil",
+   "ref": "Hch 25:18",
+   "pregunta": "¿Qué le sorprendió a Festo de los cargos?",
+   "explicacion": "Trataban de asuntos de su religión.",
+   "verificar": [
+    {
+     "ref": "25:18",
+     "contiene": [
+      "ningún cargo presentaron de los que yo sospechaba"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que no eran los que él sospechaba",
+    "Que estaban por escrito",
+    "Que eran contra Félix",
+    "Que venían de Roma"
+   ]
+  },
+  {
+   "id": "HCH25-D13",
+   "dif": "dificil",
+   "ref": "Hch 25:19",
+   "pregunta": "¿Sobre qué eran las cuestiones contra Pablo, según Festo?",
+   "explicacion": "Él no entendía bien el asunto.",
+   "verificar": [
+    {
+     "ref": "25:19",
+     "contiene": [
+      "ciertas cuestiones acerca de su religión, y de un cierto Jesús"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sobre su religión y un cierto Jesús",
+    "Sobre tributos y tierras",
+    "Sobre un robo en el templo",
+    "Sobre la compra de esclavos"
+   ]
+  },
+  {
+   "id": "HCH25-D14",
+   "dif": "dificil",
+   "ref": "Hch 25:20",
+   "pregunta": "¿Cómo se sentía Festo ante aquella cuestión?",
+   "explicacion": "Por eso preguntó a Pablo si iría a Jerusalén.",
+   "verificar": [
+    {
+     "ref": "25:20",
+     "contiene": [
+      "Yo, dudando en cuestión semejante"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Dudaba",
+    "Estaba seguro",
+    "Estaba airado",
+    "Se alegraba"
+   ]
+  },
+  {
+   "id": "HCH25-D15",
+   "dif": "dificil",
+   "ref": "Hch 25:21",
+   "pregunta": "¿Para el conocimiento de quién pidió Pablo ser reservado?",
+   "explicacion": "Festo mandó custodiarlo hasta enviarlo.",
+   "verificar": [
+    {
+     "ref": "25:21",
+     "contiene": [
+      "para que se le reservase para el conocimiento de Augusto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Augusto",
+    "De Herodes",
+    "De Tiberio",
+    "De Claudio"
+   ]
+  },
+  {
+   "id": "HCH25-D16",
+   "dif": "dificil",
+   "ref": "Hch 25:22",
+   "pregunta": "¿Cuándo le prometió Festo a Agripa que oiría a Pablo? (una palabra)",
+   "explicacion": "El rey había mostrado interés.",
+   "verificar": [
+    {
+     "ref": "25:22",
+     "contiene": [
+      "Y él le dijo: Mañana le oirás"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "manana",
+    "al dia siguiente"
+   ],
+   "mostrar": "Mañana"
+  },
+  {
+   "id": "HCH25-D17",
+   "dif": "dificil",
+   "ref": "Hch 25:23",
+   "pregunta": "¿Quiénes entraron en la audiencia con el rey y su acompañante?",
+   "explicacion": "Después trajeron a Pablo.",
+   "verificar": [
+    {
+     "ref": "25:23",
+     "contiene": [
+      "con los tribunos y principales hombres de la ciudad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tribunos y principales de la ciudad",
+    "Sacerdotes y levitas",
+    "Marineros y mercaderes",
+    "Filósofos y poetas"
+   ]
+  },
+  {
+   "id": "HCH25-D18",
+   "dif": "dificil",
+   "ref": "Hch 25:24",
+   "pregunta": "¿Dónde había demandado la multitud la muerte de Pablo?",
+   "explicacion": "Festo lo dijo estando en Cesarea.",
+   "verificar": [
+    {
+     "ref": "25:24",
+     "contiene": [
+      "me ha demandado en Jerusalén y aquí"
+     ]
+    },
+    {
+     "ref": "25:13",
+     "contiene": [
+      "vinieron a Cesarea"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En Jerusalén y en Cesarea",
+    "En Roma y en Atenas",
+    "En Éfeso y en Mileto",
+    "En Tarso y en Damasco"
+   ]
+  },
+  {
+   "id": "HCH25-D19",
+   "dif": "dificil",
+   "ref": "Hch 25:26",
+   "pregunta": "¿Ante quién, sobre todo, presentó Festo a Pablo?",
+   "explicacion": "Esperaba su ayuda para redactar el informe.",
+   "verificar": [
+    {
+     "ref": "25:26",
+     "contiene": [
+      "mayormente ante ti, oh rey Agripa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ante el rey Agripa",
+    "Ante Berenice",
+    "Ante los tribunos",
+    "Ante los ancianos"
+   ]
+  },
+  {
+   "id": "HCH25-D20",
+   "dif": "dificil",
+   "ref": "Hch 25:8",
+   "pregunta": "¿Contra qué tres cosas negó Pablo haber pecado?",
+   "explicacion": "Fue su defensa ante el tribunal.",
+   "verificar": [
+    {
+     "ref": "25:8",
+     "contiene": [
+      "Ni contra la ley de los judíos, ni contra el templo, ni contra César he pecado en nada"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La ley, el templo y César",
+    "El rey, la reina y el pueblo",
+    "Moisés, David y Salomón",
+    "Roma, Atenas y Corinto"
+   ]
+  },
+  {
+   "id": "HCH25-D21",
+   "dif": "dificil",
+   "ref": "Hch 25:14",
+   "pregunta": "¿Cuánto llevaba el rey en Cesarea cuando Festo le expuso el caso de Pablo?",
+   "explicacion": "Hubo tiempo para hablar del preso.",
+   "verificar": [
+    {
+     "ref": "25:14",
+     "contiene": [
+      "como estuvieron allí muchos días, Festo expuso al rey la causa de Pablo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Muchos días",
+    "Una hora",
+    "Un año",
+    "Solo una noche"
+   ]
+  }
+ ]
+}

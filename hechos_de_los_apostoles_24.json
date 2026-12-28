@@ -1,0 +1,935 @@
+{
+ "libro": "Hechos de los Apóstoles",
+ "nivel": "Hechos 24",
+ "titulo": "Defensa de Pablo ante Félix",
+ "capitulos": [
+  24
+ ],
+ "preguntas": [
+  {
+   "id": "HCH24-F01",
+   "dif": "facil",
+   "ref": "Hch 24:1",
+   "pregunta": "¿Qué sumo sacerdote descendió para acusar a Pablo?",
+   "explicacion": "Le acompañaban algunos ancianos.",
+   "verificar": [
+    {
+     "ref": "24:1",
+     "contiene": [
+      "descendió el sumo sacerdote Ananías con algunos de los ancianos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ananías",
+    "Caifás",
+    "Eli",
+    "Abiatar"
+   ]
+  },
+  {
+   "id": "HCH24-F02",
+   "dif": "facil",
+   "ref": "Hch 24:1",
+   "pregunta": "¿Cómo se llamaba el orador que acusó a Pablo?",
+   "explicacion": "Habló en nombre de los judíos.",
+   "verificar": [
+    {
+     "ref": "24:1",
+     "contiene": [
+      "un cierto orador llamado Tértulo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tertulo"
+   ],
+   "mostrar": "Tértulo"
+  },
+  {
+   "id": "HCH24-F03",
+   "dif": "facil",
+   "ref": "Hch 24:3",
+   "pregunta": "¿Ante qué gobernador fue acusado Pablo?",
+   "explicacion": "El orador comenzó elogiándole.",
+   "verificar": [
+    {
+     "ref": "24:3",
+     "contiene": [
+      "oh excelentísimo Félix"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Félix",
+    "Poncio Pilato",
+    "Cirenio",
+    "Galión"
+   ]
+  },
+  {
+   "id": "HCH24-F04",
+   "dif": "facil",
+   "ref": "Hch 24:5",
+   "pregunta": "¿Con qué comparó el orador a Pablo?",
+   "explicacion": "Lo presentó como un peligro.",
+   "verificar": [
+    {
+     "ref": "24:5",
+     "contiene": [
+      "hemos hallado que este hombre es una plaga"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con una plaga",
+    "Con un león",
+    "Con un rey",
+    "Con una espada"
+   ]
+  },
+  {
+   "id": "HCH24-F05",
+   "dif": "facil",
+   "ref": "Hch 24:5",
+   "pregunta": "¿De qué secta dijeron que era cabecilla Pablo?",
+   "explicacion": "Era parte de la acusación.",
+   "verificar": [
+    {
+     "ref": "24:5",
+     "contiene": [
+      "cabecilla de la secta de los nazarenos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De los nazarenos",
+    "De los saduceos",
+    "De los estoicos",
+    "De los libertos"
+   ]
+  },
+  {
+   "id": "HCH24-F06",
+   "dif": "facil",
+   "ref": "Hch 24:6",
+   "pregunta": "¿Qué acusaron a Pablo de intentar profanar?",
+   "explicacion": "Decían que por eso le prendieron.",
+   "verificar": [
+    {
+     "ref": "24:6",
+     "contiene": [
+      "Intentó también profanar el templo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El templo",
+    "El palacio",
+    "El sepulcro de David",
+    "El tribunal"
+   ]
+  },
+  {
+   "id": "HCH24-F07",
+   "dif": "facil",
+   "ref": "Hch 24:9",
+   "pregunta": "¿Qué hicieron los judíos presentes tras hablar el orador?",
+   "explicacion": "Aseguraban que todo era cierto.",
+   "verificar": [
+    {
+     "ref": "24:9",
+     "contiene": [
+      "Los judíos también confirmaban, diciendo ser así todo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Confirmaron la acusación",
+    "Pidieron perdón",
+    "Se marcharon",
+    "Defendieron a Pablo"
+   ]
+  },
+  {
+   "id": "HCH24-F08",
+   "dif": "facil",
+   "ref": "Hch 24:10",
+   "pregunta": "¿Cómo dijo Pablo que haría su defensa?",
+   "explicacion": "El gobernador le dio señal para hablar.",
+   "verificar": [
+    {
+     "ref": "24:10",
+     "contiene": [
+      "con buen ánimo haré mi defensa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con buen ánimo",
+    "Con mucho miedo",
+    "Con lágrimas",
+    "Con testigos falsos"
+   ]
+  },
+  {
+   "id": "HCH24-F09",
+   "dif": "facil",
+   "ref": "Hch 24:11",
+   "pregunta": "¿Para qué dijo Pablo que había subido a Jerusalén?",
+   "explicacion": "Hacía pocos días de ello.",
+   "verificar": [
+    {
+     "ref": "24:11",
+     "contiene": [
+      "subí a adorar a Jerusalén"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para adorar",
+    "Para vender tiendas",
+    "Para visitar al rey",
+    "Para amotinar al pueblo"
+   ]
+  },
+  {
+   "id": "HCH24-F10",
+   "dif": "facil",
+   "ref": "Hch 24:14",
+   "pregunta": "¿Al Dios de quiénes dijo servir Pablo?",
+   "explicacion": "Creía lo escrito en la ley y los profetas.",
+   "verificar": [
+    {
+     "ref": "24:14",
+     "contiene": [
+      "así sirvo al Dios de mis padres"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De sus padres",
+    "De los romanos",
+    "De los atenienses",
+    "De los efesios"
+   ]
+  },
+  {
+   "id": "HCH24-F11",
+   "dif": "facil",
+   "ref": "Hch 24:15",
+   "pregunta": "¿Qué esperaba Pablo que ha de haber?",
+   "explicacion": "Sus acusadores compartían esa esperanza.",
+   "verificar": [
+    {
+     "ref": "24:15",
+     "contiene": [
+      "ha de haber resurrección de los muertos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Resurrección de los muertos",
+    "Guerra contra Roma",
+    "Un nuevo templo",
+    "Hambre en la tierra"
+   ]
+  },
+  {
+   "id": "HCH24-F12",
+   "dif": "facil",
+   "ref": "Hch 24:16",
+   "pregunta": "¿Qué procuraba tener siempre Pablo?",
+   "explicacion": "Ante Dios y ante los hombres.",
+   "verificar": [
+    {
+     "ref": "24:16",
+     "contiene": [
+      "procuro tener siempre una conciencia sin ofensa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Una conciencia sin ofensa",
+    "Una casa propia",
+    "Muchos amigos",
+    "Un cargo en Roma"
+   ]
+  },
+  {
+   "id": "HCH24-F13",
+   "dif": "facil",
+   "ref": "Hch 24:18",
+   "pregunta": "¿Dónde hallaron a Pablo unos judíos de Asia?",
+   "explicacion": "No estaba con multitud ni alboroto.",
+   "verificar": [
+    {
+     "ref": "24:18",
+     "contiene": [
+      "unos judíos de Asia me hallaron purificado en el templo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el templo",
+    "En el mercado",
+    "En la sinagoga",
+    "En el puerto"
+   ]
+  },
+  {
+   "id": "HCH24-F14",
+   "dif": "facil",
+   "ref": "Hch 24:23",
+   "pregunta": "¿Qué mandó el gobernador que se concediese a Pablo?",
+   "explicacion": "Los suyos podían atenderle.",
+   "verificar": [
+    {
+     "ref": "24:23",
+     "contiene": [
+      "pero que se le concediese alguna libertad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Alguna libertad",
+    "Un caballo",
+    "Una corona",
+    "Un barco"
+   ]
+  },
+  {
+   "id": "HCH24-F15",
+   "dif": "facil",
+   "ref": "Hch 24:24",
+   "pregunta": "¿Con quién vino el gobernador a oír a Pablo?",
+   "explicacion": "Quiso oír acerca de la fe.",
+   "verificar": [
+    {
+     "ref": "24:24",
+     "contiene": [
+      "viniendo Félix con Drusila su mujer"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con su mujer",
+    "Con su hijo",
+    "Con el rey",
+    "Con el orador"
+   ]
+  },
+  {
+   "id": "HCH24-F16",
+   "dif": "facil",
+   "ref": "Hch 24:24",
+   "pregunta": "¿Acerca de qué oyó el gobernador hablar a Pablo?",
+   "explicacion": "Lo llamó algunos días después.",
+   "verificar": [
+    {
+     "ref": "24:24",
+     "contiene": [
+      "le oyó acerca de la fe en Jesucristo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De la fe en Jesucristo",
+    "De las leyes de Roma",
+    "De sus viajes por mar",
+    "De la historia de Egipto"
+   ]
+  },
+  {
+   "id": "HCH24-F17",
+   "dif": "facil",
+   "ref": "Hch 24:25",
+   "pregunta": "¿Cómo reaccionó el gobernador al oír del juicio venidero?",
+   "explicacion": "Le pidió a Pablo que se fuera.",
+   "verificar": [
+    {
+     "ref": "24:25",
+     "contiene": [
+      "Félix se espantó"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se espantó",
+    "Se rio",
+    "Se durmió",
+    "Se bautizó"
+   ]
+  },
+  {
+   "id": "HCH24-F18",
+   "dif": "facil",
+   "ref": "Hch 24:25",
+   "pregunta": "¿Cuándo dijo el gobernador que volvería a llamar a Pablo?",
+   "explicacion": "Cortó así la conversación.",
+   "verificar": [
+    {
+     "ref": "24:25",
+     "contiene": [
+      "cuando tenga oportunidad te llamaré"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cuando tuviera oportunidad",
+    "Al día siguiente",
+    "Después de la Pascua",
+    "Cuando muriera Ananías"
+   ]
+  },
+  {
+   "id": "HCH24-F19",
+   "dif": "facil",
+   "ref": "Hch 24:26",
+   "pregunta": "¿Qué esperaba el gobernador que Pablo le diera?",
+   "explicacion": "Por eso le hacía venir muchas veces.",
+   "verificar": [
+    {
+     "ref": "24:26",
+     "contiene": [
+      "que Pablo le diera dinero para que le soltase"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Dinero",
+    "Una profecía",
+    "Una carta",
+    "Un vestido"
+   ]
+  },
+  {
+   "id": "HCH24-F20",
+   "dif": "facil",
+   "ref": "Hch 24:27",
+   "pregunta": "¿Cómo dejó el gobernador a Pablo al terminar su mandato?",
+   "explicacion": "Quería agradar a los judíos.",
+   "verificar": [
+    {
+     "ref": "24:27",
+     "contiene": [
+      "dejó preso a Pablo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Preso",
+    "Libre",
+    "Enfermo",
+    "Desterrado"
+   ]
+  },
+  {
+   "id": "HCH24-F21",
+   "dif": "facil",
+   "ref": "Hch 24:22",
+   "pregunta": "¿Qué hizo el gobernador tras oír a ambas partes?",
+   "explicacion": "Quería esperar a una persona.",
+   "verificar": [
+    {
+     "ref": "24:22",
+     "contiene": [
+      "les aplazó, diciendo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Aplazó el asunto",
+    "Condenó a Pablo",
+    "Azotó a los acusadores",
+    "Envió a todos a Roma"
+   ]
+  },
+  {
+   "id": "HCH24-D01",
+   "dif": "dificil",
+   "ref": "Hch 24:1",
+   "pregunta": "¿Cuántos días después descendieron los acusadores? (escribe el número)",
+   "explicacion": "Comparecieron contra Pablo.",
+   "verificar": [
+    {
+     "ref": "24:1",
+     "contiene": [
+      "Cinco días después, descendió el sumo sacerdote"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "5",
+    "cinco",
+    "cinco dias",
+    "cinco dias despues"
+   ],
+   "mostrar": "Cinco"
+  },
+  {
+   "id": "HCH24-D02",
+   "dif": "dificil",
+   "ref": "Hch 24:2",
+   "pregunta": "¿De qué dijo el orador que gozaban gracias al gobernador?",
+   "explicacion": "Empezó su discurso con alabanzas.",
+   "verificar": [
+    {
+     "ref": "24:2",
+     "contiene": [
+      "Como debido a ti gozamos de gran paz"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De gran paz",
+    "De buenas cosechas",
+    "De muchas riquezas",
+    "De templos nuevos"
+   ]
+  },
+  {
+   "id": "HCH24-D03",
+   "dif": "dificil",
+   "ref": "Hch 24:4",
+   "pregunta": "¿Cómo rogó el orador que los oyera el gobernador?",
+   "explicacion": "No quería molestarle más.",
+   "verificar": [
+    {
+     "ref": "24:4",
+     "contiene": [
+      "te ruego que nos oigas brevemente conforme a tu equidad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Brevemente",
+    "En secreto",
+    "De noche",
+    "Por escrito"
+   ]
+  },
+  {
+   "id": "HCH24-D04",
+   "dif": "dificil",
+   "ref": "Hch 24:5",
+   "pregunta": "¿De qué acusaron a Pablo de ser promotor?",
+   "explicacion": "Decían que ocurría por todo el mundo.",
+   "verificar": [
+    {
+     "ref": "24:5",
+     "contiene": [
+      "promotor de sediciones entre todos los judíos por todo el mundo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De sediciones",
+    "De hambres",
+    "De magia",
+    "De guerras con Egipto"
+   ]
+  },
+  {
+   "id": "HCH24-D05",
+   "dif": "dificil",
+   "ref": "Hch 24:7",
+   "pregunta": "¿Qué tribuno quitó a Pablo de las manos de los judíos?",
+   "explicacion": "Según el orador, usó gran violencia.",
+   "verificar": [
+    {
+     "ref": "24:7",
+     "contiene": [
+      "interviniendo el tribuno Lisias, con gran violencia le quitó de nuestras manos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "lisias",
+    "claudio lisias"
+   ],
+   "mostrar": "Lisias"
+  },
+  {
+   "id": "HCH24-D06",
+   "dif": "dificil",
+   "ref": "Hch 24:10",
+   "pregunta": "¿Desde cuándo era juez de la nación el gobernador, según Pablo?",
+   "explicacion": "Por eso hablaba con confianza.",
+   "verificar": [
+    {
+     "ref": "24:10",
+     "contiene": [
+      "desde hace muchos años eres juez de esta nación"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Desde hacía muchos años",
+    "Desde hacía tres meses",
+    "Desde hacía doce días",
+    "Desde la última Pascua"
+   ]
+  },
+  {
+   "id": "HCH24-D07",
+   "dif": "dificil",
+   "ref": "Hch 24:11",
+   "pregunta": "¿Cuántos días, como mucho, hacía que Pablo subió a Jerusalén? (escribe el número)",
+   "explicacion": "El gobernador podía comprobarlo.",
+   "verificar": [
+    {
+     "ref": "24:11",
+     "contiene": [
+      "no hace más de doce días que subí a adorar a Jerusalén"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "12",
+    "doce",
+    "doce dias"
+   ],
+   "mostrar": "Doce"
+  },
+  {
+   "id": "HCH24-D08",
+   "dif": "dificil",
+   "ref": "Hch 24:12",
+   "pregunta": "¿Qué negó Pablo haber hecho en las sinagogas o la ciudad?",
+   "explicacion": "Tampoco le hallaron disputando.",
+   "verificar": [
+    {
+     "ref": "24:12",
+     "contiene": [
+      "ni amotinando a la multitud; ni en el templo, ni en las sinagogas ni en la ciudad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Amotinar a la multitud",
+    "Leer la ley",
+    "Orar en voz alta",
+    "Dar limosnas"
+   ]
+  },
+  {
+   "id": "HCH24-D09",
+   "dif": "dificil",
+   "ref": "Hch 24:14",
+   "pregunta": "¿Qué llamaban sus acusadores al Camino que seguía Pablo? (una palabra)",
+   "explicacion": "Pablo confesó que servía a Dios según él.",
+   "verificar": [
+    {
+     "ref": "24:14",
+     "contiene": [
+      "según el Camino que ellos llaman herejía"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "herejia",
+    "una herejia"
+   ],
+   "mostrar": "Herejía"
+  },
+  {
+   "id": "HCH24-D10",
+   "dif": "dificil",
+   "ref": "Hch 24:15",
+   "pregunta": "¿De quiénes habrá resurrección, según Pablo?",
+   "explicacion": "Era una esperanza compartida.",
+   "verificar": [
+    {
+     "ref": "24:15",
+     "contiene": [
+      "así de justos como de injustos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De justos e injustos",
+    "Solo de los profetas",
+    "Solo de los mártires",
+    "De los judíos únicamente"
+   ]
+  },
+  {
+   "id": "HCH24-D11",
+   "dif": "dificil",
+   "ref": "Hch 24:17",
+   "pregunta": "¿Qué vino a hacer Pablo a su nación después de algunos años?",
+   "explicacion": "Lo hacía cuando le encontraron.",
+   "verificar": [
+    {
+     "ref": "24:17",
+     "contiene": [
+      "vine a hacer limosnas a mi nación y presentar ofrendas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Limosnas y ofrendas",
+    "Un censo y un tributo",
+    "Tiendas y vestidos",
+    "Juicios y leyes"
+   ]
+  },
+  {
+   "id": "HCH24-D12",
+   "dif": "dificil",
+   "ref": "Hch 24:18-19",
+   "pregunta": "Según Pablo, ¿quiénes debían haber comparecido para acusarle?",
+   "explicacion": "Ellos lo habían visto en el templo.",
+   "verificar": [
+    {
+     "ref": "24:18",
+     "contiene": [
+      "unos judíos de Asia me hallaron"
+     ]
+    },
+    {
+     "ref": "24:19",
+     "contiene": [
+      "Ellos debieran comparecer ante ti y acusarme"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los judíos de Asia",
+    "Los ancianos de Éfeso",
+    "Los magistrados de Filipos",
+    "Los filósofos de Atenas"
+   ]
+  },
+  {
+   "id": "HCH24-D13",
+   "dif": "dificil",
+   "ref": "Hch 24:21",
+   "pregunta": "¿Qué recordó Pablo haber dicho en alta voz ante el concilio?",
+   "explicacion": "Lo expuso como única cosa reprochable.",
+   "verificar": [
+    {
+     "ref": "24:21",
+     "contiene": [
+      "Acerca de la resurrección de los muertos soy juzgado hoy por vosotros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que era juzgado por la resurrección",
+    "Que apelaba al rey",
+    "Que era hijo de Gamaliel",
+    "Que perdonaba a todos"
+   ]
+  },
+  {
+   "id": "HCH24-D14",
+   "dif": "dificil",
+   "ref": "Hch 24:22",
+   "pregunta": "¿A quién quería esperar el gobernador para conocer del asunto?",
+   "explicacion": "Aplazó a los acusadores.",
+   "verificar": [
+    {
+     "ref": "24:22",
+     "contiene": [
+      "Cuando descendiere el tribuno Lisias, acabaré de conocer de vuestro asunto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al tribuno",
+    "Al rey",
+    "Al procónsul",
+    "Al orador"
+   ]
+  },
+  {
+   "id": "HCH24-D15",
+   "dif": "dificil",
+   "ref": "Hch 24:22",
+   "pregunta": "¿De qué estaba bien informado el gobernador?",
+   "explicacion": "Por eso no resolvió de inmediato.",
+   "verificar": [
+    {
+     "ref": "24:22",
+     "contiene": [
+      "estando bien informado de este Camino"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Del Camino",
+    "De los viajes de Pablo",
+    "De la conjura",
+    "De los precios del templo"
+   ]
+  },
+  {
+   "id": "HCH24-D16",
+   "dif": "dificil",
+   "ref": "Hch 24:23",
+   "pregunta": "¿A quién encargó el gobernador la custodia de Pablo?",
+   "explicacion": "No debía impedir las visitas.",
+   "verificar": [
+    {
+     "ref": "24:23",
+     "contiene": [
+      "mandó al centurión que se custodiase a Pablo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al centurión",
+    "Al sumo sacerdote",
+    "A los ancianos",
+    "A Drusila"
+   ]
+  },
+  {
+   "id": "HCH24-D17",
+   "dif": "dificil",
+   "ref": "Hch 24:24",
+   "pregunta": "¿Cómo se llamaba la mujer del gobernador?",
+   "explicacion": "Era judía.",
+   "verificar": [
+    {
+     "ref": "24:24",
+     "contiene": [
+      "Félix con Drusila su mujer, que era judía"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "drusila"
+   ],
+   "mostrar": "Drusila"
+  },
+  {
+   "id": "HCH24-D18",
+   "dif": "dificil",
+   "ref": "Hch 24:25",
+   "pregunta": "¿De qué temas disertaba Pablo ante el gobernador?",
+   "explicacion": "El gobernador se inquietó.",
+   "verificar": [
+    {
+     "ref": "24:25",
+     "contiene": [
+      "acerca de la justicia, del dominio propio y del juicio venidero"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Justicia, dominio propio y juicio venidero",
+    "Paz, riqueza y salud",
+    "Ley, circuncisión y diezmo",
+    "Reyes, guerras y tributos"
+   ]
+  },
+  {
+   "id": "HCH24-D19",
+   "dif": "dificil",
+   "ref": "Hch 24:27",
+   "pregunta": "¿Cuánto tiempo pasó hasta que llegó el nuevo gobernador?",
+   "explicacion": "Pablo seguía custodiado.",
+   "verificar": [
+    {
+     "ref": "24:27",
+     "contiene": [
+      "Pero al cabo de dos años recibió Félix por sucesor"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Dos años",
+    "Seis meses",
+    "Siete años",
+    "Cuarenta días"
+   ]
+  },
+  {
+   "id": "HCH24-D20",
+   "dif": "dificil",
+   "ref": "Hch 24:27",
+   "pregunta": "¿Quién sucedió a Félix?",
+   "explicacion": "Heredó el caso de Pablo.",
+   "verificar": [
+    {
+     "ref": "24:27",
+     "contiene": [
+      "recibió Félix por sucesor a Porcio Festo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porcio Festo",
+    "Claudio Lisias",
+    "Sergio Paulo",
+    "Herodes Agripa"
+   ]
+  },
+  {
+   "id": "HCH24-D21",
+   "dif": "dificil",
+   "ref": "Hch 24:13",
+   "pregunta": "¿Qué dijo Pablo de las acusaciones que le hacían?",
+   "explicacion": "No le habían hallado en falta.",
+   "verificar": [
+    {
+     "ref": "24:13",
+     "contiene": [
+      "ni te pueden probar las cosas de que ahora me acusan"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que no las podían probar",
+    "Que eran muy antiguas",
+    "Que las confesaba todas",
+    "Que las trataría en Roma"
+   ]
+  }
+ ]
+}

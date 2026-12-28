@@ -1,0 +1,931 @@
+{
+ "libro": "Hechos de los Apóstoles",
+ "nivel": "Hechos 23",
+ "titulo": "Pablo ante el concilio y complot contra él",
+ "capitulos": [
+  23
+ ],
+ "preguntas": [
+  {
+   "id": "HCH23-F01",
+   "dif": "facil",
+   "ref": "Hch 23:1",
+   "pregunta": "¿Con qué había vivido Pablo delante de Dios hasta ese día?",
+   "explicacion": "Fue lo primero que dijo al concilio.",
+   "verificar": [
+    {
+     "ref": "23:1",
+     "contiene": [
+      "yo con toda buena conciencia he vivido delante de Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con toda buena conciencia",
+    "Con muchas riquezas",
+    "Con gran temor",
+    "Con pocos amigos"
+   ]
+  },
+  {
+   "id": "HCH23-F02",
+   "dif": "facil",
+   "ref": "Hch 23:2",
+   "pregunta": "¿Cómo se llamaba el sumo sacerdote que ordenó golpear a Pablo?",
+   "explicacion": "Dio la orden a los que estaban junto a él.",
+   "verificar": [
+    {
+     "ref": "23:2",
+     "contiene": [
+      "El sumo sacerdote Ananías ordenó"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ananias"
+   ],
+   "mostrar": "Ananías"
+  },
+  {
+   "id": "HCH23-F03",
+   "dif": "facil",
+   "ref": "Hch 23:2",
+   "pregunta": "¿Dónde mandaron golpear a Pablo?",
+   "explicacion": "Acababa de empezar a hablar.",
+   "verificar": [
+    {
+     "ref": "23:2",
+     "contiene": [
+      "que le golpeasen en la boca"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En la boca",
+    "En la espalda",
+    "En las manos",
+    "En la cabeza"
+   ]
+  },
+  {
+   "id": "HCH23-F04",
+   "dif": "facil",
+   "ref": "Hch 23:3",
+   "pregunta": "¿Qué llamó Pablo al que mandó golpearle?",
+   "explicacion": "No sabía que era el sumo sacerdote.",
+   "verificar": [
+    {
+     "ref": "23:3",
+     "contiene": [
+      "¡Dios te golpeará a ti, pared blanqueada!"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Pared blanqueada",
+    "Generación de víboras",
+    "Lobo rapaz",
+    "Zorra"
+   ]
+  },
+  {
+   "id": "HCH23-F05",
+   "dif": "facil",
+   "ref": "Hch 23:6",
+   "pregunta": "¿De qué grupo dijo ser Pablo ante el concilio?",
+   "explicacion": "Su padre también lo era.",
+   "verificar": [
+    {
+     "ref": "23:6",
+     "contiene": [
+      "yo soy fariseo, hijo de fariseo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Fariseo",
+    "Saduceo",
+    "Herodiano",
+    "Nazareo"
+   ]
+  },
+  {
+   "id": "HCH23-F06",
+   "dif": "facil",
+   "ref": "Hch 23:7",
+   "pregunta": "¿Entre quiénes se produjo disensión?",
+   "explicacion": "La asamblea se dividió.",
+   "verificar": [
+    {
+     "ref": "23:7",
+     "contiene": [
+      "se produjo disensión entre los fariseos y los saduceos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Entre fariseos y saduceos",
+    "Entre judíos y samaritanos",
+    "Entre griegos y romanos",
+    "Entre soldados y sacerdotes"
+   ]
+  },
+  {
+   "id": "HCH23-F07",
+   "dif": "facil",
+   "ref": "Hch 23:8",
+   "pregunta": "¿Quiénes decían que no hay resurrección?",
+   "explicacion": "Tampoco creían en ángeles ni espíritus.",
+   "verificar": [
+    {
+     "ref": "23:8",
+     "contiene": [
+      "los saduceos dicen que no hay resurrección"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los saduceos",
+    "Los fariseos",
+    "Los escribas",
+    "Los romanos"
+   ]
+  },
+  {
+   "id": "HCH23-F08",
+   "dif": "facil",
+   "ref": "Hch 23:11",
+   "pregunta": "¿Quién se le presentó a Pablo por la noche?",
+   "explicacion": "Le animó a seguir testificando.",
+   "verificar": [
+    {
+     "ref": "23:11",
+     "contiene": [
+      "A la noche siguiente se le presentó el Señor"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El Señor",
+    "El tribuno",
+    "Su hermana",
+    "El profeta Agabo"
+   ]
+  },
+  {
+   "id": "HCH23-F09",
+   "dif": "facil",
+   "ref": "Hch 23:11",
+   "pregunta": "¿Dónde debía Pablo testificar también?",
+   "explicacion": "Ya lo había hecho en Jerusalén.",
+   "verificar": [
+    {
+     "ref": "23:11",
+     "contiene": [
+      "así es necesario que testifiques también en Roma"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En Roma",
+    "En Atenas",
+    "En Alejandría",
+    "En Babilonia"
+   ]
+  },
+  {
+   "id": "HCH23-F10",
+   "dif": "facil",
+   "ref": "Hch 23:12",
+   "pregunta": "¿Qué juraron no hacer hasta matar a Pablo?",
+   "explicacion": "Se juramentaron bajo maldición.",
+   "verificar": [
+    {
+     "ref": "23:12",
+     "contiene": [
+      "no comerían ni beberían hasta que hubiesen dado muerte a Pablo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Comer ni beber",
+    "Dormir ni sentarse",
+    "Hablar ni orar",
+    "Entrar en el templo"
+   ]
+  },
+  {
+   "id": "HCH23-F11",
+   "dif": "facil",
+   "ref": "Hch 23:16",
+   "pregunta": "¿Quién avisó a Pablo de la celada?",
+   "explicacion": "Pudo entrar en la fortaleza.",
+   "verificar": [
+    {
+     "ref": "23:16",
+     "contiene": [
+      "Mas el hijo de la hermana de Pablo, oyendo hablar de la celada"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El hijo de su hermana",
+    "Un ángel",
+    "El centurión",
+    "Timoteo"
+   ]
+  },
+  {
+   "id": "HCH23-F12",
+   "dif": "facil",
+   "ref": "Hch 23:17",
+   "pregunta": "¿A quién mandó Pablo que llevaran al joven?",
+   "explicacion": "Tenía un aviso importante.",
+   "verificar": [
+    {
+     "ref": "23:17",
+     "contiene": [
+      "Lleva a este joven ante el tribuno"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al tribuno",
+    "Al sumo sacerdote",
+    "Al gobernador",
+    "Al rey"
+   ]
+  },
+  {
+   "id": "HCH23-F13",
+   "dif": "facil",
+   "ref": "Hch 23:22",
+   "pregunta": "¿Qué mandó el tribuno al joven?",
+   "explicacion": "Después lo despidió.",
+   "verificar": [
+    {
+     "ref": "23:22",
+     "contiene": [
+      "mandándole que a nadie dijese que le había dado aviso de esto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que no dijese a nadie lo que le avisó",
+    "Que huyera a Roma",
+    "Que volviera con un arma",
+    "Que hablase con los judíos"
+   ]
+  },
+  {
+   "id": "HCH23-F14",
+   "dif": "facil",
+   "ref": "Hch 23:23",
+   "pregunta": "¿Hasta qué ciudad debían ir los soldados con Pablo?",
+   "explicacion": "Salieron de noche.",
+   "verificar": [
+    {
+     "ref": "23:23",
+     "contiene": [
+      "para que fuesen hasta Cesarea"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cesarea",
+    "Damasco",
+    "Jope",
+    "Tiro"
+   ]
+  },
+  {
+   "id": "HCH23-F15",
+   "dif": "facil",
+   "ref": "Hch 23:24",
+   "pregunta": "¿Cómo se llamaba el gobernador a quien llevaron a Pablo?",
+   "explicacion": "Pablo iría en cabalgadura.",
+   "verificar": [
+    {
+     "ref": "23:24",
+     "contiene": [
+      "le llevasen en salvo a Félix el gobernador"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "felix",
+    "felix el gobernador"
+   ],
+   "mostrar": "Félix"
+  },
+  {
+   "id": "HCH23-F16",
+   "dif": "facil",
+   "ref": "Hch 23:25",
+   "pregunta": "¿Qué escribió el tribuno para el gobernador?",
+   "explicacion": "Explicaba el caso del preso.",
+   "verificar": [
+    {
+     "ref": "23:25",
+     "contiene": [
+      "Y escribió una carta en estos términos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Una carta",
+    "Un libro",
+    "Un edicto",
+    "Una lista de testigos"
+   ]
+  },
+  {
+   "id": "HCH23-F17",
+   "dif": "facil",
+   "ref": "Hch 23:27",
+   "pregunta": "¿Qué supo el tribuno de Pablo, según su carta?",
+   "explicacion": "Dijo que por eso acudió con la tropa.",
+   "verificar": [
+    {
+     "ref": "23:27",
+     "contiene": [
+      "habiendo sabido que era ciudadano romano"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que era ciudadano romano",
+    "Que era sacerdote",
+    "Que era rico",
+    "Que era egipcio"
+   ]
+  },
+  {
+   "id": "HCH23-F18",
+   "dif": "facil",
+   "ref": "Hch 23:29",
+   "pregunta": "¿Qué delito digno de muerte halló el tribuno en Pablo?",
+   "explicacion": "Las acusaciones eran sobre la ley judía.",
+   "verificar": [
+    {
+     "ref": "23:29",
+     "contiene": [
+      "ningún delito tenía digno de muerte o de prisión"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ninguno",
+    "Homicidio",
+    "Robo",
+    "Traición"
+   ]
+  },
+  {
+   "id": "HCH23-F19",
+   "dif": "facil",
+   "ref": "Hch 23:35",
+   "pregunta": "¿Dónde mandó el gobernador custodiar a Pablo?",
+   "explicacion": "Le oiría al llegar los acusadores.",
+   "verificar": [
+    {
+     "ref": "23:35",
+     "contiene": [
+      "mandó que le custodiasen en el pretorio de Herodes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el pretorio de Herodes",
+    "En el templo",
+    "En casa de Felipe",
+    "En un barco"
+   ]
+  },
+  {
+   "id": "HCH23-F20",
+   "dif": "facil",
+   "ref": "Hch 23:10",
+   "pregunta": "¿Qué temía el tribuno que hicieran con Pablo en el concilio?",
+   "explicacion": "Mandó soldados a sacarlo.",
+   "verificar": [
+    {
+     "ref": "23:10",
+     "contiene": [
+      "teniendo temor de que Pablo fuese despedazado por ellos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que lo despedazaran",
+    "Que lo compraran",
+    "Que lo coronaran",
+    "Que lo circuncidaran"
+   ]
+  },
+  {
+   "id": "HCH23-F21",
+   "dif": "facil",
+   "ref": "Hch 23:35",
+   "pregunta": "¿Cuándo oiría el gobernador a Pablo?",
+   "explicacion": "Mientras tanto quedó custodiado.",
+   "verificar": [
+    {
+     "ref": "23:35",
+     "contiene": [
+      "Te oiré cuando vengan tus acusadores"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cuando vinieran sus acusadores",
+    "Cuando pagara fianza",
+    "Al terminar la fiesta",
+    "Cuando llegara César"
+   ]
+  },
+  {
+   "id": "HCH23-D01",
+   "dif": "dificil",
+   "ref": "Hch 23:5",
+   "pregunta": "¿Qué mandamiento citó Pablo sobre los gobernantes?",
+   "explicacion": "Así se excusó ante los presentes.",
+   "verificar": [
+    {
+     "ref": "23:5",
+     "contiene": [
+      "No maldecirás a un príncipe de tu pueblo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No maldecir al príncipe del pueblo",
+    "No servir a dos señores",
+    "No mover los linderos",
+    "No tomar el nombre de Dios en vano"
+   ]
+  },
+  {
+   "id": "HCH23-D02",
+   "dif": "dificil",
+   "ref": "Hch 23:6",
+   "pregunta": "¿Acerca de qué dijo Pablo que se le juzgaba?",
+   "explicacion": "Sabía que dividiría a los presentes.",
+   "verificar": [
+    {
+     "ref": "23:6",
+     "contiene": [
+      "acerca de la esperanza y de la resurrección de los muertos se me juzga"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De la resurrección de los muertos",
+    "De la circuncisión",
+    "Del templo de Salomón",
+    "Del tributo a César"
+   ]
+  },
+  {
+   "id": "HCH23-D03",
+   "dif": "dificil",
+   "ref": "Hch 23:8",
+   "pregunta": "Además de la resurrección, ¿qué más negaban los saduceos?",
+   "explicacion": "Los fariseos sí lo afirmaban.",
+   "verificar": [
+    {
+     "ref": "23:8",
+     "contiene": [
+      "no hay resurrección, ni ángel, ni espíritu"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ángel y espíritu",
+    "Ley y profetas",
+    "Templo y altar",
+    "Rey y sacerdote"
+   ]
+  },
+  {
+   "id": "HCH23-D04",
+   "dif": "dificil",
+   "ref": "Hch 23:9",
+   "pregunta": "¿Quiénes dijeron no hallar ningún mal en Pablo?",
+   "explicacion": "Pidieron no resistir a Dios.",
+   "verificar": [
+    {
+     "ref": "23:9",
+     "contiene": [
+      "los escribas de la parte de los fariseos",
+      "Ningún mal hallamos en este hombre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los escribas de los fariseos",
+    "Los principales saduceos",
+    "Los soldados romanos",
+    "Los conjurados"
+   ]
+  },
+  {
+   "id": "HCH23-D05",
+   "dif": "dificil",
+   "ref": "Hch 23:13",
+   "pregunta": "¿Más de cuántos hombres hicieron la conjuración? (escribe el número)",
+   "explicacion": "Todos se comprometieron bajo maldición.",
+   "verificar": [
+    {
+     "ref": "23:13",
+     "contiene": [
+      "Eran más de cuarenta los que habían hecho esta conjuración"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "40",
+    "cuarenta",
+    "mas de cuarenta"
+   ],
+   "mostrar": "Cuarenta"
+  },
+  {
+   "id": "HCH23-D06",
+   "dif": "dificil",
+   "ref": "Hch 23:14",
+   "pregunta": "¿A quiénes contaron su plan los conjurados?",
+   "explicacion": "Buscaban su colaboración.",
+   "verificar": [
+    {
+     "ref": "23:14",
+     "contiene": [
+      "fueron a los principales sacerdotes y a los ancianos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los principales sacerdotes y ancianos",
+    "Al tribuno y al centurión",
+    "A Félix y a Drusila",
+    "A los fariseos de Galilea"
+   ]
+  },
+  {
+   "id": "HCH23-D07",
+   "dif": "dificil",
+   "ref": "Hch 23:15",
+   "pregunta": "¿Con qué pretexto pedirían que trajeran a Pablo?",
+   "explicacion": "Lo matarían antes de que llegase.",
+   "verificar": [
+    {
+     "ref": "23:15",
+     "contiene": [
+      "como que queréis indagar alguna cosa más cierta acerca de él"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Indagar algo más cierto acerca de él",
+    "Devolverle su dinero",
+    "Celebrar una fiesta",
+    "Presentarle a su familia"
+   ]
+  },
+  {
+   "id": "HCH23-D08",
+   "dif": "dificil",
+   "ref": "Hch 23:19",
+   "pregunta": "¿Qué hizo el tribuno al recibir al joven?",
+   "explicacion": "Quería oírle en privado.",
+   "verificar": [
+    {
+     "ref": "23:19",
+     "contiene": [
+      "El tribuno, tomándole de la mano y retirándose aparte"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Le tomó de la mano y se retiró aparte",
+    "Lo mandó azotar",
+    "Lo hizo sentar en el tribunal",
+    "Lo encerró con Pablo"
+   ]
+  },
+  {
+   "id": "HCH23-D09",
+   "dif": "dificil",
+   "ref": "Hch 23:23",
+   "pregunta": "¿Cuántos soldados de a pie, además de lanceros, mandó preparar el tribuno?",
+   "explicacion": "Irían acompañados de jinetes.",
+   "verificar": [
+    {
+     "ref": "23:23",
+     "contiene": [
+      "doscientos soldados, setenta jinetes y doscientos lanceros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Doscientos",
+    "Cuarenta",
+    "Quinientos",
+    "Mil"
+   ]
+  },
+  {
+   "id": "HCH23-D10",
+   "dif": "dificil",
+   "ref": "Hch 23:23",
+   "pregunta": "¿Cuántos jinetes mandó preparar el tribuno? (escribe el número)",
+   "explicacion": "Siguieron con Pablo hasta el final.",
+   "verificar": [
+    {
+     "ref": "23:23",
+     "contiene": [
+      "setenta jinetes"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "70",
+    "setenta",
+    "setenta jinetes"
+   ],
+   "mostrar": "Setenta"
+  },
+  {
+   "id": "HCH23-D11",
+   "dif": "dificil",
+   "ref": "Hch 23:23",
+   "pregunta": "¿Para qué hora se preparó la salida con Pablo?",
+   "explicacion": "Se quería evitar la emboscada.",
+   "verificar": [
+    {
+     "ref": "23:23",
+     "contiene": [
+      "para la hora tercera de la noche"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La hora tercera de la noche",
+    "La hora sexta del día",
+    "La cuarta vigilia",
+    "La hora novena"
+   ]
+  },
+  {
+   "id": "HCH23-D12",
+   "dif": "dificil",
+   "ref": "Hch 23:26",
+   "pregunta": "¿Cómo se llamaba el tribuno que escribió la carta? (nombre completo)",
+   "explicacion": "Saludó con respeto al gobernador.",
+   "verificar": [
+    {
+     "ref": "23:26",
+     "contiene": [
+      "Claudio Lisias al excelentísimo gobernador Félix"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "claudio lisias",
+    "lisias"
+   ],
+   "mostrar": "Claudio Lisias"
+  },
+  {
+   "id": "HCH23-D13",
+   "dif": "dificil",
+   "ref": "Hch 23:31",
+   "pregunta": "¿A qué lugar llevaron los soldados a Pablo de noche?",
+   "explicacion": "Era una etapa del camino.",
+   "verificar": [
+    {
+     "ref": "23:31",
+     "contiene": [
+      "le llevaron de noche a Antípatris"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A Antípatris",
+    "A Emaús",
+    "A Jericó",
+    "A Lida"
+   ]
+  },
+  {
+   "id": "HCH23-D14",
+   "dif": "dificil",
+   "ref": "Hch 23:32",
+   "pregunta": "¿Quiénes siguieron con Pablo tras la primera etapa?",
+   "explicacion": "El resto volvió a la fortaleza.",
+   "verificar": [
+    {
+     "ref": "23:32",
+     "contiene": [
+      "dejando a los jinetes que fuesen con él, volvieron a la fortaleza"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los jinetes",
+    "Los lanceros",
+    "Los centuriones",
+    "Los sacerdotes"
+   ]
+  },
+  {
+   "id": "HCH23-D15",
+   "dif": "dificil",
+   "ref": "Hch 23:34",
+   "pregunta": "¿Qué preguntó el gobernador tras leer la carta?",
+   "explicacion": "Después decidió esperar.",
+   "verificar": [
+    {
+     "ref": "23:34",
+     "contiene": [
+      "preguntó de qué provincia era"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De qué provincia era Pablo",
+    "Cuánto dinero tenía",
+    "Quién era su padre",
+    "Qué idioma hablaba"
+   ]
+  },
+  {
+   "id": "HCH23-D16",
+   "dif": "dificil",
+   "ref": "Hch 23:29",
+   "pregunta": "Según la carta, ¿sobre qué trataban las acusaciones?",
+   "explicacion": "El tribuno lo comprobó en el concilio.",
+   "verificar": [
+    {
+     "ref": "23:29",
+     "contiene": [
+      "le acusaban por cuestiones de la ley de ellos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cuestiones de la ley de ellos",
+    "Deudas con el templo",
+    "Tributos no pagados",
+    "Un homicidio antiguo"
+   ]
+  },
+  {
+   "id": "HCH23-D17",
+   "dif": "dificil",
+   "ref": "Hch 23:30",
+   "pregunta": "¿Qué intimó el tribuno a los acusadores?",
+   "explicacion": "Había sabido de las asechanzas.",
+   "verificar": [
+    {
+     "ref": "23:30",
+     "contiene": [
+      "intimando también a los acusadores que traten delante de ti"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que tratasen su causa ante Félix",
+    "Que pagasen una multa",
+    "Que dejasen la ciudad",
+    "Que ayunasen"
+   ]
+  },
+  {
+   "id": "HCH23-D18",
+   "dif": "dificil",
+   "ref": "Hch 23:18",
+   "pregunta": "¿Cómo llamó el centurión a Pablo ante el tribuno?",
+   "explicacion": "Presentaba al joven que traía el aviso.",
+   "verificar": [
+    {
+     "ref": "23:18",
+     "contiene": [
+      "El preso Pablo me llamó y me rogó"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El preso Pablo",
+    "El maestro Pablo",
+    "El romano Pablo",
+    "El fariseo Pablo"
+   ]
+  },
+  {
+   "id": "HCH23-D19",
+   "dif": "dificil",
+   "ref": "Hch 23:21",
+   "pregunta": "¿Qué esperaban los conjurados del tribuno, según el joven?",
+   "explicacion": "Ya estaban listos para actuar.",
+   "verificar": [
+    {
+     "ref": "23:21",
+     "contiene": [
+      "ahora están listos esperando tu promesa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su promesa",
+    "Su dinero",
+    "Su muerte",
+    "Su perdón"
+   ]
+  },
+  {
+   "id": "HCH23-D20",
+   "dif": "dificil",
+   "ref": "Hch 23:4",
+   "pregunta": "¿Qué reprocharon los presentes a Pablo?",
+   "explicacion": "Él respondió que no lo sabía.",
+   "verificar": [
+    {
+     "ref": "23:4",
+     "contiene": [
+      "¿Al sumo sacerdote de Dios injurias?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que injuriaba al sumo sacerdote",
+    "Que mentía bajo juramento",
+    "Que hablaba en griego",
+    "Que no se inclinaba ante César"
+   ]
+  },
+  {
+   "id": "HCH23-D21",
+   "dif": "dificil",
+   "ref": "Hch 23:24",
+   "pregunta": "¿En qué debía viajar Pablo para llegar a salvo?",
+   "explicacion": "Las prepararon por orden del tribuno.",
+   "verificar": [
+    {
+     "ref": "23:24",
+     "contiene": [
+      "que preparasen cabalgaduras en que poniendo a Pablo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En cabalgadura",
+    "En barco",
+    "En una litera real",
+    "A pie"
+   ]
+  }
+ ]
+}
