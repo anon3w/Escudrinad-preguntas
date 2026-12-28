@@ -1,0 +1,492 @@
+{
+ "libro": "Romanos",
+ "nivel": "Romanos 16",
+ "titulo": "Saludos y despedida",
+ "capitulos": [
+  16
+ ],
+ "preguntas": [
+  {
+   "id": "RO16-F01",
+   "dif": "facil",
+   "ref": "Ro 16:1",
+   "pregunta": "¿A qué hermana recomienda Pablo? (un nombre)",
+   "explicacion": "Servía en una iglesia.",
+   "verificar": [
+    {
+     "ref": "16:1",
+     "contiene": [
+      "Os recomiendo además nuestra hermana Febe"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "febe"
+   ],
+   "mostrar": "Febe"
+  },
+  {
+   "id": "RO16-F02",
+   "dif": "facil",
+   "ref": "Ro 16:2",
+   "pregunta": "¿A quiénes había ayudado la hermana recomendada?",
+   "explicacion": "Pablo pide que la reciban.",
+   "verificar": [
+    {
+     "ref": "16:2",
+     "contiene": [
+      "porque ella ha ayudado a muchos, y a mí mismo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A muchos, y al mismo Pablo",
+    "Solo a sus hijos",
+    "A los soldados",
+    "A nadie todavía"
+   ]
+  },
+  {
+   "id": "RO16-F03",
+   "dif": "facil",
+   "ref": "Ro 16:3",
+   "pregunta": "¿Quién era colaborador de Pablo junto con Priscila?",
+   "explicacion": "Trabajaban en Cristo Jesús.",
+   "verificar": [
+    {
+     "ref": "16:3",
+     "contiene": [
+      "Saludad a Priscila y a Aquila, mis colaboradores"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Aquila",
+    "Rufo",
+    "Tercio",
+    "Gayo"
+   ]
+  },
+  {
+   "id": "RO16-F04",
+   "dif": "facil",
+   "ref": "Ro 16:4",
+   "pregunta": "¿Qué expusieron por Pablo sus dos colaboradores?",
+   "explicacion": "Todas las iglesias les daban gracias.",
+   "verificar": [
+    {
+     "ref": "16:4",
+     "contiene": [
+      "que expusieron su vida por mí"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su vida",
+    "Su dinero",
+    "Su nombre",
+    "Su barco"
+   ]
+  },
+  {
+   "id": "RO16-F05",
+   "dif": "facil",
+   "ref": "Ro 16:6",
+   "pregunta": "¿Qué había hecho María entre los romanos?",
+   "explicacion": "Pablo la saluda por su nombre.",
+   "verificar": [
+    {
+     "ref": "16:6",
+     "contiene": [
+      "Saludad a María, la cual ha trabajado mucho entre vosotros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Trabajar mucho",
+    "Enseñar música",
+    "Vender púrpura",
+    "Escribir cartas"
+   ]
+  },
+  {
+   "id": "RO16-F06",
+   "dif": "facil",
+   "ref": "Ro 16:16",
+   "pregunta": "¿Con qué debían saludarse unos a otros?",
+   "explicacion": "También saludaban todas las iglesias.",
+   "verificar": [
+    {
+     "ref": "16:16",
+     "contiene": [
+      "Saludaos los unos a los otros con ósculo santo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con ósculo santo",
+    "Con regalos",
+    "Con una reverencia",
+    "Con un cántico"
+   ]
+  },
+  {
+   "id": "RO16-F07",
+   "dif": "facil",
+   "ref": "Ro 16:17",
+   "pregunta": "¿Qué hay que hacer con los que causan divisiones?",
+   "explicacion": "Van contra la doctrina aprendida.",
+   "verificar": [
+    {
+     "ref": "16:17",
+     "contiene": [
+      "y que os apartéis de ellos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Apartarse de ellos",
+    "Imitarlos",
+    "Pagarles",
+    "Seguirlos"
+   ]
+  },
+  {
+   "id": "RO16-F08",
+   "dif": "facil",
+   "ref": "Ro 16:19",
+   "pregunta": "¿Para qué quería Pablo que fuesen sabios?",
+   "explicacion": "E ingenuos para lo contrario.",
+   "verificar": [
+    {
+     "ref": "16:19",
+     "contiene": [
+      "quiero que seáis sabios para el bien, e ingenuos para el mal"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para el bien",
+    "Para los negocios",
+    "Para el mal",
+    "Para la guerra"
+   ]
+  },
+  {
+   "id": "RO16-F09",
+   "dif": "facil",
+   "ref": "Ro 16:20",
+   "pregunta": "¿A quién aplastará en breve el Dios de paz?",
+   "explicacion": "Quedará bajo los pies de los creyentes.",
+   "verificar": [
+    {
+     "ref": "16:20",
+     "contiene": [
+      "el Dios de paz aplastará en breve a Satanás bajo vuestros pies"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A Satanás",
+    "A Roma",
+    "A los jueces",
+    "A Faraón"
+   ]
+  },
+  {
+   "id": "RO16-F10",
+   "dif": "facil",
+   "ref": "Ro 16:22",
+   "pregunta": "¿Quién escribió la epístola de mano propia?",
+   "explicacion": "Añade su propio saludo.",
+   "verificar": [
+    {
+     "ref": "16:22",
+     "contiene": [
+      "Yo Tercio, que escribí la epístola, os saludo en el Señor"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tercio",
+    "Timoteo",
+    "Lucio",
+    "Erasto"
+   ]
+  },
+  {
+   "id": "RO16-D01",
+   "dif": "dificil",
+   "ref": "Ro 16:1",
+   "pregunta": "¿En qué lugar servía como diaconisa la hermana recomendada?",
+   "explicacion": "Debían ayudarla en lo que necesitase.",
+   "verificar": [
+    {
+     "ref": "16:1",
+     "contiene": [
+      "la cual es diaconisa de la iglesia en Cencrea"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En Cencrea",
+    "En Éfeso",
+    "En Filipos",
+    "En Colosas"
+   ]
+  },
+  {
+   "id": "RO16-D02",
+   "dif": "dificil",
+   "ref": "Ro 16:5",
+   "pregunta": "¿Quién fue el primer fruto de Acaya para Cristo?",
+   "explicacion": "Pablo lo llama amado.",
+   "verificar": [
+    {
+     "ref": "16:5",
+     "contiene": [
+      "Saludad a Epeneto, amado mío, que es el primer fruto de Acaya"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Epeneto",
+    "Andrónico",
+    "Urbano",
+    "Apeles"
+   ]
+  },
+  {
+   "id": "RO16-D03",
+   "dif": "dificil",
+   "ref": "Ro 16:7",
+   "pregunta": "¿Qué habían sido Andrónico y Junias con Pablo?",
+   "explicacion": "Creyeron antes que él.",
+   "verificar": [
+    {
+     "ref": "16:7",
+     "contiene": [
+      "Andrónico y a Junias, mis parientes y mis compañeros de prisiones"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Compañeros de prisiones",
+    "Alumnos de Gamaliel",
+    "Dueños de una nave",
+    "Enemigos en Tarso"
+   ]
+  },
+  {
+   "id": "RO16-D04",
+   "dif": "dificil",
+   "ref": "Ro 16:10",
+   "pregunta": "¿Cómo describe Pablo a Apeles?",
+   "explicacion": "Aparece entre los saludos.",
+   "verificar": [
+    {
+     "ref": "16:10",
+     "contiene": [
+      "Saludad a Apeles, aprobado en Cristo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Aprobado en Cristo",
+    "Hospedador de todos",
+    "Escriba de la iglesia",
+    "Tesorero de la ciudad"
+   ]
+  },
+  {
+   "id": "RO16-D05",
+   "dif": "dificil",
+   "ref": "Ro 16:11",
+   "pregunta": "¿Qué relación tenía Herodión con Pablo?",
+   "explicacion": "También saluda a los de la casa de Narciso.",
+   "verificar": [
+    {
+     "ref": "16:11",
+     "contiene": [
+      "Saludad a Herodión, mi pariente"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Era su pariente",
+    "Era su juez",
+    "Era su discípulo",
+    "Era su siervo"
+   ]
+  },
+  {
+   "id": "RO16-D06",
+   "dif": "dificil",
+   "ref": "Ro 16:12",
+   "pregunta": "¿Quién trabajaba en el Señor junto con Trifena?",
+   "explicacion": "Sus nombres se parecen.",
+   "verificar": [
+    {
+     "ref": "16:12",
+     "contiene": [
+      "Saludad a Trifena y a Trifosa, las cuales trabajan en el Señor"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Trifosa",
+    "Julia",
+    "Olimpas",
+    "Lidia"
+   ]
+  },
+  {
+   "id": "RO16-D07",
+   "dif": "dificil",
+   "ref": "Ro 16:13",
+   "pregunta": "¿A quién considera Pablo también madre suya?",
+   "explicacion": "Su hijo es escogido en el Señor.",
+   "verificar": [
+    {
+     "ref": "16:13",
+     "contiene": [
+      "Saludad a Rufo, escogido en el Señor, y a su madre y mía"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A la madre de Rufo",
+    "A la madre de Timoteo",
+    "A la madre de Marcos",
+    "A la madre de Nereo"
+   ]
+  },
+  {
+   "id": "RO16-D08",
+   "dif": "dificil",
+   "ref": "Ro 16:18",
+   "pregunta": "¿A qué sirven los que causan divisiones?",
+   "explicacion": "No sirven a Jesucristo.",
+   "verificar": [
+    {
+     "ref": "16:18",
+     "contiene": [
+      "sino a sus propios vientres"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A sus propios vientres",
+    "A los pobres",
+    "A sus maestros",
+    "A la ley"
+   ]
+  },
+  {
+   "id": "RO16-D09",
+   "dif": "dificil",
+   "ref": "Ro 16:18",
+   "pregunta": "¿Con qué engañan los corazones de los ingenuos?",
+   "explicacion": "Pablo advierte contra ellos.",
+   "verificar": [
+    {
+     "ref": "16:18",
+     "contiene": [
+      "con suaves palabras y lisonjas engañan los corazones de los ingenuos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con suaves palabras y lisonjas",
+    "Con amenazas y golpes",
+    "Con milagros falsos",
+    "Con monedas de plata"
+   ]
+  },
+  {
+   "id": "RO16-D10",
+   "dif": "dificil",
+   "ref": "Ro 16:23",
+   "pregunta": "¿Qué cargo tenía Erasto en la ciudad?",
+   "explicacion": "Saluda junto al hermano Cuarto.",
+   "verificar": [
+    {
+     "ref": "16:23",
+     "contiene": [
+      "Os saluda Erasto, tesorero de la ciudad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tesorero",
+    "Juez",
+    "Portero",
+    "Capitán"
+   ]
+  },
+  {
+   "id": "RO16-D11",
+   "dif": "dificil",
+   "ref": "Ro 16:23",
+   "pregunta": "¿Quién hospedaba a Pablo y a toda la iglesia?",
+   "explicacion": "Envía también sus saludos.",
+   "verificar": [
+    {
+     "ref": "16:23",
+     "contiene": [
+      "Os saluda Gayo, hospedador mío y de toda la iglesia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Gayo",
+    "Jasón",
+    "Sosípater",
+    "Hermas"
+   ]
+  },
+  {
+   "id": "RO16-D12",
+   "dif": "dificil",
+   "ref": "Ro 16:25",
+   "pregunta": "¿Qué se había mantenido oculto desde tiempos eternos?",
+   "explicacion": "Ahora ha sido manifestado.",
+   "verificar": [
+    {
+     "ref": "16:25",
+     "contiene": [
+      "la revelación del misterio que se ha mantenido oculto desde tiempos eternos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El misterio",
+    "El arca",
+    "El nombre de Roma",
+    "El sepulcro"
+   ]
+  }
+ ]
+}

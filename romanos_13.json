@@ -1,0 +1,493 @@
+{
+ "libro": "Romanos",
+ "nivel": "Romanos 13",
+ "titulo": "Las autoridades y el amor al prójimo",
+ "capitulos": [
+  13
+ ],
+ "preguntas": [
+  {
+   "id": "RO13-F01",
+   "dif": "facil",
+   "ref": "Ro 13:1",
+   "pregunta": "¿A quiénes debe someterse toda persona?",
+   "explicacion": "Han sido establecidas por Dios.",
+   "verificar": [
+    {
+     "ref": "13:1",
+     "contiene": [
+      "Sométase toda persona a las autoridades superiores"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A las autoridades superiores",
+    "A los más ricos",
+    "A los vecinos",
+    "A los ancianos de Roma"
+   ]
+  },
+  {
+   "id": "RO13-F02",
+   "dif": "facil",
+   "ref": "Ro 13:1",
+   "pregunta": "¿De parte de quién es la autoridad?",
+   "explicacion": "Pablo dice que no hay otra.",
+   "verificar": [
+    {
+     "ref": "13:1",
+     "contiene": [
+      "porque no hay autoridad sino de parte de Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Dios",
+    "Del pueblo",
+    "Del ejército",
+    "De los sabios"
+   ]
+  },
+  {
+   "id": "RO13-F03",
+   "dif": "facil",
+   "ref": "Ro 13:3",
+   "pregunta": "¿A quién infunden temor los magistrados?",
+   "explicacion": "El que hace lo bueno tendrá alabanza.",
+   "verificar": [
+    {
+     "ref": "13:3",
+     "contiene": [
+      "no están para infundir temor al que hace el bien, sino al malo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al que hace lo malo",
+    "Al que hace el bien",
+    "Al extranjero",
+    "Al pobre"
+   ]
+  },
+  {
+   "id": "RO13-F04",
+   "dif": "facil",
+   "ref": "Ro 13:7",
+   "pregunta": "¿Qué hay que pagar a todos?",
+   "explicacion": "Pablo da varios ejemplos.",
+   "verificar": [
+    {
+     "ref": "13:7",
+     "contiene": [
+      "Pagad a todos lo que debéis"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo que se les debe",
+    "Solo la mitad",
+    "Lo que pidan",
+    "Nada"
+   ]
+  },
+  {
+   "id": "RO13-F05",
+   "dif": "facil",
+   "ref": "Ro 13:8",
+   "pregunta": "¿Cuál es la única deuda que debe quedar?",
+   "explicacion": "No hay que deber nada más.",
+   "verificar": [
+    {
+     "ref": "13:8",
+     "contiene": [
+      "No debáis a nadie nada, sino el amaros unos a otros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El amarnos unos a otros",
+    "El tributo a César",
+    "El diezmo",
+    "El precio de la casa"
+   ]
+  },
+  {
+   "id": "RO13-F06",
+   "dif": "facil",
+   "ref": "Ro 13:9",
+   "pregunta": "¿En qué sentencia se resumen los mandamientos citados?",
+   "explicacion": "Se nombran varios antes.",
+   "verificar": [
+    {
+     "ref": "13:9",
+     "contiene": [
+      "en esta sentencia se resume: Amarás a tu prójimo como a ti mismo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "«Amarás a tu prójimo como a ti mismo»",
+    "«Honra a tu padre»",
+    "«Guarda el día de reposo»",
+    "«No tendrás otros dioses»"
+   ]
+  },
+  {
+   "id": "RO13-F07",
+   "dif": "facil",
+   "ref": "Ro 13:10",
+   "pregunta": "¿Qué es el cumplimiento de la ley? (una palabra)",
+   "explicacion": "No hace mal a nadie.",
+   "verificar": [
+    {
+     "ref": "13:10",
+     "contiene": [
+      "así que el cumplimiento de la ley es el amor"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "amor",
+    "el amor"
+   ],
+   "mostrar": "Amor"
+  },
+  {
+   "id": "RO13-F08",
+   "dif": "facil",
+   "ref": "Ro 13:11",
+   "pregunta": "¿De qué es ya hora de levantarnos?",
+   "explicacion": "Hay que conocer el tiempo.",
+   "verificar": [
+    {
+     "ref": "13:11",
+     "contiene": [
+      "que es ya hora de levantarnos del sueño"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Del sueño",
+    "De la mesa",
+    "Del suelo",
+    "De la cárcel"
+   ]
+  },
+  {
+   "id": "RO13-F09",
+   "dif": "facil",
+   "ref": "Ro 13:12",
+   "pregunta": "¿Qué se acerca, si la noche está avanzada?",
+   "explicacion": "Hay que desechar las obras de las tinieblas.",
+   "verificar": [
+    {
+     "ref": "13:12",
+     "contiene": [
+      "La noche está avanzada, y se acerca el día"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El día",
+    "El invierno",
+    "La guerra",
+    "El enemigo"
+   ]
+  },
+  {
+   "id": "RO13-F10",
+   "dif": "facil",
+   "ref": "Ro 13:14",
+   "pregunta": "¿De quién hay que vestirse?",
+   "explicacion": "No hay que atender los deseos de la carne.",
+   "verificar": [
+    {
+     "ref": "13:14",
+     "contiene": [
+      "sino vestíos del Señor Jesucristo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Del Señor Jesucristo",
+    "De los profetas",
+    "De Moisés",
+    "De los ángeles"
+   ]
+  },
+  {
+   "id": "RO13-D01",
+   "dif": "dificil",
+   "ref": "Ro 13:2",
+   "pregunta": "¿Qué acarrean para sí los que resisten a la autoridad?",
+   "explicacion": "Resisten a lo establecido por Dios.",
+   "verificar": [
+    {
+     "ref": "13:2",
+     "contiene": [
+      "los que resisten, acarrean condenación para sí mismos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Condenación",
+    "Fama",
+    "Riqueza",
+    "Libertad"
+   ]
+  },
+  {
+   "id": "RO13-D02",
+   "dif": "dificil",
+   "ref": "Ro 13:4",
+   "pregunta": "¿Qué no lleva en vano la autoridad?",
+   "explicacion": "Castiga al que hace lo malo.",
+   "verificar": [
+    {
+     "ref": "13:4",
+     "contiene": [
+      "porque no en vano lleva la espada"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La espada",
+    "La corona",
+    "El anillo",
+    "El báculo"
+   ]
+  },
+  {
+   "id": "RO13-D03",
+   "dif": "dificil",
+   "ref": "Ro 13:4",
+   "pregunta": "¿Qué es la autoridad para nuestro bien?",
+   "explicacion": "Así la describe Pablo.",
+   "verificar": [
+    {
+     "ref": "13:4",
+     "contiene": [
+      "porque es servidor de Dios para tu bien"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Servidor de Dios",
+    "Dueña de todo",
+    "Maestra de la ley",
+    "Amiga del pueblo"
+   ]
+  },
+  {
+   "id": "RO13-D04",
+   "dif": "dificil",
+   "ref": "Ro 13:5",
+   "pregunta": "¿Por qué hay que estar sujetos, además de por el castigo?",
+   "explicacion": "Es algo necesario.",
+   "verificar": [
+    {
+     "ref": "13:5",
+     "contiene": [
+      "sino también por causa de la conciencia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por causa de la conciencia",
+    "Por causa del dinero",
+    "Por costumbre",
+    "Por miedo a la guerra"
+   ]
+  },
+  {
+   "id": "RO13-D05",
+   "dif": "dificil",
+   "ref": "Ro 13:6",
+   "pregunta": "¿Qué se paga por esta misma razón?",
+   "explicacion": "Quienes los cobran atienden a ello.",
+   "verificar": [
+    {
+     "ref": "13:6",
+     "contiene": [
+      "Pues por esto pagáis también los tributos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los tributos",
+    "Los sacrificios",
+    "Los rescates",
+    "Las dotes"
+   ]
+  },
+  {
+   "id": "RO13-D06",
+   "dif": "dificil",
+   "ref": "Ro 13:7",
+   "pregunta": "¿Qué hay que dar, además de tributo, impuesto y honra?",
+   "explicacion": "A cada uno, lo suyo.",
+   "verificar": [
+    {
+     "ref": "13:7",
+     "contiene": [
+      "al que respeto, respeto; al que honra, honra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Respeto",
+    "Trigo",
+    "Consejo",
+    "Hospedaje"
+   ]
+  },
+  {
+   "id": "RO13-D07",
+   "dif": "dificil",
+   "ref": "Ro 13:8",
+   "pregunta": "¿Qué ha hecho el que ama al prójimo?",
+   "explicacion": "Resume todos los mandamientos.",
+   "verificar": [
+    {
+     "ref": "13:8",
+     "contiene": [
+      "el que ama al prójimo, ha cumplido la ley"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ha cumplido la ley",
+    "Ha pagado el tributo",
+    "Ha ganado un trono",
+    "Ha terminado su carrera"
+   ]
+  },
+  {
+   "id": "RO13-D08",
+   "dif": "dificil",
+   "ref": "Ro 13:9",
+   "pregunta": "¿Cuál de estos mandamientos cita Pablo en este capítulo?",
+   "explicacion": "Los une a uno solo que los resume.",
+   "verificar": [
+    {
+     "ref": "13:9",
+     "contiene": [
+      "no dirás falso testimonio, no codiciarás"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No codiciarás",
+    "Honra a tu madre",
+    "No tomarás el nombre de Dios en vano",
+    "Acuérdate del día de reposo"
+   ]
+  },
+  {
+   "id": "RO13-D09",
+   "dif": "dificil",
+   "ref": "Ro 13:11",
+   "pregunta": "¿Qué está más cerca que cuando creímos?",
+   "explicacion": "Por eso hay que despertar.",
+   "verificar": [
+    {
+     "ref": "13:11",
+     "contiene": [
+      "ahora está más cerca de nosotros nuestra salvación"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Nuestra salvación",
+    "Nuestra muerte",
+    "La ciudad de Roma",
+    "La fiesta"
+   ]
+  },
+  {
+   "id": "RO13-D10",
+   "dif": "dificil",
+   "ref": "Ro 13:12",
+   "pregunta": "¿Con qué debemos vestirnos al desechar las tinieblas?",
+   "explicacion": "Es una imagen de combate.",
+   "verificar": [
+    {
+     "ref": "13:12",
+     "contiene": [
+      "y vistámonos las armas de la luz"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con las armas de la luz",
+    "Con ropa de lino",
+    "Con pieles de oveja",
+    "Con el manto de Elías"
+   ]
+  },
+  {
+   "id": "RO13-D11",
+   "dif": "dificil",
+   "ref": "Ro 13:13",
+   "pregunta": "¿Como en qué momento hay que andar honestamente?",
+   "explicacion": "Se evitan glotonerías y contiendas.",
+   "verificar": [
+    {
+     "ref": "13:13",
+     "contiene": [
+      "Andemos como de día, honestamente"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como de día",
+    "Como de noche",
+    "Como en fiesta",
+    "Como en guerra"
+   ]
+  },
+  {
+   "id": "RO13-D12",
+   "dif": "dificil",
+   "ref": "Ro 13:14",
+   "pregunta": "¿Para qué no hay que proveer?",
+   "explicacion": "Es el consejo final del capítulo.",
+   "verificar": [
+    {
+     "ref": "13:14",
+     "contiene": [
+      "no proveáis para los deseos de la carne"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para los deseos de la carne",
+    "Para los pobres",
+    "Para la vejez",
+    "Para los viajes"
+   ]
+  }
+ ]
+}

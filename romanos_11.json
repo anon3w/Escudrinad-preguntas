@@ -1,0 +1,625 @@
+{
+ "libro": "Romanos",
+ "nivel": "Romanos 11",
+ "titulo": "El remanente de Israel y el olivo",
+ "capitulos": [
+  11
+ ],
+ "preguntas": [
+  {
+   "id": "RO11-F01",
+   "dif": "facil",
+   "ref": "Ro 11:1",
+   "pregunta": "¿Ha desechado Dios a su pueblo, según Pablo?",
+   "explicacion": "Él mismo era israelita.",
+   "verificar": [
+    {
+     "ref": "11:1",
+     "contiene": [
+      "¿Ha desechado Dios a su pueblo? En ninguna manera"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En ninguna manera",
+    "Sí, para siempre",
+    "Solo a los ancianos",
+    "Pablo no lo sabe"
+   ]
+  },
+  {
+   "id": "RO11-F02",
+   "dif": "facil",
+   "ref": "Ro 11:1",
+   "pregunta": "¿De qué tribu era Pablo? (un nombre)",
+   "explicacion": "Descendía de Abraham.",
+   "verificar": [
+    {
+     "ref": "11:1",
+     "contiene": [
+      "de la descendencia de Abraham, de la tribu de Benjamín"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "benjamin",
+    "de benjamin"
+   ],
+   "mostrar": "Benjamín"
+  },
+  {
+   "id": "RO11-F03",
+   "dif": "facil",
+   "ref": "Ro 11:3",
+   "pregunta": "¿Qué pensaba Elías al quejarse ante Dios?",
+   "explicacion": "Procuraban matarlo.",
+   "verificar": [
+    {
+     "ref": "11:3",
+     "contiene": [
+      "y sólo yo he quedado, y procuran matarme"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que había quedado solo",
+    "Que era demasiado joven",
+    "Que no sabía hablar",
+    "Que tenía hambre"
+   ]
+  },
+  {
+   "id": "RO11-F04",
+   "dif": "facil",
+   "ref": "Ro 11:5",
+   "pregunta": "¿Por qué fue escogido el remanente?",
+   "explicacion": "Todavía quedaba en tiempos de Pablo.",
+   "verificar": [
+    {
+     "ref": "11:5",
+     "contiene": [
+      "ha quedado un remanente escogido por gracia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por gracia",
+    "Por sus obras",
+    "Por su fuerza",
+    "Por su número"
+   ]
+  },
+  {
+   "id": "RO11-F05",
+   "dif": "facil",
+   "ref": "Ro 11:11",
+   "pregunta": "¿A quiénes vino la salvación por la transgresión de Israel?",
+   "explicacion": "Así Israel sería provocado a celos.",
+   "verificar": [
+    {
+     "ref": "11:11",
+     "contiene": [
+      "por su transgresión vino la salvación a los gentiles"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los gentiles",
+    "A los ángeles",
+    "A los levitas",
+    "A los reyes"
+   ]
+  },
+  {
+   "id": "RO11-F06",
+   "dif": "facil",
+   "ref": "Ro 11:13",
+   "pregunta": "¿De quiénes era apóstol Pablo?",
+   "explicacion": "Honraba su ministerio.",
+   "verificar": [
+    {
+     "ref": "11:13",
+     "contiene": [
+      "Por cuanto yo soy apóstol a los gentiles"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De los gentiles",
+    "De los sacerdotes",
+    "De los samaritanos",
+    "De los soldados"
+   ]
+  },
+  {
+   "id": "RO11-F07",
+   "dif": "facil",
+   "ref": "Ro 11:17",
+   "pregunta": "¿Con qué planta compara Pablo a los creyentes?",
+   "explicacion": "Habla de su raíz y su savia.",
+   "verificar": [
+    {
+     "ref": "11:17",
+     "contiene": [
+      "siendo olivo silvestre, has sido injertado en lugar de ellas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con un olivo",
+    "Con una higuera",
+    "Con una palmera",
+    "Con un cedro"
+   ]
+  },
+  {
+   "id": "RO11-F08",
+   "dif": "facil",
+   "ref": "Ro 11:17",
+   "pregunta": "¿Qué les pasó a algunas ramas?",
+   "explicacion": "Otras ocuparon su lugar.",
+   "verificar": [
+    {
+     "ref": "11:17",
+     "contiene": [
+      "si algunas de las ramas fueron desgajadas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Fueron desgajadas",
+    "Dieron flores",
+    "Se hicieron raíces",
+    "Crecieron más"
+   ]
+  },
+  {
+   "id": "RO11-F09",
+   "dif": "facil",
+   "ref": "Ro 11:18",
+   "pregunta": "¿Qué no debe hacer el que fue injertado?",
+   "explicacion": "Es la raíz la que sustenta.",
+   "verificar": [
+    {
+     "ref": "11:18",
+     "contiene": [
+      "no te jactes contra las ramas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Jactarse",
+    "Alegrarse",
+    "Dar fruto",
+    "Descansar"
+   ]
+  },
+  {
+   "id": "RO11-F10",
+   "dif": "facil",
+   "ref": "Ro 11:20",
+   "pregunta": "¿Por qué está en pie el que fue injertado?",
+   "explicacion": "No debe ensoberbecerse.",
+   "verificar": [
+    {
+     "ref": "11:20",
+     "contiene": [
+      "pero tú por la fe estás en pie"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por la fe",
+    "Por la fuerza",
+    "Por la ley",
+    "Por la suerte"
+   ]
+  },
+  {
+   "id": "RO11-F11",
+   "dif": "facil",
+   "ref": "Ro 11:26",
+   "pregunta": "¿Quién vendrá de Sion?",
+   "explicacion": "Apartará de Jacob la impiedad.",
+   "verificar": [
+    {
+     "ref": "11:26",
+     "contiene": [
+      "Vendrá de Sion el Libertador"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El Libertador",
+    "El Sembrador",
+    "El Mensajero",
+    "El Escriba"
+   ]
+  },
+  {
+   "id": "RO11-F12",
+   "dif": "facil",
+   "ref": "Ro 11:29",
+   "pregunta": "¿Cómo son los dones y el llamamiento de Dios?",
+   "explicacion": "Dios no se vuelve atrás.",
+   "verificar": [
+    {
+     "ref": "11:29",
+     "contiene": [
+      "Porque irrevocables son los dones y el llamamiento de Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Irrevocables",
+    "Pasajeros",
+    "Secretos",
+    "Escasos"
+   ]
+  },
+  {
+   "id": "RO11-F13",
+   "dif": "facil",
+   "ref": "Ro 11:33",
+   "pregunta": "¿Cómo son los juicios de Dios?",
+   "explicacion": "Pablo se asombra de su sabiduría.",
+   "verificar": [
+    {
+     "ref": "11:33",
+     "contiene": [
+      "¡Cuán insondables son sus juicios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Insondables",
+    "Lentos",
+    "Severos",
+    "Confusos"
+   ]
+  },
+  {
+   "id": "RO11-F14",
+   "dif": "facil",
+   "ref": "Ro 11:36",
+   "pregunta": "¿De quién, por quién y para quién son todas las cosas?",
+   "explicacion": "A él sea la gloria por los siglos.",
+   "verificar": [
+    {
+     "ref": "11:36",
+     "contiene": [
+      "Porque de él, y por él, y para él, son todas las cosas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Dios",
+    "De los hombres",
+    "De Israel",
+    "De los ángeles"
+   ]
+  },
+  {
+   "id": "RO11-D01",
+   "dif": "dificil",
+   "ref": "Ro 11:4",
+   "pregunta": "¿Cuántos hombres se había reservado Dios en tiempos de Elías? (escribe el número)",
+   "explicacion": "Elías creía estar solo.",
+   "verificar": [
+    {
+     "ref": "11:4",
+     "contiene": [
+      "Me he reservado siete mil hombres"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "7000",
+    "siete mil",
+    "siete mil hombres"
+   ],
+   "mostrar": "Siete mil"
+  },
+  {
+   "id": "RO11-D02",
+   "dif": "dificil",
+   "ref": "Ro 11:4",
+   "pregunta": "¿Ante quién no habían doblado la rodilla los que Dios reservó?",
+   "explicacion": "Se mantuvieron fieles.",
+   "verificar": [
+    {
+     "ref": "11:4",
+     "contiene": [
+      "que no han doblado la rodilla delante de Baal"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ante Baal",
+    "Ante Dagón",
+    "Ante Faraón",
+    "Ante Moloc"
+   ]
+  },
+  {
+   "id": "RO11-D03",
+   "dif": "dificil",
+   "ref": "Ro 11:8",
+   "pregunta": "¿Qué espíritu dio Dios a los endurecidos?",
+   "explicacion": "Ojos que no ven y oídos que no oyen.",
+   "verificar": [
+    {
+     "ref": "11:8",
+     "contiene": [
+      "Dios les dio espíritu de estupor"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De estupor",
+    "De profecía",
+    "De cobardía",
+    "De adopción"
+   ]
+  },
+  {
+   "id": "RO11-D04",
+   "dif": "dificil",
+   "ref": "Ro 11:9",
+   "pregunta": "¿Quién dijo que su convite se volviera en trampa?",
+   "explicacion": "Se cita después de los endurecidos.",
+   "verificar": [
+    {
+     "ref": "11:9",
+     "contiene": [
+      "Y David dice: Sea vuelto su convite en trampa y en red"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "David",
+    "Jeremías",
+    "Salomón",
+    "Job"
+   ]
+  },
+  {
+   "id": "RO11-D05",
+   "dif": "dificil",
+   "ref": "Ro 11:12",
+   "pregunta": "¿Qué es la transgresión de Israel para el mundo?",
+   "explicacion": "Cuánto más lo será su restauración.",
+   "verificar": [
+    {
+     "ref": "11:12",
+     "contiene": [
+      "si su transgresión es la riqueza del mundo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Riqueza",
+    "Ruina",
+    "Vergüenza",
+    "Silencio"
+   ]
+  },
+  {
+   "id": "RO11-D06",
+   "dif": "dificil",
+   "ref": "Ro 11:15",
+   "pregunta": "¿Qué será la admisión de Israel?",
+   "explicacion": "Su exclusión trajo reconciliación.",
+   "verificar": [
+    {
+     "ref": "11:15",
+     "contiene": [
+      "¿qué será su admisión, sino vida de entre los muertos?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Vida de entre los muertos",
+    "El fin de la ley",
+    "Un nuevo reino en Roma",
+    "Una gran fiesta"
+   ]
+  },
+  {
+   "id": "RO11-D07",
+   "dif": "dificil",
+   "ref": "Ro 11:16",
+   "pregunta": "¿Qué pasa con la masa si las primicias son santas?",
+   "explicacion": "Lo mismo ocurre con la raíz y las ramas.",
+   "verificar": [
+    {
+     "ref": "11:16",
+     "contiene": [
+      "Si las primicias son santas, también lo es la masa restante"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "También es santa",
+    "Se desecha",
+    "Se vende",
+    "Se quema"
+   ]
+  },
+  {
+   "id": "RO11-D08",
+   "dif": "dificil",
+   "ref": "Ro 11:20",
+   "pregunta": "¿Por qué fueron desgajadas las ramas naturales?",
+   "explicacion": "Pueden volver a ser injertadas.",
+   "verificar": [
+    {
+     "ref": "11:20",
+     "contiene": [
+      "por su incredulidad fueron desgajadas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por su incredulidad",
+    "Por su vejez",
+    "Por una tormenta",
+    "Por falta de agua"
+   ]
+  },
+  {
+   "id": "RO11-D09",
+   "dif": "dificil",
+   "ref": "Ro 11:22",
+   "pregunta": "¿Qué dos cosas de Dios invita Pablo a mirar?",
+   "explicacion": "Cada una es para unos distintos.",
+   "verificar": [
+    {
+     "ref": "11:22",
+     "contiene": [
+      "Mira, pues, la bondad y la severidad de Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su bondad y su severidad",
+    "Su silencio y su voz",
+    "Su ley y su templo",
+    "Su ira y su olvido"
+   ]
+  },
+  {
+   "id": "RO11-D10",
+   "dif": "dificil",
+   "ref": "Ro 11:24",
+   "pregunta": "¿De dónde fue cortado el gentil que creyó?",
+   "explicacion": "Fue puesto contra naturaleza en el bueno.",
+   "verificar": [
+    {
+     "ref": "11:24",
+     "contiene": [
+      "fuiste cortado del que por naturaleza es olivo silvestre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Del olivo silvestre",
+    "Del buen olivo",
+    "De la vid seca",
+    "Del monte Sinaí"
+   ]
+  },
+  {
+   "id": "RO11-D11",
+   "dif": "dificil",
+   "ref": "Ro 11:25",
+   "pregunta": "¿Hasta cuándo dura el endurecimiento parcial de Israel?",
+   "explicacion": "Pablo lo llama misterio.",
+   "verificar": [
+    {
+     "ref": "11:25",
+     "contiene": [
+      "hasta que haya entrado la plenitud de los gentiles"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hasta que entre la plenitud de los gentiles",
+    "Hasta que caiga Roma",
+    "Hasta setenta años",
+    "Hasta que vuelva Moisés"
+   ]
+  },
+  {
+   "id": "RO11-D12",
+   "dif": "dificil",
+   "ref": "Ro 11:28",
+   "pregunta": "¿Por causa de quiénes son amados los israelitas en cuanto a la elección?",
+   "explicacion": "En cuanto al evangelio son enemigos.",
+   "verificar": [
+    {
+     "ref": "11:28",
+     "contiene": [
+      "en cuanto a la elección, son amados por causa de los padres"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De los padres",
+    "De los profetas",
+    "De los gentiles",
+    "De los apóstoles"
+   ]
+  },
+  {
+   "id": "RO11-D13",
+   "dif": "dificil",
+   "ref": "Ro 11:32",
+   "pregunta": "¿Para qué sujetó Dios a todos en desobediencia?",
+   "explicacion": "Así une a judíos y gentiles.",
+   "verificar": [
+    {
+     "ref": "11:32",
+     "contiene": [
+      "Dios sujetó a todos en desobediencia, para tener misericordia de todos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para tener misericordia de todos",
+    "Para castigar a todos",
+    "Para probar a los ángeles",
+    "Para cerrar el templo"
+   ]
+  },
+  {
+   "id": "RO11-D14",
+   "dif": "dificil",
+   "ref": "Ro 11:34",
+   "pregunta": "¿Qué pregunta hace Pablo sobre el Señor, además de quién entendió su mente?",
+   "explicacion": "La respuesta es que nadie.",
+   "verificar": [
+    {
+     "ref": "11:34",
+     "contiene": [
+      "¿O quién fue su consejero?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Quién fue su consejero",
+    "Quién lo vio",
+    "Quién edificó su casa",
+    "Quién escribió su nombre"
+   ]
+  }
+ ]
+}
