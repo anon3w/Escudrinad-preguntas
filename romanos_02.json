@@ -1,0 +1,757 @@
+{
+ "libro": "Romanos",
+ "nivel": "Romanos 2",
+ "titulo": "El justo juicio de Dios",
+ "capitulos": [
+  2
+ ],
+ "preguntas": [
+  {
+   "id": "RO02-F01",
+   "dif": "facil",
+   "ref": "Ro 2:1",
+   "pregunta": "¿Qué es el hombre que juzga a otro y hace lo mismo?",
+   "explicacion": "Se condena a sí mismo.",
+   "verificar": [
+    {
+     "ref": "2:1",
+     "contiene": [
+      "eres inexcusable, oh hombre, quienquiera que seas tú que juzgas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Inexcusable",
+    "Bienaventurado",
+    "Sabio",
+    "Inocente"
+   ]
+  },
+  {
+   "id": "RO02-F02",
+   "dif": "facil",
+   "ref": "Ro 2:2",
+   "pregunta": "¿Según qué es el juicio de Dios?",
+   "explicacion": "Se dirige a los que practican el mal.",
+   "verificar": [
+    {
+     "ref": "2:2",
+     "contiene": [
+      "el juicio de Dios contra los que practican tales cosas es según verdad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Según verdad",
+    "Según apariencia",
+    "Según riqueza",
+    "Según linaje"
+   ]
+  },
+  {
+   "id": "RO02-F03",
+   "dif": "facil",
+   "ref": "Ro 2:4",
+   "pregunta": "¿A qué guía la benignidad de Dios?",
+   "explicacion": "Algunos la menosprecian sin saberlo.",
+   "verificar": [
+    {
+     "ref": "2:4",
+     "contiene": [
+      "su benignidad te guía al arrepentimiento"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al arrepentimiento",
+    "A la guerra",
+    "Al olvido",
+    "A la riqueza"
+   ]
+  },
+  {
+   "id": "RO02-F04",
+   "dif": "facil",
+   "ref": "Ro 2:6",
+   "pregunta": "¿Conforme a qué pagará Dios a cada uno?",
+   "explicacion": "Lo hará en el día del juicio.",
+   "verificar": [
+    {
+     "ref": "2:6",
+     "contiene": [
+      "el cual pagará a cada uno conforme a sus obras"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A sus obras",
+    "A su familia",
+    "A su ciudad",
+    "A su edad"
+   ]
+  },
+  {
+   "id": "RO02-F05",
+   "dif": "facil",
+   "ref": "Ro 2:7",
+   "pregunta": "¿Qué recibirán los que perseveran en bien hacer?",
+   "explicacion": "Buscan gloria, honra e inmortalidad.",
+   "verificar": [
+    {
+     "ref": "2:7",
+     "contiene": [
+      "vida eterna a los que, perseverando en bien hacer"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Vida eterna",
+    "Una tierra fértil",
+    "Un trono en Roma",
+    "Larga descendencia"
+   ]
+  },
+  {
+   "id": "RO02-F06",
+   "dif": "facil",
+   "ref": "Ro 2:11",
+   "pregunta": "¿Qué no hay para con Dios?",
+   "explicacion": "Trata igual a judíos y a griegos.",
+   "verificar": [
+    {
+     "ref": "2:11",
+     "contiene": [
+      "no hay acepción de personas para con Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Acepción de personas",
+    "Misericordia",
+    "Memoria",
+    "Paciencia"
+   ]
+  },
+  {
+   "id": "RO02-F07",
+   "dif": "facil",
+   "ref": "Ro 2:13",
+   "pregunta": "¿Quiénes serán justificados, según este pasaje de la ley?",
+   "explicacion": "No basta con escuchar.",
+   "verificar": [
+    {
+     "ref": "2:13",
+     "contiene": [
+      "sino los hacedores de la ley serán justificados"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los hacedores de la ley",
+    "Los oidores de la ley",
+    "Los maestros de la ley",
+    "Los copistas de la ley"
+   ]
+  },
+  {
+   "id": "RO02-F08",
+   "dif": "facil",
+   "ref": "Ro 2:15",
+   "pregunta": "¿Dónde está escrita la obra de la ley en los gentiles? (en sus…)",
+   "explicacion": "Lo muestran con su manera de actuar.",
+   "verificar": [
+    {
+     "ref": "2:15",
+     "contiene": [
+      "mostrando la obra de la ley escrita en sus corazones"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "corazones",
+    "en sus corazones",
+    "corazon",
+    "en el corazon"
+   ],
+   "mostrar": "En sus corazones"
+  },
+  {
+   "id": "RO02-F09",
+   "dif": "facil",
+   "ref": "Ro 2:16",
+   "pregunta": "¿Qué juzgará Dios por Jesucristo?",
+   "explicacion": "Ocurrirá en un día determinado.",
+   "verificar": [
+    {
+     "ref": "2:16",
+     "contiene": [
+      "Dios juzgará por Jesucristo los secretos de los hombres"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los secretos de los hombres",
+    "Las guerras de los reyes",
+    "Las riquezas del templo",
+    "Los libros de los sabios"
+   ]
+  },
+  {
+   "id": "RO02-F10",
+   "dif": "facil",
+   "ref": "Ro 2:17",
+   "pregunta": "¿En qué se apoyaba el que tenía el sobrenombre de judío?",
+   "explicacion": "También se gloriaba en Dios.",
+   "verificar": [
+    {
+     "ref": "2:17",
+     "contiene": [
+      "tienes el sobrenombre de judío, y te apoyas en la ley"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En la ley",
+    "En su espada",
+    "En sus bienes",
+    "En los ídolos"
+   ]
+  },
+  {
+   "id": "RO02-F11",
+   "dif": "facil",
+   "ref": "Ro 2:19",
+   "pregunta": "¿De quiénes confiaba ser guía el instruido en la ley?",
+   "explicacion": "También se creía luz de otros.",
+   "verificar": [
+    {
+     "ref": "2:19",
+     "contiene": [
+      "confías en que eres guía de los ciegos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De los ciegos",
+    "De los reyes",
+    "De los sabios",
+    "De los soldados"
+   ]
+  },
+  {
+   "id": "RO02-F12",
+   "dif": "facil",
+   "ref": "Ro 2:21",
+   "pregunta": "¿A quién reprocha Pablo no enseñarse a sí mismo?",
+   "explicacion": "Le hace varias preguntas directas.",
+   "verificar": [
+    {
+     "ref": "2:21",
+     "contiene": [
+      "que enseñas a otro, ¿no te enseñas a ti mismo?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al que enseña a otro",
+    "Al que nunca aprendió",
+    "Al niño",
+    "Al extranjero"
+   ]
+  },
+  {
+   "id": "RO02-F13",
+   "dif": "facil",
+   "ref": "Ro 2:24",
+   "pregunta": "¿Qué es blasfemado entre los gentiles por causa de ellos?",
+   "explicacion": "Pablo recuerda que así está escrito.",
+   "verificar": [
+    {
+     "ref": "2:24",
+     "contiene": [
+      "el nombre de Dios es blasfemado entre los gentiles por causa de vosotros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El nombre de Dios",
+    "El templo",
+    "La circuncisión",
+    "El sacerdocio"
+   ]
+  },
+  {
+   "id": "RO02-F14",
+   "dif": "facil",
+   "ref": "Ro 2:25",
+   "pregunta": "¿Cuándo aprovecha la circuncisión?",
+   "explicacion": "De lo contrario pierde su valor.",
+   "verificar": [
+    {
+     "ref": "2:25",
+     "contiene": [
+      "la circuncisión aprovecha, si guardas la ley"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Si se guarda la ley",
+    "Si se hace de noche",
+    "Si se paga un precio",
+    "Si se hace en Jerusalén"
+   ]
+  },
+  {
+   "id": "RO02-F15",
+   "dif": "facil",
+   "ref": "Ro 2:29",
+   "pregunta": "¿De dónde es la verdadera circuncisión?",
+   "explicacion": "Es en espíritu.",
+   "verificar": [
+    {
+     "ref": "2:29",
+     "contiene": [
+      "la circuncisión es la del corazón, en espíritu, no en letra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Del corazón",
+    "De la carne",
+    "De la letra",
+    "De la mano"
+   ]
+  },
+  {
+   "id": "RO02-F16",
+   "dif": "facil",
+   "ref": "Ro 2:29",
+   "pregunta": "¿Dónde es judío el que lo es de verdad?",
+   "explicacion": "No se trata de la apariencia.",
+   "verificar": [
+    {
+     "ref": "2:29",
+     "contiene": [
+      "es judío el que lo es en lo interior"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En lo interior",
+    "En lo exterior",
+    "En su vestido",
+    "En su lenguaje"
+   ]
+  },
+  {
+   "id": "RO02-F17",
+   "dif": "facil",
+   "ref": "Ro 2:10",
+   "pregunta": "¿Qué recibirá todo el que hace lo bueno?",
+   "explicacion": "Vale para judíos y para griegos.",
+   "verificar": [
+    {
+     "ref": "2:10",
+     "contiene": [
+      "gloria y honra y paz a todo el que hace lo bueno"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Gloria, honra y paz",
+    "Oro, incienso y mirra",
+    "Pan, vino y aceite",
+    "Casas, campos y viñas"
+   ]
+  },
+  {
+   "id": "RO02-D01",
+   "dif": "dificil",
+   "ref": "Ro 2:3",
+   "pregunta": "¿De qué no escapará el que juzga y hace lo mismo?",
+   "explicacion": "Pablo se lo plantea como pregunta.",
+   "verificar": [
+    {
+     "ref": "2:3",
+     "contiene": [
+      "que tú escaparás del juicio de Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Del juicio de Dios",
+    "De la mano de César",
+    "De la cárcel",
+    "Del destierro"
+   ]
+  },
+  {
+   "id": "RO02-D02",
+   "dif": "dificil",
+   "ref": "Ro 2:4",
+   "pregunta": "Además de benignidad y paciencia, ¿qué riqueza de Dios se menciona?",
+   "explicacion": "Algunos la menosprecian.",
+   "verificar": [
+    {
+     "ref": "2:4",
+     "contiene": [
+      "las riquezas de su benignidad, paciencia y longanimidad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Longanimidad",
+    "Omnipotencia",
+    "Santidad",
+    "Ciencia"
+   ]
+  },
+  {
+   "id": "RO02-D03",
+   "dif": "dificil",
+   "ref": "Ro 2:5",
+   "pregunta": "¿Qué atesora para sí el de corazón no arrepentido? (una palabra)",
+   "explicacion": "Se manifestará en el día del justo juicio.",
+   "verificar": [
+    {
+     "ref": "2:5",
+     "contiene": [
+      "atesoras para ti mismo ira para el día de la ira"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ira"
+   ],
+   "mostrar": "Ira"
+  },
+  {
+   "id": "RO02-D04",
+   "dif": "dificil",
+   "ref": "Ro 2:5",
+   "pregunta": "¿Por qué dos cosas atesora el hombre castigo para sí mismo?",
+   "explicacion": "Pablo habla del justo juicio de Dios.",
+   "verificar": [
+    {
+     "ref": "2:5",
+     "contiene": [
+      "por tu dureza y por tu corazón no arrepentido"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su dureza y su corazón no arrepentido",
+    "Su pobreza y su ignorancia",
+    "Su vejez y su cansancio",
+    "Su lengua y sus manos"
+   ]
+  },
+  {
+   "id": "RO02-D05",
+   "dif": "dificil",
+   "ref": "Ro 2:7",
+   "pregunta": "¿Qué buscan los que perseveran en bien hacer?",
+   "explicacion": "Pablo dice lo que recibirán.",
+   "verificar": [
+    {
+     "ref": "2:7",
+     "contiene": [
+      "buscan gloria y honra e inmortalidad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Gloria, honra e inmortalidad",
+    "Fama, tierras y siervos",
+    "Ciencia, letras y poder",
+    "Descanso, pan y techo"
+   ]
+  },
+  {
+   "id": "RO02-D06",
+   "dif": "dificil",
+   "ref": "Ro 2:8",
+   "pregunta": "¿A qué obedecen los que son contenciosos?",
+   "explicacion": "Para ellos hay enojo.",
+   "verificar": [
+    {
+     "ref": "2:8",
+     "contiene": [
+      "no obedecen a la verdad, sino que obedecen a la injusticia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A la injusticia",
+    "A la verdad",
+    "A la ley de Moisés",
+    "A los ancianos"
+   ]
+  },
+  {
+   "id": "RO02-D07",
+   "dif": "dificil",
+   "ref": "Ro 2:9",
+   "pregunta": "¿Qué habrá sobre todo el que hace lo malo?",
+   "explicacion": "Se menciona primero al judío.",
+   "verificar": [
+    {
+     "ref": "2:9",
+     "contiene": [
+      "tribulación y angustia sobre todo ser humano que hace lo malo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tribulación y angustia",
+    "Olvido y silencio",
+    "Hambre y sed",
+    "Lluvia y granizo"
+   ]
+  },
+  {
+   "id": "RO02-D08",
+   "dif": "dificil",
+   "ref": "Ro 2:12",
+   "pregunta": "¿Cómo perecerán los que han pecado sin ley?",
+   "explicacion": "Los que pecaron bajo ella serán juzgados por ella.",
+   "verificar": [
+    {
+     "ref": "2:12",
+     "contiene": [
+      "todos los que sin ley han pecado, sin ley también perecerán"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sin ley",
+    "Por la ley",
+    "Por la espada",
+    "Por el agua"
+   ]
+  },
+  {
+   "id": "RO02-D09",
+   "dif": "dificil",
+   "ref": "Ro 2:14",
+   "pregunta": "¿Cómo hacen los gentiles lo que es de la ley, según Pablo?",
+   "explicacion": "Son ley para sí mismos.",
+   "verificar": [
+    {
+     "ref": "2:14",
+     "contiene": [
+      "hacen por naturaleza lo que es de la ley"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por naturaleza",
+    "Por obligación",
+    "Por temor",
+    "Por dinero"
+   ]
+  },
+  {
+   "id": "RO02-D10",
+   "dif": "dificil",
+   "ref": "Ro 2:15",
+   "pregunta": "¿Qué da testimonio en los gentiles, junto a sus razonamientos?",
+   "explicacion": "Sus razonamientos los acusan o los defienden.",
+   "verificar": [
+    {
+     "ref": "2:15",
+     "contiene": [
+      "dando testimonio su conciencia"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "conciencia",
+    "su conciencia",
+    "la conciencia"
+   ],
+   "mostrar": "Su conciencia"
+  },
+  {
+   "id": "RO02-D11",
+   "dif": "dificil",
+   "ref": "Ro 2:16",
+   "pregunta": "¿Conforme a qué dice Pablo que Dios juzgará?",
+   "explicacion": "Lo llama «mi».",
+   "verificar": [
+    {
+     "ref": "2:16",
+     "contiene": [
+      "los secretos de los hombres, conforme a mi evangelio"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Conforme a su evangelio",
+    "Conforme a las leyes de Roma",
+    "Conforme a los sueños",
+    "Conforme a la tradición"
+   ]
+  },
+  {
+   "id": "RO02-D12",
+   "dif": "dificil",
+   "ref": "Ro 2:20",
+   "pregunta": "¿De quiénes se creía maestro el instruido en la ley?",
+   "explicacion": "También instructor de los indoctos.",
+   "verificar": [
+    {
+     "ref": "2:20",
+     "contiene": [
+      "instructor de los indoctos, maestro de niños"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De niños",
+    "De reyes",
+    "De ángeles",
+    "De sacerdotes"
+   ]
+  },
+  {
+   "id": "RO02-D13",
+   "dif": "dificil",
+   "ref": "Ro 2:20",
+   "pregunta": "¿Qué tenía el instruido en la ley, según Pablo?",
+   "explicacion": "Eso le hacía sentirse maestro.",
+   "verificar": [
+    {
+     "ref": "2:20",
+     "contiene": [
+      "tienes en la ley la forma de la ciencia y de la verdad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La forma de la ciencia y de la verdad",
+    "La llave del reino",
+    "El poder de sanar",
+    "La lista de los justos"
+   ]
+  },
+  {
+   "id": "RO02-D14",
+   "dif": "dificil",
+   "ref": "Ro 2:22",
+   "pregunta": "¿Qué cometía el que abominaba de los ídolos, según la pregunta de Pablo?",
+   "explicacion": "Era una de varias preguntas.",
+   "verificar": [
+    {
+     "ref": "2:22",
+     "contiene": [
+      "Tú que abominas de los ídolos, ¿cometes sacrilegio?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sacrilegio",
+    "Homicidio",
+    "Perjurio",
+    "Usura"
+   ]
+  },
+  {
+   "id": "RO02-D15",
+   "dif": "dificil",
+   "ref": "Ro 2:23",
+   "pregunta": "¿Con qué deshonraba a Dios el que se jactaba de la ley?",
+   "explicacion": "Pablo le señala su contradicción.",
+   "verificar": [
+    {
+     "ref": "2:23",
+     "contiene": [
+      "¿con infracción de la ley deshonras a Dios?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con infracción de la ley",
+    "Con palabras extrañas",
+    "Con ofrendas pobres",
+    "Con votos olvidados"
+   ]
+  },
+  {
+   "id": "RO02-D16",
+   "dif": "dificil",
+   "ref": "Ro 2:26",
+   "pregunta": "¿Cómo sería tenida la incircuncisión del que guarda la ley?",
+   "explicacion": "Pablo lo plantea como pregunta.",
+   "verificar": [
+    {
+     "ref": "2:26",
+     "contiene": [
+      "¿no será tenida su incircuncisión como circuncisión?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como circuncisión",
+    "Como pecado",
+    "Como locura",
+    "Como deuda"
+   ]
+  },
+  {
+   "id": "RO02-D17",
+   "dif": "dificil",
+   "ref": "Ro 2:29",
+   "pregunta": "¿De quién viene la alabanza del judío en lo interior?",
+   "explicacion": "No depende de la opinión humana.",
+   "verificar": [
+    {
+     "ref": "2:29",
+     "contiene": [
+      "la alabanza del cual no viene de los hombres, sino de Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Dios",
+    "De los hombres",
+    "De los ángeles",
+    "De los sacerdotes"
+   ]
+  }
+ ]
+}
