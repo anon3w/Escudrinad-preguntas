@@ -9,25 +9,24 @@
   {
    "id": "1TI01-F01",
    "dif": "facil",
-   "ref": "1 Ti 1:1",
-   "pregunta": "¿Quién escribe esta carta a Timoteo?",
-   "explicacion": "Se presenta como apóstol de Jesucristo.",
+   "ref": "1 Ti 1:16",
+   "pregunta": "¿Para qué creerían otros en Jesucristo, siguiendo el ejemplo de Pablo?",
+   "explicacion": "La clemencia mostrada a Pablo animaría a otros.",
    "verificar": [
     {
-     "ref": "1:1",
+     "ref": "1:16",
      "contiene": [
-      "Pablo, apóstol de Jesucristo"
+      "para ejemplo de los que habrían de creer en él para vida eterna"
      ]
     }
    ],
-   "tipo": "escrita",
-   "respuestas": [
-    "pablo",
-    "el apostol pablo",
-    "apostol pablo",
-    "san pablo"
-   ],
-   "mostrar": "Pablo"
+   "tipo": "opcion",
+   "opciones": [
+    "Para vida eterna",
+    "Para larga vida",
+    "Para obtener riquezas",
+    "Para ganar autoridad"
+   ]
   },
   {
    "id": "1TI01-F02",
