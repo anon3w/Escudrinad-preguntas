@@ -1,0 +1,612 @@
+{
+ "libro": "1 Juan",
+ "nivel": "1 Juan 5",
+ "titulo": "Nacidos de Dios",
+ "capitulos": [
+  5
+ ],
+ "preguntas": [
+  {
+   "id": "1JN05-F01",
+   "dif": "facil",
+   "ref": "1 Jn 5:1",
+   "pregunta": "Según el comienzo de 1 Juan 5, ¿quién es nacido de Dios?",
+   "explicacion": "Con esta afirmación se abre el capítulo.",
+   "verificar": [
+    {
+     "ref": "5:1",
+     "contiene": [
+      "Todo aquel que cree que Jesús es el Cristo, es nacido de Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Todo el que cree que Jesús es el Cristo",
+    "Todo el que conoce la ley de Moisés",
+    "Todo el que sube a orar al templo",
+    "Todo el que reparte sus bienes"
+   ]
+  },
+  {
+   "id": "1JN05-F02",
+   "dif": "facil",
+   "ref": "1 Jn 5:3",
+   "pregunta": "¿Qué es el amor a Dios, según Juan?",
+   "explicacion": "Juan une el amor y la obediencia.",
+   "verificar": [
+    {
+     "ref": "5:3",
+     "contiene": [
+      "Pues este es el amor a Dios, que guardemos sus mandamientos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que guardemos sus mandamientos",
+    "Que ofrezcamos sacrificios",
+    "Que ayunemos cada semana",
+    "Que subamos a su templo"
+   ]
+  },
+  {
+   "id": "1JN05-F03",
+   "dif": "facil",
+   "ref": "1 Jn 5:4",
+   "pregunta": "¿Cuál es la victoria que ha vencido al mundo, según Juan?",
+   "explicacion": "Juan habla en plural, incluyéndose a sí mismo.",
+   "verificar": [
+    {
+     "ref": "5:4",
+     "contiene": [
+      "esta es la victoria que ha vencido al mundo, nuestra fe"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "nuestra fe",
+    "fe",
+    "la fe",
+    "vuestra fe"
+   ],
+   "mostrar": "Nuestra fe"
+  },
+  {
+   "id": "1JN05-F04",
+   "dif": "facil",
+   "ref": "1 Jn 5:5",
+   "pregunta": "¿Quién es el que vence al mundo, según Juan?",
+   "explicacion": "Juan lo plantea en forma de pregunta.",
+   "verificar": [
+    {
+     "ref": "5:5",
+     "contiene": [
+      "sino el que cree que Jesús es el Hijo de Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El que cree que Jesús es el Hijo de Dios",
+    "El que reparte todos sus bienes a los pobres",
+    "El que cumple toda la ley de Moisés",
+    "El que conoce los misterios de los profetas"
+   ]
+  },
+  {
+   "id": "1JN05-F05",
+   "dif": "facil",
+   "ref": "1 Jn 5:7",
+   "pregunta": "¿Quiénes son los tres que dan testimonio en el cielo, según 1 Juan 5?",
+   "explicacion": "El texto añade que estos tres son uno.",
+   "verificar": [
+    {
+     "ref": "5:7",
+     "contiene": [
+      "el Padre, el Verbo y el Espíritu Santo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El Padre, el Verbo y el Espíritu Santo",
+    "El Padre, Moisés y Elías",
+    "Abraham, Isaac y Jacob",
+    "El Verbo, Miguel y Gabriel"
+   ]
+  },
+  {
+   "id": "1JN05-F06",
+   "dif": "facil",
+   "ref": "1 Jn 5:9",
+   "pregunta": "¿De quién es el testimonio que es mayor que el de los hombres?",
+   "explicacion": "Juan compara los dos testimonios.",
+   "verificar": [
+    {
+     "ref": "5:9",
+     "contiene": [
+      "mayor es el testimonio de Dios"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "de dios",
+    "dios",
+    "el de dios",
+    "el testimonio de dios"
+   ],
+   "mostrar": "De Dios"
+  },
+  {
+   "id": "1JN05-F07",
+   "dif": "facil",
+   "ref": "1 Jn 5:11",
+   "pregunta": "¿Qué nos ha dado Dios, según el testimonio que recoge Juan?",
+   "explicacion": "El versículo añade que se halla en su Hijo.",
+   "verificar": [
+    {
+     "ref": "5:11",
+     "contiene": [
+      "que Dios nos ha dado vida eterna"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "vida eterna",
+    "la vida eterna"
+   ],
+   "mostrar": "Vida eterna"
+  },
+  {
+   "id": "1JN05-F08",
+   "dif": "facil",
+   "ref": "1 Jn 5:12",
+   "pregunta": "¿Qué le falta al que no tiene al Hijo de Dios?",
+   "explicacion": "Juan lo contrasta con el que sí tiene al Hijo.",
+   "verificar": [
+    {
+     "ref": "5:12",
+     "contiene": [
+      "el que no tiene al Hijo de Dios no tiene la vida"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La vida",
+    "La ley",
+    "La herencia",
+    "La sabiduría"
+   ]
+  },
+  {
+   "id": "1JN05-F09",
+   "dif": "facil",
+   "ref": "1 Jn 5:14",
+   "pregunta": "¿Conforme a qué debemos pedir para que Dios nos oiga?",
+   "explicacion": "Juan lo dice hablando de la oración.",
+   "verificar": [
+    {
+     "ref": "5:14",
+     "contiene": [
+      "si pedimos alguna cosa conforme a su voluntad, él nos oye"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "su voluntad",
+    "a su voluntad",
+    "conforme a su voluntad",
+    "voluntad",
+    "la voluntad de dios",
+    "a la voluntad de dios"
+   ],
+   "mostrar": "Su voluntad"
+  },
+  {
+   "id": "1JN05-F10",
+   "dif": "facil",
+   "ref": "1 Jn 5:17",
+   "pregunta": "¿Qué es toda injusticia, según Juan?",
+   "explicacion": "Juan lo afirma sin excepciones.",
+   "verificar": [
+    {
+     "ref": "5:17",
+     "contiene": [
+      "Toda injusticia es pecado"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "pecado",
+    "es pecado"
+   ],
+   "mostrar": "Pecado"
+  },
+  {
+   "id": "1JN05-F11",
+   "dif": "facil",
+   "ref": "1 Jn 5:19",
+   "pregunta": "¿Bajo quién está el mundo entero, según Juan?",
+   "explicacion": "En cambio, Juan dice que nosotros somos de Dios.",
+   "verificar": [
+    {
+     "ref": "5:19",
+     "contiene": [
+      "el mundo entero está bajo el maligno"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "el maligno",
+    "maligno",
+    "bajo el maligno",
+    "del maligno"
+   ],
+   "mostrar": "El maligno"
+  },
+  {
+   "id": "1JN05-F12",
+   "dif": "facil",
+   "ref": "1 Jn 5:21",
+   "pregunta": "¿De qué pide Juan a sus lectores que se guarden, al terminar la carta?",
+   "explicacion": "Es la última advertencia de la carta.",
+   "verificar": [
+    {
+     "ref": "5:21",
+     "contiene": [
+      "guardaos de los ídolos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "de los idolos",
+    "los idolos",
+    "idolos",
+    "de idolos"
+   ],
+   "mostrar": "De los ídolos"
+  },
+  {
+   "id": "1JN05-D01",
+   "dif": "dificil",
+   "ref": "1 Jn 5:2",
+   "pregunta": "¿En qué conocemos que amamos a los hijos de Dios, según Juan?",
+   "explicacion": "Juan une los dos amores.",
+   "verificar": [
+    {
+     "ref": "5:2",
+     "contiene": [
+      "En esto conocemos que amamos a los hijos de Dios, cuando amamos a Dios, y guardamos sus mandamientos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En que amamos a Dios y guardamos sus mandamientos",
+    "En que vivimos juntos y repartimos los bienes",
+    "En que oramos de noche y ayunamos de día",
+    "En que hablamos con ellos y los visitamos"
+   ]
+  },
+  {
+   "id": "1JN05-D02",
+   "dif": "dificil",
+   "ref": "1 Jn 5:3",
+   "pregunta": "¿Cómo dice Juan que no son los mandamientos de Dios?",
+   "explicacion": "Lo dice al hablar del amor a Dios.",
+   "verificar": [
+    {
+     "ref": "5:3",
+     "contiene": [
+      "sus mandamientos no son gravosos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Gravosos",
+    "Escritos",
+    "Secretos",
+    "Pasajeros"
+   ]
+  },
+  {
+   "id": "1JN05-D03",
+   "dif": "dificil",
+   "ref": "1 Jn 5:6",
+   "pregunta": "¿Mediante qué dos cosas vino Jesucristo, según Juan?",
+   "explicacion": "Juan insiste en que no fue solo mediante la primera.",
+   "verificar": [
+    {
+     "ref": "5:6",
+     "contiene": [
+      "que vino mediante agua y sangre"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "agua sangre",
+    "agua y sangre",
+    "mediante agua y sangre",
+    "el agua y la sangre"
+   ],
+   "mostrar": "Agua y sangre",
+   "conjunto": true
+  },
+  {
+   "id": "1JN05-D04",
+   "dif": "dificil",
+   "ref": "1 Jn 5:6",
+   "pregunta": "En 1 Juan 5, el Espíritu da testimonio porque él es... ¿qué?",
+   "explicacion": "Es la razón que da Juan.",
+   "verificar": [
+    {
+     "ref": "5:6",
+     "contiene": [
+      "porque el Espíritu es la verdad"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "la verdad",
+    "verdad",
+    "es la verdad"
+   ],
+   "mostrar": "La verdad"
+  },
+  {
+   "id": "1JN05-D05",
+   "dif": "dificil",
+   "ref": "1 Jn 5:8",
+   "pregunta": "¿Qué tres dan testimonio en la tierra, según Juan?",
+   "explicacion": "El versículo añade que los tres concuerdan.",
+   "verificar": [
+    {
+     "ref": "5:8",
+     "contiene": [
+      "el Espíritu, el agua y la sangre"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "espiritu agua sangre",
+    "espiritu agua y sangre",
+    "el espiritu el agua y la sangre",
+    "el espiritu agua y sangre"
+   ],
+   "mostrar": "El Espíritu, el agua y la sangre",
+   "conjunto": true
+  },
+  {
+   "id": "1JN05-D06",
+   "dif": "dificil",
+   "ref": "1 Jn 5:9",
+   "pregunta": "¿Acerca de quién ha testificado Dios, según Juan?",
+   "explicacion": "Es el contenido del testimonio divino.",
+   "verificar": [
+    {
+     "ref": "5:9",
+     "contiene": [
+      "Dios ha testificado acerca de su Hijo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "su hijo",
+    "de su hijo",
+    "acerca de su hijo",
+    "hijo",
+    "el hijo",
+    "jesus",
+    "jesucristo",
+    "el hijo de dios",
+    "hijo de dios"
+   ],
+   "mostrar": "Su Hijo"
+  },
+  {
+   "id": "1JN05-D07",
+   "dif": "dificil",
+   "ref": "1 Jn 5:10",
+   "pregunta": "¿Dónde tiene el testimonio el que cree en el Hijo de Dios?",
+   "explicacion": "Juan habla después del que no cree.",
+   "verificar": [
+    {
+     "ref": "5:10",
+     "contiene": [
+      "El que cree en el Hijo de Dios, tiene el testimonio en sí mismo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En sí mismo",
+    "En las tablas de la ley",
+    "En el templo",
+    "En los cielos"
+   ]
+  },
+  {
+   "id": "1JN05-D08",
+   "dif": "dificil",
+   "ref": "1 Jn 5:10",
+   "pregunta": "¿Qué palabra completa la frase de Juan «el que no cree a Dios, le ha hecho…»?",
+   "explicacion": "Es así porque no ha creído en su testimonio.",
+   "verificar": [
+    {
+     "ref": "5:10",
+     "contiene": [
+      "el que no cree a Dios, le ha hecho mentiroso"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "mentiroso"
+   ],
+   "mostrar": "Mentiroso"
+  },
+  {
+   "id": "1JN05-D09",
+   "dif": "dificil",
+   "ref": "1 Jn 5:13",
+   "pregunta": "¿A quiénes dice Juan que ha escrito, cerca del final de su carta?",
+   "explicacion": "Quiere que tengan seguridad de lo que han recibido.",
+   "verificar": [
+    {
+     "ref": "5:13",
+     "contiene": [
+      "os he escrito a vosotros que creéis en el nombre del Hijo de Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los que creen en el nombre del Hijo de Dios",
+    "A los que han sido esparcidos por toda la tierra",
+    "A los que gobiernan las iglesias de Asia",
+    "A los que esperan ser bautizados en agua"
+   ]
+  },
+  {
+   "id": "1JN05-D10",
+   "dif": "dificil",
+   "ref": "1 Jn 5:14",
+   "pregunta": "¿Qué palabra completa la frase de Juan «esta es la … que tenemos en él», referida a que Dios nos oye?",
+   "explicacion": "Juan la aplica a lo que pedimos.",
+   "verificar": [
+    {
+     "ref": "5:14",
+     "contiene": [
+      "esta es la confianza que tenemos en él"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "confianza",
+    "la confianza"
+   ],
+   "mostrar": "Confianza"
+  },
+  {
+   "id": "1JN05-D11",
+   "dif": "dificil",
+   "ref": "1 Jn 5:15",
+   "pregunta": "Si sabemos que Dios nos oye, ¿qué sabemos que tenemos, según Juan?",
+   "explicacion": "Vale para cualquier cosa que pidamos.",
+   "verificar": [
+    {
+     "ref": "5:15",
+     "contiene": [
+      "sabemos que tenemos las peticiones que le hayamos hecho"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las peticiones que le hayamos hecho",
+    "Los tesoros que hayamos guardado",
+    "Las señales que hayamos visto",
+    "Los dones que hayamos repartido"
+   ]
+  },
+  {
+   "id": "1JN05-D12",
+   "dif": "dificil",
+   "ref": "1 Jn 5:16",
+   "pregunta": "¿Qué dará Dios al hermano cuyo pecado no es de muerte, cuando alguno pida por él?",
+   "explicacion": "Juan se refiere a quien ve pecar a su hermano.",
+   "verificar": [
+    {
+     "ref": "5:16",
+     "contiene": [
+      "pedirá, y Dios le dará vida"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "vida",
+    "la vida"
+   ],
+   "mostrar": "Vida"
+  },
+  {
+   "id": "1JN05-D13",
+   "dif": "dificil",
+   "ref": "1 Jn 5:18",
+   "pregunta": "¿Qué hace Aquel que fue engendrado por Dios con todo el que ha nacido de Dios?",
+   "explicacion": "Juan lo presenta como algo que sabemos.",
+   "verificar": [
+    {
+     "ref": "5:18",
+     "contiene": [
+      "Aquel que fue engendrado por Dios le guarda"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Le guarda",
+    "Le juzga",
+    "Le prueba",
+    "Le reprende"
+   ]
+  },
+  {
+   "id": "1JN05-D14",
+   "dif": "dificil",
+   "ref": "1 Jn 5:20",
+   "pregunta": "¿Qué nos ha dado el Hijo de Dios para conocer al que es verdadero?",
+   "explicacion": "Juan lo relaciona con la venida del Hijo.",
+   "verificar": [
+    {
+     "ref": "5:20",
+     "contiene": [
+      "nos ha dado entendimiento para conocer al que es verdadero"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "entendimiento",
+    "el entendimiento"
+   ],
+   "mostrar": "Entendimiento"
+  },
+  {
+   "id": "1JN05-D15",
+   "dif": "dificil",
+   "ref": "1 Jn 5:21",
+   "pregunta": "¿Con qué palabra se dirige Juan a sus lectores en el último versículo de la carta?",
+   "explicacion": "Es un trato cariñoso.",
+   "verificar": [
+    {
+     "ref": "5:21",
+     "contiene": [
+      "Hijitos, guardaos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "hijitos"
+   ],
+   "mostrar": "Hijitos"
+  }
+ ]
+}

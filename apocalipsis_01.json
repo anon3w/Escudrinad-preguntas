@@ -1,0 +1,1026 @@
+{
+ "libro": "Apocalipsis",
+ "nivel": "Apocalipsis 1",
+ "titulo": "La revelación a Juan",
+ "capitulos": [
+  1
+ ],
+ "preguntas": [
+  {
+   "id": "AP01-F01",
+   "dif": "facil",
+   "ref": "Ap 1:1",
+   "pregunta": "¿Por medio de quién fue enviada la revelación al siervo Juan?",
+   "explicacion": "Era para manifestar a los siervos las cosas que deben suceder pronto.",
+   "verificar": [
+    {
+     "ref": "1:1",
+     "contiene": [
+      "enviándola por medio de su ángel a su siervo Juan"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De un ángel",
+    "De un anciano",
+    "De un profeta",
+    "De un sacerdote"
+   ]
+  },
+  {
+   "id": "AP01-F02",
+   "dif": "facil",
+   "ref": "Ap 1:3",
+   "pregunta": "¿Quién es llamado bienaventurado, junto con los que oyen las palabras de la profecía y las guardan?",
+   "explicacion": "El capítulo une el leer, el oír y el guardar.",
+   "verificar": [
+    {
+     "ref": "1:3",
+     "contiene": [
+      "Bienaventurado el que lee, y los que oyen las palabras de esta profecía"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El que lee",
+    "El que ayuna",
+    "El que canta",
+    "El que vela"
+   ]
+  },
+  {
+   "id": "AP01-F03",
+   "dif": "facil",
+   "ref": "Ap 1:4",
+   "pregunta": "¿En qué región están las iglesias a las que saluda Juan?",
+   "explicacion": "Más adelante el capítulo da el nombre de cada iglesia.",
+   "verificar": [
+    {
+     "ref": "1:4",
+     "contiene": [
+      "Juan, a las siete iglesias que están en Asia"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "asia",
+    "en asia"
+   ],
+   "mostrar": "Asia"
+  },
+  {
+   "id": "AP01-F04",
+   "dif": "facil",
+   "ref": "Ap 1:4",
+   "pregunta": "¿Qué desea Juan a las iglesias en su saludo, además de gracia?",
+   "explicacion": "Es el comienzo de su saludo.",
+   "verificar": [
+    {
+     "ref": "1:4",
+     "contiene": [
+      "Gracia y paz a vosotros"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "paz",
+    "la paz"
+   ],
+   "mostrar": "Paz"
+  },
+  {
+   "id": "AP01-F05",
+   "dif": "facil",
+   "ref": "Ap 1:5",
+   "pregunta": "En el saludo de Juan, ¿con qué nos lavó de nuestros pecados el que nos amó?",
+   "explicacion": "Juan lo dice al hablar de Jesucristo.",
+   "verificar": [
+    {
+     "ref": "1:5",
+     "contiene": [
+      "Al que nos amó, y nos lavó de nuestros pecados con su sangre"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "con su sangre",
+    "su sangre",
+    "sangre",
+    "la sangre",
+    "con sangre",
+    "con la sangre"
+   ],
+   "mostrar": "Con su sangre"
+  },
+  {
+   "id": "AP01-F06",
+   "dif": "facil",
+   "ref": "Ap 1:7",
+   "pregunta": "¿Con qué viene aquel a quien todo ojo verá, según anuncia Juan?",
+   "explicacion": "El anuncio termina con «Sí, amén».",
+   "verificar": [
+    {
+     "ref": "1:7",
+     "contiene": [
+      "He aquí que viene con las nubes, y todo ojo le verá"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "con las nubes",
+    "las nubes",
+    "nubes",
+    "con nubes",
+    "en las nubes"
+   ],
+   "mostrar": "Con las nubes"
+  },
+  {
+   "id": "AP01-F07",
+   "dif": "facil",
+   "ref": "Ap 1:8",
+   "pregunta": "El Señor dice que es «principio y fin». ¿Con qué dos letras se nombra en esa misma frase?",
+   "explicacion": "En el mismo versículo se le llama «el Todopoderoso».",
+   "verificar": [
+    {
+     "ref": "1:8",
+     "contiene": [
+      "Yo soy el Alfa y la Omega, principio y fin, dice el Señor"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "alfa omega",
+    "alfa y omega",
+    "el alfa y la omega",
+    "alfa y la omega"
+   ],
+   "mostrar": "Alfa y Omega",
+   "conjunto": true
+  },
+  {
+   "id": "AP01-F08",
+   "dif": "facil",
+   "ref": "Ap 1:9",
+   "pregunta": "¿Cómo se llamaba la isla en la que estaba Juan?",
+   "explicacion": "El propio Juan da el nombre de la isla.",
+   "verificar": [
+    {
+     "ref": "1:9",
+     "contiene": [
+      "estaba en la isla llamada Patmos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "patmos",
+    "isla de patmos",
+    "la isla de patmos"
+   ],
+   "mostrar": "Patmos"
+  },
+  {
+   "id": "AP01-F09",
+   "dif": "facil",
+   "ref": "Ap 1:9",
+   "pregunta": "Además de copartícipe, ¿qué dice Juan que es de aquellos a quienes escribe?",
+   "explicacion": "Así se presenta antes de contar lo que vio.",
+   "verificar": [
+    {
+     "ref": "1:9",
+     "contiene": [
+      "Yo Juan, vuestro hermano, y copartícipe vuestro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su hermano",
+    "Su maestro",
+    "Su padre",
+    "Su pastor"
+   ]
+  },
+  {
+   "id": "AP01-F10",
+   "dif": "facil",
+   "ref": "Ap 1:10",
+   "pregunta": "¿En qué día estaba Juan en el Espíritu cuando oyó una gran voz?",
+   "explicacion": "Entonces comenzó a oír y a ver lo que relata.",
+   "verificar": [
+    {
+     "ref": "1:10",
+     "contiene": [
+      "Yo estaba en el Espíritu en el día del Señor"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el día del Señor",
+    "En el día de la Pascua",
+    "En el día de Pentecostés",
+    "En el día de la expiación"
+   ]
+  },
+  {
+   "id": "AP01-F11",
+   "dif": "facil",
+   "ref": "Ap 1:10",
+   "pregunta": "¿Como de qué era la gran voz que Juan oyó estando en el Espíritu?",
+   "explicacion": "La voz le mandó escribir.",
+   "verificar": [
+    {
+     "ref": "1:10",
+     "contiene": [
+      "oí detrás de mí una gran voz como de trompeta"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De trompeta",
+    "De trueno",
+    "De arpa",
+    "De león"
+   ]
+  },
+  {
+   "id": "AP01-F12",
+   "dif": "facil",
+   "ref": "Ap 1:11",
+   "pregunta": "¿Dónde debía escribir Juan lo que veía?",
+   "explicacion": "Después debía enviarlo a las iglesias.",
+   "verificar": [
+    {
+     "ref": "1:11",
+     "contiene": [
+      "Escribe en un libro lo que ves"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En un libro",
+    "En unas tablas",
+    "En una piedra",
+    "En un muro"
+   ]
+  },
+  {
+   "id": "AP01-F13",
+   "dif": "facil",
+   "ref": "Ap 1:11",
+   "pregunta": "¿Cuál de estas iglesias debía recibir lo que Juan escribiera?",
+   "explicacion": "Es la primera que nombra la voz.",
+   "verificar": [
+    {
+     "ref": "1:11",
+     "contiene": [
+      "envíalo a las siete iglesias que están en Asia: a Efeso"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Efeso",
+    "Corinto",
+    "Roma",
+    "Filipos"
+   ]
+  },
+  {
+   "id": "AP01-F14",
+   "dif": "facil",
+   "ref": "Ap 1:12",
+   "pregunta": "¿De qué metal eran los candeleros que vio Juan?",
+   "explicacion": "Los vio al volverse hacia la voz.",
+   "verificar": [
+    {
+     "ref": "1:12",
+     "contiene": [
+      "y vuelto, vi siete candeleros de oro"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "oro",
+    "de oro"
+   ],
+   "mostrar": "De oro"
+  },
+  {
+   "id": "AP01-F15",
+   "dif": "facil",
+   "ref": "Ap 1:13",
+   "pregunta": "¿A quién era semejante el que Juan vio en medio de los candeleros?",
+   "explicacion": "Juan describe después su ropa y su aspecto.",
+   "verificar": [
+    {
+     "ref": "1:13",
+     "contiene": [
+      "en medio de los siete candeleros, a uno semejante al Hijo del Hombre"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "al hijo del hombre",
+    "hijo del hombre",
+    "el hijo del hombre",
+    "a hijo del hombre"
+   ],
+   "mostrar": "Al Hijo del Hombre"
+  },
+  {
+   "id": "AP01-F16",
+   "dif": "facil",
+   "ref": "Ap 1:14",
+   "pregunta": "¿Como qué eran los ojos del que Juan vio en medio de los candeleros?",
+   "explicacion": "La descripción sigue con los pies y la voz.",
+   "verificar": [
+    {
+     "ref": "1:14",
+     "contiene": [
+      "sus ojos como llama de fuego"
+     ]
+    },
+    {
+     "ref": "1:13",
+     "contiene": [
+      "en medio de los siete candeleros"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "llama de fuego",
+    "una llama de fuego",
+    "como llama de fuego",
+    "como una llama de fuego",
+    "fuego",
+    "llama",
+    "como fuego",
+    "llamas de fuego"
+   ],
+   "mostrar": "Llama de fuego"
+  },
+  {
+   "id": "AP01-F17",
+   "dif": "facil",
+   "ref": "Ap 1:16",
+   "pregunta": "¿Cuántas estrellas tenía en su diestra el que Juan vio en medio de los candeleros?",
+   "explicacion": "Al final del capítulo se explica qué son.",
+   "verificar": [
+    {
+     "ref": "1:16",
+     "contiene": [
+      "Tenía en su diestra siete estrellas"
+     ]
+    },
+    {
+     "ref": "1:13",
+     "contiene": [
+      "en medio de los siete candeleros"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "siete",
+    "7",
+    "siete estrellas",
+    "7 estrellas"
+   ],
+   "mostrar": "Siete"
+  },
+  {
+   "id": "AP01-F18",
+   "dif": "facil",
+   "ref": "Ap 1:16",
+   "pregunta": "¿Qué salía de la boca del que Juan vio en medio de los candeleros?",
+   "explicacion": "Juan lo cuenta junto a la descripción de su rostro.",
+   "verificar": [
+    {
+     "ref": "1:16",
+     "contiene": [
+      "de su boca salía una espada aguda de dos filos"
+     ]
+    },
+    {
+     "ref": "1:13",
+     "contiene": [
+      "en medio de los siete candeleros"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "una espada",
+    "espada",
+    "una espada aguda",
+    "espada aguda",
+    "una espada de dos filos",
+    "espada de dos filos",
+    "una espada aguda de dos filos",
+    "espada aguda de dos filos"
+   ],
+   "mostrar": "Una espada aguda de dos filos"
+  },
+  {
+   "id": "AP01-F19",
+   "dif": "facil",
+   "ref": "Ap 1:16",
+   "pregunta": "¿Como qué era el rostro del que Juan vio en medio de los candeleros?",
+   "explicacion": "Juan precisa que era como cuando resplandece en su fuerza.",
+   "verificar": [
+    {
+     "ref": "1:16",
+     "contiene": [
+      "su rostro era como el sol cuando resplandece en su fuerza"
+     ]
+    },
+    {
+     "ref": "1:13",
+     "contiene": [
+      "en medio de los siete candeleros"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "el sol",
+    "sol",
+    "como el sol",
+    "como sol"
+   ],
+   "mostrar": "Como el sol"
+  },
+  {
+   "id": "AP01-F20",
+   "dif": "facil",
+   "ref": "Ap 1:17",
+   "pregunta": "¿Cómo cayó Juan a los pies del que vio en medio de los candeleros?",
+   "explicacion": "Ocurrió en cuanto le vio.",
+   "verificar": [
+    {
+     "ref": "1:17",
+     "contiene": [
+      "Cuando le vi, caí como muerto a sus pies"
+     ]
+    },
+    {
+     "ref": "1:13",
+     "contiene": [
+      "en medio de los siete candeleros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como muerto",
+    "Como dormido",
+    "Como ciego",
+    "Como herido"
+   ]
+  },
+  {
+   "id": "AP01-F21",
+   "dif": "facil",
+   "ref": "Ap 1:17",
+   "pregunta": "¿Qué fue lo primero que oyó Juan después de caer a los pies del que veía?",
+   "explicacion": "Aquel a quien veía le habló a continuación de sí mismo.",
+   "verificar": [
+    {
+     "ref": "1:17",
+     "contiene": [
+      "caí como muerto a sus pies",
+      "diciéndome: No temas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "«No temas»",
+    "«Levántate»",
+    "«Sígueme»",
+    "«No llores»"
+   ]
+  },
+  {
+   "id": "AP01-D01",
+   "dif": "dificil",
+   "ref": "Ap 1:3",
+   "pregunta": "¿Por qué son bienaventurados los que guardan lo escrito en la profecía?",
+   "explicacion": "Es la razón que cierra la bienaventuranza.",
+   "verificar": [
+    {
+     "ref": "1:3",
+     "contiene": [
+      "guardan las cosas en ella escritas; porque el tiempo está cerca"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque el tiempo está cerca",
+    "Porque el libro está sellado",
+    "Porque la mies está madura",
+    "Porque la puerta está abierta"
+   ]
+  },
+  {
+   "id": "AP01-D02",
+   "dif": "dificil",
+   "ref": "Ap 1:4",
+   "pregunta": "En el saludo de Juan, ¿dónde están los siete espíritus?",
+   "explicacion": "Juan los menciona al desear gracia y paz.",
+   "verificar": [
+    {
+     "ref": "1:4",
+     "contiene": [
+      "de los siete espíritus que están delante de su trono"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Delante del trono",
+    "Encima del altar",
+    "A la puerta del templo",
+    "En medio del mar"
+   ]
+  },
+  {
+   "id": "AP01-D03",
+   "dif": "dificil",
+   "ref": "Ap 1:5",
+   "pregunta": "Juan llama a Jesucristo «el primogénito». ¿De quiénes?",
+   "explicacion": "Es uno de los títulos que le da en su saludo.",
+   "verificar": [
+    {
+     "ref": "1:5",
+     "contiene": [
+      "el primogénito de los muertos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "de los muertos",
+    "los muertos",
+    "muertos"
+   ],
+   "mostrar": "De los muertos"
+  },
+  {
+   "id": "AP01-D04",
+   "dif": "dificil",
+   "ref": "Ap 1:5",
+   "pregunta": "¿Qué clase de testigo es Jesucristo, según el saludo de Juan?",
+   "explicacion": "Es el primer título que le da en el saludo.",
+   "verificar": [
+    {
+     "ref": "1:5",
+     "contiene": [
+      "de Jesucristo el testigo fiel"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "fiel",
+    "testigo fiel",
+    "el testigo fiel",
+    "un testigo fiel"
+   ],
+   "mostrar": "Fiel"
+  },
+  {
+   "id": "AP01-D05",
+   "dif": "dificil",
+   "ref": "Ap 1:6",
+   "pregunta": "¿Qué dos cosas nos hizo para Dios, su Padre, el que nos amó?",
+   "explicacion": "Juan añade: «a él sea gloria e imperio».",
+   "verificar": [
+    {
+     "ref": "1:6",
+     "contiene": [
+      "nos hizo reyes y sacerdotes para Dios, su Padre"
+     ]
+    },
+    {
+     "ref": "1:5",
+     "contiene": [
+      "Al que nos amó"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "reyes sacerdotes",
+    "reyes y sacerdotes"
+   ],
+   "mostrar": "Reyes y sacerdotes",
+   "conjunto": true
+  },
+  {
+   "id": "AP01-D06",
+   "dif": "dificil",
+   "ref": "Ap 1:7",
+   "pregunta": "¿Qué harán todos los linajes de la tierra por aquel a quien todo ojo verá?",
+   "explicacion": "Juan lo afirma con un «Sí, amén».",
+   "verificar": [
+    {
+     "ref": "1:7",
+     "contiene": [
+      "todos los linajes de la tierra harán lamentación por él",
+      "todo ojo le verá"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lamentación",
+    "Fiesta",
+    "Sacrificio",
+    "Alianza"
+   ]
+  },
+  {
+   "id": "AP01-D07",
+   "dif": "dificil",
+   "ref": "Ap 1:9",
+   "pregunta": "Juan estaba en la isla por causa de la palabra de Dios y ¿de qué más?",
+   "explicacion": "Lo cuenta él mismo al presentarse.",
+   "verificar": [
+    {
+     "ref": "1:9",
+     "contiene": [
+      "por causa de la palabra de Dios y el testimonio de Jesucristo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Del testimonio de Jesucristo",
+    "Del bautismo de los gentiles",
+    "De la ofrenda para los santos",
+    "De la edificación del templo"
+   ]
+  },
+  {
+   "id": "AP01-D08",
+   "dif": "dificil",
+   "ref": "Ap 1:9",
+   "pregunta": "Juan se dice copartícipe en el reino, en la paciencia y ¿en qué más?",
+   "explicacion": "Lo dice a los destinatarios de su escrito.",
+   "verificar": [
+    {
+     "ref": "1:9",
+     "contiene": [
+      "copartícipe vuestro en la tribulación, en el reino y en la paciencia de Jesucristo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "en la tribulacion",
+    "la tribulacion",
+    "tribulacion"
+   ],
+   "mostrar": "En la tribulación"
+  },
+  {
+   "id": "AP01-D09",
+   "dif": "dificil",
+   "ref": "Ap 1:10",
+   "pregunta": "¿Dónde sonó, respecto a Juan, la gran voz que oyó estando en el Espíritu?",
+   "explicacion": "Por eso Juan tuvo que volverse.",
+   "verificar": [
+    {
+     "ref": "1:10",
+     "contiene": [
+      "oí detrás de mí una gran voz"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Detrás de él",
+    "Delante de él",
+    "Encima de él",
+    "A su derecha"
+   ]
+  },
+  {
+   "id": "AP01-D10",
+   "dif": "dificil",
+   "ref": "Ap 1:11",
+   "pregunta": "¿Cuál de estas iglesias está entre las que nombró la voz que oyó Juan?",
+   "explicacion": "La voz nombró una por una las iglesias de Asia.",
+   "verificar": [
+    {
+     "ref": "1:11",
+     "contiene": [
+      "Pérgamo, Tiatira, Sardis, Filadelfia y Laodicea"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sardis",
+    "Colosas",
+    "Tesalónica",
+    "Antioquía"
+   ]
+  },
+  {
+   "id": "AP01-D11",
+   "dif": "dificil",
+   "ref": "Ap 1:12",
+   "pregunta": "¿Qué quería ver Juan cuando oyó la gran voz?",
+   "explicacion": "Lo primero que vio fueron unos candeleros.",
+   "verificar": [
+    {
+     "ref": "1:12",
+     "contiene": [
+      "me volví para ver la voz que hablaba conmigo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La voz que hablaba con él",
+    "La luz que lo alumbraba",
+    "El mar que rodeaba la isla",
+    "La puerta que se abría"
+   ]
+  },
+  {
+   "id": "AP01-D12",
+   "dif": "dificil",
+   "ref": "Ap 1:13",
+   "pregunta": "¿Hasta dónde llegaba la ropa del que Juan vio en medio de los candeleros?",
+   "explicacion": "Es lo primero que Juan describe de él.",
+   "verificar": [
+    {
+     "ref": "1:13",
+     "contiene": [
+      "vestido de una ropa que llegaba hasta los pies",
+      "en medio de los siete candeleros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hasta los pies",
+    "Hasta las rodillas",
+    "Hasta la cintura",
+    "Hasta las manos"
+   ]
+  },
+  {
+   "id": "AP01-D13",
+   "dif": "dificil",
+   "ref": "Ap 1:13",
+   "pregunta": "¿Por qué parte del cuerpo llevaba ceñido el cinto el que Juan vio en medio de los candeleros?",
+   "explicacion": "El cinto era de oro.",
+   "verificar": [
+    {
+     "ref": "1:13",
+     "contiene": [
+      "ceñido por el pecho con un cinto de oro",
+      "en medio de los siete candeleros"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "por el pecho",
+    "el pecho",
+    "pecho"
+   ],
+   "mostrar": "Por el pecho"
+  },
+  {
+   "id": "AP01-D14",
+   "dif": "dificil",
+   "ref": "Ap 1:14",
+   "pregunta": "¿Como qué dos cosas eran la cabeza y los cabellos del que Juan vio en medio de los candeleros?",
+   "explicacion": "Juan los compara por su blancura.",
+   "verificar": [
+    {
+     "ref": "1:14",
+     "contiene": [
+      "eran blancos como blanca lana, como nieve"
+     ]
+    },
+    {
+     "ref": "1:13",
+     "contiene": [
+      "en medio de los siete candeleros"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "lana nieve",
+    "lana y nieve",
+    "blanca lana nieve",
+    "blanca lana y nieve",
+    "lana blanca y nieve",
+    "la lana y la nieve",
+    "como lana y como nieve",
+    "como blanca lana como nieve"
+   ],
+   "mostrar": "Lana y nieve",
+   "conjunto": true
+  },
+  {
+   "id": "AP01-D15",
+   "dif": "dificil",
+   "ref": "Ap 1:15",
+   "pregunta": "¿A qué metal eran semejantes los pies del que Juan vio en medio de los candeleros?",
+   "explicacion": "Juan añade que era refulgente como en un horno.",
+   "verificar": [
+    {
+     "ref": "1:15",
+     "contiene": [
+      "sus pies semejantes al bronce bruñido"
+     ]
+    },
+    {
+     "ref": "1:13",
+     "contiene": [
+      "en medio de los siete candeleros"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "al bronce",
+    "bronce",
+    "bronce brunido",
+    "al bronce brunido",
+    "el bronce"
+   ],
+   "mostrar": "Al bronce bruñido"
+  },
+  {
+   "id": "AP01-D16",
+   "dif": "dificil",
+   "ref": "Ap 1:15",
+   "pregunta": "¿Como el estruendo de qué era la voz del que Juan vio en medio de los candeleros?",
+   "explicacion": "Juan compara también los ojos, los pies y el rostro.",
+   "verificar": [
+    {
+     "ref": "1:15",
+     "contiene": [
+      "su voz como estruendo de muchas aguas"
+     ]
+    },
+    {
+     "ref": "1:13",
+     "contiene": [
+      "en medio de los siete candeleros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De muchas aguas",
+    "De muchos carros",
+    "De muchos caballos",
+    "De muchos truenos"
+   ]
+  },
+  {
+   "id": "AP01-D17",
+   "dif": "dificil",
+   "ref": "Ap 1:17",
+   "pregunta": "¿Qué puso sobre Juan, cuando este cayó, aquel a quien veía?",
+   "explicacion": "Lo hizo mientras le hablaba.",
+   "verificar": [
+    {
+     "ref": "1:17",
+     "contiene": [
+      "él puso su diestra sobre mí"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su diestra",
+    "Su manto",
+    "Su cinto",
+    "Su vara"
+   ]
+  },
+  {
+   "id": "AP01-D18",
+   "dif": "dificil",
+   "ref": "Ap 1:18",
+   "pregunta": "¿De qué dos cosas tiene las llaves el que dijo a Juan: «estuve muerto; mas he aquí que vivo»?",
+   "explicacion": "También dijo que vive por los siglos de los siglos.",
+   "verificar": [
+    {
+     "ref": "1:18",
+     "contiene": [
+      "tengo las llaves de la muerte y del Hades",
+      "estuve muerto; mas he aquí que vivo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "muerte hades",
+    "muerte y hades",
+    "la muerte y el hades",
+    "de la muerte y del hades",
+    "la muerte y del hades",
+    "de la muerte y el hades"
+   ],
+   "mostrar": "De la muerte y del Hades",
+   "conjunto": true
+  },
+  {
+   "id": "AP01-D19",
+   "dif": "dificil",
+   "ref": "Ap 1:19",
+   "pregunta": "¿Qué debía escribir Juan, además de las cosas que había visto y las que son?",
+   "explicacion": "La orden viene del mismo que le había hablado.",
+   "verificar": [
+    {
+     "ref": "1:19",
+     "contiene": [
+      "Escribe las cosas que has visto, y las que son, y las que han de ser después de estas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las que han de ser después",
+    "Las que fueron al principio",
+    "Las que oyó de los apóstoles",
+    "Las que callaron los profetas"
+   ]
+  },
+  {
+   "id": "AP01-D20",
+   "dif": "dificil",
+   "ref": "Ap 1:20",
+   "pregunta": "¿Qué son las estrellas de la diestra, según se le explica a Juan?",
+   "explicacion": "El propio capítulo explica este misterio.",
+   "verificar": [
+    {
+     "ref": "1:20",
+     "contiene": [
+      "las siete estrellas son los ángeles de las siete iglesias"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los ángeles de las iglesias",
+    "Los espíritus de los profetas",
+    "Los reyes de la tierra",
+    "Las tribus de Israel"
+   ]
+  },
+  {
+   "id": "AP01-D21",
+   "dif": "dificil",
+   "ref": "Ap 1:20",
+   "pregunta": "¿Qué son los candeleros que Juan ha visto, según se le explica?",
+   "explicacion": "La explicación forma parte del mismo misterio que las estrellas.",
+   "verificar": [
+    {
+     "ref": "1:20",
+     "contiene": [
+      "los siete candeleros que has visto, son las siete iglesias"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "las iglesias",
+    "iglesias",
+    "siete iglesias",
+    "las siete iglesias",
+    "las 7 iglesias",
+    "7 iglesias"
+   ],
+   "mostrar": "Las siete iglesias"
+  }
+ ]
+}

@@ -1,0 +1,1216 @@
+{
+ "libro": "Apocalipsis",
+ "nivel": "Apocalipsis 2",
+ "titulo": "Cartas a cuatro iglesias",
+ "capitulos": [
+  2
+ ],
+ "preguntas": [
+  {
+   "id": "AP02-F01",
+   "dif": "facil",
+   "ref": "Ap 2:2",
+   "pregunta": "¿A quiénes no puede soportar la iglesia en Efeso, según su carta?",
+   "explicacion": "La carta reconoce también su arduo trabajo.",
+   "verificar": [
+    {
+     "ref": "2:2",
+     "contiene": [
+      "no puedes soportar a los malos"
+     ]
+    },
+    {
+     "ref": "2:1",
+     "contiene": [
+      "Escribe al ángel de la iglesia en Efeso"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los malos",
+    "A los ricos",
+    "A los gentiles",
+    "A los escribas"
+   ]
+  },
+  {
+   "id": "AP02-F02",
+   "dif": "facil",
+   "ref": "Ap 2:4",
+   "pregunta": "¿Qué ha dejado la iglesia en Efeso, según el reproche de su carta?",
+   "explicacion": "Es lo que la carta tiene contra ella.",
+   "verificar": [
+    {
+     "ref": "2:4",
+     "contiene": [
+      "tengo contra ti, que has dejado tu primer amor"
+     ]
+    },
+    {
+     "ref": "2:1",
+     "contiene": [
+      "Escribe al ángel de la iglesia en Efeso"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su primer amor",
+    "Su primer gozo",
+    "Su primera casa",
+    "Su primera ofrenda"
+   ]
+  },
+  {
+   "id": "AP02-F03",
+   "dif": "facil",
+   "ref": "Ap 2:5",
+   "pregunta": "¿Qué será quitado de su lugar si la iglesia en Efeso no se arrepiente?",
+   "explicacion": "La carta le pide recordar de dónde ha caído.",
+   "verificar": [
+    {
+     "ref": "2:5",
+     "contiene": [
+      "quitaré tu candelero de su lugar, si no te hubieres arrepentido"
+     ]
+    },
+    {
+     "ref": "2:1",
+     "contiene": [
+      "Escribe al ángel de la iglesia en Efeso"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "su candelero",
+    "candelero",
+    "el candelero"
+   ],
+   "mostrar": "Su candelero"
+  },
+  {
+   "id": "AP02-F04",
+   "dif": "facil",
+   "ref": "Ap 2:7",
+   "pregunta": "En la carta a la iglesia en Efeso, ¿de qué árbol se dará a comer al que venciere?",
+   "explicacion": "Es la promesa con la que termina esa carta.",
+   "verificar": [
+    {
+     "ref": "2:7",
+     "contiene": [
+      "Al que venciere, le daré a comer del árbol de la vida"
+     ]
+    },
+    {
+     "ref": "2:1",
+     "contiene": [
+      "Escribe al ángel de la iglesia en Efeso"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "de la vida",
+    "la vida",
+    "vida",
+    "arbol de la vida",
+    "el arbol de la vida",
+    "del arbol de la vida"
+   ],
+   "mostrar": "Del árbol de la vida"
+  },
+  {
+   "id": "AP02-F05",
+   "dif": "facil",
+   "ref": "Ap 2:7",
+   "pregunta": "¿Quién habla a las iglesias, según la frase «El que tiene oído, oiga…» de las cartas a Efeso, Esmirna, Pérgamo y Tiatira?",
+   "explicacion": "La frase se repite en las cuatro cartas del capítulo.",
+   "verificar": [
+    {
+     "ref": "2:7",
+     "contiene": [
+      "El que tiene oído, oiga lo que el Espíritu dice a las iglesias"
+     ]
+    },
+    {
+     "ref": "2:11",
+     "contiene": [
+      "oiga lo que el Espíritu dice a las iglesias"
+     ]
+    },
+    {
+     "ref": "2:17",
+     "contiene": [
+      "oiga lo que el Espíritu dice a las iglesias"
+     ]
+    },
+    {
+     "ref": "2:29",
+     "contiene": [
+      "oiga lo que el Espíritu dice a las iglesias"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "el espiritu",
+    "espiritu",
+    "el espiritu santo",
+    "espiritu santo"
+   ],
+   "mostrar": "El Espíritu"
+  },
+  {
+   "id": "AP02-F06",
+   "dif": "facil",
+   "ref": "Ap 2:9",
+   "pregunta": "El que habla a la iglesia en Esmirna conoce su pobreza, pero ¿qué le dice que es?",
+   "explicacion": "La carta menciona a la vez su tribulación.",
+   "verificar": [
+    {
+     "ref": "2:9",
+     "contiene": [
+      "tu pobreza (pero tú eres rico)"
+     ]
+    },
+    {
+     "ref": "2:8",
+     "contiene": [
+      "escribe al ángel de la iglesia en Esmirna"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "rico",
+    "rica",
+    "es rico",
+    "es rica"
+   ],
+   "mostrar": "Rico"
+  },
+  {
+   "id": "AP02-F07",
+   "dif": "facil",
+   "ref": "Ap 2:10",
+   "pregunta": "¿Dónde echará el diablo a algunos de la iglesia en Esmirna?",
+   "explicacion": "La carta dice que será para que sean probados.",
+   "verificar": [
+    {
+     "ref": "2:10",
+     "contiene": [
+      "el diablo echará a algunos de vosotros en la cárcel"
+     ]
+    },
+    {
+     "ref": "2:8",
+     "contiene": [
+      "escribe al ángel de la iglesia en Esmirna"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "en la carcel",
+    "la carcel",
+    "carcel",
+    "a la carcel"
+   ],
+   "mostrar": "En la cárcel"
+  },
+  {
+   "id": "AP02-F08",
+   "dif": "facil",
+   "ref": "Ap 2:10",
+   "pregunta": "¿Qué corona promete a la iglesia en Esmirna su carta, si es fiel?",
+   "explicacion": "La promesa sigue al aviso de lo que va a padecer.",
+   "verificar": [
+    {
+     "ref": "2:10",
+     "contiene": [
+      "yo te daré la corona de la vida"
+     ]
+    },
+    {
+     "ref": "2:8",
+     "contiene": [
+      "escribe al ángel de la iglesia en Esmirna"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La corona de la vida",
+    "La corona de oro",
+    "La corona de olivo",
+    "La corona de piedras preciosas"
+   ]
+  },
+  {
+   "id": "AP02-F09",
+   "dif": "facil",
+   "ref": "Ap 2:12",
+   "pregunta": "¿Qué tiene el que habla a la iglesia en Pérgamo, según se presenta al comenzar la carta?",
+   "explicacion": "Cada carta del capítulo comienza con una presentación distinta.",
+   "verificar": [
+    {
+     "ref": "2:12",
+     "contiene": [
+      "escribe al ángel de la iglesia en Pérgamo: El que tiene la espada aguda de dos filos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "una espada",
+    "la espada",
+    "espada",
+    "espada aguda",
+    "la espada aguda",
+    "una espada aguda",
+    "espada de dos filos",
+    "la espada de dos filos",
+    "una espada de dos filos",
+    "espada aguda de dos filos",
+    "la espada aguda de dos filos",
+    "una espada aguda de dos filos"
+   ],
+   "mostrar": "La espada aguda de dos filos"
+  },
+  {
+   "id": "AP02-F10",
+   "dif": "facil",
+   "ref": "Ap 2:13",
+   "pregunta": "¿El trono de quién está donde mora la iglesia en Pérgamo?",
+   "explicacion": "El que habla dice que conoce dónde mora.",
+   "verificar": [
+    {
+     "ref": "2:13",
+     "contiene": [
+      "dónde moras, donde está el trono de Satanás"
+     ]
+    },
+    {
+     "ref": "2:12",
+     "contiene": [
+      "escribe al ángel de la iglesia en Pérgamo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "de satanas",
+    "satanas",
+    "el de satanas",
+    "el trono de satanas",
+    "diablo",
+    "el diablo",
+    "del diablo"
+   ],
+   "mostrar": "De Satanás"
+  },
+  {
+   "id": "AP02-F11",
+   "dif": "facil",
+   "ref": "Ap 2:13",
+   "pregunta": "En la carta a la iglesia en Pérgamo, ¿quién es el testigo fiel que fue muerto?",
+   "explicacion": "La carta recuerda que fue muerto entre ellos.",
+   "verificar": [
+    {
+     "ref": "2:13",
+     "contiene": [
+      "Antipas mi testigo fiel fue muerto entre vosotros"
+     ]
+    },
+    {
+     "ref": "2:12",
+     "contiene": [
+      "escribe al ángel de la iglesia en Pérgamo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Antipas",
+    "Esteban",
+    "Epafras",
+    "Arquipo"
+   ]
+  },
+  {
+   "id": "AP02-F12",
+   "dif": "facil",
+   "ref": "Ap 2:17",
+   "pregunta": "En la carta a la iglesia en Pérgamo, ¿qué se dará a comer al que venciere?",
+   "explicacion": "Recibirá además una piedrecita.",
+   "verificar": [
+    {
+     "ref": "2:17",
+     "contiene": [
+      "Al que venciere, daré a comer del maná escondido"
+     ]
+    },
+    {
+     "ref": "2:12",
+     "contiene": [
+      "escribe al ángel de la iglesia en Pérgamo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "mana",
+    "el mana",
+    "del mana",
+    "mana escondido",
+    "el mana escondido",
+    "del mana escondido"
+   ],
+   "mostrar": "El maná escondido"
+  },
+  {
+   "id": "AP02-F13",
+   "dif": "facil",
+   "ref": "Ap 2:17",
+   "pregunta": "¿De qué color es la piedrecita prometida en la carta a la iglesia en Pérgamo?",
+   "explicacion": "Es para el que venciere.",
+   "verificar": [
+    {
+     "ref": "2:17",
+     "contiene": [
+      "le daré una piedrecita blanca"
+     ]
+    },
+    {
+     "ref": "2:12",
+     "contiene": [
+      "escribe al ángel de la iglesia en Pérgamo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "blanca",
+    "blanco",
+    "de color blanco"
+   ],
+   "mostrar": "Blanca"
+  },
+  {
+   "id": "AP02-F14",
+   "dif": "facil",
+   "ref": "Ap 2:18",
+   "pregunta": "¿Con qué título se presenta el que habla a la iglesia en Tiatira?",
+   "explicacion": "Después se describen sus ojos y sus pies.",
+   "verificar": [
+    {
+     "ref": "2:18",
+     "contiene": [
+      "escribe al ángel de la iglesia en Tiatira: El Hijo de Dios"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "el hijo de dios",
+    "hijo de dios"
+   ],
+   "mostrar": "El Hijo de Dios"
+  },
+  {
+   "id": "AP02-F15",
+   "dif": "facil",
+   "ref": "Ap 2:20",
+   "pregunta": "¿Cómo se llama la mujer que tolera la iglesia en Tiatira, según el reproche de su carta?",
+   "explicacion": "La carta dice que enseña y seduce a los siervos.",
+   "verificar": [
+    {
+     "ref": "2:20",
+     "contiene": [
+      "que toleras que esa mujer Jezabel"
+     ]
+    },
+    {
+     "ref": "2:18",
+     "contiene": [
+      "escribe al ángel de la iglesia en Tiatira"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jezabel",
+    "esa mujer jezabel"
+   ],
+   "mostrar": "Jezabel"
+  },
+  {
+   "id": "AP02-F16",
+   "dif": "facil",
+   "ref": "Ap 2:21",
+   "pregunta": "En la carta a la iglesia en Tiatira, ¿para qué se le ha dado tiempo a la mujer que esa iglesia tolera?",
+   "explicacion": "La carta añade que ella no quiere hacerlo.",
+   "verificar": [
+    {
+     "ref": "2:21",
+     "contiene": [
+      "le he dado tiempo para que se arrepienta"
+     ]
+    },
+    {
+     "ref": "2:18",
+     "contiene": [
+      "escribe al ángel de la iglesia en Tiatira"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para que se arrepienta",
+    "Para que salga de la ciudad",
+    "Para que reúna a sus hijos",
+    "Para que pague su deuda"
+   ]
+  },
+  {
+   "id": "AP02-F17",
+   "dif": "facil",
+   "ref": "Ap 2:23",
+   "pregunta": "En la carta a la iglesia en Tiatira, ¿según qué se dará a cada uno?",
+   "explicacion": "Lo dice el mismo que escudriña el interior de cada uno.",
+   "verificar": [
+    {
+     "ref": "2:23",
+     "contiene": [
+      "os daré a cada uno según vuestras obras"
+     ]
+    },
+    {
+     "ref": "2:18",
+     "contiene": [
+      "escribe al ángel de la iglesia en Tiatira"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sus obras",
+    "obras",
+    "segun sus obras",
+    "las obras",
+    "vuestras obras",
+    "segun vuestras obras",
+    "segun las obras"
+   ],
+   "mostrar": "Según sus obras"
+  },
+  {
+   "id": "AP02-F18",
+   "dif": "facil",
+   "ref": "Ap 2:25",
+   "pregunta": "¿Hasta cuándo deben retener lo que tienen los de Tiatira, según el que les habla?",
+   "explicacion": "Se lo dice a los que no tienen la doctrina que la carta reprueba.",
+   "verificar": [
+    {
+     "ref": "2:25",
+     "contiene": [
+      "lo que tenéis, retenedlo hasta que yo venga"
+     ]
+    },
+    {
+     "ref": "2:24",
+     "contiene": [
+      "a los demás que están en Tiatira"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hasta que él venga",
+    "Hasta que pasen diez años",
+    "Hasta que reciban otra carta",
+    "Hasta que llegue un profeta"
+   ]
+  },
+  {
+   "id": "AP02-F19",
+   "dif": "facil",
+   "ref": "Ap 2:26",
+   "pregunta": "En la carta a la iglesia en Tiatira, ¿sobre qué se dará autoridad al que venciere?",
+   "explicacion": "Debe también guardar las obras del que habla hasta el fin.",
+   "verificar": [
+    {
+     "ref": "2:26",
+     "contiene": [
+      "yo le daré autoridad sobre las naciones"
+     ]
+    },
+    {
+     "ref": "2:18",
+     "contiene": [
+      "escribe al ángel de la iglesia en Tiatira"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "las naciones",
+    "naciones",
+    "sobre las naciones"
+   ],
+   "mostrar": "Sobre las naciones"
+  },
+  {
+   "id": "AP02-F20",
+   "dif": "facil",
+   "ref": "Ap 2:27",
+   "pregunta": "En la carta a la iglesia en Tiatira, ¿de qué es la vara con la que regirá el que venciere?",
+   "explicacion": "La carta habla también de un vaso de alfarero.",
+   "verificar": [
+    {
+     "ref": "2:27",
+     "contiene": [
+      "las regirá con vara de hierro"
+     ]
+    },
+    {
+     "ref": "2:26",
+     "contiene": [
+      "Al que venciere"
+     ]
+    },
+    {
+     "ref": "2:18",
+     "contiene": [
+      "escribe al ángel de la iglesia en Tiatira"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "hierro",
+    "de hierro"
+   ],
+   "mostrar": "De hierro"
+  },
+  {
+   "id": "AP02-F21",
+   "dif": "facil",
+   "ref": "Ap 2:28",
+   "pregunta": "En la carta a la iglesia en Tiatira, ¿qué se dará al que venciere, además de autoridad?",
+   "explicacion": "Es la última promesa de esa carta.",
+   "verificar": [
+    {
+     "ref": "2:28",
+     "contiene": [
+      "le daré la estrella de la mañana"
+     ]
+    },
+    {
+     "ref": "2:26",
+     "contiene": [
+      "Al que venciere"
+     ]
+    },
+    {
+     "ref": "2:18",
+     "contiene": [
+      "escribe al ángel de la iglesia en Tiatira"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La estrella de la mañana",
+    "La lámpara del santuario",
+    "La copa de la bendición",
+    "El arpa de David"
+   ]
+  },
+  {
+   "id": "AP02-D01",
+   "dif": "dificil",
+   "ref": "Ap 2:1",
+   "pregunta": "¿Qué tiene en su diestra el que habla a la iglesia en Efeso?",
+   "explicacion": "Así se presenta al comenzar la carta.",
+   "verificar": [
+    {
+     "ref": "2:1",
+     "contiene": [
+      "la iglesia en Efeso: El que tiene las siete estrellas en su diestra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las siete estrellas",
+    "Las siete trompetas",
+    "Las siete copas",
+    "Las siete coronas"
+   ]
+  },
+  {
+   "id": "AP02-D02",
+   "dif": "dificil",
+   "ref": "Ap 2:2",
+   "pregunta": "¿Qué decían ser los que la iglesia en Efeso probó y halló mentirosos?",
+   "explicacion": "La carta menciona esto entre lo que conoce de esa iglesia.",
+   "verificar": [
+    {
+     "ref": "2:2",
+     "contiene": [
+      "has probado a los que se dicen ser apóstoles, y no lo son",
+      "los has hallado mentirosos"
+     ]
+    },
+    {
+     "ref": "2:1",
+     "contiene": [
+      "Escribe al ángel de la iglesia en Efeso"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "apostoles",
+    "ser apostoles"
+   ],
+   "mostrar": "Apóstoles"
+  },
+  {
+   "id": "AP02-D03",
+   "dif": "dificil",
+   "ref": "Ap 2:3",
+   "pregunta": "¿Por amor de qué ha trabajado arduamente la iglesia en Efeso, en palabras del que le habla?",
+   "explicacion": "La carta añade que no ha desmayado.",
+   "verificar": [
+    {
+     "ref": "2:3",
+     "contiene": [
+      "has trabajado arduamente por amor de mi nombre"
+     ]
+    },
+    {
+     "ref": "2:1",
+     "contiene": [
+      "Escribe al ángel de la iglesia en Efeso"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "«De mi nombre»",
+    "«De mi pueblo»",
+    "«De mi casa»",
+    "«De mi reino»"
+   ]
+  },
+  {
+   "id": "AP02-D04",
+   "dif": "dificil",
+   "ref": "Ap 2:6",
+   "pregunta": "¿Las obras de quiénes aborrece la iglesia en Efeso?",
+   "explicacion": "El que le habla dice que él también las aborrece.",
+   "verificar": [
+    {
+     "ref": "2:6",
+     "contiene": [
+      "aborreces las obras de los nicolaítas"
+     ]
+    },
+    {
+     "ref": "2:1",
+     "contiene": [
+      "Escribe al ángel de la iglesia en Efeso"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De los nicolaítas",
+    "De los fariseos",
+    "De los saduceos",
+    "De los samaritanos"
+   ]
+  },
+  {
+   "id": "AP02-D05",
+   "dif": "dificil",
+   "ref": "Ap 2:7",
+   "pregunta": "En la carta a la iglesia en Efeso, ¿dónde está el árbol del que comerá el que venciere?",
+   "explicacion": "La promesa va dirigida al que venciere.",
+   "verificar": [
+    {
+     "ref": "2:7",
+     "contiene": [
+      "el cual está en medio del paraíso de Dios"
+     ]
+    },
+    {
+     "ref": "2:1",
+     "contiene": [
+      "Escribe al ángel de la iglesia en Efeso"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En medio del paraíso de Dios",
+    "En medio del templo de Dios",
+    "En lo alto del monte Sinaí",
+    "Junto a las aguas del Jordán"
+   ]
+  },
+  {
+   "id": "AP02-D06",
+   "dif": "dificil",
+   "ref": "Ap 2:8",
+   "pregunta": "¿Cómo se presenta a la iglesia en Esmirna «el que estuvo muerto y vivió»?",
+   "explicacion": "Con estas palabras comienza la carta.",
+   "verificar": [
+    {
+     "ref": "2:8",
+     "contiene": [
+      "la iglesia en Esmirna: El primero y el postrero, el que estuvo muerto y vivió"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El primero y el postrero",
+    "El camino y la puerta",
+    "El pastor y el guardián",
+    "La luz y la verdad"
+   ]
+  },
+  {
+   "id": "AP02-D07",
+   "dif": "dificil",
+   "ref": "Ap 2:10",
+   "pregunta": "¿Por cuántos días tendrá tribulación la iglesia en Esmirna, según su carta?",
+   "explicacion": "La carta le dice que no tema lo que va a padecer.",
+   "verificar": [
+    {
+     "ref": "2:10",
+     "contiene": [
+      "tendréis tribulación por diez días"
+     ]
+    },
+    {
+     "ref": "2:8",
+     "contiene": [
+      "escribe al ángel de la iglesia en Esmirna"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "diez",
+    "10",
+    "diez dias",
+    "10 dias",
+    "por diez dias"
+   ],
+   "mostrar": "Diez días"
+  },
+  {
+   "id": "AP02-D08",
+   "dif": "dificil",
+   "ref": "Ap 2:10",
+   "pregunta": "¿Hasta cuándo se le pide ser fiel a la iglesia en Esmirna?",
+   "explicacion": "La petición va unida a una promesa.",
+   "verificar": [
+    {
+     "ref": "2:10",
+     "contiene": [
+      "Sé fiel hasta la muerte"
+     ]
+    },
+    {
+     "ref": "2:8",
+     "contiene": [
+      "escribe al ángel de la iglesia en Esmirna"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hasta la muerte",
+    "Hasta la cosecha",
+    "Hasta la vejez",
+    "Hasta la Pascua"
+   ]
+  },
+  {
+   "id": "AP02-D09",
+   "dif": "dificil",
+   "ref": "Ap 2:11",
+   "pregunta": "En la carta a la iglesia en Esmirna, ¿de qué no sufrirá daño el que venciere?",
+   "explicacion": "Es la promesa que cierra esa carta.",
+   "verificar": [
+    {
+     "ref": "2:11",
+     "contiene": [
+      "El que venciere, no sufrirá daño de la segunda muerte"
+     ]
+    },
+    {
+     "ref": "2:8",
+     "contiene": [
+      "escribe al ángel de la iglesia en Esmirna"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "de la segunda muerte",
+    "la segunda muerte",
+    "segunda muerte",
+    "muerte segunda",
+    "la muerte segunda",
+    "de la muerte segunda"
+   ],
+   "mostrar": "De la segunda muerte"
+  },
+  {
+   "id": "AP02-D10",
+   "dif": "dificil",
+   "ref": "Ap 2:13",
+   "pregunta": "¿Qué no ha negado la iglesia en Pérgamo, en palabras del que le habla?",
+   "explicacion": "La carta lo reconoce antes de hacer sus reproches.",
+   "verificar": [
+    {
+     "ref": "2:13",
+     "contiene": [
+      "no has negado mi fe"
+     ]
+    },
+    {
+     "ref": "2:12",
+     "contiene": [
+      "escribe al ángel de la iglesia en Pérgamo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "«Mi fe»",
+    "«Mi ley»",
+    "«Mi pacto»",
+    "«Mi reino»"
+   ]
+  },
+  {
+   "id": "AP02-D11",
+   "dif": "dificil",
+   "ref": "Ap 2:14",
+   "pregunta": "Según la carta a la iglesia en Pérgamo, ¿a quién enseñaba Balaam a poner tropiezo ante los hijos de Israel?",
+   "explicacion": "La carta reprocha que haya quienes retienen esa doctrina.",
+   "verificar": [
+    {
+     "ref": "2:14",
+     "contiene": [
+      "la doctrina de Balaam, que enseñaba a Balac a poner tropiezo ante los hijos de Israel"
+     ]
+    },
+    {
+     "ref": "2:12",
+     "contiene": [
+      "escribe al ángel de la iglesia en Pérgamo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "a balac",
+    "balac"
+   ],
+   "mostrar": "A Balac"
+  },
+  {
+   "id": "AP02-D12",
+   "dif": "dificil",
+   "ref": "Ap 2:17",
+   "pregunta": "En la carta a la iglesia en Pérgamo, ¿qué estará escrito en la piedrecita?",
+   "explicacion": "La piedrecita es para el que venciere.",
+   "verificar": [
+    {
+     "ref": "2:17",
+     "contiene": [
+      "en la piedrecita escrito un nombre nuevo"
+     ]
+    },
+    {
+     "ref": "2:12",
+     "contiene": [
+      "escribe al ángel de la iglesia en Pérgamo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un nombre nuevo",
+    "Un cántico nuevo",
+    "Un mandamiento nuevo",
+    "Un pacto nuevo"
+   ]
+  },
+  {
+   "id": "AP02-D13",
+   "dif": "dificil",
+   "ref": "Ap 2:17",
+   "pregunta": "¿Quién conoce lo escrito en la piedrecita, según la carta a la iglesia en Pérgamo?",
+   "explicacion": "Ningún otro lo conoce.",
+   "verificar": [
+    {
+     "ref": "2:17",
+     "contiene": [
+      "el cual ninguno conoce sino aquel que lo recibe"
+     ]
+    },
+    {
+     "ref": "2:12",
+     "contiene": [
+      "escribe al ángel de la iglesia en Pérgamo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Solo el que lo recibe",
+    "Solo el ángel de la iglesia",
+    "Solo los apóstoles",
+    "Solo los ancianos"
+   ]
+  },
+  {
+   "id": "AP02-D14",
+   "dif": "dificil",
+   "ref": "Ap 2:18",
+   "pregunta": "¿A qué metal son semejantes los pies del que habla a la iglesia en Tiatira?",
+   "explicacion": "Sus ojos se describen como llama de fuego.",
+   "verificar": [
+    {
+     "ref": "2:18",
+     "contiene": [
+      "pies semejantes al bronce bruñido",
+      "la iglesia en Tiatira"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "al bronce",
+    "bronce",
+    "bronce brunido",
+    "al bronce brunido",
+    "el bronce"
+   ],
+   "mostrar": "Al bronce bruñido"
+  },
+  {
+   "id": "AP02-D15",
+   "dif": "dificil",
+   "ref": "Ap 2:19",
+   "pregunta": "El que habla a la iglesia en Tiatira conoce sus obras, amor, fe, paciencia y ¿qué más?",
+   "explicacion": "La carta empieza reconociendo todo esto.",
+   "verificar": [
+    {
+     "ref": "2:19",
+     "contiene": [
+      "Yo conozco tus obras, y amor, y fe, y servicio, y tu paciencia"
+     ]
+    },
+    {
+     "ref": "2:18",
+     "contiene": [
+      "escribe al ángel de la iglesia en Tiatira"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "servicio",
+    "su servicio",
+    "el servicio"
+   ],
+   "mostrar": "Su servicio"
+  },
+  {
+   "id": "AP02-D16",
+   "dif": "dificil",
+   "ref": "Ap 2:19",
+   "pregunta": "¿Cómo son las obras postreras de la iglesia en Tiatira comparadas con las primeras?",
+   "explicacion": "Es parte de lo que la carta reconoce antes del reproche.",
+   "verificar": [
+    {
+     "ref": "2:19",
+     "contiene": [
+      "tus obras postreras son más que las primeras"
+     ]
+    },
+    {
+     "ref": "2:18",
+     "contiene": [
+      "escribe al ángel de la iglesia en Tiatira"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Son más",
+    "Son menos",
+    "Son iguales",
+    "Son más débiles"
+   ]
+  },
+  {
+   "id": "AP02-D17",
+   "dif": "dificil",
+   "ref": "Ap 2:20",
+   "pregunta": "¿Qué se dice ser la mujer que tolera la iglesia en Tiatira?",
+   "explicacion": "La carta dice que enseña a los siervos.",
+   "verificar": [
+    {
+     "ref": "2:20",
+     "contiene": [
+      "toleras que esa mujer Jezabel, que se dice profetisa"
+     ]
+    },
+    {
+     "ref": "2:18",
+     "contiene": [
+      "escribe al ángel de la iglesia en Tiatira"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Profetisa",
+    "Reina",
+    "Sacerdotisa",
+    "Diaconisa"
+   ]
+  },
+  {
+   "id": "AP02-D18",
+   "dif": "dificil",
+   "ref": "Ap 2:20",
+   "pregunta": "En la carta a la iglesia en Tiatira, ¿qué comen los siervos seducidos por la mujer que esa iglesia tolera?",
+   "explicacion": "La carta reprocha a la iglesia que lo tolere.",
+   "verificar": [
+    {
+     "ref": "2:20",
+     "contiene": [
+      "seduzca a mis siervos a fornicar y a comer cosas sacrificadas a los ídolos"
+     ]
+    },
+    {
+     "ref": "2:18",
+     "contiene": [
+      "escribe al ángel de la iglesia en Tiatira"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cosas sacrificadas a los ídolos",
+    "Animales ahogados",
+    "Panes de la proposición",
+    "Carne con su sangre"
+   ]
+  },
+  {
+   "id": "AP02-D19",
+   "dif": "dificil",
+   "ref": "Ap 2:23",
+   "pregunta": "¿Qué dos cosas escudriña el que habla a la iglesia en Tiatira?",
+   "explicacion": "Todas las iglesias lo sabrán, según la carta.",
+   "verificar": [
+    {
+     "ref": "2:23",
+     "contiene": [
+      "yo soy el que escudriña la mente y el corazón"
+     ]
+    },
+    {
+     "ref": "2:18",
+     "contiene": [
+      "escribe al ángel de la iglesia en Tiatira"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "mente corazon",
+    "mente y corazon",
+    "la mente y el corazon"
+   ],
+   "mostrar": "La mente y el corazón",
+   "conjunto": true
+  },
+  {
+   "id": "AP02-D20",
+   "dif": "dificil",
+   "ref": "Ap 2:24",
+   "pregunta": "¿Qué no se impondrá a los de Tiatira que no tienen la doctrina que la carta reprueba?",
+   "explicacion": "Solo se les pide retener lo que tienen.",
+   "verificar": [
+    {
+     "ref": "2:24",
+     "contiene": [
+      "a los demás que están en Tiatira, a cuantos no tienen esa doctrina",
+      "No os impondré otra carga"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Otra carga",
+    "Otro ayuno",
+    "Otro tributo",
+    "Otra ofrenda"
+   ]
+  },
+  {
+   "id": "AP02-D21",
+   "dif": "dificil",
+   "ref": "Ap 2:27",
+   "pregunta": "En la carta a la iglesia en Tiatira, ¿de quién dice el que habla que ha recibido autoridad?",
+   "explicacion": "Él la dará, a su vez, al que venciere.",
+   "verificar": [
+    {
+     "ref": "2:27",
+     "contiene": [
+      "como yo también la he recibido de mi Padre"
+     ]
+    },
+    {
+     "ref": "2:26",
+     "contiene": [
+      "yo le daré autoridad"
+     ]
+    },
+    {
+     "ref": "2:18",
+     "contiene": [
+      "escribe al ángel de la iglesia en Tiatira"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "de su padre",
+    "su padre",
+    "padre",
+    "del padre",
+    "el padre",
+    "de mi padre",
+    "mi padre"
+   ],
+   "mostrar": "De su Padre"
+  }
+ ]
+}

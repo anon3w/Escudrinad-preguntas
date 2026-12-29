@@ -1,0 +1,624 @@
+{
+ "libro": "3 Juan",
+ "nivel": "3 Juan 1",
+ "titulo": "Imita lo bueno",
+ "capitulos": [
+  1
+ ],
+ "preguntas": [
+  {
+   "id": "3JN01-F01",
+   "dif": "facil",
+   "ref": "3 Jn 1:1",
+   "pregunta": "¿A quién escribe el anciano la carta de 3 Juan?",
+   "explicacion": "El anciano dice que lo ama en la verdad.",
+   "verificar": [
+    {
+     "ref": "1:1",
+     "contiene": [
+      "El anciano a Gayo, el amado"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "gayo",
+    "a gayo",
+    "gayo el amado",
+    "a gayo el amado"
+   ],
+   "mostrar": "A Gayo"
+  },
+  {
+   "id": "3JN01-F02",
+   "dif": "facil",
+   "ref": "3 Jn 1:2",
+   "pregunta": "Además de prosperar en todas las cosas, ¿qué desea el anciano que tenga el destinatario de 3 Juan?",
+   "explicacion": "Es el buen deseo con que comienza la carta.",
+   "verificar": [
+    {
+     "ref": "1:2",
+     "contiene": [
+      "y que tengas salud"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "salud",
+    "buena salud",
+    "que tenga salud"
+   ],
+   "mostrar": "Salud"
+  },
+  {
+   "id": "3JN01-F03",
+   "dif": "facil",
+   "ref": "3 Jn 1:4",
+   "pregunta": "En 3 Juan, ¿qué le da al anciano el mayor gozo?",
+   "explicacion": "Lo dice tras recibir buenas noticias.",
+   "verificar": [
+    {
+     "ref": "1:4",
+     "contiene": [
+      "el oír que mis hijos andan en la verdad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Oír que sus hijos andan en la verdad",
+    "Saber que sus hijos vuelven a casa",
+    "Ver que sus hijos enseñan la ley",
+    "Leer que sus hijos tienen paz"
+   ]
+  },
+  {
+   "id": "3JN01-F04",
+   "dif": "facil",
+   "ref": "3 Jn 1:5",
+   "pregunta": "¿Cómo se conduce el destinatario de 3 Juan cuando presta algún servicio a los hermanos?",
+   "explicacion": "El anciano lo elogia por ello.",
+   "verificar": [
+    {
+     "ref": "1:5",
+     "contiene": [
+      "fielmente te conduces cuando prestas algún servicio a los hermanos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "fielmente",
+    "con fidelidad",
+    "fiel"
+   ],
+   "mostrar": "Fielmente"
+  },
+  {
+   "id": "3JN01-F05",
+   "dif": "facil",
+   "ref": "3 Jn 1:6",
+   "pregunta": "¿Qué hará bien en hacer el destinatario de 3 Juan con los hermanos que ha atendido?",
+   "explicacion": "Debe hacerlo como es digno de su servicio a Dios.",
+   "verificar": [
+    {
+     "ref": "1:6",
+     "contiene": [
+      "harás bien en encaminarlos como es digno de su servicio a Dios, para que continúen su viaje"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Encaminarlos en su viaje",
+    "Darles un campo",
+    "Llevarlos ante el gobernador",
+    "Enseñarles un oficio"
+   ]
+  },
+  {
+   "id": "3JN01-F06",
+   "dif": "facil",
+   "ref": "3 Jn 1:7",
+   "pregunta": "En 3 Juan, ¿por amor de qué salieron los hermanos viajeros?",
+   "explicacion": "El anciano lo da como razón para ayudarlos.",
+   "verificar": [
+    {
+     "ref": "1:7",
+     "contiene": [
+      "ellos salieron por amor del nombre de El"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Del nombre de Él",
+    "De su propia ciudad",
+    "De la sabiduría",
+    "De los antepasados"
+   ]
+  },
+  {
+   "id": "3JN01-F07",
+   "dif": "facil",
+   "ref": "3 Jn 1:9",
+   "pregunta": "¿Qué le gusta a Diótrefes, según el anciano?",
+   "explicacion": "Diótrefes tampoco recibe al anciano.",
+   "verificar": [
+    {
+     "ref": "1:9",
+     "contiene": [
+      "al cual le gusta tener el primer lugar entre ellos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tener el primer lugar",
+    "Recibir a los viajeros",
+    "Guardar las ofrendas",
+    "Contar largas historias"
+   ]
+  },
+  {
+   "id": "3JN01-F08",
+   "dif": "facil",
+   "ref": "3 Jn 1:10",
+   "pregunta": "¿Qué hace Diótrefes con los que quieren recibir a los hermanos?",
+   "explicacion": "Primero les prohíbe recibirlos.",
+   "verificar": [
+    {
+     "ref": "1:10",
+     "contiene": [
+      "y los expulsa de la iglesia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los expulsa de la iglesia",
+    "Los entrega a los jueces",
+    "Los envía a otra ciudad",
+    "Los acusa ante el anciano"
+   ]
+  },
+  {
+   "id": "3JN01-F09",
+   "dif": "facil",
+   "ref": "3 Jn 1:11",
+   "pregunta": "Según 3 Juan, ¿de quién es el que hace lo bueno?",
+   "explicacion": "El anciano anima a imitar lo bueno.",
+   "verificar": [
+    {
+     "ref": "1:11",
+     "contiene": [
+      "El que hace lo bueno es de Dios"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "de dios",
+    "dios"
+   ],
+   "mostrar": "De Dios"
+  },
+  {
+   "id": "3JN01-F10",
+   "dif": "facil",
+   "ref": "3 Jn 1:12",
+   "pregunta": "En 3 Juan, ¿de quién dan todos testimonio, y aun la verdad misma?",
+   "explicacion": "El anciano añade también su propio testimonio.",
+   "verificar": [
+    {
+     "ref": "1:12",
+     "contiene": [
+      "Todos dan testimonio de Demetrio, y aun la verdad misma"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "demetrio",
+    "de demetrio"
+   ],
+   "mostrar": "De Demetrio"
+  },
+  {
+   "id": "3JN01-F11",
+   "dif": "facil",
+   "ref": "3 Jn 1:14",
+   "pregunta": "¿Qué espera el anciano que suceda en breve, según 3 Juan?",
+   "explicacion": "Así podrán hablar cara a cara.",
+   "verificar": [
+    {
+     "ref": "1:14",
+     "contiene": [
+      "porque espero verte en breve"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ver al destinatario",
+    "Recibir una carta",
+    "Salir de la prisión",
+    "Celebrar una fiesta"
+   ]
+  },
+  {
+   "id": "3JN01-F12",
+   "dif": "facil",
+   "ref": "3 Jn 1:15",
+   "pregunta": "¿Qué desea el anciano al destinatario en la despedida de 3 Juan?",
+   "explicacion": "Después vienen los saludos.",
+   "verificar": [
+    {
+     "ref": "1:15",
+     "contiene": [
+      "La paz sea contigo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "la paz",
+    "paz",
+    "que la paz sea con el"
+   ],
+   "mostrar": "La paz"
+  },
+  {
+   "id": "3JN01-F13",
+   "dif": "facil",
+   "ref": "3 Jn 1:15",
+   "pregunta": "¿Quiénes envían saludos al final de 3 Juan?",
+   "explicacion": "El anciano pide además que se salude a los que están allí.",
+   "verificar": [
+    {
+     "ref": "1:15",
+     "contiene": [
+      "Los amigos te saludan"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los amigos",
+    "Los profetas",
+    "Los sacerdotes",
+    "Los gobernadores"
+   ]
+  },
+  {
+   "id": "3JN01-D01",
+   "dif": "dificil",
+   "ref": "3 Jn 1:1",
+   "pregunta": "¿En qué ama el anciano al destinatario de 3 Juan, según el primer versículo?",
+   "explicacion": "Lo dice en la primera línea.",
+   "verificar": [
+    {
+     "ref": "1:1",
+     "contiene": [
+      "a quien amo en la verdad"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "en la verdad",
+    "la verdad",
+    "verdad"
+   ],
+   "mostrar": "En la verdad"
+  },
+  {
+   "id": "3JN01-D02",
+   "dif": "dificil",
+   "ref": "3 Jn 1:2",
+   "pregunta": "¿Qué prospera ya en el destinatario de 3 Juan, según el anciano?",
+   "explicacion": "El anciano desea que lo demás vaya igual de bien.",
+   "verificar": [
+    {
+     "ref": "1:2",
+     "contiene": [
+      "así como prospera tu alma"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "su alma",
+    "alma",
+    "el alma"
+   ],
+   "mostrar": "Su alma"
+  },
+  {
+   "id": "3JN01-D03",
+   "dif": "dificil",
+   "ref": "3 Jn 1:2",
+   "pregunta": "¿Con qué palabra se dirige el anciano al destinatario al expresarle sus buenos deseos en 3 Juan?",
+   "explicacion": "La repite otras veces en la carta.",
+   "verificar": [
+    {
+     "ref": "1:2",
+     "contiene": [
+      "Amado, yo deseo que tú seas prosperado"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "amado"
+   ],
+   "mostrar": "Amado"
+  },
+  {
+   "id": "3JN01-D04",
+   "dif": "dificil",
+   "ref": "3 Jn 1:3",
+   "pregunta": "¿Qué sintió el anciano de 3 Juan cuando vinieron los hermanos con noticias?",
+   "explicacion": "Le hablaron bien del destinatario.",
+   "verificar": [
+    {
+     "ref": "1:3",
+     "contiene": [
+      "mucho me regocijé cuando vinieron los hermanos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Mucho regocijo",
+    "Mucho temor",
+    "Mucha tristeza",
+    "Mucho asombro"
+   ]
+  },
+  {
+   "id": "3JN01-D05",
+   "dif": "dificil",
+   "ref": "3 Jn 1:5",
+   "pregunta": "¿A quiénes, especialmente, presta servicio el destinatario de 3 Juan entre los hermanos?",
+   "explicacion": "El anciano destaca este detalle.",
+   "verificar": [
+    {
+     "ref": "1:5",
+     "contiene": [
+      "especialmente a los desconocidos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los desconocidos",
+    "A los ancianos",
+    "A los enfermos",
+    "A los presos"
+   ]
+  },
+  {
+   "id": "3JN01-D06",
+   "dif": "dificil",
+   "ref": "3 Jn 1:6",
+   "pregunta": "En 3 Juan, ¿de qué dieron testimonio los hermanos ante la iglesia?",
+   "explicacion": "Eran los mismos a quienes había atendido.",
+   "verificar": [
+    {
+     "ref": "1:6",
+     "contiene": [
+      "han dado ante la iglesia testimonio de tu amor"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Del amor del destinatario",
+    "De la riqueza del destinatario",
+    "De los sueños del destinatario",
+    "Del linaje del destinatario"
+   ]
+  },
+  {
+   "id": "3JN01-D07",
+   "dif": "dificil",
+   "ref": "3 Jn 1:7",
+   "pregunta": "En 3 Juan, ¿de quiénes no aceptaron nada los hermanos que salieron?",
+   "explicacion": "Por eso el anciano pide acogerlos.",
+   "verificar": [
+    {
+     "ref": "1:7",
+     "contiene": [
+      "sin aceptar nada de los gentiles"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "de los gentiles",
+    "los gentiles",
+    "gentiles"
+   ],
+   "mostrar": "De los gentiles"
+  },
+  {
+   "id": "3JN01-D08",
+   "dif": "dificil",
+   "ref": "3 Jn 1:8",
+   "pregunta": "Según 3 Juan, ¿con qué cooperamos al acoger a los hermanos que salieron?",
+   "explicacion": "El anciano se incluye en ese deber.",
+   "verificar": [
+    {
+     "ref": "1:8",
+     "contiene": [
+      "para que cooperemos con la verdad"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "con la verdad",
+    "la verdad",
+    "verdad"
+   ],
+   "mostrar": "Con la verdad"
+  },
+  {
+   "id": "3JN01-D09",
+   "dif": "dificil",
+   "ref": "3 Jn 1:9",
+   "pregunta": "En 3 Juan, ¿a quién dice el anciano que ha escrito, aparte del destinatario?",
+   "explicacion": "Diótrefes se le oponía allí.",
+   "verificar": [
+    {
+     "ref": "1:9",
+     "contiene": [
+      "Yo he escrito a la iglesia"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "a la iglesia",
+    "la iglesia",
+    "iglesia"
+   ],
+   "mostrar": "A la iglesia"
+  },
+  {
+   "id": "3JN01-D10",
+   "dif": "dificil",
+   "ref": "3 Jn 1:10",
+   "pregunta": "¿Con qué clase de palabras parlotea Diótrefes contra el anciano?",
+   "explicacion": "No se contenta solo con hablar.",
+   "verificar": [
+    {
+     "ref": "1:10",
+     "contiene": [
+      "parloteando con palabras malignas contra nosotros"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "malignas",
+    "con palabras malignas",
+    "palabras malignas"
+   ],
+   "mostrar": "Malignas"
+  },
+  {
+   "id": "3JN01-D11",
+   "dif": "dificil",
+   "ref": "3 Jn 1:10",
+   "pregunta": "¿Qué hará el anciano, si va, con respecto a Diótrefes?",
+   "explicacion": "El anciano no deja pasar su conducta.",
+   "verificar": [
+    {
+     "ref": "1:10",
+     "contiene": [
+      "si yo fuere, recordaré las obras que hace"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Recordará las obras que hace",
+    "Le pedirá que lo acompañe",
+    "Le entregará otra carta",
+    "Escuchará sus quejas"
+   ]
+  },
+  {
+   "id": "3JN01-D12",
+   "dif": "dificil",
+   "ref": "3 Jn 1:11",
+   "pregunta": "¿Qué dice 3 Juan del que hace lo malo?",
+   "explicacion": "Lo contrapone al que hace lo bueno.",
+   "verificar": [
+    {
+     "ref": "1:11",
+     "contiene": [
+      "el que hace lo malo, no ha visto a Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que no ha visto a Dios",
+    "Que no ha leído la ley",
+    "Que no ha oído a los profetas",
+    "Que no ha entrado en la iglesia"
+   ]
+  },
+  {
+   "id": "3JN01-D13",
+   "dif": "dificil",
+   "ref": "3 Jn 1:12",
+   "pregunta": "En 3 Juan, ¿cómo saben los lectores que es el testimonio del anciano?",
+   "explicacion": "El anciano apela a lo que ellos ya saben.",
+   "verificar": [
+    {
+     "ref": "1:12",
+     "contiene": [
+      "vosotros sabéis que nuestro testimonio es verdadero"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "verdadero",
+    "es verdadero"
+   ],
+   "mostrar": "Verdadero"
+  },
+  {
+   "id": "3JN01-D14",
+   "dif": "dificil",
+   "ref": "3 Jn 1:13",
+   "pregunta": "¿Con qué dos cosas no quiere el anciano escribir lo que le queda por decir en 3 Juan?",
+   "explicacion": "Prefiere hablarlo en persona.",
+   "verificar": [
+    {
+     "ref": "1:13",
+     "contiene": [
+      "no quiero escribírtelas con tinta y pluma"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tinta pluma",
+    "tinta y pluma",
+    "con tinta y pluma",
+    "la tinta y la pluma"
+   ],
+   "mostrar": "Tinta y pluma",
+   "conjunto": true
+  },
+  {
+   "id": "3JN01-D15",
+   "dif": "dificil",
+   "ref": "3 Jn 1:15",
+   "pregunta": "¿Cómo pide el anciano que se dé su saludo al final de 3 Juan?",
+   "explicacion": "Son las últimas palabras de la carta.",
+   "verificar": [
+    {
+     "ref": "1:15",
+     "contiene": [
+      "a cada uno en particular"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A cada uno en particular",
+    "A todos a la vez",
+    "Con ósculo santo",
+    "Por medio de una carta"
+   ]
+  }
+ ]
+}

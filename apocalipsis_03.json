@@ -1,0 +1,1135 @@
+{
+ "libro": "Apocalipsis",
+ "nivel": "Apocalipsis 3",
+ "titulo": "Cartas a tres iglesias",
+ "capitulos": [
+  3
+ ],
+ "preguntas": [
+  {
+   "id": "AP03-F01",
+   "dif": "facil",
+   "ref": "Ap 3:1",
+   "pregunta": "¿A quién se manda escribir en la iglesia en Sardis?",
+   "explicacion": "Así comienza también cada una de las otras cartas del capítulo.",
+   "verificar": [
+    {
+     "ref": "3:1",
+     "contiene": [
+      "Escribe al ángel de la iglesia en Sardis"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al ángel",
+    "Al obispo",
+    "Al profeta",
+    "Al diácono"
+   ]
+  },
+  {
+   "id": "AP03-F02",
+   "dif": "facil",
+   "ref": "Ap 3:1",
+   "pregunta": "¿De qué tiene nombre la iglesia en Sardis, según su carta?",
+   "explicacion": "Se lo dice el que conoce sus obras.",
+   "verificar": [
+    {
+     "ref": "3:1",
+     "contiene": [
+      "la iglesia en Sardis",
+      "tienes nombre de que vives, y estás muerto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De que vive",
+    "De que ama",
+    "De que vence",
+    "De que espera"
+   ]
+  },
+  {
+   "id": "AP03-F03",
+   "dif": "facil",
+   "ref": "Ap 3:3",
+   "pregunta": "¿Como qué vendrá sobre la iglesia en Sardis el que le habla, si ella no vela?",
+   "explicacion": "La carta la llama a velar.",
+   "verificar": [
+    {
+     "ref": "3:3",
+     "contiene": [
+      "si no velas, vendré sobre ti como ladrón"
+     ]
+    },
+    {
+     "ref": "3:1",
+     "contiene": [
+      "la iglesia en Sardis"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "como ladron",
+    "ladron",
+    "un ladron",
+    "como un ladron",
+    "el ladron",
+    "como el ladron"
+   ],
+   "mostrar": "Como ladrón"
+  },
+  {
+   "id": "AP03-F04",
+   "dif": "facil",
+   "ref": "Ap 3:4",
+   "pregunta": "¿Qué no han manchado unas pocas personas de la iglesia en Sardis?",
+   "explicacion": "La carta habla bien de esas pocas personas.",
+   "verificar": [
+    {
+     "ref": "3:4",
+     "contiene": [
+      "unas pocas personas en Sardis que no han manchado sus vestiduras"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sus vestiduras",
+    "Sus manos",
+    "Sus labios",
+    "Sus altares"
+   ]
+  },
+  {
+   "id": "AP03-F05",
+   "dif": "facil",
+   "ref": "Ap 3:5",
+   "pregunta": "En la carta a la iglesia en Sardis, ¿de qué color será vestido el que venciere?",
+   "explicacion": "Es una de las promesas de esta carta.",
+   "verificar": [
+    {
+     "ref": "3:5",
+     "contiene": [
+      "El que venciere será vestido de vestiduras blancas"
+     ]
+    },
+    {
+     "ref": "3:1",
+     "contiene": [
+      "la iglesia en Sardis"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "blanco",
+    "de blanco",
+    "blanca",
+    "blancas",
+    "color blanco",
+    "el blanco",
+    "de color blanco"
+   ],
+   "mostrar": "Blanco"
+  },
+  {
+   "id": "AP03-F06",
+   "dif": "facil",
+   "ref": "Ap 3:5",
+   "pregunta": "En la carta a la iglesia en Sardis, ¿de qué libro no será borrado el nombre del que venciere?",
+   "explicacion": "Es una promesa del que habla en la carta.",
+   "verificar": [
+    {
+     "ref": "3:5",
+     "contiene": [
+      "no borraré su nombre del libro de la vida"
+     ]
+    },
+    {
+     "ref": "3:1",
+     "contiene": [
+      "la iglesia en Sardis"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Del libro de la vida",
+    "Del libro de la ley",
+    "Del libro de los reyes",
+    "Del libro del pacto"
+   ]
+  },
+  {
+   "id": "AP03-F07",
+   "dif": "facil",
+   "ref": "Ap 3:7",
+   "pregunta": "¿De quién es la llave que tiene el que habla a la iglesia en Filadelfia?",
+   "explicacion": "Es parte de su presentación al comienzo de la carta.",
+   "verificar": [
+    {
+     "ref": "3:7",
+     "contiene": [
+      "la iglesia en Filadelfia",
+      "el que tiene la llave de David"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "de david",
+    "david",
+    "del rey david",
+    "rey david",
+    "el rey david"
+   ],
+   "mostrar": "De David"
+  },
+  {
+   "id": "AP03-F08",
+   "dif": "facil",
+   "ref": "Ap 3:8",
+   "pregunta": "¿Qué ha puesto delante de la iglesia en Filadelfia el que le habla?",
+   "explicacion": "El que le habla dice que nadie la puede cerrar.",
+   "verificar": [
+    {
+     "ref": "3:8",
+     "contiene": [
+      "he puesto delante de ti una puerta abierta"
+     ]
+    },
+    {
+     "ref": "3:7",
+     "contiene": [
+      "la iglesia en Filadelfia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Una puerta abierta",
+    "Una mesa servida",
+    "Una lámpara encendida",
+    "Una piedra labrada"
+   ]
+  },
+  {
+   "id": "AP03-F09",
+   "dif": "facil",
+   "ref": "Ap 3:10",
+   "pregunta": "¿De qué hora será guardada la iglesia en Filadelfia?",
+   "explicacion": "La razón es que ella ha guardado la palabra de su paciencia.",
+   "verificar": [
+    {
+     "ref": "3:10",
+     "contiene": [
+      "yo también te guardaré de la hora de la prueba"
+     ]
+    },
+    {
+     "ref": "3:7",
+     "contiene": [
+      "la iglesia en Filadelfia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De la hora de la prueba",
+    "De la hora de la siega",
+    "De la hora de la oración",
+    "De la hora de la cena"
+   ]
+  },
+  {
+   "id": "AP03-F10",
+   "dif": "facil",
+   "ref": "Ap 3:11",
+   "pregunta": "En la carta a la iglesia en Filadelfia, ¿cuándo dice que viene el que habla?",
+   "explicacion": "Junto a este anuncio le manda retener lo que tiene.",
+   "verificar": [
+    {
+     "ref": "3:11",
+     "contiene": [
+      "He aquí, yo vengo pronto"
+     ]
+    },
+    {
+     "ref": "3:7",
+     "contiene": [
+      "la iglesia en Filadelfia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Pronto",
+    "Al tercer día",
+    "Al caer la tarde",
+    "Después de diez días"
+   ]
+  },
+  {
+   "id": "AP03-F11",
+   "dif": "facil",
+   "ref": "Ap 3:11",
+   "pregunta": "La iglesia en Filadelfia debe retener lo que tiene. ¿Qué es lo que ninguno ha de tomarle?",
+   "explicacion": "Por eso se le manda retener lo que ya tiene.",
+   "verificar": [
+    {
+     "ref": "3:11",
+     "contiene": [
+      "retén lo que tienes, para que ninguno tome tu corona"
+     ]
+    },
+    {
+     "ref": "3:7",
+     "contiene": [
+      "la iglesia en Filadelfia"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "su corona",
+    "corona",
+    "la corona",
+    "tu corona"
+   ],
+   "mostrar": "Su corona"
+  },
+  {
+   "id": "AP03-F12",
+   "dif": "facil",
+   "ref": "Ap 3:12",
+   "pregunta": "En la carta a la iglesia en Filadelfia, ¿qué será hecho en el templo de Dios el que venciere?",
+   "explicacion": "Es una promesa para el que venciere.",
+   "verificar": [
+    {
+     "ref": "3:12",
+     "contiene": [
+      "Al que venciere, yo lo haré columna en el templo de mi Dios"
+     ]
+    },
+    {
+     "ref": "3:7",
+     "contiene": [
+      "la iglesia en Filadelfia"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "columna",
+    "una columna",
+    "la columna"
+   ],
+   "mostrar": "Columna"
+  },
+  {
+   "id": "AP03-F13",
+   "dif": "facil",
+   "ref": "Ap 3:16",
+   "pregunta": "¿Cómo es la iglesia en Laodicea, ya que no es fría ni caliente?",
+   "explicacion": "El que le habla conoce sus obras.",
+   "verificar": [
+    {
+     "ref": "3:16",
+     "contiene": [
+      "por cuanto eres tibio, y no frío ni caliente"
+     ]
+    },
+    {
+     "ref": "3:14",
+     "contiene": [
+      "la iglesia en Laodicea"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tibia",
+    "tibio",
+    "es tibia",
+    "es tibio"
+   ],
+   "mostrar": "Tibia"
+  },
+  {
+   "id": "AP03-F14",
+   "dif": "facil",
+   "ref": "Ap 3:16",
+   "pregunta": "¿Qué dice que hará con la iglesia en Laodicea el que le habla, por no ser fría ni caliente?",
+   "explicacion": "Es la advertencia de esta carta.",
+   "verificar": [
+    {
+     "ref": "3:16",
+     "contiene": [
+      "no frío ni caliente, te vomitaré de mi boca"
+     ]
+    },
+    {
+     "ref": "3:14",
+     "contiene": [
+      "la iglesia en Laodicea"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Vomitarla de su boca",
+    "Borrarla de su libro",
+    "Echarla de su templo",
+    "Apartarla de su mesa"
+   ]
+  },
+  {
+   "id": "AP03-F15",
+   "dif": "facil",
+   "ref": "Ap 3:17",
+   "pregunta": "¿Qué dice de sí misma la iglesia en Laodicea?",
+   "explicacion": "El que le habla la ve de otra manera.",
+   "verificar": [
+    {
+     "ref": "3:17",
+     "contiene": [
+      "Porque tú dices: Yo soy rico"
+     ]
+    },
+    {
+     "ref": "3:14",
+     "contiene": [
+      "la iglesia en Laodicea"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que es rica",
+    "Que es sabia",
+    "Que es libre",
+    "Que es fiel"
+   ]
+  },
+  {
+   "id": "AP03-F16",
+   "dif": "facil",
+   "ref": "Ap 3:18",
+   "pregunta": "¿Qué metal refinado en fuego se aconseja comprar a la iglesia en Laodicea?",
+   "explicacion": "Debe comprarlo del mismo que le habla.",
+   "verificar": [
+    {
+     "ref": "3:18",
+     "contiene": [
+      "que de mí compres oro refinado en fuego"
+     ]
+    },
+    {
+     "ref": "3:14",
+     "contiene": [
+      "la iglesia en Laodicea"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "oro",
+    "el oro"
+   ],
+   "mostrar": "Oro"
+  },
+  {
+   "id": "AP03-F17",
+   "dif": "facil",
+   "ref": "Ap 3:19",
+   "pregunta": "En la carta a la iglesia en Laodicea, ¿a quiénes reprende y castiga el que habla?",
+   "explicacion": "Después llama a esa iglesia a arrepentirse.",
+   "verificar": [
+    {
+     "ref": "3:19",
+     "contiene": [
+      "Yo reprendo y castigo a todos los que amo"
+     ]
+    },
+    {
+     "ref": "3:14",
+     "contiene": [
+      "la iglesia en Laodicea"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A todos los que ama",
+    "A todos los que huyen",
+    "A todos los que callan",
+    "A todos los que dudan"
+   ]
+  },
+  {
+   "id": "AP03-F18",
+   "dif": "facil",
+   "ref": "Ap 3:20",
+   "pregunta": "En la carta a la iglesia en Laodicea, ¿dónde está el que habla mientras llama?",
+   "explicacion": "Habla de lo que hará con quien oiga su voz.",
+   "verificar": [
+    {
+     "ref": "3:20",
+     "contiene": [
+      "yo estoy a la puerta y llamo"
+     ]
+    },
+    {
+     "ref": "3:14",
+     "contiene": [
+      "la iglesia en Laodicea"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "a la puerta",
+    "puerta",
+    "la puerta",
+    "en la puerta",
+    "ante la puerta",
+    "junto a la puerta"
+   ],
+   "mostrar": "A la puerta"
+  },
+  {
+   "id": "AP03-F19",
+   "dif": "facil",
+   "ref": "Ap 3:20",
+   "pregunta": "En la carta a la iglesia en Laodicea, ¿qué hará el que llama con quien oiga su voz y le abra?",
+   "explicacion": "Antes dice que entrará a él.",
+   "verificar": [
+    {
+     "ref": "3:20",
+     "contiene": [
+      "entraré a él, y cenaré con él, y él conmigo"
+     ]
+    },
+    {
+     "ref": "3:14",
+     "contiene": [
+      "la iglesia en Laodicea"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cenará con él",
+    "Caminará con él",
+    "Orará con él",
+    "Velará con él"
+   ]
+  },
+  {
+   "id": "AP03-F20",
+   "dif": "facil",
+   "ref": "Ap 3:21",
+   "pregunta": "En la carta a la iglesia en Laodicea, ¿dónde se sentará el que venciere?",
+   "explicacion": "Es la promesa de esta carta para el que venciere.",
+   "verificar": [
+    {
+     "ref": "3:21",
+     "contiene": [
+      "Al que venciere, le daré que se siente conmigo en mi trono"
+     ]
+    },
+    {
+     "ref": "3:14",
+     "contiene": [
+      "la iglesia en Laodicea"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el trono del que habla",
+    "En la silla de los ancianos",
+    "En la puerta de la ciudad",
+    "En el atrio del templo"
+   ]
+  },
+  {
+   "id": "AP03-D01",
+   "dif": "dificil",
+   "ref": "Ap 3:1",
+   "pregunta": "En la carta a la iglesia en Sardis, ¿qué tiene el que habla, además de los siete espíritus de Dios?",
+   "explicacion": "Con esas palabras se presenta en la carta.",
+   "verificar": [
+    {
+     "ref": "3:1",
+     "contiene": [
+      "la iglesia en Sardis",
+      "El que tiene los siete espíritus de Dios, y las siete estrellas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las siete estrellas",
+    "Las siete trompetas",
+    "Las siete copas",
+    "Las siete coronas"
+   ]
+  },
+  {
+   "id": "AP03-D02",
+   "dif": "dificil",
+   "ref": "Ap 3:2",
+   "pregunta": "¿Qué debe hacer la iglesia en Sardis con las otras cosas que están para morir?",
+   "explicacion": "También se le manda ser vigilante.",
+   "verificar": [
+    {
+     "ref": "3:2",
+     "contiene": [
+      "afirma las otras cosas que están para morir"
+     ]
+    },
+    {
+     "ref": "3:1",
+     "contiene": [
+      "la iglesia en Sardis"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Afirmarlas",
+    "Abandonarlas",
+    "Repartirlas",
+    "Esconderlas"
+   ]
+  },
+  {
+   "id": "AP03-D03",
+   "dif": "dificil",
+   "ref": "Ap 3:2",
+   "pregunta": "¿Qué no ha sido hallado perfecto delante de Dios en la iglesia en Sardis?",
+   "explicacion": "Por eso la carta la llama a ser vigilante.",
+   "verificar": [
+    {
+     "ref": "3:2",
+     "contiene": [
+      "no he hallado tus obras perfectas delante de Dios"
+     ]
+    },
+    {
+     "ref": "3:1",
+     "contiene": [
+      "la iglesia en Sardis"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sus obras",
+    "Sus ofrendas",
+    "Sus oraciones",
+    "Sus ayunos"
+   ]
+  },
+  {
+   "id": "AP03-D04",
+   "dif": "dificil",
+   "ref": "Ap 3:3",
+   "pregunta": "¿De qué debe acordarse la iglesia en Sardis?",
+   "explicacion": "Debe guardarlo y arrepentirse.",
+   "verificar": [
+    {
+     "ref": "3:3",
+     "contiene": [
+      "Acuérdate, pues, de lo que has recibido y oído"
+     ]
+    },
+    {
+     "ref": "3:1",
+     "contiene": [
+      "la iglesia en Sardis"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De lo que ha recibido y oído",
+    "De lo que ha sembrado y segado",
+    "De lo que ha perdido y hallado",
+    "De lo que ha prometido y dado"
+   ]
+  },
+  {
+   "id": "AP03-D05",
+   "dif": "dificil",
+   "ref": "Ap 3:3",
+   "pregunta": "¿Qué no sabrá la iglesia en Sardis si no vela?",
+   "explicacion": "Es la advertencia para el caso de que no vele.",
+   "verificar": [
+    {
+     "ref": "3:3",
+     "contiene": [
+      "no sabrás a qué hora vendré sobre ti"
+     ]
+    },
+    {
+     "ref": "3:1",
+     "contiene": [
+      "la iglesia en Sardis"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A qué hora vendrá sobre ella el que le habla",
+    "Por qué camino vendrá sobre ella el que le habla",
+    "Con cuántos vendrá sobre ella el que le habla",
+    "Desde qué ciudad vendrá sobre ella el que le habla"
+   ]
+  },
+  {
+   "id": "AP03-D06",
+   "dif": "dificil",
+   "ref": "Ap 3:4",
+   "pregunta": "¿Por qué andarán con el que habla unas pocas personas de la iglesia en Sardis?",
+   "explicacion": "La carta las distingue dentro de esa iglesia.",
+   "verificar": [
+    {
+     "ref": "3:4",
+     "contiene": [
+      "unas pocas personas en Sardis",
+      "andarán conmigo en vestiduras blancas, porque son dignas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque son dignas",
+    "Porque son sabias",
+    "Porque son ancianas",
+    "Porque son pobres"
+   ]
+  },
+  {
+   "id": "AP03-D07",
+   "dif": "dificil",
+   "ref": "Ap 3:5",
+   "pregunta": "En la carta a la iglesia en Sardis, el que habla confesará el nombre del que venciere delante de su Padre y ¿delante de quiénes más?",
+   "explicacion": "Es una de las promesas para el que venciere.",
+   "verificar": [
+    {
+     "ref": "3:5",
+     "contiene": [
+      "confesaré su nombre delante de mi Padre, y delante de sus ángeles"
+     ]
+    },
+    {
+     "ref": "3:1",
+     "contiene": [
+      "la iglesia en Sardis"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sus angeles",
+    "angeles",
+    "los angeles",
+    "de sus angeles",
+    "de los angeles",
+    "delante de sus angeles",
+    "delante de los angeles",
+    "los angeles de su padre",
+    "los angeles del padre"
+   ],
+   "mostrar": "Sus ángeles"
+  },
+  {
+   "id": "AP03-D08",
+   "dif": "dificil",
+   "ref": "Ap 3:7",
+   "pregunta": "¿Con qué dos nombres se presenta el que habla a la iglesia en Filadelfia?",
+   "explicacion": "También dice que cuando él cierra, ninguno abre.",
+   "verificar": [
+    {
+     "ref": "3:7",
+     "contiene": [
+      "la iglesia en Filadelfia: Esto dice el Santo, el Verdadero"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El Santo, el Verdadero",
+    "El Justo, el Poderoso",
+    "El Fuerte, el Admirable",
+    "El Pastor, el Maestro"
+   ]
+  },
+  {
+   "id": "AP03-D09",
+   "dif": "dificil",
+   "ref": "Ap 3:8",
+   "pregunta": "¿Qué tiene en poca cantidad la iglesia en Filadelfia?",
+   "explicacion": "Aun así, ha guardado la palabra del que le habla.",
+   "verificar": [
+    {
+     "ref": "3:8",
+     "contiene": [
+      "aunque tienes poca fuerza"
+     ]
+    },
+    {
+     "ref": "3:7",
+     "contiene": [
+      "la iglesia en Filadelfia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Fuerza",
+    "Harina",
+    "Tierra",
+    "Aceite"
+   ]
+  },
+  {
+   "id": "AP03-D10",
+   "dif": "dificil",
+   "ref": "Ap 3:8",
+   "pregunta": "El que habla a la iglesia en Filadelfia dice que ella no ha negado algo suyo. ¿Qué es?",
+   "explicacion": "También dice que conoce sus obras.",
+   "verificar": [
+    {
+     "ref": "3:8",
+     "contiene": [
+      "no has negado mi nombre"
+     ]
+    },
+    {
+     "ref": "3:7",
+     "contiene": [
+      "la iglesia en Filadelfia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su nombre",
+    "Su venida",
+    "Su poder",
+    "Su reino"
+   ]
+  },
+  {
+   "id": "AP03-D11",
+   "dif": "dificil",
+   "ref": "Ap 3:9",
+   "pregunta": "En la carta a la iglesia en Filadelfia, ¿qué reconocerán los que vengan y se postren a los pies de ella?",
+   "explicacion": "El que habla dice que él hará que vengan.",
+   "verificar": [
+    {
+     "ref": "3:9",
+     "contiene": [
+      "se postren a tus pies, y reconozcan que yo te he amado"
+     ]
+    },
+    {
+     "ref": "3:7",
+     "contiene": [
+      "la iglesia en Filadelfia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que el que habla la ha amado",
+    "Que el que habla la ha enviado",
+    "Que el que habla la ha sanado",
+    "Que el que habla la ha llamado"
+   ]
+  },
+  {
+   "id": "AP03-D12",
+   "dif": "dificil",
+   "ref": "Ap 3:10",
+   "pregunta": "La iglesia en Filadelfia será guardada de cierta hora. ¿Sobre qué ha de venir esa hora?",
+   "explicacion": "Alcanzará a los que moran sobre la tierra.",
+   "verificar": [
+    {
+     "ref": "3:10",
+     "contiene": [
+      "que ha de venir sobre el mundo entero"
+     ]
+    },
+    {
+     "ref": "3:7",
+     "contiene": [
+      "la iglesia en Filadelfia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sobre el mundo entero",
+    "Sobre las islas del mar",
+    "Sobre las siete iglesias",
+    "Sobre los montes de Judá"
+   ]
+  },
+  {
+   "id": "AP03-D13",
+   "dif": "dificil",
+   "ref": "Ap 3:12",
+   "pregunta": "En la carta a la iglesia en Filadelfia, ¿cómo se llama la ciudad de Dios que desciende del cielo?",
+   "explicacion": "Su nombre será escrito sobre el que venciere.",
+   "verificar": [
+    {
+     "ref": "3:12",
+     "contiene": [
+      "la ciudad de mi Dios, la nueva Jerusalén, la cual desciende del cielo"
+     ]
+    },
+    {
+     "ref": "3:7",
+     "contiene": [
+      "la iglesia en Filadelfia"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "nueva jerusalen",
+    "la nueva jerusalen",
+    "jerusalen",
+    "jerusalen la nueva"
+   ],
+   "mostrar": "Nueva Jerusalén"
+  },
+  {
+   "id": "AP03-D14",
+   "dif": "dificil",
+   "ref": "Ap 3:12",
+   "pregunta": "En la carta a la iglesia en Filadelfia, ¿qué se promete al que venciere acerca del templo de Dios?",
+   "explicacion": "También se escribirán nombres sobre él.",
+   "verificar": [
+    {
+     "ref": "3:12",
+     "contiene": [
+      "en el templo de mi Dios, y nunca más saldrá de allí"
+     ]
+    },
+    {
+     "ref": "3:7",
+     "contiene": [
+      "la iglesia en Filadelfia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que nunca más saldrá de allí",
+    "Que entrará una vez al año",
+    "Que abrirá allí las puertas",
+    "Que encenderá allí las lámparas"
+   ]
+  },
+  {
+   "id": "AP03-D15",
+   "dif": "dificil",
+   "ref": "Ap 3:14",
+   "pregunta": "¿Con cuál de estos nombres se presenta el que habla a la iglesia en Laodicea?",
+   "explicacion": "Lo dice al comienzo de la carta.",
+   "verificar": [
+    {
+     "ref": "3:14",
+     "contiene": [
+      "la iglesia en Laodicea: He aquí el Amén"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El Amén",
+    "El Escogido",
+    "El Consolador",
+    "El Nazareno"
+   ]
+  },
+  {
+   "id": "AP03-D16",
+   "dif": "dificil",
+   "ref": "Ap 3:14",
+   "pregunta": "El que habla a la iglesia en Laodicea se presenta como testigo. ¿Con qué dos palabras se describe a ese testigo?",
+   "explicacion": "Así se presenta antes de decir que conoce sus obras.",
+   "verificar": [
+    {
+     "ref": "3:14",
+     "contiene": [
+      "la iglesia en Laodicea",
+      "el testigo fiel y verdadero"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "fiel verdadero",
+    "fiel y verdadero",
+    "el fiel y el verdadero"
+   ],
+   "mostrar": "Fiel y verdadero",
+   "conjunto": true
+  },
+  {
+   "id": "AP03-D17",
+   "dif": "dificil",
+   "ref": "Ap 3:17",
+   "pregunta": "¿De qué dice tener necesidad la iglesia en Laodicea?",
+   "explicacion": "El que le habla le muestra que no conoce su verdadero estado.",
+   "verificar": [
+    {
+     "ref": "3:17",
+     "contiene": [
+      "de ninguna cosa tengo necesidad"
+     ]
+    },
+    {
+     "ref": "3:14",
+     "contiene": [
+      "la iglesia en Laodicea"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De ninguna cosa",
+    "De más tiempo",
+    "De buenos maestros",
+    "De mucha ayuda"
+   ]
+  },
+  {
+   "id": "AP03-D18",
+   "dif": "dificil",
+   "ref": "Ap 3:17",
+   "pregunta": "¿Qué es la iglesia en Laodicea sin saberlo, además de desventurada, pobre, ciega y desnuda?",
+   "explicacion": "Lo que dice de sí misma es muy distinto.",
+   "verificar": [
+    {
+     "ref": "3:17",
+     "contiene": [
+      "no sabes que tú eres un desventurado, miserable, pobre, ciego y desnudo"
+     ]
+    },
+    {
+     "ref": "3:14",
+     "contiene": [
+      "la iglesia en Laodicea"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Miserable",
+    "Mentirosa",
+    "Cobarde",
+    "Ladrona"
+   ]
+  },
+  {
+   "id": "AP03-D19",
+   "dif": "dificil",
+   "ref": "Ap 3:18",
+   "pregunta": "¿Con qué se aconseja a la iglesia en Laodicea que unja sus ojos?",
+   "explicacion": "El propósito es que vea.",
+   "verificar": [
+    {
+     "ref": "3:18",
+     "contiene": [
+      "unge tus ojos con colirio, para que veas"
+     ]
+    },
+    {
+     "ref": "3:14",
+     "contiene": [
+      "la iglesia en Laodicea"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "con colirio",
+    "colirio",
+    "el colirio",
+    "con el colirio"
+   ],
+   "mostrar": "Con colirio"
+  },
+  {
+   "id": "AP03-D20",
+   "dif": "dificil",
+   "ref": "Ap 3:19",
+   "pregunta": "¿Qué se manda ser a la iglesia en Laodicea, además de arrepentirse?",
+   "explicacion": "El mandato viene tras hablar de reprensión y castigo.",
+   "verificar": [
+    {
+     "ref": "3:19",
+     "contiene": [
+      "sé, pues, celoso, y arrepiéntete"
+     ]
+    },
+    {
+     "ref": "3:14",
+     "contiene": [
+      "la iglesia en Laodicea"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Celosa",
+    "Humilde",
+    "Generosa",
+    "Paciente"
+   ]
+  },
+  {
+   "id": "AP03-D21",
+   "dif": "dificil",
+   "ref": "Ap 3:21",
+   "pregunta": "En la carta a la iglesia en Laodicea, ¿con quién dice haberse sentado el que habla, después de haber vencido?",
+   "explicacion": "Lo compara con lo que dará al que venciere.",
+   "verificar": [
+    {
+     "ref": "3:21",
+     "contiene": [
+      "así como yo he vencido, y me he sentado con mi Padre en su trono"
+     ]
+    },
+    {
+     "ref": "3:14",
+     "contiene": [
+      "la iglesia en Laodicea"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "con su padre",
+    "su padre",
+    "con mi padre",
+    "mi padre",
+    "padre",
+    "el padre",
+    "con el padre"
+   ],
+   "mostrar": "Con su Padre"
+  }
+ ]
+}

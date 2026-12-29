@@ -1,0 +1,927 @@
+{
+ "libro": "Judas",
+ "nivel": "Judas 1",
+ "titulo": "Advertencia y alabanza",
+ "capitulos": [
+  1
+ ],
+ "preguntas": [
+  {
+   "id": "JUD01-F01",
+   "dif": "facil",
+   "ref": "Jud 1:1",
+   "pregunta": "¿De quién es hermano Judas, el autor de la carta?",
+   "explicacion": "Así se presenta en el saludo.",
+   "verificar": [
+    {
+     "ref": "1:1",
+     "contiene": [
+      "Judas, siervo de Jesucristo, y hermano de Jacobo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "de jacobo",
+    "jacobo"
+   ],
+   "mostrar": "De Jacobo"
+  },
+  {
+   "id": "JUD01-F02",
+   "dif": "facil",
+   "ref": "Jud 1:3",
+   "pregunta": "¿Por qué cosa, dada una vez a los santos, deben contender ardientemente los lectores de Judas?",
+   "explicacion": "A esto los exhorta Judas en su carta.",
+   "verificar": [
+    {
+     "ref": "1:3",
+     "contiene": [
+      "que contendáis ardientemente por la fe"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "por la fe",
+    "la fe",
+    "fe"
+   ],
+   "mostrar": "Por la fe"
+  },
+  {
+   "id": "JUD01-F03",
+   "dif": "facil",
+   "ref": "Jud 1:4",
+   "pregunta": "¿Cómo han entrado los hombres impíos de los que avisa Judas?",
+   "explicacion": "Por eso Judas ve necesario escribir.",
+   "verificar": [
+    {
+     "ref": "1:4",
+     "contiene": [
+      "algunos hombres han entrado encubiertamente"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Encubiertamente",
+    "Por la fuerza",
+    "Pagando dinero",
+    "Con cartas de los apóstoles"
+   ]
+  },
+  {
+   "id": "JUD01-F04",
+   "dif": "facil",
+   "ref": "Jud 1:5",
+   "pregunta": "¿De qué tierra sacó el Señor al pueblo, según recuerda Judas?",
+   "explicacion": "Judas lo recuerda como algo ya sabido.",
+   "verificar": [
+    {
+     "ref": "1:5",
+     "contiene": [
+      "habiendo salvado al pueblo sacándolo de Egipto"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "egipto",
+    "de egipto",
+    "la tierra de egipto",
+    "de la tierra de egipto"
+   ],
+   "mostrar": "De Egipto"
+  },
+  {
+   "id": "JUD01-F05",
+   "dif": "facil",
+   "ref": "Jud 1:6",
+   "pregunta": "¿Quiénes abandonaron su propia morada, según Judas?",
+   "explicacion": "Tampoco guardaron su dignidad.",
+   "verificar": [
+    {
+     "ref": "1:6",
+     "contiene": [
+      "Y a los ángeles que no guardaron su dignidad, sino que abandonaron su propia morada"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "los angeles",
+    "angeles",
+    "unos angeles",
+    "algunos angeles"
+   ],
+   "mostrar": "Los ángeles"
+  },
+  {
+   "id": "JUD01-F06",
+   "dif": "facil",
+   "ref": "Jud 1:7",
+   "pregunta": "¿Qué dos ciudades nombra Judas como puestas por ejemplo?",
+   "explicacion": "Judas menciona también a las ciudades vecinas.",
+   "verificar": [
+    {
+     "ref": "1:7",
+     "contiene": [
+      "como Sodoma y Gomorra y las ciudades vecinas",
+      "fueron puestas por ejemplo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sodoma gomorra",
+    "sodoma y gomorra"
+   ],
+   "mostrar": "Sodoma y Gomorra",
+   "conjunto": true
+  },
+  {
+   "id": "JUD01-F07",
+   "dif": "facil",
+   "ref": "Jud 1:9",
+   "pregunta": "¿Con quién contendía el arcángel Miguel, según Judas?",
+   "explicacion": "Judas cuenta la disputa entre ambos.",
+   "verificar": [
+    {
+     "ref": "1:9",
+     "contiene": [
+      "cuando el arcángel Miguel contendía con el diablo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "con el diablo",
+    "el diablo",
+    "diablo"
+   ],
+   "mostrar": "Con el diablo"
+  },
+  {
+   "id": "JUD01-F08",
+   "dif": "facil",
+   "ref": "Jud 1:9",
+   "pregunta": "¿Por el cuerpo de quién disputaba el arcángel Miguel, según Judas?",
+   "explicacion": "Judas contrapone la actitud de Miguel a la de los que blasfeman.",
+   "verificar": [
+    {
+     "ref": "1:9",
+     "contiene": [
+      "disputando con él por el cuerpo de Moisés"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "moises",
+    "de moises",
+    "por el de moises",
+    "el de moises",
+    "el cuerpo de moises",
+    "por el cuerpo de moises"
+   ],
+   "mostrar": "De Moisés"
+  },
+  {
+   "id": "JUD01-F09",
+   "dif": "facil",
+   "ref": "Jud 1:11",
+   "pregunta": "¿El camino de quién han seguido los impíos, según Judas?",
+   "explicacion": "Judas empieza esta frase con un «¡Ay de ellos!».",
+   "verificar": [
+    {
+     "ref": "1:11",
+     "contiene": [
+      "han seguido el camino de Caín"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cain",
+    "de cain",
+    "el de cain",
+    "el camino de cain"
+   ],
+   "mostrar": "De Caín"
+  },
+  {
+   "id": "JUD01-F10",
+   "dif": "facil",
+   "ref": "Jud 1:12",
+   "pregunta": "¿Qué les falta a las nubes con que Judas compara a los impíos?",
+   "explicacion": "Los vientos las llevan de acá para allá.",
+   "verificar": [
+    {
+     "ref": "1:12",
+     "contiene": [
+      "nubes sin agua, llevadas de acá para allá por los vientos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "agua",
+    "el agua"
+   ],
+   "mostrar": "Agua"
+  },
+  {
+   "id": "JUD01-F11",
+   "dif": "facil",
+   "ref": "Jud 1:13",
+   "pregunta": "¿Con qué clase de estrellas compara Judas a los impíos?",
+   "explicacion": "Es una de varias imágenes tomadas de la naturaleza.",
+   "verificar": [
+    {
+     "ref": "1:13",
+     "contiene": [
+      "estrellas errantes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Errantes",
+    "Apagadas",
+    "Caídas",
+    "Lejanas"
+   ]
+  },
+  {
+   "id": "JUD01-F12",
+   "dif": "facil",
+   "ref": "Jud 1:14",
+   "pregunta": "¿Quién, séptimo desde Adán, profetizó acerca de los impíos, según Judas?",
+   "explicacion": "Judas cita sus palabras.",
+   "verificar": [
+    {
+     "ref": "1:14",
+     "contiene": [
+      "De éstos también profetizó Enoc, séptimo desde Adán"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "enoc"
+   ],
+   "mostrar": "Enoc"
+  },
+  {
+   "id": "JUD01-F13",
+   "dif": "facil",
+   "ref": "Jud 1:15",
+   "pregunta": "Según la profecía que cita Judas, ¿para qué vino el Señor?",
+   "explicacion": "También para dejar convictos a los impíos.",
+   "verificar": [
+    {
+     "ref": "1:15",
+     "contiene": [
+      "para hacer juicio contra todos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para hacer juicio contra todos",
+    "Para repartir la tierra entre las tribus",
+    "Para levantar un templo nuevo",
+    "Para llamar a los gentiles"
+   ]
+  },
+  {
+   "id": "JUD01-F14",
+   "dif": "facil",
+   "ref": "Jud 1:17",
+   "pregunta": "¿Las palabras de quiénes pide Judas que se recuerden?",
+   "explicacion": "Eran palabras dichas con anterioridad.",
+   "verificar": [
+    {
+     "ref": "1:17",
+     "contiene": [
+      "las palabras que antes fueron dichas por los apóstoles"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "los apostoles",
+    "de los apostoles",
+    "apostoles",
+    "las de los apostoles"
+   ],
+   "mostrar": "De los apóstoles"
+  },
+  {
+   "id": "JUD01-F15",
+   "dif": "facil",
+   "ref": "Jud 1:18",
+   "pregunta": "¿Quiénes habrá en el postrer tiempo, según recuerda Judas?",
+   "explicacion": "Andarán según sus malvados deseos.",
+   "verificar": [
+    {
+     "ref": "1:18",
+     "contiene": [
+      "En el postrer tiempo habrá burladores"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "burladores",
+    "los burladores"
+   ],
+   "mostrar": "Burladores"
+  },
+  {
+   "id": "JUD01-F16",
+   "dif": "facil",
+   "ref": "Jud 1:20",
+   "pregunta": "¿En quién pide Judas a los amados que oren?",
+   "explicacion": "Lo dice en contraste con los que dividen.",
+   "verificar": [
+    {
+     "ref": "1:20",
+     "contiene": [
+      "orando en el Espíritu Santo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "en el espiritu santo",
+    "espiritu santo",
+    "el espiritu santo",
+    "en el espiritu",
+    "el espiritu",
+    "espiritu"
+   ],
+   "mostrar": "En el Espíritu Santo"
+  },
+  {
+   "id": "JUD01-F17",
+   "dif": "facil",
+   "ref": "Jud 1:21",
+   "pregunta": "¿En qué deben conservarse los lectores de Judas?",
+   "explicacion": "Mientras tanto, miran hacia la vida eterna.",
+   "verificar": [
+    {
+     "ref": "1:21",
+     "contiene": [
+      "conservaos en el amor de Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el amor de Dios",
+    "En la ley de Moisés",
+    "En el temor de los hombres",
+    "En la ciudad santa"
+   ]
+  },
+  {
+   "id": "JUD01-F18",
+   "dif": "facil",
+   "ref": "Jud 1:22",
+   "pregunta": "¿Qué manda Judas hacer con algunos que dudan?",
+   "explicacion": "Judas distingue entre varios grupos de personas.",
+   "verificar": [
+    {
+     "ref": "1:22",
+     "contiene": [
+      "A algunos que dudan, convencedlos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Convencerlos",
+    "Expulsarlos",
+    "Evitarlos",
+    "Bautizarlos"
+   ]
+  },
+  {
+   "id": "JUD01-F19",
+   "dif": "facil",
+   "ref": "Jud 1:23",
+   "pregunta": "¿De dónde hay que arrebatar a otros para salvarlos, según Judas?",
+   "explicacion": "Judas pide actuar en favor de ellos.",
+   "verificar": [
+    {
+     "ref": "1:23",
+     "contiene": [
+      "A otros salvad, arrebatándolos del fuego"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "del fuego",
+    "fuego",
+    "el fuego"
+   ],
+   "mostrar": "Del fuego"
+  },
+  {
+   "id": "JUD01-F20",
+   "dif": "facil",
+   "ref": "Jud 1:24",
+   "pregunta": "Según la alabanza final de Judas, ¿qué puede hacer Dios por los lectores?",
+   "explicacion": "Con esta alabanza termina la carta.",
+   "verificar": [
+    {
+     "ref": "1:24",
+     "contiene": [
+      "a aquel que es poderoso para guardaros sin caída"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Guardarlos sin caída",
+    "Librarlos de la cárcel",
+    "Darles larga vida",
+    "Llevarlos a Jerusalén"
+   ]
+  },
+  {
+   "id": "JUD01-D01",
+   "dif": "dificil",
+   "ref": "Jud 1:1",
+   "pregunta": "Además de llamados y santificados en Dios Padre, ¿cómo describe Judas a sus lectores?",
+   "explicacion": "Son tres rasgos en el mismo saludo.",
+   "verificar": [
+    {
+     "ref": "1:1",
+     "contiene": [
+      "santificados en Dios Padre, y guardados en Jesucristo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Guardados en Jesucristo",
+    "Esparcidos por las naciones",
+    "Elegidos en Abraham",
+    "Probados en el desierto"
+   ]
+  },
+  {
+   "id": "JUD01-D02",
+   "dif": "dificil",
+   "ref": "Jud 1:2",
+   "pregunta": "¿Qué tres cosas desea Judas que sean multiplicadas a sus lectores?",
+   "explicacion": "Forman parte del saludo.",
+   "verificar": [
+    {
+     "ref": "1:2",
+     "contiene": [
+      "Misericordia y paz y amor os sean multiplicados"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "misericordia paz amor",
+    "misericordia y paz y amor",
+    "misericordia paz y amor"
+   ],
+   "mostrar": "Misericordia, paz y amor",
+   "conjunto": true
+  },
+  {
+   "id": "JUD01-D03",
+   "dif": "dificil",
+   "ref": "Jud 1:3",
+   "pregunta": "¿Acerca de qué tenía Judas gran solicitud de escribir?",
+   "explicacion": "Al final tuvo que añadir una exhortación.",
+   "verificar": [
+    {
+     "ref": "1:3",
+     "contiene": [
+      "la gran solicitud que tenía de escribiros acerca de nuestra común salvación"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De la común salvación",
+    "Del reposo prometido",
+    "De la ofrenda para los pobres",
+    "Del regreso a Jerusalén"
+   ]
+  },
+  {
+   "id": "JUD01-D04",
+   "dif": "dificil",
+   "ref": "Jud 1:4",
+   "pregunta": "¿En qué convierten los hombres impíos la gracia de Dios, según Judas?",
+   "explicacion": "También niegan a Dios y a Jesucristo.",
+   "verificar": [
+    {
+     "ref": "1:4",
+     "contiene": [
+      "que convierten en libertinaje la gracia de nuestro Dios"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "en libertinaje",
+    "libertinaje"
+   ],
+   "mostrar": "En libertinaje"
+  },
+  {
+   "id": "JUD01-D05",
+   "dif": "dificil",
+   "ref": "Jud 1:5",
+   "pregunta": "Según Judas, ¿a quiénes destruyó el Señor después de haber salvado al pueblo?",
+   "explicacion": "Judas lo pone como primer ejemplo.",
+   "verificar": [
+    {
+     "ref": "1:5",
+     "contiene": [
+      "después destruyó a los que no creyeron"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los que no creyeron",
+    "A los que hicieron el becerro",
+    "A los que codiciaron el oro",
+    "A los que tardaron en salir"
+   ]
+  },
+  {
+   "id": "JUD01-D06",
+   "dif": "dificil",
+   "ref": "Jud 1:6",
+   "pregunta": "Según Judas, ¿dónde están guardados los que no guardaron su dignidad?",
+   "explicacion": "Allí esperan el juicio del gran día.",
+   "verificar": [
+    {
+     "ref": "1:6",
+     "contiene": [
+      "los ha guardado bajo oscuridad, en prisiones eternas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En prisiones eternas, bajo oscuridad",
+    "En el fondo del mar, bajo las aguas",
+    "En el desierto, entre las peñas",
+    "En un horno, entre las llamas"
+   ]
+  },
+  {
+   "id": "JUD01-D07",
+   "dif": "dificil",
+   "ref": "Jud 1:7",
+   "pregunta": "¿Cuál es el castigo que sufren las ciudades puestas por ejemplo, según Judas?",
+   "explicacion": "Judas las relaciona con el ejemplo anterior.",
+   "verificar": [
+    {
+     "ref": "1:7",
+     "contiene": [
+      "sufriendo el castigo del fuego eterno"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "fuego eterno",
+    "el fuego eterno",
+    "el del fuego eterno",
+    "del fuego eterno",
+    "fuego",
+    "el fuego",
+    "el castigo del fuego eterno"
+   ],
+   "mostrar": "El fuego eterno"
+  },
+  {
+   "id": "JUD01-D08",
+   "dif": "dificil",
+   "ref": "Jud 1:8",
+   "pregunta": "¿Cómo llama Judas a los que mancillan la carne y rechazan la autoridad?",
+   "explicacion": "También blasfeman de las potestades superiores.",
+   "verificar": [
+    {
+     "ref": "1:8",
+     "contiene": [
+      "también estos soñadores mancillan la carne, rechazan la autoridad"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sonadores",
+    "estos sonadores",
+    "los sonadores"
+   ],
+   "mostrar": "Soñadores"
+  },
+  {
+   "id": "JUD01-D09",
+   "dif": "dificil",
+   "ref": "Jud 1:9",
+   "pregunta": "¿Qué le dijo el arcángel Miguel a su adversario, según Judas?",
+   "explicacion": "No se atrevió a proferir maldición contra él.",
+   "verificar": [
+    {
+     "ref": "1:9",
+     "contiene": [
+      "sino que dijo: El Señor te reprenda"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El Señor te reprenda",
+    "Yo te maldigo",
+    "Apártate de aquí",
+    "Escrito está de ti"
+   ]
+  },
+  {
+   "id": "JUD01-D10",
+   "dif": "dificil",
+   "ref": "Jud 1:10",
+   "pregunta": "¿Como qué se corrompen los impíos en lo que por naturaleza conocen, según Judas?",
+   "explicacion": "De lo que no conocen, blasfeman.",
+   "verificar": [
+    {
+     "ref": "1:10",
+     "contiene": [
+      "se corrompen como animales irracionales"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "animales irracionales",
+    "como animales irracionales",
+    "animales",
+    "como animales",
+    "los animales irracionales"
+   ],
+   "mostrar": "Como animales irracionales"
+  },
+  {
+   "id": "JUD01-D11",
+   "dif": "dificil",
+   "ref": "Jud 1:11",
+   "pregunta": "¿En el error de quién se lanzaron por lucro los impíos, según Judas?",
+   "explicacion": "Es uno de los tres hombres nombrados en el versículo.",
+   "verificar": [
+    {
+     "ref": "1:11",
+     "contiene": [
+      "se lanzaron por lucro en el error de Balaam"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "balaam",
+    "de balaam",
+    "el de balaam",
+    "en el de balaam"
+   ],
+   "mostrar": "De Balaam"
+  },
+  {
+   "id": "JUD01-D12",
+   "dif": "dificil",
+   "ref": "Jud 1:11",
+   "pregunta": "¿En la contradicción de quién perecieron los impíos, según Judas?",
+   "explicacion": "Judas lo menciona al final del «¡Ay de ellos!».",
+   "verificar": [
+    {
+     "ref": "1:11",
+     "contiene": [
+      "perecieron en la contradicción de Coré"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Coré",
+    "De Acán",
+    "De Absalón",
+    "De Giezi"
+   ]
+  },
+  {
+   "id": "JUD01-D13",
+   "dif": "dificil",
+   "ref": "Jud 1:12",
+   "pregunta": "¿Cuántas veces muertos están los árboles otoñales de los que habla Judas?",
+   "explicacion": "Además están sin fruto y desarraigados.",
+   "verificar": [
+    {
+     "ref": "1:12",
+     "contiene": [
+      "árboles otoñales, sin fruto, dos veces muertos y desarraigados"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "dos",
+    "2",
+    "dos veces",
+    "2 veces"
+   ],
+   "mostrar": "Dos veces"
+  },
+  {
+   "id": "JUD01-D14",
+   "dif": "dificil",
+   "ref": "Jud 1:13",
+   "pregunta": "¿Qué espuman las fieras ondas del mar con que Judas compara a los impíos?",
+   "explicacion": "Judas mezcla imágenes del mar y del cielo.",
+   "verificar": [
+    {
+     "ref": "1:13",
+     "contiene": [
+      "fieras ondas del mar, que espuman su propia vergüenza"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "su propia verguenza",
+    "verguenza",
+    "su verguenza",
+    "la verguenza"
+   ],
+   "mostrar": "Su propia vergüenza"
+  },
+  {
+   "id": "JUD01-D15",
+   "dif": "dificil",
+   "ref": "Jud 1:14",
+   "pregunta": "Según la profecía que cita Judas, ¿con quiénes vino el Señor?",
+   "explicacion": "La profecía es muy antigua.",
+   "verificar": [
+    {
+     "ref": "1:14",
+     "contiene": [
+      "vino el Señor con sus santas decenas de millares"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con sus santas decenas de millares",
+    "Con sus doce legiones de ángeles",
+    "Con sus setenta ancianos",
+    "Con sus veinticuatro mil siervos"
+   ]
+  },
+  {
+   "id": "JUD01-D16",
+   "dif": "dificil",
+   "ref": "Jud 1:16",
+   "pregunta": "¿Para qué adulan a las personas los murmuradores de los que habla Judas?",
+   "explicacion": "Judas dice que su boca habla cosas infladas.",
+   "verificar": [
+    {
+     "ref": "1:16",
+     "contiene": [
+      "adulando a las personas para sacar provecho"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para sacar provecho",
+    "Para evitar pleitos",
+    "Para ganar discípulos",
+    "Para ocultar su nombre"
+   ]
+  },
+  {
+   "id": "JUD01-D17",
+   "dif": "dificil",
+   "ref": "Jud 1:19",
+   "pregunta": "¿Qué causan los sensuales, según Judas?",
+   "explicacion": "Judas añade que no tienen al Espíritu.",
+   "verificar": [
+    {
+     "ref": "1:19",
+     "contiene": [
+      "Estos son los que causan divisiones"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "divisiones",
+    "las divisiones",
+    "division"
+   ],
+   "mostrar": "Divisiones"
+  },
+  {
+   "id": "JUD01-D18",
+   "dif": "dificil",
+   "ref": "Jud 1:21",
+   "pregunta": "¿Qué deben esperar los lectores de Judas para vida eterna?",
+   "explicacion": "Judas une esta espera con otras exhortaciones.",
+   "verificar": [
+    {
+     "ref": "1:21",
+     "contiene": [
+      "esperando la misericordia de nuestro Señor Jesucristo para vida eterna"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La misericordia de Jesucristo",
+    "La venida de Elías",
+    "La respuesta de los apóstoles",
+    "La reconstrucción del templo"
+   ]
+  },
+  {
+   "id": "JUD01-D19",
+   "dif": "dificil",
+   "ref": "Jud 1:23",
+   "pregunta": "¿Qué deben aborrecer los que tienen misericordia de otros con temor, según Judas?",
+   "explicacion": "Judas pide compasión, pero con cuidado.",
+   "verificar": [
+    {
+     "ref": "1:23",
+     "contiene": [
+      "aborreciendo aun la ropa contaminada por su carne"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La ropa contaminada por su carne",
+    "El pan ofrecido en su mesa",
+    "El oro guardado en su casa",
+    "La copa servida en su fiesta"
+   ]
+  },
+  {
+   "id": "JUD01-D20",
+   "dif": "dificil",
+   "ref": "Jud 1:24",
+   "pregunta": "¿Con qué serán presentados sin mancha los lectores delante de la gloria de Dios, según Judas?",
+   "explicacion": "Forma parte de la alabanza final.",
+   "verificar": [
+    {
+     "ref": "1:24",
+     "contiene": [
+      "presentaros sin mancha delante de su gloria con gran alegría"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "con gran alegria",
+    "gran alegria",
+    "alegria",
+    "con alegria"
+   ],
+   "mostrar": "Con gran alegría"
+  },
+  {
+   "id": "JUD01-D21",
+   "dif": "dificil",
+   "ref": "Jud 1:25",
+   "pregunta": "Además de único, ¿cómo llama Judas a Dios nuestro Salvador en la alabanza final?",
+   "explicacion": "Le desea gloria y majestad por todos los siglos.",
+   "verificar": [
+    {
+     "ref": "1:25",
+     "contiene": [
+      "al único y sabio Dios, nuestro Salvador"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sabio",
+    "el sabio"
+   ],
+   "mostrar": "Sabio"
+  }
+ ]
+}
