@@ -1,0 +1,700 @@
+{
+ "libro": "Éxodo",
+ "nivel": "Éxodo 13",
+ "titulo": "De día y de noche",
+ "capitulos": [
+  13
+ ],
+ "preguntas": [
+  {
+   "id": "EX13-F01",
+   "dif": "facil",
+   "ref": "Éx 13:2",
+   "pregunta": "¿Qué mandó Jehová a Moisés que le consagrara de entre los hijos de Israel?",
+   "explicacion": "El mandato incluía también a los animales.",
+   "verificar": [
+    {
+     "ref": "13:2",
+     "contiene": [
+      "Conságrame todo primogénito"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Todo primogénito",
+    "Todo anciano",
+    "Todo guerrero",
+    "Todo extranjero"
+   ]
+  },
+  {
+   "id": "EX13-F02",
+   "dif": "facil",
+   "ref": "Éx 13:3",
+   "pregunta": "¿Qué debía hacer el pueblo con el día en que salió de Egipto?",
+   "explicacion": "Moisés se lo dijo a todo el pueblo.",
+   "verificar": [
+    {
+     "ref": "13:3",
+     "contiene": [
+      "Tened memoria de este día, en el cual habéis salido de Egipto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tener memoria de él",
+    "Guardarlo en secreto",
+    "Pasarlo en ayuno",
+    "Contarlo como día de luto"
+   ]
+  },
+  {
+   "id": "EX13-F03",
+   "dif": "facil",
+   "ref": "Éx 13:3",
+   "pregunta": "¿Cómo llamó Moisés a Egipto al hablar al pueblo?",
+   "explicacion": "El pueblo acababa de salir de allí.",
+   "verificar": [
+    {
+     "ref": "13:3",
+     "contiene": [
+      "habéis salido de Egipto, de la casa de servidumbre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Casa de servidumbre",
+    "Tierra de gigantes",
+    "Tierra de sombra",
+    "Casa de ladrones"
+   ]
+  },
+  {
+   "id": "EX13-F04",
+   "dif": "facil",
+   "ref": "Éx 13:3",
+   "pregunta": "¿Cómo sacó Jehová a Israel de Egipto, según repite Moisés?",
+   "explicacion": "Moisés lo dice varias veces en el capítulo.",
+   "verificar": [
+    {
+     "ref": "13:3",
+     "contiene": [
+      "Jehová os ha sacado de aquí con mano fuerte"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con mano fuerte",
+    "Con carros de guerra",
+    "Con palabras suaves",
+    "Con ayuda de los filisteos"
+   ]
+  },
+  {
+   "id": "EX13-F05",
+   "dif": "facil",
+   "ref": "Éx 13:5",
+   "pregunta": "¿Qué dos cosas destila la tierra que Jehová daría a Israel?",
+   "explicacion": "Allí también debían hacer la celebración.",
+   "verificar": [
+    {
+     "ref": "13:5",
+     "contiene": [
+      "tierra que destila leche y miel"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "leche miel",
+    "leche y miel",
+    "miel y leche",
+    "la leche y la miel",
+    "la miel y la leche"
+   ],
+   "mostrar": "Leche y miel",
+   "conjunto": true
+  },
+  {
+   "id": "EX13-F06",
+   "dif": "facil",
+   "ref": "Éx 13:6",
+   "pregunta": "¿Cuál de los días de comer pan sin leudar sería fiesta para Jehová?",
+   "explicacion": "En todos ellos se evitaba la levadura.",
+   "verificar": [
+    {
+     "ref": "13:6",
+     "contiene": [
+      "el séptimo día será fiesta para Jehová"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "septimo",
+    "el septimo",
+    "septimo dia",
+    "el septimo dia",
+    "dia septimo",
+    "el dia septimo",
+    "7",
+    "el 7",
+    "dia 7",
+    "el dia 7",
+    "el ultimo",
+    "ultimo",
+    "el ultimo dia",
+    "dia siete",
+    "el dia siete"
+   ],
+   "mostrar": "El séptimo"
+  },
+  {
+   "id": "EX13-F07",
+   "dif": "facil",
+   "ref": "Éx 13:10",
+   "pregunta": "¿Cada cuánto debía guardarse el rito que mandó Moisés?",
+   "explicacion": "Tenía su tiempo señalado.",
+   "verificar": [
+    {
+     "ref": "13:10",
+     "contiene": [
+      "guardarás este rito en su tiempo de año en año"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De año en año",
+    "De mes en mes",
+    "De semana en semana",
+    "De siete en siete años"
+   ]
+  },
+  {
+   "id": "EX13-F08",
+   "dif": "facil",
+   "ref": "Éx 13:17",
+   "pregunta": "¿Por la tierra de qué pueblo no quiso Dios llevar a los israelitas?",
+   "explicacion": "Los condujo por otro camino.",
+   "verificar": [
+    {
+     "ref": "13:17",
+     "contiene": [
+      "Dios no los llevó por el camino de la tierra de los filisteos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "filisteos",
+    "los filisteos",
+    "de los filisteos",
+    "filisteo"
+   ],
+   "mostrar": "Los filisteos"
+  },
+  {
+   "id": "EX13-F09",
+   "dif": "facil",
+   "ref": "Éx 13:17",
+   "pregunta": "¿Qué podía hacer que el pueblo se arrepintiera de haber salido?",
+   "explicacion": "Por eso Dios escogió otra ruta.",
+   "verificar": [
+    {
+     "ref": "13:17",
+     "contiene": [
+      "Para que no se arrepienta el pueblo cuando vea la guerra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ver la guerra",
+    "Pasar hambre",
+    "Perder el ganado",
+    "Oír a los magos"
+   ]
+  },
+  {
+   "id": "EX13-F10",
+   "dif": "facil",
+   "ref": "Éx 13:18",
+   "pregunta": "¿Por el camino del desierto de qué mar rodeó el pueblo?",
+   "explicacion": "No era la ruta más corta.",
+   "verificar": [
+    {
+     "ref": "13:18",
+     "contiene": [
+      "rodease por el camino del desierto del Mar Rojo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "rojo",
+    "mar rojo",
+    "el mar rojo",
+    "del mar rojo",
+    "el rojo",
+    "del rojo"
+   ],
+   "mostrar": "El Mar Rojo"
+  },
+  {
+   "id": "EX13-F11",
+   "dif": "facil",
+   "ref": "Éx 13:19",
+   "pregunta": "¿De quién eran los huesos que Moisés llevó consigo?",
+   "explicacion": "Israel había jurado sacarlos de Egipto.",
+   "verificar": [
+    {
+     "ref": "13:19",
+     "contiene": [
+      "Tomó también consigo Moisés los huesos de José"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jose",
+    "de jose"
+   ],
+   "mostrar": "José"
+  },
+  {
+   "id": "EX13-F12",
+   "dif": "facil",
+   "ref": "Éx 13:21",
+   "pregunta": "¿De qué era la columna que guiaba al pueblo de día?",
+   "explicacion": "Jehová iba en ella delante de Israel.",
+   "verificar": [
+    {
+     "ref": "13:21",
+     "contiene": [
+      "de día en una columna de nube para guiarlos por el camino"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "nube",
+    "de nube",
+    "una nube",
+    "la nube",
+    "nubes",
+    "de nubes"
+   ],
+   "mostrar": "De nube"
+  },
+  {
+   "id": "EX13-F13",
+   "dif": "facil",
+   "ref": "Éx 13:21",
+   "pregunta": "¿De qué era la columna que alumbraba al pueblo de noche?",
+   "explicacion": "Así tenían luz para el camino.",
+   "verificar": [
+    {
+     "ref": "13:21",
+     "contiene": [
+      "de noche en una columna de fuego para alumbrarles"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "fuego",
+    "de fuego",
+    "el fuego"
+   ],
+   "mostrar": "De fuego"
+  },
+  {
+   "id": "EX13-F14",
+   "dif": "facil",
+   "ref": "Éx 13:22",
+   "pregunta": "¿Cuándo se apartaron de delante del pueblo las columnas que lo acompañaban?",
+   "explicacion": "El pueblo las tuvo siempre delante.",
+   "verificar": [
+    {
+     "ref": "13:22",
+     "contiene": [
+      "Nunca se apartó de delante del pueblo la columna"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Nunca",
+    "Al terminar el mes",
+    "Al salir de Egipto",
+    "Al ponerse el sol"
+   ]
+  },
+  {
+   "id": "EX13-D01",
+   "dif": "dificil",
+   "ref": "Éx 13:4",
+   "pregunta": "¿Cómo se llamaba el mes en que salió Israel de Egipto?",
+   "explicacion": "Moisés lo nombró al hablar al pueblo.",
+   "verificar": [
+    {
+     "ref": "13:4",
+     "contiene": [
+      "Vosotros salís hoy en el mes de Abib"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "abib",
+    "en abib",
+    "mes de abib",
+    "el mes de abib",
+    "en el mes de abib"
+   ],
+   "mostrar": "Abib"
+  },
+  {
+   "id": "EX13-D02",
+   "dif": "dificil",
+   "ref": "Éx 13:5",
+   "pregunta": "¿De qué pueblo era también la tierra prometida, además del cananeo, el heteo, el amorreo y el heveo?",
+   "explicacion": "Moisés nombró cinco pueblos.",
+   "verificar": [
+    {
+     "ref": "13:5",
+     "contiene": [
+      "del cananeo, del heteo, del amorreo, del heveo y del jebuseo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Del jebuseo",
+    "Del amalecita",
+    "Del moabita",
+    "Del edomita"
+   ]
+  },
+  {
+   "id": "EX13-D03",
+   "dif": "dificil",
+   "ref": "Éx 13:5",
+   "pregunta": "¿A quiénes había jurado Jehová que daría la tierra a Israel?",
+   "explicacion": "El pueblo iba a recibir lo jurado.",
+   "verificar": [
+    {
+     "ref": "13:5",
+     "contiene": [
+      "la cual juró a tus padres que te daría"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los padres de Israel",
+    "A los reyes de Canaán",
+    "A los hijos de Aarón",
+    "A los siervos de Faraón"
+   ]
+  },
+  {
+   "id": "EX13-D04",
+   "dif": "dificil",
+   "ref": "Éx 13:8",
+   "pregunta": "¿Qué motivo de la celebración debía explicar cada israelita a su hijo?",
+   "explicacion": "Debía contarlo como algo hecho con él mismo.",
+   "verificar": [
+    {
+     "ref": "13:8",
+     "contiene": [
+      "con motivo de lo que Jehová hizo conmigo cuando me sacó de Egipto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo que Jehová hizo al sacarlo de Egipto",
+    "Lo que Moisés hizo en Madián",
+    "El nacimiento del hijo mayor",
+    "La llegada de la cosecha"
+   ]
+  },
+  {
+   "id": "EX13-D05",
+   "dif": "dificil",
+   "ref": "Éx 13:9",
+   "pregunta": "¿Sobre qué parte del cuerpo sería la celebración como una señal?",
+   "explicacion": "La comparación aparece dos veces en el capítulo.",
+   "verificar": [
+    {
+     "ref": "13:9",
+     "contiene": [
+      "te será como una señal sobre tu mano"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "mano",
+    "la mano",
+    "sobre la mano",
+    "tu mano",
+    "sobre tu mano",
+    "su mano",
+    "sobre su mano",
+    "las manos",
+    "manos"
+   ],
+   "mostrar": "Sobre la mano"
+  },
+  {
+   "id": "EX13-D06",
+   "dif": "dificil",
+   "ref": "Éx 13:9",
+   "pregunta": "¿Qué sería la celebración delante de los ojos de los israelitas?",
+   "explicacion": "Ayudaría a recordar la salida.",
+   "verificar": [
+    {
+     "ref": "13:9",
+     "contiene": [
+      "como un memorial delante de tus ojos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como un memorial",
+    "Como un espejo",
+    "Como un velo",
+    "Como una lámpara"
+   ]
+  },
+  {
+   "id": "EX13-D07",
+   "dif": "dificil",
+   "ref": "Éx 13:9",
+   "pregunta": "¿Qué debía estar en la boca de los israelitas, según Moisés?",
+   "explicacion": "La celebración serviría para ello.",
+   "verificar": [
+    {
+     "ref": "13:9",
+     "contiene": [
+      "para que la ley de Jehová esté en tu boca"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La ley de Jehová",
+    "El nombre de Aarón",
+    "El cántico de los ancianos",
+    "El juramento de Faraón"
+   ]
+  },
+  {
+   "id": "EX13-D08",
+   "dif": "dificil",
+   "ref": "Éx 13:13",
+   "pregunta": "¿Con qué animal se redimía la primera cría del asno?",
+   "explicacion": "También debían ser redimidos los primeros hijos.",
+   "verificar": [
+    {
+     "ref": "13:13",
+     "contiene": [
+      "todo primogénito de asno redimirás con un cordero"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cordero",
+    "un cordero",
+    "con un cordero",
+    "con cordero",
+    "el cordero"
+   ],
+   "mostrar": "Con un cordero"
+  },
+  {
+   "id": "EX13-D09",
+   "dif": "dificil",
+   "ref": "Éx 13:13",
+   "pregunta": "¿Qué debía hacerse con la primera cría del asno si no se redimía?",
+   "explicacion": "El dueño tenía que hacer una cosa o la otra.",
+   "verificar": [
+    {
+     "ref": "13:13",
+     "contiene": [
+      "si no lo redimieres, quebrarás su cerviz"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Quebrarle la cerviz",
+    "Soltarla en el desierto",
+    "Venderla a un extranjero",
+    "Darla a los pobres"
+   ]
+  },
+  {
+   "id": "EX13-D10",
+   "dif": "dificil",
+   "ref": "Éx 13:14",
+   "pregunta": "¿Qué pregunta haría un día el hijo a su padre israelita acerca del rito?",
+   "explicacion": "El padre respondería hablando de la salida de Egipto.",
+   "verificar": [
+    {
+     "ref": "13:14",
+     "contiene": [
+      "cuando mañana te pregunte tu hijo, diciendo: ¿Qué es esto?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "«¿Qué es esto?»",
+    "«¿Quién lo mandó?»",
+    "«¿Cuándo termina?»",
+    "«¿Quiénes vendrán?»"
+   ]
+  },
+  {
+   "id": "EX13-D11",
+   "dif": "dificil",
+   "ref": "Éx 13:15",
+   "pregunta": "¿Para qué se endureció Faraón, según contaría el padre a su hijo?",
+   "explicacion": "Después de eso Jehová hirió a Egipto.",
+   "verificar": [
+    {
+     "ref": "13:15",
+     "contiene": [
+      "endureciéndose Faraón para no dejarnos ir"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para no dejar ir a Israel",
+    "Para no perder a sus magos",
+    "Para no pagar a los obreros",
+    "Para no perdonar a sus siervos"
+   ]
+  },
+  {
+   "id": "EX13-D12",
+   "dif": "dificil",
+   "ref": "Éx 13:17",
+   "pregunta": "¿Qué se dice del camino por el que Dios no quiso llevar al pueblo?",
+   "explicacion": "Aun siendo así, Dios escogió otro.",
+   "verificar": [
+    {
+     "ref": "13:17",
+     "contiene": [
+      "por el camino de la tierra de los filisteos, que estaba cerca"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que estaba cerca",
+    "Que era estrecho",
+    "Que no tenía agua",
+    "Que estaba cerrado"
+   ]
+  },
+  {
+   "id": "EX13-D13",
+   "dif": "dificil",
+   "ref": "Éx 13:18",
+   "pregunta": "¿Cómo subieron de Egipto los hijos de Israel?",
+   "explicacion": "Iban por el camino del desierto.",
+   "verificar": [
+    {
+     "ref": "13:18",
+     "contiene": [
+      "subieron los hijos de Israel de Egipto armados"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Armados",
+    "Descalzos",
+    "Encadenados",
+    "Divididos"
+   ]
+  },
+  {
+   "id": "EX13-D14",
+   "dif": "dificil",
+   "ref": "Éx 13:19",
+   "pregunta": "¿Qué aseguró que haría Dios el hombre que pidió que se llevaran sus huesos?",
+   "explicacion": "Lo dijo al tomarles juramento.",
+   "verificar": [
+    {
+     "ref": "13:19",
+     "contiene": [
+      "Dios ciertamente os visitará, y haréis subir mis huesos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Visitar a los hijos de Israel",
+    "Destruir el trono de Faraón",
+    "Abrir un camino en el mar",
+    "Enviar pan desde el cielo"
+   ]
+  },
+  {
+   "id": "EX13-D15",
+   "dif": "dificil",
+   "ref": "Éx 13:20",
+   "pregunta": "¿En qué lugar acampó el pueblo después de partir de Sucot?",
+   "explicacion": "Fue una etapa más del viaje.",
+   "verificar": [
+    {
+     "ref": "13:20",
+     "contiene": [
+      "partieron de Sucot y acamparon en Etam"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "etam",
+    "en etam"
+   ],
+   "mostrar": "Etam"
+  },
+  {
+   "id": "EX13-D16",
+   "dif": "dificil",
+   "ref": "Éx 13:20",
+   "pregunta": "¿A la entrada de qué acampó el pueblo tras partir de Sucot?",
+   "explicacion": "Iban dejando atrás Egipto.",
+   "verificar": [
+    {
+     "ref": "13:20",
+     "contiene": [
+      "acamparon en Etam, a la entrada del desierto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Del desierto",
+    "De un valle",
+    "De una ciudad",
+    "De un bosque"
+   ]
+  }
+ ]
+}

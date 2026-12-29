@@ -1,0 +1,823 @@
+{
+ "libro": "Éxodo",
+ "nivel": "Éxodo 20",
+ "titulo": "Los mandamientos de Dios",
+ "capitulos": [
+  20
+ ],
+ "preguntas": [
+  {
+   "id": "EX20-F01",
+   "dif": "facil",
+   "ref": "Éx 20:2",
+   "pregunta": "¿De qué tierra había sacado Jehová a su pueblo?",
+   "explicacion": "Lo recuerda antes de dar los mandamientos.",
+   "verificar": [
+    {
+     "ref": "20:2",
+     "contiene": [
+      "te saqué de la tierra de Egipto"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "de egipto",
+    "egipto",
+    "de la tierra de egipto",
+    "la tierra de egipto",
+    "tierra de egipto"
+   ],
+   "mostrar": "De Egipto"
+  },
+  {
+   "id": "EX20-F02",
+   "dif": "facil",
+   "ref": "Éx 20:3",
+   "pregunta": "¿Qué no debía tener Israel delante de Jehová?",
+   "explicacion": "Es lo primero que prohíbe Jehová.",
+   "verificar": [
+    {
+     "ref": "20:3",
+     "contiene": [
+      "No tendrás dioses ajenos delante de mí"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Dioses ajenos",
+    "Reyes extranjeros",
+    "Carros de guerra",
+    "Vestidos lujosos"
+   ]
+  },
+  {
+   "id": "EX20-F03",
+   "dif": "facil",
+   "ref": "Éx 20:4",
+   "pregunta": "¿Qué prohíbe Dios hacer de lo que hay en el cielo, en la tierra y en las aguas?",
+   "explicacion": "Tampoco debían inclinarse a ellas.",
+   "verificar": [
+    {
+     "ref": "20:4",
+     "contiene": [
+      "No te harás imagen, ni ninguna semejanza"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Imagen o semejanza",
+    "Trato o comercio",
+    "Relato o cántico",
+    "Ofrenda o sacrificio"
+   ]
+  },
+  {
+   "id": "EX20-F04",
+   "dif": "facil",
+   "ref": "Éx 20:6",
+   "pregunta": "¿A quiénes dice Jehová que hace misericordia?",
+   "explicacion": "Son los que guardan sus mandamientos.",
+   "verificar": [
+    {
+     "ref": "20:6",
+     "contiene": [
+      "a los que me aman y guardan mis mandamientos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los que lo aman",
+    "A los que ayunan",
+    "A los que nunca pecan",
+    "A los que dan limosna"
+   ]
+  },
+  {
+   "id": "EX20-F05",
+   "dif": "facil",
+   "ref": "Éx 20:7",
+   "pregunta": "¿Qué mandó Dios no tomar en vano?",
+   "explicacion": "No dará por inocente al que lo haga.",
+   "verificar": [
+    {
+     "ref": "20:7",
+     "contiene": [
+      "No tomarás el nombre de Jehová tu Dios en vano"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "el nombre de jehova",
+    "nombre de jehova",
+    "el nombre de dios",
+    "nombre de dios",
+    "su nombre",
+    "el nombre",
+    "nombre",
+    "el nombre de jehova dios",
+    "el nombre del senor",
+    "el nombre de jehova tu dios"
+   ],
+   "mostrar": "El nombre de Jehová"
+  },
+  {
+   "id": "EX20-F06",
+   "dif": "facil",
+   "ref": "Éx 20:8",
+   "pregunta": "¿Para qué manda Dios acordarse del día de reposo?",
+   "explicacion": "Jehová también lo bendijo.",
+   "verificar": [
+    {
+     "ref": "20:8",
+     "contiene": [
+      "Acuérdate del día de reposo para santificarlo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para santificarlo",
+    "Para ayunar en él",
+    "Para pagar deudas",
+    "Para contar los años"
+   ]
+  },
+  {
+   "id": "EX20-F07",
+   "dif": "facil",
+   "ref": "Éx 20:9",
+   "pregunta": "¿Cuántos días se debe trabajar, según el mandamiento?",
+   "explicacion": "En ellos se hace toda la obra.",
+   "verificar": [
+    {
+     "ref": "20:9",
+     "contiene": [
+      "Seis días trabajarás"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "seis",
+    "6",
+    "seis dias",
+    "6 dias"
+   ],
+   "mostrar": "Seis"
+  },
+  {
+   "id": "EX20-F08",
+   "dif": "facil",
+   "ref": "Éx 20:12",
+   "pregunta": "¿A quiénes manda Dios honrar para que los días se alarguen en la tierra?",
+   "explicacion": "La tierra es la que Jehová les da.",
+   "verificar": [
+    {
+     "ref": "20:12",
+     "contiene": [
+      "Honra a tu padre y a tu madre"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "padre madre",
+    "padre y madre",
+    "al padre y a la madre",
+    "a padre y madre",
+    "tu padre y tu madre",
+    "a tu padre y a tu madre",
+    "el padre y la madre"
+   ],
+   "mostrar": "Al padre y a la madre",
+   "conjunto": true
+  },
+  {
+   "id": "EX20-F09",
+   "dif": "facil",
+   "ref": "Éx 20:13",
+   "pregunta": "¿Con qué dos palabras prohíbe Dios quitar la vida a otro?",
+   "explicacion": "Es un mandamiento muy breve.",
+   "verificar": [
+    {
+     "ref": "20:13",
+     "contiene": [
+      "No matarás"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "no mataras",
+    "no matar",
+    "no matar a nadie",
+    "no mataras a nadie"
+   ],
+   "mostrar": "No matarás"
+  },
+  {
+   "id": "EX20-F10",
+   "dif": "facil",
+   "ref": "Éx 20:14",
+   "pregunta": "Completa el mandamiento: «No cometerás…».",
+   "explicacion": "Es uno de los mandamientos más breves.",
+   "verificar": [
+    {
+     "ref": "20:14",
+     "contiene": [
+      "No cometerás adulterio"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "adulterio",
+    "el adulterio"
+   ],
+   "mostrar": "Adulterio"
+  },
+  {
+   "id": "EX20-F11",
+   "dif": "facil",
+   "ref": "Éx 20:15",
+   "pregunta": "¿Cuál de estas prohibiciones está entre los mandamientos que Dios habló a Israel?",
+   "explicacion": "Es uno de los mandamientos más breves.",
+   "verificar": [
+    {
+     "ref": "20:15",
+     "contiene": [
+      "No hurtarás"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No hurtarás",
+    "No beberás vino",
+    "No cortarás tu cabello",
+    "No comerás carne"
+   ]
+  },
+  {
+   "id": "EX20-F12",
+   "dif": "facil",
+   "ref": "Éx 20:16",
+   "pregunta": "¿Qué no se debe hablar contra el prójimo?",
+   "explicacion": "Está entre los mandamientos sobre el prójimo.",
+   "verificar": [
+    {
+     "ref": "20:16",
+     "contiene": [
+      "No hablarás contra tu prójimo falso testimonio"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "falso testimonio",
+    "un falso testimonio",
+    "falsos testimonios",
+    "testimonio falso"
+   ],
+   "mostrar": "Falso testimonio"
+  },
+  {
+   "id": "EX20-F13",
+   "dif": "facil",
+   "ref": "Éx 20:17",
+   "pregunta": "¿Qué prohíbe Dios hacer con la casa del prójimo?",
+   "explicacion": "Lo mismo vale para todo lo suyo.",
+   "verificar": [
+    {
+     "ref": "20:17",
+     "contiene": [
+      "No codiciarás la casa de tu prójimo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Codiciarla",
+    "Comprarla",
+    "Derribarla",
+    "Alquilarla"
+   ]
+  },
+  {
+   "id": "EX20-F14",
+   "dif": "facil",
+   "ref": "Éx 20:18",
+   "pregunta": "¿Qué hizo el pueblo al ver el monte que humeaba?",
+   "explicacion": "También se veían relámpagos.",
+   "verificar": [
+    {
+     "ref": "20:18",
+     "contiene": [
+      "temblaron, y se pusieron de lejos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tembló y se puso de lejos",
+    "Cantó y tocó panderos",
+    "Subió y levantó tiendas",
+    "Lloró y rasgó sus vestidos"
+   ]
+  },
+  {
+   "id": "EX20-F15",
+   "dif": "facil",
+   "ref": "Éx 20:19",
+   "pregunta": "¿Quién quería el pueblo que hablara con ellos en lugar de Dios?",
+   "explicacion": "Prometieron oírlo.",
+   "verificar": [
+    {
+     "ref": "20:19",
+     "contiene": [
+      "dijeron a Moisés: Habla tú con nosotros"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "moises"
+   ],
+   "mostrar": "Moisés"
+  },
+  {
+   "id": "EX20-F16",
+   "dif": "facil",
+   "ref": "Éx 20:19",
+   "pregunta": "¿Qué temía el pueblo que le pasara si Dios hablaba con ellos?",
+   "explicacion": "Estaban asustados por lo que veían.",
+   "verificar": [
+    {
+     "ref": "20:19",
+     "contiene": [
+      "no hable Dios con nosotros, para que no muramos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que moriría",
+    "Que quedaría sordo",
+    "Que sería esclavo",
+    "Que se dispersaría"
+   ]
+  },
+  {
+   "id": "EX20-F17",
+   "dif": "facil",
+   "ref": "Éx 20:22",
+   "pregunta": "¿Desde dónde había hablado Jehová con los hijos de Israel, según les recordó?",
+   "explicacion": "Ellos mismos lo habían visto.",
+   "verificar": [
+    {
+     "ref": "20:22",
+     "contiene": [
+      "he hablado desde el cielo con vosotros"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "desde el cielo",
+    "el cielo",
+    "cielo",
+    "desde los cielos",
+    "los cielos",
+    "del cielo"
+   ],
+   "mostrar": "Desde el cielo"
+  },
+  {
+   "id": "EX20-F18",
+   "dif": "facil",
+   "ref": "Éx 20:24",
+   "pregunta": "¿De qué mandó Jehová hacer el altar, antes de hablar de uno de piedras?",
+   "explicacion": "Sobre él se harían los sacrificios.",
+   "verificar": [
+    {
+     "ref": "20:24",
+     "contiene": [
+      "Altar de tierra harás para mí"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "de tierra",
+    "tierra",
+    "la tierra"
+   ],
+   "mostrar": "De tierra"
+  },
+  {
+   "id": "EX20-D01",
+   "dif": "dificil",
+   "ref": "Éx 20:2",
+   "pregunta": "¿De qué casa dice Jehová que sacó a su pueblo?",
+   "explicacion": "Así describe el lugar de donde salieron.",
+   "verificar": [
+    {
+     "ref": "20:2",
+     "contiene": [
+      "de casa de servidumbre"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "de servidumbre",
+    "servidumbre",
+    "casa de servidumbre",
+    "de casa de servidumbre",
+    "de la servidumbre",
+    "la servidumbre",
+    "esclavitud",
+    "de esclavitud",
+    "de la esclavitud"
+   ],
+   "mostrar": "De servidumbre"
+  },
+  {
+   "id": "EX20-D02",
+   "dif": "dificil",
+   "ref": "Éx 20:5",
+   "pregunta": "Además de fuerte, ¿cómo dice Jehová que es él al dar los mandamientos?",
+   "explicacion": "Lo dice al explicar una de sus prohibiciones.",
+   "verificar": [
+    {
+     "ref": "20:5",
+     "contiene": [
+      "yo soy Jehová tu Dios, fuerte, celoso"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "celoso",
+    "un dios celoso",
+    "dios celoso"
+   ],
+   "mostrar": "Celoso"
+  },
+  {
+   "id": "EX20-D03",
+   "dif": "dificil",
+   "ref": "Éx 20:5",
+   "pregunta": "¿Hasta qué generación visita Jehová la maldad de los padres sobre los hijos?",
+   "explicacion": "Se refiere a los que lo aborrecen.",
+   "verificar": [
+    {
+     "ref": "20:5",
+     "contiene": [
+      "hasta la tercera y cuarta generación"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hasta la tercera y cuarta",
+    "Hasta la segunda y tercera",
+    "Hasta la sexta y séptima",
+    "Hasta la novena y décima"
+   ]
+  },
+  {
+   "id": "EX20-D04",
+   "dif": "dificil",
+   "ref": "Éx 20:6",
+   "pregunta": "¿A cuántos dice Jehová que hace misericordia?",
+   "explicacion": "Lo dice después de hablar de quienes lo aborrecen.",
+   "verificar": [
+    {
+     "ref": "20:6",
+     "contiene": [
+      "y hago misericordia a millares"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A millares",
+    "A centenares",
+    "A setenta",
+    "A doce"
+   ]
+  },
+  {
+   "id": "EX20-D05",
+   "dif": "dificil",
+   "ref": "Éx 20:10",
+   "pregunta": "Además de la familia y los siervos, ¿quiénes no debían hacer obra en el día de reposo?",
+   "explicacion": "El reposo alcanzaba a toda la casa.",
+   "verificar": [
+    {
+     "ref": "20:10",
+     "contiene": [
+      "ni tu bestia, ni tu extranjero"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La bestia y el extranjero",
+    "El soldado y el mercader",
+    "El sacerdote y el levita",
+    "El anciano y el huérfano"
+   ]
+  },
+  {
+   "id": "EX20-D06",
+   "dif": "dificil",
+   "ref": "Éx 20:11",
+   "pregunta": "¿Qué día reposó Jehová después de hacer los cielos y la tierra?",
+   "explicacion": "Ese día quedó bendecido.",
+   "verificar": [
+    {
+     "ref": "20:11",
+     "contiene": [
+      "y reposó en el séptimo día"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "septimo",
+    "el septimo",
+    "en el septimo",
+    "septimo dia",
+    "el septimo dia",
+    "en el septimo dia",
+    "al septimo dia",
+    "dia septimo",
+    "el dia septimo",
+    "7",
+    "el dia 7",
+    "dia 7"
+   ],
+   "mostrar": "El séptimo día"
+  },
+  {
+   "id": "EX20-D07",
+   "dif": "dificil",
+   "ref": "Éx 20:11",
+   "pregunta": "Además de los cielos y la tierra, ¿qué obra de Jehová nombra el mandamiento del día de reposo?",
+   "explicacion": "También menciona todo lo que hay en ellos.",
+   "verificar": [
+    {
+     "ref": "20:11",
+     "contiene": [
+      "hizo Jehová los cielos y la tierra, el mar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El mar",
+    "El sol",
+    "La luna",
+    "El viento"
+   ]
+  },
+  {
+   "id": "EX20-D08",
+   "dif": "dificil",
+   "ref": "Éx 20:17",
+   "pregunta": "¿Qué dos animales del prójimo se nombran en los mandamientos?",
+   "explicacion": "Aparecen junto a su siervo y su criada.",
+   "verificar": [
+    {
+     "ref": "20:17",
+     "contiene": [
+      "ni su buey, ni su asno"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "buey asno",
+    "buey y asno",
+    "el buey y el asno",
+    "su buey y su asno",
+    "un buey y un asno"
+   ],
+   "mostrar": "El buey y el asno",
+   "conjunto": true
+  },
+  {
+   "id": "EX20-D09",
+   "dif": "dificil",
+   "ref": "Éx 20:18",
+   "pregunta": "¿Qué instrumento sonaba mientras el pueblo observaba el estruendo y los relámpagos?",
+   "explicacion": "El pueblo sintió miedo.",
+   "verificar": [
+    {
+     "ref": "20:18",
+     "contiene": [
+      "y el sonido de la bocina"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La bocina",
+    "El arpa",
+    "El pandero",
+    "El címbalo"
+   ]
+  },
+  {
+   "id": "EX20-D10",
+   "dif": "dificil",
+   "ref": "Éx 20:20",
+   "pregunta": "¿Para qué dijo Moisés al pueblo que había venido Dios?",
+   "explicacion": "Antes les dijo que no temieran.",
+   "verificar": [
+    {
+     "ref": "20:20",
+     "contiene": [
+      "porque para probaros vino Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para probarlos",
+    "Para castigarlos",
+    "Para contarlos",
+    "Para alimentarlos"
+   ]
+  },
+  {
+   "id": "EX20-D11",
+   "dif": "dificil",
+   "ref": "Éx 20:20",
+   "pregunta": "¿Qué debía estar delante del pueblo para que no pecara?",
+   "explicacion": "Lo explicó Moisés al calmarlos.",
+   "verificar": [
+    {
+     "ref": "20:20",
+     "contiene": [
+      "para que su temor esté delante de vosotros, para que no pequéis"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El temor de Dios",
+    "El arca de Dios",
+    "La vara de Moisés",
+    "La nube del desierto"
+   ]
+  },
+  {
+   "id": "EX20-D12",
+   "dif": "dificil",
+   "ref": "Éx 20:21",
+   "pregunta": "¿A qué se acercó Moisés, donde estaba Dios?",
+   "explicacion": "El pueblo no fue con él.",
+   "verificar": [
+    {
+     "ref": "20:21",
+     "contiene": [
+      "Moisés se acercó a la oscuridad en la cual estaba Dios"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "a la oscuridad",
+    "oscuridad",
+    "la oscuridad"
+   ],
+   "mostrar": "A la oscuridad"
+  },
+  {
+   "id": "EX20-D13",
+   "dif": "dificil",
+   "ref": "Éx 20:23",
+   "pregunta": "¿De qué dos metales prohibió Jehová hacer dioses?",
+   "explicacion": "Moisés debía decírselo a Israel.",
+   "verificar": [
+    {
+     "ref": "20:23",
+     "contiene": [
+      "No hagáis conmigo dioses de plata, ni dioses de oro"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "plata oro",
+    "plata y oro",
+    "de plata y oro",
+    "de plata y de oro",
+    "la plata y el oro"
+   ],
+   "mostrar": "De plata y de oro",
+   "conjunto": true
+  },
+  {
+   "id": "EX20-D14",
+   "dif": "dificil",
+   "ref": "Éx 20:24",
+   "pregunta": "Además de los holocaustos, ¿qué ofrendas se sacrificarían sobre el altar?",
+   "explicacion": "Serían de ovejas y vacas.",
+   "verificar": [
+    {
+     "ref": "20:24",
+     "contiene": [
+      "tus holocaustos y tus ofrendas de paz"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las ofrendas de paz",
+    "Las ofrendas mecidas",
+    "Las ofrendas por el pecado",
+    "Las ofrendas de primicias"
+   ]
+  },
+  {
+   "id": "EX20-D15",
+   "dif": "dificil",
+   "ref": "Éx 20:24",
+   "pregunta": "¿Qué haría Jehová donde él hiciera que estuviera la memoria de su nombre?",
+   "explicacion": "Lo dijo al hablar del altar.",
+   "verificar": [
+    {
+     "ref": "20:24",
+     "contiene": [
+      "vendré a ti y te bendeciré"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Vendría y bendeciría",
+    "Edificaría una ciudad",
+    "Haría brotar agua",
+    "Pondría un ángel"
+   ]
+  },
+  {
+   "id": "EX20-D16",
+   "dif": "dificil",
+   "ref": "Éx 20:25",
+   "pregunta": "¿Qué no debían hacer con las piedras si hacían un altar con ellas?",
+   "explicacion": "Usar herramienta sobre él lo profanaría.",
+   "verificar": [
+    {
+     "ref": "20:25",
+     "contiene": [
+      "no las labres de cantería"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Labrarlas",
+    "Lavarlas",
+    "Ungirlas",
+    "Contarlas"
+   ]
+  },
+  {
+   "id": "EX20-D17",
+   "dif": "dificil",
+   "ref": "Éx 20:26",
+   "pregunta": "¿Por dónde no debían subir al altar de Jehová?",
+   "explicacion": "El motivo era no descubrir su desnudez.",
+   "verificar": [
+    {
+     "ref": "20:26",
+     "contiene": [
+      "No subirás por gradas a mi altar"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "por gradas",
+    "gradas",
+    "las gradas",
+    "por las gradas",
+    "escaleras",
+    "por escaleras",
+    "escalones",
+    "por escalones"
+   ],
+   "mostrar": "Por gradas"
+  }
+ ]
+}
