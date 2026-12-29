@@ -1,0 +1,727 @@
+{
+ "libro": "2 Pedro",
+ "nivel": "2 Pedro 3",
+ "titulo": "La espera del día del Señor",
+ "capitulos": [
+  3
+ ],
+ "preguntas": [
+  {
+   "id": "2P03-F01",
+   "dif": "facil",
+   "ref": "2 P 3:2",
+   "pregunta": "¿Quiénes dijeron antes las palabras que los amados deben recordar?",
+   "explicacion": "También han de recordar el mandamiento del Señor.",
+   "verificar": [
+    {
+     "ref": "3:2",
+     "contiene": [
+      "las palabras que antes han sido dichas por los santos profetas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los santos profetas",
+    "Los reyes de Israel",
+    "Los padres de familia",
+    "Los escribas del templo"
+   ]
+  },
+  {
+   "id": "2P03-F02",
+   "dif": "facil",
+   "ref": "2 P 3:3",
+   "pregunta": "¿Quiénes vendrán en los postreros días, según advierte Pedro?",
+   "explicacion": "Harán preguntas sobre la promesa del Señor.",
+   "verificar": [
+    {
+     "ref": "3:3",
+     "contiene": [
+      "en los postreros días vendrán burladores"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "burladores",
+    "los burladores"
+   ],
+   "mostrar": "Burladores"
+  },
+  {
+   "id": "2P03-F03",
+   "dif": "facil",
+   "ref": "2 P 3:4",
+   "pregunta": "¿Por qué promesa preguntarán los que duden en los postreros días?",
+   "explicacion": "Dirán que todo sigue igual.",
+   "verificar": [
+    {
+     "ref": "3:4",
+     "contiene": [
+      "¿Dónde está la promesa de su advenimiento?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por la del advenimiento del Señor",
+    "Por la de la descendencia de Abraham",
+    "Por la del trono de David",
+    "Por la del regreso a Jerusalén"
+   ]
+  },
+  {
+   "id": "2P03-F04",
+   "dif": "facil",
+   "ref": "2 P 3:5",
+   "pregunta": "¿Por medio de qué fueron hechos los cielos en el tiempo antiguo?",
+   "explicacion": "Algunos lo ignoran voluntariamente.",
+   "verificar": [
+    {
+     "ref": "3:5",
+     "contiene": [
+      "fueron hechos por la palabra de Dios los cielos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "palabra",
+    "la palabra",
+    "por la palabra",
+    "palabra de dios",
+    "la palabra de dios",
+    "por la palabra de dios"
+   ],
+   "mostrar": "La palabra de Dios"
+  },
+  {
+   "id": "2P03-F05",
+   "dif": "facil",
+   "ref": "2 P 3:6",
+   "pregunta": "¿Cómo pereció el mundo de entonces?",
+   "explicacion": "Pedro lo distingue del mundo que existe ahora.",
+   "verificar": [
+    {
+     "ref": "3:6",
+     "contiene": [
+      "el mundo de entonces pereció anegado en agua"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Anegado en agua",
+    "Consumido por el hambre",
+    "Herido por la peste",
+    "Hundido por un terremoto"
+   ]
+  },
+  {
+   "id": "2P03-F06",
+   "dif": "facil",
+   "ref": "2 P 3:7",
+   "pregunta": "Los cielos y la tierra que existen ahora están guardados para el día del juicio. ¿Qué elemento les espera?",
+   "explicacion": "Están reservados hasta el día del juicio.",
+   "verificar": [
+    {
+     "ref": "3:7",
+     "contiene": [
+      "guardados para el fuego en el día del juicio"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "fuego",
+    "el fuego",
+    "para el fuego"
+   ],
+   "mostrar": "Para el fuego"
+  },
+  {
+   "id": "2P03-F07",
+   "dif": "facil",
+   "ref": "2 P 3:8",
+   "pregunta": "¿Como cuántos años es un día para con el Señor?",
+   "explicacion": "Pedro lo dice también al revés.",
+   "verificar": [
+    {
+     "ref": "3:8",
+     "contiene": [
+      "para con el Señor un día es como mil años"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "mil",
+    "1000",
+    "mil anos",
+    "1000 anos",
+    "como mil anos",
+    "como mil"
+   ],
+   "mostrar": "Mil años"
+  },
+  {
+   "id": "2P03-F08",
+   "dif": "facil",
+   "ref": "2 P 3:9",
+   "pregunta": "¿Qué no quiere el Señor que le suceda a ninguno?",
+   "explicacion": "Por eso no se trata de tardanza.",
+   "verificar": [
+    {
+     "ref": "3:9",
+     "contiene": [
+      "no queriendo que ninguno perezca"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que perezca",
+    "Que padezca",
+    "Que envejezca",
+    "Que enferme"
+   ]
+  },
+  {
+   "id": "2P03-F09",
+   "dif": "facil",
+   "ref": "2 P 3:9",
+   "pregunta": "¿A qué quiere el Señor que procedan todos? (una palabra)",
+   "explicacion": "Pedro lo dice al hablar de la promesa.",
+   "verificar": [
+    {
+     "ref": "3:9",
+     "contiene": [
+      "que todos procedan al arrepentimiento"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "arrepentimiento",
+    "al arrepentimiento",
+    "el arrepentimiento"
+   ],
+   "mostrar": "Al arrepentimiento"
+  },
+  {
+   "id": "2P03-F10",
+   "dif": "facil",
+   "ref": "2 P 3:10",
+   "pregunta": "¿Como quién vendrá el día del Señor en la noche?",
+   "explicacion": "Así ilustra Pedro su llegada.",
+   "verificar": [
+    {
+     "ref": "3:10",
+     "contiene": [
+      "el día del Señor vendrá como ladrón en la noche"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ladron",
+    "un ladron",
+    "como ladron",
+    "como un ladron",
+    "el ladron"
+   ],
+   "mostrar": "Como ladrón"
+  },
+  {
+   "id": "2P03-F11",
+   "dif": "facil",
+   "ref": "2 P 3:11",
+   "pregunta": "¿En qué manera de vivir deben andar los amados?",
+   "explicacion": "Lo razona a partir del fin de lo presente.",
+   "verificar": [
+    {
+     "ref": "3:11",
+     "contiene": [
+      "andar en santa y piadosa manera de vivir"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Santa y piadosa",
+    "Sabia y prudente",
+    "Pobre y solitaria",
+    "Callada y sencilla"
+   ]
+  },
+  {
+   "id": "2P03-F12",
+   "dif": "facil",
+   "ref": "2 P 3:13",
+   "pregunta": "¿Qué esperan los creyentes según las promesas del Señor?",
+   "explicacion": "Sustituirán a lo que ha de ser deshecho.",
+   "verificar": [
+    {
+     "ref": "3:13",
+     "contiene": [
+      "nosotros esperamos, según sus promesas, cielos nuevos y tierra nueva"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cielos nuevos y tierra nueva",
+    "Templo nuevo y altar nuevo",
+    "Rey nuevo y ley nueva",
+    "Ciudad nueva y muros nuevos"
+   ]
+  },
+  {
+   "id": "2P03-F13",
+   "dif": "facil",
+   "ref": "2 P 3:14",
+   "pregunta": "¿Cómo deben procurar los amados ser hallados por el Señor, además de en paz?",
+   "explicacion": "Han de procurarlo con diligencia.",
+   "verificar": [
+    {
+     "ref": "3:14",
+     "contiene": [
+      "ser hallados por él sin mancha e irreprensibles, en paz"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sin mancha e irreprensibles",
+    "Sin deudas y prósperos",
+    "Sin temor y valientes",
+    "Sin dudas y elocuentes"
+   ]
+  },
+  {
+   "id": "2P03-F14",
+   "dif": "facil",
+   "ref": "2 P 3:15",
+   "pregunta": "¿A qué apóstol llama Pedro «nuestro amado hermano»?",
+   "explicacion": "También había escrito a los mismos lectores.",
+   "verificar": [
+    {
+     "ref": "3:15",
+     "contiene": [
+      "nuestro amado hermano Pablo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "pablo",
+    "a pablo",
+    "san pablo"
+   ],
+   "mostrar": "A Pablo"
+  },
+  {
+   "id": "2P03-F15",
+   "dif": "facil",
+   "ref": "2 P 3:18",
+   "pregunta": "¿En qué dos cosas de Jesucristo deben crecer los amados?",
+   "explicacion": "Es la exhortación final de la carta.",
+   "verificar": [
+    {
+     "ref": "3:18",
+     "contiene": [
+      "creced en la gracia y el conocimiento de nuestro Señor"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "gracia conocimiento",
+    "gracia y conocimiento",
+    "la gracia y el conocimiento",
+    "en la gracia y el conocimiento",
+    "en gracia y conocimiento",
+    "en la gracia y en el conocimiento"
+   ],
+   "mostrar": "En la gracia y el conocimiento",
+   "conjunto": true
+  },
+  {
+   "id": "2P03-D01",
+   "dif": "dificil",
+   "ref": "2 P 3:1",
+   "pregunta": "¿Qué despierta Pedro con exhortación en los amados?",
+   "explicacion": "Es el propósito de sus dos cartas.",
+   "verificar": [
+    {
+     "ref": "3:1",
+     "contiene": [
+      "despierto con exhortación vuestro limpio entendimiento"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su limpio entendimiento",
+    "Su primer amor",
+    "Su antiguo temor",
+    "Su santo llamamiento"
+   ]
+  },
+  {
+   "id": "2P03-D02",
+   "dif": "dificil",
+   "ref": "2 P 3:2",
+   "pregunta": "¿Quiénes les dieron a los amados el mandamiento del Señor y Salvador?",
+   "explicacion": "Pedro quiere que lo tengan en la memoria.",
+   "verificar": [
+    {
+     "ref": "3:2",
+     "contiene": [
+      "del mandamiento del Señor y Salvador dado por vuestros apóstoles"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "apostoles",
+    "los apostoles",
+    "sus apostoles",
+    "vuestros apostoles",
+    "por los apostoles"
+   ],
+   "mostrar": "Sus apóstoles"
+  },
+  {
+   "id": "2P03-D03",
+   "dif": "dificil",
+   "ref": "2 P 3:3",
+   "pregunta": "¿Según qué andarán los que pregunten por la promesa del Señor en los postreros días?",
+   "explicacion": "Pedro avisa de ello antes que nada.",
+   "verificar": [
+    {
+     "ref": "3:3",
+     "contiene": [
+      "andando según sus propias concupiscencias"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Según sus propias concupiscencias",
+    "Según las leyes de los gentiles",
+    "Según los consejos de sus padres",
+    "Según las tradiciones de los ancianos"
+   ]
+  },
+  {
+   "id": "2P03-D04",
+   "dif": "dificil",
+   "ref": "2 P 3:4",
+   "pregunta": "¿Desde cuándo permanece todo igual, según dirán los que duden en los postreros días?",
+   "explicacion": "Pedro les responde recordando el pasado.",
+   "verificar": [
+    {
+     "ref": "3:4",
+     "contiene": [
+      "todas las cosas permanecen así como desde el principio de la creación"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Desde el principio de la creación",
+    "Desde la salida de Egipto",
+    "Desde el reinado de David",
+    "Desde la caída de Jerusalén"
+   ]
+  },
+  {
+   "id": "2P03-D05",
+   "dif": "dificil",
+   "ref": "2 P 3:5",
+   "pregunta": "¿De qué proviene la tierra, según Pedro? (una palabra)",
+   "explicacion": "Por ese mismo medio subsiste.",
+   "verificar": [
+    {
+     "ref": "3:5",
+     "contiene": [
+      "la tierra, que proviene del agua y por el agua subsiste"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "agua",
+    "del agua",
+    "el agua"
+   ],
+   "mostrar": "Del agua"
+  },
+  {
+   "id": "2P03-D06",
+   "dif": "dificil",
+   "ref": "2 P 3:7",
+   "pregunta": "¿De qué hombres será la perdición en el día del juicio?",
+   "explicacion": "Los cielos y la tierra están reservados para ese día.",
+   "verificar": [
+    {
+     "ref": "3:7",
+     "contiene": [
+      "en el día del juicio y de la perdición de los hombres impíos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De los impíos",
+    "De los gentiles",
+    "De los gobernantes",
+    "De los fariseos"
+   ]
+  },
+  {
+   "id": "2P03-D07",
+   "dif": "dificil",
+   "ref": "2 P 3:10",
+   "pregunta": "¿Cómo pasarán los cielos en el día del Señor?",
+   "explicacion": "La tierra tampoco quedará como está.",
+   "verificar": [
+    {
+     "ref": "3:10",
+     "contiene": [
+      "los cielos pasarán con grande estruendo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con grande estruendo",
+    "Con profundo silencio",
+    "Con recio viento",
+    "Con lluvia y granizo"
+   ]
+  },
+  {
+   "id": "2P03-D08",
+   "dif": "dificil",
+   "ref": "2 P 3:12",
+   "pregunta": "¿Qué harán los amados para la venida del día de Dios, además de esperar?",
+   "explicacion": "Pedro une las dos actitudes.",
+   "verificar": [
+    {
+     "ref": "3:12",
+     "contiene": [
+      "esperando y apresurándoos para la venida del día de Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Apresurarse",
+    "Esconderse",
+    "Ayunar",
+    "Reunirse"
+   ]
+  },
+  {
+   "id": "2P03-D09",
+   "dif": "dificil",
+   "ref": "2 P 3:12",
+   "pregunta": "¿Qué se fundirá en la venida del día de Dios?",
+   "explicacion": "También los cielos serán deshechos.",
+   "verificar": [
+    {
+     "ref": "3:12",
+     "contiene": [
+      "los elementos, siendo quemados, se fundirán"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los elementos",
+    "Los ídolos",
+    "Los altares",
+    "Los montes"
+   ]
+  },
+  {
+   "id": "2P03-D10",
+   "dif": "dificil",
+   "ref": "2 P 3:13",
+   "pregunta": "¿Qué mora en lo nuevo que esperan los creyentes? (una palabra)",
+   "explicacion": "El Señor lo ha prometido.",
+   "verificar": [
+    {
+     "ref": "3:13",
+     "contiene": [
+      "en los cuales mora la justicia"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "justicia",
+    "la justicia"
+   ],
+   "mostrar": "La justicia"
+  },
+  {
+   "id": "2P03-D11",
+   "dif": "dificil",
+   "ref": "2 P 3:15",
+   "pregunta": "¿Para qué es la paciencia de nuestro Señor?",
+   "explicacion": "Pedro quiere que lo tengan entendido.",
+   "verificar": [
+    {
+     "ref": "3:15",
+     "contiene": [
+      "la paciencia de nuestro Señor es para salvación"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para salvación",
+    "Para castigo",
+    "Para prueba",
+    "Para descanso"
+   ]
+  },
+  {
+   "id": "2P03-D12",
+   "dif": "dificil",
+   "ref": "2 P 3:15",
+   "pregunta": "¿Qué le ha sido dado al «amado hermano» que también escribió a los lectores de Pedro? (una palabra)",
+   "explicacion": "Escribió conforme a ella.",
+   "verificar": [
+    {
+     "ref": "3:15",
+     "contiene": [
+      "según la sabiduría que le ha sido dada, os ha escrito"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sabiduria",
+    "la sabiduria"
+   ],
+   "mostrar": "Sabiduría"
+  },
+  {
+   "id": "2P03-D13",
+   "dif": "dificil",
+   "ref": "2 P 3:16",
+   "pregunta": "¿Qué dice Pedro de algunas cosas que hay en las epístolas de su «amado hermano»?",
+   "explicacion": "Trata en ellas de los mismos asuntos que Pedro.",
+   "verificar": [
+    {
+     "ref": "3:16",
+     "contiene": [
+      "entre las cuales hay algunas difíciles de entender"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que son difíciles de entender",
+    "Que son contrarias a la ley",
+    "Que son solo para los ancianos",
+    "Que son copia de los profetas"
+   ]
+  },
+  {
+   "id": "2P03-D14",
+   "dif": "dificil",
+   "ref": "2 P 3:16",
+   "pregunta": "¿Quiénes tuercen las Escrituras para su propia perdición?",
+   "explicacion": "También tuercen las epístolas que Pedro menciona.",
+   "verificar": [
+    {
+     "ref": "3:16",
+     "contiene": [
+      "las cuales los indoctos e inconstantes tuercen, como también las otras Escrituras"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los indoctos e inconstantes",
+    "Los ricos y poderosos",
+    "Los escribas y fariseos",
+    "Los griegos y romanos"
+   ]
+  },
+  {
+   "id": "2P03-D15",
+   "dif": "dificil",
+   "ref": "2 P 3:17",
+   "pregunta": "¿El error de quiénes podría arrastrar a los amados?",
+   "explicacion": "Pedro les pide que se guarden.",
+   "verificar": [
+    {
+     "ref": "3:17",
+     "contiene": [
+      "arrastrados por el error de los inicuos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El de los inicuos",
+    "El de los ancianos",
+    "El de los samaritanos",
+    "El de los publicanos"
+   ]
+  },
+  {
+   "id": "2P03-D16",
+   "dif": "dificil",
+   "ref": "2 P 3:17",
+   "pregunta": "¿De qué podrían caer los amados si no se guardan? (una palabra)",
+   "explicacion": "Pedro los avisa de antemano.",
+   "verificar": [
+    {
+     "ref": "3:17",
+     "contiene": [
+      "caigáis de vuestra firmeza"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "firmeza",
+    "de su firmeza",
+    "su firmeza",
+    "de la firmeza",
+    "la firmeza"
+   ],
+   "mostrar": "De su firmeza"
+  },
+  {
+   "id": "2P03-D17",
+   "dif": "dificil",
+   "ref": "2 P 3:18",
+   "pregunta": "¿Hasta qué día desea Pedro que sea dada gloria a Jesucristo?",
+   "explicacion": "Con ese deseo termina la carta.",
+   "verificar": [
+    {
+     "ref": "3:18",
+     "contiene": [
+      "A él sea gloria ahora y hasta el día de la eternidad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hasta el día de la eternidad",
+    "Hasta el día de la redención",
+    "Hasta el día de la cosecha",
+    "Hasta el día de la Pascua"
+   ]
+  }
+ ]
+}

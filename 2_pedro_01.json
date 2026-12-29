@@ -1,0 +1,773 @@
+{
+ "libro": "2 Pedro",
+ "nivel": "2 Pedro 1",
+ "titulo": "La palabra profética más segura",
+ "capitulos": [
+  1
+ ],
+ "preguntas": [
+  {
+   "id": "2P01-F01",
+   "dif": "facil",
+   "ref": "2 P 1:1",
+   "pregunta": "¿Qué otro nombre lleva Pedro al presentarse en su segunda carta?",
+   "explicacion": "Usa sus dos nombres en el saludo.",
+   "verificar": [
+    {
+     "ref": "1:1",
+     "contiene": [
+      "Simón Pedro, siervo y apóstol de Jesucristo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "simon"
+   ],
+   "mostrar": "Simón"
+  },
+  {
+   "id": "2P01-F02",
+   "dif": "facil",
+   "ref": "2 P 1:1",
+   "pregunta": "¿Cómo se presenta Pedro, además de como apóstol de Jesucristo?",
+   "explicacion": "Así comienza la carta.",
+   "verificar": [
+    {
+     "ref": "1:1",
+     "contiene": [
+      "siervo y apóstol de Jesucristo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como siervo",
+    "Como profeta",
+    "Como maestro",
+    "Como evangelista"
+   ]
+  },
+  {
+   "id": "2P01-F03",
+   "dif": "facil",
+   "ref": "2 P 1:2",
+   "pregunta": "¿Qué desea Pedro en su saludo que les sea multiplicado a los creyentes?",
+   "explicacion": "En el conocimiento de Dios y de Jesús.",
+   "verificar": [
+    {
+     "ref": "1:2",
+     "contiene": [
+      "Gracia y paz os sean multiplicadas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "gracia paz",
+    "gracia y paz",
+    "la gracia y la paz",
+    "la gracia la paz"
+   ],
+   "mostrar": "Gracia y paz",
+   "conjunto": true
+  },
+  {
+   "id": "2P01-F04",
+   "dif": "facil",
+   "ref": "2 P 1:3",
+   "pregunta": "¿Qué nos ha sido dado por el divino poder?",
+   "explicacion": "Llega mediante el conocimiento de quien nos llamó.",
+   "verificar": [
+    {
+     "ref": "1:3",
+     "contiene": [
+      "todas las cosas que pertenecen a la vida y a la piedad nos han sido dadas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo que pertenece a la vida y a la piedad",
+    "Lo que pertenece a la ley y al templo",
+    "Lo que pertenece al trono y al reino",
+    "Lo que pertenece a la tierra y al cielo"
+   ]
+  },
+  {
+   "id": "2P01-F05",
+   "dif": "facil",
+   "ref": "2 P 1:4",
+   "pregunta": "¿De qué llegan a ser participantes los creyentes por medio de las promesas?",
+   "explicacion": "Pedro llama a esas promesas preciosas y grandísimas.",
+   "verificar": [
+    {
+     "ref": "1:4",
+     "contiene": [
+      "llegaseis a ser participantes de la naturaleza divina"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De la naturaleza divina",
+    "De la herencia de Abraham",
+    "De la mesa del Señor",
+    "De la gloria de los ángeles"
+   ]
+  },
+  {
+   "id": "2P01-F06",
+   "dif": "facil",
+   "ref": "2 P 1:6",
+   "pregunta": "¿Cuál de estas cualidades pide Pedro que se añada?",
+   "explicacion": "Está en una lista que termina en el amor.",
+   "verificar": [
+    {
+     "ref": "1:6",
+     "contiene": [
+      "al conocimiento, dominio propio"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Dominio propio",
+    "Mansedumbre",
+    "Humildad",
+    "Hospitalidad"
+   ]
+  },
+  {
+   "id": "2P01-F07",
+   "dif": "facil",
+   "ref": "2 P 1:9",
+   "pregunta": "¿Cómo está el que no tiene las cualidades que Pedro enumera, como la paciencia y el amor?",
+   "explicacion": "Pedro lo explica con una imagen del cuerpo.",
+   "verificar": [
+    {
+     "ref": "1:9",
+     "contiene": [
+      "tiene la vista muy corta; es ciego"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ciego, con la vista muy corta",
+    "Sordo, con el oído cerrado",
+    "Cojo, con el paso muy lento",
+    "Mudo, con la lengua atada"
+   ]
+  },
+  {
+   "id": "2P01-F08",
+   "dif": "facil",
+   "ref": "2 P 1:10",
+   "pregunta": "¿Qué asegura Pedro a los hermanos si hacen lo que él les pide?",
+   "explicacion": "Por eso los anima a procurarlo tanto más.",
+   "verificar": [
+    {
+     "ref": "1:10",
+     "contiene": [
+      "porque haciendo estas cosas, no caeréis jamás"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que no caerán jamás",
+    "Que no enfermarán jamás",
+    "Que no padecerán jamás",
+    "Que no llorarán jamás"
+   ]
+  },
+  {
+   "id": "2P01-F09",
+   "dif": "facil",
+   "ref": "2 P 1:11",
+   "pregunta": "¿Cómo es el reino de Jesucristo en el que se les dará entrada? (una palabra)",
+   "explicacion": "Es el reino de nuestro Señor y Salvador.",
+   "verificar": [
+    {
+     "ref": "1:11",
+     "contiene": [
+      "entrada en el reino eterno de nuestro Señor y Salvador Jesucristo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "eterno",
+    "reino eterno",
+    "es eterno"
+   ],
+   "mostrar": "Eterno"
+  },
+  {
+   "id": "2P01-F10",
+   "dif": "facil",
+   "ref": "2 P 1:12",
+   "pregunta": "¿Qué no dejará de hacer Pedro, aunque los hermanos ya sepan lo que les enseña?",
+   "explicacion": "No le importa insistir en lo ya sabido.",
+   "verificar": [
+    {
+     "ref": "1:12",
+     "contiene": [
+      "yo no dejaré de recordaros siempre estas cosas, aunque vosotros las sepáis"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Recordárselo siempre",
+    "Leérselo en público",
+    "Explicárselo por señas",
+    "Mandárselo por Marcos"
+   ]
+  },
+  {
+   "id": "2P01-F11",
+   "dif": "facil",
+   "ref": "2 P 1:14",
+   "pregunta": "¿Qué sabe Pedro que debe hacer en breve?",
+   "explicacion": "Jesucristo se lo ha declarado.",
+   "verificar": [
+    {
+     "ref": "1:14",
+     "contiene": [
+      "sabiendo que en breve debo abandonar el cuerpo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Abandonar el cuerpo",
+    "Viajar a Roma",
+    "Regresar a Jerusalén",
+    "Comparecer ante el rey"
+   ]
+  },
+  {
+   "id": "2P01-F12",
+   "dif": "facil",
+   "ref": "2 P 1:16",
+   "pregunta": "¿Qué niega Pedro haber seguido al dar a conocer la venida de Jesucristo?",
+   "explicacion": "Él habla como testigo directo.",
+   "verificar": [
+    {
+     "ref": "1:16",
+     "contiene": [
+      "no os hemos dado a conocer el poder y la venida de nuestro Señor Jesucristo siguiendo fábulas artificiosas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Fábulas artificiosas",
+    "Sueños nocturnos",
+    "Tradiciones de ancianos",
+    "Filosofías de los griegos"
+   ]
+  },
+  {
+   "id": "2P01-F13",
+   "dif": "facil",
+   "ref": "2 P 1:17",
+   "pregunta": "¿Qué dijo de Jesucristo la voz que le fue enviada?",
+   "explicacion": "La voz añadió que tenía complacencia en él.",
+   "verificar": [
+    {
+     "ref": "1:17",
+     "contiene": [
+      "Este es mi Hijo amado, en el cual tengo complacencia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "«Este es mi Hijo amado»",
+    "«Este es mi siervo escogido»",
+    "«Este es el Rey de Israel»",
+    "«Este es el Cordero de Dios»"
+   ]
+  },
+  {
+   "id": "2P01-F14",
+   "dif": "facil",
+   "ref": "2 P 1:18",
+   "pregunta": "¿En qué lugar estaba Pedro con Jesucristo cuando oyó la voz del cielo?",
+   "explicacion": "Pedro no estaba solo: dice «nosotros oímos».",
+   "verificar": [
+    {
+     "ref": "1:18",
+     "contiene": [
+      "cuando estábamos con él en el monte santo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "en el monte santo",
+    "el monte santo",
+    "monte santo",
+    "en el monte",
+    "el monte",
+    "monte",
+    "en un monte",
+    "un monte"
+   ],
+   "mostrar": "En el monte santo"
+  },
+  {
+   "id": "2P01-F15",
+   "dif": "facil",
+   "ref": "2 P 1:19",
+   "pregunta": "¿Con qué objeto que alumbra en lugar oscuro compara Pedro la palabra profética?",
+   "explicacion": "Dice que hacen bien en estar atentos a ella.",
+   "verificar": [
+    {
+     "ref": "1:19",
+     "contiene": [
+      "estar atentos como a una antorcha que alumbra en lugar oscuro"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "antorcha",
+    "una antorcha",
+    "con una antorcha",
+    "la antorcha"
+   ],
+   "mostrar": "Con una antorcha"
+  },
+  {
+   "id": "2P01-F16",
+   "dif": "facil",
+   "ref": "2 P 1:20",
+   "pregunta": "¿Qué afirma Pedro de las profecías de la Escritura?",
+   "explicacion": "Quiere que lo entiendan primero.",
+   "verificar": [
+    {
+     "ref": "1:20",
+     "contiene": [
+      "ninguna profecía de la Escritura es de interpretación privada"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que ninguna es de interpretación privada",
+    "Que ninguna es de tiempos antiguos",
+    "Que ninguna es para los gentiles",
+    "Que ninguna es fácil de recordar"
+   ]
+  },
+  {
+   "id": "2P01-F17",
+   "dif": "facil",
+   "ref": "2 P 1:21",
+   "pregunta": "¿Quién inspiró a los santos hombres de Dios que hablaron?",
+   "explicacion": "Así explica Pedro el origen de la profecía.",
+   "verificar": [
+    {
+     "ref": "1:21",
+     "contiene": [
+      "los santos hombres de Dios hablaron siendo inspirados por el Espíritu Santo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "espiritu santo",
+    "el espiritu santo",
+    "por el espiritu santo",
+    "el espiritu"
+   ],
+   "mostrar": "El Espíritu Santo"
+  },
+  {
+   "id": "2P01-D01",
+   "dif": "dificil",
+   "ref": "2 P 1:1",
+   "pregunta": "¿Qué han alcanzado los que reciben la carta, igualmente precioso que lo de Pedro? (una palabra)",
+   "explicacion": "La alcanzaron por la justicia de Jesucristo.",
+   "verificar": [
+    {
+     "ref": "1:1",
+     "contiene": [
+      "una fe igualmente preciosa que la nuestra"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "fe",
+    "la fe",
+    "una fe"
+   ],
+   "mostrar": "La fe"
+  },
+  {
+   "id": "2P01-D02",
+   "dif": "dificil",
+   "ref": "2 P 1:3",
+   "pregunta": "¿Por qué dos atributos suyos nos llamó Dios?",
+   "explicacion": "Conocerlo es el medio para recibir sus dones.",
+   "verificar": [
+    {
+     "ref": "1:3",
+     "contiene": [
+      "aquel que nos llamó por su gloria y excelencia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por su gloria y excelencia",
+    "Por su justicia y paciencia",
+    "Por su bondad y mansedumbre",
+    "Por su sabiduría y fortaleza"
+   ]
+  },
+  {
+   "id": "2P01-D03",
+   "dif": "dificil",
+   "ref": "2 P 1:4",
+   "pregunta": "¿A causa de qué hay corrupción en el mundo? (una palabra)",
+   "explicacion": "Los creyentes han huido de esa corrupción.",
+   "verificar": [
+    {
+     "ref": "1:4",
+     "contiene": [
+      "la corrupción que hay en el mundo a causa de la concupiscencia"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "concupiscencia",
+    "la concupiscencia",
+    "a causa de la concupiscencia",
+    "de la concupiscencia"
+   ],
+   "mostrar": "La concupiscencia"
+  },
+  {
+   "id": "2P01-D04",
+   "dif": "dificil",
+   "ref": "2 P 1:5",
+   "pregunta": "¿Qué deben poner los creyentes para añadir virtud a su fe? (una palabra)",
+   "explicacion": "La virtud es solo el comienzo de la lista.",
+   "verificar": [
+    {
+     "ref": "1:5",
+     "contiene": [
+      "poniendo toda diligencia por esto mismo, añadid a vuestra fe virtud"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "diligencia",
+    "toda diligencia",
+    "la diligencia"
+   ],
+   "mostrar": "Toda diligencia"
+  },
+  {
+   "id": "2P01-D05",
+   "dif": "dificil",
+   "ref": "2 P 1:7",
+   "pregunta": "¿Qué clase de afecto pide Pedro añadir a la piedad? (una palabra)",
+   "explicacion": "A ese afecto se añade después el amor.",
+   "verificar": [
+    {
+     "ref": "1:7",
+     "contiene": [
+      "a la piedad, afecto fraternal"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "fraternal",
+    "afecto fraternal",
+    "el fraternal",
+    "el afecto fraternal"
+   ],
+   "mostrar": "Fraternal"
+  },
+  {
+   "id": "2P01-D06",
+   "dif": "dificil",
+   "ref": "2 P 1:8",
+   "pregunta": "¿Cómo no dejarán estar a los creyentes las cualidades que Pedro enumera, si abundan en ellos?",
+   "explicacion": "Se refiere al conocimiento de Jesucristo.",
+   "verificar": [
+    {
+     "ref": "1:8",
+     "contiene": [
+      "no os dejarán estar ociosos ni sin fruto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ociosos ni sin fruto",
+    "Tristes ni sin consuelo",
+    "Solos ni sin pastor",
+    "Débiles ni sin defensa"
+   ]
+  },
+  {
+   "id": "2P01-D07",
+   "dif": "dificil",
+   "ref": "2 P 1:9",
+   "pregunta": "¿Qué ha olvidado el que no tiene las cualidades que Pedro enumera?",
+   "explicacion": "Pedro lo relaciona con su vida pasada.",
+   "verificar": [
+    {
+     "ref": "1:9",
+     "contiene": [
+      "habiendo olvidado la purificación de sus antiguos pecados"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La purificación de sus antiguos pecados",
+    "La promesa hecha a sus padres",
+    "La enseñanza de los santos profetas",
+    "El día en que oyó el evangelio"
+   ]
+  },
+  {
+   "id": "2P01-D08",
+   "dif": "dificil",
+   "ref": "2 P 1:10",
+   "pregunta": "¿Qué dos cosas deben procurar hacer firmes los hermanos?",
+   "explicacion": "Pedro pide un esfuerzo aún mayor.",
+   "verificar": [
+    {
+     "ref": "1:10",
+     "contiene": [
+      "procurad hacer firme vuestra vocación y elección"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "vocacion eleccion",
+    "vocacion y eleccion",
+    "su vocacion y eleccion",
+    "la vocacion y la eleccion",
+    "su vocacion y su eleccion"
+   ],
+   "mostrar": "Su vocación y elección",
+   "conjunto": true
+  },
+  {
+   "id": "2P01-D09",
+   "dif": "dificil",
+   "ref": "2 P 1:11",
+   "pregunta": "¿Cómo será la entrada en el reino que se les otorgará a los hermanos?",
+   "explicacion": "Es la entrada en el reino de Jesucristo.",
+   "verificar": [
+    {
+     "ref": "1:11",
+     "contiene": [
+      "os será otorgada amplia y generosa entrada en el reino"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Amplia y generosa",
+    "Solemne y pública",
+    "Rápida y segura",
+    "Humilde y callada"
+   ]
+  },
+  {
+   "id": "2P01-D10",
+   "dif": "dificil",
+   "ref": "2 P 1:12",
+   "pregunta": "¿En qué están confirmados los que reciben la carta?",
+   "explicacion": "Aun así, Pedro sigue insistiendo.",
+   "verificar": [
+    {
+     "ref": "1:12",
+     "contiene": [
+      "estéis confirmados en la verdad presente"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En la verdad presente",
+    "En la ley antigua",
+    "En la promesa futura",
+    "En la paz verdadera"
+   ]
+  },
+  {
+   "id": "2P01-D11",
+   "dif": "dificil",
+   "ref": "2 P 1:13",
+   "pregunta": "¿Con qué tiene Pedro por justo despertar a los hermanos? (una palabra)",
+   "explicacion": "Lo hará mientras viva.",
+   "verificar": [
+    {
+     "ref": "1:13",
+     "contiene": [
+      "el despertaros con amonestación"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "amonestacion",
+    "con amonestacion",
+    "la amonestacion",
+    "con la amonestacion"
+   ],
+   "mostrar": "Con amonestación"
+  },
+  {
+   "id": "2P01-D12",
+   "dif": "dificil",
+   "ref": "2 P 1:16",
+   "pregunta": "¿Qué vio Pedro de Jesucristo con sus propios ojos? (una palabra)",
+   "explicacion": "Por eso habla como testigo.",
+   "verificar": [
+    {
+     "ref": "1:16",
+     "contiene": [
+      "habiendo visto con nuestros propios ojos su majestad"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "majestad",
+    "su majestad",
+    "la majestad"
+   ],
+   "mostrar": "Su majestad"
+  },
+  {
+   "id": "2P01-D13",
+   "dif": "dificil",
+   "ref": "2 P 1:17",
+   "pregunta": "¿Qué dos cosas recibió Jesucristo de Dios Padre?",
+   "explicacion": "Fue cuando se oyó la voz.",
+   "verificar": [
+    {
+     "ref": "1:17",
+     "contiene": [
+      "él recibió de Dios Padre honra y gloria"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "honra gloria",
+    "honra y gloria",
+    "la honra y la gloria"
+   ],
+   "mostrar": "Honra y gloria",
+   "conjunto": true
+  },
+  {
+   "id": "2P01-D14",
+   "dif": "dificil",
+   "ref": "2 P 1:17",
+   "pregunta": "¿Desde dónde le fue enviada a Jesucristo una voz?",
+   "explicacion": "Pedro asegura haberla oído.",
+   "verificar": [
+    {
+     "ref": "1:17",
+     "contiene": [
+      "le fue enviada desde la magnífica gloria una voz"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Desde la magnífica gloria",
+    "Desde la zarza ardiente",
+    "Desde el lugar santísimo",
+    "Desde el arca del pacto"
+   ]
+  },
+  {
+   "id": "2P01-D15",
+   "dif": "dificil",
+   "ref": "2 P 1:19",
+   "pregunta": "¿Hasta cuándo hacen bien en estar atentos a la palabra profética?",
+   "explicacion": "Mientras tanto, ella alumbra.",
+   "verificar": [
+    {
+     "ref": "1:19",
+     "contiene": [
+      "hasta que el día esclarezca"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hasta que el día esclarezca",
+    "Hasta que suene la trompeta",
+    "Hasta que cese la tormenta",
+    "Hasta que vuelvan los apóstoles"
+   ]
+  },
+  {
+   "id": "2P01-D16",
+   "dif": "dificil",
+   "ref": "2 P 1:19",
+   "pregunta": "¿Qué saldrá en los corazones de los que atienden a la palabra profética?",
+   "explicacion": "Es una imagen de luz.",
+   "verificar": [
+    {
+     "ref": "1:19",
+     "contiene": [
+      "el lucero de la mañana salga en vuestros corazones"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "lucero",
+    "el lucero",
+    "lucero de la manana",
+    "el lucero de la manana"
+   ],
+   "mostrar": "El lucero de la mañana"
+  },
+  {
+   "id": "2P01-D17",
+   "dif": "dificil",
+   "ref": "2 P 1:21",
+   "pregunta": "¿Qué dice Pedro que nunca trajo la profecía?",
+   "explicacion": "Los que hablaron eran santos hombres de Dios.",
+   "verificar": [
+    {
+     "ref": "1:21",
+     "contiene": [
+      "nunca la profecía fue traída por voluntad humana"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La voluntad humana",
+    "La visión nocturna",
+    "La mano de un ángel",
+    "La palabra de un rey"
+   ]
+  }
+ ]
+}

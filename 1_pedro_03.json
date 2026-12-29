@@ -1,0 +1,850 @@
+{
+ "libro": "1 Pedro",
+ "nivel": "1 Pedro 3",
+ "titulo": "Consejos para la vida diaria",
+ "capitulos": [
+  3
+ ],
+ "preguntas": [
+  {
+   "id": "1P03-F01",
+   "dif": "facil",
+   "ref": "1 P 3:1",
+   "pregunta": "¿Qué puede ganar, sin palabra, a los maridos que no creen?",
+   "explicacion": "Pedro lo dice de los que no creen a la palabra.",
+   "verificar": [
+    {
+     "ref": "3:1",
+     "contiene": [
+      "sean ganados sin palabra por la conducta de sus esposas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La conducta de sus esposas",
+    "Los ruegos de sus hijos",
+    "Las cartas de los apóstoles",
+    "El consejo de los ancianos"
+   ]
+  },
+  {
+   "id": "1P03-F02",
+   "dif": "facil",
+   "ref": "1 P 3:4",
+   "pregunta": "¿Cómo es el espíritu que Pedro llama ornato incorruptible?",
+   "explicacion": "Es de grande estima delante de Dios.",
+   "verificar": [
+    {
+     "ref": "3:4",
+     "contiene": [
+      "en el incorruptible ornato de un espíritu afable y apacible"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Afable y apacible",
+    "Firme y valeroso",
+    "Alegre y generoso",
+    "Sabio y prudente"
+   ]
+  },
+  {
+   "id": "1P03-F03",
+   "dif": "facil",
+   "ref": "1 P 3:6",
+   "pregunta": "¿Cómo llamaba Sara a Abraham, según recuerda Pedro?",
+   "explicacion": "Pedro la recuerda al hablar a las esposas.",
+   "verificar": [
+    {
+     "ref": "3:6",
+     "contiene": [
+      "como Sara obedecía a Abraham, llamándole señor"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "senor",
+    "mi senor",
+    "senor",
+    "mi senor"
+   ],
+   "mostrar": "Señor"
+  },
+  {
+   "id": "1P03-F04",
+   "dif": "facil",
+   "ref": "1 P 3:7",
+   "pregunta": "¿Qué deben dar los maridos a la mujer, como a vaso más frágil?",
+   "explicacion": "También les pide vivir con ellas sabiamente.",
+   "verificar": [
+    {
+     "ref": "3:7",
+     "contiene": [
+      "dando honor a la mujer como a vaso más frágil"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "honor",
+    "el honor"
+   ],
+   "mostrar": "Honor"
+  },
+  {
+   "id": "1P03-F05",
+   "dif": "facil",
+   "ref": "1 P 3:8",
+   "pregunta": "¿Qué pide Pedro a todos, además de ser compasivos, misericordiosos y amigables?",
+   "explicacion": "Es lo primero que nombra al dirigirse a todos.",
+   "verificar": [
+    {
+     "ref": "3:8",
+     "contiene": [
+      "sed todos de un mismo sentir, compasivos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que sean de un mismo sentir",
+    "Que sean ricos en ofrendas",
+    "Que sean prontos para enseñar",
+    "Que sean constantes en el ayuno"
+   ]
+  },
+  {
+   "id": "1P03-F06",
+   "dif": "facil",
+   "ref": "1 P 3:9",
+   "pregunta": "¿Qué hay que hacer en lugar de devolver mal por mal?",
+   "explicacion": "Es lo contrario de pagar con la misma moneda.",
+   "verificar": [
+    {
+     "ref": "3:9",
+     "contiene": [
+      "no devolviendo mal por mal",
+      "sino por el contrario, bendiciendo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Bendecir",
+    "Guardar silencio",
+    "Alejarse",
+    "Pedir justicia"
+   ]
+  },
+  {
+   "id": "1P03-F07",
+   "dif": "facil",
+   "ref": "1 P 3:10",
+   "pregunta": "¿Qué debe refrenar de mal el que quiere amar la vida?",
+   "explicacion": "También desea ver días buenos.",
+   "verificar": [
+    {
+     "ref": "3:10",
+     "contiene": [
+      "Refrene su lengua de mal"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "su lengua",
+    "lengua",
+    "la lengua"
+   ],
+   "mostrar": "Su lengua"
+  },
+  {
+   "id": "1P03-F08",
+   "dif": "facil",
+   "ref": "1 P 3:11",
+   "pregunta": "¿Qué debe buscar y seguir el que quiere ver días buenos?",
+   "explicacion": "No basta con buscarla: también hay que seguirla.",
+   "verificar": [
+    {
+     "ref": "3:11",
+     "contiene": [
+      "Busque la paz, y sígala"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "la paz",
+    "paz"
+   ],
+   "mostrar": "La paz"
+  },
+  {
+   "id": "1P03-F09",
+   "dif": "facil",
+   "ref": "1 P 3:12",
+   "pregunta": "¿Sobre quiénes están los ojos del Señor?",
+   "explicacion": "Sus oídos también están atentos a ellos.",
+   "verificar": [
+    {
+     "ref": "3:12",
+     "contiene": [
+      "los ojos del Señor están sobre los justos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "los justos",
+    "justos",
+    "sobre los justos"
+   ],
+   "mostrar": "Sobre los justos"
+  },
+  {
+   "id": "1P03-F10",
+   "dif": "facil",
+   "ref": "1 P 3:14",
+   "pregunta": "¿Por causa de qué padecen aquellos a quienes Pedro llama bienaventurados?",
+   "explicacion": "Pedro les dice que no se amedrenten.",
+   "verificar": [
+    {
+     "ref": "3:14",
+     "contiene": [
+      "si alguna cosa padecéis por causa de la justicia, bienaventurados sois"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "la justicia",
+    "justicia",
+    "por la justicia",
+    "por causa de la justicia",
+    "de la justicia"
+   ],
+   "mostrar": "La justicia"
+  },
+  {
+   "id": "1P03-F11",
+   "dif": "facil",
+   "ref": "1 P 3:15",
+   "pregunta": "¿Dónde deben los creyentes santificar a Dios el Señor?",
+   "explicacion": "Pedro lo pide en vez de vivir con temor.",
+   "verificar": [
+    {
+     "ref": "3:15",
+     "contiene": [
+      "santificad a Dios el Señor en vuestros corazones"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "en sus corazones",
+    "sus corazones",
+    "corazones",
+    "en los corazones",
+    "los corazones",
+    "en el corazon",
+    "el corazon",
+    "corazon",
+    "en su corazon",
+    "su corazon",
+    "en nuestros corazones",
+    "en vuestros corazones"
+   ],
+   "mostrar": "En sus corazones"
+  },
+  {
+   "id": "1P03-F12",
+   "dif": "facil",
+   "ref": "1 P 3:15",
+   "pregunta": "¿Qué deben estar siempre preparados para presentar los creyentes ante quien les demande razón de su esperanza?",
+   "explicacion": "Ha de ser ante todo el que lo pida.",
+   "verificar": [
+    {
+     "ref": "3:15",
+     "contiene": [
+      "estad siempre preparados para presentar defensa"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "defensa",
+    "una defensa",
+    "la defensa",
+    "su defensa"
+   ],
+   "mostrar": "Defensa"
+  },
+  {
+   "id": "1P03-F13",
+   "dif": "facil",
+   "ref": "1 P 3:16",
+   "pregunta": "¿Qué deben tener los creyentes para que sean avergonzados los que los calumnian?",
+   "explicacion": "Se calumniaba su buena conducta en Cristo.",
+   "verificar": [
+    {
+     "ref": "3:16",
+     "contiene": [
+      "teniendo buena conciencia",
+      "sean avergonzados los que calumnian vuestra buena conducta"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Buena conciencia",
+    "Buenos testigos",
+    "Buena memoria",
+    "Buenas riquezas"
+   ]
+  },
+  {
+   "id": "1P03-F14",
+   "dif": "facil",
+   "ref": "1 P 3:17",
+   "pregunta": "¿Qué dice Pedro que es mejor, si la voluntad de Dios así lo quiere?",
+   "explicacion": "Lo compara con padecer haciendo el mal.",
+   "verificar": [
+    {
+     "ref": "3:17",
+     "contiene": [
+      "mejor es que padezcáis haciendo el bien"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Padecer haciendo el bien",
+    "Callar delante de los jueces",
+    "Marcharse a otra ciudad",
+    "Vivir apartado de los hombres"
+   ]
+  },
+  {
+   "id": "1P03-F15",
+   "dif": "facil",
+   "ref": "1 P 3:18",
+   "pregunta": "¿Cuántas veces padeció Cristo por los pecados?",
+   "explicacion": "No hizo falta que se repitiera.",
+   "verificar": [
+    {
+     "ref": "3:18",
+     "contiene": [
+      "Cristo padeció una sola vez por los pecados"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "una sola vez",
+    "una",
+    "una vez",
+    "una sola",
+    "1",
+    "1 vez",
+    "1 sola vez"
+   ],
+   "mostrar": "Una sola vez"
+  },
+  {
+   "id": "1P03-F16",
+   "dif": "facil",
+   "ref": "1 P 3:18",
+   "pregunta": "¿Por quiénes padeció Cristo, el justo?",
+   "explicacion": "Pedro contrasta a uno con los otros.",
+   "verificar": [
+    {
+     "ref": "3:18",
+     "contiene": [
+      "el justo por los injustos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "los injustos",
+    "injustos",
+    "por los injustos"
+   ],
+   "mostrar": "Por los injustos"
+  },
+  {
+   "id": "1P03-F17",
+   "dif": "facil",
+   "ref": "1 P 3:20",
+   "pregunta": "¿En los días de quién se preparaba el arca?",
+   "explicacion": "Pedro recuerda a los que entonces desobedecieron.",
+   "verificar": [
+    {
+     "ref": "3:20",
+     "contiene": [
+      "en los días de Noé, mientras se preparaba el arca"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "noe",
+    "de noe",
+    "en los de noe",
+    "en los dias de noe"
+   ],
+   "mostrar": "Noé"
+  },
+  {
+   "id": "1P03-F18",
+   "dif": "facil",
+   "ref": "1 P 3:20",
+   "pregunta": "¿Cuántas personas fueron salvadas por agua en el arca?",
+   "explicacion": "Pedro señala que fueron pocas.",
+   "verificar": [
+    {
+     "ref": "3:20",
+     "contiene": [
+      "pocas personas, es decir, ocho, fueron salvadas por agua"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ocho",
+    "8",
+    "ocho personas",
+    "8 personas"
+   ],
+   "mostrar": "Ocho"
+  },
+  {
+   "id": "1P03-F19",
+   "dif": "facil",
+   "ref": "1 P 3:22",
+   "pregunta": "¿Dónde está Jesucristo después de subir al cielo?",
+   "explicacion": "Desde allí tiene bajo sí a otros poderes.",
+   "verificar": [
+    {
+     "ref": "3:22",
+     "contiene": [
+      "habiendo subido al cielo está a la diestra de Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A la diestra de Dios",
+    "A las puertas de Sion",
+    "En medio de los profetas",
+    "Junto al altar de oro"
+   ]
+  },
+  {
+   "id": "1P03-D01",
+   "dif": "dificil",
+   "ref": "1 P 3:3",
+   "pregunta": "¿Cuál de estas cosas nombra Pedro como atavío externo?",
+   "explicacion": "Prefiere el atavío interno.",
+   "verificar": [
+    {
+     "ref": "3:3",
+     "contiene": [
+      "Vuestro atavío no sea el externo de peinados ostentosos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los peinados ostentosos",
+    "Los perfumes costosos",
+    "Los velos de púrpura",
+    "Las sandalias bordadas"
+   ]
+  },
+  {
+   "id": "1P03-D02",
+   "dif": "dificil",
+   "ref": "1 P 3:6",
+   "pregunta": "¿Qué no han de temer las esposas que hacen el bien?",
+   "explicacion": "Pedro las llama hijas de una mujer del pasado.",
+   "verificar": [
+    {
+     "ref": "3:6",
+     "contiene": [
+      "si hacéis el bien, sin temer ninguna amenaza"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ninguna amenaza",
+    "Ninguna pobreza",
+    "Ninguna enfermedad",
+    "Ninguna guerra"
+   ]
+  },
+  {
+   "id": "1P03-D03",
+   "dif": "dificil",
+   "ref": "1 P 3:7",
+   "pregunta": "¿De qué son coherederas las mujeres junto con sus maridos?",
+   "explicacion": "Pedro lo dice a los maridos.",
+   "verificar": [
+    {
+     "ref": "3:7",
+     "contiene": [
+      "como a coherederas de la gracia de la vida"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De la gracia de la vida",
+    "De la tierra de Canaán",
+    "De la promesa de David",
+    "De la casa de sus padres"
+   ]
+  },
+  {
+   "id": "1P03-D04",
+   "dif": "dificil",
+   "ref": "1 P 3:7",
+   "pregunta": "¿Qué no tendrá estorbo si los maridos viven sabiamente con sus mujeres?",
+   "explicacion": "El trato en casa influye en ellas.",
+   "verificar": [
+    {
+     "ref": "3:7",
+     "contiene": [
+      "para que vuestras oraciones no tengan estorbo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sus oraciones",
+    "oraciones",
+    "las oraciones",
+    "la oracion",
+    "oracion",
+    "su oracion"
+   ],
+   "mostrar": "Sus oraciones"
+  },
+  {
+   "id": "1P03-D05",
+   "dif": "dificil",
+   "ref": "1 P 3:8",
+   "pregunta": "¿Cómo pide Pedro a todos que se amen?",
+   "explicacion": "Lo dice entre otras actitudes de trato mutuo.",
+   "verificar": [
+    {
+     "ref": "3:8",
+     "contiene": [
+      "compasivos, amándoos fraternalmente"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "fraternalmente",
+    "como hermanos",
+    "con amor fraternal"
+   ],
+   "mostrar": "Fraternalmente"
+  },
+  {
+   "id": "1P03-D06",
+   "dif": "dificil",
+   "ref": "1 P 3:9",
+   "pregunta": "¿Qué no se debe devolver, además de mal por mal?",
+   "explicacion": "Los creyentes fueron llamados a otra cosa.",
+   "verificar": [
+    {
+     "ref": "3:9",
+     "contiene": [
+      "no devolviendo mal por mal, ni maldición por maldición"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Maldición por maldición",
+    "Golpe por golpe",
+    "Burla por burla",
+    "Deuda por deuda"
+   ]
+  },
+  {
+   "id": "1P03-D07",
+   "dif": "dificil",
+   "ref": "1 P 3:10",
+   "pregunta": "¿Qué no deben hablar los labios de quien quiere ver días buenos?",
+   "explicacion": "Quien ama la vida cuida lo que dice.",
+   "verificar": [
+    {
+     "ref": "3:10",
+     "contiene": [
+      "sus labios no hablen engaño"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "engano",
+    "el engano",
+    "engano",
+    "el engano"
+   ],
+   "mostrar": "Engaño"
+  },
+  {
+   "id": "1P03-D08",
+   "dif": "dificil",
+   "ref": "1 P 3:12",
+   "pregunta": "¿Contra quiénes está el rostro del Señor?",
+   "explicacion": "Pedro cierra así la cita que recuerda.",
+   "verificar": [
+    {
+     "ref": "3:12",
+     "contiene": [
+      "el rostro del Señor está contra aquellos que hacen el mal"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Contra los que hacen el mal",
+    "Contra los que aman el dinero",
+    "Contra los que juran en falso",
+    "Contra los que olvidan la ley"
+   ]
+  },
+  {
+   "id": "1P03-D09",
+   "dif": "dificil",
+   "ref": "1 P 3:14",
+   "pregunta": "¿Qué pide Pedro a los que padecen, además de no amedrentarse?",
+   "explicacion": "Habla del temor que otros quieren causarles.",
+   "verificar": [
+    {
+     "ref": "3:14",
+     "contiene": [
+      "no os amedrentéis por temor de ellos, ni os conturbéis"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que no se conturben",
+    "Que no se quejen",
+    "Que no se separen",
+    "Que no se defiendan"
+   ]
+  },
+  {
+   "id": "1P03-D10",
+   "dif": "dificil",
+   "ref": "1 P 3:15",
+   "pregunta": "¿Con qué actitud deben responder los creyentes a quien les pida razón de su esperanza?",
+   "explicacion": "Importa también la manera de contestar.",
+   "verificar": [
+    {
+     "ref": "3:15",
+     "contiene": [
+      "con mansedumbre y reverencia ante todo el que os demande razón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con mansedumbre y reverencia",
+    "Con firmeza y autoridad",
+    "Con alegría y gratitud",
+    "Con brevedad y prudencia"
+   ]
+  },
+  {
+   "id": "1P03-D11",
+   "dif": "dificil",
+   "ref": "1 P 3:16",
+   "pregunta": "¿Como de qué murmuran algunos de los creyentes?",
+   "explicacion": "Es una calumnia contra su buena conducta.",
+   "verificar": [
+    {
+     "ref": "3:16",
+     "contiene": [
+      "en lo que murmuran de vosotros como de malhechores"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "malhechores",
+    "como malhechores",
+    "de malhechores",
+    "como de malhechores",
+    "malhechor"
+   ],
+   "mostrar": "Como de malhechores"
+  },
+  {
+   "id": "1P03-D12",
+   "dif": "dificil",
+   "ref": "1 P 3:18",
+   "pregunta": "¿Para qué padeció Cristo por los pecados?",
+   "explicacion": "Fue muerto en la carne.",
+   "verificar": [
+    {
+     "ref": "3:18",
+     "contiene": [
+      "para llevarnos a Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para llevarnos a Dios",
+    "Para enseñarnos a orar",
+    "Para darnos otra ley",
+    "Para reunir a las tribus"
+   ]
+  },
+  {
+   "id": "1P03-D13",
+   "dif": "dificil",
+   "ref": "1 P 3:18",
+   "pregunta": "Cristo fue muerto en la carne, pero ¿en qué fue vivificado?",
+   "explicacion": "Pedro contrapone las dos cosas.",
+   "verificar": [
+    {
+     "ref": "3:18",
+     "contiene": [
+      "muerto en la carne, pero vivificado en espíritu"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "en espiritu",
+    "espiritu",
+    "en el espiritu",
+    "el espiritu"
+   ],
+   "mostrar": "En espíritu"
+  },
+  {
+   "id": "1P03-D14",
+   "dif": "dificil",
+   "ref": "1 P 3:19",
+   "pregunta": "¿A quiénes fue Cristo y predicó?",
+   "explicacion": "Eran los que en otro tiempo desobedecieron.",
+   "verificar": [
+    {
+     "ref": "3:19",
+     "contiene": [
+      "fue y predicó a los espíritus encarcelados"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los espíritus encarcelados",
+    "A los reyes de la tierra",
+    "A los sacerdotes del templo",
+    "A los gentiles de Roma"
+   ]
+  },
+  {
+   "id": "1P03-D15",
+   "dif": "dificil",
+   "ref": "1 P 3:20",
+   "pregunta": "¿Qué esperaba mientras se preparaba el arca?",
+   "explicacion": "Entretanto, algunos desobedecían.",
+   "verificar": [
+    {
+     "ref": "3:20",
+     "contiene": [
+      "cuando una vez esperaba la paciencia de Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La paciencia de Dios",
+    "El ejército del rey",
+    "La casa de Israel",
+    "El ángel del Señor"
+   ]
+  },
+  {
+   "id": "1P03-D16",
+   "dif": "dificil",
+   "ref": "1 P 3:21",
+   "pregunta": "¿Qué aclara Pedro que no quita el bautismo del que habla?",
+   "explicacion": "Lo describe como una aspiración hacia Dios.",
+   "verificar": [
+    {
+     "ref": "3:21",
+     "contiene": [
+      "no quitando las inmundicias de la carne"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las inmundicias de la carne",
+    "Las dolencias del cuerpo",
+    "Las deudas del pasado",
+    "Las dudas del corazón"
+   ]
+  },
+  {
+   "id": "1P03-D17",
+   "dif": "dificil",
+   "ref": "1 P 3:21",
+   "pregunta": "¿Por medio de qué dice Pedro que el bautismo ahora nos salva?",
+   "explicacion": "Pedro lo relaciona con los salvados por agua.",
+   "verificar": [
+    {
+     "ref": "3:21",
+     "contiene": [
+      "El bautismo que corresponde a esto ahora nos salva",
+      "por la resurrección de Jesucristo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La resurrección de Jesucristo",
+    "La predicación de los apóstoles",
+    "La imposición de las manos",
+    "La obediencia a la ley"
+   ]
+  },
+  {
+   "id": "1P03-D18",
+   "dif": "dificil",
+   "ref": "1 P 3:22",
+   "pregunta": "¿Quiénes están sujetos a Jesucristo, además de autoridades y potestades?",
+   "explicacion": "Así termina el capítulo.",
+   "verificar": [
+    {
+     "ref": "3:22",
+     "contiene": [
+      "a él están sujetos ángeles, autoridades y potestades"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "angeles",
+    "los angeles"
+   ],
+   "mostrar": "Los ángeles"
+  }
+ ]
+}

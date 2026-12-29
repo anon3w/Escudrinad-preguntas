@@ -1,0 +1,719 @@
+{
+ "libro": "1 Pedro",
+ "nivel": "1 Pedro 4",
+ "titulo": "Una vida distinta",
+ "capitulos": [
+  4
+ ],
+ "preguntas": [
+  {
+   "id": "1P04-F01",
+   "dif": "facil",
+   "ref": "1 P 4:1",
+   "pregunta": "¿De qué deben armarse los creyentes, siguiendo a Cristo?",
+   "explicacion": "Pedro los anima a pensar como él.",
+   "verificar": [
+    {
+     "ref": "4:1",
+     "contiene": [
+      "vosotros también armaos del mismo pensamiento"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Del mismo pensamiento",
+    "Del escudo de la fe",
+    "De la espada del Espíritu",
+    "Del yelmo de la salvación"
+   ]
+  },
+  {
+   "id": "1P04-F02",
+   "dif": "facil",
+   "ref": "1 P 4:2",
+   "pregunta": "¿Conforme a qué deben vivir los creyentes el tiempo que les resta?",
+   "explicacion": "Dejan atrás las concupiscencias de los hombres.",
+   "verificar": [
+    {
+     "ref": "4:2",
+     "contiene": [
+      "sino conforme a la voluntad de Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A la voluntad de Dios",
+    "A las costumbres de sus padres",
+    "A los decretos del emperador",
+    "Al consejo de los sabios"
+   ]
+  },
+  {
+   "id": "1P04-F03",
+   "dif": "facil",
+   "ref": "1 P 4:4",
+   "pregunta": "¿Qué les parece cosa extraña a los que viven en disolución?",
+   "explicacion": "Antes compartían la misma forma de vida.",
+   "verificar": [
+    {
+     "ref": "4:4",
+     "contiene": [
+      "les parece cosa extraña que vosotros no corráis con ellos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que los creyentes no corran con ellos",
+    "Que los creyentes oren de noche",
+    "Que los creyentes vendan sus bienes",
+    "Que los creyentes trabajen con sus manos"
+   ]
+  },
+  {
+   "id": "1P04-F04",
+   "dif": "facil",
+   "ref": "1 P 4:5",
+   "pregunta": "Los que ultrajan a los creyentes darán cuenta al que está preparado para juzgar. ¿A quiénes juzgará?",
+   "explicacion": "Nadie queda fuera de ese juicio.",
+   "verificar": [
+    {
+     "ref": "4:5",
+     "contiene": [
+      "para juzgar a los vivos y a los muertos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "vivos muertos",
+    "vivos y muertos",
+    "los vivos y los muertos",
+    "a los vivos y a los muertos",
+    "los vivos y muertos",
+    "a vivos y muertos",
+    "a los vivos y los muertos",
+    "a los vivos y muertos"
+   ],
+   "mostrar": "A los vivos y a los muertos",
+   "conjunto": true
+  },
+  {
+   "id": "1P04-F05",
+   "dif": "facil",
+   "ref": "1 P 4:7",
+   "pregunta": "¿Qué se acerca, según Pedro?",
+   "explicacion": "Por eso pide vivir con sobriedad.",
+   "verificar": [
+    {
+     "ref": "4:7",
+     "contiene": [
+      "Mas el fin de todas las cosas se acerca"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El fin de todas las cosas",
+    "La fiesta de la Pascua",
+    "La caída de Roma",
+    "El regreso de los profetas"
+   ]
+  },
+  {
+   "id": "1P04-F06",
+   "dif": "facil",
+   "ref": "1 P 4:7",
+   "pregunta": "¿En qué deben velar los creyentes?",
+   "explicacion": "Pedro les pide además que sean sobrios.",
+   "verificar": [
+    {
+     "ref": "4:7",
+     "contiene": [
+      "sed, pues, sobrios, y velad en oración"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "en oracion",
+    "oracion",
+    "en la oracion",
+    "la oracion"
+   ],
+   "mostrar": "En oración"
+  },
+  {
+   "id": "1P04-F07",
+   "dif": "facil",
+   "ref": "1 P 4:8",
+   "pregunta": "¿Qué cubrirá multitud de pecados?",
+   "explicacion": "Pedro lo pide ante todo, y ferviente.",
+   "verificar": [
+    {
+     "ref": "4:8",
+     "contiene": [
+      "el amor cubrirá multitud de pecados"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "el amor",
+    "amor"
+   ],
+   "mostrar": "El amor"
+  },
+  {
+   "id": "1P04-F08",
+   "dif": "facil",
+   "ref": "1 P 4:9",
+   "pregunta": "¿Qué deben hacer los creyentes unos con otros sin murmuraciones?",
+   "explicacion": "Se trata de abrir la casa de buena gana.",
+   "verificar": [
+    {
+     "ref": "4:9",
+     "contiene": [
+      "Hospedaos los unos a los otros sin murmuraciones"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hospedarse",
+    "Corregirse",
+    "Visitarse",
+    "Enseñarse"
+   ]
+  },
+  {
+   "id": "1P04-F09",
+   "dif": "facil",
+   "ref": "1 P 4:10",
+   "pregunta": "¿Qué debe hacer cada uno con el don que ha recibido?",
+   "explicacion": "El don se recibe para servir.",
+   "verificar": [
+    {
+     "ref": "4:10",
+     "contiene": [
+      "Cada uno según el don que ha recibido, minístrelo a los otros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ministrarlo a los otros",
+    "Guardarlo en secreto",
+    "Ofrecerlo en el templo",
+    "Mostrarlo a los jueces"
+   ]
+  },
+  {
+   "id": "1P04-F10",
+   "dif": "facil",
+   "ref": "1 P 4:11",
+   "pregunta": "¿Conforme a qué debe hablar el que habla?",
+   "explicacion": "Se busca que Dios sea glorificado en todo.",
+   "verificar": [
+    {
+     "ref": "4:11",
+     "contiene": [
+      "Si alguno habla, hable conforme a las palabras de Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A las palabras de Dios",
+    "A la sabiduría de los griegos",
+    "A la tradición de los ancianos",
+    "A los deseos del pueblo"
+   ]
+  },
+  {
+   "id": "1P04-F11",
+   "dif": "facil",
+   "ref": "1 P 4:12",
+   "pregunta": "¿De qué no deben sorprenderse los creyentes?",
+   "explicacion": "No es algo extraño que les ocurra.",
+   "verificar": [
+    {
+     "ref": "4:12",
+     "contiene": [
+      "no os sorprendáis del fuego de prueba que os ha sobrevenido"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Del fuego de prueba",
+    "Del silencio de Dios",
+    "De la riqueza de los impíos",
+    "De la llegada del invierno"
+   ]
+  },
+  {
+   "id": "1P04-F12",
+   "dif": "facil",
+   "ref": "1 P 4:13",
+   "pregunta": "¿De qué son participantes los creyentes, y por eso han de gozarse?",
+   "explicacion": "Más adelante les espera una alegría mayor.",
+   "verificar": [
+    {
+     "ref": "4:13",
+     "contiene": [
+      "gozaos por cuanto sois participantes de los padecimientos de Cristo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De los padecimientos de Cristo",
+    "De las riquezas de Abraham",
+    "De los secretos de los profetas",
+    "De las victorias de David"
+   ]
+  },
+  {
+   "id": "1P04-F13",
+   "dif": "facil",
+   "ref": "1 P 4:14",
+   "pregunta": "¿Por el nombre de quién son vituperados los que Pedro llama bienaventurados?",
+   "explicacion": "Pedro los anima cuando otros los insultan.",
+   "verificar": [
+    {
+     "ref": "4:14",
+     "contiene": [
+      "Si sois vituperados por el nombre de Cristo, sois bienaventurados"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cristo",
+    "de cristo",
+    "por cristo",
+    "jesucristo",
+    "el de cristo"
+   ],
+   "mostrar": "Cristo"
+  },
+  {
+   "id": "1P04-F14",
+   "dif": "facil",
+   "ref": "1 P 4:16",
+   "pregunta": "¿Como qué puede padecer alguno sin tener que avergonzarse?",
+   "explicacion": "Al contrario, debe glorificar a Dios.",
+   "verificar": [
+    {
+     "ref": "4:16",
+     "contiene": [
+      "si alguno padece como cristiano, no se avergüence"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "como cristiano",
+    "cristiano",
+    "como un cristiano",
+    "un cristiano",
+    "por ser cristiano"
+   ],
+   "mostrar": "Como cristiano"
+  },
+  {
+   "id": "1P04-F15",
+   "dif": "facil",
+   "ref": "1 P 4:17",
+   "pregunta": "¿Por dónde es tiempo de que comience el juicio?",
+   "explicacion": "Pedro se incluye al decir «nosotros».",
+   "verificar": [
+    {
+     "ref": "4:17",
+     "contiene": [
+      "es tiempo de que el juicio comience por la casa de Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por la casa de Dios",
+    "Por la ciudad de Roma",
+    "Por los reyes de la tierra",
+    "Por el monte de Sion"
+   ]
+  },
+  {
+   "id": "1P04-F16",
+   "dif": "facil",
+   "ref": "1 P 4:19",
+   "pregunta": "¿A quién deben encomendar sus almas los que padecen?",
+   "explicacion": "A la vez deben hacer el bien.",
+   "verificar": [
+    {
+     "ref": "4:19",
+     "contiene": [
+      "encomienden sus almas al fiel Creador"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al fiel Creador",
+    "Al ángel del Señor",
+    "Al buen Pastor",
+    "Al sumo sacerdote"
+   ]
+  },
+  {
+   "id": "1P04-D01",
+   "dif": "dificil",
+   "ref": "1 P 4:1",
+   "pregunta": "¿Con qué terminó quien ha padecido en la carne?",
+   "explicacion": "Ya no vive para los deseos humanos.",
+   "verificar": [
+    {
+     "ref": "4:1",
+     "contiene": [
+      "quien ha padecido en la carne, terminó con el pecado"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "con el pecado",
+    "el pecado",
+    "pecado",
+    "con pecado"
+   ],
+   "mostrar": "Con el pecado"
+  },
+  {
+   "id": "1P04-D02",
+   "dif": "dificil",
+   "ref": "1 P 4:3",
+   "pregunta": "¿A quiénes agrada lo que los creyentes hacían en el tiempo pasado?",
+   "explicacion": "Pedro dice que ya basta de aquello.",
+   "verificar": [
+    {
+     "ref": "4:3",
+     "contiene": [
+      "haber hecho lo que agrada a los gentiles"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "a los gentiles",
+    "gentiles",
+    "los gentiles"
+   ],
+   "mostrar": "A los gentiles"
+  },
+  {
+   "id": "1P04-D03",
+   "dif": "dificil",
+   "ref": "1 P 4:3",
+   "pregunta": "¿Con qué palabra califica Pedro las idolatrías?",
+   "explicacion": "Cierran la lista de cosas del pasado.",
+   "verificar": [
+    {
+     "ref": "4:3",
+     "contiene": [
+      "disipación y abominables idolatrías"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "abominables",
+    "abominable",
+    "de abominables"
+   ],
+   "mostrar": "Abominables"
+  },
+  {
+   "id": "1P04-D04",
+   "dif": "dificil",
+   "ref": "1 P 4:4",
+   "pregunta": "¿Qué hacen a los creyentes los que andan en desenfreno?",
+   "explicacion": "Tendrán que dar cuenta de ello.",
+   "verificar": [
+    {
+     "ref": "4:4",
+     "contiene": [
+      "en el mismo desenfreno de disolución, y os ultrajan"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los ultrajan",
+    "Los encarcelan",
+    "Los apedrean",
+    "Los destierran"
+   ]
+  },
+  {
+   "id": "1P04-D05",
+   "dif": "dificil",
+   "ref": "1 P 4:6",
+   "pregunta": "¿Para qué ha sido predicado el evangelio a los muertos, además de para ser juzgados en carne?",
+   "explicacion": "El juicio en carne es según los hombres.",
+   "verificar": [
+    {
+     "ref": "4:6",
+     "contiene": [
+      "pero vivan en espíritu según Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para que vivan en espíritu según Dios",
+    "Para que avisen a sus hermanos",
+    "Para que sirvan de testigos a los reyes",
+    "Para que descansen con sus padres"
+   ]
+  },
+  {
+   "id": "1P04-D06",
+   "dif": "dificil",
+   "ref": "1 P 4:10",
+   "pregunta": "¿De qué deben ser buenos administradores los creyentes?",
+   "explicacion": "Cada uno sirve con lo que recibió.",
+   "verificar": [
+    {
+     "ref": "4:10",
+     "contiene": [
+      "buenos administradores de la multiforme gracia de Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De la multiforme gracia de Dios",
+    "De los bienes de los pobres",
+    "De las ofrendas de la iglesia",
+    "De los misterios del reino"
+   ]
+  },
+  {
+   "id": "1P04-D07",
+   "dif": "dificil",
+   "ref": "1 P 4:11",
+   "pregunta": "¿Conforme a qué debe ministrar el que ministra?",
+   "explicacion": "No depende de sus propias fuerzas.",
+   "verificar": [
+    {
+     "ref": "4:11",
+     "contiene": [
+      "si alguno ministra, ministre conforme al poder que Dios da"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al poder que Dios da",
+    "Al cargo que ocupa",
+    "A la edad que tiene",
+    "Al salario que recibe"
+   ]
+  },
+  {
+   "id": "1P04-D08",
+   "dif": "dificil",
+   "ref": "1 P 4:11",
+   "pregunta": "¿Por medio de quién ha de ser Dios glorificado en todo?",
+   "explicacion": "Es el propósito de hablar y de ministrar bien.",
+   "verificar": [
+    {
+     "ref": "4:11",
+     "contiene": [
+      "para que en todo sea Dios glorificado por Jesucristo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jesucristo",
+    "por jesucristo",
+    "cristo",
+    "por cristo",
+    "jesus",
+    "por jesus",
+    "por medio de jesucristo"
+   ],
+   "mostrar": "Por Jesucristo"
+  },
+  {
+   "id": "1P04-D09",
+   "dif": "dificil",
+   "ref": "1 P 4:11",
+   "pregunta": "¿Qué dos cosas dice Pedro que pertenecen al Señor por los siglos de los siglos?",
+   "explicacion": "Pedro termina la frase con un amén.",
+   "verificar": [
+    {
+     "ref": "4:11",
+     "contiene": [
+      "a quien pertenecen la gloria y el imperio por los siglos de los siglos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "gloria imperio",
+    "gloria e imperio",
+    "la gloria y el imperio",
+    "gloria y imperio",
+    "gloria y el imperio",
+    "la gloria e imperio"
+   ],
+   "mostrar": "La gloria y el imperio",
+   "conjunto": true
+  },
+  {
+   "id": "1P04-D10",
+   "dif": "dificil",
+   "ref": "1 P 4:13",
+   "pregunta": "¿Cuándo se gozarán con gran alegría los que ahora padecen?",
+   "explicacion": "Ya ahora se les pide que se gocen.",
+   "verificar": [
+    {
+     "ref": "4:13",
+     "contiene": [
+      "en la revelación de su gloria os gocéis con gran alegría"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En la revelación de la gloria de Cristo",
+    "En la reunión de todas las iglesias",
+    "En la reconstrucción del templo",
+    "En la derrota de sus gobernantes"
+   ]
+  },
+  {
+   "id": "1P04-D11",
+   "dif": "dificil",
+   "ref": "1 P 4:14",
+   "pregunta": "¿Qué reposa sobre los creyentes que son vituperados?",
+   "explicacion": "Por eso son bienaventurados.",
+   "verificar": [
+    {
+     "ref": "4:14",
+     "contiene": [
+      "el glorioso Espíritu de Dios reposa sobre vosotros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El glorioso Espíritu de Dios",
+    "La sabiduría de los profetas",
+    "La bendición de Abraham",
+    "La sombra de los ángeles"
+   ]
+  },
+  {
+   "id": "1P04-D12",
+   "dif": "dificil",
+   "ref": "1 P 4:15",
+   "pregunta": "¿Por qué no debe padecer ningún creyente, además de por homicida, ladrón o malhechor?",
+   "explicacion": "Hay padecimientos que uno mismo se busca.",
+   "verificar": [
+    {
+     "ref": "4:15",
+     "contiene": [
+      "o malhechor, o por entremeterse en lo ajeno"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por entremeterse en lo ajeno",
+    "Por negarse al tributo",
+    "Por mentir a los jueces",
+    "Por burlarse de los ancianos"
+   ]
+  },
+  {
+   "id": "1P04-D13",
+   "dif": "dificil",
+   "ref": "1 P 4:17",
+   "pregunta": "¿Por el fin de quiénes se pregunta Pedro al hablar del juicio?",
+   "explicacion": "El juicio comienza antes por otros.",
+   "verificar": [
+    {
+     "ref": "4:17",
+     "contiene": [
+      "cuál será el fin de aquellos que no obedecen al evangelio de Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De los que no obedecen al evangelio",
+    "De los que no conocen la ley",
+    "De los que no pagan sus deudas",
+    "De los que no ayudan a los pobres"
+   ]
+  },
+  {
+   "id": "1P04-D14",
+   "dif": "dificil",
+   "ref": "1 P 4:18",
+   "pregunta": "¿Cómo se salva el justo?",
+   "explicacion": "Pedro lo usa para hacer pensar en los demás.",
+   "verificar": [
+    {
+     "ref": "4:18",
+     "contiene": [
+      "Si el justo con dificultad se salva"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "con dificultad",
+    "dificultad",
+    "dificilmente"
+   ],
+   "mostrar": "Con dificultad"
+  },
+  {
+   "id": "1P04-D15",
+   "dif": "dificil",
+   "ref": "1 P 4:18",
+   "pregunta": "¿De quiénes se pregunta Pedro en dónde aparecerán?",
+   "explicacion": "Los compara con el justo.",
+   "verificar": [
+    {
+     "ref": "4:18",
+     "contiene": [
+      "En dónde aparecerá el impío y el pecador"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "impio pecador",
+    "impio y pecador",
+    "el impio y el pecador",
+    "del impio y del pecador",
+    "del impio y el pecador",
+    "impios pecadores",
+    "impios y pecadores",
+    "los impios y los pecadores",
+    "de los impios y los pecadores",
+    "de los impios y de los pecadores"
+   ],
+   "mostrar": "Del impío y del pecador",
+   "conjunto": true
+  }
+ ]
+}
