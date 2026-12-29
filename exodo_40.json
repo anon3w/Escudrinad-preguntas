@@ -1,0 +1,673 @@
+{
+ "libro": "Éxodo",
+ "nivel": "Éxodo 40",
+ "titulo": "Moisés levanta el tabernáculo",
+ "capitulos": [
+  40
+ ],
+ "preguntas": [
+  {
+   "id": "EX40-F01",
+   "dif": "facil",
+   "ref": "Éx 40:2",
+   "pregunta": "¿Qué día mandó Jehová levantar el tabernáculo?",
+   "explicacion": "Se lo dijo a Moisés.",
+   "verificar": [
+    {
+     "ref": "40:2",
+     "contiene": [
+      "En el primer día del mes primero harás levantar el tabernáculo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El primer día del mes primero",
+    "El séptimo día del mes primero",
+    "El día catorce del mes primero",
+    "El primer día del mes séptimo"
+   ]
+  },
+  {
+   "id": "EX40-F02",
+   "dif": "facil",
+   "ref": "Éx 40:3",
+   "pregunta": "¿Con qué mandó Jehová a Moisés cubrir el arca?",
+   "explicacion": "Moisés lo extendió y el arca quedó oculta.",
+   "verificar": [
+    {
+     "ref": "40:3",
+     "contiene": [
+      "y la cubrirás con el velo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "velo",
+    "el velo",
+    "con el velo",
+    "con un velo",
+    "un velo"
+   ],
+   "mostrar": "Con el velo"
+  },
+  {
+   "id": "EX40-F03",
+   "dif": "facil",
+   "ref": "Éx 40:9",
+   "pregunta": "¿Con qué mandó Jehová ungir el tabernáculo y todo lo que había en él?",
+   "explicacion": "Así quedaría santificado.",
+   "verificar": [
+    {
+     "ref": "40:9",
+     "contiene": [
+      "Y tomarás el aceite de la unción y ungirás el tabernáculo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con el aceite de la unción",
+    "Con la sangre de un becerro",
+    "Con el agua de la fuente",
+    "Con incienso molido"
+   ]
+  },
+  {
+   "id": "EX40-F04",
+   "dif": "facil",
+   "ref": "Éx 40:12-13",
+   "pregunta": "¿Qué debía hacer Moisés con Aarón y sus hijos antes de vestirlos?",
+   "explicacion": "Después serían vestidos y consagrados.",
+   "verificar": [
+    {
+     "ref": "40:12-13",
+     "contiene": [
+      "y los lavarás con agua",
+      "Y harás vestir a Aarón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lavarlos",
+    "Contarlos",
+    "Ungirlos",
+    "Raparlos"
+   ]
+  },
+  {
+   "id": "EX40-F05",
+   "dif": "facil",
+   "ref": "Éx 40:20",
+   "pregunta": "¿Qué puso Moisés dentro del arca?",
+   "explicacion": "Lo hizo antes de meter el arca en el tabernáculo.",
+   "verificar": [
+    {
+     "ref": "40:20",
+     "contiene": [
+      "Y tomó el testimonio y lo puso dentro del arca"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El testimonio",
+    "El incienso",
+    "El aceite de la unción",
+    "El pan"
+   ]
+  },
+  {
+   "id": "EX40-F06",
+   "dif": "facil",
+   "ref": "Éx 40:22-23",
+   "pregunta": "¿Qué puso Moisés por orden sobre la mesa del tabernáculo?",
+   "explicacion": "Quedaron delante de Jehová.",
+   "verificar": [
+    {
+     "ref": "40:22-23",
+     "contiene": [
+      "sobre ella puso por orden los panes"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "panes",
+    "los panes",
+    "pan",
+    "el pan",
+    "los panes de la proposicion",
+    "panes de la proposicion",
+    "el pan de la proposicion"
+   ],
+   "mostrar": "Los panes"
+  },
+  {
+   "id": "EX40-F07",
+   "dif": "facil",
+   "ref": "Éx 40:25",
+   "pregunta": "¿Qué encendió Moisés delante de Jehová?",
+   "explicacion": "Hizo lo que se le había mandado.",
+   "verificar": [
+    {
+     "ref": "40:25",
+     "contiene": [
+      "y encendió las lámparas delante de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las lámparas",
+    "Las antorchas",
+    "La leña del altar",
+    "Los carbones"
+   ]
+  },
+  {
+   "id": "EX40-F08",
+   "dif": "facil",
+   "ref": "Éx 40:26-27",
+   "pregunta": "¿Qué quemó Moisés sobre el altar de oro?",
+   "explicacion": "El altar de oro estaba delante del velo.",
+   "verificar": [
+    {
+     "ref": "40:26-27",
+     "contiene": [
+      "Puso también el altar de oro",
+      "y quemó sobre él incienso aromático"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "incienso",
+    "el incienso",
+    "incienso aromatico",
+    "el incienso aromatico"
+   ],
+   "mostrar": "Incienso aromático"
+  },
+  {
+   "id": "EX40-F09",
+   "dif": "facil",
+   "ref": "Éx 40:33",
+   "pregunta": "¿Qué erigió Moisés alrededor del tabernáculo y del altar?",
+   "explicacion": "Con ello acabó la obra.",
+   "verificar": [
+    {
+     "ref": "40:33",
+     "contiene": [
+      "Finalmente erigió el atrio alrededor del tabernáculo y del altar"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "atrio",
+    "el atrio",
+    "un atrio"
+   ],
+   "mostrar": "El atrio"
+  },
+  {
+   "id": "EX40-F10",
+   "dif": "facil",
+   "ref": "Éx 40:34",
+   "pregunta": "¿Qué hizo la nube cuando Moisés acabó la obra?",
+   "explicacion": "Ocurrió al quedar todo levantado.",
+   "verificar": [
+    {
+     "ref": "40:34",
+     "contiene": [
+      "Entonces una nube cubrió el tabernáculo de reunión"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cubrió el tabernáculo de reunión",
+    "Se apartó del campamento",
+    "Subió a lo alto del monte",
+    "Se puso detrás del pueblo"
+   ]
+  },
+  {
+   "id": "EX40-F11",
+   "dif": "facil",
+   "ref": "Éx 40:34",
+   "pregunta": "¿Qué llenó el tabernáculo cuando Moisés acabó la obra?",
+   "explicacion": "El texto lo dice dos veces.",
+   "verificar": [
+    {
+     "ref": "40:34",
+     "contiene": [
+      "la gloria de Jehová llenó el tabernáculo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La gloria de Jehová",
+    "El sonido de una bocina",
+    "El humo de los holocaustos",
+    "La voz del pueblo"
+   ]
+  },
+  {
+   "id": "EX40-F12",
+   "dif": "facil",
+   "ref": "Éx 40:35",
+   "pregunta": "¿Quién no podía entrar en el tabernáculo de reunión cuando se acabó la obra?",
+   "explicacion": "La nube estaba sobre el tabernáculo.",
+   "verificar": [
+    {
+     "ref": "40:35",
+     "contiene": [
+      "Y no podía Moisés entrar en el tabernáculo de reunión"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "moises"
+   ],
+   "mostrar": "Moisés"
+  },
+  {
+   "id": "EX40-F13",
+   "dif": "facil",
+   "ref": "Éx 40:36",
+   "pregunta": "¿Qué hacían los hijos de Israel cuando la nube se alzaba?",
+   "explicacion": "Si no se alzaba, esperaban.",
+   "verificar": [
+    {
+     "ref": "40:36",
+     "contiene": [
+      "cuando la nube se alzaba del tabernáculo, los hijos de Israel se movían"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se movían en sus jornadas",
+    "Se reunían junto al altar",
+    "Se quedaban en sus tiendas",
+    "Se lavaban en la fuente"
+   ]
+  },
+  {
+   "id": "EX40-F14",
+   "dif": "facil",
+   "ref": "Éx 40:38",
+   "pregunta": "¿Qué había de noche sobre el tabernáculo?",
+   "explicacion": "Lo veía toda la casa de Israel.",
+   "verificar": [
+    {
+     "ref": "40:38",
+     "contiene": [
+      "el fuego estaba de noche sobre él"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "fuego",
+    "el fuego",
+    "un fuego"
+   ],
+   "mostrar": "Fuego"
+  },
+  {
+   "id": "EX40-D01",
+   "dif": "dificil",
+   "ref": "Éx 40:3-5",
+   "pregunta": "¿Qué fue lo primero que Jehová mandó poner dentro del tabernáculo?",
+   "explicacion": "Lo demás se metería después.",
+   "verificar": [
+    {
+     "ref": "40:3-5",
+     "contiene": [
+      "y pondrás en él el arca del testimonio",
+      "Meterás la mesa",
+      "y pondrás el altar de oro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El arca",
+    "La mesa",
+    "El candelero",
+    "El altar de oro"
+   ]
+  },
+  {
+   "id": "EX40-D02",
+   "dif": "dificil",
+   "ref": "Éx 40:10",
+   "pregunta": "¿Qué sería santísimo después de ser ungido y santificado?",
+   "explicacion": "También se ungirían sus utensilios.",
+   "verificar": [
+    {
+     "ref": "40:10",
+     "contiene": [
+      "Ungirás también el altar del holocausto",
+      "y será un altar santísimo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El altar del holocausto",
+    "El candelero",
+    "La fuente",
+    "La mesa"
+   ]
+  },
+  {
+   "id": "EX40-D03",
+   "dif": "dificil",
+   "ref": "Éx 40:12",
+   "pregunta": "¿Adónde debía llevar Moisés a Aarón y a sus hijos antes de vestirlos?",
+   "explicacion": "Allí comenzaría su consagración.",
+   "verificar": [
+    {
+     "ref": "40:12",
+     "contiene": [
+      "llevarás a Aarón y a sus hijos a la puerta del tabernáculo de reunión"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A la puerta del tabernáculo de reunión",
+    "A la entrada del campamento",
+    "Al lado norte de la cortina",
+    "Al pie del monte Sinaí"
+   ]
+  },
+  {
+   "id": "EX40-D04",
+   "dif": "dificil",
+   "ref": "Éx 40:14",
+   "pregunta": "¿Qué prendas debía poner Moisés a los hijos de Aarón?",
+   "explicacion": "Lo haría después de vestir a su padre.",
+   "verificar": [
+    {
+     "ref": "40:14",
+     "contiene": [
+      "que se acerquen sus hijos, y les vestirás las túnicas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tunicas",
+    "las tunicas",
+    "con tunicas",
+    "unas tunicas",
+    "con las tunicas"
+   ],
+   "mostrar": "Las túnicas"
+  },
+  {
+   "id": "EX40-D05",
+   "dif": "dificil",
+   "ref": "Éx 40:15",
+   "pregunta": "¿Cómo sería el sacerdocio de los hijos de Aarón por su unción?",
+   "explicacion": "Abarcaría sus generaciones.",
+   "verificar": [
+    {
+     "ref": "40:15",
+     "contiene": [
+      "su unción les servirá por sacerdocio perpetuo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Perpetuo",
+    "Anual",
+    "De cuarenta años",
+    "De siete años"
+   ]
+  },
+  {
+   "id": "EX40-D06",
+   "dif": "dificil",
+   "ref": "Éx 40:17",
+   "pregunta": "¿En qué año fue erigido el tabernáculo?",
+   "explicacion": "Fue el día primero del primer mes.",
+   "verificar": [
+    {
+     "ref": "40:17",
+     "contiene": [
+      "en el segundo año, el tabernáculo fue erigido"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "segundo",
+    "el segundo",
+    "en el segundo",
+    "segundo ano",
+    "el segundo ano",
+    "en el segundo ano",
+    "ano segundo",
+    "2"
+   ],
+   "mostrar": "En el segundo año"
+  },
+  {
+   "id": "EX40-D07",
+   "dif": "dificil",
+   "ref": "Éx 40:18",
+   "pregunta": "¿Qué asentó Moisés al levantar el tabernáculo, antes de colocar las tablas?",
+   "explicacion": "Fue lo primero que hizo.",
+   "verificar": [
+    {
+     "ref": "40:18",
+     "contiene": [
+      "y asentó sus basas, y colocó sus tablas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las basas",
+    "Las barras",
+    "Las columnas",
+    "Las estacas"
+   ]
+  },
+  {
+   "id": "EX40-D08",
+   "dif": "dificil",
+   "ref": "Éx 40:18",
+   "pregunta": "¿Qué hizo alzar Moisés al levantar el tabernáculo, después de poner las barras?",
+   "explicacion": "Luego levantó la tienda.",
+   "verificar": [
+    {
+     "ref": "40:18",
+     "contiene": [
+      "y puso sus barras, e hizo alzar sus columnas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "columnas",
+    "las columnas",
+    "sus columnas"
+   ],
+   "mostrar": "Las columnas"
+  },
+  {
+   "id": "EX40-D09",
+   "dif": "dificil",
+   "ref": "Éx 40:19",
+   "pregunta": "¿Qué levantó Moisés sobre el tabernáculo antes de poner la sobrecubierta?",
+   "explicacion": "Siguió lo que Jehová había mandado.",
+   "verificar": [
+    {
+     "ref": "40:19",
+     "contiene": [
+      "Levantó la tienda sobre el tabernáculo, y puso la sobrecubierta"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La tienda",
+    "La cortina de la entrada",
+    "El velo",
+    "El propiciatorio"
+   ]
+  },
+  {
+   "id": "EX40-D10",
+   "dif": "dificil",
+   "ref": "Éx 40:20",
+   "pregunta": "¿Qué puso Moisés encima del arca antes de meterla en el tabernáculo?",
+   "explicacion": "Ya había colocado las varas.",
+   "verificar": [
+    {
+     "ref": "40:20",
+     "contiene": [
+      "y encima el propiciatorio sobre el arca"
+     ]
+    },
+    {
+     "ref": "40:21",
+     "contiene": [
+      "Luego metió el arca en el tabernáculo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "propiciatorio",
+    "el propiciatorio"
+   ],
+   "mostrar": "El propiciatorio"
+  },
+  {
+   "id": "EX40-D11",
+   "dif": "dificil",
+   "ref": "Éx 40:22",
+   "pregunta": "¿A qué lado de la cortina puso Moisés la mesa?",
+   "explicacion": "Quedó fuera del velo.",
+   "verificar": [
+    {
+     "ref": "40:22",
+     "contiene": [
+      "Puso la mesa en el tabernáculo de reunión, al lado norte de la cortina"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "norte",
+    "al norte",
+    "el norte",
+    "lado norte",
+    "al lado norte",
+    "el lado norte"
+   ],
+   "mostrar": "Al lado norte"
+  },
+  {
+   "id": "EX40-D12",
+   "dif": "dificil",
+   "ref": "Éx 40:24",
+   "pregunta": "¿Enfrente de qué puso Moisés el candelero?",
+   "explicacion": "Estaba al lado sur de la cortina.",
+   "verificar": [
+    {
+     "ref": "40:24",
+     "contiene": [
+      "Puso el candelero en el tabernáculo de reunión, enfrente de la mesa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De la mesa",
+    "Del arca",
+    "Del altar de oro",
+    "De la fuente"
+   ]
+  },
+  {
+   "id": "EX40-D13",
+   "dif": "dificil",
+   "ref": "Éx 40:29",
+   "pregunta": "¿Qué sacrificó Moisés en el altar que colocó a la entrada del tabernáculo?",
+   "explicacion": "El altar estaba a la entrada.",
+   "verificar": [
+    {
+     "ref": "40:29",
+     "contiene": [
+      "y sacrificó sobre él holocausto y ofrenda"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Holocausto y ofrenda",
+    "Libación y primicias",
+    "Expiación y libación",
+    "Primicias y diezmo"
+   ]
+  },
+  {
+   "id": "EX40-D14",
+   "dif": "dificil",
+   "ref": "Éx 40:31",
+   "pregunta": "¿Quién se lavaba en la fuente, además de Aarón y sus hijos?",
+   "explicacion": "Se lavaban las manos y los pies.",
+   "verificar": [
+    {
+     "ref": "40:31",
+     "contiene": [
+      "Y Moisés y Aarón y sus hijos lavaban en ella sus manos y sus pies"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Moisés",
+    "Josué",
+    "Bezaleel",
+    "Hur"
+   ]
+  },
+  {
+   "id": "EX40-D15",
+   "dif": "dificil",
+   "ref": "Éx 40:32",
+   "pregunta": "¿Cuándo se lavaban en la fuente, además de al entrar en el tabernáculo de reunión?",
+   "explicacion": "Jehová lo había mandado así.",
+   "verificar": [
+    {
+     "ref": "40:32",
+     "contiene": [
+      "y cuando se acercaban al altar, se lavaban"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al acercarse al altar",
+    "Al salir del atrio",
+    "Al encender las lámparas",
+    "Al partir el pan"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,594 @@
+{
+ "libro": "Éxodo",
+ "nivel": "Éxodo 39",
+ "titulo": "Las vestiduras y la entrega de la obra",
+ "capitulos": [
+  39
+ ],
+ "preguntas": [
+  {
+   "id": "EX39-F01",
+   "dif": "facil",
+   "ref": "Éx 39:1",
+   "pregunta": "¿Para qué se hicieron vestiduras de azul, púrpura y carmesí?",
+   "explicacion": "Se hicieron además las vestiduras sagradas para Aarón.",
+   "verificar": [
+    {
+     "ref": "39:1",
+     "contiene": [
+      "las vestiduras del ministerio para ministrar en el santuario"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para ministrar en el santuario",
+    "Para salir a la guerra",
+    "Para andar por el desierto",
+    "Para recibir a los príncipes"
+   ]
+  },
+  {
+   "id": "EX39-F02",
+   "dif": "facil",
+   "ref": "Éx 39:3",
+   "pregunta": "¿Qué se sacó de las láminas de oro para tejerlo en el efod?",
+   "explicacion": "Primero hubo que batir el oro.",
+   "verificar": [
+    {
+     "ref": "39:3",
+     "contiene": [
+      "batieron láminas de oro, y cortaron hilos para tejerlos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hilos",
+    "Anillos",
+    "Campanillas",
+    "Cadenas"
+   ]
+  },
+  {
+   "id": "EX39-F03",
+   "dif": "facil",
+   "ref": "Éx 39:6-7",
+   "pregunta": "¿Qué nombres llevaban las piedras puestas sobre las hombreras del efod?",
+   "explicacion": "Se grabaron como se graba un sello.",
+   "verificar": [
+    {
+     "ref": "39:6-7",
+     "contiene": [
+      "con los nombres de los hijos de Israel",
+      "las puso sobre las hombreras del efod"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los de los hijos de Israel",
+    "Los de los hijos de Aarón",
+    "Los de los artífices de la obra",
+    "Los de los jueces del pueblo"
+   ]
+  },
+  {
+   "id": "EX39-F04",
+   "dif": "facil",
+   "ref": "Éx 39:9",
+   "pregunta": "El pectoral era cuadrado. ¿Cómo lo hicieron, además?",
+   "explicacion": "La medida que da el texto es la de la pieza ya doblada.",
+   "verificar": [
+    {
+     "ref": "39:9",
+     "contiene": [
+      "doble hicieron el pectoral"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Doble",
+    "Redondeado",
+    "Hueco",
+    "Enrejado"
+   ]
+  },
+  {
+   "id": "EX39-F05",
+   "dif": "facil",
+   "ref": "Éx 39:14",
+   "pregunta": "¿Según qué se pusieron doce piedras en el pectoral?",
+   "explicacion": "Cada una llevaba su nombre.",
+   "verificar": [
+    {
+     "ref": "39:14",
+     "contiene": [
+      "cada una con su nombre, según las doce tribus"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Según las tribus",
+    "Según los meses",
+    "Según los sacerdotes",
+    "Según los altares"
+   ]
+  },
+  {
+   "id": "EX39-F06",
+   "dif": "facil",
+   "ref": "Éx 39:26",
+   "pregunta": "¿Cómo se colocaron las campanillas y las granadas en el manto?",
+   "explicacion": "Iban alrededor de las orillas.",
+   "verificar": [
+    {
+     "ref": "39:26",
+     "contiene": [
+      "una campanilla y una granada, otra campanilla y otra granada alrededor"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Alternadas, una y una",
+    "Dos campanillas por cada granada",
+    "Las campanillas delante y las granadas detrás",
+    "Las campanillas arriba y las granadas abajo"
+   ]
+  },
+  {
+   "id": "EX39-F07",
+   "dif": "facil",
+   "ref": "Éx 39:27",
+   "pregunta": "¿Para quiénes se hicieron las túnicas de lino fino?",
+   "explicacion": "Eran obra de tejedor.",
+   "verificar": [
+    {
+     "ref": "39:27",
+     "contiene": [
+      "las túnicas de lino fino de obra de tejedor, para Aarón y para sus hijos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para Aarón y sus hijos",
+    "Para Moisés y Josué",
+    "Para Bezaleel y Aholiab",
+    "Para los ancianos de Israel"
+   ]
+  },
+  {
+   "id": "EX39-F08",
+   "dif": "facil",
+   "ref": "Éx 39:30-31",
+   "pregunta": "¿De qué color era el cordón que se puso en la lámina de oro puro?",
+   "explicacion": "Servía para sujetarla sobre la mitra.",
+   "verificar": [
+    {
+     "ref": "39:30-31",
+     "contiene": [
+      "Y pusieron en ella un cordón de azul"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "azul",
+    "de azul",
+    "de color azul",
+    "color azul"
+   ],
+   "mostrar": "Azul"
+  },
+  {
+   "id": "EX39-F09",
+   "dif": "facil",
+   "ref": "Éx 39:34",
+   "pregunta": "¿De qué color estaban teñidas las pieles de carnero de la cubierta?",
+   "explicacion": "Había además otra cubierta de pieles.",
+   "verificar": [
+    {
+     "ref": "39:34",
+     "contiene": [
+      "la cubierta de pieles de carnero teñidas de rojo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "rojo",
+    "de rojo",
+    "color rojo",
+    "de color rojo",
+    "rojas"
+   ],
+   "mostrar": "De rojo"
+  },
+  {
+   "id": "EX39-F10",
+   "dif": "facil",
+   "ref": "Éx 39:36",
+   "pregunta": "¿Qué pan trajeron a Moisés con la mesa y sus vasos?",
+   "explicacion": "Formaba parte de lo que se entregó con la obra.",
+   "verificar": [
+    {
+     "ref": "39:36",
+     "contiene": [
+      "la mesa, todos sus vasos, el pan de la proposición"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El pan de la proposición",
+    "El pan de las primicias",
+    "El pan de cebada",
+    "El pan de aflicción"
+   ]
+  },
+  {
+   "id": "EX39-F11",
+   "dif": "facil",
+   "ref": "Éx 39:42",
+   "pregunta": "¿Quiénes hicieron toda la obra que Jehová había mandado?",
+   "explicacion": "Cumplieron lo que Moisés había recibido.",
+   "verificar": [
+    {
+     "ref": "39:42",
+     "contiene": [
+      "así hicieron los hijos de Israel toda la obra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los hijos de Israel",
+    "Los siervos de Faraón",
+    "Los pastores de Madián",
+    "Los hijos de Amalec"
+   ]
+  },
+  {
+   "id": "EX39-F12",
+   "dif": "facil",
+   "ref": "Éx 39:43",
+   "pregunta": "¿Qué hizo Moisés con el pueblo al ver la obra terminada?",
+   "explicacion": "Comprobó que habían seguido el mandato.",
+   "verificar": [
+    {
+     "ref": "39:43",
+     "contiene": [
+      "y los bendijo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los bendijo",
+    "Los contó",
+    "Los reprendió",
+    "Los ungió"
+   ]
+  },
+  {
+   "id": "EX39-D01",
+   "dif": "dificil",
+   "ref": "Éx 39:4",
+   "pregunta": "¿Por dónde se unían las hombreras del efod?",
+   "explicacion": "Se hicieron para que se juntasen.",
+   "verificar": [
+    {
+     "ref": "39:4",
+     "contiene": [
+      "y se unían en sus dos extremos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por sus dos extremos",
+    "Por el centro",
+    "Por un solo lado",
+    "Por la abertura del cuello"
+   ]
+  },
+  {
+   "id": "EX39-D02",
+   "dif": "dificil",
+   "ref": "Éx 39:11",
+   "pregunta": "¿Qué piedra formaba la segunda hilera del pectoral con la esmeralda y el diamante?",
+   "explicacion": "Cada hilera tenía tres piedras.",
+   "verificar": [
+    {
+     "ref": "39:11",
+     "contiene": [
+      "La segunda hilera, una esmeralda, un zafiro y un diamante"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un zafiro",
+    "Un topacio",
+    "Una amatista",
+    "Un berilo"
+   ]
+  },
+  {
+   "id": "EX39-D03",
+   "dif": "dificil",
+   "ref": "Éx 39:13",
+   "pregunta": "¿Qué piedra formaba la cuarta hilera del pectoral con el berilo y el ónice?",
+   "explicacion": "Era la última hilera.",
+   "verificar": [
+    {
+     "ref": "39:13",
+     "contiene": [
+      "Y la cuarta hilera, un berilo, un ónice y un jaspe"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un jaspe",
+    "Un carbunclo",
+    "Un jacinto",
+    "Una ágata"
+   ]
+  },
+  {
+   "id": "EX39-D04",
+   "dif": "dificil",
+   "ref": "Éx 39:18",
+   "pregunta": "¿Dónde se pusieron los dos engastes en que se fijaron los cordones del pectoral?",
+   "explicacion": "Estaban por la parte delantera.",
+   "verificar": [
+    {
+     "ref": "39:18",
+     "contiene": [
+      "en los dos engastes que pusieron sobre las hombreras del efod por delante"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sobre las hombreras del efod",
+    "Sobre el cinto del efod",
+    "Sobre las orillas del manto",
+    "Sobre la mitra"
+   ]
+  },
+  {
+   "id": "EX39-D05",
+   "dif": "dificil",
+   "ref": "Éx 39:21",
+   "pregunta": "¿Qué se evitaba atando el pectoral a los anillos del efod?",
+   "explicacion": "Quedaba sobre el cinto.",
+   "verificar": [
+    {
+     "ref": "39:21",
+     "contiene": [
+      "y no se separase el pectoral del efod"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que se separase del efod",
+    "Que se rompiese el manto",
+    "Que tocase el suelo",
+    "Que se borrasen los nombres"
+   ]
+  },
+  {
+   "id": "EX39-D06",
+   "dif": "dificil",
+   "ref": "Éx 39:22",
+   "pregunta": "¿De qué clase de obra era el manto del efod?",
+   "explicacion": "Era todo de un mismo color.",
+   "verificar": [
+    {
+     "ref": "39:22",
+     "contiene": [
+      "el manto del efod de obra de tejedor"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De tejedor",
+    "De recamador",
+    "De rejilla",
+    "De platero"
+   ]
+  },
+  {
+   "id": "EX39-D07",
+   "dif": "dificil",
+   "ref": "Éx 39:28",
+   "pregunta": "¿De qué material se hicieron los calzoncillos de los sacerdotes?",
+   "explicacion": "Se nombran después de la mitra y las tiaras.",
+   "verificar": [
+    {
+     "ref": "39:28",
+     "contiene": [
+      "los calzoncillos de lino, de lino torcido"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De lino torcido",
+    "De pelo de cabra",
+    "De piel de carnero",
+    "De lana teñida"
+   ]
+  },
+  {
+   "id": "EX39-D08",
+   "dif": "dificil",
+   "ref": "Éx 39:29",
+   "pregunta": "¿Qué prenda de los sacerdotes, de tres colores, era obra de recamador?",
+   "explicacion": "Se hizo con lino torcido.",
+   "verificar": [
+    {
+     "ref": "39:29",
+     "contiene": [
+      "También el cinto de lino torcido, de azul, púrpura y carmesí, de obra de recamador"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El cinto",
+    "La mitra",
+    "La túnica",
+    "El manto"
+   ]
+  },
+  {
+   "id": "EX39-D09",
+   "dif": "dificil",
+   "ref": "Éx 39:30",
+   "pregunta": "¿De qué pieza era la lámina de oro puro que llevaba palabras escritas?",
+   "explicacion": "Se escribió en ella como en un sello.",
+   "verificar": [
+    {
+     "ref": "39:30",
+     "contiene": [
+      "la lámina de la diadema santa de oro puro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De la diadema santa",
+    "Del pectoral",
+    "Del cinto del efod",
+    "Del propiciatorio"
+   ]
+  },
+  {
+   "id": "EX39-D10",
+   "dif": "dificil",
+   "ref": "Éx 39:34",
+   "pregunta": "¿De qué animal eran las pieles de la otra cubierta, además de las de carnero?",
+   "explicacion": "Se nombra antes que el velo del frente.",
+   "verificar": [
+    {
+     "ref": "39:34",
+     "contiene": [
+      "la cubierta de pieles de tejones"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tejon",
+    "tejones",
+    "de tejon",
+    "de tejones",
+    "el tejon",
+    "los tejones"
+   ],
+   "mostrar": "De tejones"
+  },
+  {
+   "id": "EX39-D11",
+   "dif": "dificil",
+   "ref": "Éx 39:37",
+   "pregunta": "¿Qué debía mantenerse en orden, entre lo que trajeron a Moisés?",
+   "explicacion": "Eran parte del candelero.",
+   "verificar": [
+    {
+     "ref": "39:37",
+     "contiene": [
+      "las lamparillas que debían mantenerse en orden"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las lamparillas",
+    "Las campanillas",
+    "Las estacas",
+    "Las cuerdas"
+   ]
+  },
+  {
+   "id": "EX39-D12",
+   "dif": "dificil",
+   "ref": "Éx 39:37",
+   "pregunta": "¿Qué aceite trajeron a Moisés, además del aceite de la unción?",
+   "explicacion": "Se nombra junto con el candelero.",
+   "verificar": [
+    {
+     "ref": "39:37",
+     "contiene": [
+      "el aceite para el alumbrado"
+     ]
+    },
+    {
+     "ref": "39:38",
+     "contiene": [
+      "el aceite de la unción"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El del alumbrado",
+    "El de las primicias",
+    "El de los panes",
+    "El de las libaciones"
+   ]
+  },
+  {
+   "id": "EX39-D13",
+   "dif": "dificil",
+   "ref": "Éx 39:38",
+   "pregunta": "¿Cómo era el incienso que trajeron a Moisés?",
+   "explicacion": "Se nombra después del altar de oro.",
+   "verificar": [
+    {
+     "ref": "39:38",
+     "contiene": [
+      "el incienso aromático"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "aromatico",
+    "incienso aromatico"
+   ],
+   "mostrar": "Aromático"
+  },
+  {
+   "id": "EX39-D14",
+   "dif": "dificil",
+   "ref": "Éx 39:40",
+   "pregunta": "¿Qué trajeron a Moisés para el atrio, además de cortinas, columnas, basas y estacas?",
+   "explicacion": "También trajeron la cortina de su entrada.",
+   "verificar": [
+    {
+     "ref": "39:40",
+     "contiene": [
+      "la cortina para la entrada del atrio, sus cuerdas y sus estacas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cuerdas",
+    "Corchetes",
+    "Tablas",
+    "Varas"
+   ]
+  }
+ ]
+}

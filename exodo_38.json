@@ -1,0 +1,668 @@
+{
+ "libro": "Éxodo",
+ "nivel": "Éxodo 38",
+ "titulo": "El atrio y las cuentas de la obra",
+ "capitulos": [
+  38
+ ],
+ "preguntas": [
+  {
+   "id": "EX38-F01",
+   "dif": "facil",
+   "ref": "Éx 38:1",
+   "pregunta": "¿De qué madera se hizo el altar del holocausto?",
+   "explicacion": "Después se cubrió de metal.",
+   "verificar": [
+    {
+     "ref": "38:1",
+     "contiene": [
+      "hizo de madera de acacia el altar del holocausto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De acacia",
+    "De cedro",
+    "De ciprés",
+    "De olivo"
+   ]
+  },
+  {
+   "id": "EX38-F02",
+   "dif": "facil",
+   "ref": "Éx 38:3",
+   "pregunta": "¿De qué metal se hicieron todos los utensilios del altar del holocausto?",
+   "explicacion": "Había calderos, garfios y palas, entre otros.",
+   "verificar": [
+    {
+     "ref": "38:3",
+     "contiene": [
+      "todos sus utensilios los hizo de bronce"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "bronce",
+    "de bronce",
+    "el bronce"
+   ],
+   "mostrar": "De bronce"
+  },
+  {
+   "id": "EX38-F03",
+   "dif": "facil",
+   "ref": "Éx 38:8",
+   "pregunta": "¿Con qué objetos de las mujeres se hizo la fuente?",
+   "explicacion": "También se hizo de ellos la base.",
+   "verificar": [
+    {
+     "ref": "38:8",
+     "contiene": [
+      "de los espejos de las mujeres"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "espejos",
+    "con espejos",
+    "los espejos",
+    "con los espejos",
+    "sus espejos",
+    "con sus espejos",
+    "espejos de bronce"
+   ],
+   "mostrar": "Con sus espejos"
+  },
+  {
+   "id": "EX38-F04",
+   "dif": "facil",
+   "ref": "Éx 38:12",
+   "pregunta": "¿Cuántos codos medían las cortinas del lado occidental del atrio?",
+   "explicacion": "Era más corto que los lados sur y norte.",
+   "verificar": [
+    {
+     "ref": "38:12",
+     "contiene": [
+      "Del lado del occidente, cortinas de cincuenta codos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cincuenta",
+    "Cien",
+    "Treinta",
+    "Doce"
+   ]
+  },
+  {
+   "id": "EX38-F05",
+   "dif": "facil",
+   "ref": "Éx 38:17",
+   "pregunta": "¿De qué metal eran las molduras de las columnas del atrio?",
+   "explicacion": "Las tenían todas las columnas del atrio.",
+   "verificar": [
+    {
+     "ref": "38:17",
+     "contiene": [
+      "todas las columnas del atrio tenían molduras de plata"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "plata",
+    "de plata",
+    "la plata"
+   ],
+   "mostrar": "De plata"
+  },
+  {
+   "id": "EX38-F06",
+   "dif": "facil",
+   "ref": "Éx 38:21",
+   "pregunta": "¿Qué hijo de Aarón dirigió las cuentas del tabernáculo?",
+   "explicacion": "Su padre era el sacerdote.",
+   "verificar": [
+    {
+     "ref": "38:21",
+     "contiene": [
+      "bajo la dirección de Itamar hijo del sacerdote Aarón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "itamar"
+   ],
+   "mostrar": "Itamar"
+  },
+  {
+   "id": "EX38-F07",
+   "dif": "facil",
+   "ref": "Éx 38:21",
+   "pregunta": "¿Por orden de quién se hicieron las cuentas del tabernáculo?",
+   "explicacion": "Se registró lo empleado en la obra.",
+   "verificar": [
+    {
+     "ref": "38:21",
+     "contiene": [
+      "las que se hicieron por orden de Moisés"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Moisés",
+    "De Hur",
+    "De Josué",
+    "De Eleazar"
+   ]
+  },
+  {
+   "id": "EX38-F08",
+   "dif": "facil",
+   "ref": "Éx 38:22",
+   "pregunta": "¿Quién hizo todas las cosas que Jehová mandó a Moisés para el tabernáculo?",
+   "explicacion": "Era hijo de Uri.",
+   "verificar": [
+    {
+     "ref": "38:22",
+     "contiene": [
+      "Y Bezaleel hijo de Uri",
+      "hizo todas las cosas que Jehová mandó a Moisés"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "bezaleel",
+    "besaleel",
+    "bezalel",
+    "besalel",
+    "bezaleel hijo de uri"
+   ],
+   "mostrar": "Bezaleel"
+  },
+  {
+   "id": "EX38-F09",
+   "dif": "facil",
+   "ref": "Éx 38:23",
+   "pregunta": "¿Qué artífice de la tribu de Dan trabajó en la obra del tabernáculo?",
+   "explicacion": "También era diseñador y recamador.",
+   "verificar": [
+    {
+     "ref": "38:23",
+     "contiene": [
+      "estaba Aholiab hijo de Ahisamac, de la tribu de Dan"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "aholiab",
+    "oholiab",
+    "aoliab"
+   ],
+   "mostrar": "Aholiab"
+  },
+  {
+   "id": "EX38-F10",
+   "dif": "facil",
+   "ref": "Éx 38:24",
+   "pregunta": "¿De dónde procedía el oro empleado en el santuario?",
+   "explicacion": "Se pesó según el siclo del santuario.",
+   "verificar": [
+    {
+     "ref": "38:24",
+     "contiene": [
+      "el cual fue oro de la ofrenda"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De la ofrenda",
+    "Del censo",
+    "Del botín de guerra",
+    "De un tributo de los pueblos vecinos"
+   ]
+  },
+  {
+   "id": "EX38-F11",
+   "dif": "facil",
+   "ref": "Éx 38:25",
+   "pregunta": "¿Quiénes habían dado la plata para la obra del santuario?",
+   "explicacion": "Cada uno había dado la misma cantidad.",
+   "verificar": [
+    {
+     "ref": "38:25",
+     "contiene": [
+      "la plata de los empadronados de la congregación"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los empadronados de la congregación",
+    "Las mujeres que velaban",
+    "Los hijos de Aarón",
+    "Los artífices del santuario"
+   ]
+  },
+  {
+   "id": "EX38-F12",
+   "dif": "facil",
+   "ref": "Éx 38:27",
+   "pregunta": "¿Cuánto metal llevó cada una de las basas del santuario y del velo?",
+   "explicacion": "Todas pesaban lo mismo.",
+   "verificar": [
+    {
+     "ref": "38:27",
+     "contiene": [
+      "a talento por basa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un talento",
+    "Medio talento",
+    "Dos talentos",
+    "Cinco talentos"
+   ]
+  },
+  {
+   "id": "EX38-F13",
+   "dif": "facil",
+   "ref": "Éx 38:28",
+   "pregunta": "¿Qué se hizo con la plata que no se usó en las basas?",
+   "explicacion": "También sirvió para cubrir los capiteles y ceñir las columnas.",
+   "verificar": [
+    {
+     "ref": "38:28",
+     "contiene": [
+      "hizo los capiteles de las columnas, y cubrió los capiteles de ellas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los capiteles de las columnas",
+    "Las estacas del atrio",
+    "Los utensilios del altar",
+    "Las varas del altar"
+   ]
+  },
+  {
+   "id": "EX38-D01",
+   "dif": "dificil",
+   "ref": "Éx 38:3",
+   "pregunta": "¿Cuál de estos utensilios se hizo para el altar del holocausto?",
+   "explicacion": "Se nombra junto a los calderos y los tazones.",
+   "verificar": [
+    {
+     "ref": "38:3",
+     "contiene": [
+      "calderos, tenazas, tazones, garfios y palas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las tenazas",
+    "Las despabiladeras",
+    "Las cucharas",
+    "Los platillos"
+   ]
+  },
+  {
+   "id": "EX38-D02",
+   "dif": "dificil",
+   "ref": "Éx 38:4",
+   "pregunta": "¿Debajo de qué parte del altar del holocausto se puso el enrejado?",
+   "explicacion": "Llegaba hasta la mitad del altar.",
+   "verificar": [
+    {
+     "ref": "38:4",
+     "contiene": [
+      "que puso por debajo de su cerco"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Del cerco",
+    "De las varas",
+    "De los cuernos",
+    "De los anillos"
+   ]
+  },
+  {
+   "id": "EX38-D03",
+   "dif": "dificil",
+   "ref": "Éx 38:8",
+   "pregunta": "¿Dónde velaban las mujeres que menciona Éxodo 38?",
+   "explicacion": "Se las nombra al hablar de la fuente.",
+   "verificar": [
+    {
+     "ref": "38:8",
+     "contiene": [
+      "las mujeres que velaban a la puerta del tabernáculo de reunión"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A la puerta del tabernáculo de reunión",
+    "Junto al altar del holocausto",
+    "En el lado norte del atrio",
+    "Al pie del monte Sinaí"
+   ]
+  },
+  {
+   "id": "EX38-D04",
+   "dif": "dificil",
+   "ref": "Éx 38:14-15",
+   "pregunta": "¿Cuántos codos medían las cortinas que había a cada lado de la puerta del atrio?",
+   "explicacion": "Los dos lados eran iguales.",
+   "verificar": [
+    {
+     "ref": "38:14-15",
+     "contiene": [
+      "a un lado cortinas de quince codos",
+      "de uno y otro lado de la puerta del atrio, cortinas de quince codos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "quince",
+    "15",
+    "quince codos",
+    "15 codos"
+   ],
+   "mostrar": "Quince codos"
+  },
+  {
+   "id": "EX38-D05",
+   "dif": "dificil",
+   "ref": "Éx 38:14-15",
+   "pregunta": "¿Cuántas columnas había a cada lado de la puerta del atrio?",
+   "explicacion": "Cada columna tenía su basa.",
+   "verificar": [
+    {
+     "ref": "38:14-15",
+     "contiene": [
+      "sus tres columnas y sus tres basas",
+      "con sus tres columnas y sus tres basas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tres",
+    "3",
+    "tres columnas",
+    "3 columnas"
+   ],
+   "mostrar": "Tres"
+  },
+  {
+   "id": "EX38-D06",
+   "dif": "dificil",
+   "ref": "Éx 38:18",
+   "pregunta": "¿De qué clase de obra era la cortina de la entrada del atrio?",
+   "explicacion": "Combinaba tres colores con lino torcido.",
+   "verificar": [
+    {
+     "ref": "38:18",
+     "contiene": [
+      "La cortina de la entrada del atrio era de obra de recamador"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De recamador",
+    "De tejedor",
+    "De rejilla",
+    "De trenza"
+   ]
+  },
+  {
+   "id": "EX38-D07",
+   "dif": "dificil",
+   "ref": "Éx 38:19",
+   "pregunta": "¿Cuántas columnas tenía la cortina de la entrada del atrio?",
+   "explicacion": "Sus capiteles eran de plata.",
+   "verificar": [
+    {
+     "ref": "38:18",
+     "contiene": [
+      "La cortina de la entrada del atrio"
+     ]
+    },
+    {
+     "ref": "38:19",
+     "contiene": [
+      "Sus columnas eran cuatro"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cuatro",
+    "4",
+    "cuatro columnas",
+    "4 columnas"
+   ],
+   "mostrar": "Cuatro"
+  },
+  {
+   "id": "EX38-D08",
+   "dif": "dificil",
+   "ref": "Éx 38:21",
+   "pregunta": "¿Quiénes hicieron las cuentas del tabernáculo bajo la dirección de un hijo de Aarón?",
+   "explicacion": "Registraban los metales empleados en la obra.",
+   "verificar": [
+    {
+     "ref": "38:21",
+     "contiene": [
+      "por obra de los levitas bajo la dirección de Itamar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los levitas",
+    "Los ancianos",
+    "Los príncipes",
+    "Los jueces"
+   ]
+  },
+  {
+   "id": "EX38-D09",
+   "dif": "dificil",
+   "ref": "Éx 38:22",
+   "pregunta": "¿De qué tribu era el hijo de Uri que trabajó en el tabernáculo?",
+   "explicacion": "Era nieto de Hur.",
+   "verificar": [
+    {
+     "ref": "38:22",
+     "contiene": [
+      "hijo de Uri, hijo de Hur, de la tribu de Judá"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "juda",
+    "de juda",
+    "la de juda",
+    "tribu de juda",
+    "la tribu de juda",
+    "de la tribu de juda"
+   ],
+   "mostrar": "De Judá"
+  },
+  {
+   "id": "EX38-D10",
+   "dif": "dificil",
+   "ref": "Éx 38:23",
+   "pregunta": "¿Cómo se llamaba el padre del artífice de la tribu de Dan?",
+   "explicacion": "Su hijo trabajaba con hilos de colores.",
+   "verificar": [
+    {
+     "ref": "38:23",
+     "contiene": [
+      "hijo de Ahisamac, de la tribu de Dan"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ahisamac",
+    "Uri",
+    "Hur",
+    "Aminadab"
+   ]
+  },
+  {
+   "id": "EX38-D11",
+   "dif": "dificil",
+   "ref": "Éx 38:24",
+   "pregunta": "¿Cuánto oro se empleó en toda la obra del santuario?",
+   "explicacion": "Fue el metal del que menos cantidad se usó.",
+   "verificar": [
+    {
+     "ref": "38:24",
+     "contiene": [
+      "fue veintinueve talentos y setecientos treinta siclos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "29 talentos y 730 siclos",
+    "39 talentos y 370 siclos",
+    "70 talentos y 2.400 siclos",
+    "100 talentos y 1.775 siclos"
+   ]
+  },
+  {
+   "id": "EX38-D12",
+   "dif": "dificil",
+   "ref": "Éx 38:25",
+   "pregunta": "¿Cuánta plata se reunió para la obra del santuario?",
+   "explicacion": "Hubo más plata que oro o que bronce.",
+   "verificar": [
+    {
+     "ref": "38:25",
+     "contiene": [
+      "fue cien talentos y mil setecientos setenta y cinco siclos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "100 talentos y 1.775 siclos",
+    "100 talentos y 2.400 siclos",
+    "70 talentos y 1.775 siclos",
+    "29 talentos y 730 siclos"
+   ]
+  },
+  {
+   "id": "EX38-D13",
+   "dif": "dificil",
+   "ref": "Éx 38:26",
+   "pregunta": "¿Cuántos fueron los que pasaron por el censo?",
+   "explicacion": "Solo se contó a los de veinte años arriba.",
+   "verificar": [
+    {
+     "ref": "38:26",
+     "contiene": [
+      "que fueron seiscientos tres mil quinientos cincuenta"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "603.550",
+    "601.730",
+    "630.550",
+    "613.500"
+   ]
+  },
+  {
+   "id": "EX38-D14",
+   "dif": "dificil",
+   "ref": "Éx 38:27",
+   "pregunta": "¿Cuántas basas se fundieron para el santuario y el velo?",
+   "explicacion": "Todas recibieron la misma cantidad de metal.",
+   "verificar": [
+    {
+     "ref": "38:27",
+     "contiene": [
+      "en cien basas, cien talentos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cien",
+    "100",
+    "cien basas",
+    "100 basas"
+   ],
+   "mostrar": "Cien"
+  },
+  {
+   "id": "EX38-D15",
+   "dif": "dificil",
+   "ref": "Éx 38:29",
+   "pregunta": "¿Cuánto bronce se ofrendó para la obra del tabernáculo?",
+   "explicacion": "Hubo más bronce que oro.",
+   "verificar": [
+    {
+     "ref": "38:29",
+     "contiene": [
+      "El bronce ofrendado fue setenta talentos y dos mil cuatrocientos siclos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "70 talentos y 2.400 siclos",
+    "70 talentos y 1.775 siclos",
+    "100 talentos y 2.400 siclos",
+    "29 talentos y 730 siclos"
+   ]
+  },
+  {
+   "id": "EX38-D16",
+   "dif": "dificil",
+   "ref": "Éx 38:30",
+   "pregunta": "¿Cuál de estas cosas se hizo con el bronce ofrendado?",
+   "explicacion": "También sirvió para el altar y su enrejado.",
+   "verificar": [
+    {
+     "ref": "38:30",
+     "contiene": [
+      "fueron hechas las basas de la puerta del tabernáculo de reunión"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las basas de la puerta del tabernáculo",
+    "Las cubiertas de los capiteles",
+    "Los capiteles de las columnas",
+    "Las basas del velo"
+   ]
+  }
+ ]
+}

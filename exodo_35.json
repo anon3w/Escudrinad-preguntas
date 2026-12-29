@@ -1,0 +1,696 @@
+{
+ "libro": "Éxodo",
+ "nivel": "Éxodo 35",
+ "titulo": "La ofrenda voluntaria",
+ "capitulos": [
+  35
+ ],
+ "preguntas": [
+  {
+   "id": "EX35-F01",
+   "dif": "facil",
+   "ref": "Éx 35:1",
+   "pregunta": "¿A quiénes convocó Moisés para decirles lo que Jehová había mandado hacer?",
+   "explicacion": "Nadie del pueblo quedó fuera del aviso.",
+   "verificar": [
+    {
+     "ref": "35:1",
+     "contiene": [
+      "Moisés convocó a toda la congregación de los hijos de Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A toda la congregación de Israel",
+    "Solo a los hijos de Aarón",
+    "Solo a los ancianos del pueblo",
+    "Solo a los jefes de las tribus"
+   ]
+  },
+  {
+   "id": "EX35-F02",
+   "dif": "facil",
+   "ref": "Éx 35:2",
+   "pregunta": "¿Qué día sería santo para Israel, día de reposo para Jehová?",
+   "explicacion": "Los demás días se podía trabajar.",
+   "verificar": [
+    {
+     "ref": "35:2",
+     "contiene": [
+      "mas el día séptimo os será santo, día de reposo para Jehová"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "septimo",
+    "el septimo",
+    "dia septimo",
+    "el dia septimo",
+    "septimo dia",
+    "el septimo dia",
+    "7",
+    "el 7"
+   ],
+   "mostrar": "El séptimo"
+  },
+  {
+   "id": "EX35-F03",
+   "dif": "facil",
+   "ref": "Éx 35:2",
+   "pregunta": "¿Qué le pasaría a quien trabajase en el día de reposo?",
+   "explicacion": "Moisés lo recordó antes de hablar de la obra.",
+   "verificar": [
+    {
+     "ref": "35:2",
+     "contiene": [
+      "cualquiera que en él hiciere trabajo alguno, morirá"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Moriría",
+    "Pagaría una multa",
+    "Sería azotado",
+    "Ofrecería un cordero"
+   ]
+  },
+  {
+   "id": "EX35-F04",
+   "dif": "facil",
+   "ref": "Éx 35:3",
+   "pregunta": "¿Qué no debían encender los israelitas en sus moradas en el día de reposo?",
+   "explicacion": "Valía para todas las moradas de Israel.",
+   "verificar": [
+    {
+     "ref": "35:3",
+     "contiene": [
+      "No encenderéis fuego en ninguna de vuestras moradas en el día de reposo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "fuego",
+    "el fuego",
+    "un fuego",
+    "ningun fuego"
+   ],
+   "mostrar": "Fuego"
+  },
+  {
+   "id": "EX35-F05",
+   "dif": "facil",
+   "ref": "Éx 35:5",
+   "pregunta": "Según Moisés, ¿cómo sería de corazón el que trajese ofrenda a Jehová?",
+   "explicacion": "Cada uno daría de lo que tenía.",
+   "verificar": [
+    {
+     "ref": "35:5",
+     "contiene": [
+      "todo generoso de corazón la traerá a Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Generoso",
+    "Humilde",
+    "Valiente",
+    "Manso"
+   ]
+  },
+  {
+   "id": "EX35-F06",
+   "dif": "facil",
+   "ref": "Éx 35:10",
+   "pregunta": "¿Quiénes vendrían a hacer todas las cosas que Jehová había mandado?",
+   "explicacion": "Moisés llamó a los que sabían trabajar de entre el pueblo.",
+   "verificar": [
+    {
+     "ref": "35:10",
+     "contiene": [
+      "Todo sabio de corazón de entre vosotros vendrá y hará todas las cosas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Todo sabio de corazón",
+    "Todo primogénito varón",
+    "Todo hombre de guerra",
+    "Todo hijo de Leví"
+   ]
+  },
+  {
+   "id": "EX35-F07",
+   "dif": "facil",
+   "ref": "Éx 35:19",
+   "pregunta": "Además de Aarón, ¿para quiénes se harían vestiduras para servir en el sacerdocio?",
+   "explicacion": "Las vestiduras eran parte de lo que había que hacer.",
+   "verificar": [
+    {
+     "ref": "35:19",
+     "contiene": [
+      "y las vestiduras de sus hijos para servir en el sacerdocio"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sus hijos",
+    "para sus hijos",
+    "los hijos",
+    "hijos",
+    "los hijos de aaron",
+    "para los hijos de aaron",
+    "hijos de aaron",
+    "para los hijos"
+   ],
+   "mostrar": "Sus hijos"
+  },
+  {
+   "id": "EX35-F08",
+   "dif": "facil",
+   "ref": "Éx 35:20",
+   "pregunta": "¿Qué hizo la congregación cuando Moisés acabó de decirle lo que había que traer y hacer?",
+   "explicacion": "Después volvieron muchos con su ofrenda.",
+   "verificar": [
+    {
+     "ref": "35:20",
+     "contiene": [
+      "salió toda la congregación de los hijos de Israel de delante de Moisés"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Salió de delante de él",
+    "Se postró en tierra",
+    "Subió con él al monte",
+    "Edificó un altar"
+   ]
+  },
+  {
+   "id": "EX35-F09",
+   "dif": "facil",
+   "ref": "Éx 35:22",
+   "pregunta": "¿Cómo eran de corazón los hombres y las mujeres que trajeron joyas para la obra?",
+   "explicacion": "Vinieron todos los que quisieron dar.",
+   "verificar": [
+    {
+     "ref": "35:22",
+     "contiene": [
+      "Vinieron así hombres como mujeres, todos los voluntarios de corazón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Voluntarios",
+    "Valientes",
+    "Humildes",
+    "Afligidos"
+   ]
+  },
+  {
+   "id": "EX35-F10",
+   "dif": "facil",
+   "ref": "Éx 35:22",
+   "pregunta": "¿De qué metal eran las joyas que el pueblo ofreció a Jehová?",
+   "explicacion": "Las entregaron por propia voluntad.",
+   "verificar": [
+    {
+     "ref": "35:22",
+     "contiene": [
+      "toda clase de joyas de oro"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "oro",
+    "de oro",
+    "el oro"
+   ],
+   "mostrar": "De oro"
+  },
+  {
+   "id": "EX35-F11",
+   "dif": "facil",
+   "ref": "Éx 35:25",
+   "pregunta": "¿Qué hacían las mujeres con sus manos para la obra?",
+   "explicacion": "Luego traían lo que habían preparado.",
+   "verificar": [
+    {
+     "ref": "35:25",
+     "contiene": [
+      "todas las mujeres sabias de corazón hilaban con sus manos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hilaban",
+    "Molían",
+    "Amasaban",
+    "Cosían"
+   ]
+  },
+  {
+   "id": "EX35-F12",
+   "dif": "facil",
+   "ref": "Éx 35:27",
+   "pregunta": "¿Quiénes trajeron las piedras de ónice?",
+   "explicacion": "Eran para el efod y el pectoral.",
+   "verificar": [
+    {
+     "ref": "35:27",
+     "contiene": [
+      "Los príncipes trajeron piedras de ónice"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "principes",
+    "los principes",
+    "los principes de israel",
+    "los principes del pueblo"
+   ],
+   "mostrar": "Los príncipes"
+  },
+  {
+   "id": "EX35-F13",
+   "dif": "facil",
+   "ref": "Éx 35:30",
+   "pregunta": "¿A qué hijo de Uri nombró Jehová para la obra?",
+   "explicacion": "Moisés lo anunció a los hijos de Israel.",
+   "verificar": [
+    {
+     "ref": "35:30",
+     "contiene": [
+      "Jehová ha nombrado a Bezaleel hijo de Uri"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "bezaleel",
+    "a bezaleel",
+    "bezalel",
+    "a bezalel",
+    "besaleel",
+    "a besaleel",
+    "besalel"
+   ],
+   "mostrar": "Bezaleel"
+  },
+  {
+   "id": "EX35-F14",
+   "dif": "facil",
+   "ref": "Éx 35:31",
+   "pregunta": "¿De qué llenó Jehová al hijo de Uri que nombró para la obra?",
+   "explicacion": "Así tuvo inteligencia y ciencia para el trabajo.",
+   "verificar": [
+    {
+     "ref": "35:31",
+     "contiene": [
+      "lo ha llenado del Espíritu de Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Del Espíritu de Dios",
+    "Del valor de los guerreros",
+    "Del celo de los levitas",
+    "De la fuerza de los jóvenes"
+   ]
+  },
+  {
+   "id": "EX35-F15",
+   "dif": "facil",
+   "ref": "Éx 35:34",
+   "pregunta": "¿Qué hijo de Ahisamac trabajaría junto al hijo de Uri nombrado por Jehová?",
+   "explicacion": "Los dos recibieron capacidad para la obra.",
+   "verificar": [
+    {
+     "ref": "35:34",
+     "contiene": [
+      "así él como Aholiab hijo de Ahisamac"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "aholiab",
+    "oholiab",
+    "aoliab"
+   ],
+   "mostrar": "Aholiab"
+  },
+  {
+   "id": "EX35-D01",
+   "dif": "dificil",
+   "ref": "Éx 35:8",
+   "pregunta": "¿Para qué eran las especias que Moisés pidió como ofrenda?",
+   "explicacion": "También pidió aceite para el alumbrado.",
+   "verificar": [
+    {
+     "ref": "35:8",
+     "contiene": [
+      "especias para el aceite de la unción y para el incienso aromático"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para el aceite de la unción y el incienso",
+    "Para el pan y las tortas sin levadura",
+    "Para el vino y las libaciones",
+    "Para la carne de los sacrificios"
+   ]
+  },
+  {
+   "id": "EX35-D02",
+   "dif": "dificil",
+   "ref": "Éx 35:15",
+   "pregunta": "Además del altar del holocausto, ¿qué otro altar había que hacer?",
+   "explicacion": "Se haría con sus varas.",
+   "verificar": [
+    {
+     "ref": "35:15",
+     "contiene": [
+      "el altar del incienso y sus varas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "el del incienso",
+    "del incienso",
+    "incienso",
+    "el altar del incienso",
+    "altar del incienso",
+    "el incienso",
+    "de incienso",
+    "altar de incienso"
+   ],
+   "mostrar": "El altar del incienso"
+  },
+  {
+   "id": "EX35-D03",
+   "dif": "dificil",
+   "ref": "Éx 35:16",
+   "pregunta": "¿De qué metal sería el enrejado del altar del holocausto?",
+   "explicacion": "El altar llevaría también varas y utensilios.",
+   "verificar": [
+    {
+     "ref": "35:16",
+     "contiene": [
+      "el altar del holocausto, su enrejado de bronce y sus varas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "bronce",
+    "de bronce",
+    "el bronce"
+   ],
+   "mostrar": "De bronce"
+  },
+  {
+   "id": "EX35-D04",
+   "dif": "dificil",
+   "ref": "Éx 35:16",
+   "pregunta": "¿Qué objeto nombró Moisés, con su base, junto al altar del holocausto?",
+   "explicacion": "Lo mencionó al enumerar lo que había que hacer.",
+   "verificar": [
+    {
+     "ref": "35:16",
+     "contiene": [
+      "y la fuente con su base"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La fuente",
+    "El candelero",
+    "La mesa",
+    "El arca"
+   ]
+  },
+  {
+   "id": "EX35-D05",
+   "dif": "dificil",
+   "ref": "Éx 35:18",
+   "pregunta": "¿Qué piezas se harían tanto para el tabernáculo como para el atrio?",
+   "explicacion": "Las del atrio se nombran con sus cuerdas.",
+   "verificar": [
+    {
+     "ref": "35:18",
+     "contiene": [
+      "las estacas del tabernáculo, y las estacas del atrio y sus cuerdas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Estacas",
+    "Tablas",
+    "Lámparas",
+    "Varas"
+   ]
+  },
+  {
+   "id": "EX35-D06",
+   "dif": "dificil",
+   "ref": "Éx 35:22",
+   "pregunta": "¿Cuáles de estas joyas se nombran entre las que trajo el pueblo como ofrenda?",
+   "explicacion": "Trajeron toda clase de joyas.",
+   "verificar": [
+    {
+     "ref": "35:22",
+     "contiene": [
+      "trajeron cadenas y zarcillos, anillos y brazaletes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Brazaletes",
+    "Coronas",
+    "Diademas",
+    "Lunetas"
+   ]
+  },
+  {
+   "id": "EX35-D07",
+   "dif": "dificil",
+   "ref": "Éx 35:25",
+   "pregunta": "Además de azul, púrpura y carmesí, ¿qué trajeron las mujeres preparado con sus manos?",
+   "explicacion": "Ellas mismas lo habían trabajado.",
+   "verificar": [
+    {
+     "ref": "35:25",
+     "contiene": [
+      "traían lo que habían hilado: azul, púrpura, carmesí o lino fino"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lino fino",
+    "Seda",
+    "Algodón",
+    "Lana blanca"
+   ]
+  },
+  {
+   "id": "EX35-D08",
+   "dif": "dificil",
+   "ref": "Éx 35:26",
+   "pregunta": "¿Qué material de un animal trabajaron las mujeres para la obra?",
+   "explicacion": "Lo hicieron las que se sintieron impulsadas en su corazón.",
+   "verificar": [
+    {
+     "ref": "35:26",
+     "contiene": [
+      "todas las mujeres cuyo corazón las impulsó en sabiduría hilaron pelo de cabra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Pelo de cabra",
+    "Lana de oveja",
+    "Pelo de camello",
+    "Cuero de becerro"
+   ]
+  },
+  {
+   "id": "EX35-D09",
+   "dif": "dificil",
+   "ref": "Éx 35:27-28",
+   "pregunta": "Además de piedras, ¿qué trajeron los que llevaron las de ónice?",
+   "explicacion": "El aceite era para el alumbrado y para la unción.",
+   "verificar": [
+    {
+     "ref": "35:27-28",
+     "contiene": [
+      "y las especias aromáticas, y el aceite para el alumbrado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Especias aromáticas y aceite",
+    "Pieles y madera de acacia",
+    "Harina y vino",
+    "Plata y bronce"
+   ]
+  },
+  {
+   "id": "EX35-D10",
+   "dif": "dificil",
+   "ref": "Éx 35:30",
+   "pregunta": "¿De qué tribu era el hijo de Uri nombrado para la obra?",
+   "explicacion": "Moisés dio también el nombre de su padre y de su abuelo.",
+   "verificar": [
+    {
+     "ref": "35:30",
+     "contiene": [
+      "hijo de Uri, hijo de Hur, de la tribu de Judá"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "juda",
+    "de juda",
+    "la de juda",
+    "tribu de juda",
+    "la tribu de juda",
+    "de la tribu de juda"
+   ],
+   "mostrar": "De Judá"
+  },
+  {
+   "id": "EX35-D11",
+   "dif": "dificil",
+   "ref": "Éx 35:30",
+   "pregunta": "¿Quién era el padre de Uri?",
+   "explicacion": "Un hijo de Uri fue nombrado para la obra.",
+   "verificar": [
+    {
+     "ref": "35:30",
+     "contiene": [
+      "hijo de Uri, hijo de Hur"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "hur",
+    "ur"
+   ],
+   "mostrar": "Hur"
+  },
+  {
+   "id": "EX35-D12",
+   "dif": "dificil",
+   "ref": "Éx 35:32",
+   "pregunta": "¿En qué metales trabajaría el hijo de Uri nombrado por Jehová?",
+   "explicacion": "También proyectaría diseños.",
+   "verificar": [
+    {
+     "ref": "35:32",
+     "contiene": [
+      "para trabajar en oro, en plata y en bronce"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En oro, plata y bronce",
+    "En hierro, plomo y estaño",
+    "En oro, hierro y plomo",
+    "En plata, estaño y hierro"
+   ]
+  },
+  {
+   "id": "EX35-D13",
+   "dif": "dificil",
+   "ref": "Éx 35:33",
+   "pregunta": "Además de los metales y la talla de piedras, ¿en qué obra trabajaría el hijo de Uri?",
+   "explicacion": "Estaba capacitado para toda labor ingeniosa.",
+   "verificar": [
+    {
+     "ref": "35:33",
+     "contiene": [
+      "en la talla de piedras de engaste, y en obra de madera"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En obra de madera",
+    "En obra de barro",
+    "En obra de marfil",
+    "En obra de cuero"
+   ]
+  },
+  {
+   "id": "EX35-D14",
+   "dif": "dificil",
+   "ref": "Éx 35:34",
+   "pregunta": "¿De qué tribu era el hijo de Ahisamac que participaría en la obra?",
+   "explicacion": "Su compañero principal era de otra tribu.",
+   "verificar": [
+    {
+     "ref": "35:34",
+     "contiene": [
+      "Aholiab hijo de Ahisamac, de la tribu de Dan"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "dan",
+    "de dan",
+    "la de dan",
+    "tribu de dan",
+    "la tribu de dan",
+    "de la tribu de dan"
+   ],
+   "mostrar": "De Dan"
+  },
+  {
+   "id": "EX35-D15",
+   "dif": "dificil",
+   "ref": "Éx 35:34",
+   "pregunta": "¿Qué puso Jehová en el corazón de los dos hombres principales de la obra?",
+   "explicacion": "No solo sabían hacer el trabajo.",
+   "verificar": [
+    {
+     "ref": "35:34",
+     "contiene": [
+      "ha puesto en su corazón el que pueda enseñar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que pudieran enseñar",
+    "Que pudieran profetizar",
+    "Que pudieran juzgar",
+    "Que pudieran sanar"
+   ]
+  }
+ ]
+}

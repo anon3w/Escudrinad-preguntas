@@ -1,0 +1,543 @@
+{
+ "libro": "Éxodo",
+ "nivel": "Éxodo 37",
+ "titulo": "Los muebles del santuario",
+ "capitulos": [
+  37
+ ],
+ "preguntas": [
+  {
+   "id": "EX37-F01",
+   "dif": "facil",
+   "ref": "Éx 37:1",
+   "pregunta": "¿Quién hizo el arca?",
+   "explicacion": "Tomó madera y oro para hacerla.",
+   "verificar": [
+    {
+     "ref": "37:1",
+     "contiene": [
+      "Hizo también Bezaleel el arca"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "bezaleel",
+    "bezalel",
+    "besaleel",
+    "besalel"
+   ],
+   "mostrar": "Bezaleel"
+  },
+  {
+   "id": "EX37-F02",
+   "dif": "facil",
+   "ref": "Éx 37:1",
+   "pregunta": "¿De qué madera se hicieron el arca, la mesa y el altar del incienso?",
+   "explicacion": "Luego se cubrieron de oro puro.",
+   "verificar": [
+    {
+     "ref": "37:1",
+     "contiene": [
+      "el arca de madera de acacia"
+     ]
+    },
+    {
+     "ref": "37:10",
+     "contiene": [
+      "la mesa de madera de acacia"
+     ]
+    },
+    {
+     "ref": "37:25",
+     "contiene": [
+      "el altar del incienso, de madera de acacia"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "acacia",
+    "de acacia",
+    "madera de acacia",
+    "de madera de acacia"
+   ],
+   "mostrar": "De acacia"
+  },
+  {
+   "id": "EX37-F03",
+   "dif": "facil",
+   "ref": "Éx 37:3",
+   "pregunta": "¿En qué parte del arca se pusieron los anillos de oro?",
+   "explicacion": "Se fundieron para ella.",
+   "verificar": [
+    {
+     "ref": "37:3",
+     "contiene": [
+      "cuatro anillos de oro a sus cuatro esquinas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En las cuatro esquinas",
+    "En el centro de la tapa",
+    "Debajo del fondo",
+    "En los dos extremos de la tapa"
+   ]
+  },
+  {
+   "id": "EX37-F04",
+   "dif": "facil",
+   "ref": "Éx 37:5",
+   "pregunta": "¿Por dónde se metieron las varas del arca?",
+   "explicacion": "Quedaron a los lados del arca.",
+   "verificar": [
+    {
+     "ref": "37:5",
+     "contiene": [
+      "metió las varas por los anillos a los lados del arca"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por los anillos",
+    "Por los cuernos",
+    "Por las patas",
+    "Por las lazadas"
+   ]
+  },
+  {
+   "id": "EX37-F05",
+   "dif": "facil",
+   "ref": "Éx 37:6",
+   "pregunta": "¿De qué se hizo el propiciatorio?",
+   "explicacion": "Medía lo mismo de largo y de ancho que el arca.",
+   "verificar": [
+    {
+     "ref": "37:6",
+     "contiene": [
+      "Hizo asimismo el propiciatorio de oro puro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De oro puro",
+    "De plata labrada",
+    "De bronce bruñido",
+    "De piedra de ónice"
+   ]
+  },
+  {
+   "id": "EX37-F06",
+   "dif": "facil",
+   "ref": "Éx 37:7",
+   "pregunta": "¿En qué parte del propiciatorio se hicieron los dos querubines?",
+   "explicacion": "Eran de una pieza con él.",
+   "verificar": [
+    {
+     "ref": "37:7",
+     "contiene": [
+      "en los dos extremos del propiciatorio"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En los dos extremos",
+    "En el centro",
+    "En la parte de abajo",
+    "En las cuatro esquinas"
+   ]
+  },
+  {
+   "id": "EX37-F07",
+   "dif": "facil",
+   "ref": "Éx 37:15",
+   "pregunta": "¿Para qué se hicieron las varas de la mesa?",
+   "explicacion": "Eran de madera cubierta de oro.",
+   "verificar": [
+    {
+     "ref": "37:15",
+     "contiene": [
+      "hizo las varas de madera de acacia para llevar la mesa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para llevarla",
+    "Para adornarla",
+    "Para cerrarla",
+    "Para levantar sobre ella un velo"
+   ]
+  },
+  {
+   "id": "EX37-F08",
+   "dif": "facil",
+   "ref": "Éx 37:16",
+   "pregunta": "¿De qué se hicieron los platos, las cucharas y los tazones de la mesa?",
+   "explicacion": "Habían de estar sobre la mesa.",
+   "verificar": [
+    {
+     "ref": "37:16",
+     "contiene": [
+      "sus platos, sus cucharas, sus cubiertos y sus tazones con que se había de libar, de oro fino"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De oro fino",
+    "De bronce",
+    "De barro cocido",
+    "De madera"
+   ]
+  },
+  {
+   "id": "EX37-F09",
+   "dif": "facil",
+   "ref": "Éx 37:23",
+   "pregunta": "¿Cuántas lamparillas se hicieron para el candelero?",
+   "explicacion": "También eran de oro puro.",
+   "verificar": [
+    {
+     "ref": "37:23",
+     "contiene": [
+      "Hizo asimismo sus siete lamparillas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "siete",
+    "7",
+    "siete lamparillas",
+    "7 lamparillas"
+   ],
+   "mostrar": "Siete"
+  },
+  {
+   "id": "EX37-F10",
+   "dif": "facil",
+   "ref": "Éx 37:24",
+   "pregunta": "¿Qué objeto se hizo, con todos sus utensilios, de un talento de oro puro?",
+   "explicacion": "Un talento era una gran cantidad de oro.",
+   "verificar": [
+    {
+     "ref": "37:24",
+     "contiene": [
+      "De un talento de oro puro lo hizo, con todos sus utensilios"
+     ]
+    },
+    {
+     "ref": "37:17",
+     "contiene": [
+      "Hizo asimismo el candelero de oro puro"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "candelero",
+    "el candelero"
+   ],
+   "mostrar": "El candelero"
+  },
+  {
+   "id": "EX37-F11",
+   "dif": "facil",
+   "ref": "Éx 37:25",
+   "pregunta": "¿Qué forma tenía el altar del incienso?",
+   "explicacion": "Su longitud y su anchura eran iguales.",
+   "verificar": [
+    {
+     "ref": "37:25",
+     "contiene": [
+      "era cuadrado, y su altura de dos codos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cuadrado",
+    "cuadrada",
+    "era cuadrado",
+    "forma cuadrada",
+    "un cuadrado"
+   ],
+   "mostrar": "Cuadrado"
+  },
+  {
+   "id": "EX37-F12",
+   "dif": "facil",
+   "ref": "Éx 37:29",
+   "pregunta": "¿Qué se hizo según el arte del perfumador?",
+   "explicacion": "El incienso era aromático.",
+   "verificar": [
+    {
+     "ref": "37:29",
+     "contiene": [
+      "el aceite santo de la unción, y el incienso puro, aromático, según el arte del perfumador"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El aceite santo y el incienso puro",
+    "El vino y el aceite del alumbrado",
+    "El bálsamo y la mirra excelente",
+    "El ungüento de Aarón y la miel"
+   ]
+  },
+  {
+   "id": "EX37-D01",
+   "dif": "dificil",
+   "ref": "Éx 37:1",
+   "pregunta": "¿Qué altura tenía el arca?",
+   "explicacion": "Su altura y su anchura eran iguales.",
+   "verificar": [
+    {
+     "ref": "37:1",
+     "contiene": [
+      "y su altura de codo y medio"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Codo y medio",
+    "Dos codos y medio",
+    "Tres codos",
+    "Un codo"
+   ]
+  },
+  {
+   "id": "EX37-D02",
+   "dif": "dificil",
+   "ref": "Éx 37:2",
+   "pregunta": "¿Qué se le hizo de oro al arca en derredor?",
+   "explicacion": "La mesa también tuvo la suya.",
+   "verificar": [
+    {
+     "ref": "37:2",
+     "contiene": [
+      "le hizo una cornisa de oro en derredor"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cornisa",
+    "una cornisa",
+    "la cornisa",
+    "una cornisa de oro",
+    "cornisa de oro"
+   ],
+   "mostrar": "Una cornisa"
+  },
+  {
+   "id": "EX37-D03",
+   "dif": "dificil",
+   "ref": "Éx 37:3",
+   "pregunta": "¿Cuántos anillos de oro había en cada lado del arca?",
+   "explicacion": "Por ellos pasaban las varas.",
+   "verificar": [
+    {
+     "ref": "37:3",
+     "contiene": [
+      "en un lado dos anillos y en el otro lado dos anillos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "dos",
+    "2",
+    "dos anillos",
+    "2 anillos"
+   ],
+   "mostrar": "Dos"
+  },
+  {
+   "id": "EX37-D04",
+   "dif": "dificil",
+   "ref": "Éx 37:9",
+   "pregunta": "¿Cómo estaban los rostros de los querubines del propiciatorio?",
+   "explicacion": "Los dos tenían las alas extendidas.",
+   "verificar": [
+    {
+     "ref": "37:9",
+     "contiene": [
+      "sus rostros el uno enfrente del otro miraban hacia el propiciatorio"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Uno enfrente del otro",
+    "De espaldas el uno al otro",
+    "Vueltos los dos al oriente",
+    "Vueltos los dos hacia arriba"
+   ]
+  },
+  {
+   "id": "EX37-D05",
+   "dif": "dificil",
+   "ref": "Éx 37:10",
+   "pregunta": "¿Qué anchura tenía la mesa?",
+   "explicacion": "Era más larga que ancha.",
+   "verificar": [
+    {
+     "ref": "37:10",
+     "contiene": [
+      "su longitud de dos codos, su anchura de un codo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un codo",
+    "Dos codos",
+    "Tres codos",
+    "Cuatro codos"
+   ]
+  },
+  {
+   "id": "EX37-D06",
+   "dif": "dificil",
+   "ref": "Éx 37:14",
+   "pregunta": "¿Debajo de qué parte de la mesa estaban sus anillos?",
+   "explicacion": "La mesa se llevaba con varas.",
+   "verificar": [
+    {
+     "ref": "37:14",
+     "contiene": [
+      "Debajo de la moldura estaban los anillos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "moldura",
+    "la moldura",
+    "de la moldura",
+    "debajo de la moldura"
+   ],
+   "mostrar": "De la moldura"
+  },
+  {
+   "id": "EX37-D07",
+   "dif": "dificil",
+   "ref": "Éx 37:16",
+   "pregunta": "¿Para qué se habían de usar los tazones de la mesa?",
+   "explicacion": "Formaban parte de los utensilios de la mesa.",
+   "verificar": [
+    {
+     "ref": "37:16",
+     "contiene": [
+      "sus tazones con que se había de libar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para libar",
+    "Para lavarse",
+    "Para quemar incienso",
+    "Para recoger ceniza"
+   ]
+  },
+  {
+   "id": "EX37-D08",
+   "dif": "dificil",
+   "ref": "Éx 37:17",
+   "pregunta": "Además de copas y flores, ¿qué adornos tenía el candelero?",
+   "explicacion": "Todo era de una sola pieza.",
+   "verificar": [
+    {
+     "ref": "37:17",
+     "contiene": [
+      "sus copas, sus manzanas y sus flores eran de lo mismo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Manzanas",
+    "Granadas",
+    "Campanillas",
+    "Racimos"
+   ]
+  },
+  {
+   "id": "EX37-D09",
+   "dif": "dificil",
+   "ref": "Éx 37:19",
+   "pregunta": "¿Cuántas copas en forma de flor de almendro tenía cada brazo del candelero?",
+   "explicacion": "Los seis brazos eran iguales.",
+   "verificar": [
+    {
+     "ref": "37:19",
+     "contiene": [
+      "En un brazo, tres copas en forma de flor de almendro"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tres",
+    "3",
+    "tres copas",
+    "3 copas"
+   ],
+   "mostrar": "Tres"
+  },
+  {
+   "id": "EX37-D10",
+   "dif": "dificil",
+   "ref": "Éx 37:25",
+   "pregunta": "¿Qué partes del altar del incienso eran de la misma pieza que él?",
+   "explicacion": "También se cubrieron de oro puro.",
+   "verificar": [
+    {
+     "ref": "37:25",
+     "contiene": [
+      "y sus cuernos de la misma pieza"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sus cuernos",
+    "Sus varas",
+    "Sus anillos",
+    "Sus utensilios"
+   ]
+  },
+  {
+   "id": "EX37-D11",
+   "dif": "dificil",
+   "ref": "Éx 37:27",
+   "pregunta": "¿Dónde se pusieron los anillos del altar del incienso?",
+   "explicacion": "Estaban en las esquinas de dos lados.",
+   "verificar": [
+    {
+     "ref": "37:27",
+     "contiene": [
+      "dos anillos de oro debajo de la cornisa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Debajo de la cornisa",
+    "Encima de los cuernos",
+    "En el centro de la cubierta",
+    "Al pie del altar"
+   ]
+  }
+ ]
+}

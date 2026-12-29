@@ -1,0 +1,669 @@
+{
+ "libro": "Éxodo",
+ "nivel": "Éxodo 31",
+ "titulo": "Los artífices escogidos",
+ "capitulos": [
+  31
+ ],
+ "preguntas": [
+  {
+   "id": "EX31-F01",
+   "dif": "facil",
+   "ref": "Éx 31:2",
+   "pregunta": "¿Cómo dice Jehová que ha llamado a Bezaleel para la obra del tabernáculo?",
+   "explicacion": "Jehová se lo comunica a Moisés.",
+   "verificar": [
+    {
+     "ref": "31:2",
+     "contiene": [
+      "yo he llamado por nombre a Bezaleel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por nombre",
+    "En sueños",
+    "Por sorteo",
+    "Por medio de Aarón"
+   ]
+  },
+  {
+   "id": "EX31-F02",
+   "dif": "facil",
+   "ref": "Éx 31:2",
+   "pregunta": "¿De qué tribu era Bezaleel?",
+   "explicacion": "El texto da también el nombre de su padre y de su abuelo.",
+   "verificar": [
+    {
+     "ref": "31:2",
+     "contiene": [
+      "hijo de Hur, de la tribu de Judá"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "juda",
+    "de juda",
+    "la tribu de juda",
+    "de la tribu de juda",
+    "tribu de juda"
+   ],
+   "mostrar": "Judá"
+  },
+  {
+   "id": "EX31-F03",
+   "dif": "facil",
+   "ref": "Éx 31:3",
+   "pregunta": "¿De qué dice Jehová que ha llenado a Bezaleel?",
+   "explicacion": "Así podría hacer la obra que se le encargaba.",
+   "verificar": [
+    {
+     "ref": "31:3",
+     "contiene": [
+      "lo he llenado del Espíritu de Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Del Espíritu de Dios",
+    "Del temor de Dios",
+    "De la gloria de Dios",
+    "De la palabra de Dios"
+   ]
+  },
+  {
+   "id": "EX31-F04",
+   "dif": "facil",
+   "ref": "Éx 31:4",
+   "pregunta": "¿En qué tres metales trabajaría Bezaleel?",
+   "explicacion": "También trabajaría otros materiales.",
+   "verificar": [
+    {
+     "ref": "31:4",
+     "contiene": [
+      "para trabajar en oro, en plata y en bronce"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "oro plata bronce",
+    "oro plata y bronce",
+    "oro y plata y bronce",
+    "el oro la plata y el bronce"
+   ],
+   "mostrar": "Oro, plata y bronce",
+   "conjunto": true
+  },
+  {
+   "id": "EX31-F05",
+   "dif": "facil",
+   "ref": "Éx 31:6",
+   "pregunta": "¿A quién puso Jehová con Bezaleel para la obra?",
+   "explicacion": "Los dos trabajarían junto a otros sabios.",
+   "verificar": [
+    {
+     "ref": "31:6",
+     "contiene": [
+      "yo he puesto con él a Aholiab"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "aholiab",
+    "a aholiab",
+    "aoliab"
+   ],
+   "mostrar": "Aholiab"
+  },
+  {
+   "id": "EX31-F06",
+   "dif": "facil",
+   "ref": "Éx 31:7",
+   "pregunta": "¿Qué pieza está sobre el arca del testimonio?",
+   "explicacion": "Jehová la nombra entre las obras que se debían hacer.",
+   "verificar": [
+    {
+     "ref": "31:7",
+     "contiene": [
+      "el arca del testimonio, el propiciatorio que está sobre ella"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "propiciatorio",
+    "el propiciatorio"
+   ],
+   "mostrar": "El propiciatorio"
+  },
+  {
+   "id": "EX31-F07",
+   "dif": "facil",
+   "ref": "Éx 31:10",
+   "pregunta": "¿Para qué son las vestiduras de los hijos de Aarón?",
+   "explicacion": "También se harían vestiduras santas para su padre.",
+   "verificar": [
+    {
+     "ref": "31:10",
+     "contiene": [
+      "las vestiduras de sus hijos para que ejerzan el sacerdocio"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para que ejerzan el sacerdocio",
+    "Para que salgan a la guerra",
+    "Para que celebren sus bodas",
+    "Para que juzguen al pueblo"
+   ]
+  },
+  {
+   "id": "EX31-F08",
+   "dif": "facil",
+   "ref": "Éx 31:14",
+   "pregunta": "¿Qué le ocurriría al que profanare el día de reposo?",
+   "explicacion": "El día debía ser santo para Israel.",
+   "verificar": [
+    {
+     "ref": "31:14",
+     "contiene": [
+      "el que lo profanare, de cierto morirá"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De cierto moriría",
+    "Pagaría el doble",
+    "Sería vendido como siervo",
+    "Quedaría inmundo siete días"
+   ]
+  },
+  {
+   "id": "EX31-F09",
+   "dif": "facil",
+   "ref": "Éx 31:15",
+   "pregunta": "¿Qué día es el día de reposo consagrado a Jehová?",
+   "explicacion": "En los días anteriores se trabajaba.",
+   "verificar": [
+    {
+     "ref": "31:15",
+     "contiene": [
+      "el día séptimo es día de reposo consagrado a Jehová"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "septimo",
+    "el septimo",
+    "septimo dia",
+    "el septimo dia",
+    "el dia septimo",
+    "dia septimo",
+    "7",
+    "el 7"
+   ],
+   "mostrar": "El séptimo"
+  },
+  {
+   "id": "EX31-F10",
+   "dif": "facil",
+   "ref": "Éx 31:17",
+   "pregunta": "¿En cuántos días hizo Jehová los cielos y la tierra?",
+   "explicacion": "Es la razón que se da para guardar el reposo.",
+   "verificar": [
+    {
+     "ref": "31:17",
+     "contiene": [
+      "en seis días hizo Jehová los cielos y la tierra"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "seis",
+    "6",
+    "en seis",
+    "en seis dias",
+    "seis dias",
+    "6 dias",
+    "en 6 dias"
+   ],
+   "mostrar": "En seis días"
+  },
+  {
+   "id": "EX31-F11",
+   "dif": "facil",
+   "ref": "Éx 31:17",
+   "pregunta": "¿Qué es el día de reposo, para siempre, entre Jehová y los hijos de Israel?",
+   "explicacion": "Jehová lo dice dos veces en este mensaje.",
+   "verificar": [
+    {
+     "ref": "31:17",
+     "contiene": [
+      "Señal es para siempre entre mí y los hijos de Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Una señal",
+    "Una ofrenda",
+    "Una herencia",
+    "Una deuda"
+   ]
+  },
+  {
+   "id": "EX31-F12",
+   "dif": "facil",
+   "ref": "Éx 31:18",
+   "pregunta": "¿Cuántas tablas del testimonio dio Jehová a Moisés?",
+   "explicacion": "Se las dio cuando acabó de hablar con él.",
+   "verificar": [
+    {
+     "ref": "31:18",
+     "contiene": [
+      "dos tablas del testimonio"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "dos",
+    "2",
+    "dos tablas",
+    "2 tablas"
+   ],
+   "mostrar": "Dos"
+  },
+  {
+   "id": "EX31-F13",
+   "dif": "facil",
+   "ref": "Éx 31:18",
+   "pregunta": "¿De qué material eran las tablas que Jehová dio a Moisés?",
+   "explicacion": "Moisés las recibió ya escritas.",
+   "verificar": [
+    {
+     "ref": "31:18",
+     "contiene": [
+      "tablas de piedra escritas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "piedra",
+    "de piedra",
+    "la piedra"
+   ],
+   "mostrar": "De piedra"
+  },
+  {
+   "id": "EX31-F14",
+   "dif": "facil",
+   "ref": "Éx 31:18",
+   "pregunta": "¿Con qué fueron escritas las tablas que recibió Moisés?",
+   "explicacion": "No las escribió ningún hombre.",
+   "verificar": [
+    {
+     "ref": "31:18",
+     "contiene": [
+      "escritas con el dedo de Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con el dedo de Dios",
+    "Con el buril de Bezaleel",
+    "Con la mano de Moisés",
+    "Con la pluma de un escriba"
+   ]
+  },
+  {
+   "id": "EX31-F15",
+   "dif": "facil",
+   "ref": "Éx 31:18",
+   "pregunta": "¿En qué monte habló Jehová con Moisés y le dio las tablas?",
+   "explicacion": "Allí terminó de darle estas instrucciones.",
+   "verificar": [
+    {
+     "ref": "31:18",
+     "contiene": [
+      "en el monte de Sinaí, dos tablas del testimonio"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sinai",
+    "el sinai",
+    "monte sinai",
+    "el monte sinai",
+    "en el monte sinai",
+    "monte de sinai",
+    "el monte de sinai",
+    "en el monte de sinai",
+    "en el sinai"
+   ],
+   "mostrar": "En el monte de Sinaí"
+  },
+  {
+   "id": "EX31-D01",
+   "dif": "dificil",
+   "ref": "Éx 31:2",
+   "pregunta": "¿Quién era el padre de Bezaleel?",
+   "explicacion": "Su familia pertenecía a una de las tribus de Israel.",
+   "verificar": [
+    {
+     "ref": "31:2",
+     "contiene": [
+      "Bezaleel hijo de Uri"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "uri"
+   ],
+   "mostrar": "Uri"
+  },
+  {
+   "id": "EX31-D02",
+   "dif": "dificil",
+   "ref": "Éx 31:2",
+   "pregunta": "¿Quién era el abuelo de Bezaleel?",
+   "explicacion": "El texto nombra a dos antepasados del artífice.",
+   "verificar": [
+    {
+     "ref": "31:2",
+     "contiene": [
+      "hijo de Uri, hijo de Hur"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "hur"
+   ],
+   "mostrar": "Hur"
+  },
+  {
+   "id": "EX31-D03",
+   "dif": "dificil",
+   "ref": "Éx 31:3",
+   "pregunta": "Además de todo arte, ¿en qué tres cosas fue lleno Bezaleel?",
+   "explicacion": "Todo ello le serviría para su labor.",
+   "verificar": [
+    {
+     "ref": "31:3",
+     "contiene": [
+      "en sabiduría y en inteligencia, en ciencia y en todo arte"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sabiduría, inteligencia y ciencia",
+    "Consejo, valor y prudencia",
+    "Fuerza, justicia y verdad",
+    "Paciencia, templanza y bondad"
+   ]
+  },
+  {
+   "id": "EX31-D04",
+   "dif": "dificil",
+   "ref": "Éx 31:4",
+   "pregunta": "¿Qué debía inventar Bezaleel?",
+   "explicacion": "Luego se nombran los materiales que trabajaría.",
+   "verificar": [
+    {
+     "ref": "31:4",
+     "contiene": [
+      "para inventar diseños"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "disenos",
+    "los disenos",
+    "diseno"
+   ],
+   "mostrar": "Diseños"
+  },
+  {
+   "id": "EX31-D05",
+   "dif": "dificil",
+   "ref": "Éx 31:5",
+   "pregunta": "Además de los metales, ¿en artificio de qué dos materiales trabajaría Bezaleel?",
+   "explicacion": "Estaba preparado para toda clase de labor.",
+   "verificar": [
+    {
+     "ref": "31:5",
+     "contiene": [
+      "en artificio de piedras para engastarlas, y en artificio de madera"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "piedras madera",
+    "piedra madera",
+    "piedras y madera",
+    "piedra y madera",
+    "piedras y maderas",
+    "piedras maderas"
+   ],
+   "mostrar": "Piedras y madera",
+   "conjunto": true
+  },
+  {
+   "id": "EX31-D06",
+   "dif": "dificil",
+   "ref": "Éx 31:6",
+   "pregunta": "¿Quién era el padre del hombre que Jehová puso junto a Bezaleel?",
+   "explicacion": "Era el otro artífice nombrado para la obra.",
+   "verificar": [
+    {
+     "ref": "31:6",
+     "contiene": [
+      "Aholiab hijo de Ahisamac"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ahisamac",
+    "ahisamak"
+   ],
+   "mostrar": "Ahisamac"
+  },
+  {
+   "id": "EX31-D07",
+   "dif": "dificil",
+   "ref": "Éx 31:6",
+   "pregunta": "¿De qué tribu era el hombre que Jehová puso junto a Bezaleel?",
+   "explicacion": "Era de otra tribu que Bezaleel.",
+   "verificar": [
+    {
+     "ref": "31:6",
+     "contiene": [
+      "hijo de Ahisamac, de la tribu de Dan"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "dan",
+    "de dan",
+    "la tribu de dan",
+    "de la tribu de dan",
+    "tribu de dan"
+   ],
+   "mostrar": "Dan"
+  },
+  {
+   "id": "EX31-D08",
+   "dif": "dificil",
+   "ref": "Éx 31:6",
+   "pregunta": "¿En el ánimo de quiénes puso Jehová sabiduría para hacer lo mandado?",
+   "explicacion": "La obra no recaía solo en dos hombres.",
+   "verificar": [
+    {
+     "ref": "31:6",
+     "contiene": [
+      "he puesto sabiduría en el ánimo de todo sabio de corazón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De todo sabio de corazón",
+    "De todo anciano de Israel",
+    "De todo varón de guerra",
+    "De todo primogénito de Leví"
+   ]
+  },
+  {
+   "id": "EX31-D09",
+   "dif": "dificil",
+   "ref": "Éx 31:8",
+   "pregunta": "Al nombrar las obras que se harán, ¿con qué palabra describe Jehová el candelero?",
+   "explicacion": "Se harían también todos sus utensilios.",
+   "verificar": [
+    {
+     "ref": "31:8",
+     "contiene": [
+      "el candelero limpio y todos sus utensilios"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "limpio",
+    "candelero limpio",
+    "el candelero limpio"
+   ],
+   "mostrar": "Limpio"
+  },
+  {
+   "id": "EX31-D10",
+   "dif": "dificil",
+   "ref": "Éx 31:9",
+   "pregunta": "¿Qué parte de la fuente se nombra junto a ella entre las obras que se harán?",
+   "explicacion": "Aparece después del altar del holocausto.",
+   "verificar": [
+    {
+     "ref": "31:9",
+     "contiene": [
+      "la fuente y su base"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "base",
+    "su base",
+    "la base"
+   ],
+   "mostrar": "Su base"
+  },
+  {
+   "id": "EX31-D11",
+   "dif": "dificil",
+   "ref": "Éx 31:11",
+   "pregunta": "¿Cómo es el incienso que se hará para el santuario?",
+   "explicacion": "Se nombra junto al aceite de la unción.",
+   "verificar": [
+    {
+     "ref": "31:11",
+     "contiene": [
+      "el incienso aromático para el santuario"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "aromatico",
+    "incienso aromatico",
+    "es aromatico"
+   ],
+   "mostrar": "Aromático"
+  },
+  {
+   "id": "EX31-D12",
+   "dif": "dificil",
+   "ref": "Éx 31:13",
+   "pregunta": "¿Qué sabrían de Jehová los hijos de Israel al guardar sus días de reposo?",
+   "explicacion": "Moisés debía decírselo al pueblo.",
+   "verificar": [
+    {
+     "ref": "31:13",
+     "contiene": [
+      "para que sepáis que yo soy Jehová que os santifico"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que él los santifica",
+    "Que él los multiplica",
+    "Que él los alimenta",
+    "Que él los prueba"
+   ]
+  },
+  {
+   "id": "EX31-D13",
+   "dif": "dificil",
+   "ref": "Éx 31:14",
+   "pregunta": "¿De dónde sería cortada la persona que hiciere obra en el día de reposo?",
+   "explicacion": "El mandato era para todo Israel.",
+   "verificar": [
+    {
+     "ref": "31:14",
+     "contiene": [
+      "aquella persona será cortada de en medio de su pueblo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De en medio de su pueblo",
+    "De la casa de su padre",
+    "De la herencia de sus hijos",
+    "De la puerta del tabernáculo"
+   ]
+  },
+  {
+   "id": "EX31-D14",
+   "dif": "dificil",
+   "ref": "Éx 31:16",
+   "pregunta": "¿Qué clase de pacto es para Israel celebrar el día de reposo?",
+   "explicacion": "Lo celebrarían por sus generaciones.",
+   "verificar": [
+    {
+     "ref": "31:16",
+     "contiene": [
+      "celebrándolo por sus generaciones por pacto perpetuo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "perpetuo",
+    "pacto perpetuo",
+    "un pacto perpetuo",
+    "por pacto perpetuo"
+   ],
+   "mostrar": "Perpetuo"
+  }
+ ]
+}
