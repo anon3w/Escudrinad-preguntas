@@ -1,0 +1,638 @@
+{
+ "libro": "Hebreos",
+ "nivel": "Hebreos 2",
+ "titulo": "¿Qué es el hombre?",
+ "capitulos": [
+  2
+ ],
+ "preguntas": [
+  {
+   "id": "HE02-F01",
+   "dif": "facil",
+   "ref": "He 2:1",
+   "pregunta": "¿Cómo es necesario que atendamos a las cosas que hemos oído?",
+   "explicacion": "El autor avisa del peligro de no hacerlo.",
+   "verificar": [
+    {
+     "ref": "2:1",
+     "contiene": [
+      "es necesario que con más diligencia atendamos a las cosas que hemos oído"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con más diligencia",
+    "Con más temor",
+    "Con más silencio",
+    "Con más alegría"
+   ]
+  },
+  {
+   "id": "HE02-F02",
+   "dif": "facil",
+   "ref": "He 2:2",
+   "pregunta": "¿Por medio de quiénes fue dicha la palabra que fue firme?",
+   "explicacion": "Quien la desobedecía recibía su retribución.",
+   "verificar": [
+    {
+     "ref": "2:2",
+     "contiene": [
+      "la palabra dicha por medio de los ángeles fue firme"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los ángeles",
+    "Los reyes",
+    "Los jueces",
+    "Los sacerdotes"
+   ]
+  },
+  {
+   "id": "HE02-F03",
+   "dif": "facil",
+   "ref": "He 2:3",
+   "pregunta": "¿Cómo describe el autor la salvación que no debemos descuidar?",
+   "explicacion": "Pregunta cómo escaparíamos si la descuidamos.",
+   "verificar": [
+    {
+     "ref": "2:3",
+     "contiene": [
+      "si descuidamos una salvación tan grande"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tan grande",
+    "Tan antigua",
+    "Tan secreta",
+    "Tan costosa"
+   ]
+  },
+  {
+   "id": "HE02-F04",
+   "dif": "facil",
+   "ref": "He 2:3",
+   "pregunta": "¿Quién anunció primeramente la salvación?",
+   "explicacion": "Después otros la confirmaron.",
+   "verificar": [
+    {
+     "ref": "2:3",
+     "contiene": [
+      "habiendo sido anunciada primeramente por el Señor"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El Señor",
+    "Moisés",
+    "Juan el Bautista",
+    "El rey David"
+   ]
+  },
+  {
+   "id": "HE02-F05",
+   "dif": "facil",
+   "ref": "He 2:8",
+   "pregunta": "¿Dónde sujetó Dios todas las cosas, según la cita sobre el hombre?",
+   "explicacion": "No dejó nada sin sujetar.",
+   "verificar": [
+    {
+     "ref": "2:8",
+     "contiene": [
+      "Todo lo sujetaste bajo sus pies"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "bajo sus pies",
+    "debajo de sus pies",
+    "sus pies",
+    "a sus pies"
+   ],
+   "mostrar": "Bajo sus pies"
+  },
+  {
+   "id": "HE02-F06",
+   "dif": "facil",
+   "ref": "He 2:9",
+   "pregunta": "¿De qué dos cosas vemos coronado a Jesús?",
+   "explicacion": "La corona se relaciona con lo que padeció.",
+   "verificar": [
+    {
+     "ref": "2:9",
+     "contiene": [
+      "a Jesús, coronado de gloria y de honra"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "gloria honra",
+    "gloria y honra",
+    "de gloria y de honra",
+    "de gloria y honra",
+    "gloria y de honra"
+   ],
+   "mostrar": "Gloria y honra",
+   "conjunto": true
+  },
+  {
+   "id": "HE02-F07",
+   "dif": "facil",
+   "ref": "He 2:9",
+   "pregunta": "¿En comparación con quiénes fue hecho Jesús un poco menor?",
+   "explicacion": "La cita anterior dice lo mismo del hombre.",
+   "verificar": [
+    {
+     "ref": "2:9",
+     "contiene": [
+      "fue hecho un poco menor que los ángeles, a Jesús"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los ángeles",
+    "Los profetas",
+    "Los reyes",
+    "Los patriarcas"
+   ]
+  },
+  {
+   "id": "HE02-F08",
+   "dif": "facil",
+   "ref": "He 2:9",
+   "pregunta": "¿Qué gustó Jesús por todos, por la gracia de Dios?",
+   "explicacion": "El beneficio alcanza a todos.",
+   "verificar": [
+    {
+     "ref": "2:9",
+     "contiene": [
+      "para que por la gracia de Dios gustase la muerte por todos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "la muerte",
+    "muerte"
+   ],
+   "mostrar": "La muerte"
+  },
+  {
+   "id": "HE02-F09",
+   "dif": "facil",
+   "ref": "He 2:10",
+   "pregunta": "¿A dónde había de llevar Dios a muchos hijos?",
+   "explicacion": "Dios es aquel por quien todo subsiste.",
+   "verificar": [
+    {
+     "ref": "2:10",
+     "contiene": [
+      "habiendo de llevar muchos hijos a la gloria"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A la gloria",
+    "Al desierto",
+    "Al monte Sinaí",
+    "A Jerusalén"
+   ]
+  },
+  {
+   "id": "HE02-F10",
+   "dif": "facil",
+   "ref": "He 2:11",
+   "pregunta": "¿Cómo no se avergüenza de llamar a los santificados el que los santifica?",
+   "explicacion": "El que santifica y los santificados son todos de uno.",
+   "verificar": [
+    {
+     "ref": "2:11",
+     "contiene": [
+      "no se avergüenza de llamarlos hermanos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "hermanos",
+    "sus hermanos",
+    "hermanos suyos"
+   ],
+   "mostrar": "Hermanos"
+  },
+  {
+   "id": "HE02-F11",
+   "dif": "facil",
+   "ref": "He 2:14",
+   "pregunta": "¿De qué dos cosas participó Jesús, igual que los hijos?",
+   "explicacion": "Compartió la misma condición que ellos.",
+   "verificar": [
+    {
+     "ref": "2:14",
+     "contiene": [
+      "los hijos participaron de carne y sangre, él también participó de lo mismo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "carne sangre",
+    "carne y sangre",
+    "de carne y sangre",
+    "de carne y de sangre",
+    "la carne y la sangre"
+   ],
+   "mostrar": "Carne y sangre",
+   "conjunto": true
+  },
+  {
+   "id": "HE02-F12",
+   "dif": "facil",
+   "ref": "He 2:14",
+   "pregunta": "¿Quién tenía el imperio de la muerte?",
+   "explicacion": "Jesús participó de lo humano para destruirlo.",
+   "verificar": [
+    {
+     "ref": "2:14",
+     "contiene": [
+      "al que tenía el imperio de la muerte, esto es, al diablo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "el diablo",
+    "diablo",
+    "satanas"
+   ],
+   "mostrar": "El diablo"
+  },
+  {
+   "id": "HE02-F13",
+   "dif": "facil",
+   "ref": "He 2:16",
+   "pregunta": "¿A la descendencia de quién socorrió Jesús?",
+   "explicacion": "No socorrió, en cambio, a los ángeles.",
+   "verificar": [
+    {
+     "ref": "2:16",
+     "contiene": [
+      "sino que socorrió a la descendencia de Abraham"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Abraham",
+    "De Ismael",
+    "De Esaú",
+    "De Lot"
+   ]
+  },
+  {
+   "id": "HE02-F14",
+   "dif": "facil",
+   "ref": "He 2:17",
+   "pregunta": "¿Qué debía expiar Jesús como sumo sacerdote?",
+   "explicacion": "Para ello debía ser en todo como sus hermanos.",
+   "verificar": [
+    {
+     "ref": "2:17",
+     "contiene": [
+      "para expiar los pecados del pueblo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "los pecados",
+    "pecados",
+    "los pecados del pueblo",
+    "pecados del pueblo",
+    "el pecado",
+    "el pecado del pueblo"
+   ],
+   "mostrar": "Los pecados del pueblo"
+  },
+  {
+   "id": "HE02-F15",
+   "dif": "facil",
+   "ref": "He 2:18",
+   "pregunta": "¿A quiénes puede socorrer Jesús, por haber pasado él por lo mismo?",
+   "explicacion": "Él también padeció.",
+   "verificar": [
+    {
+     "ref": "2:18",
+     "contiene": [
+      "es poderoso para socorrer a los que son tentados"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los que son tentados",
+    "A los que son ricos",
+    "A los que son sabios",
+    "A los que son ancianos"
+   ]
+  },
+  {
+   "id": "HE02-D01",
+   "dif": "dificil",
+   "ref": "He 2:1",
+   "pregunta": "¿Qué podría sucedernos si no atendemos a lo que hemos oído?",
+   "explicacion": "Por eso hay que prestar más atención.",
+   "verificar": [
+    {
+     "ref": "2:1",
+     "contiene": [
+      "no sea que nos deslicemos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que nos deslicemos",
+    "Que nos durmamos",
+    "Que nos enojemos",
+    "Que nos dividamos"
+   ]
+  },
+  {
+   "id": "HE02-D02",
+   "dif": "dificil",
+   "ref": "He 2:2",
+   "pregunta": "¿Qué recibió toda transgresión y desobediencia?",
+   "explicacion": "Aquella palabra no se quebrantaba sin consecuencias.",
+   "verificar": [
+    {
+     "ref": "2:2",
+     "contiene": [
+      "toda transgresión y desobediencia recibió justa retribución"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Justa retribución",
+    "Largo destierro",
+    "Pronto olvido",
+    "Doble castigo"
+   ]
+  },
+  {
+   "id": "HE02-D03",
+   "dif": "dificil",
+   "ref": "He 2:3",
+   "pregunta": "¿Quiénes nos confirmaron el anuncio de la salvación?",
+   "explicacion": "Dios testificó juntamente con ellos.",
+   "verificar": [
+    {
+     "ref": "2:3",
+     "contiene": [
+      "nos fue confirmada por los que oyeron"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los que oyeron",
+    "Los que escribieron",
+    "Los que soñaron",
+    "Los que juzgaron"
+   ]
+  },
+  {
+   "id": "HE02-D04",
+   "dif": "dificil",
+   "ref": "He 2:4",
+   "pregunta": "Además de señales, prodigios y milagros, ¿con qué testificó Dios?",
+   "explicacion": "Lo hizo según su voluntad.",
+   "verificar": [
+    {
+     "ref": "2:4",
+     "contiene": [
+      "diversos milagros y repartimientos del Espíritu Santo según su voluntad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con repartimientos del Espíritu Santo",
+    "Con voces desde el monte Sinaí",
+    "Con tablas de piedra escritas",
+    "Con visiones de los profetas"
+   ]
+  },
+  {
+   "id": "HE02-D05",
+   "dif": "dificil",
+   "ref": "He 2:5",
+   "pregunta": "¿Qué no sujetó Dios a los ángeles?",
+   "explicacion": "Es el tema del que está hablando el autor.",
+   "verificar": [
+    {
+     "ref": "2:5",
+     "contiene": [
+      "no sujetó a los ángeles el mundo venidero"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "el mundo venidero",
+    "mundo venidero",
+    "al mundo venidero",
+    "el mundo",
+    "mundo"
+   ],
+   "mostrar": "El mundo venidero"
+  },
+  {
+   "id": "HE02-D06",
+   "dif": "dificil",
+   "ref": "He 2:6",
+   "pregunta": "En la cita, Dios se acuerda del hombre. ¿Qué hace con el hijo del hombre?",
+   "explicacion": "La cita lo expresa con una pregunta de asombro.",
+   "verificar": [
+    {
+     "ref": "2:6",
+     "contiene": [
+      "O el hijo del hombre, para que le visites"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo visita",
+    "Lo prueba",
+    "Lo envía",
+    "Lo despierta"
+   ]
+  },
+  {
+   "id": "HE02-D07",
+   "dif": "dificil",
+   "ref": "He 2:7",
+   "pregunta": "¿Sobre qué puso Dios al hombre, según la cita?",
+   "explicacion": "La cita habla del lugar que Dios le dio.",
+   "verificar": [
+    {
+     "ref": "2:7",
+     "contiene": [
+      "le pusiste sobre las obras de tus manos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sobre las obras de sus manos",
+    "Sobre los querubines del cielo",
+    "Sobre las doce tribus",
+    "Sobre los atrios del templo"
+   ]
+  },
+  {
+   "id": "HE02-D08",
+   "dif": "dificil",
+   "ref": "He 2:8",
+   "pregunta": "¿Qué es lo que todavía no vemos, según el autor?",
+   "explicacion": "A continuación dice lo que sí vemos.",
+   "verificar": [
+    {
+     "ref": "2:8",
+     "contiene": [
+      "todavía no vemos que todas las cosas le sean sujetas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que todas las cosas estén sujetas",
+    "Que los cielos estén abiertos",
+    "Que los muertos estén contados",
+    "Que el templo esté levantado"
+   ]
+  },
+  {
+   "id": "HE02-D09",
+   "dif": "dificil",
+   "ref": "He 2:10",
+   "pregunta": "¿Por medio de qué perfeccionó Dios al autor de la salvación?",
+   "explicacion": "El autor de la carta dice que así convenía.",
+   "verificar": [
+    {
+     "ref": "2:10",
+     "contiene": [
+      "perfeccionase por aflicciones al autor de la salvación de ellos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por aflicciones",
+    "Por milagros",
+    "Por ofrendas",
+    "Por ayunos"
+   ]
+  },
+  {
+   "id": "HE02-D10",
+   "dif": "dificil",
+   "ref": "He 2:12",
+   "pregunta": "¿En medio de qué alabará a Dios el que anuncia su nombre?",
+   "explicacion": "Es la primera de varias citas seguidas.",
+   "verificar": [
+    {
+     "ref": "2:12",
+     "contiene": [
+      "En medio de la congregación te alabaré"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "de la congregacion",
+    "la congregacion",
+    "congregacion",
+    "en medio de la congregacion"
+   ],
+   "mostrar": "De la congregación"
+  },
+  {
+   "id": "HE02-D11",
+   "dif": "dificil",
+   "ref": "He 2:13",
+   "pregunta": "«He aquí, yo y…». ¿Con quiénes se presenta el que habla?",
+   "explicacion": "Es una de las citas que recoge el autor.",
+   "verificar": [
+    {
+     "ref": "2:13",
+     "contiene": [
+      "yo y los hijos que Dios me dio"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con los hijos que Dios le dio",
+    "Con los siervos que compró",
+    "Con los ángeles que le sirven",
+    "Con los reyes que venció"
+   ]
+  },
+  {
+   "id": "HE02-D12",
+   "dif": "dificil",
+   "ref": "He 2:15",
+   "pregunta": "¿A qué estaban sujetos toda la vida los que temían la muerte?",
+   "explicacion": "Jesús vino a librarlos.",
+   "verificar": [
+    {
+     "ref": "2:15",
+     "contiene": [
+      "estaban durante toda la vida sujetos a servidumbre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A servidumbre",
+    "A destierro",
+    "A pobreza",
+    "A enfermedad"
+   ]
+  },
+  {
+   "id": "HE02-D13",
+   "dif": "dificil",
+   "ref": "He 2:17",
+   "pregunta": "¿Qué clase de sumo sacerdote vino a ser Jesús en lo que a Dios se refiere?",
+   "explicacion": "Para eso debía ser semejante a sus hermanos.",
+   "verificar": [
+    {
+     "ref": "2:17",
+     "contiene": [
+      "para venir a ser misericordioso y fiel sumo sacerdote"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Misericordioso y fiel",
+    "Severo y poderoso",
+    "Anciano y sabio",
+    "Humilde y pobre"
+   ]
+  }
+ ]
+}

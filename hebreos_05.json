@@ -1,0 +1,618 @@
+{
+ "libro": "Hebreos",
+ "nivel": "Hebreos 5",
+ "titulo": "El sacerdote que padeció",
+ "capitulos": [
+  5
+ ],
+ "preguntas": [
+  {
+   "id": "HE05-F01",
+   "dif": "facil",
+   "ref": "He 5:1",
+   "pregunta": "¿De entre quiénes es tomado todo sumo sacerdote?",
+   "explicacion": "Así puede representar a los suyos.",
+   "verificar": [
+    {
+     "ref": "5:1",
+     "contiene": [
+      "todo sumo sacerdote tomado de entre los hombres"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De entre los hombres",
+    "De entre los ángeles",
+    "De entre los reyes",
+    "De entre los profetas"
+   ]
+  },
+  {
+   "id": "HE05-F02",
+   "dif": "facil",
+   "ref": "He 5:1",
+   "pregunta": "¿Qué dos cosas presenta el sumo sacerdote por los pecados?",
+   "explicacion": "Es parte de la tarea para la que es constituido.",
+   "verificar": [
+    {
+     "ref": "5:1",
+     "contiene": [
+      "para que presente ofrendas y sacrificios por los pecados"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ofrendas sacrificios",
+    "ofrendas y sacrificios",
+    "las ofrendas y los sacrificios",
+    "las ofrendas y sacrificios"
+   ],
+   "mostrar": "Ofrendas y sacrificios",
+   "conjunto": true
+  },
+  {
+   "id": "HE05-F03",
+   "dif": "facil",
+   "ref": "He 5:2",
+   "pregunta": "¿Con quiénes ha de mostrarse paciente el sumo sacerdote?",
+   "explicacion": "Es parte de su trato con el pueblo.",
+   "verificar": [
+    {
+     "ref": "5:2",
+     "contiene": [
+      "para que se muestre paciente con los ignorantes y extraviados"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con los ignorantes y extraviados",
+    "Con los huérfanos y las viudas",
+    "Con los pobres y los enfermos",
+    "Con los extranjeros y cautivos"
+   ]
+  },
+  {
+   "id": "HE05-F04",
+   "dif": "facil",
+   "ref": "He 5:3",
+   "pregunta": "¿Por quién debe ofrecer por los pecados el sumo sacerdote, además de por el pueblo?",
+   "explicacion": "Él también necesita esa ofrenda.",
+   "verificar": [
+    {
+     "ref": "5:3",
+     "contiene": [
+      "tanto por sí mismo como también por el pueblo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por sí mismo",
+    "Por los ángeles",
+    "Por los difuntos",
+    "Por los reyes"
+   ]
+  },
+  {
+   "id": "HE05-F05",
+   "dif": "facil",
+   "ref": "He 5:4",
+   "pregunta": "¿A quién pone el autor como ejemplo de sumo sacerdote llamado por Dios?",
+   "explicacion": "No tomó esa honra por su cuenta.",
+   "verificar": [
+    {
+     "ref": "5:4",
+     "contiene": [
+      "el que es llamado por Dios, como lo fue Aarón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A Aarón",
+    "A Moisés",
+    "A Samuel",
+    "A Josué"
+   ]
+  },
+  {
+   "id": "HE05-F06",
+   "dif": "facil",
+   "ref": "He 5:5",
+   "pregunta": "¿Cómo llama a Cristo el que le dijo «Yo te he engendrado hoy»? (una palabra)",
+   "explicacion": "El autor cita estas palabras al hablar de su sacerdocio.",
+   "verificar": [
+    {
+     "ref": "5:5",
+     "contiene": [
+      "Tú eres mi Hijo, Yo te he engendrado hoy"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "hijo",
+    "mi hijo",
+    "su hijo",
+    "el hijo"
+   ],
+   "mostrar": "Hijo"
+  },
+  {
+   "id": "HE05-F07",
+   "dif": "facil",
+   "ref": "He 5:6",
+   "pregunta": "¿Según el orden de quién es sacerdote Cristo?",
+   "explicacion": "El autor lo repite más adelante en el capítulo.",
+   "verificar": [
+    {
+     "ref": "5:6",
+     "contiene": [
+      "Según el orden de Melquisedec"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "melquisedec",
+    "de melquisedec",
+    "el de melquisedec"
+   ],
+   "mostrar": "Melquisedec"
+  },
+  {
+   "id": "HE05-F08",
+   "dif": "facil",
+   "ref": "He 5:6",
+   "pregunta": "¿Por cuánto tiempo es sacerdote Cristo, según las palabras que cita el autor?",
+   "explicacion": "Su sacerdocio no tiene término.",
+   "verificar": [
+    {
+     "ref": "5:6",
+     "contiene": [
+      "Tú eres sacerdote para siempre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para siempre",
+    "Por cuarenta años",
+    "Por una generación",
+    "Hasta el día del juicio"
+   ]
+  },
+  {
+   "id": "HE05-F09",
+   "dif": "facil",
+   "ref": "He 5:7",
+   "pregunta": "¿De qué podía librar a Cristo aquel a quien ofrecía sus ruegos y súplicas?",
+   "explicacion": "Cristo le rogó y fue oído.",
+   "verificar": [
+    {
+     "ref": "5:7",
+     "contiene": [
+      "al que le podía librar de la muerte"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "de la muerte",
+    "la muerte",
+    "muerte"
+   ],
+   "mostrar": "De la muerte"
+  },
+  {
+   "id": "HE05-F10",
+   "dif": "facil",
+   "ref": "He 5:8",
+   "pregunta": "¿Qué aprendió Cristo por lo que padeció?",
+   "explicacion": "La aprendió por medio del sufrimiento.",
+   "verificar": [
+    {
+     "ref": "5:8",
+     "contiene": [
+      "por lo que padeció aprendió la obediencia"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "la obediencia",
+    "obediencia",
+    "a obedecer",
+    "obedecer"
+   ],
+   "mostrar": "La obediencia"
+  },
+  {
+   "id": "HE05-F11",
+   "dif": "facil",
+   "ref": "He 5:10",
+   "pregunta": "¿Quién declaró a Cristo sumo sacerdote?",
+   "explicacion": "Cristo no se dio a sí mismo esa honra.",
+   "verificar": [
+    {
+     "ref": "5:10",
+     "contiene": [
+      "fue declarado por Dios sumo sacerdote"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "dios",
+    "dios padre",
+    "dios el padre",
+    "el padre",
+    "por dios"
+   ],
+   "mostrar": "Dios"
+  },
+  {
+   "id": "HE05-F12",
+   "dif": "facil",
+   "ref": "He 5:11",
+   "pregunta": "¿Por qué le resulta al autor difícil de explicar lo que tiene que decir sobre el sacerdocio de Cristo?",
+   "explicacion": "Aún le quedaba mucho que decir sobre el tema.",
+   "verificar": [
+    {
+     "ref": "5:11",
+     "contiene": [
+      "difícil de explicar, por cuanto os habéis hecho tardos para oír"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque los lectores son tardos para oír",
+    "Porque los profetas guardaron silencio",
+    "Porque él no conoce bien el asunto",
+    "Porque los lectores son de otra nación"
+   ]
+  },
+  {
+   "id": "HE05-F13",
+   "dif": "facil",
+   "ref": "He 5:12",
+   "pregunta": "¿Qué deberían ser ya los lectores de la carta, después de tanto tiempo?",
+   "explicacion": "En cambio, todavía necesitan que otros les enseñen.",
+   "verificar": [
+    {
+     "ref": "5:12",
+     "contiene": [
+      "debiendo ser ya maestros, después de tanto tiempo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "maestros"
+   ],
+   "mostrar": "Maestros"
+  },
+  {
+   "id": "HE05-F14",
+   "dif": "facil",
+   "ref": "He 5:12",
+   "pregunta": "¿De qué tienen necesidad los lectores, en lugar de alimento sólido?",
+   "explicacion": "El autor compara la enseñanza con la comida.",
+   "verificar": [
+    {
+     "ref": "5:12",
+     "contiene": [
+      "tenéis necesidad de leche, y no de alimento sólido"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "leche",
+    "de leche",
+    "la leche"
+   ],
+   "mostrar": "Leche"
+  },
+  {
+   "id": "HE05-F15",
+   "dif": "facil",
+   "ref": "He 5:14",
+   "pregunta": "¿Para quiénes es el alimento sólido?",
+   "explicacion": "El autor habla del aprendizaje de la palabra.",
+   "verificar": [
+    {
+     "ref": "5:14",
+     "contiene": [
+      "el alimento sólido es para los que han alcanzado madurez"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para los que han alcanzado madurez",
+    "Para los que sirven en el altar",
+    "Para los que acaban de creer",
+    "Para los que cumplen sus ayunos"
+   ]
+  },
+  {
+   "id": "HE05-D01",
+   "dif": "dificil",
+   "ref": "He 5:1",
+   "pregunta": "¿En qué asuntos es constituido el sumo sacerdote a favor de la gente?",
+   "explicacion": "Su servicio tiene que ver con lo sagrado.",
+   "verificar": [
+    {
+     "ref": "5:1",
+     "contiene": [
+      "a favor de los hombres en lo que a Dios se refiere"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En lo que a Dios se refiere",
+    "En lo que toca a la guerra",
+    "En lo que toca a los pleitos",
+    "En lo que toca a la tierra"
+   ]
+  },
+  {
+   "id": "HE05-D02",
+   "dif": "dificil",
+   "ref": "He 5:2",
+   "pregunta": "¿De qué está rodeado también el sumo sacerdote que sirve al pueblo? (una palabra)",
+   "explicacion": "Por eso puede ser paciente con otros.",
+   "verificar": [
+    {
+     "ref": "5:2",
+     "contiene": [
+      "él también está rodeado de debilidad"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "debilidad",
+    "de debilidad",
+    "la debilidad",
+    "de la debilidad"
+   ],
+   "mostrar": "De debilidad"
+  },
+  {
+   "id": "HE05-D03",
+   "dif": "dificil",
+   "ref": "He 5:4",
+   "pregunta": "¿Qué dice el autor sobre la honra de ser sumo sacerdote?",
+   "explicacion": "Hace falta un llamamiento.",
+   "verificar": [
+    {
+     "ref": "5:4",
+     "contiene": [
+      "nadie toma para sí esta honra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que nadie la toma para sí",
+    "Que el pueblo la concede",
+    "Que dura solamente un año",
+    "Que los ancianos la reparten"
+   ]
+  },
+  {
+   "id": "HE05-D04",
+   "dif": "dificil",
+   "ref": "He 5:5",
+   "pregunta": "¿Qué dice el autor sobre cómo llegó Cristo a ser sumo sacerdote?",
+   "explicacion": "Recibió ese honor de otro.",
+   "verificar": [
+    {
+     "ref": "5:5",
+     "contiene": [
+      "tampoco Cristo se glorificó a sí mismo haciéndose sumo sacerdote"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que no se glorificó a sí mismo",
+    "Que lo eligieron los apóstoles",
+    "Que heredó el cargo de Aarón",
+    "Que lo ungieron los ancianos"
+   ]
+  },
+  {
+   "id": "HE05-D05",
+   "dif": "dificil",
+   "ref": "He 5:7",
+   "pregunta": "¿Cuándo ofreció Cristo ruegos y súplicas, según el autor?",
+   "explicacion": "Se refiere a su vida en la tierra.",
+   "verificar": [
+    {
+     "ref": "5:7",
+     "contiene": [
+      "en los días de su carne, ofreciendo ruegos y súplicas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En los días de su carne",
+    "En los días de su niñez",
+    "Después de resucitar",
+    "Antes de la creación"
+   ]
+  },
+  {
+   "id": "HE05-D06",
+   "dif": "dificil",
+   "ref": "He 5:7",
+   "pregunta": "¿Con qué dos cosas acompañó Cristo sus ruegos y súplicas?",
+   "explicacion": "Muestran la intensidad de su oración.",
+   "verificar": [
+    {
+     "ref": "5:7",
+     "contiene": [
+      "ruegos y súplicas con gran clamor y lágrimas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "clamor lagrimas",
+    "clamor y lagrimas",
+    "gran clamor y lagrimas",
+    "gran clamor lagrimas",
+    "con gran clamor y lagrimas",
+    "con clamor y lagrimas"
+   ],
+   "mostrar": "Gran clamor y lágrimas",
+   "conjunto": true
+  },
+  {
+   "id": "HE05-D07",
+   "dif": "dificil",
+   "ref": "He 5:7",
+   "pregunta": "¿A causa de qué fue oído Cristo cuando rogaba?",
+   "explicacion": "Su actitud ante Dios fue atendida.",
+   "verificar": [
+    {
+     "ref": "5:7",
+     "contiene": [
+      "fue oído a causa de su temor reverente"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De su temor reverente",
+    "De su linaje real",
+    "De sus muchas ofrendas",
+    "De sus largos ayunos"
+   ]
+  },
+  {
+   "id": "HE05-D08",
+   "dif": "dificil",
+   "ref": "He 5:9",
+   "pregunta": "¿Para quiénes vino a ser Cristo autor de eterna salvación?",
+   "explicacion": "Llegó a serlo después de ser perfeccionado.",
+   "verificar": [
+    {
+     "ref": "5:9",
+     "contiene": [
+      "autor de eterna salvación para todos los que le obedecen"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para todos los que le obedecen",
+    "Para todos los que ofrecen diezmos",
+    "Para todos los que son maestros",
+    "Para todos los hijos de Aarón"
+   ]
+  },
+  {
+   "id": "HE05-D09",
+   "dif": "dificil",
+   "ref": "He 5:12",
+   "pregunta": "¿Qué necesitan los lectores que se les vuelva a enseñar?",
+   "explicacion": "Tenían que volver a lo más básico.",
+   "verificar": [
+    {
+     "ref": "5:12",
+     "contiene": [
+      "cuáles son los primeros rudimentos de las palabras de Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los primeros rudimentos de las palabras de Dios",
+    "Las leyes sobre las ofrendas del altar",
+    "Los nombres de los antiguos sacerdotes",
+    "Las promesas que recibió el rey David"
+   ]
+  },
+  {
+   "id": "HE05-D10",
+   "dif": "dificil",
+   "ref": "He 5:13",
+   "pregunta": "¿En qué es inexperto el que todavía es niño, según la comparación del autor?",
+   "explicacion": "Le falta crecer en el aprendizaje.",
+   "verificar": [
+    {
+     "ref": "5:13",
+     "contiene": [
+      "es inexperto en la palabra de justicia, porque es niño"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En la palabra de justicia",
+    "En el servicio del altar",
+    "En la guerra espiritual",
+    "En el canto de salmos"
+   ]
+  },
+  {
+   "id": "HE05-D11",
+   "dif": "dificil",
+   "ref": "He 5:14",
+   "pregunta": "¿Qué tienen ejercitados por el uso los que toman el alimento sólido?",
+   "explicacion": "Los han entrenado con la práctica.",
+   "verificar": [
+    {
+     "ref": "5:14",
+     "contiene": [
+      "por el uso tienen los sentidos ejercitados"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "los sentidos",
+    "sentidos",
+    "sus sentidos"
+   ],
+   "mostrar": "Los sentidos"
+  },
+  {
+   "id": "HE05-D12",
+   "dif": "dificil",
+   "ref": "He 5:14",
+   "pregunta": "¿Qué dos cosas saben discernir los que toman el alimento sólido?",
+   "explicacion": "Lo consiguen por medio de la práctica.",
+   "verificar": [
+    {
+     "ref": "5:14",
+     "contiene": [
+      "en el discernimiento del bien y del mal"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "bien mal",
+    "el bien y el mal",
+    "bien y mal",
+    "el bien y mal",
+    "lo bueno y lo malo",
+    "bueno malo",
+    "el bien el mal"
+   ],
+   "mostrar": "El bien y el mal",
+   "conjunto": true
+  }
+ ]
+}
