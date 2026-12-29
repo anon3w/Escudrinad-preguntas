@@ -1,0 +1,689 @@
+{
+ "libro": "Gálatas",
+ "nivel": "Gálatas 1",
+ "titulo": "No hay otro evangelio",
+ "capitulos": [
+  1
+ ],
+ "preguntas": [
+  {
+   "id": "GA01-F01",
+   "dif": "facil",
+   "ref": "Gá 1:1",
+   "pregunta": "¿Por quién era Pablo apóstol, y no por hombre?",
+   "explicacion": "Así defiende su llamamiento.",
+   "verificar": [
+    {
+     "ref": "1:1",
+     "contiene": [
+      "sino por Jesucristo y por Dios el Padre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por Jesucristo y por Dios el Padre",
+    "Por Pedro y por Jacobo",
+    "Por Moisés y por Elías",
+    "Por la iglesia de Judea"
+   ]
+  },
+  {
+   "id": "GA01-F02",
+   "dif": "facil",
+   "ref": "Gá 1:2",
+   "pregunta": "¿A las iglesias de qué región escribe Pablo?",
+   "explicacion": "Saluda con todos los hermanos que están con él.",
+   "verificar": [
+    {
+     "ref": "1:2",
+     "contiene": [
+      "a las iglesias de Galacia"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "galacia",
+    "de galacia",
+    "las de galacia"
+   ],
+   "mostrar": "Galacia"
+  },
+  {
+   "id": "GA01-F03",
+   "dif": "facil",
+   "ref": "Gá 1:4",
+   "pregunta": "¿Por qué se dio a sí mismo el Señor Jesucristo?",
+   "explicacion": "Fue conforme a la voluntad del Padre.",
+   "verificar": [
+    {
+     "ref": "1:4",
+     "contiene": [
+      "el cual se dio a sí mismo por nuestros pecados"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "por nuestros pecados",
+    "nuestros pecados",
+    "los pecados",
+    "por los pecados"
+   ],
+   "mostrar": "Por nuestros pecados"
+  },
+  {
+   "id": "GA01-F04",
+   "dif": "facil",
+   "ref": "Gá 1:6",
+   "pregunta": "¿De qué está maravillado Pablo?",
+   "explicacion": "Seguían un evangelio diferente.",
+   "verificar": [
+    {
+     "ref": "1:6",
+     "contiene": [
+      "Estoy maravillado de que tan pronto os hayáis alejado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De que se hayan alejado tan pronto",
+    "De que hayan dado tanto",
+    "De que sean tan numerosos",
+    "De que hablen lenguas"
+   ]
+  },
+  {
+   "id": "GA01-F05",
+   "dif": "facil",
+   "ref": "Gá 1:6",
+   "pregunta": "¿Qué estaban siguiendo los gálatas?",
+   "explicacion": "Pablo aclara que no hay otro verdadero.",
+   "verificar": [
+    {
+     "ref": "1:6",
+     "contiene": [
+      "para seguir un evangelio diferente"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un evangelio diferente",
+    "Una estrella",
+    "A un rey extranjero",
+    "Una nueva ruta"
+   ]
+  },
+  {
+   "id": "GA01-F06",
+   "dif": "facil",
+   "ref": "Gá 1:7",
+   "pregunta": "¿Qué querían pervertir los que perturbaban a los gálatas?",
+   "explicacion": "Eran solo algunos.",
+   "verificar": [
+    {
+     "ref": "1:7",
+     "contiene": [
+      "quieren pervertir el evangelio de Cristo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El evangelio de Cristo",
+    "El censo",
+    "La ofrenda de los santos",
+    "El calendario"
+   ]
+  },
+  {
+   "id": "GA01-F07",
+   "dif": "facil",
+   "ref": "Gá 1:8",
+   "pregunta": "¿Qué sea el que anuncie otro evangelio diferente?",
+   "explicacion": "Lo repite en el versículo siguiente.",
+   "verificar": [
+    {
+     "ref": "1:8",
+     "contiene": [
+      "os anunciare otro evangelio diferente del que os hemos anunciado, sea anatema"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "anatema"
+   ],
+   "mostrar": "Anatema"
+  },
+  {
+   "id": "GA01-F08",
+   "dif": "facil",
+   "ref": "Gá 1:10",
+   "pregunta": "¿De quién no sería siervo Pablo si agradara a los hombres?",
+   "explicacion": "Busca el favor de Dios.",
+   "verificar": [
+    {
+     "ref": "1:10",
+     "contiene": [
+      "si todavía agradara a los hombres, no sería siervo de Cristo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "de cristo",
+    "cristo"
+   ],
+   "mostrar": "De Cristo"
+  },
+  {
+   "id": "GA01-F09",
+   "dif": "facil",
+   "ref": "Gá 1:12",
+   "pregunta": "¿Cómo recibió Pablo el evangelio que anunciaba?",
+   "explicacion": "No lo aprendió de hombre alguno.",
+   "verificar": [
+    {
+     "ref": "1:12",
+     "contiene": [
+      "ni lo aprendí de hombre alguno, sino por revelación de Jesucristo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por revelación de Jesucristo",
+    "Por enseñanza de Pedro",
+    "Por la lectura de cartas",
+    "Por sus padres"
+   ]
+  },
+  {
+   "id": "GA01-F10",
+   "dif": "facil",
+   "ref": "Gá 1:13",
+   "pregunta": "¿A quién perseguía Pablo cuando estaba en el judaísmo?",
+   "explicacion": "Los gálatas ya lo habían oído.",
+   "verificar": [
+    {
+     "ref": "1:13",
+     "contiene": [
+      "que perseguía sobremanera a la iglesia de Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A la iglesia de Dios",
+    "A los samaritanos",
+    "A los romanos",
+    "A los fariseos"
+   ]
+  },
+  {
+   "id": "GA01-F11",
+   "dif": "facil",
+   "ref": "Gá 1:15",
+   "pregunta": "¿Desde cuándo apartó Dios a Pablo?",
+   "explicacion": "Lo llamó por su gracia.",
+   "verificar": [
+    {
+     "ref": "1:15",
+     "contiene": [
+      "que me apartó desde el vientre de mi madre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Desde el vientre de su madre",
+    "Desde su bautismo",
+    "Desde su juventud",
+    "Desde su viaje a Roma"
+   ]
+  },
+  {
+   "id": "GA01-F12",
+   "dif": "facil",
+   "ref": "Gá 1:16",
+   "pregunta": "¿Entre quiénes debía predicar Pablo al Hijo de Dios?",
+   "explicacion": "Para eso Dios se lo reveló.",
+   "verificar": [
+    {
+     "ref": "1:16",
+     "contiene": [
+      "para que yo le predicase entre los gentiles"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "los gentiles",
+    "gentiles",
+    "entre los gentiles"
+   ],
+   "mostrar": "Entre los gentiles"
+  },
+  {
+   "id": "GA01-F13",
+   "dif": "facil",
+   "ref": "Gá 1:18",
+   "pregunta": "¿A quién subió a ver Pablo en Jerusalén?",
+   "explicacion": "Permaneció con él algunos días.",
+   "verificar": [
+    {
+     "ref": "1:18",
+     "contiene": [
+      "subí a Jerusalén para ver a Pedro"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "a pedro",
+    "pedro"
+   ],
+   "mostrar": "A Pedro"
+  },
+  {
+   "id": "GA01-F14",
+   "dif": "facil",
+   "ref": "Gá 1:19",
+   "pregunta": "¿A qué otro apóstol vio Pablo en aquella visita?",
+   "explicacion": "No vio a ninguno más.",
+   "verificar": [
+    {
+     "ref": "1:19",
+     "contiene": [
+      "no vi a ningún otro de los apóstoles, sino a Jacobo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A Jacobo",
+    "A Juan",
+    "A Mateo",
+    "A Tomás"
+   ]
+  },
+  {
+   "id": "GA01-F15",
+   "dif": "facil",
+   "ref": "Gá 1:23",
+   "pregunta": "¿Qué predicaba ahora el que antes los perseguía?",
+   "explicacion": "Era lo mismo que antes asolaba.",
+   "verificar": [
+    {
+     "ref": "1:23",
+     "contiene": [
+      "ahora predica la fe que en otro tiempo asolaba"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "la fe",
+    "fe"
+   ],
+   "mostrar": "La fe"
+  },
+  {
+   "id": "GA01-F16",
+   "dif": "facil",
+   "ref": "Gá 1:24",
+   "pregunta": "¿A quién glorificaban las iglesias de Judea al oír de Pablo?",
+   "explicacion": "Habían oído del cambio de Pablo.",
+   "verificar": [
+    {
+     "ref": "1:24",
+     "contiene": [
+      "Y glorificaban a Dios en mí"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A Dios",
+    "A Pablo",
+    "A César",
+    "A Jacobo"
+   ]
+  },
+  {
+   "id": "GA01-D01",
+   "dif": "dificil",
+   "ref": "Gá 1:4",
+   "pregunta": "¿De qué quiso librarnos Jesucristo al darse a sí mismo?",
+   "explicacion": "Pablo lo dice ya en el saludo.",
+   "verificar": [
+    {
+     "ref": "1:4",
+     "contiene": [
+      "para librarnos del presente siglo malo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Del presente siglo malo",
+    "Del yugo de Roma",
+    "Del hambre de la tierra",
+    "De los falsos apóstoles"
+   ]
+  },
+  {
+   "id": "GA01-D02",
+   "dif": "dificil",
+   "ref": "Gá 1:6",
+   "pregunta": "¿Por medio de qué fueron llamados los gálatas?",
+   "explicacion": "Se habían alejado de quien los llamó.",
+   "verificar": [
+    {
+     "ref": "1:6",
+     "contiene": [
+      "os llamó por la gracia de Cristo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por la gracia de Cristo",
+    "Por la voz de un ángel",
+    "Por las obras de la ley",
+    "Por una carta de Pedro"
+   ]
+  },
+  {
+   "id": "GA01-D03",
+   "dif": "dificil",
+   "ref": "Gá 1:8",
+   "pregunta": "Además de los apóstoles, ¿quién podría hipotéticamente anunciar otro evangelio?",
+   "explicacion": "Ni siquiera a él habría que creerle.",
+   "verificar": [
+    {
+     "ref": "1:8",
+     "contiene": [
+      "si aun nosotros, o un ángel del cielo, os anunciare otro evangelio"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "un angel del cielo",
+    "angel del cielo",
+    "un angel",
+    "angel"
+   ],
+   "mostrar": "Un ángel del cielo"
+  },
+  {
+   "id": "GA01-D04",
+   "dif": "dificil",
+   "ref": "Gá 1:11",
+   "pregunta": "¿Cómo no es el evangelio anunciado por Pablo?",
+   "explicacion": "Su origen no es humano.",
+   "verificar": [
+    {
+     "ref": "1:11",
+     "contiene": [
+      "el evangelio anunciado por mí, no es según hombre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Según hombre",
+    "Según Dios",
+    "Según las Escrituras",
+    "Según la gracia"
+   ]
+  },
+  {
+   "id": "GA01-D05",
+   "dif": "dificil",
+   "ref": "Gá 1:13",
+   "pregunta": "¿Qué hacía Pablo con la iglesia, además de perseguirla?",
+   "explicacion": "Lo cuenta de su vida en el judaísmo.",
+   "verificar": [
+    {
+     "ref": "1:13",
+     "contiene": [
+      "perseguía sobremanera a la iglesia de Dios, y la asolaba"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La asolaba",
+    "La contaba",
+    "La juzgaba en Roma",
+    "La vendía"
+   ]
+  },
+  {
+   "id": "GA01-D06",
+   "dif": "dificil",
+   "ref": "Gá 1:14",
+   "pregunta": "¿De qué era Pablo mucho más celoso que sus contemporáneos?",
+   "explicacion": "Aventajaba a muchos en su nación.",
+   "verificar": [
+    {
+     "ref": "1:14",
+     "contiene": [
+      "siendo mucho más celoso de las tradiciones de mis padres"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De las tradiciones de sus padres",
+    "De los bienes de su casa",
+    "De las costumbres griegas",
+    "De los tesoros del templo"
+   ]
+  },
+  {
+   "id": "GA01-D07",
+   "dif": "dificil",
+   "ref": "Gá 1:16",
+   "pregunta": "¿Con quién no consultó Pablo en seguida?",
+   "explicacion": "Es una expresión para hablar de personas.",
+   "verificar": [
+    {
+     "ref": "1:16",
+     "contiene": [
+      "no consulté en seguida con carne y sangre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con carne y sangre",
+    "Con reyes y príncipes",
+    "Con viudas y huérfanos",
+    "Con escribas y fariseos"
+   ]
+  },
+  {
+   "id": "GA01-D08",
+   "dif": "dificil",
+   "ref": "Gá 1:17",
+   "pregunta": "¿A qué lugar fue Pablo antes de volver de nuevo a Damasco?",
+   "explicacion": "No subió entonces a Jerusalén.",
+   "verificar": [
+    {
+     "ref": "1:17",
+     "contiene": [
+      "sino que fui a Arabia, y volví de nuevo a Damasco"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "arabia",
+    "a arabia"
+   ],
+   "mostrar": "A Arabia"
+  },
+  {
+   "id": "GA01-D09",
+   "dif": "dificil",
+   "ref": "Gá 1:17",
+   "pregunta": "¿A qué ciudad volvió Pablo después de estar en Arabia?",
+   "explicacion": "Más tarde iría a Jerusalén.",
+   "verificar": [
+    {
+     "ref": "1:17",
+     "contiene": [
+      "y volví de nuevo a Damasco"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "damasco",
+    "a damasco"
+   ],
+   "mostrar": "A Damasco"
+  },
+  {
+   "id": "GA01-D10",
+   "dif": "dificil",
+   "ref": "Gá 1:18",
+   "pregunta": "¿Cuántos años pasaron antes de subir Pablo a Jerusalén?",
+   "explicacion": "Fue después de Arabia y Damasco.",
+   "verificar": [
+    {
+     "ref": "1:18",
+     "contiene": [
+      "pasados tres años, subí a Jerusalén"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tres",
+    "3",
+    "tres anos",
+    "3 anos"
+   ],
+   "mostrar": "Tres"
+  },
+  {
+   "id": "GA01-D11",
+   "dif": "dificil",
+   "ref": "Gá 1:18",
+   "pregunta": "¿Cuántos días permaneció Pablo con Pedro?",
+   "explicacion": "Fue una visita corta.",
+   "verificar": [
+    {
+     "ref": "1:18",
+     "contiene": [
+      "permanecí con él quince días"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "quince",
+    "15",
+    "quince dias",
+    "15 dias"
+   ],
+   "mostrar": "Quince"
+  },
+  {
+   "id": "GA01-D12",
+   "dif": "dificil",
+   "ref": "Gá 1:19",
+   "pregunta": "¿Qué se dice de Jacobo?",
+   "explicacion": "Así lo distingue Pablo.",
+   "verificar": [
+    {
+     "ref": "1:19",
+     "contiene": [
+      "sino a Jacobo el hermano del Señor"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que era el hermano del Señor",
+    "Que era hijo de Zebedeo",
+    "Que era natural de Tarso",
+    "Que era sumo sacerdote"
+   ]
+  },
+  {
+   "id": "GA01-D13",
+   "dif": "dificil",
+   "ref": "Gá 1:21",
+   "pregunta": "¿A qué dos regiones fue Pablo después de Jerusalén?",
+   "explicacion": "Las nombra juntas en su relato.",
+   "verificar": [
+    {
+     "ref": "1:21",
+     "contiene": [
+      "Después fui a las regiones de Siria y de Cilicia"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "siria cilicia",
+    "siria y cilicia"
+   ],
+   "mostrar": "Siria y Cilicia",
+   "conjunto": true
+  },
+  {
+   "id": "GA01-D14",
+   "dif": "dificil",
+   "ref": "Gá 1:22",
+   "pregunta": "¿Para qué iglesias no era conocido de vista Pablo?",
+   "explicacion": "Solo oían hablar de él.",
+   "verificar": [
+    {
+     "ref": "1:22",
+     "contiene": [
+      "no era conocido de vista a las iglesias de Judea"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las de Judea",
+    "Las de Galacia",
+    "Las de Acaya",
+    "Las de Asia"
+   ]
+  },
+  {
+   "id": "GA01-D15",
+   "dif": "dificil",
+   "ref": "Gá 1:20",
+   "pregunta": "¿Qué asegura Pablo delante de Dios?",
+   "explicacion": "Quiere que crean su relato.",
+   "verificar": [
+    {
+     "ref": "1:20",
+     "contiene": [
+      "he aquí delante de Dios que no miento"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que no miente",
+    "Que no volverá",
+    "Que no tiene deudas",
+    "Que no teme la muerte"
+   ]
+  }
+ ]
+}

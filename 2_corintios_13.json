@@ -1,0 +1,537 @@
+{
+ "libro": "2 Corintios",
+ "nivel": "2 Corintios 13",
+ "titulo": "Exhortaciones finales",
+ "capitulos": [
+  13
+ ],
+ "preguntas": [
+  {
+   "id": "2CO13-F01",
+   "dif": "facil",
+   "ref": "2 Co 13:1",
+   "pregunta": "¿Cuántos testigos hacen falta para decidir todo asunto?",
+   "explicacion": "Pablo lo recuerda antes de su visita.",
+   "verificar": [
+    {
+     "ref": "13:1",
+     "contiene": [
+      "Por boca de dos o de tres testigos se decidirá todo asunto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Dos o tres",
+    "Uno solo",
+    "Siete",
+    "Doce"
+   ]
+  },
+  {
+   "id": "2CO13-F02",
+   "dif": "facil",
+   "ref": "2 Co 13:2",
+   "pregunta": "¿Qué no será Pablo si va otra vez?",
+   "explicacion": "Ya lo había dicho antes.",
+   "verificar": [
+    {
+     "ref": "13:2",
+     "contiene": [
+      "si voy otra vez, no seré indulgente"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "indulgente"
+   ],
+   "mostrar": "Indulgente"
+  },
+  {
+   "id": "2CO13-F03",
+   "dif": "facil",
+   "ref": "2 Co 13:4",
+   "pregunta": "¿Por qué vive Cristo, aunque fue crucificado en debilidad?",
+   "explicacion": "Los apóstoles vivirán con él.",
+   "verificar": [
+    {
+     "ref": "13:4",
+     "contiene": [
+      "fue crucificado en debilidad, vive por el poder de Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por el poder de Dios",
+    "Por la fuerza de Pedro",
+    "Por la ley de Moisés",
+    "Por la voz de los profetas"
+   ]
+  },
+  {
+   "id": "2CO13-F04",
+   "dif": "facil",
+   "ref": "2 Co 13:5",
+   "pregunta": "¿A quiénes debían examinar los corintios?",
+   "explicacion": "Tenían que ver si estaban en la fe.",
+   "verificar": [
+    {
+     "ref": "13:5",
+     "contiene": [
+      "Examinaos a vosotros mismos si estáis en la fe"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A sí mismos",
+    "A Pablo",
+    "A los apóstoles",
+    "A los gentiles"
+   ]
+  },
+  {
+   "id": "2CO13-F05",
+   "dif": "facil",
+   "ref": "2 Co 13:5",
+   "pregunta": "¿Quién está en los corintios, a menos que estén reprobados?",
+   "explicacion": "Pablo les pide que se conozcan.",
+   "verificar": [
+    {
+     "ref": "13:5",
+     "contiene": [
+      "que Jesucristo está en vosotros, a menos que estéis reprobados"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jesucristo",
+    "jesus",
+    "cristo",
+    "jesus cristo",
+    "cristo jesus"
+   ],
+   "mostrar": "Jesucristo"
+  },
+  {
+   "id": "2CO13-F06",
+   "dif": "facil",
+   "ref": "2 Co 13:8",
+   "pregunta": "¿Contra qué nada pueden los apóstoles?",
+   "explicacion": "Solo pueden a favor de ella.",
+   "verificar": [
+    {
+     "ref": "13:8",
+     "contiene": [
+      "nada podemos contra la verdad, sino por la verdad"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "contra la verdad",
+    "la verdad",
+    "verdad"
+   ],
+   "mostrar": "Contra la verdad"
+  },
+  {
+   "id": "2CO13-F07",
+   "dif": "facil",
+   "ref": "2 Co 13:10",
+   "pregunta": "¿Para qué ha dado el Señor autoridad a Pablo, y no para destrucción?",
+   "explicacion": "Por eso prefiere escribir antes de ir.",
+   "verificar": [
+    {
+     "ref": "13:10",
+     "contiene": [
+      "el Señor me ha dado para edificación, y no para destrucción"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "para edificacion",
+    "edificacion"
+   ],
+   "mostrar": "Para edificación"
+  },
+  {
+   "id": "2CO13-F08",
+   "dif": "facil",
+   "ref": "2 Co 13:11",
+   "pregunta": "¿Cómo debían vivir los hermanos?",
+   "explicacion": "Es una de las exhortaciones de despedida.",
+   "verificar": [
+    {
+     "ref": "13:11",
+     "contiene": [
+      "sed de un mismo sentir, y vivid en paz"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "en paz",
+    "paz"
+   ],
+   "mostrar": "En paz"
+  },
+  {
+   "id": "2CO13-F09",
+   "dif": "facil",
+   "ref": "2 Co 13:11",
+   "pregunta": "¿Dios de paz y de qué estará con ellos?",
+   "explicacion": "Es la promesa que cierra las exhortaciones.",
+   "verificar": [
+    {
+     "ref": "13:11",
+     "contiene": [
+      "el Dios de paz y de amor estará con vosotros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De amor",
+    "De guerra",
+    "De fuego",
+    "De juicio"
+   ]
+  },
+  {
+   "id": "2CO13-F10",
+   "dif": "facil",
+   "ref": "2 Co 13:12",
+   "pregunta": "¿Cómo ha de ser el ósculo con que se saluden?",
+   "explicacion": "Es la forma de saludo entre hermanos.",
+   "verificar": [
+    {
+     "ref": "13:12",
+     "contiene": [
+      "Saludaos unos a otros con ósculo santo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Santo",
+    "Breve",
+    "Secreto",
+    "Solemne"
+   ]
+  },
+  {
+   "id": "2CO13-F11",
+   "dif": "facil",
+   "ref": "2 Co 13:14",
+   "pregunta": "¿La comunión de quién desea Pablo a todos?",
+   "explicacion": "Va unida a la gracia y al amor.",
+   "verificar": [
+    {
+     "ref": "13:14",
+     "contiene": [
+      "y la comunión del Espíritu Santo sean con todos vosotros"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "del espiritu santo",
+    "espiritu santo",
+    "el espiritu santo"
+   ],
+   "mostrar": "Del Espíritu Santo"
+  },
+  {
+   "id": "2CO13-F12",
+   "dif": "facil",
+   "ref": "2 Co 13:14",
+   "pregunta": "¿Qué desea Pablo que venga del Señor Jesucristo?",
+   "explicacion": "Con este deseo se despide.",
+   "verificar": [
+    {
+     "ref": "13:14",
+     "contiene": [
+      "La gracia del Señor Jesucristo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La gracia",
+    "La espada",
+    "El oro",
+    "La lluvia"
+   ]
+  },
+  {
+   "id": "2CO13-D01",
+   "dif": "dificil",
+   "ref": "2 Co 13:1",
+   "pregunta": "¿Qué número de visita es esta para Pablo?",
+   "explicacion": "Así comienza el capítulo.",
+   "verificar": [
+    {
+     "ref": "13:1",
+     "contiene": [
+      "Esta es la tercera vez que voy a vosotros"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tercera",
+    "la tercera",
+    "tercera vez",
+    "la tercera vez",
+    "tres",
+    "3"
+   ],
+   "mostrar": "La tercera"
+  },
+  {
+   "id": "2CO13-D02",
+   "dif": "dificil",
+   "ref": "2 Co 13:3",
+   "pregunta": "¿De qué buscan una prueba los corintios?",
+   "explicacion": "Cristo no es débil para con ellos.",
+   "verificar": [
+    {
+     "ref": "13:3",
+     "contiene": [
+      "buscáis una prueba de que habla Cristo en mí"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De que Cristo habla en Pablo",
+    "De que Pablo es romano",
+    "De que Tito volverá",
+    "De que hubo milagros"
+   ]
+  },
+  {
+   "id": "2CO13-D03",
+   "dif": "dificil",
+   "ref": "2 Co 13:3",
+   "pregunta": "¿Cómo es Cristo en los corintios?",
+   "explicacion": "Lo opuesto a débil.",
+   "verificar": [
+    {
+     "ref": "13:3",
+     "contiene": [
+      "el cual no es débil para con vosotros, sino que es poderoso en vosotros"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "poderoso"
+   ],
+   "mostrar": "Poderoso"
+  },
+  {
+   "id": "2CO13-D04",
+   "dif": "dificil",
+   "ref": "2 Co 13:6",
+   "pregunta": "¿Qué espera Pablo que conozcan acerca de los apóstoles?",
+   "explicacion": "Les había pedido probarse a sí mismos.",
+   "verificar": [
+    {
+     "ref": "13:6",
+     "contiene": [
+      "espero que conoceréis que nosotros no estamos reprobados"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que no están reprobados",
+    "Que no volverán",
+    "Que son galileos",
+    "Que no tienen bienes"
+   ]
+  },
+  {
+   "id": "2CO13-D05",
+   "dif": "dificil",
+   "ref": "2 Co 13:7",
+   "pregunta": "¿Qué piden los apóstoles a Dios para los corintios?",
+   "explicacion": "No lo piden por su propia fama.",
+   "verificar": [
+    {
+     "ref": "13:7",
+     "contiene": [
+      "oramos a Dios que ninguna cosa mala hagáis"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que ninguna cosa mala hagan",
+    "Que les falte el temor",
+    "Que tengan muchos hijos",
+    "Que salgan de Acaya"
+   ]
+  },
+  {
+   "id": "2CO13-D06",
+   "dif": "dificil",
+   "ref": "2 Co 13:9",
+   "pregunta": "¿De qué se gozan los apóstoles?",
+   "explicacion": "Ponen primero el bien de los otros.",
+   "verificar": [
+    {
+     "ref": "13:9",
+     "contiene": [
+      "nos gozamos de que seamos nosotros débiles, y que vosotros estéis fuertes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De ser ellos débiles y los corintios fuertes",
+    "De ser ellos fuertes y los corintios débiles",
+    "De ser todos iguales en riqueza",
+    "De no tener adversarios"
+   ]
+  },
+  {
+   "id": "2CO13-D07",
+   "dif": "dificil",
+   "ref": "2 Co 13:9",
+   "pregunta": "¿Por qué más oran los apóstoles a favor de los corintios?",
+   "explicacion": "Su deseo es verlos completos.",
+   "verificar": [
+    {
+     "ref": "13:9",
+     "contiene": [
+      "aun oramos por vuestra perfección"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "por su perfeccion",
+    "perfeccion",
+    "la perfeccion",
+    "su perfeccion"
+   ],
+   "mostrar": "Por su perfección"
+  },
+  {
+   "id": "2CO13-D08",
+   "dif": "dificil",
+   "ref": "2 Co 13:10",
+   "pregunta": "¿De qué no quiere usar Pablo cuando esté presente?",
+   "explicacion": "Por eso les escribe estando ausente.",
+   "verificar": [
+    {
+     "ref": "13:10",
+     "contiene": [
+      "para no usar de severidad cuando esté presente"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "de severidad",
+    "severidad"
+   ],
+   "mostrar": "De severidad"
+  },
+  {
+   "id": "2CO13-D09",
+   "dif": "dificil",
+   "ref": "2 Co 13:11",
+   "pregunta": "¿Cuál es la primera de las exhortaciones de despedida?",
+   "explicacion": "Le siguen otras cuatro.",
+   "verificar": [
+    {
+     "ref": "13:11",
+     "contiene": [
+      "Por lo demás, hermanos, tened gozo, perfeccionaos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tened gozo",
+    "Perfeccionaos",
+    "Consolaos",
+    "Vivid en paz"
+   ]
+  },
+  {
+   "id": "2CO13-D10",
+   "dif": "dificil",
+   "ref": "2 Co 13:13",
+   "pregunta": "¿Quiénes saludan a los corintios al final?",
+   "explicacion": "Es un saludo muy breve.",
+   "verificar": [
+    {
+     "ref": "13:13",
+     "contiene": [
+      "Todos los santos os saludan"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Todos los santos",
+    "Los doce",
+    "Los de la casa de César",
+    "Los magistrados"
+   ]
+  },
+  {
+   "id": "2CO13-D11",
+   "dif": "dificil",
+   "ref": "2 Co 13:2",
+   "pregunta": "¿A quiénes escribe Pablo su aviso, además de a todos los demás?",
+   "explicacion": "Lo repite estando ausente.",
+   "verificar": [
+    {
+     "ref": "13:2",
+     "contiene": [
+      "ahora ausente lo escribo a los que antes pecaron, y a todos los demás"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los que antes pecaron",
+    "A los que son de Roma",
+    "A los que hablan lenguas",
+    "A los que dieron ofrenda"
+   ]
+  },
+  {
+   "id": "2CO13-D12",
+   "dif": "dificil",
+   "ref": "2 Co 13:11",
+   "pregunta": "¿De un mismo qué debían ser los hermanos?",
+   "explicacion": "Va justo antes de vivir en paz.",
+   "verificar": [
+    {
+     "ref": "13:11",
+     "contiene": [
+      "sed de un mismo sentir"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sentir",
+    "Linaje",
+    "Oficio",
+    "Pueblo"
+   ]
+  }
+ ]
+}
