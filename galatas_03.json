@@ -1,0 +1,730 @@
+{
+ "libro": "Gálatas",
+ "nivel": "Gálatas 3",
+ "titulo": "La ley, la fe y la promesa",
+ "capitulos": [
+  3
+ ],
+ "preguntas": [
+  {
+   "id": "GA03-F01",
+   "dif": "facil",
+   "ref": "Gá 3:1",
+   "pregunta": "¿Cómo llama Pablo a los gálatas al empezar el capítulo?",
+   "explicacion": "Le sorprende que se hayan dejado engañar.",
+   "verificar": [
+    {
+     "ref": "3:1",
+     "contiene": [
+      "¡Oh gálatas insensatos!"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Insensatos",
+    "Valientes",
+    "Extranjeros",
+    "Perezosos"
+   ]
+  },
+  {
+   "id": "GA03-F02",
+   "dif": "facil",
+   "ref": "Gá 3:1",
+   "pregunta": "¿Cómo les fue presentado Jesucristo a los gálatas?",
+   "explicacion": "Les fue presentado claramente.",
+   "verificar": [
+    {
+     "ref": "3:1",
+     "contiene": [
+      "ya presentado claramente entre vosotros como crucificado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como crucificado",
+    "Como juez",
+    "Como pastor",
+    "Como rey de Israel"
+   ]
+  },
+  {
+   "id": "GA03-F03",
+   "dif": "facil",
+   "ref": "Gá 3:3",
+   "pregunta": "Si habían comenzado por el Espíritu, ¿por qué iban a acabar?",
+   "explicacion": "Pablo les pregunta si son tan necios.",
+   "verificar": [
+    {
+     "ref": "3:3",
+     "contiene": [
+      "Habiendo comenzado por el Espíritu, ahora vais a acabar por la carne"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "por la carne",
+    "la carne",
+    "carne"
+   ],
+   "mostrar": "Por la carne"
+  },
+  {
+   "id": "GA03-F04",
+   "dif": "facil",
+   "ref": "Gá 3:6",
+   "pregunta": "¿Quién creyó a Dios, y le fue contado por justicia?",
+   "explicacion": "Es el gran ejemplo del capítulo.",
+   "verificar": [
+    {
+     "ref": "3:6",
+     "contiene": [
+      "Así Abraham creyó a Dios, y le fue contado por justicia"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "abraham"
+   ],
+   "mostrar": "Abraham"
+  },
+  {
+   "id": "GA03-F05",
+   "dif": "facil",
+   "ref": "Gá 3:7",
+   "pregunta": "¿De quién son hijos los que son de fe?",
+   "explicacion": "No depende del nacimiento.",
+   "verificar": [
+    {
+     "ref": "3:7",
+     "contiene": [
+      "los que son de fe, éstos son hijos de Abraham"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Abraham",
+    "De Moisés",
+    "De Leví",
+    "De Aarón"
+   ]
+  },
+  {
+   "id": "GA03-F06",
+   "dif": "facil",
+   "ref": "Gá 3:8",
+   "pregunta": "¿Cuántas naciones serían benditas en Abraham?",
+   "explicacion": "La Escritura se lo anunció de antemano.",
+   "verificar": [
+    {
+     "ref": "3:8",
+     "contiene": [
+      "En ti serán benditas todas las naciones"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "todas",
+    "todas las naciones"
+   ],
+   "mostrar": "Todas"
+  },
+  {
+   "id": "GA03-F07",
+   "dif": "facil",
+   "ref": "Gá 3:10",
+   "pregunta": "¿Bajo qué están los que dependen de las obras de la ley?",
+   "explicacion": "Nadie cumple todo lo escrito.",
+   "verificar": [
+    {
+     "ref": "3:10",
+     "contiene": [
+      "todos los que dependen de las obras de la ley están bajo maldición"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "bajo maldicion",
+    "maldicion",
+    "la maldicion"
+   ],
+   "mostrar": "Bajo maldición"
+  },
+  {
+   "id": "GA03-F08",
+   "dif": "facil",
+   "ref": "Gá 3:11",
+   "pregunta": "¿Por qué vivirá el justo?",
+   "explicacion": "Pablo lo usa para mostrar que la ley no justifica.",
+   "verificar": [
+    {
+     "ref": "3:11",
+     "contiene": [
+      "El justo por la fe vivirá"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "por la fe",
+    "la fe",
+    "fe"
+   ],
+   "mostrar": "Por la fe"
+  },
+  {
+   "id": "GA03-F09",
+   "dif": "facil",
+   "ref": "Gá 3:13",
+   "pregunta": "¿De qué nos redimió Cristo?",
+   "explicacion": "Fue hecho maldición por nosotros.",
+   "verificar": [
+    {
+     "ref": "3:13",
+     "contiene": [
+      "Cristo nos redimió de la maldición de la ley"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De la maldición de la ley",
+    "Del yugo de Egipto",
+    "Del poder de Roma",
+    "De la pobreza"
+   ]
+  },
+  {
+   "id": "GA03-F10",
+   "dif": "facil",
+   "ref": "Gá 3:16",
+   "pregunta": "¿Quién es la simiente de Abraham a la que se hicieron las promesas?",
+   "explicacion": "El texto subraya que habla de uno solo.",
+   "verificar": [
+    {
+     "ref": "3:16",
+     "contiene": [
+      "Y a tu simiente, la cual es Cristo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cristo",
+    "David",
+    "Salomón",
+    "Jacob"
+   ]
+  },
+  {
+   "id": "GA03-F11",
+   "dif": "facil",
+   "ref": "Gá 3:18",
+   "pregunta": "¿Mediante qué concedió Dios la herencia a Abraham?",
+   "explicacion": "No fue por la ley.",
+   "verificar": [
+    {
+     "ref": "3:18",
+     "contiene": [
+      "Dios la concedió a Abraham mediante la promesa"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "mediante la promesa",
+    "la promesa",
+    "promesa"
+   ],
+   "mostrar": "Mediante la promesa"
+  },
+  {
+   "id": "GA03-F12",
+   "dif": "facil",
+   "ref": "Gá 3:19",
+   "pregunta": "¿A causa de qué fue añadida la ley?",
+   "explicacion": "Serviría hasta que viniese la simiente.",
+   "verificar": [
+    {
+     "ref": "3:19",
+     "contiene": [
+      "Fue añadida a causa de las transgresiones"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De las transgresiones",
+    "De las ofrendas",
+    "De las guerras",
+    "De los ángeles"
+   ]
+  },
+  {
+   "id": "GA03-F13",
+   "dif": "facil",
+   "ref": "Gá 3:24",
+   "pregunta": "¿Qué ha sido la ley para nosotros?",
+   "explicacion": "Nos conduce a Cristo.",
+   "verificar": [
+    {
+     "ref": "3:24",
+     "contiene": [
+      "la ley ha sido nuestro ayo, para llevarnos a Cristo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ayo",
+    "nuestro ayo",
+    "un ayo"
+   ],
+   "mostrar": "Nuestro ayo"
+  },
+  {
+   "id": "GA03-F14",
+   "dif": "facil",
+   "ref": "Gá 3:26",
+   "pregunta": "¿Qué son todos por la fe en Cristo Jesús?",
+   "explicacion": "Se dirige a los gálatas creyentes.",
+   "verificar": [
+    {
+     "ref": "3:26",
+     "contiene": [
+      "todos sois hijos de Dios por la fe en Cristo Jesús"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hijos de Dios",
+    "Hijos de Leví",
+    "Siervos de la ley",
+    "Jueces del mundo"
+   ]
+  },
+  {
+   "id": "GA03-F15",
+   "dif": "facil",
+   "ref": "Gá 3:27",
+   "pregunta": "¿De quién están revestidos los bautizados en Cristo?",
+   "explicacion": "El bautismo se compara con un vestido.",
+   "verificar": [
+    {
+     "ref": "3:27",
+     "contiene": [
+      "bautizados en Cristo, de Cristo estáis revestidos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "de cristo",
+    "cristo"
+   ],
+   "mostrar": "De Cristo"
+  },
+  {
+   "id": "GA03-F16",
+   "dif": "facil",
+   "ref": "Gá 3:28",
+   "pregunta": "¿Qué son todos en Cristo Jesús, sean judíos o griegos?",
+   "explicacion": "Las diferencias no los separan.",
+   "verificar": [
+    {
+     "ref": "3:28",
+     "contiene": [
+      "todos vosotros sois uno en Cristo Jesús"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "uno",
+    "son uno"
+   ],
+   "mostrar": "Uno"
+  },
+  {
+   "id": "GA03-F17",
+   "dif": "facil",
+   "ref": "Gá 3:29",
+   "pregunta": "¿Según qué son herederos los que son de Cristo?",
+   "explicacion": "Son linaje de Abraham.",
+   "verificar": [
+    {
+     "ref": "3:29",
+     "contiene": [
+      "linaje de Abraham sois, y herederos según la promesa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Según la promesa",
+    "Según la edad",
+    "Según la ley",
+    "Según las suertes"
+   ]
+  },
+  {
+   "id": "GA03-D01",
+   "dif": "dificil",
+   "ref": "Gá 3:1",
+   "pregunta": "¿Qué verbo usa Pablo al preguntar quién apartó a los gálatas de la verdad?",
+   "explicacion": "Es la primera pregunta del capítulo.",
+   "verificar": [
+    {
+     "ref": "3:1",
+     "contiene": [
+      "¿quién os fascinó para no obedecer a la verdad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Fascinar",
+    "Vender",
+    "Herir",
+    "Olvidar"
+   ]
+  },
+  {
+   "id": "GA03-D02",
+   "dif": "dificil",
+   "ref": "Gá 3:2",
+   "pregunta": "¿Qué opone Pablo a «las obras de la ley» al preguntar cómo recibieron el Espíritu?",
+   "explicacion": "Es lo único que quiere saber de ellos.",
+   "verificar": [
+    {
+     "ref": "3:2",
+     "contiene": [
+      "por las obras de la ley, o por el oír con fe"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El oír con fe",
+    "El ayunar de noche",
+    "El dar ofrendas",
+    "El orar en el templo"
+   ]
+  },
+  {
+   "id": "GA03-D03",
+   "dif": "dificil",
+   "ref": "Gá 3:4",
+   "pregunta": "¿Cómo pregunta Pablo si padecieron tantas cosas?",
+   "explicacion": "Deja abierta la duda.",
+   "verificar": [
+    {
+     "ref": "3:4",
+     "contiene": [
+      "¿Tantas cosas habéis padecido en vano?"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "en vano"
+   ],
+   "mostrar": "En vano"
+  },
+  {
+   "id": "GA03-D04",
+   "dif": "dificil",
+   "ref": "Gá 3:5",
+   "pregunta": "¿Qué hace entre los gálatas el que les suministra el Espíritu?",
+   "explicacion": "Pablo pregunta si es por la ley o por la fe.",
+   "verificar": [
+    {
+     "ref": "3:5",
+     "contiene": [
+      "os suministra el Espíritu, y hace maravillas entre vosotros"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "maravillas",
+    "hace maravillas"
+   ],
+   "mostrar": "Maravillas"
+  },
+  {
+   "id": "GA03-D05",
+   "dif": "dificil",
+   "ref": "Gá 3:9",
+   "pregunta": "¿Con quién son bendecidos los de la fe?",
+   "explicacion": "Comparten su bendición.",
+   "verificar": [
+    {
+     "ref": "3:9",
+     "contiene": [
+      "los de la fe son bendecidos con el creyente Abraham"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con el creyente Abraham",
+    "Con el rey David",
+    "Con el profeta Elías",
+    "Con el sacerdote Melquisedec"
+   ]
+  },
+  {
+   "id": "GA03-D06",
+   "dif": "dificil",
+   "ref": "Gá 3:10",
+   "pregunta": "¿Dónde están escritas las cosas en las que hay que permanecer para no ser maldito?",
+   "explicacion": "Es una cita que Pablo recuerda.",
+   "verificar": [
+    {
+     "ref": "3:10",
+     "contiene": [
+      "en todas las cosas escritas en el libro de la ley, para hacerlas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el libro de la ley",
+    "En los salmos",
+    "En las puertas de la ciudad",
+    "En el libro de la vida"
+   ]
+  },
+  {
+   "id": "GA03-D07",
+   "dif": "dificil",
+   "ref": "Gá 3:13",
+   "pregunta": "¿Quién es maldito, según lo escrito que cita Pablo al hablar de Cristo?",
+   "explicacion": "Lo aplica a su crucifixión.",
+   "verificar": [
+    {
+     "ref": "3:13",
+     "contiene": [
+      "Maldito todo el que es colgado en un madero"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El colgado en un madero",
+    "El que toca un muerto",
+    "El que come sangre",
+    "El que huye de noche"
+   ]
+  },
+  {
+   "id": "GA03-D08",
+   "dif": "dificil",
+   "ref": "Gá 3:14",
+   "pregunta": "¿A quiénes alcanzaría en Cristo Jesús la bendición de Abraham?",
+   "explicacion": "También recibirían la promesa del Espíritu.",
+   "verificar": [
+    {
+     "ref": "3:14",
+     "contiene": [
+      "la bendición de Abraham alcanzase a los gentiles"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "a los gentiles",
+    "los gentiles",
+    "gentiles"
+   ],
+   "mostrar": "A los gentiles"
+  },
+  {
+   "id": "GA03-D09",
+   "dif": "dificil",
+   "ref": "Gá 3:15",
+   "pregunta": "¿Qué no se hace con un pacto de hombre una vez ratificado?",
+   "explicacion": "Pablo habla en términos humanos.",
+   "verificar": [
+    {
+     "ref": "3:15",
+     "contiene": [
+      "una vez ratificado, nadie lo invalida, ni le añade"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Invalidarlo ni añadirle",
+    "Leerlo ni guardarlo",
+    "Copiarlo ni sellarlo",
+    "Contarlo ni medirlo"
+   ]
+  },
+  {
+   "id": "GA03-D10",
+   "dif": "dificil",
+   "ref": "Gá 3:17",
+   "pregunta": "¿Cuántos años después de aquel pacto vino la ley?",
+   "explicacion": "No por ello abrogó lo anterior.",
+   "verificar": [
+    {
+     "ref": "3:17",
+     "contiene": [
+      "la ley que vino cuatrocientos treinta años después"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cuatrocientos treinta",
+    "430",
+    "cuatrocientos treinta anos",
+    "430 anos"
+   ],
+   "mostrar": "Cuatrocientos treinta"
+  },
+  {
+   "id": "GA03-D11",
+   "dif": "dificil",
+   "ref": "Gá 3:19",
+   "pregunta": "¿Por medio de quiénes fue ordenada la ley?",
+   "explicacion": "Estuvo en mano de un mediador.",
+   "verificar": [
+    {
+     "ref": "3:19",
+     "contiene": [
+      "fue ordenada por medio de ángeles en mano de un mediador"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De ángeles",
+    "De profetas",
+    "De reyes",
+    "De levitas"
+   ]
+  },
+  {
+   "id": "GA03-D12",
+   "dif": "dificil",
+   "ref": "Gá 3:20",
+   "pregunta": "¿Qué se dice de Dios, a diferencia del mediador?",
+   "explicacion": "El mediador no lo es de uno solo.",
+   "verificar": [
+    {
+     "ref": "3:20",
+     "contiene": [
+      "el mediador no lo es de uno solo; pero Dios es uno"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "que es uno",
+    "es uno",
+    "uno"
+   ],
+   "mostrar": "Que es uno"
+  },
+  {
+   "id": "GA03-D13",
+   "dif": "dificil",
+   "ref": "Gá 3:21",
+   "pregunta": "¿Qué responde Pablo a si la ley es contraria a las promesas de Dios?",
+   "explicacion": "Explica enseguida por qué.",
+   "verificar": [
+    {
+     "ref": "3:21",
+     "contiene": [
+      "¿Luego la ley es contraria a las promesas de Dios? En ninguna manera"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En ninguna manera",
+    "Así es en verdad",
+    "Solo en parte",
+    "Nadie lo sabe"
+   ]
+  },
+  {
+   "id": "GA03-D14",
+   "dif": "dificil",
+   "ref": "Gá 3:22",
+   "pregunta": "¿Bajo qué lo encerró todo la Escritura?",
+   "explicacion": "Así la promesa se da a los creyentes.",
+   "verificar": [
+    {
+     "ref": "3:22",
+     "contiene": [
+      "la Escritura lo encerró todo bajo pecado"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "bajo pecado",
+    "pecado",
+    "el pecado",
+    "bajo el pecado"
+   ],
+   "mostrar": "Bajo pecado"
+  },
+  {
+   "id": "GA03-D15",
+   "dif": "dificil",
+   "ref": "Gá 3:23",
+   "pregunta": "¿Cómo estábamos bajo la ley antes que viniese la fe?",
+   "explicacion": "La fe iba a ser revelada.",
+   "verificar": [
+    {
+     "ref": "3:23",
+     "contiene": [
+      "antes que viniese la fe, estábamos confinados bajo la ley"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Confinados",
+    "Seguros",
+    "Coronados",
+    "Dispersos"
+   ]
+  },
+  {
+   "id": "GA03-D16",
+   "dif": "dificil",
+   "ref": "Gá 3:28",
+   "pregunta": "¿Qué tercera pareja sigue a «judío ni griego» y «esclavo ni libre»?",
+   "explicacion": "Ninguna de esas diferencias cuenta en Cristo.",
+   "verificar": [
+    {
+     "ref": "3:28",
+     "contiene": [
+      "no hay esclavo ni libre; no hay varón ni mujer"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Varón ni mujer",
+    "Rico ni pobre",
+    "Anciano ni niño",
+    "Sabio ni necio"
+   ]
+  }
+ ]
+}
