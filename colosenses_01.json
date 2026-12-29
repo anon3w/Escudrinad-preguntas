@@ -1,0 +1,752 @@
+{
+ "libro": "Colosenses",
+ "nivel": "Colosenses 1",
+ "titulo": "La preeminencia de Cristo",
+ "capitulos": [
+  1
+ ],
+ "preguntas": [
+  {
+   "id": "COL01-F01",
+   "dif": "facil",
+   "ref": "Col 1:1",
+   "pregunta": "¿Qué hermano acompaña a Pablo en el saludo?",
+   "explicacion": "Pablo se presenta como apóstol.",
+   "verificar": [
+    {
+     "ref": "1:1",
+     "contiene": [
+      "Pablo, apóstol de Jesucristo por la voluntad de Dios, y el hermano Timoteo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "timoteo"
+   ],
+   "mostrar": "Timoteo"
+  },
+  {
+   "id": "COL01-F02",
+   "dif": "facil",
+   "ref": "Col 1:2",
+   "pregunta": "¿En qué ciudad están los hermanos que reciben la carta?",
+   "explicacion": "Los llama santos y fieles.",
+   "verificar": [
+    {
+     "ref": "1:2",
+     "contiene": [
+      "a los santos y fieles hermanos en Cristo que están en Colosas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "colosas",
+    "en colosas"
+   ],
+   "mostrar": "Colosas"
+  },
+  {
+   "id": "COL01-F03",
+   "dif": "facil",
+   "ref": "Col 1:5",
+   "pregunta": "¿Dónde está guardada la esperanza de los colosenses?",
+   "explicacion": "Oyeron de ella por el evangelio.",
+   "verificar": [
+    {
+     "ref": "1:5",
+     "contiene": [
+      "a causa de la esperanza que os está guardada en los cielos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "en los cielos",
+    "los cielos",
+    "cielos",
+    "en el cielo",
+    "el cielo"
+   ],
+   "mostrar": "En los cielos"
+  },
+  {
+   "id": "COL01-F04",
+   "dif": "facil",
+   "ref": "Col 1:7",
+   "pregunta": "¿De quién aprendieron los colosenses?",
+   "explicacion": "Pablo lo llama consiervo amado.",
+   "verificar": [
+    {
+     "ref": "1:7",
+     "contiene": [
+      "como lo habéis aprendido de Epafras"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "epafras",
+    "de epafras"
+   ],
+   "mostrar": "De Epafras"
+  },
+  {
+   "id": "COL01-F05",
+   "dif": "facil",
+   "ref": "Col 1:9",
+   "pregunta": "¿Qué no cesa Pablo de hacer por los colosenses?",
+   "explicacion": "Empezó el día que oyó de ellos.",
+   "verificar": [
+    {
+     "ref": "1:9",
+     "contiene": [
+      "desde el día que lo oímos, no cesamos de orar por vosotros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Orar",
+    "Escribir",
+    "Llorar",
+    "Ayunar"
+   ]
+  },
+  {
+   "id": "COL01-F06",
+   "dif": "facil",
+   "ref": "Col 1:13",
+   "pregunta": "¿De qué nos ha librado el Padre?",
+   "explicacion": "Nos trasladó a otro reino.",
+   "verificar": [
+    {
+     "ref": "1:13",
+     "contiene": [
+      "nos ha librado de la potestad de las tinieblas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De la potestad de las tinieblas",
+    "Del tributo de César",
+    "De los reyes de Asia",
+    "De las aguas del mar"
+   ]
+  },
+  {
+   "id": "COL01-F07",
+   "dif": "facil",
+   "ref": "Col 1:13",
+   "pregunta": "¿Al reino de quién nos ha trasladado el Padre?",
+   "explicacion": "En él tenemos redención.",
+   "verificar": [
+    {
+     "ref": "1:13",
+     "contiene": [
+      "trasladado al reino de su amado Hijo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De su amado Hijo",
+    "De David",
+    "De los ángeles",
+    "De los profetas"
+   ]
+  },
+  {
+   "id": "COL01-F08",
+   "dif": "facil",
+   "ref": "Col 1:15",
+   "pregunta": "¿De quién es imagen Cristo?",
+   "explicacion": "Es el primogénito de toda creación.",
+   "verificar": [
+    {
+     "ref": "1:15",
+     "contiene": [
+      "El es la imagen del Dios invisible"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Del Dios invisible",
+    "Del primer hombre",
+    "Del rey David",
+    "Del profeta Moisés"
+   ]
+  },
+  {
+   "id": "COL01-F09",
+   "dif": "facil",
+   "ref": "Col 1:16",
+   "pregunta": "¿Cuántas cosas fueron creadas en Cristo?",
+   "explicacion": "Las de los cielos y las de la tierra.",
+   "verificar": [
+    {
+     "ref": "1:16",
+     "contiene": [
+      "en él fueron creadas todas las cosas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "todas",
+    "todas las cosas"
+   ],
+   "mostrar": "Todas"
+  },
+  {
+   "id": "COL01-F10",
+   "dif": "facil",
+   "ref": "Col 1:18",
+   "pregunta": "¿Qué es Cristo respecto del cuerpo, que es la iglesia?",
+   "explicacion": "También es el principio.",
+   "verificar": [
+    {
+     "ref": "1:18",
+     "contiene": [
+      "él es la cabeza del cuerpo que es la iglesia"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "la cabeza",
+    "cabeza"
+   ],
+   "mostrar": "La cabeza"
+  },
+  {
+   "id": "COL01-F11",
+   "dif": "facil",
+   "ref": "Col 1:20",
+   "pregunta": "¿Mediante qué hizo Dios la paz?",
+   "explicacion": "Así reconcilió todas las cosas.",
+   "verificar": [
+    {
+     "ref": "1:20",
+     "contiene": [
+      "haciendo la paz mediante la sangre de su cruz"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La sangre de la cruz de Cristo",
+    "La ley de Moisés",
+    "Las cartas de Pablo",
+    "Las ofrendas de los santos"
+   ]
+  },
+  {
+   "id": "COL01-F12",
+   "dif": "facil",
+   "ref": "Col 1:21",
+   "pregunta": "¿Qué eran en otro tiempo los colosenses?",
+   "explicacion": "Hacían malas obras.",
+   "verificar": [
+    {
+     "ref": "1:21",
+     "contiene": [
+      "erais en otro tiempo extraños y enemigos en vuestra mente"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Extraños y enemigos",
+    "Sabios y ricos",
+    "Reyes y sacerdotes",
+    "Pastores y pescadores"
+   ]
+  },
+  {
+   "id": "COL01-F13",
+   "dif": "facil",
+   "ref": "Col 1:23",
+   "pregunta": "¿Qué fue hecho Pablo del evangelio?",
+   "explicacion": "Se predica en toda la creación.",
+   "verificar": [
+    {
+     "ref": "1:23",
+     "contiene": [
+      "del cual yo Pablo fui hecho ministro"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ministro",
+    "un ministro"
+   ],
+   "mostrar": "Ministro"
+  },
+  {
+   "id": "COL01-F14",
+   "dif": "facil",
+   "ref": "Col 1:24",
+   "pregunta": "¿Qué hace Pablo en lo que padece por ellos?",
+   "explicacion": "Lo hace por la iglesia.",
+   "verificar": [
+    {
+     "ref": "1:24",
+     "contiene": [
+      "Ahora me gozo en lo que padezco por vosotros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se goza",
+    "Se queja",
+    "Se esconde",
+    "Se enoja"
+   ]
+  },
+  {
+   "id": "COL01-F15",
+   "dif": "facil",
+   "ref": "Col 1:26",
+   "pregunta": "¿Qué había estado oculto y ahora se manifiesta?",
+   "explicacion": "Ha sido manifestado a sus santos.",
+   "verificar": [
+    {
+     "ref": "1:26",
+     "contiene": [
+      "el misterio que había estado oculto desde los siglos y edades"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "el misterio",
+    "misterio",
+    "un misterio"
+   ],
+   "mostrar": "El misterio"
+  },
+  {
+   "id": "COL01-F16",
+   "dif": "facil",
+   "ref": "Col 1:27",
+   "pregunta": "¿Qué es Cristo en los colosenses?",
+   "explicacion": "Es la riqueza del misterio.",
+   "verificar": [
+    {
+     "ref": "1:27",
+     "contiene": [
+      "que es Cristo en vosotros, la esperanza de gloria"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La esperanza de gloria",
+    "La paz de Roma",
+    "La luz de las naciones",
+    "La voz del desierto"
+   ]
+  },
+  {
+   "id": "COL01-F17",
+   "dif": "facil",
+   "ref": "Col 1:28",
+   "pregunta": "¿Cómo quiere Pablo presentar a todo hombre en Cristo?",
+   "explicacion": "Por eso amonesta y enseña.",
+   "verificar": [
+    {
+     "ref": "1:28",
+     "contiene": [
+      "a fin de presentar perfecto en Cristo Jesús a todo hombre"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "perfecto"
+   ],
+   "mostrar": "Perfecto"
+  },
+  {
+   "id": "COL01-D01",
+   "dif": "dificil",
+   "ref": "Col 1:4",
+   "pregunta": "¿De qué dos cosas de los colosenses había oído Pablo?",
+   "explicacion": "Por eso da gracias.",
+   "verificar": [
+    {
+     "ref": "1:4",
+     "contiene": [
+      "habiendo oído de vuestra fe en Cristo Jesús, y del amor que tenéis a todos los santos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su fe y su amor",
+    "Su riqueza y su fama",
+    "Sus pleitos y su pobreza",
+    "Su linaje y su ley"
+   ]
+  },
+  {
+   "id": "COL01-D02",
+   "dif": "dificil",
+   "ref": "Col 1:6",
+   "pregunta": "¿Qué hace el evangelio en los colosenses y en todo el mundo?",
+   "explicacion": "Desde el día que lo oyeron.",
+   "verificar": [
+    {
+     "ref": "1:6",
+     "contiene": [
+      "lleva fruto y crece también en vosotros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lleva fruto y crece",
+    "Se oculta y calla",
+    "Divide y dispersa",
+    "Se cansa y mengua"
+   ]
+  },
+  {
+   "id": "COL01-D03",
+   "dif": "dificil",
+   "ref": "Col 1:8",
+   "pregunta": "¿Qué declaró Epafras a Pablo acerca de los colosenses?",
+   "explicacion": "Era un fiel ministro de Cristo.",
+   "verificar": [
+    {
+     "ref": "1:8",
+     "contiene": [
+      "quien también nos ha declarado vuestro amor en el Espíritu"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su amor en el Espíritu",
+    "Su plan de viaje",
+    "Su falta de pan",
+    "Su miedo a la muerte"
+   ]
+  },
+  {
+   "id": "COL01-D04",
+   "dif": "dificil",
+   "ref": "Col 1:9",
+   "pregunta": "¿Del conocimiento de qué pide Pablo que sean llenos?",
+   "explicacion": "En toda sabiduría e inteligencia espiritual.",
+   "verificar": [
+    {
+     "ref": "1:9",
+     "contiene": [
+      "que seáis llenos del conocimiento de su voluntad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De la voluntad de Dios",
+    "De las lenguas del mundo",
+    "De los secretos del rey",
+    "De las tradiciones"
+   ]
+  },
+  {
+   "id": "COL01-D05",
+   "dif": "dificil",
+   "ref": "Col 1:11",
+   "pregunta": "¿Para qué han de ser fortalecidos con todo poder?",
+   "explicacion": "Conforme a la potencia de su gloria.",
+   "verificar": [
+    {
+     "ref": "1:11",
+     "contiene": [
+      "para toda paciencia y longanimidad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para paciencia y longanimidad",
+    "Para guerra y conquista",
+    "Para riqueza y honra",
+    "Para juicio y castigo"
+   ]
+  },
+  {
+   "id": "COL01-D06",
+   "dif": "dificil",
+   "ref": "Col 1:12",
+   "pregunta": "¿De qué nos hizo aptos el Padre para participar?",
+   "explicacion": "Es una herencia «en luz».",
+   "verificar": [
+    {
+     "ref": "1:12",
+     "contiene": [
+      "para participar de la herencia de los santos en luz"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De la herencia de los santos",
+    "De la mesa del rey",
+    "De la ofrenda del templo",
+    "De la guerra de los ángeles"
+   ]
+  },
+  {
+   "id": "COL01-D07",
+   "dif": "dificil",
+   "ref": "Col 1:14",
+   "pregunta": "¿Qué significa la redención que tenemos en Cristo?",
+   "explicacion": "Es por su sangre.",
+   "verificar": [
+    {
+     "ref": "1:14",
+     "contiene": [
+      "tenemos redención por su sangre, el perdón de pecados"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El perdón de pecados",
+    "El fin de los trabajos",
+    "La posesión de la tierra",
+    "La adopción de reyes"
+   ]
+  },
+  {
+   "id": "COL01-D08",
+   "dif": "dificil",
+   "ref": "Col 1:15",
+   "pregunta": "¿De qué es primogénito Cristo, según el versículo 15?",
+   "explicacion": "Va tras llamarlo imagen de Dios.",
+   "verificar": [
+    {
+     "ref": "1:15",
+     "contiene": [
+      "el primogénito de toda creación"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "de toda creacion",
+    "toda creacion",
+    "de la creacion",
+    "la creacion",
+    "de toda la creacion",
+    "creacion"
+   ],
+   "mostrar": "De toda creación"
+  },
+  {
+   "id": "COL01-D09",
+   "dif": "dificil",
+   "ref": "Col 1:16",
+   "pregunta": "¿Qué se nombra primero entre las cosas creadas invisibles y de autoridad?",
+   "explicacion": "Le siguen dominios, principados y potestades.",
+   "verificar": [
+    {
+     "ref": "1:16",
+     "contiene": [
+      "sean tronos, sean dominios, sean principados, sean potestades"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tronos",
+    "los tronos"
+   ],
+   "mostrar": "Tronos"
+  },
+  {
+   "id": "COL01-D10",
+   "dif": "dificil",
+   "ref": "Col 1:17",
+   "pregunta": "¿Qué hacen en Cristo todas las cosas?",
+   "explicacion": "Él es antes de todas ellas.",
+   "verificar": [
+    {
+     "ref": "1:17",
+     "contiene": [
+      "todas las cosas en él subsisten"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "subsisten",
+    "subsistir"
+   ],
+   "mostrar": "Subsisten"
+  },
+  {
+   "id": "COL01-D11",
+   "dif": "dificil",
+   "ref": "Col 1:18",
+   "pregunta": "¿Qué debe tener Cristo en todo?",
+   "explicacion": "Es el primogénito de entre los muertos.",
+   "verificar": [
+    {
+     "ref": "1:18",
+     "contiene": [
+      "para que en todo tenga la preeminencia"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "la preeminencia",
+    "preeminencia"
+   ],
+   "mostrar": "La preeminencia"
+  },
+  {
+   "id": "COL01-D12",
+   "dif": "dificil",
+   "ref": "Col 1:19",
+   "pregunta": "¿Qué agradó al Padre que habitase en Cristo?",
+   "explicacion": "Se une a la reconciliación de todo.",
+   "verificar": [
+    {
+     "ref": "1:19",
+     "contiene": [
+      "agradó al Padre que en él habitase toda plenitud"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "toda plenitud",
+    "plenitud",
+    "la plenitud",
+    "toda la plenitud"
+   ],
+   "mostrar": "Toda plenitud"
+  },
+  {
+   "id": "COL01-D13",
+   "dif": "dificil",
+   "ref": "Col 1:22",
+   "pregunta": "¿Cómo han de ser presentados los reconciliados, además de santos?",
+   "explicacion": "Fue por medio de la muerte de Cristo.",
+   "verificar": [
+    {
+     "ref": "1:22",
+     "contiene": [
+      "para presentaros santos y sin mancha e irreprensibles delante de él"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sin mancha e irreprensibles",
+    "Fuertes y numerosos",
+    "Sabios y elocuentes",
+    "Pobres y humildes"
+   ]
+  },
+  {
+   "id": "COL01-D14",
+   "dif": "dificil",
+   "ref": "Col 1:23",
+   "pregunta": "¿De qué no deben moverse los colosenses?",
+   "explicacion": "Deben permanecer fundados en la fe.",
+   "verificar": [
+    {
+     "ref": "1:23",
+     "contiene": [
+      "sin moveros de la esperanza del evangelio que habéis oído"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De la esperanza del evangelio",
+    "De la ciudad de Colosas",
+    "De la ley de sus padres",
+    "De la casa de Epafras"
+   ]
+  },
+  {
+   "id": "COL01-D15",
+   "dif": "dificil",
+   "ref": "Col 1:24",
+   "pregunta": "¿Qué cumple Pablo en su carne?",
+   "explicacion": "Lo hace por el cuerpo de Cristo.",
+   "verificar": [
+    {
+     "ref": "1:24",
+     "contiene": [
+      "cumplo en mi carne lo que falta de las aflicciones de Cristo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo que falta de las aflicciones de Cristo",
+    "Los votos de los nazareos",
+    "Las obras de la ley",
+    "Las órdenes de los doce"
+   ]
+  },
+  {
+   "id": "COL01-D16",
+   "dif": "dificil",
+   "ref": "Col 1:25",
+   "pregunta": "¿Qué debe anunciar Pablo cumplidamente?",
+   "explicacion": "Según la administración que recibió.",
+   "verificar": [
+    {
+     "ref": "1:25",
+     "contiene": [
+      "para que anuncie cumplidamente la palabra de Dios"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "la palabra de dios",
+    "palabra de dios",
+    "la palabra"
+   ],
+   "mostrar": "La palabra de Dios"
+  },
+  {
+   "id": "COL01-D17",
+   "dif": "dificil",
+   "ref": "Col 1:29",
+   "pregunta": "¿Según qué lucha Pablo?",
+   "explicacion": "Actúa poderosamente en él.",
+   "verificar": [
+    {
+     "ref": "1:29",
+     "contiene": [
+      "luchando según la potencia de él, la cual actúa poderosamente en mí"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Según la potencia de Cristo",
+    "Según sus propias fuerzas",
+    "Según el mandato de Epafras",
+    "Según la costumbre romana"
+   ]
+  }
+ ]
+}

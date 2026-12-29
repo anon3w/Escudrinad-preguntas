@@ -1,0 +1,499 @@
+{
+ "libro": "1 Tesalonicenses",
+ "nivel": "1 Tesalonicenses 1",
+ "titulo": "Una iglesia ejemplar",
+ "capitulos": [
+  1
+ ],
+ "preguntas": [
+  {
+   "id": "1TS01-F01",
+   "dif": "facil",
+   "ref": "1 Ts 1:1",
+   "pregunta": "¿Quiénes escriben la carta junto con Pablo?",
+   "explicacion": "Los tres saludan a la iglesia.",
+   "verificar": [
+    {
+     "ref": "1:1",
+     "contiene": [
+      "Pablo, Silvano y Timoteo, a la iglesia de los tesalonicenses"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "silvano timoteo",
+    "silvano y timoteo"
+   ],
+   "mostrar": "Silvano y Timoteo",
+   "conjunto": true
+  },
+  {
+   "id": "1TS01-F02",
+   "dif": "facil",
+   "ref": "1 Ts 1:1",
+   "pregunta": "¿A qué iglesia va dirigida la carta?",
+   "explicacion": "Está en Dios Padre y en Jesucristo.",
+   "verificar": [
+    {
+     "ref": "1:1",
+     "contiene": [
+      "a la iglesia de los tesalonicenses en Dios Padre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A la de los tesalonicenses",
+    "A la de los filipenses",
+    "A la de los colosenses",
+    "A la de los laodicenses"
+   ]
+  },
+  {
+   "id": "1TS01-F03",
+   "dif": "facil",
+   "ref": "1 Ts 1:2",
+   "pregunta": "¿Dónde hace Pablo memoria de los tesalonicenses?",
+   "explicacion": "Da siempre gracias por ellos.",
+   "verificar": [
+    {
+     "ref": "1:2",
+     "contiene": [
+      "haciendo memoria de vosotros en nuestras oraciones"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "en sus oraciones",
+    "oraciones",
+    "sus oraciones",
+    "en las oraciones",
+    "en la oracion"
+   ],
+   "mostrar": "En sus oraciones"
+  },
+  {
+   "id": "1TS01-F04",
+   "dif": "facil",
+   "ref": "1 Ts 1:3",
+   "pregunta": "¿De qué obra de los tesalonicenses se acuerda Pablo?",
+   "explicacion": "También de su amor y su esperanza.",
+   "verificar": [
+    {
+     "ref": "1:3",
+     "contiene": [
+      "de la obra de vuestra fe"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De la de su fe",
+    "De la de sus manos",
+    "De la de sus padres",
+    "De la de sus reyes"
+   ]
+  },
+  {
+   "id": "1TS01-F05",
+   "dif": "facil",
+   "ref": "1 Ts 1:5",
+   "pregunta": "¿Cómo llegó el evangelio, además de en palabras?",
+   "explicacion": "También en plena certidumbre.",
+   "verificar": [
+    {
+     "ref": "1:5",
+     "contiene": [
+      "sino también en poder, en el Espíritu Santo y en plena certidumbre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En poder y en el Espíritu Santo",
+    "En sueños y en visiones",
+    "En libros y en cartas",
+    "En secreto y de noche"
+   ]
+  },
+  {
+   "id": "1TS01-F06",
+   "dif": "facil",
+   "ref": "1 Ts 1:6",
+   "pregunta": "¿De quiénes vinieron a ser imitadores?",
+   "explicacion": "Recibieron la palabra en tribulación.",
+   "verificar": [
+    {
+     "ref": "1:6",
+     "contiene": [
+      "vosotros vinisteis a ser imitadores de nosotros y del Señor"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De los apóstoles y del Señor",
+    "De los griegos y romanos",
+    "De los reyes de Macedonia",
+    "De los ángeles"
+   ]
+  },
+  {
+   "id": "1TS01-F07",
+   "dif": "facil",
+   "ref": "1 Ts 1:6",
+   "pregunta": "¿Con qué recibieron la palabra en medio de la tribulación?",
+   "explicacion": "Era del Espíritu Santo.",
+   "verificar": [
+    {
+     "ref": "1:6",
+     "contiene": [
+      "en medio de gran tribulación, con gozo del Espíritu Santo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "con gozo",
+    "gozo",
+    "con gozo del espiritu santo",
+    "gozo del espiritu santo"
+   ],
+   "mostrar": "Con gozo"
+  },
+  {
+   "id": "1TS01-F08",
+   "dif": "facil",
+   "ref": "1 Ts 1:7",
+   "pregunta": "¿Qué han sido los tesalonicenses para otros creyentes?",
+   "explicacion": "Llegó a regiones enteras.",
+   "verificar": [
+    {
+     "ref": "1:7",
+     "contiene": [
+      "habéis sido ejemplo a todos los de Macedonia y de Acaya"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ejemplo",
+    "un ejemplo"
+   ],
+   "mostrar": "Ejemplo"
+  },
+  {
+   "id": "1TS01-F09",
+   "dif": "facil",
+   "ref": "1 Ts 1:8",
+   "pregunta": "¿Qué ha sido divulgado partiendo de los tesalonicenses?",
+   "explicacion": "Su fe se conoce en todo lugar.",
+   "verificar": [
+    {
+     "ref": "1:8",
+     "contiene": [
+      "partiendo de vosotros ha sido divulgada la palabra del Señor"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La palabra del Señor",
+    "La carta de Pedro",
+    "El censo de César",
+    "La ley de los griegos"
+   ]
+  },
+  {
+   "id": "1TS01-F10",
+   "dif": "facil",
+   "ref": "1 Ts 1:9",
+   "pregunta": "¿De qué se convirtieron a Dios?",
+   "explicacion": "Ahora sirven al Dios vivo.",
+   "verificar": [
+    {
+     "ref": "1:9",
+     "contiene": [
+      "cómo os convertisteis de los ídolos a Dios"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "de los idolos",
+    "los idolos",
+    "idolos"
+   ],
+   "mostrar": "De los ídolos"
+  },
+  {
+   "id": "1TS01-F11",
+   "dif": "facil",
+   "ref": "1 Ts 1:9",
+   "pregunta": "¿Cómo es el Dios al que sirven?",
+   "explicacion": "Se contrapone a los ídolos.",
+   "verificar": [
+    {
+     "ref": "1:9",
+     "contiene": [
+      "para servir al Dios vivo y verdadero"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Vivo y verdadero",
+    "Lejano y callado",
+    "Joven y fuerte",
+    "Nuevo y extraño"
+   ]
+  },
+  {
+   "id": "1TS01-F12",
+   "dif": "facil",
+   "ref": "1 Ts 1:10",
+   "pregunta": "¿De dónde esperan los creyentes a Jesús?",
+   "explicacion": "Dios lo resucitó de los muertos.",
+   "verificar": [
+    {
+     "ref": "1:10",
+     "contiene": [
+      "y esperar de los cielos a su Hijo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "de los cielos",
+    "los cielos",
+    "cielos",
+    "del cielo",
+    "el cielo"
+   ],
+   "mostrar": "De los cielos"
+  },
+  {
+   "id": "1TS01-D01",
+   "dif": "dificil",
+   "ref": "1 Ts 1:3",
+   "pregunta": "¿De qué se acuerda Pablo, además de la obra de la fe y la constancia en la esperanza?",
+   "explicacion": "Reúne fe, amor y esperanza.",
+   "verificar": [
+    {
+     "ref": "1:3",
+     "contiene": [
+      "del trabajo de vuestro amor"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Del trabajo de su amor",
+    "Del número de sus hijos",
+    "De la belleza de su ciudad",
+    "De la fuerza de su voz"
+   ]
+  },
+  {
+   "id": "1TS01-D02",
+   "dif": "dificil",
+   "ref": "1 Ts 1:3",
+   "pregunta": "¿En qué eran constantes los tesalonicenses?",
+   "explicacion": "Era en el Señor Jesucristo.",
+   "verificar": [
+    {
+     "ref": "1:3",
+     "contiene": [
+      "de vuestra constancia en la esperanza en nuestro Señor Jesucristo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "en la esperanza",
+    "esperanza",
+    "la esperanza"
+   ],
+   "mostrar": "En la esperanza"
+  },
+  {
+   "id": "1TS01-D03",
+   "dif": "dificil",
+   "ref": "1 Ts 1:4",
+   "pregunta": "¿Qué conocen Pablo y los suyos de estos hermanos?",
+   "explicacion": "Los llama amados de Dios.",
+   "verificar": [
+    {
+     "ref": "1:4",
+     "contiene": [
+      "Porque conocemos, hermanos amados de Dios, vuestra elección"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "su eleccion",
+    "eleccion",
+    "la eleccion"
+   ],
+   "mostrar": "Su elección"
+  },
+  {
+   "id": "1TS01-D04",
+   "dif": "dificil",
+   "ref": "1 Ts 1:5",
+   "pregunta": "¿Cómo era la certidumbre con que llegó el evangelio?",
+   "explicacion": "Se une al poder y al Espíritu.",
+   "verificar": [
+    {
+     "ref": "1:5",
+     "contiene": [
+      "en el Espíritu Santo y en plena certidumbre"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "plena"
+   ],
+   "mostrar": "Plena"
+  },
+  {
+   "id": "1TS01-D05",
+   "dif": "dificil",
+   "ref": "1 Ts 1:7",
+   "pregunta": "¿De qué dos regiones eran los creyentes que los tenían por ejemplo?",
+   "explicacion": "Su fama fue aún más lejos.",
+   "verificar": [
+    {
+     "ref": "1:7",
+     "contiene": [
+      "ejemplo a todos los de Macedonia y de Acaya que han creído"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "macedonia acaya",
+    "macedonia y acaya"
+   ],
+   "mostrar": "Macedonia y Acaya",
+   "conjunto": true
+  },
+  {
+   "id": "1TS01-D06",
+   "dif": "dificil",
+   "ref": "1 Ts 1:8",
+   "pregunta": "¿Hasta dónde se ha extendido la fe en Dios de los tesalonicenses?",
+   "explicacion": "Pablo no necesita hablar de ella.",
+   "verificar": [
+    {
+     "ref": "1:8",
+     "contiene": [
+      "en todo lugar vuestra fe en Dios se ha extendido"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A todo lugar",
+    "Solo a Filipos",
+    "Hasta el Jordán",
+    "Hasta Damasco"
+   ]
+  },
+  {
+   "id": "1TS01-D07",
+   "dif": "dificil",
+   "ref": "1 Ts 1:8",
+   "pregunta": "¿De qué no tienen necesidad Pablo y los suyos?",
+   "explicacion": "Otros ya cuentan lo ocurrido.",
+   "verificar": [
+    {
+     "ref": "1:8",
+     "contiene": [
+      "nosotros no tenemos necesidad de hablar nada"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De hablar nada",
+    "De comer pan",
+    "De escribir más",
+    "De buscar casa"
+   ]
+  },
+  {
+   "id": "1TS01-D08",
+   "dif": "dificil",
+   "ref": "1 Ts 1:9",
+   "pregunta": "¿Qué cuentan los demás acerca de Pablo y los tesalonicenses?",
+   "explicacion": "La noticia corría por todas partes.",
+   "verificar": [
+    {
+     "ref": "1:9",
+     "contiene": [
+      "cuentan de nosotros la manera en que nos recibisteis"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cómo lo recibieron",
+    "Cómo lo expulsaron",
+    "Cómo lo juzgaron",
+    "Cómo lo sanaron"
+   ]
+  },
+  {
+   "id": "1TS01-D09",
+   "dif": "dificil",
+   "ref": "1 Ts 1:10",
+   "pregunta": "¿De qué nos libra Jesús?",
+   "explicacion": "Con esta idea acaba el capítulo.",
+   "verificar": [
+    {
+     "ref": "1:10",
+     "contiene": [
+      "a Jesús, quien nos libra de la ira venidera"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "de la ira venidera",
+    "la ira venidera",
+    "ira venidera",
+    "de la ira",
+    "la ira",
+    "ira"
+   ],
+   "mostrar": "De la ira venidera"
+  },
+  {
+   "id": "1TS01-D10",
+   "dif": "dificil",
+   "ref": "1 Ts 1:10",
+   "pregunta": "¿Qué hizo Dios con su Hijo, a quien esperan?",
+   "explicacion": "Por eso lo esperan de los cielos.",
+   "verificar": [
+    {
+     "ref": "1:10",
+     "contiene": [
+      "a su Hijo, al cual resucitó de los muertos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo resucitó de los muertos",
+    "Lo envió a Macedonia",
+    "Lo ocultó en Egipto",
+    "Lo hizo rey de Roma"
+   ]
+  }
+ ]
+}
