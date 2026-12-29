@@ -1,0 +1,768 @@
+{
+ "libro": "Tito",
+ "nivel": "Tito 1",
+ "titulo": "Encargos para Tito",
+ "capitulos": [
+  1
+ ],
+ "preguntas": [
+  {
+   "id": "TIT01-F01",
+   "dif": "facil",
+   "ref": "Tit 1:1",
+   "pregunta": "¿De quién se presenta Pablo como apóstol?",
+   "explicacion": "También se llama siervo de Dios.",
+   "verificar": [
+    {
+     "ref": "1:1",
+     "contiene": [
+      "siervo de Dios y apóstol de Jesucristo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "de jesucristo",
+    "jesucristo",
+    "de cristo",
+    "cristo",
+    "de jesus",
+    "jesus",
+    "de cristo jesus",
+    "cristo jesus"
+   ],
+   "mostrar": "De Jesucristo"
+  },
+  {
+   "id": "TIT01-F02",
+   "dif": "facil",
+   "ref": "Tit 1:2",
+   "pregunta": "¿Qué prometió Dios desde antes del principio de los siglos?",
+   "explicacion": "Pablo escribe con esa esperanza.",
+   "verificar": [
+    {
+     "ref": "1:2",
+     "contiene": [
+      "la esperanza de la vida eterna, la cual Dios, que no miente, prometió"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "la vida eterna",
+    "vida eterna"
+   ],
+   "mostrar": "La vida eterna"
+  },
+  {
+   "id": "TIT01-F03",
+   "dif": "facil",
+   "ref": "Tit 1:3",
+   "pregunta": "¿Por medio de qué manifestó Dios su palabra a su debido tiempo?",
+   "explicacion": "Le fue encomendada a Pablo.",
+   "verificar": [
+    {
+     "ref": "1:3",
+     "contiene": [
+      "manifestó su palabra por medio de la predicación"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De la predicación",
+    "De los sueños",
+    "De los ángeles",
+    "De los milagros"
+   ]
+  },
+  {
+   "id": "TIT01-F04",
+   "dif": "facil",
+   "ref": "Tit 1:4",
+   "pregunta": "¿Cómo llama Pablo a Tito?",
+   "explicacion": "Así lo saluda al comenzar la carta.",
+   "verificar": [
+    {
+     "ref": "1:4",
+     "contiene": [
+      "a Tito, verdadero hijo en la común fe"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Verdadero hijo en la común fe",
+    "Compañero en las prisiones",
+    "Fiel siervo en el Señor",
+    "Amado hermano en la carne"
+   ]
+  },
+  {
+   "id": "TIT01-F05",
+   "dif": "facil",
+   "ref": "Tit 1:5",
+   "pregunta": "¿Dónde dejó Pablo a Tito?",
+   "explicacion": "Tenía una tarea pendiente allí.",
+   "verificar": [
+    {
+     "ref": "1:5",
+     "contiene": [
+      "Por esta causa te dejé en Creta"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "en creta",
+    "creta"
+   ],
+   "mostrar": "En Creta"
+  },
+  {
+   "id": "TIT01-F06",
+   "dif": "facil",
+   "ref": "Tit 1:5",
+   "pregunta": "¿Dónde debía Tito establecer ancianos?",
+   "explicacion": "Pablo se lo había mandado.",
+   "verificar": [
+    {
+     "ref": "1:5",
+     "contiene": [
+      "establecieses ancianos en cada ciudad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En cada ciudad",
+    "En cada sinagoga",
+    "En cada familia",
+    "En cada puerto"
+   ]
+  },
+  {
+   "id": "TIT01-F07",
+   "dif": "facil",
+   "ref": "Tit 1:6",
+   "pregunta": "¿Cómo ha de ser el anciano, además de marido de una sola mujer?",
+   "explicacion": "Lo mismo se pide después al obispo.",
+   "verificar": [
+    {
+     "ref": "1:6",
+     "contiene": [
+      "el que fuere irreprensible, marido de una sola mujer"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Irreprensible",
+    "Adinerado",
+    "Elocuente",
+    "Extranjero"
+   ]
+  },
+  {
+   "id": "TIT01-F08",
+   "dif": "facil",
+   "ref": "Tit 1:6",
+   "pregunta": "¿Cómo deben ser los hijos del anciano?",
+   "explicacion": "Pablo mira también la familia del anciano.",
+   "verificar": [
+    {
+     "ref": "1:6",
+     "contiene": [
+      "tenga hijos creyentes"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "creyentes",
+    "hijos creyentes"
+   ],
+   "mostrar": "Creyentes"
+  },
+  {
+   "id": "TIT01-F09",
+   "dif": "facil",
+   "ref": "Tit 1:7",
+   "pregunta": "¿De quién es administrador el obispo?",
+   "explicacion": "Tiene a su cargo algo que no es suyo.",
+   "verificar": [
+    {
+     "ref": "1:7",
+     "contiene": [
+      "el obispo sea irreprensible, como administrador de Dios"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "de dios",
+    "dios"
+   ],
+   "mostrar": "De Dios"
+  },
+  {
+   "id": "TIT01-F10",
+   "dif": "facil",
+   "ref": "Tit 1:7",
+   "pregunta": "¿A qué bebida no debe ser dado el obispo?",
+   "explicacion": "Está en la lista de lo que no debe ser.",
+   "verificar": [
+    {
+     "ref": "1:7",
+     "contiene": [
+      "no dado al vino"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "al vino",
+    "vino",
+    "el vino"
+   ],
+   "mostrar": "Al vino"
+  },
+  {
+   "id": "TIT01-F11",
+   "dif": "facil",
+   "ref": "Tit 1:9",
+   "pregunta": "¿Con qué clase de enseñanza debe exhortar el obispo?",
+   "explicacion": "Para ello retiene lo que le ha sido enseñado.",
+   "verificar": [
+    {
+     "ref": "1:9",
+     "contiene": [
+      "exhortar con sana enseñanza"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sana",
+    "con sana ensenanza",
+    "sana ensenanza",
+    "con sana",
+    "con ensenanza sana",
+    "ensenanza sana"
+   ],
+   "mostrar": "Con sana enseñanza"
+  },
+  {
+   "id": "TIT01-F12",
+   "dif": "facil",
+   "ref": "Tit 1:11",
+   "pregunta": "¿Por qué motivo enseñan los contumaces lo que no conviene?",
+   "explicacion": "Causan daño con lo que enseñan.",
+   "verificar": [
+    {
+     "ref": "1:11",
+     "contiene": [
+      "enseñando por ganancia deshonesta lo que no conviene"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por ganancia deshonesta",
+    "Por temor a los judíos",
+    "Por envidia de Tito",
+    "Por orden de los gobernantes"
+   ]
+  },
+  {
+   "id": "TIT01-F13",
+   "dif": "facil",
+   "ref": "Tit 1:12",
+   "pregunta": "¿Qué dijo de su propio pueblo el profeta que cita Pablo?",
+   "explicacion": "Pablo da por verdadero ese testimonio.",
+   "verificar": [
+    {
+     "ref": "1:12",
+     "contiene": [
+      "su propio profeta, dijo: Los cretenses, siempre mentirosos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que eran siempre mentirosos",
+    "Que eran siempre valientes",
+    "Que eran siempre extranjeros",
+    "Que eran siempre hospedadores"
+   ]
+  },
+  {
+   "id": "TIT01-F14",
+   "dif": "facil",
+   "ref": "Tit 1:13",
+   "pregunta": "¿Cómo debe Tito reprender a los engañadores?",
+   "explicacion": "Pablo da antes por verdadero el testimonio sobre ellos.",
+   "verificar": [
+    {
+     "ref": "1:13",
+     "contiene": [
+      "repréndelos duramente"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "duramente",
+    "con dureza"
+   ],
+   "mostrar": "Duramente"
+  },
+  {
+   "id": "TIT01-F15",
+   "dif": "facil",
+   "ref": "Tit 1:15",
+   "pregunta": "¿Qué les es puro a los corrompidos e incrédulos?",
+   "explicacion": "Con los puros ocurre lo contrario.",
+   "verificar": [
+    {
+     "ref": "1:15",
+     "contiene": [
+      "para los corrompidos e incrédulos nada les es puro"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "nada",
+    "ninguna cosa"
+   ],
+   "mostrar": "Nada"
+  },
+  {
+   "id": "TIT01-F16",
+   "dif": "facil",
+   "ref": "Tit 1:16",
+   "pregunta": "¿Con qué niegan a Dios los que profesan conocerlo?",
+   "explicacion": "Dicen una cosa y muestran otra.",
+   "verificar": [
+    {
+     "ref": "1:16",
+     "contiene": [
+      "Profesan conocer a Dios, pero con los hechos lo niegan"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "con los hechos",
+    "los hechos",
+    "hechos",
+    "con hechos",
+    "con sus hechos",
+    "sus hechos"
+   ],
+   "mostrar": "Con los hechos"
+  },
+  {
+   "id": "TIT01-D01",
+   "dif": "dificil",
+   "ref": "Tit 1:2",
+   "pregunta": "¿Cómo describe Pablo a Dios al hablar de su promesa?",
+   "explicacion": "Lo dice en el saludo de la carta.",
+   "verificar": [
+    {
+     "ref": "1:2",
+     "contiene": [
+      "Dios, que no miente, prometió"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como el que no miente",
+    "Como el que no duerme",
+    "Como el que no se cansa",
+    "Como el que no tarda"
+   ]
+  },
+  {
+   "id": "TIT01-D02",
+   "dif": "dificil",
+   "ref": "Tit 1:3",
+   "pregunta": "¿Por mandato de quién recibió Pablo su encargo?",
+   "explicacion": "Lo explica antes de saludar a Tito.",
+   "verificar": [
+    {
+     "ref": "1:3",
+     "contiene": [
+      "me fue encomendada por mandato de Dios nuestro Salvador"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Dios nuestro Salvador",
+    "De los apóstoles de Jerusalén",
+    "De la iglesia de Antioquía",
+    "De los ancianos de Efeso"
+   ]
+  },
+  {
+   "id": "TIT01-D03",
+   "dif": "dificil",
+   "ref": "Tit 1:4",
+   "pregunta": "¿Qué desea Pablo a Tito, además de gracia y paz?",
+   "explicacion": "Vienen de Dios Padre y del Señor Jesucristo.",
+   "verificar": [
+    {
+     "ref": "1:4",
+     "contiene": [
+      "Gracia, misericordia y paz"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "misericordia",
+    "la misericordia"
+   ],
+   "mostrar": "Misericordia"
+  },
+  {
+   "id": "TIT01-D04",
+   "dif": "dificil",
+   "ref": "Tit 1:5",
+   "pregunta": "¿Qué debía corregir Tito?",
+   "explicacion": "Para eso lo dejó Pablo allí.",
+   "verificar": [
+    {
+     "ref": "1:5",
+     "contiene": [
+      "para que corrigieses lo deficiente"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "lo deficiente",
+    "deficiente"
+   ],
+   "mostrar": "Lo deficiente"
+  },
+  {
+   "id": "TIT01-D05",
+   "dif": "dificil",
+   "ref": "Tit 1:6",
+   "pregunta": "¿De qué no deben estar acusados los hijos del anciano, además de rebeldía?",
+   "explicacion": "Pablo pone dos acusaciones que hay que evitar.",
+   "verificar": [
+    {
+     "ref": "1:6",
+     "contiene": [
+      "que no estén acusados de disolución ni de rebeldía"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "de disolucion",
+    "disolucion"
+   ],
+   "mostrar": "De disolución"
+  },
+  {
+   "id": "TIT01-D06",
+   "dif": "dificil",
+   "ref": "Tit 1:7",
+   "pregunta": "¿Cuál de estas cosas no debe ser el obispo, según Pablo?",
+   "explicacion": "Está en una lista de defectos que debe evitar.",
+   "verificar": [
+    {
+     "ref": "1:7",
+     "contiene": [
+      "no soberbio, no iracundo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Iracundo",
+    "Extranjero",
+    "Artesano",
+    "Recaudador"
+   ]
+  },
+  {
+   "id": "TIT01-D07",
+   "dif": "dificil",
+   "ref": "Tit 1:8",
+   "pregunta": "¿De qué debe ser amante el obispo?",
+   "explicacion": "Es una de las cualidades que sí debe tener.",
+   "verificar": [
+    {
+     "ref": "1:8",
+     "contiene": [
+      "amante de lo bueno"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "de lo bueno",
+    "lo bueno",
+    "bueno",
+    "del bien",
+    "el bien"
+   ],
+   "mostrar": "De lo bueno"
+  },
+  {
+   "id": "TIT01-D08",
+   "dif": "dificil",
+   "ref": "Tit 1:8",
+   "pregunta": "¿De quién debe ser dueño el obispo?",
+   "explicacion": "Con esto acaba una lista de cualidades.",
+   "verificar": [
+    {
+     "ref": "1:8",
+     "contiene": [
+      "justo, santo, dueño de sí mismo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "de si mismo",
+    "si mismo",
+    "de el mismo"
+   ],
+   "mostrar": "De sí mismo"
+  },
+  {
+   "id": "TIT01-D09",
+   "dif": "dificil",
+   "ref": "Tit 1:9",
+   "pregunta": "¿De qué debe ser retenedor el obispo?",
+   "explicacion": "Debe conservarla tal como fue enseñada.",
+   "verificar": [
+    {
+     "ref": "1:9",
+     "contiene": [
+      "retenedor de la palabra fiel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De la palabra fiel",
+    "De las ofrendas santas",
+    "De los libros antiguos",
+    "De las costumbres judías"
+   ]
+  },
+  {
+   "id": "TIT01-D10",
+   "dif": "dificil",
+   "ref": "Tit 1:9",
+   "pregunta": "¿A quiénes debe poder convencer el obispo?",
+   "explicacion": "Necesita estar firme en lo enseñado.",
+   "verificar": [
+    {
+     "ref": "1:9",
+     "contiene": [
+      "convencer a los que contradicen"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los que contradicen",
+    "A los que gobiernan",
+    "A los que tienen riquezas",
+    "A los que están de viaje"
+   ]
+  },
+  {
+   "id": "TIT01-D11",
+   "dif": "dificil",
+   "ref": "Tit 1:10",
+   "pregunta": "¿De qué grupo son, mayormente, los habladores de vanidades?",
+   "explicacion": "Pablo dice que son muchos.",
+   "verificar": [
+    {
+     "ref": "1:10",
+     "contiene": [
+      "habladores de vanidades y engañadores, mayormente los de la circuncisión"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De la circuncisión",
+    "De los saduceos",
+    "De los estoicos",
+    "De los samaritanos"
+   ]
+  },
+  {
+   "id": "TIT01-D12",
+   "dif": "dificil",
+   "ref": "Tit 1:11",
+   "pregunta": "¿Qué es preciso hacer con los contumaces y habladores de vanidades?",
+   "explicacion": "Su enseñanza hacía daño.",
+   "verificar": [
+    {
+     "ref": "1:11",
+     "contiene": [
+      "a los cuales es preciso tapar la boca"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Taparles la boca",
+    "Echarlos de la ciudad",
+    "Entregarlos a los jueces",
+    "Quitarles los bienes"
+   ]
+  },
+  {
+   "id": "TIT01-D13",
+   "dif": "dificil",
+   "ref": "Tit 1:11",
+   "pregunta": "¿Qué trastornan los contumaces con lo que enseñan?",
+   "explicacion": "Pablo muestra así el alcance del daño.",
+   "verificar": [
+    {
+     "ref": "1:11",
+     "contiene": [
+      "que trastornan casas enteras"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "casas enteras",
+    "casas",
+    "las casas",
+    "las casas enteras"
+   ],
+   "mostrar": "Casas enteras"
+  },
+  {
+   "id": "TIT01-D14",
+   "dif": "dificil",
+   "ref": "Tit 1:12",
+   "pregunta": "¿Qué clase de glotones menciona el profeta que cita Pablo?",
+   "explicacion": "Lo dice de su propio pueblo.",
+   "verificar": [
+    {
+     "ref": "1:12",
+     "contiene": [
+      "malas bestias, glotones ociosos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ociosos",
+    "glotones ociosos"
+   ],
+   "mostrar": "Ociosos"
+  },
+  {
+   "id": "TIT01-D15",
+   "dif": "dificil",
+   "ref": "Tit 1:13",
+   "pregunta": "¿Para qué debe Tito reprender a los engañadores?",
+   "explicacion": "La reprensión busca su bien.",
+   "verificar": [
+    {
+     "ref": "1:13",
+     "contiene": [
+      "para que sean sanos en la fe"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para que sean sanos en la fe",
+    "Para que salgan de la ciudad",
+    "Para que devuelvan lo ganado",
+    "Para que teman a los ancianos"
+   ]
+  },
+  {
+   "id": "TIT01-D16",
+   "dif": "dificil",
+   "ref": "Tit 1:14",
+   "pregunta": "¿Qué clase de fábulas no hay que atender?",
+   "explicacion": "Tampoco ciertos mandamientos de hombres.",
+   "verificar": [
+    {
+     "ref": "1:14",
+     "contiene": [
+      "no atendiendo a fábulas judaicas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "judaicas",
+    "fabulas judaicas",
+    "las judaicas",
+    "judias",
+    "fabulas judias"
+   ],
+   "mostrar": "Judaicas"
+  },
+  {
+   "id": "TIT01-D17",
+   "dif": "dificil",
+   "ref": "Tit 1:15",
+   "pregunta": "¿Qué dos cosas tienen corrompidas los incrédulos?",
+   "explicacion": "Pablo los menciona junto a los corrompidos.",
+   "verificar": [
+    {
+     "ref": "1:15",
+     "contiene": [
+      "hasta su mente y su conciencia están corrompidas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "mente conciencia",
+    "mente y conciencia",
+    "la mente y la conciencia",
+    "su mente y su conciencia",
+    "la mente la conciencia",
+    "su mente su conciencia"
+   ],
+   "mostrar": "La mente y la conciencia",
+   "conjunto": true
+  },
+  {
+   "id": "TIT01-D18",
+   "dif": "dificil",
+   "ref": "Tit 1:16",
+   "pregunta": "¿En cuanto a qué son reprobados los que profesan conocer a Dios y lo niegan?",
+   "explicacion": "Pablo los llama también abominables y rebeldes.",
+   "verificar": [
+    {
+     "ref": "1:16",
+     "contiene": [
+      "reprobados en cuanto a toda buena obra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A toda buena obra",
+    "A toda oración",
+    "A todo ayuno",
+    "A toda profecía"
+   ]
+  }
+ ]
+}

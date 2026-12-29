@@ -1,0 +1,634 @@
+{
+ "libro": "Tito",
+ "nivel": "Tito 2",
+ "titulo": "Consejos para cada edad",
+ "capitulos": [
+  2
+ ],
+ "preguntas": [
+  {
+   "id": "TIT02-F01",
+   "dif": "facil",
+   "ref": "Tit 2:1",
+   "pregunta": "¿Con qué debe estar de acuerdo lo que habla Tito?",
+   "explicacion": "Es el encargo que abre el capítulo.",
+   "verificar": [
+    {
+     "ref": "2:1",
+     "contiene": [
+      "habla lo que está de acuerdo con la sana doctrina"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con la sana doctrina",
+    "Con la ley de Moisés",
+    "Con la costumbre de Creta",
+    "Con el consejo de los ancianos"
+   ]
+  },
+  {
+   "id": "TIT02-F02",
+   "dif": "facil",
+   "ref": "Tit 2:2",
+   "pregunta": "¿A quiénes pide Pablo que sean sobrios, serios y prudentes?",
+   "explicacion": "Son el primer grupo que menciona.",
+   "verificar": [
+    {
+     "ref": "2:2",
+     "contiene": [
+      "Que los ancianos sean sobrios, serios, prudentes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los ancianos",
+    "A los siervos",
+    "A los gobernantes",
+    "A los extranjeros"
+   ]
+  },
+  {
+   "id": "TIT02-F03",
+   "dif": "facil",
+   "ref": "Tit 2:3",
+   "pregunta": "¿De qué no deben ser esclavas las ancianas?",
+   "explicacion": "Pablo quiere que enseñen con su ejemplo.",
+   "verificar": [
+    {
+     "ref": "2:3",
+     "contiene": [
+      "no esclavas del vino"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "del vino",
+    "vino",
+    "el vino",
+    "de vino"
+   ],
+   "mostrar": "Del vino"
+  },
+  {
+   "id": "TIT02-F04",
+   "dif": "facil",
+   "ref": "Tit 2:3",
+   "pregunta": "¿De qué deben ser maestras las ancianas?",
+   "explicacion": "Tienen una tarea de enseñanza.",
+   "verificar": [
+    {
+     "ref": "2:3",
+     "contiene": [
+      "maestras del bien"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "del bien",
+    "bien",
+    "el bien",
+    "de bien"
+   ],
+   "mostrar": "Del bien"
+  },
+  {
+   "id": "TIT02-F05",
+   "dif": "facil",
+   "ref": "Tit 2:5",
+   "pregunta": "¿Qué no debe ser blasfemado por la conducta de las mujeres jóvenes?",
+   "explicacion": "Es la razón que Pablo da a sus consejos para ellas.",
+   "verificar": [
+    {
+     "ref": "2:5",
+     "contiene": [
+      "para que la palabra de Dios no sea blasfemada"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La palabra de Dios",
+    "El templo de Dios",
+    "El nombre de Tito",
+    "El día de reposo"
+   ]
+  },
+  {
+   "id": "TIT02-F06",
+   "dif": "facil",
+   "ref": "Tit 2:6",
+   "pregunta": "¿Cómo deben ser los jóvenes, según lo que Tito ha de exhortarles?",
+   "explicacion": "A ellos les dedica un consejo muy breve.",
+   "verificar": [
+    {
+     "ref": "2:6",
+     "contiene": [
+      "Exhorta asimismo a los jóvenes a que sean prudentes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Prudentes",
+    "Valientes",
+    "Generosos",
+    "Hospitalarios"
+   ]
+  },
+  {
+   "id": "TIT02-F07",
+   "dif": "facil",
+   "ref": "Tit 2:7",
+   "pregunta": "¿De qué debe presentarse Tito como ejemplo?",
+   "explicacion": "Debe serlo en todo.",
+   "verificar": [
+    {
+     "ref": "2:7",
+     "contiene": [
+      "presentándote tú en todo como ejemplo de buenas obras"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De buenas obras",
+    "De largos ayunos",
+    "De grandes señales",
+    "De muchas ofrendas"
+   ]
+  },
+  {
+   "id": "TIT02-F08",
+   "dif": "facil",
+   "ref": "Tit 2:9",
+   "pregunta": "¿A quiénes pide Pablo que se sujeten los siervos?",
+   "explicacion": "Es parte de lo que Tito debe exhortarles.",
+   "verificar": [
+    {
+     "ref": "2:9",
+     "contiene": [
+      "Exhorta a los siervos a que se sujeten a sus amos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "a sus amos",
+    "sus amos",
+    "amos",
+    "a los amos",
+    "los amos"
+   ],
+   "mostrar": "A sus amos"
+  },
+  {
+   "id": "TIT02-F09",
+   "dif": "facil",
+   "ref": "Tit 2:11",
+   "pregunta": "¿Qué se ha manifestado para salvación a todos los hombres?",
+   "explicacion": "También nos enseña cómo vivir.",
+   "verificar": [
+    {
+     "ref": "2:11",
+     "contiene": [
+      "la gracia de Dios se ha manifestado para salvación a todos los hombres"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La gracia de Dios",
+    "La ley de Dios",
+    "La ira de Dios",
+    "La voz de Dios"
+   ]
+  },
+  {
+   "id": "TIT02-F10",
+   "dif": "facil",
+   "ref": "Tit 2:13",
+   "pregunta": "¿De quién se aguarda la manifestación gloriosa?",
+   "explicacion": "Pablo lo llama nuestro gran Dios y Salvador.",
+   "verificar": [
+    {
+     "ref": "2:13",
+     "contiene": [
+      "la manifestación gloriosa de nuestro gran Dios y Salvador Jesucristo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Jesucristo",
+    "De los ángeles",
+    "De Elías",
+    "De Moisés"
+   ]
+  },
+  {
+   "id": "TIT02-F11",
+   "dif": "facil",
+   "ref": "Tit 2:14",
+   "pregunta": "¿Qué dio Jesucristo por nosotros?",
+   "explicacion": "Su entrega tenía un propósito.",
+   "verificar": [
+    {
+     "ref": "2:14",
+     "contiene": [
+      "quien se dio a sí mismo por nosotros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A sí mismo",
+    "Una ofrenda de oro",
+    "Un cordero sin mancha",
+    "Las tablas de la ley"
+   ]
+  },
+  {
+   "id": "TIT02-F12",
+   "dif": "facil",
+   "ref": "Tit 2:14",
+   "pregunta": "¿De qué quiso redimirnos Jesucristo?",
+   "explicacion": "Es uno de los dos propósitos que menciona Pablo.",
+   "verificar": [
+    {
+     "ref": "2:14",
+     "contiene": [
+      "para redimirnos de toda iniquidad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De toda iniquidad",
+    "De toda pobreza",
+    "De toda enfermedad",
+    "De toda ignorancia"
+   ]
+  },
+  {
+   "id": "TIT02-F13",
+   "dif": "facil",
+   "ref": "Tit 2:15",
+   "pregunta": "¿Cómo debe Tito exhortar y reprender?",
+   "explicacion": "Es el encargo que cierra el capítulo.",
+   "verificar": [
+    {
+     "ref": "2:15",
+     "contiene": [
+      "exhorta y reprende con toda autoridad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con toda autoridad",
+    "Con muchas lágrimas",
+    "Con palabras secretas",
+    "Con largos discursos"
+   ]
+  },
+  {
+   "id": "TIT02-D01",
+   "dif": "dificil",
+   "ref": "Tit 2:2",
+   "pregunta": "¿En qué tres cosas deben ser sanos los ancianos?",
+   "explicacion": "Completan la descripción de los ancianos.",
+   "verificar": [
+    {
+     "ref": "2:2",
+     "contiene": [
+      "sanos en la fe, en el amor, en la paciencia"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "fe amor paciencia",
+    "la fe el amor la paciencia",
+    "fe amor y paciencia",
+    "la fe el amor y la paciencia",
+    "en la fe en el amor en la paciencia",
+    "en la fe en el amor y en la paciencia"
+   ],
+   "mostrar": "Fe, amor y paciencia",
+   "conjunto": true
+  },
+  {
+   "id": "TIT02-D02",
+   "dif": "dificil",
+   "ref": "Tit 2:3",
+   "pregunta": "¿En qué deben ser reverentes las ancianas?",
+   "explicacion": "Es lo primero que Pablo pide para ellas.",
+   "verificar": [
+    {
+     "ref": "2:3",
+     "contiene": [
+      "Las ancianas asimismo sean reverentes en su porte"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En su porte",
+    "En su mesa",
+    "En su oración",
+    "En su canto"
+   ]
+  },
+  {
+   "id": "TIT02-D03",
+   "dif": "dificil",
+   "ref": "Tit 2:3",
+   "pregunta": "¿Cuál de estas cosas pide Pablo que no sean las ancianas?",
+   "explicacion": "Tiene que ver con lo que dicen de otros.",
+   "verificar": [
+    {
+     "ref": "2:3",
+     "contiene": [
+      "no calumniadoras"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Calumniadoras",
+    "Perezosas",
+    "Avaras",
+    "Orgullosas"
+   ]
+  },
+  {
+   "id": "TIT02-D04",
+   "dif": "dificil",
+   "ref": "Tit 2:4",
+   "pregunta": "¿A quiénes deben amar las mujeres jóvenes, según la enseñanza de las ancianas?",
+   "explicacion": "Pablo habla aquí de la vida en familia.",
+   "verificar": [
+    {
+     "ref": "2:4",
+     "contiene": [
+      "enseñen a las mujeres jóvenes a amar a sus maridos y a sus hijos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A sus maridos y a sus hijos",
+    "A sus padres y a sus hermanos",
+    "A sus vecinos y a sus parientes",
+    "A los pobres y a las viudas"
+   ]
+  },
+  {
+   "id": "TIT02-D05",
+   "dif": "dificil",
+   "ref": "Tit 2:7",
+   "pregunta": "¿En qué debe mostrar Tito integridad y seriedad?",
+   "explicacion": "Tito debe cuidar cómo instruye a otros.",
+   "verificar": [
+    {
+     "ref": "2:7",
+     "contiene": [
+      "en la enseñanza mostrando integridad, seriedad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En la enseñanza",
+    "En los negocios",
+    "En los viajes",
+    "En los ayunos"
+   ]
+  },
+  {
+   "id": "TIT02-D06",
+   "dif": "dificil",
+   "ref": "Tit 2:8",
+   "pregunta": "¿Cómo debe ser la palabra de Tito?",
+   "explicacion": "Así nadie podrá hablar mal con razón.",
+   "verificar": [
+    {
+     "ref": "2:8",
+     "contiene": [
+      "palabra sana e irreprochable"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sana e irreprochable",
+    "Breve y sencilla",
+    "Dulce y agradable",
+    "Firme y severa"
+   ]
+  },
+  {
+   "id": "TIT02-D07",
+   "dif": "dificil",
+   "ref": "Tit 2:8",
+   "pregunta": "¿Qué le ocurrirá al adversario ante la buena palabra de Tito?",
+   "explicacion": "No tendrá nada malo que decir.",
+   "verificar": [
+    {
+     "ref": "2:8",
+     "contiene": [
+      "de modo que el adversario se avergüence"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se avergonzará",
+    "Se convertirá",
+    "Se marchará",
+    "Se enfurecerá"
+   ]
+  },
+  {
+   "id": "TIT02-D08",
+   "dif": "dificil",
+   "ref": "Tit 2:9",
+   "pregunta": "¿Cuál de estas cosas pide Pablo que no sean los siervos?",
+   "explicacion": "En cambio, les pide que agraden en todo.",
+   "verificar": [
+    {
+     "ref": "2:9",
+     "contiene": [
+      "que no sean respondones"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Respondones",
+    "Chismosos",
+    "Codiciosos",
+    "Pendencieros"
+   ]
+  },
+  {
+   "id": "TIT02-D09",
+   "dif": "dificil",
+   "ref": "Tit 2:10",
+   "pregunta": "¿Cómo deben mostrarse los siervos en todo, en vez de defraudar?",
+   "explicacion": "Se refiere a su trato con los amos.",
+   "verificar": [
+    {
+     "ref": "2:10",
+     "contiene": [
+      "no defraudando, sino mostrándose fieles en todo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Fieles",
+    "Alegres",
+    "Callados",
+    "Agradecidos"
+   ]
+  },
+  {
+   "id": "TIT02-D10",
+   "dif": "dificil",
+   "ref": "Tit 2:10",
+   "pregunta": "¿Qué adornarán los siervos con su buena conducta?",
+   "explicacion": "Así lo expresa Pablo al terminar de hablar de ellos.",
+   "verificar": [
+    {
+     "ref": "2:10",
+     "contiene": [
+      "para que en todo adornen la doctrina de Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La doctrina de Dios",
+    "La casa de oración",
+    "La mesa del Señor",
+    "El nombre de Tito"
+   ]
+  },
+  {
+   "id": "TIT02-D11",
+   "dif": "dificil",
+   "ref": "Tit 2:12",
+   "pregunta": "¿A qué debemos renunciar, además de a los deseos mundanos?",
+   "explicacion": "Es parte de lo que se nos enseña para vivir en este siglo.",
+   "verificar": [
+    {
+     "ref": "2:12",
+     "contiene": [
+      "renunciando a la impiedad y a los deseos mundanos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "a la impiedad",
+    "la impiedad",
+    "impiedad"
+   ],
+   "mostrar": "A la impiedad"
+  },
+  {
+   "id": "TIT02-D12",
+   "dif": "dificil",
+   "ref": "Tit 2:12",
+   "pregunta": "¿De qué manera debemos vivir en este siglo?",
+   "explicacion": "Son tres palabras sobre el modo de vivir.",
+   "verificar": [
+    {
+     "ref": "2:12",
+     "contiene": [
+      "vivamos en este siglo sobria, justa y piadosamente"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sobria, justa y piadosamente",
+    "Alegre, libre y sencillamente",
+    "Oculta, pobre y calladamente",
+    "Sabia, rica y honradamente"
+   ]
+  },
+  {
+   "id": "TIT02-D13",
+   "dif": "dificil",
+   "ref": "Tit 2:13",
+   "pregunta": "¿Cómo llama Pablo a la esperanza que aguardamos?",
+   "explicacion": "La une a la manifestación gloriosa del Salvador.",
+   "verificar": [
+    {
+     "ref": "2:13",
+     "contiene": [
+      "aguardando la esperanza bienaventurada"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Bienaventurada",
+    "Incorruptible",
+    "Escondida",
+    "Inconmovible"
+   ]
+  },
+  {
+   "id": "TIT02-D14",
+   "dif": "dificil",
+   "ref": "Tit 2:14",
+   "pregunta": "¿Qué quiso Jesucristo purificar para sí?",
+   "explicacion": "Se entregó con ese propósito.",
+   "verificar": [
+    {
+     "ref": "2:14",
+     "contiene": [
+      "purificar para sí un pueblo propio"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un pueblo propio",
+    "Un templo nuevo",
+    "Una ciudad santa",
+    "Un altar eterno"
+   ]
+  },
+  {
+   "id": "TIT02-D15",
+   "dif": "dificil",
+   "ref": "Tit 2:15",
+   "pregunta": "¿Qué no debe hacer nadie con Tito, según Pablo?",
+   "explicacion": "Es la última frase del capítulo.",
+   "verificar": [
+    {
+     "ref": "2:15",
+     "contiene": [
+      "Nadie te menosprecie"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Menospreciarlo",
+    "Contradecirlo",
+    "Despedirlo",
+    "Interrumpirlo"
+   ]
+  }
+ ]
+}

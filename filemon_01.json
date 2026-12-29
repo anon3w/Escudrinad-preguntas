@@ -1,0 +1,820 @@
+{
+ "libro": "Filemón",
+ "nivel": "Filemón 1",
+ "titulo": "Ruego por Onésimo",
+ "capitulos": [
+  1
+ ],
+ "preguntas": [
+  {
+   "id": "FLM01-F01",
+   "dif": "facil",
+   "ref": "Flm 1:1",
+   "pregunta": "¿De quién se presenta Pablo como prisionero?",
+   "explicacion": "Así empieza la carta.",
+   "verificar": [
+    {
+     "ref": "1:1",
+     "contiene": [
+      "Pablo, prisionero de Jesucristo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "de jesucristo",
+    "jesucristo",
+    "de cristo",
+    "cristo",
+    "de cristo jesus",
+    "cristo jesus",
+    "de jesus",
+    "jesus"
+   ],
+   "mostrar": "De Jesucristo"
+  },
+  {
+   "id": "FLM01-F02",
+   "dif": "facil",
+   "ref": "Flm 1:1",
+   "pregunta": "¿Qué hermano aparece junto a Pablo como remitente de la carta?",
+   "explicacion": "Pablo lo llama hermano.",
+   "verificar": [
+    {
+     "ref": "1:1",
+     "contiene": [
+      "Pablo, prisionero de Jesucristo, y el hermano Timoteo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "timoteo",
+    "el hermano timoteo"
+   ],
+   "mostrar": "Timoteo"
+  },
+  {
+   "id": "FLM01-F03",
+   "dif": "facil",
+   "ref": "Flm 1:2",
+   "pregunta": "¿Qué hay en la casa de Filemón, según el saludo?",
+   "explicacion": "La carta también la saluda a ella.",
+   "verificar": [
+    {
+     "ref": "1:2",
+     "contiene": [
+      "a la iglesia que está en tu casa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Una iglesia",
+    "Una escuela",
+    "Una cárcel",
+    "Un mercado"
+   ]
+  },
+  {
+   "id": "FLM01-F04",
+   "dif": "facil",
+   "ref": "Flm 1:3",
+   "pregunta": "¿Qué desea Pablo a los destinatarios en el saludo, además de gracia?",
+   "explicacion": "Viene de Dios Padre y del Señor Jesucristo.",
+   "verificar": [
+    {
+     "ref": "1:3",
+     "contiene": [
+      "Gracia y paz a vosotros, de Dios nuestro Padre"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "paz",
+    "la paz"
+   ],
+   "mostrar": "Paz"
+  },
+  {
+   "id": "FLM01-F05",
+   "dif": "facil",
+   "ref": "Flm 1:4",
+   "pregunta": "¿Dónde hace Pablo siempre memoria de Filemón?",
+   "explicacion": "Al hacerlo da gracias a Dios.",
+   "verificar": [
+    {
+     "ref": "1:4",
+     "contiene": [
+      "haciendo siempre memoria de ti en mis oraciones"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En sus oraciones",
+    "En sus viajes",
+    "En sus juicios",
+    "En sus ayunos"
+   ]
+  },
+  {
+   "id": "FLM01-F06",
+   "dif": "facil",
+   "ref": "Flm 1:9",
+   "pregunta": "¿Por qué motivo prefiere Pablo rogar a Filemón?",
+   "explicacion": "Podría haberle hablado de otro modo.",
+   "verificar": [
+    {
+     "ref": "1:9",
+     "contiene": [
+      "más bien te ruego por amor"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "por amor",
+    "amor",
+    "por el amor"
+   ],
+   "mostrar": "Por amor"
+  },
+  {
+   "id": "FLM01-F07",
+   "dif": "facil",
+   "ref": "Flm 1:10",
+   "pregunta": "¿Cómo llama Pablo a Onésimo al rogar por él?",
+   "explicacion": "El cariño de Pablo por él es grande.",
+   "verificar": [
+    {
+     "ref": "1:10",
+     "contiene": [
+      "te ruego por mi hijo Onésimo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su hijo",
+    "Su maestro",
+    "Su discípulo",
+    "Su vecino"
+   ]
+  },
+  {
+   "id": "FLM01-F08",
+   "dif": "facil",
+   "ref": "Flm 1:11",
+   "pregunta": "¿Cómo le fue Onésimo a Filemón en otro tiempo?",
+   "explicacion": "Pablo dice que ahora ha cambiado.",
+   "verificar": [
+    {
+     "ref": "1:11",
+     "contiene": [
+      "en otro tiempo te fue inútil"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Inútil",
+    "Infiel",
+    "Rebelde",
+    "Desconocido"
+   ]
+  },
+  {
+   "id": "FLM01-F09",
+   "dif": "facil",
+   "ref": "Flm 1:12",
+   "pregunta": "¿Qué hace Pablo con Onésimo?",
+   "explicacion": "La carta pide que se le reciba bien.",
+   "verificar": [
+    {
+     "ref": "1:12",
+     "contiene": [
+      "el cual vuelvo a enviarte"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo envía de vuelta a Filemón",
+    "Lo envía a la iglesia de Roma",
+    "Lo deja al cuidado de Timoteo",
+    "Lo entrega a las autoridades"
+   ]
+  },
+  {
+   "id": "FLM01-F10",
+   "dif": "facil",
+   "ref": "Flm 1:13",
+   "pregunta": "¿Qué habría querido Pablo hacer con Onésimo?",
+   "explicacion": "Le habría servido en sus prisiones.",
+   "verificar": [
+    {
+     "ref": "1:13",
+     "contiene": [
+      "Yo quisiera retenerle conmigo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Retenerle consigo",
+    "Nombrarle anciano",
+    "Enviarle a Creta",
+    "Llevarle a Jerusalén"
+   ]
+  },
+  {
+   "id": "FLM01-F11",
+   "dif": "facil",
+   "ref": "Flm 1:15",
+   "pregunta": "¿Por cuánto tiempo recibiría Filemón a Onésimo tras haberse apartado de él?",
+   "explicacion": "Pablo piensa que quizá por eso se apartó.",
+   "verificar": [
+    {
+     "ref": "1:15",
+     "contiene": [
+      "para que le recibieses para siempre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para siempre",
+    "Hasta la Pascua",
+    "Por siete años",
+    "Hasta el invierno"
+   ]
+  },
+  {
+   "id": "FLM01-F12",
+   "dif": "facil",
+   "ref": "Flm 1:16",
+   "pregunta": "¿Cómo ha de recibir Filemón a Onésimo, ya no como esclavo?",
+   "explicacion": "Pablo dice que es más que esclavo.",
+   "verificar": [
+    {
+     "ref": "1:16",
+     "contiene": [
+      "no ya como esclavo",
+      "como hermano amado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como hermano amado",
+    "Como huésped ilustre",
+    "Como soldado fiel",
+    "Como maestro sabio"
+   ]
+  },
+  {
+   "id": "FLM01-F13",
+   "dif": "facil",
+   "ref": "Flm 1:17",
+   "pregunta": "¿Como a quién debe Filemón recibir a Onésimo?",
+   "explicacion": "Pablo lo pide dos veces en la carta.",
+   "verificar": [
+    {
+     "ref": "1:17",
+     "contiene": [
+      "recíbele como a mí mismo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como a Pablo mismo",
+    "Como a Timoteo",
+    "Como a un profeta",
+    "Como a un extranjero"
+   ]
+  },
+  {
+   "id": "FLM01-F14",
+   "dif": "facil",
+   "ref": "Flm 1:18",
+   "pregunta": "¿Qué debe hacer Filemón con lo que Onésimo le deba?",
+   "explicacion": "Vale también para cualquier daño causado.",
+   "verificar": [
+    {
+     "ref": "1:18",
+     "contiene": [
+      "o te debe, ponlo a mi cuenta"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ponerlo a la cuenta de Pablo",
+    "Cobrarlo con su trabajo",
+    "Pedirlo a la iglesia",
+    "Reclamarlo ante un juez"
+   ]
+  },
+  {
+   "id": "FLM01-F15",
+   "dif": "facil",
+   "ref": "Flm 1:19",
+   "pregunta": "¿Cómo dice Pablo que escribe a Filemón?",
+   "explicacion": "Da así su palabra personalmente.",
+   "verificar": [
+    {
+     "ref": "1:19",
+     "contiene": [
+      "Yo Pablo lo escribo de mi mano"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De su mano",
+    "Por mano de Timoteo",
+    "Por mano de Lucas",
+    "Por mano de Onésimo"
+   ]
+  },
+  {
+   "id": "FLM01-F16",
+   "dif": "facil",
+   "ref": "Flm 1:21",
+   "pregunta": "¿Cuánto sabe Pablo que hará Filemón?",
+   "explicacion": "Le escribe con plena confianza.",
+   "verificar": [
+    {
+     "ref": "1:21",
+     "contiene": [
+      "sabiendo que harás aun más de lo que te digo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Más de lo que le dice",
+    "Solo lo que le manda",
+    "La mitad de lo pedido",
+    "Menos de lo esperado"
+   ]
+  },
+  {
+   "id": "FLM01-F17",
+   "dif": "facil",
+   "ref": "Flm 1:22",
+   "pregunta": "¿Qué pide Pablo a Filemón que le prepare?",
+   "explicacion": "Espera poder ir con ellos.",
+   "verificar": [
+    {
+     "ref": "1:22",
+     "contiene": [
+      "Prepárame también alojamiento"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "alojamiento",
+    "un alojamiento",
+    "el alojamiento"
+   ],
+   "mostrar": "Alojamiento"
+  },
+  {
+   "id": "FLM01-F18",
+   "dif": "facil",
+   "ref": "Flm 1:25",
+   "pregunta": "¿Con qué desea Pablo que esté la gracia de Jesucristo, al despedirse?",
+   "explicacion": "Es la bendición final.",
+   "verificar": [
+    {
+     "ref": "1:25",
+     "contiene": [
+      "La gracia de nuestro Señor Jesucristo sea con vuestro espíritu"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con el espíritu de ellos",
+    "Con la casa de ellos",
+    "Con el trabajo de ellos",
+    "Con los hijos de ellos"
+   ]
+  },
+  {
+   "id": "FLM01-D01",
+   "dif": "dificil",
+   "ref": "Flm 1:1",
+   "pregunta": "¿Qué llama Pablo a Filemón en el saludo, además de amado?",
+   "explicacion": "Lo considera parte de su misma labor.",
+   "verificar": [
+    {
+     "ref": "1:1",
+     "contiene": [
+      "al amado Filemón, colaborador nuestro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Colaborador",
+    "Apóstol",
+    "Obispo",
+    "Diácono"
+   ]
+  },
+  {
+   "id": "FLM01-D02",
+   "dif": "dificil",
+   "ref": "Flm 1:2",
+   "pregunta": "¿Cómo se llama la amada hermana a la que saluda la carta?",
+   "explicacion": "Su nombre aparece justo después del de Filemón.",
+   "verificar": [
+    {
+     "ref": "1:2",
+     "contiene": [
+      "a la amada hermana Apia"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "apia"
+   ],
+   "mostrar": "Apia"
+  },
+  {
+   "id": "FLM01-D03",
+   "dif": "dificil",
+   "ref": "Flm 1:2",
+   "pregunta": "¿A quién llama Pablo «compañero de milicia»?",
+   "explicacion": "Es otro de los destinatarios del saludo.",
+   "verificar": [
+    {
+     "ref": "1:2",
+     "contiene": [
+      "a Arquipo nuestro compañero de milicia"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "a arquipo",
+    "arquipo"
+   ],
+   "mostrar": "A Arquipo"
+  },
+  {
+   "id": "FLM01-D04",
+   "dif": "dificil",
+   "ref": "Flm 1:5",
+   "pregunta": "¿Para con quiénes tiene Filemón amor y fe, además de hacia el Señor Jesús?",
+   "explicacion": "Pablo ha oído hablar de ello.",
+   "verificar": [
+    {
+     "ref": "1:5",
+     "contiene": [
+      "hacia el Señor Jesús, y para con todos los santos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para con todos los santos",
+    "Para con todos los gentiles",
+    "Para con todos los reyes",
+    "Para con todos los enfermos"
+   ]
+  },
+  {
+   "id": "FLM01-D05",
+   "dif": "dificil",
+   "ref": "Flm 1:7",
+   "pregunta": "¿Qué dos cosas tiene Pablo en el amor de Filemón?",
+   "explicacion": "Pablo le llama hermano al decírselo.",
+   "verificar": [
+    {
+     "ref": "1:7",
+     "contiene": [
+      "tenemos gran gozo y consolación en tu amor"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Gozo y consolación",
+    "Descanso y salud",
+    "Sabiduría y poder",
+    "Paciencia y dominio"
+   ]
+  },
+  {
+   "id": "FLM01-D06",
+   "dif": "dificil",
+   "ref": "Flm 1:7",
+   "pregunta": "¿Qué ha sido confortado por medio de Filemón?",
+   "explicacion": "Es un motivo de alegría para Pablo.",
+   "verificar": [
+    {
+     "ref": "1:7",
+     "contiene": [
+      "por ti, oh hermano, han sido confortados los corazones de los santos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los corazones de los santos",
+    "Las manos de los ancianos",
+    "Las casas de los pobres",
+    "Las almas de los presos"
+   ]
+  },
+  {
+   "id": "FLM01-D07",
+   "dif": "dificil",
+   "ref": "Flm 1:8",
+   "pregunta": "¿Para qué tenía Pablo mucha libertad en Cristo, respecto a Filemón?",
+   "explicacion": "Sin embargo, prefirió otro camino.",
+   "verificar": [
+    {
+     "ref": "1:8",
+     "contiene": [
+      "tengo mucha libertad en Cristo para mandarte lo que conviene"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para mandarle lo que conviene",
+    "Para cobrarle lo que debe",
+    "Para vivir en su casa",
+    "Para elegir a sus siervos"
+   ]
+  },
+  {
+   "id": "FLM01-D08",
+   "dif": "dificil",
+   "ref": "Flm 1:9",
+   "pregunta": "¿Qué dice Pablo de sí mismo, además de ser prisionero?",
+   "explicacion": "Lo menciona al hacer su ruego.",
+   "verificar": [
+    {
+     "ref": "1:9",
+     "contiene": [
+      "Pablo ya anciano"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que ya es anciano",
+    "Que está enfermo",
+    "Que es extranjero",
+    "Que vive en pobreza"
+   ]
+  },
+  {
+   "id": "FLM01-D09",
+   "dif": "dificil",
+   "ref": "Flm 1:13",
+   "pregunta": "¿En lugar de quién habría servido Onésimo a Pablo?",
+   "explicacion": "Pablo habría recibido así su ayuda.",
+   "verificar": [
+    {
+     "ref": "1:13",
+     "contiene": [
+      "para que en lugar tuyo me sirviese"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Filemón",
+    "De Timoteo",
+    "De Arquipo",
+    "De Epafras"
+   ]
+  },
+  {
+   "id": "FLM01-D10",
+   "dif": "dificil",
+   "ref": "Flm 1:13",
+   "pregunta": "¿Por qué causa está Pablo en prisiones, según dice al hablar de Onésimo?",
+   "explicacion": "En ellas le habría servido Onésimo.",
+   "verificar": [
+    {
+     "ref": "1:13",
+     "contiene": [
+      "me sirviese en mis prisiones por el evangelio"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por el evangelio",
+    "Por una deuda",
+    "Por un tumulto",
+    "Por un robo"
+   ]
+  },
+  {
+   "id": "FLM01-D11",
+   "dif": "dificil",
+   "ref": "Flm 1:14",
+   "pregunta": "¿Sin qué no quiso Pablo hacer nada?",
+   "explicacion": "Hablaba de quedarse con Onésimo.",
+   "verificar": [
+    {
+     "ref": "1:14",
+     "contiene": [
+      "nada quise hacer sin tu consentimiento"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sin el consentimiento de Filemón",
+    "Sin la ayuda de Timoteo",
+    "Sin la aprobación de la iglesia",
+    "Sin el permiso de las autoridades"
+   ]
+  },
+  {
+   "id": "FLM01-D12",
+   "dif": "dificil",
+   "ref": "Flm 1:14",
+   "pregunta": "¿Cómo quería Pablo que fuese el favor de Filemón, y no como de necesidad?",
+   "explicacion": "No quería forzar su decisión.",
+   "verificar": [
+    {
+     "ref": "1:14",
+     "contiene": [
+      "no fuese como de necesidad, sino voluntario"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "voluntario"
+   ],
+   "mostrar": "Voluntario"
+  },
+  {
+   "id": "FLM01-D13",
+   "dif": "dificil",
+   "ref": "Flm 1:15",
+   "pregunta": "¿Por cuánto tiempo se apartó Onésimo de Filemón?",
+   "explicacion": "Pablo no precisa cuánto fue.",
+   "verificar": [
+    {
+     "ref": "1:15",
+     "contiene": [
+      "se apartó de ti por algún tiempo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por algún tiempo",
+    "Por cuarenta días",
+    "Por siete años",
+    "Por una noche"
+   ]
+  },
+  {
+   "id": "FLM01-D14",
+   "dif": "dificil",
+   "ref": "Flm 1:17",
+   "pregunta": "«Si me tienes por…», escribe Pablo al pedir que se reciba a Onésimo. ¿Cómo sigue la frase?",
+   "explicacion": "Apela a la relación que hay entre ambos.",
+   "verificar": [
+    {
+     "ref": "1:17",
+     "contiene": [
+      "si me tienes por compañero, recíbele"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Compañero",
+    "Maestro",
+    "Padre",
+    "Apóstol"
+   ]
+  },
+  {
+   "id": "FLM01-D15",
+   "dif": "dificil",
+   "ref": "Flm 1:19",
+   "pregunta": "¿Qué le debe Filemón a Pablo?",
+   "explicacion": "Pablo lo recuerda como de pasada.",
+   "verificar": [
+    {
+     "ref": "1:19",
+     "contiene": [
+      "aun tú mismo te me debes también"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su propia persona",
+    "Una suma de dinero",
+    "Un año de trabajo",
+    "El precio de un esclavo"
+   ]
+  },
+  {
+   "id": "FLM01-D16",
+   "dif": "dificil",
+   "ref": "Flm 1:21",
+   "pregunta": "¿En qué confía Pablo al escribir a Filemón?",
+   "explicacion": "Está seguro de cómo responderá.",
+   "verificar": [
+    {
+     "ref": "1:21",
+     "contiene": [
+      "Te he escrito confiando en tu obediencia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En su obediencia",
+    "En su riqueza",
+    "En su sabiduría",
+    "En su memoria"
+   ]
+  },
+  {
+   "id": "FLM01-D17",
+   "dif": "dificil",
+   "ref": "Flm 1:22",
+   "pregunta": "¿Por medio de qué espera Pablo ser concedido a Filemón y a los suyos?",
+   "explicacion": "Tiene la esperanza de visitarlos.",
+   "verificar": [
+    {
+     "ref": "1:22",
+     "contiene": [
+      "espero que por vuestras oraciones os seré concedido"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De las oraciones de ellos",
+    "De las cartas de Timoteo",
+    "De las ofrendas de ellos",
+    "De los ruegos de Onésimo"
+   ]
+  },
+  {
+   "id": "FLM01-D18",
+   "dif": "dificil",
+   "ref": "Flm 1:23",
+   "pregunta": "¿A quién llama Pablo su compañero de prisiones?",
+   "explicacion": "Es el primero de los que envían saludos.",
+   "verificar": [
+    {
+     "ref": "1:23",
+     "contiene": [
+      "Te saludan Epafras, mi compañero de prisiones"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "a epafras",
+    "epafras"
+   ],
+   "mostrar": "A Epafras"
+  },
+  {
+   "id": "FLM01-D19",
+   "dif": "dificil",
+   "ref": "Flm 1:24",
+   "pregunta": "¿Qué colaborador de Pablo envía saludos, además de Marcos, Aristarco y Lucas?",
+   "explicacion": "Los cuatro aparecen juntos en la despedida.",
+   "verificar": [
+    {
+     "ref": "1:24",
+     "contiene": [
+      "Marcos, Aristarco, Demas y Lucas, mis colaboradores"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "demas"
+   ],
+   "mostrar": "Demas"
+  }
+ ]
+}

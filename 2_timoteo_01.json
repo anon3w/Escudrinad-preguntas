@@ -1,0 +1,773 @@
+{
+ "libro": "2 Timoteo",
+ "nivel": "2 Timoteo 1",
+ "titulo": "Aviva el fuego del don",
+ "capitulos": [
+  1
+ ],
+ "preguntas": [
+  {
+   "id": "2TI01-F01",
+   "dif": "facil",
+   "ref": "2 Ti 1:1",
+   "pregunta": "¿Por qué es Pablo apóstol de Jesucristo?",
+   "explicacion": "Así se presenta al empezar la carta.",
+   "verificar": [
+    {
+     "ref": "1:1",
+     "contiene": [
+      "Pablo, apóstol de Jesucristo por la voluntad de Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por la voluntad de Dios",
+    "Por la elección de los ancianos",
+    "Por el deseo de sus padres",
+    "Por el consejo de Timoteo"
+   ]
+  },
+  {
+   "id": "2TI01-F02",
+   "dif": "facil",
+   "ref": "2 Ti 1:2",
+   "pregunta": "¿Cómo llama Pablo a Timoteo en el saludo?",
+   "explicacion": "Muestra el cariño que le tiene.",
+   "verificar": [
+    {
+     "ref": "1:2",
+     "contiene": [
+      "a Timoteo, amado hijo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "amado hijo",
+    "hijo amado",
+    "hijo"
+   ],
+   "mostrar": "Amado hijo"
+  },
+  {
+   "id": "2TI01-F03",
+   "dif": "facil",
+   "ref": "2 Ti 1:4",
+   "pregunta": "¿De qué se acuerda Pablo cuando desea ver a Timoteo?",
+   "explicacion": "Lo dice al hablar de sus oraciones por él.",
+   "verificar": [
+    {
+     "ref": "1:4",
+     "contiene": [
+      "deseando verte, al acordarme de tus lágrimas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "de sus lagrimas",
+    "sus lagrimas",
+    "lagrimas",
+    "las lagrimas",
+    "de las lagrimas",
+    "las lagrimas de timoteo",
+    "de las lagrimas de timoteo"
+   ],
+   "mostrar": "De sus lágrimas"
+  },
+  {
+   "id": "2TI01-F04",
+   "dif": "facil",
+   "ref": "2 Ti 1:5",
+   "pregunta": "¿Cómo se llamaba la abuela de Timoteo?",
+   "explicacion": "Pablo alaba su fe.",
+   "verificar": [
+    {
+     "ref": "1:5",
+     "contiene": [
+      "en tu abuela Loida"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "loida"
+   ],
+   "mostrar": "Loida"
+  },
+  {
+   "id": "2TI01-F05",
+   "dif": "facil",
+   "ref": "2 Ti 1:5",
+   "pregunta": "¿Cómo se llamaba la madre de Timoteo?",
+   "explicacion": "Pablo ve en el hijo la misma fe que en ella.",
+   "verificar": [
+    {
+     "ref": "1:5",
+     "contiene": [
+      "en tu madre Eunice"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "eunice"
+   ],
+   "mostrar": "Eunice"
+  },
+  {
+   "id": "2TI01-F06",
+   "dif": "facil",
+   "ref": "2 Ti 1:5",
+   "pregunta": "¿Qué había en Timoteo que habitó primero en su abuela y en su madre?",
+   "explicacion": "Tres generaciones comparten lo mismo.",
+   "verificar": [
+    {
+     "ref": "1:5",
+     "contiene": [
+      "la fe no fingida que hay en ti, la cual habitó primero en tu abuela"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Una fe no fingida",
+    "Un temor muy grande",
+    "Una gran sabiduría",
+    "Un corazón alegre"
+   ]
+  },
+  {
+   "id": "2TI01-F07",
+   "dif": "facil",
+   "ref": "2 Ti 1:6",
+   "pregunta": "¿Qué aconseja Pablo a Timoteo que avive?",
+   "explicacion": "Ese don ya está en él.",
+   "verificar": [
+    {
+     "ref": "1:6",
+     "contiene": [
+      "te aconsejo que avives el fuego del don de Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El fuego del don de Dios",
+    "El celo de los ancianos",
+    "El amor de sus padres",
+    "El ánimo de los presos"
+   ]
+  },
+  {
+   "id": "2TI01-F08",
+   "dif": "facil",
+   "ref": "2 Ti 1:7",
+   "pregunta": "¿Espíritu de qué no nos ha dado Dios?",
+   "explicacion": "Pablo contrapone tres cosas que sí nos ha dado.",
+   "verificar": [
+    {
+     "ref": "1:7",
+     "contiene": [
+      "no nos ha dado Dios espíritu de cobardía"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "de cobardia",
+    "cobardia",
+    "la cobardia"
+   ],
+   "mostrar": "De cobardía"
+  },
+  {
+   "id": "2TI01-F09",
+   "dif": "facil",
+   "ref": "2 Ti 1:8",
+   "pregunta": "¿De qué no debe avergonzarse Timoteo, además de Pablo?",
+   "explicacion": "En cambio, debe participar de las aflicciones.",
+   "verificar": [
+    {
+     "ref": "1:8",
+     "contiene": [
+      "no te avergüences de dar testimonio de nuestro Señor, ni de mí"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De dar testimonio del Señor",
+    "De trabajar con sus manos",
+    "De ser todavía muy joven",
+    "De la pobreza de su casa"
+   ]
+  },
+  {
+   "id": "2TI01-F10",
+   "dif": "facil",
+   "ref": "2 Ti 1:9",
+   "pregunta": "¿Con qué clase de llamamiento nos llamó Dios?",
+   "explicacion": "Responde a su propósito y a su gracia.",
+   "verificar": [
+    {
+     "ref": "1:9",
+     "contiene": [
+      "quien nos salvó y llamó con llamamiento santo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "santo",
+    "llamamiento santo",
+    "con llamamiento santo",
+    "con un llamamiento santo",
+    "un llamamiento santo",
+    "uno santo",
+    "con uno santo"
+   ],
+   "mostrar": "Llamamiento santo"
+  },
+  {
+   "id": "2TI01-F11",
+   "dif": "facil",
+   "ref": "2 Ti 1:10",
+   "pregunta": "¿Qué quitó nuestro Salvador Jesucristo?",
+   "explicacion": "Pablo lo une a su aparición.",
+   "verificar": [
+    {
+     "ref": "1:10",
+     "contiene": [
+      "Jesucristo, el cual quitó la muerte"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "la muerte",
+    "muerte",
+    "a la muerte"
+   ],
+   "mostrar": "La muerte"
+  },
+  {
+   "id": "2TI01-F12",
+   "dif": "facil",
+   "ref": "2 Ti 1:11",
+   "pregunta": "¿De quiénes fue constituido maestro Pablo?",
+   "explicacion": "También fue constituido predicador y apóstol.",
+   "verificar": [
+    {
+     "ref": "1:11",
+     "contiene": [
+      "predicador, apóstol y maestro de los gentiles"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "de los gentiles",
+    "los gentiles",
+    "gentiles",
+    "de gentiles"
+   ],
+   "mostrar": "De los gentiles"
+  },
+  {
+   "id": "2TI01-F13",
+   "dif": "facil",
+   "ref": "2 Ti 1:12",
+   "pregunta": "¿Por qué no se avergüenza Pablo de lo que padece?",
+   "explicacion": "Está seguro de quien guarda su depósito.",
+   "verificar": [
+    {
+     "ref": "1:12",
+     "contiene": [
+      "no me avergüenzo, porque yo sé a quién he creído"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque sabe a quién ha creído",
+    "Porque pronto será libre",
+    "Porque otros padecen más",
+    "Porque nadie conoce su prisión"
+   ]
+  },
+  {
+   "id": "2TI01-F14",
+   "dif": "facil",
+   "ref": "2 Ti 1:14",
+   "pregunta": "¿Por quién debe guardar Timoteo el buen depósito?",
+   "explicacion": "Pablo recuerda que mora en nosotros.",
+   "verificar": [
+    {
+     "ref": "1:14",
+     "contiene": [
+      "Guarda el buen depósito por el Espíritu Santo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "por el espiritu santo",
+    "el espiritu santo",
+    "espiritu santo",
+    "por espiritu santo",
+    "el espiritu",
+    "por el espiritu"
+   ],
+   "mostrar": "Por el Espíritu Santo"
+  },
+  {
+   "id": "2TI01-F15",
+   "dif": "facil",
+   "ref": "2 Ti 1:15",
+   "pregunta": "¿Dónde están todos los que abandonaron a Pablo?",
+   "explicacion": "Timoteo ya lo sabía.",
+   "verificar": [
+    {
+     "ref": "1:15",
+     "contiene": [
+      "me abandonaron todos los que están en Asia"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "asia",
+    "de asia",
+    "en asia"
+   ],
+   "mostrar": "En Asia"
+  },
+  {
+   "id": "2TI01-F16",
+   "dif": "facil",
+   "ref": "2 Ti 1:16",
+   "pregunta": "¿Quién confortó muchas veces a Pablo?",
+   "explicacion": "Pablo pide misericordia para su casa.",
+   "verificar": [
+    {
+     "ref": "1:16",
+     "contiene": [
+      "la casa de Onesíforo, porque muchas veces me confortó"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "onesiforo"
+   ],
+   "mostrar": "Onesíforo"
+  },
+  {
+   "id": "2TI01-F17",
+   "dif": "facil",
+   "ref": "2 Ti 1:17",
+   "pregunta": "¿En qué ciudad fue buscado y hallado Pablo?",
+   "explicacion": "Un amigo fiel lo buscó hasta dar con él.",
+   "verificar": [
+    {
+     "ref": "1:17",
+     "contiene": [
+      "cuando estuvo en Roma, me buscó solícitamente y me halló"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "roma",
+    "en roma"
+   ],
+   "mostrar": "En Roma"
+  },
+  {
+   "id": "2TI01-D01",
+   "dif": "dificil",
+   "ref": "2 Ti 1:1",
+   "pregunta": "¿Según la promesa de qué es apóstol Pablo?",
+   "explicacion": "Lo menciona en la primera frase de la carta.",
+   "verificar": [
+    {
+     "ref": "1:1",
+     "contiene": [
+      "según la promesa de la vida que es en Cristo Jesús"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De la vida que es en Cristo Jesús",
+    "De la tierra dada a Abraham",
+    "Del reino dado a David",
+    "Del descanso dado a Israel"
+   ]
+  },
+  {
+   "id": "2TI01-D02",
+   "dif": "dificil",
+   "ref": "2 Ti 1:2",
+   "pregunta": "¿Qué desea Pablo a Timoteo en el saludo, además de gracia y paz?",
+   "explicacion": "Lo desea de parte del Padre y de Jesucristo.",
+   "verificar": [
+    {
+     "ref": "1:2",
+     "contiene": [
+      "Gracia, misericordia y paz"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "misericordia",
+    "la misericordia"
+   ],
+   "mostrar": "Misericordia"
+  },
+  {
+   "id": "2TI01-D03",
+   "dif": "dificil",
+   "ref": "2 Ti 1:3",
+   "pregunta": "¿Con qué sirve Pablo a Dios desde sus mayores?",
+   "explicacion": "Lo dice mientras da gracias.",
+   "verificar": [
+    {
+     "ref": "1:3",
+     "contiene": [
+      "al cual sirvo desde mis mayores con limpia conciencia"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "limpia conciencia",
+    "con limpia conciencia",
+    "conciencia limpia",
+    "con conciencia limpia",
+    "con una conciencia limpia",
+    "una conciencia limpia",
+    "con una limpia conciencia",
+    "una limpia conciencia"
+   ],
+   "mostrar": "Con limpia conciencia"
+  },
+  {
+   "id": "2TI01-D04",
+   "dif": "dificil",
+   "ref": "2 Ti 1:3",
+   "pregunta": "¿Cuándo se acuerda Pablo de Timoteo en sus oraciones?",
+   "explicacion": "Dice que lo hace sin cesar.",
+   "verificar": [
+    {
+     "ref": "1:3",
+     "contiene": [
+      "sin cesar me acuerdo de ti en mis oraciones noche y día"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Noche y día",
+    "Al ponerse el sol",
+    "Cada día de reposo",
+    "Tres veces al día"
+   ]
+  },
+  {
+   "id": "2TI01-D05",
+   "dif": "dificil",
+   "ref": "2 Ti 1:4",
+   "pregunta": "¿De qué quiere llenarse Pablo al ver a Timoteo?",
+   "explicacion": "Pablo lo espera de ese encuentro.",
+   "verificar": [
+    {
+     "ref": "1:4",
+     "contiene": [
+      "deseando verte",
+      "para llenarme de gozo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "de gozo",
+    "gozo",
+    "del gozo",
+    "el gozo"
+   ],
+   "mostrar": "De gozo"
+  },
+  {
+   "id": "2TI01-D06",
+   "dif": "dificil",
+   "ref": "2 Ti 1:6",
+   "pregunta": "¿Por medio de qué está en Timoteo lo que Pablo le aconseja avivar?",
+   "explicacion": "Pablo le recuerda ese momento.",
+   "verificar": [
+    {
+     "ref": "1:6",
+     "contiene": [
+      "don de Dios que está en ti por la imposición de mis manos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De la imposición de las manos de Pablo",
+    "De la oración de los ancianos",
+    "De la lectura de la Escritura",
+    "Del bautismo en el Jordán"
+   ]
+  },
+  {
+   "id": "2TI01-D07",
+   "dif": "dificil",
+   "ref": "2 Ti 1:7",
+   "pregunta": "¿Espíritu de qué nos ha dado Dios, además de poder y de amor?",
+   "explicacion": "Es la última de las tres cosas nombradas.",
+   "verificar": [
+    {
+     "ref": "1:7",
+     "contiene": [
+      "sino de poder, de amor y de dominio propio"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "de dominio propio",
+    "dominio propio",
+    "el dominio propio",
+    "del dominio propio"
+   ],
+   "mostrar": "De dominio propio"
+  },
+  {
+   "id": "2TI01-D08",
+   "dif": "dificil",
+   "ref": "2 Ti 1:8",
+   "pregunta": "¿De quién dice Pablo que es preso?",
+   "explicacion": "Pide a Timoteo que no se avergüence de él.",
+   "verificar": [
+    {
+     "ref": "1:8",
+     "contiene": [
+      "nuestro Señor, ni de mí, preso suyo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Del Señor",
+    "Del sumo sacerdote",
+    "De los gentiles",
+    "Del gobernador"
+   ]
+  },
+  {
+   "id": "2TI01-D09",
+   "dif": "dificil",
+   "ref": "2 Ti 1:9",
+   "pregunta": "¿Conforme a qué dice Pablo que no nos salvó Dios?",
+   "explicacion": "Lo hizo según su propósito y su gracia.",
+   "verificar": [
+    {
+     "ref": "1:9",
+     "contiene": [
+      "no conforme a nuestras obras"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A nuestras obras",
+    "A nuestra edad",
+    "A nuestro linaje",
+    "A nuestras riquezas"
+   ]
+  },
+  {
+   "id": "2TI01-D10",
+   "dif": "dificil",
+   "ref": "2 Ti 1:9",
+   "pregunta": "¿Cuándo nos fue dada la gracia en Cristo Jesús?",
+   "explicacion": "Después fue manifestada.",
+   "verificar": [
+    {
+     "ref": "1:9",
+     "contiene": [
+      "la gracia que nos fue dada en Cristo Jesús antes de los tiempos de los siglos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Antes de los tiempos de los siglos",
+    "En los días de Noé y del arca",
+    "En los días del rey David",
+    "Después de la muerte de Moisés"
+   ]
+  },
+  {
+   "id": "2TI01-D11",
+   "dif": "dificil",
+   "ref": "2 Ti 1:10",
+   "pregunta": "¿Qué sacó a luz Jesucristo por el evangelio?",
+   "explicacion": "Fue por medio de su aparición.",
+   "verificar": [
+    {
+     "ref": "1:10",
+     "contiene": [
+      "sacó a luz la vida y la inmortalidad por el evangelio"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La vida y la inmortalidad",
+    "La ley y los profetas",
+    "El pecado y la culpa",
+    "La sabiduría y la ciencia"
+   ]
+  },
+  {
+   "id": "2TI01-D12",
+   "dif": "dificil",
+   "ref": "2 Ti 1:12",
+   "pregunta": "¿Para cuándo está seguro Pablo de que será guardado su depósito?",
+   "explicacion": "Confía en el poder de quien lo guarda.",
+   "verificar": [
+    {
+     "ref": "1:12",
+     "contiene": [
+      "es poderoso para guardar mi depósito para aquel día"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para aquel día",
+    "Para el invierno",
+    "Para su regreso",
+    "Para la Pascua"
+   ]
+  },
+  {
+   "id": "2TI01-D13",
+   "dif": "dificil",
+   "ref": "2 Ti 1:13",
+   "pregunta": "¿Qué debe retener Timoteo de lo que oyó de Pablo?",
+   "explicacion": "Debe hacerlo en la fe y el amor.",
+   "verificar": [
+    {
+     "ref": "1:13",
+     "contiene": [
+      "Retén la forma de las sanas palabras que de mí oíste"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La forma de las sanas palabras",
+    "El orden de las fiestas",
+    "Los nombres de los ancianos",
+    "El relato de sus viajes"
+   ]
+  },
+  {
+   "id": "2TI01-D14",
+   "dif": "dificil",
+   "ref": "2 Ti 1:15",
+   "pregunta": "¿Qué dos hombres nombra Pablo entre los que lo abandonaron?",
+   "explicacion": "Pablo no explica por qué se fueron.",
+   "verificar": [
+    {
+     "ref": "1:15",
+     "contiene": [
+      "me abandonaron todos",
+      "de los cuales son Figelo y Hermógenes"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "figelo hermogenes"
+   ],
+   "mostrar": "Figelo y Hermógenes",
+   "conjunto": true
+  },
+  {
+   "id": "2TI01-D15",
+   "dif": "dificil",
+   "ref": "2 Ti 1:16",
+   "pregunta": "¿De qué no se avergonzó el que confortó muchas veces a Pablo?",
+   "explicacion": "Pablo estaba preso cuando escribió esto.",
+   "verificar": [
+    {
+     "ref": "1:16",
+     "contiene": [
+      "muchas veces me confortó, y no se avergonzó de mis cadenas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "de sus cadenas",
+    "sus cadenas",
+    "cadenas",
+    "las cadenas",
+    "de las cadenas",
+    "de las cadenas de pablo",
+    "las cadenas de pablo"
+   ],
+   "mostrar": "De sus cadenas"
+  },
+  {
+   "id": "2TI01-D16",
+   "dif": "dificil",
+   "ref": "2 Ti 1:17",
+   "pregunta": "¿Cómo buscó a Pablo el amigo que lo halló?",
+   "explicacion": "Ese amigo lo confortó muchas veces.",
+   "verificar": [
+    {
+     "ref": "1:17",
+     "contiene": [
+      "me buscó solícitamente y me halló"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Solícitamente",
+    "Secretamente",
+    "Temerosamente",
+    "Casualmente"
+   ]
+  },
+  {
+   "id": "2TI01-D17",
+   "dif": "dificil",
+   "ref": "2 Ti 1:18",
+   "pregunta": "¿En qué ciudad ayudó mucho un amigo de Pablo, como bien sabía Timoteo?",
+   "explicacion": "Pablo la recuerda al pedir misericordia para su amigo.",
+   "verificar": [
+    {
+     "ref": "1:18",
+     "contiene": [
+      "cuánto nos ayudó en Efeso, tú lo sabes mejor"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "efeso",
+    "en efeso"
+   ],
+   "mostrar": "En Efeso"
+  }
+ ]
+}
