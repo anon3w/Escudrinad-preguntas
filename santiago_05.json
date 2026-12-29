@@ -1,0 +1,875 @@
+{
+ "libro": "Santiago",
+ "nivel": "Santiago 5",
+ "titulo": "Últimos consejos de Santiago",
+ "capitulos": [
+  5
+ ],
+ "preguntas": [
+  {
+   "id": "STG05-F01",
+   "dif": "facil",
+   "ref": "Stg 5:1",
+   "pregunta": "¿A quiénes manda Santiago llorar y aullar por las miserias que les vendrán?",
+   "explicacion": "Les anuncia un futuro muy distinto a su presente.",
+   "verificar": [
+    {
+     "ref": "5:1",
+     "contiene": [
+      "ricos! Llorad y aullad por las miserias que os vendrán"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "a los ricos",
+    "los ricos",
+    "ricos",
+    "a ricos"
+   ],
+   "mostrar": "A los ricos"
+  },
+  {
+   "id": "STG05-F02",
+   "dif": "facil",
+   "ref": "Stg 5:2",
+   "pregunta": "¿Qué ha comido las ropas de los ricos?",
+   "explicacion": "Sus bienes se echan a perder.",
+   "verificar": [
+    {
+     "ref": "5:2",
+     "contiene": [
+      "vuestras ropas están comidas de polilla"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "la polilla",
+    "polilla",
+    "las polillas",
+    "polillas"
+   ],
+   "mostrar": "La polilla"
+  },
+  {
+   "id": "STG05-F03",
+   "dif": "facil",
+   "ref": "Stg 5:2",
+   "pregunta": "¿Cómo están las riquezas de los ricos?",
+   "explicacion": "De nada les sirve haberlas guardado.",
+   "verificar": [
+    {
+     "ref": "5:2",
+     "contiene": [
+      "Vuestras riquezas están podridas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Podridas",
+    "Escondidas",
+    "Enterradas",
+    "Repartidas"
+   ]
+  },
+  {
+   "id": "STG05-F04",
+   "dif": "facil",
+   "ref": "Stg 5:4",
+   "pregunta": "¿Qué no han pagado los ricos a los obreros?",
+   "explicacion": "Se quedaron con él por engaño.",
+   "verificar": [
+    {
+     "ref": "5:4",
+     "contiene": [
+      "clama el jornal de los obreros"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "el jornal",
+    "jornal",
+    "su jornal"
+   ],
+   "mostrar": "El jornal"
+  },
+  {
+   "id": "STG05-F05",
+   "dif": "facil",
+   "ref": "Stg 5:7",
+   "pregunta": "¿Hasta cuándo deben tener paciencia los hermanos?",
+   "explicacion": "Santiago lo ilustra con la espera de un fruto.",
+   "verificar": [
+    {
+     "ref": "5:7",
+     "contiene": [
+      "tened paciencia hasta la venida del Señor"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hasta la venida del Señor",
+    "Hasta el fin de la siega",
+    "Hasta la llegada de Santiago",
+    "Hasta la muerte de los ricos"
+   ]
+  },
+  {
+   "id": "STG05-F06",
+   "dif": "facil",
+   "ref": "Stg 5:7",
+   "pregunta": "¿Quién espera con paciencia el precioso fruto de la tierra?",
+   "explicacion": "Es la imagen de paciencia que pone Santiago.",
+   "verificar": [
+    {
+     "ref": "5:7",
+     "contiene": [
+      "el labrador espera el precioso fruto de la tierra"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "el labrador",
+    "labrador",
+    "un labrador"
+   ],
+   "mostrar": "El labrador"
+  },
+  {
+   "id": "STG05-F07",
+   "dif": "facil",
+   "ref": "Stg 5:10",
+   "pregunta": "¿A quiénes hay que tomar como ejemplo de aflicción y de paciencia?",
+   "explicacion": "Hablaron en nombre del Señor.",
+   "verificar": [
+    {
+     "ref": "5:10",
+     "contiene": [
+      "tomad como ejemplo de aflicción y de paciencia a los profetas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los profetas",
+    "A los reyes",
+    "A los sacerdotes",
+    "A los ángeles"
+   ]
+  },
+  {
+   "id": "STG05-F08",
+   "dif": "facil",
+   "ref": "Stg 5:11",
+   "pregunta": "¿De la paciencia de qué hombre han oído los hermanos?",
+   "explicacion": "Ya conocían su historia.",
+   "verificar": [
+    {
+     "ref": "5:11",
+     "contiene": [
+      "Habéis oído de la paciencia de Job"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "job",
+    "de job",
+    "la de job"
+   ],
+   "mostrar": "Job"
+  },
+  {
+   "id": "STG05-F09",
+   "dif": "facil",
+   "ref": "Stg 5:12",
+   "pregunta": "¿Qué no se debe hacer ni por el cielo ni por la tierra?",
+   "explicacion": "Basta con que la palabra dada sea cierta.",
+   "verificar": [
+    {
+     "ref": "5:12",
+     "contiene": [
+      "no juréis, ni por el cielo, ni por la tierra"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jurar"
+   ],
+   "mostrar": "Jurar"
+  },
+  {
+   "id": "STG05-F10",
+   "dif": "facil",
+   "ref": "Stg 5:13",
+   "pregunta": "¿Qué debe hacer el que está afligido?",
+   "explicacion": "Santiago da un consejo para cada situación.",
+   "verificar": [
+    {
+     "ref": "5:13",
+     "contiene": [
+      "¿Está alguno entre vosotros afligido? Haga oración"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Oración",
+    "Un viaje",
+    "Un voto",
+    "Una ofrenda"
+   ]
+  },
+  {
+   "id": "STG05-F11",
+   "dif": "facil",
+   "ref": "Stg 5:13",
+   "pregunta": "¿Qué debe hacer el que está alegre?",
+   "explicacion": "También la alegría tiene su consejo.",
+   "verificar": [
+    {
+     "ref": "5:13",
+     "contiene": [
+      "¿Está alguno alegre? Cante alabanzas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cantar alabanzas",
+    "Dar limosna",
+    "Preparar un banquete",
+    "Contar sus bienes"
+   ]
+  },
+  {
+   "id": "STG05-F12",
+   "dif": "facil",
+   "ref": "Stg 5:14",
+   "pregunta": "¿A quiénes debe llamar el que está enfermo?",
+   "explicacion": "Ellos orarán por él.",
+   "verificar": [
+    {
+     "ref": "5:14",
+     "contiene": [
+      "Llame a los ancianos de la iglesia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los ancianos de la iglesia",
+    "A los médicos de la ciudad",
+    "A los parientes de su casa",
+    "A los maestros de la ley"
+   ]
+  },
+  {
+   "id": "STG05-F13",
+   "dif": "facil",
+   "ref": "Stg 5:14",
+   "pregunta": "¿Con qué se unge al enfermo?",
+   "explicacion": "Se hace mientras se ora por él.",
+   "verificar": [
+    {
+     "ref": "5:14",
+     "contiene": [
+      "ungiéndole con aceite"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "con aceite",
+    "aceite",
+    "con el aceite",
+    "el aceite"
+   ],
+   "mostrar": "Con aceite"
+  },
+  {
+   "id": "STG05-F14",
+   "dif": "facil",
+   "ref": "Stg 5:15",
+   "pregunta": "¿Qué salvará al enfermo?",
+   "explicacion": "Además, el Señor lo levantará.",
+   "verificar": [
+    {
+     "ref": "5:15",
+     "contiene": [
+      "la oración de fe salvará al enfermo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La oración de fe",
+    "El agua del río",
+    "El reposo del sábado",
+    "La ofrenda de paz"
+   ]
+  },
+  {
+   "id": "STG05-F15",
+   "dif": "facil",
+   "ref": "Stg 5:16",
+   "pregunta": "¿Qué deben confesarse unos a otros los hermanos?",
+   "explicacion": "También han de orar unos por otros.",
+   "verificar": [
+    {
+     "ref": "5:16",
+     "contiene": [
+      "Confesaos vuestras ofensas unos a otros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sus ofensas",
+    "Sus sueños",
+    "Sus temores",
+    "Sus deudas"
+   ]
+  },
+  {
+   "id": "STG05-F16",
+   "dif": "facil",
+   "ref": "Stg 5:16",
+   "pregunta": "¿De quién es la oración eficaz que puede mucho?",
+   "explicacion": "Santiago lo ilustra después con un ejemplo.",
+   "verificar": [
+    {
+     "ref": "5:16",
+     "contiene": [
+      "La oración eficaz del justo puede mucho"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "del justo",
+    "el justo",
+    "justo",
+    "de un justo"
+   ],
+   "mostrar": "Del justo"
+  },
+  {
+   "id": "STG05-F17",
+   "dif": "facil",
+   "ref": "Stg 5:17",
+   "pregunta": "¿Quién oró fervientemente para que no lloviese?",
+   "explicacion": "Era un hombre como nosotros.",
+   "verificar": [
+    {
+     "ref": "5:17",
+     "contiene": [
+      "Elías era hombre sujeto a pasiones",
+      "oró fervientemente para que no lloviese"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "elias"
+   ],
+   "mostrar": "Elías"
+  },
+  {
+   "id": "STG05-F18",
+   "dif": "facil",
+   "ref": "Stg 5:20",
+   "pregunta": "¿De qué salvará un alma el que haga volver al pecador?",
+   "explicacion": "Lo hace volver del error de su camino.",
+   "verificar": [
+    {
+     "ref": "5:20",
+     "contiene": [
+      "salvará de muerte un alma"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "de muerte",
+    "muerte",
+    "de la muerte",
+    "la muerte"
+   ],
+   "mostrar": "De muerte"
+  },
+  {
+   "id": "STG05-D01",
+   "dif": "dificil",
+   "ref": "Stg 5:3",
+   "pregunta": "¿Qué dos metales de los ricos están enmohecidos?",
+   "explicacion": "El moho hablará en contra de sus dueños.",
+   "verificar": [
+    {
+     "ref": "5:3",
+     "contiene": [
+      "Vuestro oro y plata están enmohecidos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "oro plata",
+    "oro y plata",
+    "el oro y la plata",
+    "el oro la plata"
+   ],
+   "mostrar": "Oro y plata",
+   "conjunto": true
+  },
+  {
+   "id": "STG05-D02",
+   "dif": "dificil",
+   "ref": "Stg 5:3",
+   "pregunta": "¿Como qué devorará el moho las carnes de los ricos?",
+   "explicacion": "Las devorará del todo.",
+   "verificar": [
+    {
+     "ref": "5:3",
+     "contiene": [
+      "devorará del todo vuestras carnes como fuego"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "como fuego",
+    "fuego",
+    "el fuego",
+    "como el fuego"
+   ],
+   "mostrar": "Como fuego"
+  },
+  {
+   "id": "STG05-D03",
+   "dif": "dificil",
+   "ref": "Stg 5:3",
+   "pregunta": "¿Para qué días han acumulado tesoros los ricos?",
+   "explicacion": "Santiago se lo echa en cara.",
+   "verificar": [
+    {
+     "ref": "5:3",
+     "contiene": [
+      "Habéis acumulado tesoros para los días postreros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para los días postreros",
+    "Para los días de hambre",
+    "Para los días de fiesta",
+    "Para los días de guerra"
+   ]
+  },
+  {
+   "id": "STG05-D04",
+   "dif": "dificil",
+   "ref": "Stg 5:4",
+   "pregunta": "¿En los oídos de quién han entrado los clamores de los que habían segado?",
+   "explicacion": "Su queja no quedó sin ser oída.",
+   "verificar": [
+    {
+     "ref": "5:4",
+     "contiene": [
+      "han entrado en los oídos del Señor de los ejércitos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Del Señor de los ejércitos",
+    "De los ancianos de la iglesia",
+    "Del rey de la tierra",
+    "De los jueces de la ciudad"
+   ]
+  },
+  {
+   "id": "STG05-D05",
+   "dif": "dificil",
+   "ref": "Stg 5:5",
+   "pregunta": "¿Qué han engordado los ricos como en día de matanza?",
+   "explicacion": "Es una imagen de su vida disoluta.",
+   "verificar": [
+    {
+     "ref": "5:5",
+     "contiene": [
+      "habéis engordado vuestros corazones como en día de matanza"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sus corazones",
+    "Sus ovejas",
+    "Sus becerros",
+    "Sus rebaños"
+   ]
+  },
+  {
+   "id": "STG05-D06",
+   "dif": "dificil",
+   "ref": "Stg 5:5",
+   "pregunta": "¿Cómo han vivido los ricos sobre la tierra?",
+   "explicacion": "También los llama disolutos.",
+   "verificar": [
+    {
+     "ref": "5:5",
+     "contiene": [
+      "Habéis vivido en deleites sobre la tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En deleites",
+    "En temor",
+    "En soledad",
+    "En tinieblas"
+   ]
+  },
+  {
+   "id": "STG05-D07",
+   "dif": "dificil",
+   "ref": "Stg 5:6",
+   "pregunta": "¿A quién han condenado y dado muerte los ricos?",
+   "explicacion": "Él no les hace resistencia.",
+   "verificar": [
+    {
+     "ref": "5:6",
+     "contiene": [
+      "Habéis condenado y dado muerte al justo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al justo",
+    "Al profeta",
+    "Al extranjero",
+    "Al heredero"
+   ]
+  },
+  {
+   "id": "STG05-D08",
+   "dif": "dificil",
+   "ref": "Stg 5:7",
+   "pregunta": "¿Cuáles son las dos lluvias que se aguardan para el fruto de la tierra?",
+   "explicacion": "Hay que esperar a que lleguen ambas.",
+   "verificar": [
+    {
+     "ref": "5:7",
+     "contiene": [
+      "hasta que reciba la lluvia temprana y la tardía"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "temprana tardia",
+    "temprana y tardia",
+    "la temprana y la tardia",
+    "la temprana la tardia"
+   ],
+   "mostrar": "La temprana y la tardía",
+   "conjunto": true
+  },
+  {
+   "id": "STG05-D09",
+   "dif": "dificil",
+   "ref": "Stg 5:8",
+   "pregunta": "Además de tener paciencia, ¿qué deben afirmar los hermanos?",
+   "explicacion": "Así esperan con firmeza.",
+   "verificar": [
+    {
+     "ref": "5:8",
+     "contiene": [
+      "Tened también vosotros paciencia, y afirmad vuestros corazones"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sus corazones",
+    "Sus casas",
+    "Sus manos",
+    "Sus pasos"
+   ]
+  },
+  {
+   "id": "STG05-D10",
+   "dif": "dificil",
+   "ref": "Stg 5:9",
+   "pregunta": "¿Dónde está el juez, según Santiago?",
+   "explicacion": "La imagen indica que está cerca.",
+   "verificar": [
+    {
+     "ref": "5:9",
+     "contiene": [
+      "el juez está delante de la puerta"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Delante de la puerta",
+    "Sentado en el trono",
+    "En medio del templo",
+    "A la entrada de la ciudad"
+   ]
+  },
+  {
+   "id": "STG05-D11",
+   "dif": "dificil",
+   "ref": "Stg 5:9",
+   "pregunta": "¿Para qué pide Santiago que no se quejen unos contra otros?",
+   "explicacion": "Les recuerda que hay un juez.",
+   "verificar": [
+    {
+     "ref": "5:9",
+     "contiene": [
+      "no os quejéis unos contra otros, para que no seáis condenados"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para que no sean condenados",
+    "Para que no sean vendidos",
+    "Para que no sean oídos",
+    "Para que no sean dispersados"
+   ]
+  },
+  {
+   "id": "STG05-D12",
+   "dif": "dificil",
+   "ref": "Stg 5:11",
+   "pregunta": "Además de compasivo, ¿cómo es el Señor?",
+   "explicacion": "Santiago lo dice al hablar de los que sufren.",
+   "verificar": [
+    {
+     "ref": "5:11",
+     "contiene": [
+      "el Señor es muy misericordioso y compasivo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "misericordioso",
+    "muy misericordioso"
+   ],
+   "mostrar": "Misericordioso"
+  },
+  {
+   "id": "STG05-D13",
+   "dif": "dificil",
+   "ref": "Stg 5:11",
+   "pregunta": "¿Cómo considera Santiago a los que sufren?",
+   "explicacion": "Lo dice al hablar de la paciencia.",
+   "verificar": [
+    {
+     "ref": "5:11",
+     "contiene": [
+      "tenemos por bienaventurados a los que sufren"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Bienaventurados",
+    "Entendidos",
+    "Desdichados",
+    "Escogidos"
+   ]
+  },
+  {
+   "id": "STG05-D14",
+   "dif": "dificil",
+   "ref": "Stg 5:12",
+   "pregunta": "¿Qué se evita cuando el sí es sí y el no es no?",
+   "explicacion": "La palabra sencilla debe bastar.",
+   "verificar": [
+    {
+     "ref": "5:12",
+     "contiene": [
+      "vuestro no sea no, para que no caigáis en condenación"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Caer en condenación",
+    "Caer en pobreza",
+    "Caer en enfermedad",
+    "Caer en olvido"
+   ]
+  },
+  {
+   "id": "STG05-D15",
+   "dif": "dificil",
+   "ref": "Stg 5:14",
+   "pregunta": "¿En el nombre de quién se ha de ungir al enfermo?",
+   "explicacion": "No es un gesto hecho en nombre propio.",
+   "verificar": [
+    {
+     "ref": "5:14",
+     "contiene": [
+      "en el nombre del Señor"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "del senor",
+    "el senor",
+    "senor",
+    "en el nombre del senor"
+   ],
+   "mostrar": "Del Señor"
+  },
+  {
+   "id": "STG05-D16",
+   "dif": "dificil",
+   "ref": "Stg 5:15",
+   "pregunta": "¿Qué pasará si el enfermo hubiere cometido pecados?",
+   "explicacion": "Recibe más que la salud.",
+   "verificar": [
+    {
+     "ref": "5:15",
+     "contiene": [
+      "si hubiere cometido pecados, le serán perdonados"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Le serán perdonados",
+    "Le serán publicados",
+    "Le serán contados",
+    "Le serán recordados"
+   ]
+  },
+  {
+   "id": "STG05-D17",
+   "dif": "dificil",
+   "ref": "Stg 5:16",
+   "pregunta": "¿Para qué deben orar unos por otros los hermanos?",
+   "explicacion": "La oración es mutua.",
+   "verificar": [
+    {
+     "ref": "5:16",
+     "contiene": [
+      "orad unos por otros, para que seáis sanados"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para ser sanados",
+    "Para ser enriquecidos",
+    "Para ser honrados",
+    "Para ser enviados"
+   ]
+  },
+  {
+   "id": "STG05-D18",
+   "dif": "dificil",
+   "ref": "Stg 5:17",
+   "pregunta": "¿Cuánto tiempo estuvo sin llover sobre la tierra?",
+   "explicacion": "Una nueva oración puso fin a la sequía.",
+   "verificar": [
+    {
+     "ref": "5:17",
+     "contiene": [
+      "no llovió sobre la tierra por tres años y seis meses"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tres años y seis meses",
+    "Dos años y tres meses",
+    "Cuatro años y dos meses",
+    "Siete años y seis meses"
+   ]
+  },
+  {
+   "id": "STG05-D19",
+   "dif": "dificil",
+   "ref": "Stg 5:18",
+   "pregunta": "¿Qué hizo la tierra cuando el cielo volvió a dar lluvia?",
+   "explicacion": "Ocurrió tras una segunda oración.",
+   "verificar": [
+    {
+     "ref": "5:18",
+     "contiene": [
+      "el cielo dio lluvia, y la tierra produjo su fruto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Produjo su fruto",
+    "Se abrió en dos",
+    "Se cubrió de agua",
+    "Se llenó de langostas"
+   ]
+  },
+  {
+   "id": "STG05-D20",
+   "dif": "dificil",
+   "ref": "Stg 5:19",
+   "pregunta": "¿De qué puede extraviarse un hermano?",
+   "explicacion": "Otro puede hacerle volver.",
+   "verificar": [
+    {
+     "ref": "5:19",
+     "contiene": [
+      "se ha extraviado de la verdad"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "de la verdad",
+    "la verdad",
+    "verdad"
+   ],
+   "mostrar": "De la verdad"
+  },
+  {
+   "id": "STG05-D21",
+   "dif": "dificil",
+   "ref": "Stg 5:20",
+   "pregunta": "¿Qué cubrirá el que haga volver al pecador del error de su camino?",
+   "explicacion": "Con esa promesa termina la carta.",
+   "verificar": [
+    {
+     "ref": "5:20",
+     "contiene": [
+      "cubrirá multitud de pecados"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Multitud de pecados",
+    "Multitud de heridas",
+    "Multitud de deudas",
+    "Multitud de pobres"
+   ]
+  }
+ ]
+}

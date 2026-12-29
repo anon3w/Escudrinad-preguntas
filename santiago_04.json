@@ -1,0 +1,676 @@
+{
+ "libro": "Santiago",
+ "nivel": "Santiago 4",
+ "titulo": "Guerras y pleitos",
+ "capitulos": [
+  4
+ ],
+ "preguntas": [
+  {
+   "id": "STG04-F01",
+   "dif": "facil",
+   "ref": "Stg 4:1",
+   "pregunta": "¿De dónde vienen las guerras y los pleitos entre los lectores de Santiago?",
+   "explicacion": "Santiago busca la causa dentro de ellos mismos.",
+   "verificar": [
+    {
+     "ref": "4:1",
+     "contiene": [
+      "¿No es de vuestras pasiones"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De sus pasiones",
+    "De sus herencias",
+    "De sus gobernantes",
+    "De sus riquezas"
+   ]
+  },
+  {
+   "id": "STG04-F02",
+   "dif": "facil",
+   "ref": "Stg 4:2",
+   "pregunta": "Los lectores de Santiago combaten y luchan, pero ¿por qué no tienen lo que desean?",
+   "explicacion": "Tampoco lo alcanzan con sus luchas.",
+   "verificar": [
+    {
+     "ref": "4:2",
+     "contiene": [
+      "no tenéis lo que deseáis, porque no pedís"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque no piden",
+    "Porque no trabajan",
+    "Porque no ayunan",
+    "Porque no ahorran"
+   ]
+  },
+  {
+   "id": "STG04-F03",
+   "dif": "facil",
+   "ref": "Stg 4:4",
+   "pregunta": "¿Qué es contra Dios la amistad del mundo?",
+   "explicacion": "Santiago lo recuerda con una pregunta.",
+   "verificar": [
+    {
+     "ref": "4:4",
+     "contiene": [
+      "la amistad del mundo es enemistad contra Dios"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "enemistad",
+    "una enemistad",
+    "la enemistad"
+   ],
+   "mostrar": "Enemistad"
+  },
+  {
+   "id": "STG04-F04",
+   "dif": "facil",
+   "ref": "Stg 4:6",
+   "pregunta": "¿A quiénes resiste Dios?",
+   "explicacion": "Trata de otro modo a los humildes.",
+   "verificar": [
+    {
+     "ref": "4:6",
+     "contiene": [
+      "Dios resiste a los soberbios"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "a los soberbios",
+    "los soberbios",
+    "soberbios",
+    "a soberbios"
+   ],
+   "mostrar": "A los soberbios"
+  },
+  {
+   "id": "STG04-F05",
+   "dif": "facil",
+   "ref": "Stg 4:6",
+   "pregunta": "¿Qué da Dios a los humildes?",
+   "explicacion": "Santiago lo cita como algo ya dicho.",
+   "verificar": [
+    {
+     "ref": "4:6",
+     "contiene": [
+      "da gracia a los humildes"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "gracia",
+    "la gracia",
+    "su gracia"
+   ],
+   "mostrar": "Gracia"
+  },
+  {
+   "id": "STG04-F06",
+   "dif": "facil",
+   "ref": "Stg 4:7",
+   "pregunta": "¿Qué hará el diablo si se le resiste?",
+   "explicacion": "El mandato es resistirle.",
+   "verificar": [
+    {
+     "ref": "4:7",
+     "contiene": [
+      "resistid al diablo, y huirá de vosotros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Huirá",
+    "Volverá",
+    "Callará",
+    "Temblará"
+   ]
+  },
+  {
+   "id": "STG04-F07",
+   "dif": "facil",
+   "ref": "Stg 4:7",
+   "pregunta": "¿A quién manda Santiago que se sometan sus lectores?",
+   "explicacion": "A continuación les habla de resistir al diablo.",
+   "verificar": [
+    {
+     "ref": "4:7",
+     "contiene": [
+      "Someteos, pues, a Dios"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "a dios",
+    "dios"
+   ],
+   "mostrar": "A Dios"
+  },
+  {
+   "id": "STG04-F08",
+   "dif": "facil",
+   "ref": "Stg 4:8",
+   "pregunta": "¿Qué hará Dios con los que se acercan a él?",
+   "explicacion": "La cercanía es de los dos lados.",
+   "verificar": [
+    {
+     "ref": "4:8",
+     "contiene": [
+      "Acercaos a Dios, y él se acercará a vosotros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se acercará a ellos",
+    "Se alegrará con ellos",
+    "Se acordará de ellos",
+    "Se revelará a ellos"
+   ]
+  },
+  {
+   "id": "STG04-F09",
+   "dif": "facil",
+   "ref": "Stg 4:8",
+   "pregunta": "¿Qué deben limpiar los pecadores?",
+   "explicacion": "Junto a esa limpieza se pide otra interior.",
+   "verificar": [
+    {
+     "ref": "4:8",
+     "contiene": [
+      "Pecadores, limpiad las manos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "las manos",
+    "manos",
+    "sus manos"
+   ],
+   "mostrar": "Las manos"
+  },
+  {
+   "id": "STG04-F10",
+   "dif": "facil",
+   "ref": "Stg 4:10",
+   "pregunta": "¿Qué hará el Señor con los que se humillan delante de él?",
+   "explicacion": "El que se baja es levantado.",
+   "verificar": [
+    {
+     "ref": "4:10",
+     "contiene": [
+      "Humillaos delante del Señor, y él os exaltará"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los exaltará",
+    "Los enviará",
+    "Los corregirá",
+    "Los esconderá"
+   ]
+  },
+  {
+   "id": "STG04-F11",
+   "dif": "facil",
+   "ref": "Stg 4:11",
+   "pregunta": "¿Qué pide Santiago a los hermanos que no hagan los unos de los otros?",
+   "explicacion": "Se lo pide llamándolos hermanos.",
+   "verificar": [
+    {
+     "ref": "4:11",
+     "contiene": [
+      "no murmuréis los unos de los otros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Murmurar",
+    "Huir",
+    "Apartarse",
+    "Esconderse"
+   ]
+  },
+  {
+   "id": "STG04-F12",
+   "dif": "facil",
+   "ref": "Stg 4:13",
+   "pregunta": "¿Cuánto tiempo piensan estar en la ciudad los que hacen planes de ganancia?",
+   "explicacion": "Lo dan por seguro.",
+   "verificar": [
+    {
+     "ref": "4:13",
+     "contiene": [
+      "estaremos allá un año"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "un ano",
+    "1 ano",
+    "ano"
+   ],
+   "mostrar": "Un año"
+  },
+  {
+   "id": "STG04-F13",
+   "dif": "facil",
+   "ref": "Stg 4:14",
+   "pregunta": "¿Con qué compara Santiago la vida de sus lectores?",
+   "explicacion": "La imagen muestra lo breve que es.",
+   "verificar": [
+    {
+     "ref": "4:14",
+     "contiene": [
+      "Ciertamente es neblina que se aparece por un poco de tiempo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "neblina",
+    "con neblina",
+    "la neblina",
+    "con la neblina",
+    "una neblina",
+    "con una neblina"
+   ],
+   "mostrar": "Neblina"
+  },
+  {
+   "id": "STG04-F14",
+   "dif": "facil",
+   "ref": "Stg 4:15",
+   "pregunta": "¿Qué deberían decir antes de hablar de sus planes?",
+   "explicacion": "Así reconocen de quién depende el futuro.",
+   "verificar": [
+    {
+     "ref": "4:15",
+     "contiene": [
+      "deberíais decir: Si el Señor quiere"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Si el Señor quiere",
+    "Si el tiempo ayuda",
+    "Si el dinero alcanza",
+    "Si la ley lo permite"
+   ]
+  },
+  {
+   "id": "STG04-F15",
+   "dif": "facil",
+   "ref": "Stg 4:17",
+   "pregunta": "¿Qué le es contado al que sabe hacer lo bueno y no lo hace?",
+   "explicacion": "También cuenta lo que se deja de hacer.",
+   "verificar": [
+    {
+     "ref": "4:17",
+     "contiene": [
+      "al que sabe hacer lo bueno, y no lo hace, le es pecado"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "pecado",
+    "como pecado",
+    "por pecado",
+    "un pecado"
+   ],
+   "mostrar": "Pecado"
+  },
+  {
+   "id": "STG04-D01",
+   "dif": "dificil",
+   "ref": "Stg 4:1",
+   "pregunta": "¿Dónde combate aquello que causa las guerras y los pleitos?",
+   "explicacion": "El combate empieza dentro de cada uno.",
+   "verificar": [
+    {
+     "ref": "4:1",
+     "contiene": [
+      "las cuales combaten en vuestros miembros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En los miembros",
+    "En las ciudades",
+    "En las sinagogas",
+    "En los caminos"
+   ]
+  },
+  {
+   "id": "STG04-D02",
+   "dif": "dificil",
+   "ref": "Stg 4:2",
+   "pregunta": "¿De qué arden los que codician y no pueden alcanzar?",
+   "explicacion": "Santiago dice también que matan.",
+   "verificar": [
+    {
+     "ref": "4:2",
+     "contiene": [
+      "matáis y ardéis de envidia"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "de envidia",
+    "envidia",
+    "la envidia"
+   ],
+   "mostrar": "De envidia"
+  },
+  {
+   "id": "STG04-D03",
+   "dif": "dificil",
+   "ref": "Stg 4:3",
+   "pregunta": "¿En qué quieren gastar lo que piden los que piden mal?",
+   "explicacion": "Por eso no reciben.",
+   "verificar": [
+    {
+     "ref": "4:3",
+     "contiene": [
+      "porque pedís mal, para gastar en vuestros deleites"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En sus deleites",
+    "En sus viajes",
+    "En sus pleitos",
+    "En sus casas"
+   ]
+  },
+  {
+   "id": "STG04-D04",
+   "dif": "dificil",
+   "ref": "Stg 4:4",
+   "pregunta": "¿Cómo llama Santiago a las almas a las que reprende por la amistad del mundo?",
+   "explicacion": "Es una reprensión muy dura.",
+   "verificar": [
+    {
+     "ref": "4:4",
+     "contiene": [
+      "¡Oh almas adúlteras!"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "adulteras",
+    "almas adulteras"
+   ],
+   "mostrar": "Adúlteras"
+  },
+  {
+   "id": "STG04-D05",
+   "dif": "dificil",
+   "ref": "Stg 4:5",
+   "pregunta": "¿Cómo nos anhela el Espíritu que Dios ha hecho morar en nosotros?",
+   "explicacion": "Santiago lo presenta como dicho de la Escritura.",
+   "verificar": [
+    {
+     "ref": "4:5",
+     "contiene": [
+      "nos anhela celosamente"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Celosamente",
+    "Calladamente",
+    "Diariamente",
+    "Tiernamente"
+   ]
+  },
+  {
+   "id": "STG04-D06",
+   "dif": "dificil",
+   "ref": "Stg 4:8",
+   "pregunta": "¿Quiénes deben purificar sus corazones?",
+   "explicacion": "Es un llamado aparte del que reciben los pecadores.",
+   "verificar": [
+    {
+     "ref": "4:8",
+     "contiene": [
+      "vosotros los de doble ánimo, purificad vuestros corazones"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los de doble ánimo",
+    "Los de dura cerviz",
+    "Los de poca fe",
+    "Los de mucha edad"
+   ]
+  },
+  {
+   "id": "STG04-D07",
+   "dif": "dificil",
+   "ref": "Stg 4:9",
+   "pregunta": "¿En qué debe convertirse la risa de aquellos a quienes Santiago reprende?",
+   "explicacion": "Les pide que se aflijan y lamenten.",
+   "verificar": [
+    {
+     "ref": "4:9",
+     "contiene": [
+      "Vuestra risa se convierta en lloro"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "en lloro",
+    "lloro",
+    "el lloro",
+    "en el lloro",
+    "en llanto",
+    "llanto"
+   ],
+   "mostrar": "En lloro"
+  },
+  {
+   "id": "STG04-D08",
+   "dif": "dificil",
+   "ref": "Stg 4:9",
+   "pregunta": "¿Qué debe convertirse en tristeza?",
+   "explicacion": "Es uno de los dos cambios que pide el versículo.",
+   "verificar": [
+    {
+     "ref": "4:9",
+     "contiene": [
+      "y vuestro gozo en tristeza"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El gozo",
+    "El orgullo",
+    "El descanso",
+    "El amor"
+   ]
+  },
+  {
+   "id": "STG04-D09",
+   "dif": "dificil",
+   "ref": "Stg 4:11",
+   "pregunta": "El que habla mal de su hermano, ¿de qué otra cosa habla mal?",
+   "explicacion": "Santiago une las dos faltas.",
+   "verificar": [
+    {
+     "ref": "4:11",
+     "contiene": [
+      "murmura de la ley y juzga a la ley"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "de la ley",
+    "la ley",
+    "ley"
+   ],
+   "mostrar": "De la ley"
+  },
+  {
+   "id": "STG04-D10",
+   "dif": "dificil",
+   "ref": "Stg 4:11",
+   "pregunta": "¿Qué es el que juzga a la ley, en vez de hacedor de ella?",
+   "explicacion": "Se pone en un lugar que no le toca.",
+   "verificar": [
+    {
+     "ref": "4:11",
+     "contiene": [
+      "no eres hacedor de la ley, sino juez"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "juez",
+    "un juez",
+    "es juez"
+   ],
+   "mostrar": "Juez"
+  },
+  {
+   "id": "STG04-D11",
+   "dif": "dificil",
+   "ref": "Stg 4:12",
+   "pregunta": "¿Qué dos cosas puede hacer el dador de la ley?",
+   "explicacion": "Nadie más ocupa su lugar.",
+   "verificar": [
+    {
+     "ref": "4:12",
+     "contiene": [
+      "el dador de la ley, que puede salvar y perder"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "salvar perder",
+    "salvar y perder"
+   ],
+   "mostrar": "Salvar y perder",
+   "conjunto": true
+  },
+  {
+   "id": "STG04-D12",
+   "dif": "dificil",
+   "ref": "Stg 4:13",
+   "pregunta": "¿Qué piensan hacer para ganar los que planean ir a tal ciudad?",
+   "explicacion": "Hablan como si el futuro fuera suyo.",
+   "verificar": [
+    {
+     "ref": "4:13",
+     "contiene": [
+      "traficaremos, y ganaremos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Traficar",
+    "Edificar",
+    "Sembrar",
+    "Pescar"
+   ]
+  },
+  {
+   "id": "STG04-D13",
+   "dif": "dificil",
+   "ref": "Stg 4:13",
+   "pregunta": "¿Cuándo dicen que irán a tal ciudad los que hacen planes?",
+   "explicacion": "Tienen el viaje ya decidido.",
+   "verificar": [
+    {
+     "ref": "4:13",
+     "contiene": [
+      "Hoy y mañana iremos a tal ciudad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hoy y mañana",
+    "Pasada la fiesta",
+    "Al tercer día",
+    "Después de la siega"
+   ]
+  },
+  {
+   "id": "STG04-D14",
+   "dif": "dificil",
+   "ref": "Stg 4:14",
+   "pregunta": "¿Qué le ocurre a la vida tras aparecerse por un poco de tiempo?",
+   "explicacion": "Dura poco, según la comparación de Santiago.",
+   "verificar": [
+    {
+     "ref": "4:14",
+     "contiene": [
+      "se aparece por un poco de tiempo, y luego se desvanece"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se desvanece",
+    "Se endurece",
+    "Se renueva",
+    "Se multiplica"
+   ]
+  },
+  {
+   "id": "STG04-D15",
+   "dif": "dificil",
+   "ref": "Stg 4:16",
+   "pregunta": "¿En qué se jactan los que hacen planes sin contar con el Señor?",
+   "explicacion": "Santiago llama mala a esa jactancia.",
+   "verificar": [
+    {
+     "ref": "4:16",
+     "contiene": [
+      "os jactáis en vuestras soberbias"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En sus soberbias",
+    "En sus linajes",
+    "En sus ayunos",
+    "En sus ofrendas"
+   ]
+  }
+ ]
+}

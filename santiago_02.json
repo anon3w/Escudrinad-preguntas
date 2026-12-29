@@ -1,0 +1,759 @@
+{
+ "libro": "Santiago",
+ "nivel": "Santiago 2",
+ "titulo": "Dichos y hechos",
+ "capitulos": [
+  2
+ ],
+ "preguntas": [
+  {
+   "id": "STG02-F01",
+   "dif": "facil",
+   "ref": "Stg 2:2",
+   "pregunta": "¿Qué lleva el hombre de ropa espléndida que entra en la congregación?",
+   "explicacion": "Santiago lo contrasta con un pobre que también entra.",
+   "verificar": [
+    {
+     "ref": "2:2",
+     "contiene": [
+      "un hombre con anillo de oro y con ropa espléndida"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un anillo de oro",
+    "Un bastón de plata",
+    "Un collar de perlas",
+    "Una corona de laurel"
+   ]
+  },
+  {
+   "id": "STG02-F02",
+   "dif": "facil",
+   "ref": "Stg 2:3",
+   "pregunta": "¿Qué le dicen en la congregación al que trae ropa espléndida?",
+   "explicacion": "Lo miran con agrado por su aspecto.",
+   "verificar": [
+    {
+     "ref": "2:3",
+     "contiene": [
+      "Siéntate tú aquí en buen lugar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que se siente en buen lugar",
+    "Que lea la Escritura",
+    "Que reparta sus bienes",
+    "Que espere a los ancianos"
+   ]
+  },
+  {
+   "id": "STG02-F03",
+   "dif": "facil",
+   "ref": "Stg 2:5",
+   "pregunta": "¿A quiénes ha elegido Dios para que sean ricos en fe?",
+   "explicacion": "Santiago lo recuerda para corregir el trato a algunas personas.",
+   "verificar": [
+    {
+     "ref": "2:5",
+     "contiene": [
+      "¿No ha elegido Dios a los pobres de este mundo, para que sean ricos en fe"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los pobres de este mundo",
+    "A los sabios de este mundo",
+    "A los reyes de la tierra",
+    "A los maestros de la ley"
+   ]
+  },
+  {
+   "id": "STG02-F04",
+   "dif": "facil",
+   "ref": "Stg 2:6",
+   "pregunta": "¿A dónde arrastran los ricos a los hermanos?",
+   "explicacion": "Santiago dice también que los oprimen.",
+   "verificar": [
+    {
+     "ref": "2:6",
+     "contiene": [
+      "que os arrastran a los tribunales"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los tribunales",
+    "A los mercados",
+    "A los desiertos",
+    "A los barcos"
+   ]
+  },
+  {
+   "id": "STG02-F05",
+   "dif": "facil",
+   "ref": "Stg 2:8",
+   "pregunta": "¿Cómo se debe amar al prójimo, según la Escritura que cita Santiago?",
+   "explicacion": "Quien cumple este mandamiento hace bien.",
+   "verificar": [
+    {
+     "ref": "2:8",
+     "contiene": [
+      "Amarás a tu prójimo como a ti mismo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como a uno mismo",
+    "Como a un padre",
+    "Como a un maestro",
+    "Como a un hijo"
+   ]
+  },
+  {
+   "id": "STG02-F06",
+   "dif": "facil",
+   "ref": "Stg 2:9",
+   "pregunta": "¿Qué cometen los que hacen acepción de personas?",
+   "explicacion": "La ley los deja convictos.",
+   "verificar": [
+    {
+     "ref": "2:9",
+     "contiene": [
+      "si hacéis acepción de personas, cometéis pecado"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "pecado",
+    "un pecado"
+   ],
+   "mostrar": "Pecado"
+  },
+  {
+   "id": "STG02-F07",
+   "dif": "facil",
+   "ref": "Stg 2:10",
+   "pregunta": "¿Qué le pasa al que guarda toda la ley pero ofende en un punto?",
+   "explicacion": "Santiago ve la ley como un conjunto.",
+   "verificar": [
+    {
+     "ref": "2:10",
+     "contiene": [
+      "pero ofendiere en un punto, se hace culpable de todos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se hace culpable de todos",
+    "Debe pagar una ofrenda",
+    "Queda libre de los demás",
+    "Es echado de la congregación"
+   ]
+  },
+  {
+   "id": "STG02-F08",
+   "dif": "facil",
+   "ref": "Stg 2:11",
+   "pregunta": "¿Qué dos mandamientos cita Santiago al hablar de guardar toda la ley?",
+   "explicacion": "Los dos fueron dados por el mismo que habló.",
+   "verificar": [
+    {
+     "ref": "2:11",
+     "contiene": [
+      "No cometerás adulterio, también ha dicho: No matarás"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No cometerás adulterio y no matarás",
+    "No hurtarás y no codiciarás",
+    "Honra a tu padre y no hurtarás",
+    "No codiciarás y guarda el día de reposo"
+   ]
+  },
+  {
+   "id": "STG02-F09",
+   "dif": "facil",
+   "ref": "Stg 2:13",
+   "pregunta": "¿Qué triunfa sobre el juicio?",
+   "explicacion": "Santiago advierte al que no la practica.",
+   "verificar": [
+    {
+     "ref": "2:13",
+     "contiene": [
+      "la misericordia triunfa sobre el juicio"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "la misericordia",
+    "misericordia"
+   ],
+   "mostrar": "La misericordia"
+  },
+  {
+   "id": "STG02-F10",
+   "dif": "facil",
+   "ref": "Stg 2:16",
+   "pregunta": "¿Qué dice alguno al hermano necesitado sin darle nada?",
+   "explicacion": "Santiago pregunta de qué aprovechan esas palabras.",
+   "verificar": [
+    {
+     "ref": "2:16",
+     "contiene": [
+      "Id en paz, calentaos y saciaos, pero no les dais"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Id en paz, calentaos y saciaos",
+    "Id a casa, orad y ayunad",
+    "Venid mañana, comed y bebed",
+    "Esperad aquí, callad y dormid"
+   ]
+  },
+  {
+   "id": "STG02-F11",
+   "dif": "facil",
+   "ref": "Stg 2:17",
+   "pregunta": "¿Cómo está en sí misma la fe si no tiene obras? (una palabra)",
+   "explicacion": "Santiago repite esta idea varias veces en el capítulo.",
+   "verificar": [
+    {
+     "ref": "2:17",
+     "contiene": [
+      "la fe, si no tiene obras, es muerta en sí misma"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "muerta",
+    "esta muerta",
+    "es muerta"
+   ],
+   "mostrar": "Muerta"
+  },
+  {
+   "id": "STG02-F12",
+   "dif": "facil",
+   "ref": "Stg 2:19",
+   "pregunta": "¿Qué hacen los demonios, además de creer?",
+   "explicacion": "Santiago los usa como ejemplo de que no basta con creer.",
+   "verificar": [
+    {
+     "ref": "2:19",
+     "contiene": [
+      "También los demonios creen, y tiemblan"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tiemblan",
+    "temblar"
+   ],
+   "mostrar": "Tiemblan"
+  },
+  {
+   "id": "STG02-F13",
+   "dif": "facil",
+   "ref": "Stg 2:21",
+   "pregunta": "¿A quién ofreció Abraham?",
+   "explicacion": "Santiago dice que Abraham fue justificado por las obras.",
+   "verificar": [
+    {
+     "ref": "2:21",
+     "contiene": [
+      "cuando ofreció a su hijo Isaac sobre el altar"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "isaac",
+    "a isaac",
+    "a su hijo isaac",
+    "su hijo isaac",
+    "su hijo",
+    "a su hijo"
+   ],
+   "mostrar": "A su hijo Isaac"
+  },
+  {
+   "id": "STG02-F14",
+   "dif": "facil",
+   "ref": "Stg 2:23",
+   "pregunta": "¿Cómo fue llamado Abraham?",
+   "explicacion": "Santiago lo menciona al citar la Escritura.",
+   "verificar": [
+    {
+     "ref": "2:23",
+     "contiene": [
+      "y fue llamado amigo de Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Amigo de Dios",
+    "Siervo del Altísimo",
+    "Varón de guerra",
+    "Príncipe de paz"
+   ]
+  },
+  {
+   "id": "STG02-F15",
+   "dif": "facil",
+   "ref": "Stg 2:25",
+   "pregunta": "¿Qué mujer recibió a los mensajeros y fue justificada por obras?",
+   "explicacion": "Es el segundo ejemplo de Santiago, después del de Abraham.",
+   "verificar": [
+    {
+     "ref": "2:25",
+     "contiene": [
+      "Rahab la ramera, ¿no fue justificada por obras, cuando recibió a los mensajeros"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "rahab",
+    "rahab la ramera"
+   ],
+   "mostrar": "Rahab"
+  },
+  {
+   "id": "STG02-F16",
+   "dif": "facil",
+   "ref": "Stg 2:26",
+   "pregunta": "¿Con qué compara Santiago la fe sin obras?",
+   "explicacion": "Con esta comparación termina el capítulo.",
+   "verificar": [
+    {
+     "ref": "2:26",
+     "contiene": [
+      "como el cuerpo sin espíritu está muerto, así también la fe sin obras"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con un cuerpo sin espíritu",
+    "Con un árbol sin raíces",
+    "Con una lámpara sin aceite",
+    "Con una casa sin cimiento"
+   ]
+  },
+  {
+   "id": "STG02-D01",
+   "dif": "dificil",
+   "ref": "Stg 2:1",
+   "pregunta": "¿Cómo llama Santiago al Señor Jesucristo al empezar el capítulo?",
+   "explicacion": "Habla de la fe de los hermanos en él.",
+   "verificar": [
+    {
+     "ref": "2:1",
+     "contiene": [
+      "vuestra fe en nuestro glorioso Señor Jesucristo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Glorioso",
+    "Justo",
+    "Eterno",
+    "Humilde"
+   ]
+  },
+  {
+   "id": "STG02-D02",
+   "dif": "dificil",
+   "ref": "Stg 2:2",
+   "pregunta": "¿Cómo es el vestido del pobre que entra en la congregación?",
+   "explicacion": "El otro visitante lleva ropa espléndida.",
+   "verificar": [
+    {
+     "ref": "2:2",
+     "contiene": [
+      "un pobre con vestido andrajoso"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "andrajoso"
+   ],
+   "mostrar": "Andrajoso"
+  },
+  {
+   "id": "STG02-D03",
+   "dif": "dificil",
+   "ref": "Stg 2:3",
+   "pregunta": "Si el pobre no se queda en pie, ¿dónde le dicen que se siente?",
+   "explicacion": "Santiago condena esa diferencia de trato.",
+   "verificar": [
+    {
+     "ref": "2:3",
+     "contiene": [
+      "siéntate aquí bajo mi estrado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Bajo el estrado del que habla",
+    "Junto a la puerta de la calle",
+    "Detrás de los ancianos",
+    "Al lado del que viste bien"
+   ]
+  },
+  {
+   "id": "STG02-D04",
+   "dif": "dificil",
+   "ref": "Stg 2:4",
+   "pregunta": "¿Con qué vienen a ser jueces los que tratan peor al pobre?",
+   "explicacion": "Hacen distinciones entre ellos mismos.",
+   "verificar": [
+    {
+     "ref": "2:4",
+     "contiene": [
+      "venís a ser jueces con malos pensamientos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con malos pensamientos",
+    "Con falsos testigos",
+    "Con leyes extrañas",
+    "Con regalos ocultos"
+   ]
+  },
+  {
+   "id": "STG02-D05",
+   "dif": "dificil",
+   "ref": "Stg 2:5",
+   "pregunta": "¿De qué son herederos aquellos a quienes Dios ha elegido?",
+   "explicacion": "Dios lo ha prometido a los que le aman.",
+   "verificar": [
+    {
+     "ref": "2:5",
+     "contiene": [
+      "herederos del reino que ha prometido a los que le aman"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "del reino",
+    "reino",
+    "el reino",
+    "de un reino",
+    "un reino"
+   ],
+   "mostrar": "Del reino"
+  },
+  {
+   "id": "STG02-D06",
+   "dif": "dificil",
+   "ref": "Stg 2:7",
+   "pregunta": "¿Qué blasfeman los ricos que oprimen a los hermanos?",
+   "explicacion": "Santiago lo plantea como pregunta a los hermanos.",
+   "verificar": [
+    {
+     "ref": "2:7",
+     "contiene": [
+      "¿No blasfeman ellos el buen nombre que fue invocado sobre vosotros?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El buen nombre invocado sobre ellos",
+    "El santo templo de Jerusalén",
+    "El día de reposo que guardaban",
+    "El pan que compartían"
+   ]
+  },
+  {
+   "id": "STG02-D07",
+   "dif": "dificil",
+   "ref": "Stg 2:8",
+   "pregunta": "¿Cómo llama Santiago a la ley de amar al prójimo?",
+   "explicacion": "Dice que quien la cumple hace bien.",
+   "verificar": [
+    {
+     "ref": "2:8",
+     "contiene": [
+      "Si en verdad cumplís la ley real"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La ley real",
+    "La ley antigua",
+    "La ley escondida",
+    "La ley sencilla"
+   ]
+  },
+  {
+   "id": "STG02-D08",
+   "dif": "dificil",
+   "ref": "Stg 2:9",
+   "pregunta": "¿Como qué quedan convictos por la ley los que hacen acepción de personas?",
+   "explicacion": "No es una falta sin importancia para Santiago.",
+   "verificar": [
+    {
+     "ref": "2:9",
+     "contiene": [
+      "quedáis convictos por la ley como transgresores"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como transgresores",
+    "Como idólatras",
+    "Como falsos profetas",
+    "Como ladrones"
+   ]
+  },
+  {
+   "id": "STG02-D09",
+   "dif": "dificil",
+   "ref": "Stg 2:12",
+   "pregunta": "¿Por qué ley han de ser juzgados los hermanos, según Santiago?",
+   "explicacion": "Les pide que hablen y actúen teniéndolo en cuenta.",
+   "verificar": [
+    {
+     "ref": "2:12",
+     "contiene": [
+      "como los que habéis de ser juzgados por la ley de la libertad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por la ley de la libertad",
+    "Por la ley de los romanos",
+    "Por la ley de los sacrificios",
+    "Por la ley de los ancianos"
+   ]
+  },
+  {
+   "id": "STG02-D10",
+   "dif": "dificil",
+   "ref": "Stg 2:14",
+   "pregunta": "¿Qué se pregunta Santiago sobre la fe del que no tiene obras?",
+   "explicacion": "Antes pregunta de qué aprovecha.",
+   "verificar": [
+    {
+     "ref": "2:14",
+     "contiene": [
+      "¿Podrá la fe salvarle?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Si podrá salvarle",
+    "Si podrá crecer",
+    "Si la aprendió de sus padres",
+    "Si la conocen sus vecinos"
+   ]
+  },
+  {
+   "id": "STG02-D11",
+   "dif": "dificil",
+   "ref": "Stg 2:15",
+   "pregunta": "¿De qué tienen necesidad el hermano o la hermana que están desnudos?",
+   "explicacion": "Santiago pone un caso práctico.",
+   "verificar": [
+    {
+     "ref": "2:15",
+     "contiene": [
+      "tienen necesidad del mantenimiento de cada día"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Del mantenimiento de cada día",
+    "Del consejo de los ancianos",
+    "Del perdón de los hermanos",
+    "Del pago de sus deudas"
+   ]
+  },
+  {
+   "id": "STG02-D12",
+   "dif": "dificil",
+   "ref": "Stg 2:16",
+   "pregunta": "¿Qué no dan al necesitado los que lo despiden solo con buenas palabras?",
+   "explicacion": "Sus palabras no van acompañadas de ayuda.",
+   "verificar": [
+    {
+     "ref": "2:16",
+     "contiene": [
+      "no les dais las cosas que son necesarias para el cuerpo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las cosas necesarias para el cuerpo",
+    "Las monedas para el tributo",
+    "Las llaves de una casa",
+    "Las cartas de recomendación"
+   ]
+  },
+  {
+   "id": "STG02-D13",
+   "dif": "dificil",
+   "ref": "Stg 2:19",
+   "pregunta": "¿Qué creencia aprueba Santiago con las palabras «bien haces»?",
+   "explicacion": "Después añade que creerlo no es exclusivo de los hombres.",
+   "verificar": [
+    {
+     "ref": "2:19",
+     "contiene": [
+      "Tú crees que Dios es uno; bien haces"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que Dios es uno",
+    "Que Dios es luz",
+    "Que Dios es fuego",
+    "Que Dios es juez"
+   ]
+  },
+  {
+   "id": "STG02-D14",
+   "dif": "dificil",
+   "ref": "Stg 2:20",
+   "pregunta": "¿Cómo llama Santiago a aquel a quien pregunta si quiere saber sobre la fe sin obras?",
+   "explicacion": "Se lo dice en forma de pregunta.",
+   "verificar": [
+    {
+     "ref": "2:20",
+     "contiene": [
+      "¿Mas quieres saber, hombre vano"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hombre vano",
+    "Hombre rico",
+    "Hombre ciego",
+    "Hombre perverso"
+   ]
+  },
+  {
+   "id": "STG02-D15",
+   "dif": "dificil",
+   "ref": "Stg 2:21",
+   "pregunta": "¿Sobre qué hizo Abraham la ofrenda por la que fue justificado?",
+   "explicacion": "Es el hecho que Santiago recuerda de su vida.",
+   "verificar": [
+    {
+     "ref": "2:21",
+     "contiene": [
+      "cuando ofreció a su hijo Isaac sobre el altar"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "el altar",
+    "altar",
+    "sobre el altar",
+    "un altar",
+    "sobre un altar"
+   ],
+   "mostrar": "Sobre el altar"
+  },
+  {
+   "id": "STG02-D16",
+   "dif": "dificil",
+   "ref": "Stg 2:22",
+   "pregunta": "¿Qué ocurrió con la fe de Abraham por las obras?",
+   "explicacion": "La fe actuó juntamente con ellas.",
+   "verificar": [
+    {
+     "ref": "2:22",
+     "contiene": [
+      "la fe se perfeccionó por las obras"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se perfeccionó",
+    "Se debilitó",
+    "Se ocultó",
+    "Se dividió"
+   ]
+  },
+  {
+   "id": "STG02-D17",
+   "dif": "dificil",
+   "ref": "Stg 2:23",
+   "pregunta": "¿Como qué le fue contado a Abraham el creer a Dios?",
+   "explicacion": "Santiago cita aquí la Escritura.",
+   "verificar": [
+    {
+     "ref": "2:23",
+     "contiene": [
+      "Abraham creyó a Dios, y le fue contado por justicia"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "por justicia",
+    "justicia",
+    "como justicia"
+   ],
+   "mostrar": "Por justicia"
+  },
+  {
+   "id": "STG02-D18",
+   "dif": "dificil",
+   "ref": "Stg 2:25",
+   "pregunta": "¿Por dónde envió a los mensajeros la mujer que los recibió?",
+   "explicacion": "Santiago pone este hecho como ejemplo de obras.",
+   "verificar": [
+    {
+     "ref": "2:25",
+     "contiene": [
+      "recibió a los mensajeros y los envió por otro camino"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por otro camino",
+    "Por el río",
+    "Por el desierto",
+    "Por la puerta principal"
+   ]
+  }
+ ]
+}

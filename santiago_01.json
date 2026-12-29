@@ -1,0 +1,896 @@
+{
+ "libro": "Santiago",
+ "nivel": "Santiago 1",
+ "titulo": "Firmes en la prueba",
+ "capitulos": [
+  1
+ ],
+ "preguntas": [
+  {
+   "id": "STG01-F01",
+   "dif": "facil",
+   "ref": "Stg 1:1",
+   "pregunta": "¿A quiénes saluda Santiago al comenzar su carta?",
+   "explicacion": "Es una carta para creyentes que viven en muchos lugares.",
+   "verificar": [
+    {
+     "ref": "1:1",
+     "contiene": [
+      "a las doce tribus que están en la dispersión"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A las doce tribus que están en la dispersión",
+    "A los santos que están en Jerusalén",
+    "A los ancianos de las siete iglesias",
+    "A los hermanos que están en Antioquía"
+   ]
+  },
+  {
+   "id": "STG01-F02",
+   "dif": "facil",
+   "ref": "Stg 1:2",
+   "pregunta": "¿Cómo pide Santiago que se tomen las diversas pruebas?",
+   "explicacion": "Lo pide a quienes llama hermanos míos.",
+   "verificar": [
+    {
+     "ref": "1:2",
+     "contiene": [
+      "tened por sumo gozo cuando os halléis en diversas pruebas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por sumo gozo",
+    "Por justo castigo",
+    "Por gran misterio",
+    "Por breve descanso"
+   ]
+  },
+  {
+   "id": "STG01-F03",
+   "dif": "facil",
+   "ref": "Stg 1:3",
+   "pregunta": "¿Qué produce la prueba de la fe? (una palabra)",
+   "explicacion": "Santiago lo da por sabido entre sus lectores.",
+   "verificar": [
+    {
+     "ref": "1:3",
+     "contiene": [
+      "la prueba de vuestra fe produce paciencia"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "paciencia",
+    "la paciencia"
+   ],
+   "mostrar": "Paciencia"
+  },
+  {
+   "id": "STG01-F04",
+   "dif": "facil",
+   "ref": "Stg 1:5",
+   "pregunta": "¿Qué debe pedir a Dios el que tenga falta de ella, según Santiago?",
+   "explicacion": "Santiago asegura que le será dada.",
+   "verificar": [
+    {
+     "ref": "1:5",
+     "contiene": [
+      "si alguno de vosotros tiene falta de sabiduría, pídala a Dios"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sabiduria",
+    "la sabiduria"
+   ],
+   "mostrar": "Sabiduría"
+  },
+  {
+   "id": "STG01-F05",
+   "dif": "facil",
+   "ref": "Stg 1:6",
+   "pregunta": "¿A qué es semejante el que duda cuando pide?",
+   "explicacion": "Va de una parte a otra, sin quedarse quieto.",
+   "verificar": [
+    {
+     "ref": "1:6",
+     "contiene": [
+      "el que duda es semejante a la onda del mar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A la onda del mar",
+    "A la arena del desierto",
+    "A la nube sin agua",
+    "A la caña quebrada"
+   ]
+  },
+  {
+   "id": "STG01-F06",
+   "dif": "facil",
+   "ref": "Stg 1:8",
+   "pregunta": "¿Cómo es en todos sus caminos el hombre de doble ánimo?",
+   "explicacion": "No se mantiene en una sola dirección.",
+   "verificar": [
+    {
+     "ref": "1:8",
+     "contiene": [
+      "El hombre de doble ánimo es inconstante en todos sus caminos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Inconstante",
+    "Orgulloso",
+    "Perezoso",
+    "Mentiroso"
+   ]
+  },
+  {
+   "id": "STG01-F07",
+   "dif": "facil",
+   "ref": "Stg 1:10",
+   "pregunta": "¿Como qué pasará el que es rico?",
+   "explicacion": "La imagen muestra lo poco que dura.",
+   "verificar": [
+    {
+     "ref": "1:10",
+     "contiene": [
+      "él pasará como la flor de la hierba"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como la flor de la hierba",
+    "Como la sombra de la tarde",
+    "Como la neblina de la mañana",
+    "Como el humo del horno"
+   ]
+  },
+  {
+   "id": "STG01-F08",
+   "dif": "facil",
+   "ref": "Stg 1:12",
+   "pregunta": "¿Qué recibirá el varón que soporta la tentación cuando haya resistido la prueba?",
+   "explicacion": "Santiago lo llama bienaventurado.",
+   "verificar": [
+    {
+     "ref": "1:12",
+     "contiene": [
+      "cuando haya resistido la prueba, recibirá la corona de vida"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La corona de vida",
+    "El anillo de oro",
+    "La llave del reino",
+    "El manto de justicia"
+   ]
+  },
+  {
+   "id": "STG01-F09",
+   "dif": "facil",
+   "ref": "Stg 1:13",
+   "pregunta": "¿A quién tienta Dios, según Santiago?",
+   "explicacion": "Por eso nadie debe culpar a Dios cuando es tentado.",
+   "verificar": [
+    {
+     "ref": "1:13",
+     "contiene": [
+      "ni él tienta a nadie"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A nadie",
+    "A los ricos",
+    "A los que dudan",
+    "A los pecadores"
+   ]
+  },
+  {
+   "id": "STG01-F10",
+   "dif": "facil",
+   "ref": "Stg 1:15",
+   "pregunta": "¿Qué da a luz el pecado cuando es consumado?",
+   "explicacion": "Santiago describe un proceso que va de mal en peor.",
+   "verificar": [
+    {
+     "ref": "1:15",
+     "contiene": [
+      "el pecado, siendo consumado, da a luz la muerte"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "la muerte",
+    "muerte"
+   ],
+   "mostrar": "La muerte"
+  },
+  {
+   "id": "STG01-F11",
+   "dif": "facil",
+   "ref": "Stg 1:17",
+   "pregunta": "¿De qué lugar desciende toda buena dádiva y todo don perfecto?",
+   "explicacion": "Santiago señala al Padre como su origen.",
+   "verificar": [
+    {
+     "ref": "1:17",
+     "contiene": [
+      "Toda buena dádiva y todo don perfecto desciende de lo alto"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "de lo alto",
+    "lo alto",
+    "desde lo alto",
+    "de arriba",
+    "del cielo",
+    "el cielo"
+   ],
+   "mostrar": "De lo alto"
+  },
+  {
+   "id": "STG01-F12",
+   "dif": "facil",
+   "ref": "Stg 1:18",
+   "pregunta": "¿Por medio de qué nos hizo nacer el Padre, de su voluntad?",
+   "explicacion": "Santiago subraya que fue decisión del Padre.",
+   "verificar": [
+    {
+     "ref": "1:18",
+     "contiene": [
+      "nos hizo nacer por la palabra de verdad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por la palabra de verdad",
+    "Por el agua del Jordán",
+    "Por la sangre del pacto",
+    "Por la ley de Moisés"
+   ]
+  },
+  {
+   "id": "STG01-F13",
+   "dif": "facil",
+   "ref": "Stg 1:19",
+   "pregunta": "¿Para qué debe ser pronto todo hombre?",
+   "explicacion": "Es un consejo dirigido a los amados hermanos.",
+   "verificar": [
+    {
+     "ref": "1:19",
+     "contiene": [
+      "todo hombre sea pronto para oír"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para oír",
+    "Para enseñar",
+    "Para responder",
+    "Para aconsejar"
+   ]
+  },
+  {
+   "id": "STG01-F14",
+   "dif": "facil",
+   "ref": "Stg 1:20",
+   "pregunta": "¿Qué no obra la ira del hombre?",
+   "explicacion": "Es la razón que da Santiago para no airarse pronto.",
+   "verificar": [
+    {
+     "ref": "1:20",
+     "contiene": [
+      "la ira del hombre no obra la justicia de Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La justicia de Dios",
+    "La paz de los pueblos",
+    "El perdón de los pecados",
+    "La unidad de los hermanos"
+   ]
+  },
+  {
+   "id": "STG01-F15",
+   "dif": "facil",
+   "ref": "Stg 1:21",
+   "pregunta": "¿Qué puede salvar la palabra implantada?",
+   "explicacion": "Santiago invita a recibirla.",
+   "verificar": [
+    {
+     "ref": "1:21",
+     "contiene": [
+      "la cual puede salvar vuestras almas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las almas",
+    "Las naciones",
+    "Las cosechas",
+    "Las ciudades"
+   ]
+  },
+  {
+   "id": "STG01-F16",
+   "dif": "facil",
+   "ref": "Stg 1:22",
+   "pregunta": "¿Qué deben ser los hermanos respecto a la palabra, y no tan solamente oidores?",
+   "explicacion": "Escuchar no basta si no se pone en práctica.",
+   "verificar": [
+    {
+     "ref": "1:22",
+     "contiene": [
+      "sed hacedores de la palabra, y no tan solamente oidores"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "hacedores",
+    "hacedores de la palabra",
+    "hacedores de ella"
+   ],
+   "mostrar": "Hacedores"
+  },
+  {
+   "id": "STG01-F17",
+   "dif": "facil",
+   "ref": "Stg 1:23",
+   "pregunta": "¿Dónde se mira el hombre con el que Santiago compara al que solo oye la palabra?",
+   "explicacion": "Después se va y olvida cómo era.",
+   "verificar": [
+    {
+     "ref": "1:23",
+     "contiene": [
+      "al hombre que considera en un espejo su rostro natural"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "en un espejo",
+    "espejo",
+    "un espejo",
+    "en el espejo",
+    "el espejo"
+   ],
+   "mostrar": "En un espejo"
+  },
+  {
+   "id": "STG01-F18",
+   "dif": "facil",
+   "ref": "Stg 1:25",
+   "pregunta": "¿Qué será en lo que hace el que persevera en la perfecta ley?",
+   "explicacion": "No olvida lo que ha oído, sino que lo cumple.",
+   "verificar": [
+    {
+     "ref": "1:25",
+     "contiene": [
+      "éste será bienaventurado en lo que hace"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Bienaventurado",
+    "Temido",
+    "Alabado",
+    "Enriquecido"
+   ]
+  },
+  {
+   "id": "STG01-F19",
+   "dif": "facil",
+   "ref": "Stg 1:26",
+   "pregunta": "¿Qué no refrena el que se cree religioso pero se engaña?",
+   "explicacion": "Se tiene por religioso, pero su hablar lo desmiente.",
+   "verificar": [
+    {
+     "ref": "1:26",
+     "contiene": [
+      "Si alguno se cree religioso entre vosotros, y no refrena su lengua"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "su lengua",
+    "la lengua",
+    "lengua"
+   ],
+   "mostrar": "Su lengua"
+  },
+  {
+   "id": "STG01-F20",
+   "dif": "facil",
+   "ref": "Stg 1:27",
+   "pregunta": "¿A quiénes visita en sus tribulaciones la religión pura? (dos grupos)",
+   "explicacion": "Así es la religión sin mácula delante de Dios el Padre.",
+   "verificar": [
+    {
+     "ref": "1:27",
+     "contiene": [
+      "Visitar a los huérfanos y a las viudas en sus tribulaciones"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "huerfanos viudas",
+    "huerfanos y viudas",
+    "los huerfanos y las viudas",
+    "a los huerfanos y a las viudas",
+    "a huerfanos y a viudas",
+    "huerfanos y a las viudas"
+   ],
+   "mostrar": "A los huérfanos y a las viudas",
+   "conjunto": true
+  },
+  {
+   "id": "STG01-D01",
+   "dif": "dificil",
+   "ref": "Stg 1:1",
+   "pregunta": "¿De quién se declara siervo Santiago, además de serlo de Dios?",
+   "explicacion": "Así se presenta en la primera línea de la carta.",
+   "verificar": [
+    {
+     "ref": "1:1",
+     "contiene": [
+      "Santiago, siervo de Dios y del Señor Jesucristo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Del Señor Jesucristo",
+    "Del apóstol Pedro",
+    "De los ancianos",
+    "De las iglesias"
+   ]
+  },
+  {
+   "id": "STG01-D02",
+   "dif": "dificil",
+   "ref": "Stg 1:4",
+   "pregunta": "¿Qué debe tener la paciencia para que los hermanos sean perfectos y cabales?",
+   "explicacion": "Así no les faltará cosa alguna.",
+   "verificar": [
+    {
+     "ref": "1:4",
+     "contiene": [
+      "tenga la paciencia su obra completa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su obra completa",
+    "Su justa medida",
+    "Su tiempo señalado",
+    "Su digno salario"
+   ]
+  },
+  {
+   "id": "STG01-D03",
+   "dif": "dificil",
+   "ref": "Stg 1:5",
+   "pregunta": "¿Cómo da Dios a todos los que le piden?",
+   "explicacion": "Santiago anima con ello a pedirle.",
+   "verificar": [
+    {
+     "ref": "1:5",
+     "contiene": [
+      "el cual da a todos abundantemente y sin reproche"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Abundantemente y sin reproche",
+    "Secretamente y sin testigos",
+    "Lentamente y con medida",
+    "Rápidamente y con señales"
+   ]
+  },
+  {
+   "id": "STG01-D04",
+   "dif": "dificil",
+   "ref": "Stg 1:7",
+   "pregunta": "¿Qué no debe pensar el que pide dudando?",
+   "explicacion": "Santiago insiste en que se pida con fe.",
+   "verificar": [
+    {
+     "ref": "1:7",
+     "contiene": [
+      "que recibirá cosa alguna del Señor"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que recibirá algo del Señor",
+    "Que será juzgado por los hombres",
+    "Que perderá sus riquezas",
+    "Que volverá a ser tentado"
+   ]
+  },
+  {
+   "id": "STG01-D05",
+   "dif": "dificil",
+   "ref": "Stg 1:9",
+   "pregunta": "¿En qué debe gloriarse el hermano de humilde condición?",
+   "explicacion": "Santiago le habla antes de dirigirse al que es rico.",
+   "verificar": [
+    {
+     "ref": "1:9",
+     "contiene": [
+      "El hermano que es de humilde condición, gloríese en su exaltación"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En su exaltación",
+    "En su trabajo",
+    "En su linaje",
+    "En su sufrimiento"
+   ]
+  },
+  {
+   "id": "STG01-D06",
+   "dif": "dificil",
+   "ref": "Stg 1:11",
+   "pregunta": "En la comparación sobre el rico, ¿cómo es el calor con que sale el sol? (una palabra)",
+   "explicacion": "Ante él, la hermosura del campo no resiste.",
+   "verificar": [
+    {
+     "ref": "1:11",
+     "contiene": [
+      "cuando sale el sol con calor abrasador"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "abrasador"
+   ],
+   "mostrar": "Abrasador"
+  },
+  {
+   "id": "STG01-D07",
+   "dif": "dificil",
+   "ref": "Stg 1:11",
+   "pregunta": "¿En qué se marchitará el rico?",
+   "explicacion": "Le ocurre como a la hermosura de las plantas.",
+   "verificar": [
+    {
+     "ref": "1:11",
+     "contiene": [
+      "así también se marchitará el rico en todas sus empresas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En todas sus empresas",
+    "En todas sus palabras",
+    "En todos sus sueños",
+    "En todos sus viajes"
+   ]
+  },
+  {
+   "id": "STG01-D08",
+   "dif": "dificil",
+   "ref": "Stg 1:12",
+   "pregunta": "¿A quiénes ha prometido Dios lo que recibirá el que soporta la tentación?",
+   "explicacion": "Es una promesa hecha por Dios mismo.",
+   "verificar": [
+    {
+     "ref": "1:12",
+     "contiene": [
+      "que Dios ha prometido a los que le aman"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los que le aman",
+    "A los que ayunan",
+    "A los que enseñan",
+    "A los que lloran"
+   ]
+  },
+  {
+   "id": "STG01-D09",
+   "dif": "dificil",
+   "ref": "Stg 1:13",
+   "pregunta": "¿Por qué cosa no puede ser tentado Dios?",
+   "explicacion": "Nadie puede decir que su tentación viene de parte de Dios.",
+   "verificar": [
+    {
+     "ref": "1:13",
+     "contiene": [
+      "Dios no puede ser tentado por el mal"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "por el mal",
+    "el mal",
+    "mal"
+   ],
+   "mostrar": "Por el mal"
+  },
+  {
+   "id": "STG01-D10",
+   "dif": "dificil",
+   "ref": "Stg 1:14",
+   "pregunta": "¿De qué es atraído y seducido cada uno cuando es tentado?",
+   "explicacion": "Santiago sitúa el origen dentro de la persona.",
+   "verificar": [
+    {
+     "ref": "1:14",
+     "contiene": [
+      "cuando de su propia concupiscencia es atraído y seducido"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De su propia concupiscencia",
+    "De sus falsos amigos",
+    "De los bienes del rico",
+    "De los malos espíritus"
+   ]
+  },
+  {
+   "id": "STG01-D11",
+   "dif": "dificil",
+   "ref": "Stg 1:17",
+   "pregunta": "¿Con qué título llama Santiago al Padre al hablar de las buenas dádivas?",
+   "explicacion": "Lo presenta como quien da lo bueno.",
+   "verificar": [
+    {
+     "ref": "1:17",
+     "contiene": [
+      "del Padre de las luces"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Padre de las luces",
+    "Padre de los siglos",
+    "Padre de los ejércitos",
+    "Padre de los espíritus"
+   ]
+  },
+  {
+   "id": "STG01-D12",
+   "dif": "dificil",
+   "ref": "Stg 1:17",
+   "pregunta": "¿Qué no hay en el Padre, además de que en él no hay mudanza?",
+   "explicacion": "El Padre permanece siempre igual.",
+   "verificar": [
+    {
+     "ref": "1:17",
+     "contiene": [
+      "en el cual no hay mudanza, ni sombra de variación"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sombra de variación",
+    "Olvido de promesas",
+    "Deseo de venganza",
+    "Falta de poder"
+   ]
+  },
+  {
+   "id": "STG01-D13",
+   "dif": "dificil",
+   "ref": "Stg 1:18",
+   "pregunta": "¿Para qué nos hizo nacer el Padre, según Santiago?",
+   "explicacion": "Las primicias eran los primeros frutos.",
+   "verificar": [
+    {
+     "ref": "1:18",
+     "contiene": [
+      "para que seamos primicias de sus criaturas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para ser primicias de sus criaturas",
+    "Para ser jueces de las naciones",
+    "Para ser guardas de su templo",
+    "Para ser maestros de los hombres"
+   ]
+  },
+  {
+   "id": "STG01-D14",
+   "dif": "dificil",
+   "ref": "Stg 1:19",
+   "pregunta": "¿Para qué dos cosas debe ser tardo todo hombre?",
+   "explicacion": "Santiago recomienda calma en ambas.",
+   "verificar": [
+    {
+     "ref": "1:19",
+     "contiene": [
+      "tardo para hablar, tardo para airarse"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "hablar airarse",
+    "hablar y airarse",
+    "para hablar y para airarse",
+    "para hablar y airarse",
+    "hablar y para airarse",
+    "para hablar para airarse"
+   ],
+   "mostrar": "Para hablar y para airarse",
+   "conjunto": true
+  },
+  {
+   "id": "STG01-D15",
+   "dif": "dificil",
+   "ref": "Stg 1:21",
+   "pregunta": "¿Con qué actitud hay que recibir la palabra implantada?",
+   "explicacion": "Santiago lo pide después de hablar de la ira.",
+   "verificar": [
+    {
+     "ref": "1:21",
+     "contiene": [
+      "recibid con mansedumbre la palabra implantada"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "con mansedumbre",
+    "mansedumbre"
+   ],
+   "mostrar": "Con mansedumbre"
+  },
+  {
+   "id": "STG01-D16",
+   "dif": "dificil",
+   "ref": "Stg 1:21",
+   "pregunta": "¿Qué hay que desechar, además de la abundancia de malicia?",
+   "explicacion": "Es el paso previo a recibir la palabra.",
+   "verificar": [
+    {
+     "ref": "1:21",
+     "contiene": [
+      "desechando toda inmundicia y abundancia de malicia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Toda inmundicia",
+    "Toda riqueza",
+    "Toda tristeza",
+    "Toda costumbre"
+   ]
+  },
+  {
+   "id": "STG01-D17",
+   "dif": "dificil",
+   "ref": "Stg 1:22",
+   "pregunta": "¿A quiénes engañan los que solo oyen la palabra y no la cumplen?",
+   "explicacion": "Creen que les basta con escuchar.",
+   "verificar": [
+    {
+     "ref": "1:22",
+     "contiene": [
+      "y no tan solamente oidores, engañándoos a vosotros mismos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A sí mismos",
+    "A sus maestros",
+    "A sus hijos",
+    "A los gentiles"
+   ]
+  },
+  {
+   "id": "STG01-D18",
+   "dif": "dificil",
+   "ref": "Stg 1:25",
+   "pregunta": "¿Cómo se llama también a la perfecta ley que se mira atentamente?",
+   "explicacion": "El que persevera en ella no es oidor olvidadizo.",
+   "verificar": [
+    {
+     "ref": "1:25",
+     "contiene": [
+      "en la perfecta ley, la de la libertad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La ley de la libertad",
+    "La ley de los profetas",
+    "La ley del sacrificio",
+    "La ley de los reyes"
+   ]
+  },
+  {
+   "id": "STG01-D19",
+   "dif": "dificil",
+   "ref": "Stg 1:26",
+   "pregunta": "¿Cómo es la religión del que se cree religioso y engaña su corazón? (una palabra)",
+   "explicacion": "No basta con creerse religioso.",
+   "verificar": [
+    {
+     "ref": "1:26",
+     "contiene": [
+      "la religión del tal es vana"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "vana",
+    "es vana"
+   ],
+   "mostrar": "Vana"
+  },
+  {
+   "id": "STG01-D20",
+   "dif": "dificil",
+   "ref": "Stg 1:27",
+   "pregunta": "¿De qué debe guardarse sin mancha quien practica la religión pura?",
+   "explicacion": "Santiago lo une al cuidado de los que sufren.",
+   "verificar": [
+    {
+     "ref": "1:27",
+     "contiene": [
+      "guardarse sin mancha del mundo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "del mundo",
+    "mundo",
+    "el mundo"
+   ],
+   "mostrar": "Del mundo"
+  }
+ ]
+}

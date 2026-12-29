@@ -1,0 +1,893 @@
+{
+ "libro": "1 Pedro",
+ "nivel": "1 Pedro 1",
+ "titulo": "Más precioso que el oro",
+ "capitulos": [
+  1
+ ],
+ "preguntas": [
+  {
+   "id": "1P01-F01",
+   "dif": "facil",
+   "ref": "1 P 1:1",
+   "pregunta": "¿Cómo se presenta Pedro al comenzar la carta?",
+   "explicacion": "Después nombra a sus destinatarios.",
+   "verificar": [
+    {
+     "ref": "1:1",
+     "contiene": [
+      "Pedro, apóstol de Jesucristo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Apóstol de Jesucristo",
+    "Prisionero de Jesucristo",
+    "Pariente de Jesucristo",
+    "Soldado de Jesucristo"
+   ]
+  },
+  {
+   "id": "1P01-F02",
+   "dif": "facil",
+   "ref": "1 P 1:3",
+   "pregunta": "¿Cómo es la esperanza para la que Dios nos hizo renacer?",
+   "explicacion": "Pedro bendice a Dios por ello.",
+   "verificar": [
+    {
+     "ref": "1:3",
+     "contiene": [
+      "nos hizo renacer para una esperanza viva"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "viva",
+    "una esperanza viva",
+    "esperanza viva"
+   ],
+   "mostrar": "Viva"
+  },
+  {
+   "id": "1P01-F03",
+   "dif": "facil",
+   "ref": "1 P 1:3",
+   "pregunta": "¿Por medio de qué nos hizo renacer Dios para una esperanza?",
+   "explicacion": "Es motivo para bendecir al Padre.",
+   "verificar": [
+    {
+     "ref": "1:3",
+     "contiene": [
+      "por la resurrección de Jesucristo de los muertos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La resurrección de Jesucristo",
+    "El bautismo de Jesucristo",
+    "El nacimiento de Jesucristo",
+    "Las parábolas de Jesucristo"
+   ]
+  },
+  {
+   "id": "1P01-F04",
+   "dif": "facil",
+   "ref": "1 P 1:4",
+   "pregunta": "¿Dónde está reservada la herencia de los creyentes?",
+   "explicacion": "Es una herencia que no se estropea.",
+   "verificar": [
+    {
+     "ref": "1:4",
+     "contiene": [
+      "reservada en los cielos para vosotros"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "en los cielos",
+    "los cielos",
+    "cielos",
+    "en el cielo",
+    "el cielo",
+    "cielo"
+   ],
+   "mostrar": "En los cielos"
+  },
+  {
+   "id": "1P01-F05",
+   "dif": "facil",
+   "ref": "1 P 1:7",
+   "pregunta": "¿Qué es mucho más preciosa que el oro cuando es sometida a prueba?",
+   "explicacion": "El oro, en cambio, es perecedero.",
+   "verificar": [
+    {
+     "ref": "1:7",
+     "contiene": [
+      "sometida a prueba vuestra fe, mucho más preciosa que el oro"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "la fe",
+    "fe",
+    "vuestra fe",
+    "su fe",
+    "nuestra fe"
+   ],
+   "mostrar": "La fe"
+  },
+  {
+   "id": "1P01-F06",
+   "dif": "facil",
+   "ref": "1 P 1:7",
+   "pregunta": "¿Con qué se prueba el oro?",
+   "explicacion": "Aun así, es perecedero.",
+   "verificar": [
+    {
+     "ref": "1:7",
+     "contiene": [
+      "el cual aunque perecedero se prueba con fuego"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "con fuego",
+    "fuego",
+    "con el fuego",
+    "el fuego"
+   ],
+   "mostrar": "Con fuego"
+  },
+  {
+   "id": "1P01-F07",
+   "dif": "facil",
+   "ref": "1 P 1:8",
+   "pregunta": "¿A quién aman los lectores de Pedro sin haberle visto?",
+   "explicacion": "Tampoco ahora lo ven, pero creen en él.",
+   "verificar": [
+    {
+     "ref": "1:7",
+     "contiene": [
+      "cuando sea manifestado Jesucristo"
+     ]
+    },
+    {
+     "ref": "1:8",
+     "contiene": [
+      "a quien amáis sin haberle visto"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "a jesucristo",
+    "jesucristo",
+    "a cristo",
+    "cristo",
+    "a jesus",
+    "jesus"
+   ],
+   "mostrar": "A Jesucristo"
+  },
+  {
+   "id": "1P01-F08",
+   "dif": "facil",
+   "ref": "1 P 1:9",
+   "pregunta": "¿Qué obtienen los creyentes como fin de su fe?",
+   "explicacion": "Pedro lo une al gozo de creer.",
+   "verificar": [
+    {
+     "ref": "1:9",
+     "contiene": [
+      "el fin de vuestra fe, que es la salvación de vuestras almas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La salvación de sus almas",
+    "El perdón de sus deudas",
+    "La victoria en sus guerras",
+    "El respeto de los gentiles"
+   ]
+  },
+  {
+   "id": "1P01-F09",
+   "dif": "facil",
+   "ref": "1 P 1:10",
+   "pregunta": "¿Quiénes inquirieron y diligentemente indagaron acerca de la salvación?",
+   "explicacion": "Se les reveló que servían a otros.",
+   "verificar": [
+    {
+     "ref": "1:10",
+     "contiene": [
+      "Los profetas que profetizaron de la gracia",
+      "inquirieron y diligentemente indagaron acerca de esta salvación"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los profetas",
+    "Los escribas",
+    "Los reyes",
+    "Los sacerdotes"
+   ]
+  },
+  {
+   "id": "1P01-F10",
+   "dif": "facil",
+   "ref": "1 P 1:12",
+   "pregunta": "¿Quiénes anhelan mirar las cosas anunciadas con el evangelio?",
+   "explicacion": "Pedro resalta así su valor.",
+   "verificar": [
+    {
+     "ref": "1:12",
+     "contiene": [
+      "cosas en las cuales anhelan mirar los ángeles"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "los angeles",
+    "angeles"
+   ],
+   "mostrar": "Los ángeles"
+  },
+  {
+   "id": "1P01-F11",
+   "dif": "facil",
+   "ref": "1 P 1:15",
+   "pregunta": "¿Cómo deben ser los creyentes en toda su manera de vivir?",
+   "explicacion": "Han de parecerse a quien los llamó.",
+   "verificar": [
+    {
+     "ref": "1:15",
+     "contiene": [
+      "sed también vosotros santos en toda vuestra manera de vivir"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Santos",
+    "Pobres",
+    "Callados",
+    "Famosos"
+   ]
+  },
+  {
+   "id": "1P01-F12",
+   "dif": "facil",
+   "ref": "1 P 1:17",
+   "pregunta": "¿Según qué juzga el Padre?",
+   "explicacion": "Lo hace sin acepción de personas.",
+   "verificar": [
+    {
+     "ref": "1:17",
+     "contiene": [
+      "juzga según la obra de cada uno"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Según la obra de cada uno",
+    "Según el linaje de cada uno",
+    "Según la edad de cada uno",
+    "Según la ofrenda de cada uno"
+   ]
+  },
+  {
+   "id": "1P01-F13",
+   "dif": "facil",
+   "ref": "1 P 1:19",
+   "pregunta": "¿Con qué fueron rescatados los lectores de Pedro?",
+   "explicacion": "Pedro la llama preciosa.",
+   "verificar": [
+    {
+     "ref": "1:19",
+     "contiene": [
+      "sino con la sangre preciosa de Cristo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con la sangre de Cristo",
+    "Con el oro del templo",
+    "Con la plata de sus padres",
+    "Con el sacrificio de becerros"
+   ]
+  },
+  {
+   "id": "1P01-F14",
+   "dif": "facil",
+   "ref": "1 P 1:19",
+   "pregunta": "¿Con qué animal sin mancha es comparado Cristo?",
+   "explicacion": "Tampoco tenía contaminación.",
+   "verificar": [
+    {
+     "ref": "1:19",
+     "contiene": [
+      "como de un cordero sin mancha y sin contaminación"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "con un cordero",
+    "cordero",
+    "un cordero",
+    "el cordero"
+   ],
+   "mostrar": "Con un cordero"
+  },
+  {
+   "id": "1P01-F15",
+   "dif": "facil",
+   "ref": "1 P 1:20",
+   "pregunta": "¿Desde cuándo estaba ya destinado Cristo?",
+   "explicacion": "Fue manifestado mucho después.",
+   "verificar": [
+    {
+     "ref": "1:20",
+     "contiene": [
+      "ya destinado desde antes de la fundación del mundo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Desde antes de la fundación del mundo",
+    "Desde los días de Abraham",
+    "Desde la salida de Egipto",
+    "Desde el reinado de David"
+   ]
+  },
+  {
+   "id": "1P01-F16",
+   "dif": "facil",
+   "ref": "1 P 1:22",
+   "pregunta": "¿Cómo deben amarse unos a otros los creyentes?",
+   "explicacion": "Pedro añade que sea de corazón puro.",
+   "verificar": [
+    {
+     "ref": "1:22",
+     "contiene": [
+      "amaos unos a otros entrañablemente"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Entrañablemente",
+    "Secretamente",
+    "Ocasionalmente",
+    "Prudentemente"
+   ]
+  },
+  {
+   "id": "1P01-F17",
+   "dif": "facil",
+   "ref": "1 P 1:23",
+   "pregunta": "¿Qué vive y permanece para siempre?",
+   "explicacion": "Por ella han renacido los creyentes.",
+   "verificar": [
+    {
+     "ref": "1:23",
+     "contiene": [
+      "por la palabra de Dios que vive y permanece para siempre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La palabra de Dios",
+    "La gloria del hombre",
+    "La ciudad de Jerusalén",
+    "La sabiduría de los ancianos"
+   ]
+  },
+  {
+   "id": "1P01-F18",
+   "dif": "facil",
+   "ref": "1 P 1:24",
+   "pregunta": "¿Como qué es toda carne?",
+   "explicacion": "La comparación habla de lo que pasa pronto.",
+   "verificar": [
+    {
+     "ref": "1:24",
+     "contiene": [
+      "Toda carne es como hierba"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "como hierba",
+    "hierba",
+    "la hierba",
+    "como la hierba"
+   ],
+   "mostrar": "Como hierba"
+  },
+  {
+   "id": "1P01-D01",
+   "dif": "dificil",
+   "ref": "1 P 1:1",
+   "pregunta": "¿Cómo llama Pedro a los de la dispersión a quienes escribe?",
+   "explicacion": "Vivían repartidos por varias regiones.",
+   "verificar": [
+    {
+     "ref": "1:1",
+     "contiene": [
+      "a los expatriados de la dispersión"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Expatriados",
+    "Compatriotas",
+    "Cautivos",
+    "Prisioneros"
+   ]
+  },
+  {
+   "id": "1P01-D02",
+   "dif": "dificil",
+   "ref": "1 P 1:1",
+   "pregunta": "Además del Ponto, Galacia, Capadocia y Asia, ¿qué región nombra el saludo?",
+   "explicacion": "En todas había destinatarios de la carta.",
+   "verificar": [
+    {
+     "ref": "1:1",
+     "contiene": [
+      "en el Ponto, Galacia, Capadocia, Asia y Bitinia"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "bitinia",
+    "en bitinia"
+   ],
+   "mostrar": "Bitinia"
+  },
+  {
+   "id": "1P01-D03",
+   "dif": "dificil",
+   "ref": "1 P 1:2",
+   "pregunta": "¿Según qué fueron elegidos los destinatarios de la carta?",
+   "explicacion": "Pedro lo dice en el saludo.",
+   "verificar": [
+    {
+     "ref": "1:2",
+     "contiene": [
+      "elegidos según la presciencia de Dios Padre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La presciencia de Dios Padre",
+    "La ley de Moisés",
+    "El consejo de los ancianos",
+    "La promesa hecha a David"
+   ]
+  },
+  {
+   "id": "1P01-D04",
+   "dif": "dificil",
+   "ref": "1 P 1:2",
+   "pregunta": "¿Qué dos cosas desea Pedro que les sean multiplicadas a los lectores?",
+   "explicacion": "Es su manera de saludarlos.",
+   "verificar": [
+    {
+     "ref": "1:2",
+     "contiene": [
+      "Gracia y paz os sean multiplicadas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "gracia paz",
+    "gracia y paz",
+    "la gracia y la paz",
+    "la gracia la paz"
+   ],
+   "mostrar": "Gracia y paz",
+   "conjunto": true
+  },
+  {
+   "id": "1P01-D05",
+   "dif": "dificil",
+   "ref": "1 P 1:3",
+   "pregunta": "¿Según qué nos hizo renacer Dios?",
+   "explicacion": "Por ello Pedro lo llama bendito.",
+   "verificar": [
+    {
+     "ref": "1:3",
+     "contiene": [
+      "según su grande misericordia nos hizo renacer"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su grande misericordia",
+    "Nuestras buenas obras",
+    "Su grande paciencia",
+    "Nuestra obediencia"
+   ]
+  },
+  {
+   "id": "1P01-D06",
+   "dif": "dificil",
+   "ref": "1 P 1:4",
+   "pregunta": "Además de incorruptible e incontaminada, ¿cómo es la herencia de los creyentes?",
+   "explicacion": "Significa que no se marchita.",
+   "verificar": [
+    {
+     "ref": "1:4",
+     "contiene": [
+      "una herencia incorruptible, incontaminada e inmarcesible"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "inmarcesible"
+   ],
+   "mostrar": "Inmarcesible"
+  },
+  {
+   "id": "1P01-D07",
+   "dif": "dificil",
+   "ref": "1 P 1:5",
+   "pregunta": "¿Mediante qué son guardados los creyentes por el poder de Dios?",
+   "explicacion": "Son guardados para alcanzar la salvación.",
+   "verificar": [
+    {
+     "ref": "1:5",
+     "contiene": [
+      "sois guardados por el poder de Dios mediante la fe"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "la fe",
+    "fe",
+    "mediante la fe",
+    "por la fe",
+    "su fe"
+   ],
+   "mostrar": "La fe"
+  },
+  {
+   "id": "1P01-D08",
+   "dif": "dificil",
+   "ref": "1 P 1:5",
+   "pregunta": "¿Cuándo será manifestada la salvación que está preparada?",
+   "explicacion": "Los creyentes son guardados para alcanzarla.",
+   "verificar": [
+    {
+     "ref": "1:5",
+     "contiene": [
+      "preparada para ser manifestada en el tiempo postrero"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el tiempo postrero",
+    "En el año agradable",
+    "En el día de reposo",
+    "En el tiempo de la siega"
+   ]
+  },
+  {
+   "id": "1P01-D09",
+   "dif": "dificil",
+   "ref": "1 P 1:6",
+   "pregunta": "¿En qué tienen que ser afligidos por un poco de tiempo los lectores?",
+   "explicacion": "A pesar de ello se alegran.",
+   "verificar": [
+    {
+     "ref": "1:6",
+     "contiene": [
+      "tengáis que ser afligidos en diversas pruebas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En diversas pruebas",
+    "En largos viajes",
+    "En grandes guerras",
+    "En muchas deudas"
+   ]
+  },
+  {
+   "id": "1P01-D10",
+   "dif": "dificil",
+   "ref": "1 P 1:8",
+   "pregunta": "¿Con qué dos palabras describe Pedro el gozo de los que creen sin ver?",
+   "explicacion": "Inefable quiere decir que no se puede expresar.",
+   "verificar": [
+    {
+     "ref": "1:8",
+     "contiene": [
+      "os alegráis con gozo inefable y glorioso"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "inefable glorioso",
+    "inefable y glorioso"
+   ],
+   "mostrar": "Inefable y glorioso",
+   "conjunto": true
+  },
+  {
+   "id": "1P01-D11",
+   "dif": "dificil",
+   "ref": "1 P 1:11",
+   "pregunta": "¿Qué anunciaba de antemano el Espíritu de Cristo, además de las glorias?",
+   "explicacion": "Las glorias vendrían después.",
+   "verificar": [
+    {
+     "ref": "1:11",
+     "contiene": [
+      "anunciaba de antemano los sufrimientos de Cristo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los sufrimientos de Cristo",
+    "Los viajes de los apóstoles",
+    "Las guerras de Israel",
+    "Las victorias de los reyes"
+   ]
+  },
+  {
+   "id": "1P01-D12",
+   "dif": "dificil",
+   "ref": "1 P 1:12",
+   "pregunta": "¿Desde dónde fue enviado el Espíritu Santo por el que se predicó el evangelio?",
+   "explicacion": "Por él hablaron los predicadores.",
+   "verificar": [
+    {
+     "ref": "1:12",
+     "contiene": [
+      "por el Espíritu Santo enviado del cielo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "del cielo",
+    "desde el cielo",
+    "cielo",
+    "el cielo",
+    "desde los cielos",
+    "los cielos"
+   ],
+   "mostrar": "Desde el cielo"
+  },
+  {
+   "id": "1P01-D13",
+   "dif": "dificil",
+   "ref": "1 P 1:13",
+   "pregunta": "¿Los lomos de qué manda ceñir Pedro?",
+   "explicacion": "También manda ser sobrios.",
+   "verificar": [
+    {
+     "ref": "1:13",
+     "contiene": [
+      "ceñid los lomos de vuestro entendimiento"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "del entendimiento",
+    "entendimiento",
+    "el entendimiento",
+    "de su entendimiento",
+    "su entendimiento"
+   ],
+   "mostrar": "Del entendimiento"
+  },
+  {
+   "id": "1P01-D14",
+   "dif": "dificil",
+   "ref": "1 P 1:14",
+   "pregunta": "¿En qué estaban los lectores cuando tenían los deseos de antes?",
+   "explicacion": "Ahora no deben conformarse a ellos.",
+   "verificar": [
+    {
+     "ref": "1:14",
+     "contiene": [
+      "los deseos que antes teníais estando en vuestra ignorancia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En su ignorancia",
+    "En su pobreza",
+    "En su juventud",
+    "En su destierro"
+   ]
+  },
+  {
+   "id": "1P01-D15",
+   "dif": "dificil",
+   "ref": "1 P 1:17",
+   "pregunta": "¿Cómo han de conducirse durante su peregrinación los que invocan al Padre?",
+   "explicacion": "Debe ser así todo el tiempo.",
+   "verificar": [
+    {
+     "ref": "1:17",
+     "contiene": [
+      "conducíos en temor todo el tiempo de vuestra peregrinación"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "en temor",
+    "temor",
+    "con temor"
+   ],
+   "mostrar": "En temor"
+  },
+  {
+   "id": "1P01-D16",
+   "dif": "dificil",
+   "ref": "1 P 1:18",
+   "pregunta": "¿De quiénes recibieron los lectores su vana manera de vivir?",
+   "explicacion": "De ella fueron rescatados.",
+   "verificar": [
+    {
+     "ref": "1:18",
+     "contiene": [
+      "vana manera de vivir, la cual recibisteis de vuestros padres"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De sus padres",
+    "De sus maestros",
+    "De sus gobernantes",
+    "De sus vecinos"
+   ]
+  },
+  {
+   "id": "1P01-D17",
+   "dif": "dificil",
+   "ref": "1 P 1:21",
+   "pregunta": "Además de resucitar a Cristo de los muertos, ¿qué le ha dado Dios?",
+   "explicacion": "Por él creen en Dios los lectores.",
+   "verificar": [
+    {
+     "ref": "1:21",
+     "contiene": [
+      "le resucitó de los muertos y le ha dado gloria"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "gloria",
+    "la gloria"
+   ],
+   "mostrar": "Gloria"
+  },
+  {
+   "id": "1P01-D18",
+   "dif": "dificil",
+   "ref": "1 P 1:22",
+   "pregunta": "¿Por la obediencia a qué han purificado sus almas los lectores?",
+   "explicacion": "Fue mediante el Espíritu.",
+   "verificar": [
+    {
+     "ref": "1:22",
+     "contiene": [
+      "purificado vuestras almas por la obediencia a la verdad"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "a la verdad",
+    "la verdad",
+    "verdad"
+   ],
+   "mostrar": "A la verdad"
+  },
+  {
+   "id": "1P01-D19",
+   "dif": "dificil",
+   "ref": "1 P 1:22",
+   "pregunta": "¿Cómo es el amor fraternal del que habla Pedro?",
+   "explicacion": "Para ese amor purificaron sus almas.",
+   "verificar": [
+    {
+     "ref": "1:22",
+     "contiene": [
+      "para el amor fraternal no fingido"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No fingido",
+    "No merecido",
+    "No declarado",
+    "No correspondido"
+   ]
+  },
+  {
+   "id": "1P01-D20",
+   "dif": "dificil",
+   "ref": "1 P 1:23",
+   "pregunta": "¿De qué simiente han renacido los lectores?",
+   "explicacion": "Pedro la contrasta con otra que se corrompe.",
+   "verificar": [
+    {
+     "ref": "1:23",
+     "contiene": [
+      "renacidos, no de simiente corruptible, sino de incorruptible"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De simiente incorruptible",
+    "De simiente de Abraham",
+    "De simiente de reyes",
+    "De simiente escogida"
+   ]
+  },
+  {
+   "id": "1P01-D21",
+   "dif": "dificil",
+   "ref": "1 P 1:24",
+   "pregunta": "¿Con qué parte de una planta se compara la gloria del hombre?",
+   "explicacion": "Y la flor acaba cayendo.",
+   "verificar": [
+    {
+     "ref": "1:24",
+     "contiene": [
+      "toda la gloria del hombre como flor de la hierba"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "con la flor",
+    "flor",
+    "la flor",
+    "flor de la hierba",
+    "la flor de la hierba",
+    "con la flor de la hierba"
+   ],
+   "mostrar": "Con la flor"
+  }
+ ]
+}
