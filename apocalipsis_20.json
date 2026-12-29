@@ -1,0 +1,771 @@
+{
+ "libro": "Apocalipsis",
+ "nivel": "Apocalipsis 20",
+ "titulo": "El juicio de los muertos",
+ "capitulos": [
+  20
+ ],
+ "preguntas": [
+  {
+   "id": "AP20-F01",
+   "dif": "facil",
+   "ref": "Ap 20:1",
+   "pregunta": "¿Qué llave tenía el ángel que Juan vio descender del cielo?",
+   "explicacion": "Llevaba también otra cosa en la mano.",
+   "verificar": [
+    {
+     "ref": "20:1",
+     "contiene": [
+      "un ángel que descendía del cielo, con la llave del abismo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La del abismo",
+    "La de David",
+    "La del templo",
+    "La de la ciudad"
+   ]
+  },
+  {
+   "id": "AP20-F02",
+   "dif": "facil",
+   "ref": "Ap 20:1",
+   "pregunta": "Además de una llave, ¿qué llevaba en la mano el ángel que descendía del cielo?",
+   "explicacion": "El texto destaca su tamaño.",
+   "verificar": [
+    {
+     "ref": "20:1",
+     "contiene": [
+      "un ángel que descendía del cielo",
+      "y una gran cadena en la mano"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "una gran cadena",
+    "gran cadena",
+    "una cadena",
+    "cadena",
+    "la cadena",
+    "la gran cadena"
+   ],
+   "mostrar": "Una gran cadena"
+  },
+  {
+   "id": "AP20-F03",
+   "dif": "facil",
+   "ref": "Ap 20:2",
+   "pregunta": "¿Por cuánto tiempo ató el ángel al dragón?",
+   "explicacion": "Es un número que se repite varias veces en el capítulo.",
+   "verificar": [
+    {
+     "ref": "20:2",
+     "contiene": [
+      "Y prendió al dragón",
+      "y lo ató por mil años"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "mil anos",
+    "por mil anos",
+    "1000 anos",
+    "por 1000 anos",
+    "mil",
+    "1000",
+    "1 000",
+    "1 000 anos"
+   ],
+   "mostrar": "Mil años"
+  },
+  {
+   "id": "AP20-F04",
+   "dif": "facil",
+   "ref": "Ap 20:3",
+   "pregunta": "¿Adónde arrojó el ángel al dragón después de atarlo?",
+   "explicacion": "Allí lo dejó encerrado.",
+   "verificar": [
+    {
+     "ref": "20:3",
+     "contiene": [
+      "y lo arrojó al abismo, y lo encerró"
+     ]
+    },
+    {
+     "ref": "20:2",
+     "contiene": [
+      "Y prendió al dragón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "al abismo",
+    "abismo",
+    "el abismo",
+    "en el abismo"
+   ],
+   "mostrar": "Al abismo"
+  },
+  {
+   "id": "AP20-F05",
+   "dif": "facil",
+   "ref": "Ap 20:7",
+   "pregunta": "¿De dónde será suelto Satanás, según el capítulo?",
+   "explicacion": "Sucede al cumplirse el tiempo señalado.",
+   "verificar": [
+    {
+     "ref": "20:7",
+     "contiene": [
+      "Satanás será suelto de su prisión"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De su prisión",
+    "De su trono",
+    "De su ciudad",
+    "De su altar"
+   ]
+  },
+  {
+   "id": "AP20-F06",
+   "dif": "facil",
+   "ref": "Ap 20:4",
+   "pregunta": "¿Sobre qué se sentaron los que recibieron facultad de juzgar?",
+   "explicacion": "Es lo primero que Juan ve en esa escena.",
+   "verificar": [
+    {
+     "ref": "20:4",
+     "contiene": [
+      "Y vi tronos, y se sentaron sobre ellos los que recibieron facultad de juzgar"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sobre tronos",
+    "tronos",
+    "en tronos",
+    "unos tronos",
+    "los tronos",
+    "sobre los tronos",
+    "sobre unos tronos",
+    "en los tronos"
+   ],
+   "mostrar": "Sobre tronos"
+  },
+  {
+   "id": "AP20-F07",
+   "dif": "facil",
+   "ref": "Ap 20:4",
+   "pregunta": "¿Con quién vivieron y reinaron los que no habían adorado a la bestia?",
+   "explicacion": "Tampoco habían recibido la marca.",
+   "verificar": [
+    {
+     "ref": "20:4",
+     "contiene": [
+      "los que no habían adorado a la bestia",
+      "y vivieron y reinaron con Cristo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "con cristo",
+    "cristo",
+    "con jesus",
+    "jesus",
+    "con jesucristo",
+    "jesucristo"
+   ],
+   "mostrar": "Con Cristo"
+  },
+  {
+   "id": "AP20-F08",
+   "dif": "facil",
+   "ref": "Ap 20:6",
+   "pregunta": "¿Cómo es llamado el que tiene parte en la primera resurrección?",
+   "explicacion": "El texto le da los dos calificativos a la vez.",
+   "verificar": [
+    {
+     "ref": "20:6",
+     "contiene": [
+      "Bienaventurado y santo el que tiene parte en la primera resurrección"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Bienaventurado y santo",
+    "Fiel y verdadero",
+    "Manso y humilde",
+    "Justo y sabio"
+   ]
+  },
+  {
+   "id": "AP20-F09",
+   "dif": "facil",
+   "ref": "Ap 20:8",
+   "pregunta": "¿Junto a qué otro nombre se menciona a Gog en la visión de Juan?",
+   "explicacion": "Los dos nombres aparecen al hablar de las naciones.",
+   "verificar": [
+    {
+     "ref": "20:8",
+     "contiene": [
+      "a Gog y a Magog"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "magog",
+    "a magog",
+    "junto a magog",
+    "con magog"
+   ],
+   "mostrar": "Magog"
+  },
+  {
+   "id": "AP20-F10",
+   "dif": "facil",
+   "ref": "Ap 20:8",
+   "pregunta": "¿A qué se compara el número de las naciones reunidas?",
+   "explicacion": "Es una comparación del propio texto.",
+   "verificar": [
+    {
+     "ref": "20:8",
+     "contiene": [
+      "a fin de reunirlos",
+      "el número de los cuales es como la arena del mar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A la arena del mar",
+    "A las estrellas del cielo",
+    "Al polvo de la tierra",
+    "A la hierba del campo"
+   ]
+  },
+  {
+   "id": "AP20-F11",
+   "dif": "facil",
+   "ref": "Ap 20:9",
+   "pregunta": "¿Qué descendió de Dios sobre los que rodearon el campamento de los santos?",
+   "explicacion": "El texto dice que los consumió.",
+   "verificar": [
+    {
+     "ref": "20:9",
+     "contiene": [
+      "y rodearon el campamento de los santos",
+      "y de Dios descendió fuego del cielo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "fuego",
+    "el fuego",
+    "fuego del cielo",
+    "un fuego"
+   ],
+   "mostrar": "Fuego"
+  },
+  {
+   "id": "AP20-F12",
+   "dif": "facil",
+   "ref": "Ap 20:11",
+   "pregunta": "¿De qué color era el gran trono que vio Juan?",
+   "explicacion": "Juan vio también al que estaba sentado en él.",
+   "verificar": [
+    {
+     "ref": "20:11",
+     "contiene": [
+      "Y vi un gran trono blanco"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "blanco",
+    "color blanco",
+    "de color blanco"
+   ],
+   "mostrar": "Blanco"
+  },
+  {
+   "id": "AP20-F13",
+   "dif": "facil",
+   "ref": "Ap 20:12",
+   "pregunta": "¿Cómo describe el texto a los muertos que Juan vio de pie ante Dios?",
+   "explicacion": "Después se abrieron unos libros.",
+   "verificar": [
+    {
+     "ref": "20:12",
+     "contiene": [
+      "Y vi a los muertos, grandes y pequeños, de pie ante Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Grandes y pequeños",
+    "Ricos y pobres",
+    "Judíos y griegos",
+    "Reyes y siervos"
+   ]
+  },
+  {
+   "id": "AP20-F14",
+   "dif": "facil",
+   "ref": "Ap 20:12",
+   "pregunta": "Cuando los libros fueron abiertos, se abrió también otro. ¿Cuál era?",
+   "explicacion": "El propio versículo dice de qué libro se trata.",
+   "verificar": [
+    {
+     "ref": "20:12",
+     "contiene": [
+      "y otro libro fue abierto, el cual es el libro de la vida"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "el libro de la vida",
+    "libro de la vida",
+    "el de la vida",
+    "de la vida"
+   ],
+   "mostrar": "El libro de la vida"
+  },
+  {
+   "id": "AP20-F15",
+   "dif": "facil",
+   "ref": "Ap 20:12",
+   "pregunta": "¿Según qué fueron juzgados los muertos?",
+   "explicacion": "El capítulo lo dice dos veces.",
+   "verificar": [
+    {
+     "ref": "20:12",
+     "contiene": [
+      "y fueron juzgados los muertos",
+      "según sus obras"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Según sus obras",
+    "Según su linaje",
+    "Según su sabiduría",
+    "Según sus riquezas"
+   ]
+  },
+  {
+   "id": "AP20-F16",
+   "dif": "facil",
+   "ref": "Ap 20:14",
+   "pregunta": "¿Adónde fueron lanzados la muerte y el Hades?",
+   "explicacion": "Antes habían entregado los muertos que tenían.",
+   "verificar": [
+    {
+     "ref": "20:14",
+     "contiene": [
+      "Y la muerte y el Hades fueron lanzados al lago de fuego"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "al lago de fuego",
+    "lago de fuego",
+    "el lago de fuego",
+    "en el lago de fuego",
+    "al lago"
+   ],
+   "mostrar": "Al lago de fuego"
+  },
+  {
+   "id": "AP20-D01",
+   "dif": "dificil",
+   "ref": "Ap 20:2",
+   "pregunta": "¿Con qué otra expresión se nombra al dragón que prendió el ángel?",
+   "explicacion": "El versículo reúne varios nombres suyos.",
+   "verificar": [
+    {
+     "ref": "20:2",
+     "contiene": [
+      "Y prendió al dragón, la serpiente antigua"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La serpiente antigua",
+    "El león rugiente",
+    "El lobo rapaz",
+    "El leviatán veloz"
+   ]
+  },
+  {
+   "id": "AP20-D02",
+   "dif": "dificil",
+   "ref": "Ap 20:3",
+   "pregunta": "¿Qué puso el ángel sobre el dragón después de encerrarlo?",
+   "explicacion": "Fue lo último que hizo con él.",
+   "verificar": [
+    {
+     "ref": "20:3",
+     "contiene": [
+      "y lo encerró, y puso su sello sobre él"
+     ]
+    },
+    {
+     "ref": "20:2",
+     "contiene": [
+      "Y prendió al dragón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su sello",
+    "Su manto",
+    "Su espada",
+    "Su corona"
+   ]
+  },
+  {
+   "id": "AP20-D03",
+   "dif": "dificil",
+   "ref": "Ap 20:3",
+   "pregunta": "¿Para qué encerró el ángel al dragón?",
+   "explicacion": "El encierro tenía un plazo fijado.",
+   "verificar": [
+    {
+     "ref": "20:3",
+     "contiene": [
+      "y lo encerró",
+      "para que no engañase más a las naciones"
+     ]
+    },
+    {
+     "ref": "20:2",
+     "contiene": [
+      "Y prendió al dragón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para que no engañase más a las naciones",
+    "Para que no dañase más los árboles",
+    "Para que no hiriese más a los profetas",
+    "Para que no blasfemase más el nombre de Dios"
+   ]
+  },
+  {
+   "id": "AP20-D04",
+   "dif": "dificil",
+   "ref": "Ap 20:3",
+   "pregunta": "¿Por cuánto tiempo debe ser desatado el dragón después de su encierro?",
+   "explicacion": "El texto no da una cifra.",
+   "verificar": [
+    {
+     "ref": "20:3",
+     "contiene": [
+      "y después de esto debe ser desatado por un poco de tiempo"
+     ]
+    },
+    {
+     "ref": "20:2",
+     "contiene": [
+      "Y prendió al dragón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por un poco de tiempo",
+    "Por tres días y medio",
+    "Por cuarenta y dos meses",
+    "Por una generación"
+   ]
+  },
+  {
+   "id": "AP20-D05",
+   "dif": "dificil",
+   "ref": "Ap 20:4",
+   "pregunta": "Además de por la palabra de Dios, ¿por qué causa habían sido decapitados aquellos cuyas almas vio Juan?",
+   "explicacion": "El versículo une las dos causas.",
+   "verificar": [
+    {
+     "ref": "20:4",
+     "contiene": [
+      "vi las almas de los decapitados por causa del testimonio de Jesús y por la palabra de Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por el testimonio de Jesús",
+    "Por la ley de Moisés",
+    "Por la defensa del templo",
+    "Por la fe de Abraham"
+   ]
+  },
+  {
+   "id": "AP20-D06",
+   "dif": "dificil",
+   "ref": "Ap 20:4",
+   "pregunta": "Además de a la bestia, ¿a qué no habían adorado los que vivieron y reinaron?",
+   "explicacion": "Tampoco recibieron la marca.",
+   "verificar": [
+    {
+     "ref": "20:4",
+     "contiene": [
+      "los que no habían adorado a la bestia ni a su imagen"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "a su imagen",
+    "su imagen",
+    "imagen",
+    "la imagen",
+    "a la imagen",
+    "la imagen de la bestia",
+    "a la imagen de la bestia",
+    "imagen de la bestia"
+   ],
+   "mostrar": "A su imagen"
+  },
+  {
+   "id": "AP20-D07",
+   "dif": "dificil",
+   "ref": "Ap 20:4",
+   "pregunta": "Además de en sus frentes, ¿dónde no habían recibido la marca los que vivieron y reinaron?",
+   "explicacion": "Se mencionan dos partes del cuerpo.",
+   "verificar": [
+    {
+     "ref": "20:4",
+     "contiene": [
+      "no recibieron la marca en sus frentes ni en sus manos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "en sus manos",
+    "sus manos",
+    "en las manos",
+    "las manos",
+    "manos",
+    "en la mano",
+    "la mano",
+    "mano",
+    "en su mano"
+   ],
+   "mostrar": "En sus manos"
+  },
+  {
+   "id": "AP20-D08",
+   "dif": "dificil",
+   "ref": "Ap 20:6",
+   "pregunta": "Además de reinar, ¿qué serán los que tienen parte en la primera resurrección?",
+   "explicacion": "Lo serán de Dios y de Cristo.",
+   "verificar": [
+    {
+     "ref": "20:6",
+     "contiene": [
+      "serán sacerdotes de Dios y de Cristo, y reinarán con él",
+      "la primera resurrección"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sacerdotes",
+    "sacerdotes de dios",
+    "sacerdotes de dios y de cristo",
+    "sacerdotes de dios y cristo",
+    "sacerdotes de cristo"
+   ],
+   "mostrar": "Sacerdotes"
+  },
+  {
+   "id": "AP20-D09",
+   "dif": "dificil",
+   "ref": "Ap 20:6",
+   "pregunta": "¿Qué no tiene potestad sobre los que tienen parte en la primera resurrección?",
+   "explicacion": "Es lo primero que se dice de ellos tras llamarlos bienaventurados.",
+   "verificar": [
+    {
+     "ref": "20:6",
+     "contiene": [
+      "la segunda muerte no tiene potestad sobre éstos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "la segunda muerte",
+    "segunda muerte",
+    "la muerte segunda",
+    "muerte segunda"
+   ],
+   "mostrar": "La segunda muerte"
+  },
+  {
+   "id": "AP20-D10",
+   "dif": "dificil",
+   "ref": "Ap 20:8",
+   "pregunta": "¿En cuántos ángulos de la tierra están las naciones, según la visión?",
+   "explicacion": "De allí serán reunidas.",
+   "verificar": [
+    {
+     "ref": "20:8",
+     "contiene": [
+      "las naciones que están en los cuatro ángulos de la tierra"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cuatro",
+    "en cuatro",
+    "4",
+    "cuatro angulos",
+    "en los cuatro",
+    "en cuatro angulos",
+    "4 angulos"
+   ],
+   "mostrar": "Cuatro"
+  },
+  {
+   "id": "AP20-D11",
+   "dif": "dificil",
+   "ref": "Ap 20:8",
+   "pregunta": "¿Para qué serán reunidas las naciones que están en los ángulos de la tierra?",
+   "explicacion": "Subirán después sobre la anchura de la tierra.",
+   "verificar": [
+    {
+     "ref": "20:8",
+     "contiene": [
+      "a fin de reunirlos para la batalla"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para la batalla",
+    "Para la siega",
+    "Para la fiesta",
+    "Para la ofrenda"
+   ]
+  },
+  {
+   "id": "AP20-D12",
+   "dif": "dificil",
+   "ref": "Ap 20:9",
+   "pregunta": "Además del campamento de los santos, ¿qué rodearon los que subieron sobre la anchura de la tierra?",
+   "explicacion": "El capítulo no da otro nombre para ella.",
+   "verificar": [
+    {
+     "ref": "20:9",
+     "contiene": [
+      "y rodearon el campamento de los santos y la ciudad amada"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "la ciudad amada",
+    "ciudad amada",
+    "la ciudad",
+    "ciudad",
+    "a la ciudad amada"
+   ],
+   "mostrar": "La ciudad amada"
+  },
+  {
+   "id": "AP20-D13",
+   "dif": "dificil",
+   "ref": "Ap 20:10",
+   "pregunta": "¿Quiénes estaban en el lugar donde fue lanzado el diablo?",
+   "explicacion": "Se nombra a los dos juntos.",
+   "verificar": [
+    {
+     "ref": "20:10",
+     "contiene": [
+      "Y el diablo que los engañaba fue lanzado",
+      "donde estaban la bestia y el falso profeta"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "bestia falso profeta",
+    "la bestia y el falso profeta",
+    "la bestia falso profeta",
+    "bestia y el falso profeta"
+   ],
+   "mostrar": "La bestia y el falso profeta",
+   "conjunto": true
+  },
+  {
+   "id": "AP20-D14",
+   "dif": "dificil",
+   "ref": "Ap 20:11",
+   "pregunta": "¿Qué huyó de delante del que estaba sentado en el gran trono?",
+   "explicacion": "Ningún lugar se encontró para ellos.",
+   "verificar": [
+    {
+     "ref": "20:11",
+     "contiene": [
+      "de delante del cual huyeron la tierra y el cielo",
+      "Y vi un gran trono"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La tierra y el cielo",
+    "El mar y las islas",
+    "El sol y la luna",
+    "Los montes y los ríos"
+   ]
+  },
+  {
+   "id": "AP20-D15",
+   "dif": "dificil",
+   "ref": "Ap 20:13",
+   "pregunta": "Además de la muerte y el Hades, ¿qué entregó los muertos que había en él?",
+   "explicacion": "Es el primero que el versículo menciona.",
+   "verificar": [
+    {
+     "ref": "20:13",
+     "contiene": [
+      "Y el mar entregó los muertos que había en él",
+      "y la muerte y el Hades entregaron los muertos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "el mar",
+    "mar",
+    "la mar"
+   ],
+   "mostrar": "El mar"
+  }
+ ]
+}

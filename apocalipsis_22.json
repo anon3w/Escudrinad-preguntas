@@ -1,0 +1,887 @@
+{
+ "libro": "Apocalipsis",
+ "nivel": "Apocalipsis 22",
+ "titulo": "Las últimas palabras del libro",
+ "capitulos": [
+  22
+ ],
+ "preguntas": [
+  {
+   "id": "AP22-F01",
+   "dif": "facil",
+   "ref": "Ap 22:1",
+   "pregunta": "¿De qué era el río limpio que le fue mostrado a Juan?",
+   "explicacion": "Es lo primero que se describe en el capítulo.",
+   "verificar": [
+    {
+     "ref": "22:1",
+     "contiene": [
+      "Después me mostró un río limpio de agua de vida"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De agua de vida",
+    "De leche y miel",
+    "De vino nuevo",
+    "De aceite puro"
+   ]
+  },
+  {
+   "id": "AP22-F02",
+   "dif": "facil",
+   "ref": "Ap 22:1",
+   "pregunta": "¿De dónde salía el río limpio que vio Juan?",
+   "explicacion": "El trono vuelve a nombrarse poco después.",
+   "verificar": [
+    {
+     "ref": "22:1",
+     "contiene": [
+      "un río limpio",
+      "que salía del trono de Dios y del Cordero"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Del trono de Dios y del Cordero",
+    "De la puerta del oriente",
+    "De la cumbre del monte Sion",
+    "De la peña de Horeb"
+   ]
+  },
+  {
+   "id": "AP22-F03",
+   "dif": "facil",
+   "ref": "Ap 22:2",
+   "pregunta": "¿Qué árbol estaba a uno y otro lado del río?",
+   "explicacion": "También estaba en medio de la calle de la ciudad.",
+   "verificar": [
+    {
+     "ref": "22:2",
+     "contiene": [
+      "a uno y otro lado del río, estaba el árbol de la vida"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "el arbol de la vida",
+    "arbol de la vida",
+    "el de la vida",
+    "de la vida"
+   ],
+   "mostrar": "El árbol de la vida"
+  },
+  {
+   "id": "AP22-F04",
+   "dif": "facil",
+   "ref": "Ap 22:2",
+   "pregunta": "¿Cuántos frutos produce el árbol que estaba a uno y otro lado del río?",
+   "explicacion": "Después se habla de sus hojas.",
+   "verificar": [
+    {
+     "ref": "22:2",
+     "contiene": [
+      "a uno y otro lado del río",
+      "que produce doce frutos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "doce",
+    "12",
+    "doce frutos",
+    "12 frutos"
+   ],
+   "mostrar": "Doce"
+  },
+  {
+   "id": "AP22-F05",
+   "dif": "facil",
+   "ref": "Ap 22:2",
+   "pregunta": "¿Para qué eran las hojas del árbol que estaba a uno y otro lado del río?",
+   "explicacion": "El árbol tenía también frutos.",
+   "verificar": [
+    {
+     "ref": "22:2",
+     "contiene": [
+      "a uno y otro lado del río",
+      "y las hojas del árbol eran para la sanidad de las naciones"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para la sanidad de las naciones",
+    "Para el vestido de los santos",
+    "Para la corona de los reyes",
+    "Para la ofrenda de los sacerdotes"
+   ]
+  },
+  {
+   "id": "AP22-F06",
+   "dif": "facil",
+   "ref": "Ap 22:4",
+   "pregunta": "En la ciudad, ¿qué verán los siervos de aquel a quien sirven?",
+   "explicacion": "Lo verán los que le servirán allí.",
+   "verificar": [
+    {
+     "ref": "22:4",
+     "contiene": [
+      "y verán su rostro"
+     ]
+    },
+    {
+     "ref": "22:3",
+     "contiene": [
+      "y sus siervos le servirán"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "su rostro",
+    "rostro",
+    "el rostro",
+    "el rostro de dios",
+    "rostro de dios",
+    "su cara",
+    "la cara"
+   ],
+   "mostrar": "Su rostro"
+  },
+  {
+   "id": "AP22-F07",
+   "dif": "facil",
+   "ref": "Ap 22:4",
+   "pregunta": "¿En qué parte del cuerpo llevarán los siervos el nombre de aquel a quien sirven?",
+   "explicacion": "Lo dice al hablar de los que le servirán.",
+   "verificar": [
+    {
+     "ref": "22:4",
+     "contiene": [
+      "y su nombre estará en sus frentes"
+     ]
+    },
+    {
+     "ref": "22:3",
+     "contiene": [
+      "y sus siervos le servirán"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "en sus frentes",
+    "en la frente",
+    "frente",
+    "frentes",
+    "en las frentes",
+    "la frente",
+    "las frentes",
+    "sus frentes",
+    "en su frente"
+   ],
+   "mostrar": "En sus frentes"
+  },
+  {
+   "id": "AP22-F08",
+   "dif": "facil",
+   "ref": "Ap 22:5",
+   "pregunta": "¿Quién iluminará a los que no tienen necesidad de lámpara ni de sol?",
+   "explicacion": "No necesitarán otra luz.",
+   "verificar": [
+    {
+     "ref": "22:5",
+     "contiene": [
+      "no tienen necesidad de luz de lámpara, ni de luz del sol, porque Dios el Señor los iluminará"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "dios el senor",
+    "dios",
+    "el senor",
+    "el senor dios",
+    "senor dios",
+    "senor"
+   ],
+   "mostrar": "Dios el Señor"
+  },
+  {
+   "id": "AP22-F09",
+   "dif": "facil",
+   "ref": "Ap 22:6",
+   "pregunta": "¿Para qué ha enviado el Señor su ángel, según oye Juan?",
+   "explicacion": "Había de mostrarlo a sus siervos.",
+   "verificar": [
+    {
+     "ref": "22:6",
+     "contiene": [
+      "ha enviado su ángel, para mostrar a sus siervos las cosas que deben suceder pronto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para mostrar lo que debe suceder pronto",
+    "Para medir los muros de la ciudad",
+    "Para guardar el camino del río",
+    "Para reunir a los reyes de la tierra"
+   ]
+  },
+  {
+   "id": "AP22-F10",
+   "dif": "facil",
+   "ref": "Ap 22:7",
+   "pregunta": "¿A quién se llama bienaventurado por su actitud ante la profecía de este libro?",
+   "explicacion": "La frase va justo después del anuncio «vengo pronto».",
+   "verificar": [
+    {
+     "ref": "22:7",
+     "contiene": [
+      "Bienaventurado el que guarda las palabras de la profecía de este libro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al que guarda sus palabras",
+    "Al que explica sus visiones",
+    "Al que copia sus palabras",
+    "Al que anuncia sus plagas"
+   ]
+  },
+  {
+   "id": "AP22-F11",
+   "dif": "facil",
+   "ref": "Ap 22:8",
+   "pregunta": "¿Qué hizo Juan después de oír y ver lo que se le mostraba?",
+   "explicacion": "Quería adorar, y fue corregido.",
+   "verificar": [
+    {
+     "ref": "22:8",
+     "contiene": [
+      "después que las hube oído y visto, me postré para adorar a los pies del ángel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se postró a los pies del ángel",
+    "Bebió del agua del río",
+    "Tomó una hoja del árbol",
+    "Entró por la puerta de la ciudad"
+   ]
+  },
+  {
+   "id": "AP22-F12",
+   "dif": "facil",
+   "ref": "Ap 22:9",
+   "pregunta": "¿A quién le dijo el ángel a Juan que adorase?",
+   "explicacion": "Fue la respuesta del ángel a lo que Juan hizo.",
+   "verificar": [
+    {
+     "ref": "22:9",
+     "contiene": [
+      "Pero él me dijo",
+      "Adora a Dios"
+     ]
+    },
+    {
+     "ref": "22:8",
+     "contiene": [
+      "a los pies del ángel que me mostraba estas cosas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "a dios",
+    "dios",
+    "al senor",
+    "a dios el senor"
+   ],
+   "mostrar": "A Dios"
+  },
+  {
+   "id": "AP22-F13",
+   "dif": "facil",
+   "ref": "Ap 22:10",
+   "pregunta": "¿Qué no debía hacer Juan con las palabras de la profecía de este libro?",
+   "explicacion": "La orden va seguida de un motivo.",
+   "verificar": [
+    {
+     "ref": "22:10",
+     "contiene": [
+      "Y me dijo: No selles las palabras de la profecía de este libro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sellarlas",
+    "Leerlas",
+    "Escribirlas",
+    "Enseñarlas"
+   ]
+  },
+  {
+   "id": "AP22-F14",
+   "dif": "facil",
+   "ref": "Ap 22:12",
+   "pregunta": "¿Qué trae consigo el que dice: «He aquí yo vengo pronto»?",
+   "explicacion": "Es para recompensar a cada uno.",
+   "verificar": [
+    {
+     "ref": "22:12",
+     "contiene": [
+      "He aquí yo vengo pronto, y mi galardón conmigo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "su galardon",
+    "galardon",
+    "el galardon",
+    "mi galardon",
+    "un galardon",
+    "su recompensa",
+    "recompensa",
+    "la recompensa"
+   ],
+   "mostrar": "Su galardón"
+  },
+  {
+   "id": "AP22-F15",
+   "dif": "facil",
+   "ref": "Ap 22:14",
+   "pregunta": "¿Qué lavan los bienaventurados que entrarán por las puertas en la ciudad?",
+   "explicacion": "También tendrán derecho al árbol de la vida.",
+   "verificar": [
+    {
+     "ref": "22:14",
+     "contiene": [
+      "Bienaventurados los que lavan sus ropas",
+      "y para entrar por las puertas en la ciudad"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sus ropas",
+    "ropas",
+    "las ropas",
+    "su ropa",
+    "la ropa",
+    "ropa",
+    "sus vestiduras",
+    "vestiduras",
+    "sus vestidos",
+    "vestidos"
+   ],
+   "mostrar": "Sus ropas"
+  },
+  {
+   "id": "AP22-F16",
+   "dif": "facil",
+   "ref": "Ap 22:16",
+   "pregunta": "¿Quién dice: «He enviado mi ángel para daros testimonio de estas cosas»?",
+   "explicacion": "En el versículo él mismo dice su nombre.",
+   "verificar": [
+    {
+     "ref": "22:16",
+     "contiene": [
+      "Yo Jesús he enviado mi ángel para daros testimonio de estas cosas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jesus",
+    "jesucristo",
+    "el senor jesus",
+    "senor jesus"
+   ],
+   "mostrar": "Jesús"
+  },
+  {
+   "id": "AP22-F17",
+   "dif": "facil",
+   "ref": "Ap 22:16",
+   "pregunta": "¿Qué estrella dice ser Jesús?",
+   "explicacion": "Con estas palabras termina su presentación.",
+   "verificar": [
+    {
+     "ref": "22:16",
+     "contiene": [
+      "Yo Jesús he enviado mi ángel",
+      "la estrella resplandeciente de la mañana"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "la estrella resplandeciente de la manana",
+    "estrella resplandeciente de la manana",
+    "la resplandeciente de la manana",
+    "resplandeciente de la manana",
+    "la estrella de la manana",
+    "estrella de la manana",
+    "la de la manana",
+    "de la manana"
+   ],
+   "mostrar": "La estrella resplandeciente de la mañana"
+  },
+  {
+   "id": "AP22-F18",
+   "dif": "facil",
+   "ref": "Ap 22:17",
+   "pregunta": "¿Qué dicen el Espíritu y la Esposa?",
+   "explicacion": "El que oye debe decir lo mismo.",
+   "verificar": [
+    {
+     "ref": "22:17",
+     "contiene": [
+      "Y el Espíritu y la Esposa dicen: Ven"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ven",
+    "que venga"
+   ],
+   "mostrar": "Ven"
+  },
+  {
+   "id": "AP22-F19",
+   "dif": "facil",
+   "ref": "Ap 22:18",
+   "pregunta": "¿Qué traerá Dios sobre el que añadiere algo a la profecía de este libro?",
+   "explicacion": "La advertencia es para todo el que oye estas palabras.",
+   "verificar": [
+    {
+     "ref": "22:18",
+     "contiene": [
+      "Si alguno añadiere a estas cosas, Dios traerá sobre él las plagas que están escritas en este libro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las plagas escritas en este libro",
+    "Las langostas del desierto",
+    "Los ejércitos de las naciones",
+    "Las aguas de un gran diluvio"
+   ]
+  },
+  {
+   "id": "AP22-F20",
+   "dif": "facil",
+   "ref": "Ap 22:20",
+   "pregunta": "¿A quién se dirige la petición que sigue a las palabras «Ciertamente vengo en breve»?",
+   "explicacion": "La petición empieza con un «Amén».",
+   "verificar": [
+    {
+     "ref": "22:20",
+     "contiene": [
+      "Ciertamente vengo en breve. Amén, sí, ven, Señor Jesús"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "al senor jesus",
+    "senor jesus",
+    "el senor jesus",
+    "a jesus",
+    "jesus",
+    "al senor",
+    "jesucristo",
+    "a jesucristo"
+   ],
+   "mostrar": "Al Señor Jesús"
+  },
+  {
+   "id": "AP22-F21",
+   "dif": "facil",
+   "ref": "Ap 22:21",
+   "pregunta": "¿Qué se desea que sea con todos en el último versículo del libro?",
+   "explicacion": "Es la de nuestro Señor Jesucristo.",
+   "verificar": [
+    {
+     "ref": "22:21",
+     "contiene": [
+      "La gracia de nuestro Señor Jesucristo sea con todos vosotros"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "la gracia",
+    "gracia",
+    "su gracia",
+    "la gracia de nuestro senor jesucristo",
+    "la gracia del senor jesucristo",
+    "la gracia de jesucristo",
+    "la gracia del senor",
+    "la gracia de nuestro senor",
+    "la gracia del senor jesus"
+   ],
+   "mostrar": "La gracia"
+  },
+  {
+   "id": "AP22-D01",
+   "dif": "dificil",
+   "ref": "Ap 22:1",
+   "pregunta": "¿Como qué resplandecía el río que le fue mostrado a Juan?",
+   "explicacion": "El texto también dice que era limpio.",
+   "verificar": [
+    {
+     "ref": "22:1",
+     "contiene": [
+      "un río limpio de agua de vida, resplandeciente como cristal"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cristal",
+    "como cristal",
+    "el cristal",
+    "como el cristal",
+    "un cristal",
+    "como un cristal"
+   ],
+   "mostrar": "Como cristal"
+  },
+  {
+   "id": "AP22-D02",
+   "dif": "dificil",
+   "ref": "Ap 22:2",
+   "pregunta": "¿Cada cuánto tiempo da su fruto el árbol que estaba a uno y otro lado del río?",
+   "explicacion": "Del árbol se mencionan también las hojas.",
+   "verificar": [
+    {
+     "ref": "22:2",
+     "contiene": [
+      "a uno y otro lado del río",
+      "dando cada mes su fruto"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cada mes",
+    "mes",
+    "un mes",
+    "todos los meses",
+    "una vez al mes",
+    "mensualmente",
+    "cada un mes",
+    "al mes"
+   ],
+   "mostrar": "Cada mes"
+  },
+  {
+   "id": "AP22-D03",
+   "dif": "dificil",
+   "ref": "Ap 22:3",
+   "pregunta": "Además de la noche, ¿qué dice el capítulo que no habrá más?",
+   "explicacion": "Se dice al hablar del trono de Dios y del Cordero.",
+   "verificar": [
+    {
+     "ref": "22:3",
+     "contiene": [
+      "Y no habrá más maldición"
+     ]
+    },
+    {
+     "ref": "22:5",
+     "contiene": [
+      "No habrá allí más noche"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "maldicion",
+    "la maldicion",
+    "mas maldicion",
+    "maldiciones"
+   ],
+   "mostrar": "Maldición"
+  },
+  {
+   "id": "AP22-D04",
+   "dif": "dificil",
+   "ref": "Ap 22:5",
+   "pregunta": "¿Por cuánto tiempo reinarán los que no necesitan luz de lámpara ni de sol?",
+   "explicacion": "Tampoco habrá allí más noche.",
+   "verificar": [
+    {
+     "ref": "22:5",
+     "contiene": [
+      "no tienen necesidad de luz de lámpara, ni de luz del sol",
+      "porque Dios el Señor los iluminará, y reinarán por los siglos de los siglos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por los siglos de los siglos",
+    "Por siete generaciones",
+    "Por setenta semanas",
+    "Por cuarenta años"
+   ]
+  },
+  {
+   "id": "AP22-D05",
+   "dif": "dificil",
+   "ref": "Ap 22:6",
+   "pregunta": "El Señor es llamado «el Dios de los espíritus». ¿De los espíritus de quiénes?",
+   "explicacion": "Así se le nombra al decir que envió su ángel.",
+   "verificar": [
+    {
+     "ref": "22:6",
+     "contiene": [
+      "el Dios de los espíritus de los profetas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "de los profetas",
+    "los profetas",
+    "profetas",
+    "de profetas"
+   ],
+   "mostrar": "De los profetas"
+  },
+  {
+   "id": "AP22-D06",
+   "dif": "dificil",
+   "ref": "Ap 22:9",
+   "pregunta": "¿Qué dijo ser el ángel en relación con Juan y con sus hermanos?",
+   "explicacion": "También lo era de los que guardan las palabras del libro.",
+   "verificar": [
+    {
+     "ref": "22:9",
+     "contiene": [
+      "yo soy consiervo tuyo, de tus hermanos los profetas"
+     ]
+    },
+    {
+     "ref": "22:8",
+     "contiene": [
+      "a los pies del ángel que me mostraba estas cosas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "consiervo",
+    "su consiervo",
+    "consiervo suyo",
+    "consiervo tuyo",
+    "un consiervo",
+    "consiervo de ellos",
+    "consiervo de juan"
+   ],
+   "mostrar": "Consiervo"
+  },
+  {
+   "id": "AP22-D07",
+   "dif": "dificil",
+   "ref": "Ap 22:10",
+   "pregunta": "¿Qué se le dice a Juan que «está cerca»?",
+   "explicacion": "Es el motivo de una orden sobre el libro.",
+   "verificar": [
+    {
+     "ref": "22:10",
+     "contiene": [
+      "porque el tiempo está cerca"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "el tiempo",
+    "tiempo"
+   ],
+   "mostrar": "El tiempo"
+  },
+  {
+   "id": "AP22-D08",
+   "dif": "dificil",
+   "ref": "Ap 22:12",
+   "pregunta": "¿Según qué recompensará a cada uno el que dice: «He aquí yo vengo pronto»?",
+   "explicacion": "También dice qué trae consigo.",
+   "verificar": [
+    {
+     "ref": "22:12",
+     "contiene": [
+      "He aquí yo vengo pronto",
+      "para recompensar a cada uno según sea su obra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Según sea su obra",
+    "Según sea su linaje",
+    "Según sea su oficio",
+    "Según sea su ciencia"
+   ]
+  },
+  {
+   "id": "AP22-D09",
+   "dif": "dificil",
+   "ref": "Ap 22:13",
+   "pregunta": "Además de «el Alfa y la Omega» y «el principio y el fin», ¿qué dice ser el que habla?",
+   "explicacion": "Son tres parejas de palabras.",
+   "verificar": [
+    {
+     "ref": "22:13",
+     "contiene": [
+      "Yo soy el Alfa y la Omega, el principio y el fin, el primero y el último"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El primero y el último",
+    "El rey y el siervo",
+    "El camino y la puerta",
+    "El pastor y el guía"
+   ]
+  },
+  {
+   "id": "AP22-D10",
+   "dif": "dificil",
+   "ref": "Ap 22:15",
+   "pregunta": "Entre los que «estarán fuera», ¿qué ama y hace el último que se nombra?",
+   "explicacion": "Cierra la lista de los que quedan fuera.",
+   "verificar": [
+    {
+     "ref": "22:15",
+     "contiene": [
+      "Mas los perros estarán fuera",
+      "y todo aquel que ama y hace mentira"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "mentira",
+    "la mentira",
+    "mentiras",
+    "las mentiras"
+   ],
+   "mostrar": "Mentira"
+  },
+  {
+   "id": "AP22-D11",
+   "dif": "dificil",
+   "ref": "Ap 22:16",
+   "pregunta": "¿Dónde debía darse el testimonio para el que fue enviado el ángel?",
+   "explicacion": "El testimonio iba dirigido a «vosotros».",
+   "verificar": [
+    {
+     "ref": "22:16",
+     "contiene": [
+      "Yo Jesús he enviado mi ángel para daros testimonio de estas cosas en las iglesias"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En las iglesias",
+    "En las sinagogas",
+    "En las plazas",
+    "En los tribunales"
+   ]
+  },
+  {
+   "id": "AP22-D12",
+   "dif": "dificil",
+   "ref": "Ap 22:16",
+   "pregunta": "¿De quién dice Jesús que es la raíz y el linaje?",
+   "explicacion": "Después dice ser también una estrella.",
+   "verificar": [
+    {
+     "ref": "22:16",
+     "contiene": [
+      "Yo Jesús he enviado mi ángel",
+      "Yo soy la raíz y el linaje de David"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "de david",
+    "david",
+    "del rey david",
+    "el rey david"
+   ],
+   "mostrar": "De David"
+  },
+  {
+   "id": "AP22-D13",
+   "dif": "dificil",
+   "ref": "Ap 22:17",
+   "pregunta": "¿Qué puede tomar gratuitamente el que quiera?",
+   "explicacion": "También se invita al que tiene sed.",
+   "verificar": [
+    {
+     "ref": "22:17",
+     "contiene": [
+      "y el que quiera, tome del agua de la vida gratuitamente"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "del agua de la vida",
+    "agua de la vida",
+    "el agua de la vida",
+    "agua de vida",
+    "del agua de vida",
+    "agua",
+    "el agua",
+    "del agua"
+   ],
+   "mostrar": "Del agua de la vida"
+  },
+  {
+   "id": "AP22-D14",
+   "dif": "dificil",
+   "ref": "Ap 22:19",
+   "pregunta": "Además de la santa ciudad y de lo escrito en este libro, ¿de dónde quitará Dios la parte del que quite palabras de la profecía?",
+   "explicacion": "La advertencia acompaña a la de no añadir nada.",
+   "verificar": [
+    {
+     "ref": "22:19",
+     "contiene": [
+      "Y si alguno quitare de las palabras",
+      "Dios quitará su parte del libro de la vida, y de la santa ciudad"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "del libro de la vida",
+    "libro de la vida",
+    "el libro de la vida",
+    "de el libro de la vida"
+   ],
+   "mostrar": "Del libro de la vida"
+  }
+ ]
+}

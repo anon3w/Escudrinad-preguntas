@@ -1,0 +1,1003 @@
+{
+ "libro": "Apocalipsis",
+ "nivel": "Apocalipsis 21",
+ "titulo": "La santa ciudad",
+ "capitulos": [
+  21
+ ],
+ "preguntas": [
+  {
+   "id": "AP21-F01",
+   "dif": "facil",
+   "ref": "Ap 21:1",
+   "pregunta": "Además de un cielo nuevo, ¿qué vio Juan al comienzo del capítulo?",
+   "explicacion": "Los primeros habían pasado.",
+   "verificar": [
+    {
+     "ref": "21:1",
+     "contiene": [
+      "Vi un cielo nuevo y una tierra nueva"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "una tierra nueva",
+    "tierra nueva",
+    "una nueva tierra",
+    "nueva tierra",
+    "la tierra nueva",
+    "la nueva tierra",
+    "tierra",
+    "una tierra"
+   ],
+   "mostrar": "Una tierra nueva"
+  },
+  {
+   "id": "AP21-F02",
+   "dif": "facil",
+   "ref": "Ap 21:1",
+   "pregunta": "¿Qué ya no existía más cuando pasó el primer cielo, según Juan?",
+   "explicacion": "Lo dice en la misma frase en que habla del cielo nuevo.",
+   "verificar": [
+    {
+     "ref": "21:1",
+     "contiene": [
+      "porque el primer cielo y la primera tierra pasaron, y el mar ya no existía más"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El mar",
+    "El desierto",
+    "El monte",
+    "El río"
+   ]
+  },
+  {
+   "id": "AP21-F03",
+   "dif": "facil",
+   "ref": "Ap 21:2",
+   "pregunta": "¿Cómo se llama la santa ciudad que Juan vio descender del cielo?",
+   "explicacion": "Descendía de Dios.",
+   "verificar": [
+    {
+     "ref": "21:2",
+     "contiene": [
+      "vi la santa ciudad, la nueva Jerusalén, descender del cielo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "la nueva jerusalen",
+    "nueva jerusalen",
+    "jerusalen",
+    "la jerusalen nueva",
+    "jerusalen nueva",
+    "la santa jerusalen",
+    "santa jerusalen"
+   ],
+   "mostrar": "La nueva Jerusalén"
+  },
+  {
+   "id": "AP21-F04",
+   "dif": "facil",
+   "ref": "Ap 21:2",
+   "pregunta": "¿Cómo estaba dispuesta la santa ciudad que descendía del cielo?",
+   "explicacion": "Es una comparación del propio Juan.",
+   "verificar": [
+    {
+     "ref": "21:2",
+     "contiene": [
+      "dispuesta como una esposa ataviada para su marido",
+      "vi la santa ciudad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como una esposa ataviada para su marido",
+    "Como una reina sentada en su trono",
+    "Como una madre rodeada de sus hijos",
+    "Como una viuda vestida de luto"
+   ]
+  },
+  {
+   "id": "AP21-F05",
+   "dif": "facil",
+   "ref": "Ap 21:3",
+   "pregunta": "¿Qué está con los hombres, según la gran voz del cielo que oyó Juan?",
+   "explicacion": "La voz añade que Dios morará con ellos.",
+   "verificar": [
+    {
+     "ref": "21:3",
+     "contiene": [
+      "Y oí una gran voz del cielo que decía: He aquí el tabernáculo de Dios con los hombres"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El tabernáculo de Dios",
+    "El arca del pacto",
+    "El altar del incienso",
+    "El candelero de oro"
+   ]
+  },
+  {
+   "id": "AP21-F06",
+   "dif": "facil",
+   "ref": "Ap 21:4",
+   "pregunta": "¿Qué enjugará Dios de los ojos de los hombres con quienes morará?",
+   "explicacion": "No quedará ninguna.",
+   "verificar": [
+    {
+     "ref": "21:4",
+     "contiene": [
+      "Enjugará Dios toda lágrima de los ojos de ellos"
+     ]
+    },
+    {
+     "ref": "21:3",
+     "contiene": [
+      "y él morará con ellos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "toda lagrima",
+    "lagrimas",
+    "las lagrimas",
+    "lagrima",
+    "sus lagrimas",
+    "todas las lagrimas",
+    "la lagrima",
+    "todas sus lagrimas"
+   ],
+   "mostrar": "Toda lágrima"
+  },
+  {
+   "id": "AP21-F07",
+   "dif": "facil",
+   "ref": "Ap 21:5",
+   "pregunta": "¿Quién dijo: «He aquí, yo hago nuevas todas las cosas»?",
+   "explicacion": "Habló después de oírse la gran voz del cielo.",
+   "verificar": [
+    {
+     "ref": "21:5",
+     "contiene": [
+      "Y el que estaba sentado en el trono dijo: He aquí, yo hago nuevas todas las cosas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El que estaba sentado en el trono",
+    "Uno de los siete ángeles",
+    "Uno de los cuatro seres vivientes",
+    "El que tenía la caña de medir"
+   ]
+  },
+  {
+   "id": "AP21-F08",
+   "dif": "facil",
+   "ref": "Ap 21:6",
+   "pregunta": "¿De qué dará gratuitamente al que tuviere sed el que dijo a Juan «Hecho está»?",
+   "explicacion": "Lo da sin pedir nada a cambio.",
+   "verificar": [
+    {
+     "ref": "21:6",
+     "contiene": [
+      "Y me dijo: Hecho está",
+      "Al que tuviere sed, yo le daré gratuitamente de la fuente del agua de la vida"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De la fuente del agua de la vida",
+    "Del maná escondido en el arca",
+    "Del vino de la viña del Señor",
+    "Del pozo que cavó Jacob"
+   ]
+  },
+  {
+   "id": "AP21-F09",
+   "dif": "facil",
+   "ref": "Ap 21:7",
+   "pregunta": "¿Qué heredará el que venciere?",
+   "explicacion": "A continuación se le hace otra promesa.",
+   "verificar": [
+    {
+     "ref": "21:7",
+     "contiene": [
+      "El que venciere heredará todas las cosas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Todas las cosas",
+    "La mitad del reino",
+    "Las siete estrellas",
+    "La tierra de Canaán"
+   ]
+  },
+  {
+   "id": "AP21-F10",
+   "dif": "facil",
+   "ref": "Ap 21:9",
+   "pregunta": "¿Quién ofreció a Juan mostrarle la desposada?",
+   "explicacion": "Le dijo: «Ven acá».",
+   "verificar": [
+    {
+     "ref": "21:9",
+     "contiene": [
+      "uno de los siete ángeles que tenían las siete copas",
+      "Ven acá, yo te mostraré la desposada"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Uno de los siete ángeles de las copas",
+    "Uno de los veinticuatro ancianos",
+    "Uno de los cuatro seres vivientes",
+    "Uno de los reyes de la tierra"
+   ]
+  },
+  {
+   "id": "AP21-F11",
+   "dif": "facil",
+   "ref": "Ap 21:9",
+   "pregunta": "¿De quién es esposa la desposada que le mostrarían a Juan?",
+   "explicacion": "Así la llama el que habla con Juan.",
+   "verificar": [
+    {
+     "ref": "21:9",
+     "contiene": [
+      "yo te mostraré la desposada, la esposa del Cordero"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "del cordero",
+    "cordero",
+    "el cordero",
+    "de el cordero"
+   ],
+   "mostrar": "Del Cordero"
+  },
+  {
+   "id": "AP21-F12",
+   "dif": "facil",
+   "ref": "Ap 21:10",
+   "pregunta": "¿Adónde fue llevado Juan en el Espíritu para ver la gran ciudad?",
+   "explicacion": "Desde allí la vio descender del cielo.",
+   "verificar": [
+    {
+     "ref": "21:10",
+     "contiene": [
+      "Y me llevó en el Espíritu a un monte grande y alto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A un monte grande y alto",
+    "A un desierto seco y ancho",
+    "A una isla en medio del mar",
+    "A un valle junto al río"
+   ]
+  },
+  {
+   "id": "AP21-F13",
+   "dif": "facil",
+   "ref": "Ap 21:12",
+   "pregunta": "¿Cuántas puertas tenía el muro de la ciudad?",
+   "explicacion": "Estaban repartidas por los cuatro lados.",
+   "verificar": [
+    {
+     "ref": "21:12",
+     "contiene": [
+      "Tenía un muro grande y alto con doce puertas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "doce",
+    "12",
+    "doce puertas",
+    "12 puertas"
+   ],
+   "mostrar": "Doce"
+  },
+  {
+   "id": "AP21-F14",
+   "dif": "facil",
+   "ref": "Ap 21:12",
+   "pregunta": "¿Qué nombres estaban inscritos en las puertas de la ciudad?",
+   "explicacion": "Sobre los cimientos del muro había otros nombres.",
+   "verificar": [
+    {
+     "ref": "21:12",
+     "contiene": [
+      "y en las puertas",
+      "y nombres inscritos, que son los de las doce tribus de los hijos de Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los de las tribus de Israel",
+    "Los de las siete iglesias",
+    "Los de los apóstoles",
+    "Los de los reyes de Judá"
+   ]
+  },
+  {
+   "id": "AP21-F15",
+   "dif": "facil",
+   "ref": "Ap 21:15",
+   "pregunta": "¿Qué tenía el que hablaba con Juan para medir la ciudad?",
+   "explicacion": "También mediría con ella otras partes.",
+   "verificar": [
+    {
+     "ref": "21:15",
+     "contiene": [
+      "El que hablaba conmigo tenía una caña de medir, de oro, para medir la ciudad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Una caña de oro",
+    "Un cordel de lino",
+    "Una vara de hierro",
+    "Una plomada de estaño"
+   ]
+  },
+  {
+   "id": "AP21-F16",
+   "dif": "facil",
+   "ref": "Ap 21:18",
+   "pregunta": "¿De qué era la ciudad, según la descripción de Juan?",
+   "explicacion": "El muro era de otro material.",
+   "verificar": [
+    {
+     "ref": "21:18",
+     "contiene": [
+      "pero la ciudad era de oro puro, semejante al vidrio limpio"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "de oro puro",
+    "oro puro",
+    "oro",
+    "de oro"
+   ],
+   "mostrar": "De oro puro"
+  },
+  {
+   "id": "AP21-F17",
+   "dif": "facil",
+   "ref": "Ap 21:21",
+   "pregunta": "¿Qué era cada una de las puertas de la ciudad?",
+   "explicacion": "Había tantas como puertas.",
+   "verificar": [
+    {
+     "ref": "21:21",
+     "contiene": [
+      "cada una de las puertas era una perla"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "una perla",
+    "perla",
+    "perlas",
+    "de perla",
+    "una sola perla"
+   ],
+   "mostrar": "Una perla"
+  },
+  {
+   "id": "AP21-F18",
+   "dif": "facil",
+   "ref": "Ap 21:22",
+   "pregunta": "¿Qué dice Juan que no vio en la ciudad?",
+   "explicacion": "El motivo se explica en el mismo versículo.",
+   "verificar": [
+    {
+     "ref": "21:22",
+     "contiene": [
+      "Y no vi en ella templo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "templo",
+    "un templo",
+    "el templo",
+    "ningun templo"
+   ],
+   "mostrar": "Templo"
+  },
+  {
+   "id": "AP21-F19",
+   "dif": "facil",
+   "ref": "Ap 21:23",
+   "pregunta": "¿Quién es la lumbrera de la ciudad?",
+   "explicacion": "Por eso no hacen falta el sol ni la luna.",
+   "verificar": [
+    {
+     "ref": "21:23",
+     "contiene": [
+      "y el Cordero es su lumbrera"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "el cordero",
+    "cordero"
+   ],
+   "mostrar": "El Cordero"
+  },
+  {
+   "id": "AP21-F20",
+   "dif": "facil",
+   "ref": "Ap 21:25",
+   "pregunta": "Las puertas de la ciudad nunca serán cerradas de día. Según el mismo versículo, ¿pues qué no habrá allí?",
+   "explicacion": "Es la razón que da el versículo sobre las puertas.",
+   "verificar": [
+    {
+     "ref": "21:25",
+     "contiene": [
+      "Sus puertas nunca serán cerradas de día, pues allí no habrá noche"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "noche",
+    "la noche",
+    "alli noche",
+    "de noche"
+   ],
+   "mostrar": "Noche"
+  },
+  {
+   "id": "AP21-F21",
+   "dif": "facil",
+   "ref": "Ap 21:27",
+   "pregunta": "¿Quiénes son los únicos que entrarán en la ciudad?",
+   "explicacion": "El libro es del Cordero, según el versículo.",
+   "verificar": [
+    {
+     "ref": "21:27",
+     "contiene": [
+      "sino solamente los que están inscritos en el libro de la vida del Cordero"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los inscritos en el libro de la vida",
+    "Los nacidos en la tierra de Judá",
+    "Los que traigan ofrendas de incienso",
+    "Los que guarden los días de fiesta"
+   ]
+  },
+  {
+   "id": "AP21-D01",
+   "dif": "dificil",
+   "ref": "Ap 21:3",
+   "pregunta": "¿Qué serán los hombres para Dios, según la gran voz del cielo?",
+   "explicacion": "Dios mismo estará con ellos.",
+   "verificar": [
+    {
+     "ref": "21:3",
+     "contiene": [
+      "Y oí una gran voz del cielo",
+      "y ellos serán su pueblo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "su pueblo",
+    "pueblo",
+    "el pueblo de dios",
+    "pueblo de dios",
+    "pueblo suyo",
+    "su propio pueblo"
+   ],
+   "mostrar": "Su pueblo"
+  },
+  {
+   "id": "AP21-D02",
+   "dif": "dificil",
+   "ref": "Ap 21:4",
+   "pregunta": "¿Qué se nombra junto a la muerte, el llanto y el dolor entre lo que ya no habrá más?",
+   "explicacion": "El versículo reúne cuatro cosas que terminan.",
+   "verificar": [
+    {
+     "ref": "21:4",
+     "contiene": [
+      "y ya no habrá muerte, ni habrá más llanto, ni clamor, ni dolor"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "clamor",
+    "el clamor",
+    "ni clamor"
+   ],
+   "mostrar": "Clamor"
+  },
+  {
+   "id": "AP21-D03",
+   "dif": "dificil",
+   "ref": "Ap 21:4",
+   "pregunta": "¿Por qué ya no habrá muerte, ni llanto, ni dolor?",
+   "explicacion": "Es la razón que da el propio versículo.",
+   "verificar": [
+    {
+     "ref": "21:4",
+     "contiene": [
+      "y ya no habrá muerte",
+      "porque las primeras cosas pasaron"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque las primeras cosas pasaron",
+    "Porque los libros fueron cerrados",
+    "Porque las naciones hicieron paz",
+    "Porque los días fueron acortados"
+   ]
+  },
+  {
+   "id": "AP21-D04",
+   "dif": "dificil",
+   "ref": "Ap 21:5",
+   "pregunta": "¿Qué se le ordenó a Juan hacer, porque las palabras eran «fieles y verdaderas»?",
+   "explicacion": "Fue una orden de una sola palabra.",
+   "verificar": [
+    {
+     "ref": "21:5",
+     "contiene": [
+      "Y me dijo: Escribe, porque estas palabras son fieles y verdaderas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "escribir",
+    "escribirlas",
+    "escribe",
+    "que escribiera",
+    "que escriba",
+    "que escribiese",
+    "que las escribiera",
+    "que las escriba"
+   ],
+   "mostrar": "Escribir"
+  },
+  {
+   "id": "AP21-D05",
+   "dif": "dificil",
+   "ref": "Ap 21:7",
+   "pregunta": "¿Qué será para Dios el que venciere?",
+   "explicacion": "Y Dios será su Dios.",
+   "verificar": [
+    {
+     "ref": "21:7",
+     "contiene": [
+      "El que venciere",
+      "y yo seré su Dios, y él será mi hijo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "su hijo",
+    "hijo",
+    "mi hijo",
+    "un hijo",
+    "hijo suyo",
+    "hijo de dios",
+    "el hijo"
+   ],
+   "mostrar": "Su hijo"
+  },
+  {
+   "id": "AP21-D06",
+   "dif": "dificil",
+   "ref": "Ap 21:8",
+   "pregunta": "¿Qué es el lago que arde con fuego y azufre, según el propio capítulo?",
+   "explicacion": "El versículo lo aclara al final.",
+   "verificar": [
+    {
+     "ref": "21:8",
+     "contiene": [
+      "en el lago que arde con fuego y azufre, que es la muerte segunda"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "la muerte segunda",
+    "muerte segunda",
+    "la segunda muerte",
+    "segunda muerte"
+   ],
+   "mostrar": "La muerte segunda"
+  },
+  {
+   "id": "AP21-D07",
+   "dif": "dificil",
+   "ref": "Ap 21:9",
+   "pregunta": "¿De qué estaban llenas las siete copas que tenían los siete ángeles?",
+   "explicacion": "Eran siete, como las copas.",
+   "verificar": [
+    {
+     "ref": "21:9",
+     "contiene": [
+      "los siete ángeles que tenían las siete copas llenas de las siete plagas postreras"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De las plagas postreras",
+    "De las oraciones de los santos",
+    "Del incienso del altar",
+    "Del aceite de las lámparas"
+   ]
+  },
+  {
+   "id": "AP21-D08",
+   "dif": "dificil",
+   "ref": "Ap 21:11",
+   "pregunta": "¿A qué piedra preciosísima era semejante el fulgor de la gran ciudad?",
+   "explicacion": "La describe diáfana como el cristal.",
+   "verificar": [
+    {
+     "ref": "21:11",
+     "contiene": [
+      "Y su fulgor era semejante al de una piedra preciosísima, como piedra de jaspe"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jaspe",
+    "al jaspe",
+    "a piedra de jaspe",
+    "a la piedra de jaspe",
+    "a una piedra de jaspe",
+    "al de una piedra de jaspe",
+    "el jaspe",
+    "de jaspe",
+    "como jaspe",
+    "piedra de jaspe",
+    "como piedra de jaspe",
+    "una piedra de jaspe",
+    "la piedra de jaspe",
+    "como el jaspe",
+    "como una piedra de jaspe"
+   ],
+   "mostrar": "Jaspe"
+  },
+  {
+   "id": "AP21-D09",
+   "dif": "dificil",
+   "ref": "Ap 21:12",
+   "pregunta": "¿Quiénes estaban en las puertas de la ciudad?",
+   "explicacion": "También había en ellas nombres inscritos.",
+   "verificar": [
+    {
+     "ref": "21:12",
+     "contiene": [
+      "y en las puertas, doce ángeles"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "angeles",
+    "doce angeles",
+    "los angeles",
+    "12 angeles",
+    "los doce angeles",
+    "unos angeles"
+   ],
+   "mostrar": "Doce ángeles"
+  },
+  {
+   "id": "AP21-D10",
+   "dif": "dificil",
+   "ref": "Ap 21:13",
+   "pregunta": "¿Cuántas puertas de la ciudad había al oriente?",
+   "explicacion": "En los otros lados había las mismas.",
+   "verificar": [
+    {
+     "ref": "21:13",
+     "contiene": [
+      "al oriente tres puertas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tres",
+    "3",
+    "tres puertas",
+    "3 puertas"
+   ],
+   "mostrar": "Tres"
+  },
+  {
+   "id": "AP21-D11",
+   "dif": "dificil",
+   "ref": "Ap 21:14",
+   "pregunta": "¿De quiénes eran los nombres que estaban sobre los cimientos del muro?",
+   "explicacion": "Había tantos nombres como cimientos.",
+   "verificar": [
+    {
+     "ref": "21:14",
+     "contiene": [
+      "Y el muro de la ciudad tenía doce cimientos, y sobre ellos los doce nombres de los doce apóstoles del Cordero"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De los apóstoles del Cordero",
+    "De los profetas de Israel",
+    "De los reyes de la tierra",
+    "De los hijos de Leví"
+   ]
+  },
+  {
+   "id": "AP21-D12",
+   "dif": "dificil",
+   "ref": "Ap 21:15",
+   "pregunta": "Además de la ciudad y su muro, ¿qué iba a medir el que hablaba con Juan?",
+   "explicacion": "El texto enumera tres cosas.",
+   "verificar": [
+    {
+     "ref": "21:15",
+     "contiene": [
+      "El que hablaba conmigo",
+      "para medir la ciudad, sus puertas y su muro"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sus puertas",
+    "las puertas",
+    "puertas",
+    "las puertas de la ciudad"
+   ],
+   "mostrar": "Sus puertas"
+  },
+  {
+   "id": "AP21-D13",
+   "dif": "dificil",
+   "ref": "Ap 21:16",
+   "pregunta": "¿Cuántos estadios midió la ciudad?",
+   "explicacion": "Se midió con la caña.",
+   "verificar": [
+    {
+     "ref": "21:16",
+     "contiene": [
+      "y él midió la ciudad con la caña, doce mil estadios"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "doce mil",
+    "12000",
+    "12 000",
+    "doce mil estadios",
+    "12000 estadios",
+    "12 000 estadios"
+   ],
+   "mostrar": "Doce mil"
+  },
+  {
+   "id": "AP21-D14",
+   "dif": "dificil",
+   "ref": "Ap 21:16",
+   "pregunta": "¿Qué medida de la ciudad es igual a su longitud y a su anchura?",
+   "explicacion": "La ciudad se halla establecida en cuadro.",
+   "verificar": [
+    {
+     "ref": "21:16",
+     "contiene": [
+      "la longitud, la altura y la anchura de ella son iguales"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "la altura",
+    "altura",
+    "su altura"
+   ],
+   "mostrar": "La altura"
+  },
+  {
+   "id": "AP21-D15",
+   "dif": "dificil",
+   "ref": "Ap 21:17",
+   "pregunta": "¿Cuántos codos medía el muro de la ciudad?",
+   "explicacion": "Era medida de hombre, según aclara el texto.",
+   "verificar": [
+    {
+     "ref": "21:17",
+     "contiene": [
+      "Y midió su muro, ciento cuarenta y cuatro codos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ciento cuarenta y cuatro",
+    "144",
+    "ciento cuarenta y cuatro codos",
+    "144 codos"
+   ],
+   "mostrar": "Ciento cuarenta y cuatro"
+  },
+  {
+   "id": "AP21-D16",
+   "dif": "dificil",
+   "ref": "Ap 21:18",
+   "pregunta": "¿De qué era el material del muro de la ciudad?",
+   "explicacion": "La ciudad, en cambio, era de otro material.",
+   "verificar": [
+    {
+     "ref": "21:18",
+     "contiene": [
+      "El material de su muro era de jaspe"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De jaspe",
+    "De zafiro",
+    "De bronce",
+    "De mármol"
+   ]
+  },
+  {
+   "id": "AP21-D17",
+   "dif": "dificil",
+   "ref": "Ap 21:20",
+   "pregunta": "¿Qué piedra preciosa era el duodécimo cimiento del muro?",
+   "explicacion": "Con ella termina la lista de los cimientos.",
+   "verificar": [
+    {
+     "ref": "21:20",
+     "contiene": [
+      "el duodécimo, amatista"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Amatista",
+    "Crisólito",
+    "Crisopraso",
+    "Cornalina"
+   ]
+  },
+  {
+   "id": "AP21-D18",
+   "dif": "dificil",
+   "ref": "Ap 21:19",
+   "pregunta": "¿Qué piedra preciosa era el cuarto cimiento del muro?",
+   "explicacion": "Está entre el ágata y el ónice.",
+   "verificar": [
+    {
+     "ref": "21:19",
+     "contiene": [
+      "el tercero, ágata, el cuarto, esmeralda"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Esmeralda",
+    "Topacio",
+    "Berilo",
+    "Ónice"
+   ]
+  },
+  {
+   "id": "AP21-D19",
+   "dif": "dificil",
+   "ref": "Ap 21:21",
+   "pregunta": "¿Como qué era transparente la calle de la ciudad?",
+   "explicacion": "Era de oro puro.",
+   "verificar": [
+    {
+     "ref": "21:21",
+     "contiene": [
+      "Y la calle de la ciudad era de oro puro, transparente como vidrio"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como vidrio",
+    "Como agua",
+    "Como nieve",
+    "Como perla"
+   ]
+  },
+  {
+   "id": "AP21-D20",
+   "dif": "dificil",
+   "ref": "Ap 21:23",
+   "pregunta": "¿Qué ilumina la ciudad, que no necesita sol ni luna que brillen en ella?",
+   "explicacion": "El versículo menciona también una lumbrera.",
+   "verificar": [
+    {
+     "ref": "21:23",
+     "contiene": [
+      "no tiene necesidad de sol ni de luna que brillen en ella",
+      "porque la gloria de Dios la ilumina"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La gloria de Dios",
+    "El fuego del altar",
+    "El brillo de sus muros",
+    "La estrella del oriente"
+   ]
+  },
+  {
+   "id": "AP21-D21",
+   "dif": "dificil",
+   "ref": "Ap 21:24",
+   "pregunta": "¿Quiénes traerán su gloria y honor a la ciudad?",
+   "explicacion": "Las naciones andarán a la luz de ella.",
+   "verificar": [
+    {
+     "ref": "21:24",
+     "contiene": [
+      "y los reyes de la tierra traerán su gloria y honor a ella"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los reyes de la tierra",
+    "Los mercaderes del mar",
+    "Los ancianos de Israel",
+    "Los sabios de oriente"
+   ]
+  }
+ ]
+}

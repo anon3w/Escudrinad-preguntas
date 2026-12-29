@@ -1,0 +1,841 @@
+{
+ "libro": "Apocalipsis",
+ "nivel": "Apocalipsis 17",
+ "titulo": "La mujer sentada sobre la bestia",
+ "capitulos": [
+  17
+ ],
+ "preguntas": [
+  {
+   "id": "AP17-F01",
+   "dif": "facil",
+   "ref": "Ap 17:1",
+   "pregunta": "¿Qué ángel habla con Juan y lo lleva a ver a la mujer sentada sobre la bestia?",
+   "explicacion": "Primero le dice: «Ven acá».",
+   "verificar": [
+    {
+     "ref": "17:1",
+     "contiene": [
+      "uno de los siete ángeles que tenían las siete copas, y habló conmigo"
+     ]
+    },
+    {
+     "ref": "17:3",
+     "contiene": [
+      "me llevó en el Espíritu al desierto; y vi a una mujer sentada"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Uno de los que tenían las siete copas",
+    "Uno de los que tenían las siete trompetas",
+    "El que tenía el sello del Dios vivo",
+    "El que tenía la hoz aguda"
+   ]
+  },
+  {
+   "id": "AP17-F02",
+   "dif": "facil",
+   "ref": "Ap 17:3",
+   "pregunta": "¿A qué lugar es llevado Juan en el Espíritu para ver a la mujer?",
+   "explicacion": "Lo lleva el ángel que hablaba con él.",
+   "verificar": [
+    {
+     "ref": "17:3",
+     "contiene": [
+      "me llevó en el Espíritu al desierto; y vi a una mujer"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "al desierto",
+    "desierto",
+    "el desierto",
+    "a un desierto",
+    "un desierto"
+   ],
+   "mostrar": "Al desierto"
+  },
+  {
+   "id": "AP17-F03",
+   "dif": "facil",
+   "ref": "Ap 17:3",
+   "pregunta": "¿De qué color es la bestia sobre la que está sentada la mujer?",
+   "explicacion": "Juan la ve cuando es llevado en el Espíritu.",
+   "verificar": [
+    {
+     "ref": "17:3",
+     "contiene": [
+      "una mujer sentada sobre una bestia escarlata"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Escarlata",
+    "Negra",
+    "Blanca",
+    "Amarilla"
+   ]
+  },
+  {
+   "id": "AP17-F04",
+   "dif": "facil",
+   "ref": "Ap 17:3",
+   "pregunta": "¿De qué estaba llena la bestia sobre la que se sienta la mujer?",
+   "explicacion": "Es una de las primeras cosas que Juan cuenta de ella.",
+   "verificar": [
+    {
+     "ref": "17:3",
+     "contiene": [
+      "una bestia escarlata llena de nombres de blasfemia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De nombres de blasfemia",
+    "De ojos por todas partes",
+    "De coronas de oro",
+    "De escamas de hierro"
+   ]
+  },
+  {
+   "id": "AP17-F05",
+   "dif": "facil",
+   "ref": "Ap 17:3",
+   "pregunta": "¿Cuántas cabezas tenía la bestia sobre la que está sentada la mujer? (escribe el número)",
+   "explicacion": "El ángel explica después qué son.",
+   "verificar": [
+    {
+     "ref": "17:3",
+     "contiene": [
+      "que tenía siete cabezas y diez cuernos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "siete",
+    "7",
+    "siete cabezas",
+    "7 cabezas"
+   ],
+   "mostrar": "Siete"
+  },
+  {
+   "id": "AP17-F06",
+   "dif": "facil",
+   "ref": "Ap 17:3",
+   "pregunta": "¿Cuántos cuernos tenía la bestia sobre la que está sentada la mujer? (escribe el número)",
+   "explicacion": "El ángel explica después qué son.",
+   "verificar": [
+    {
+     "ref": "17:3",
+     "contiene": [
+      "que tenía siete cabezas y diez cuernos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "diez",
+    "10",
+    "diez cuernos",
+    "10 cuernos"
+   ],
+   "mostrar": "Diez"
+  },
+  {
+   "id": "AP17-F07",
+   "dif": "facil",
+   "ref": "Ap 17:4",
+   "pregunta": "¿Qué tenía en la mano la mujer sentada sobre la bestia?",
+   "explicacion": "Juan describe también su ropa y sus adornos.",
+   "verificar": [
+    {
+     "ref": "17:4",
+     "contiene": [
+      "tenía en la mano un cáliz de oro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un cáliz de oro",
+    "Una espada de hierro",
+    "Una lámpara de plata",
+    "Un libro sellado"
+   ]
+  },
+  {
+   "id": "AP17-F08",
+   "dif": "facil",
+   "ref": "Ap 17:4",
+   "pregunta": "¿Con qué estaba adornada la mujer, además de oro y piedras preciosas?",
+   "explicacion": "Juan se fija en todo lo que lleva.",
+   "verificar": [
+    {
+     "ref": "17:4",
+     "contiene": [
+      "adornada de oro, de piedras preciosas y de perlas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "perlas",
+    "de perlas",
+    "con perlas"
+   ],
+   "mostrar": "Con perlas"
+  },
+  {
+   "id": "AP17-F09",
+   "dif": "facil",
+   "ref": "Ap 17:5",
+   "pregunta": "¿En qué parte del cuerpo tenía la mujer un nombre escrito?",
+   "explicacion": "El texto dice que ese nombre es un misterio.",
+   "verificar": [
+    {
+     "ref": "17:5",
+     "contiene": [
+      "y en su frente un nombre escrito"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "en la frente",
+    "frente",
+    "la frente",
+    "en su frente",
+    "su frente"
+   ],
+   "mostrar": "En la frente"
+  },
+  {
+   "id": "AP17-F10",
+   "dif": "facil",
+   "ref": "Ap 17:5",
+   "pregunta": "¿Con qué palabra comienza el nombre que tenía escrito la mujer sentada sobre la bestia?",
+   "explicacion": "El nombre completo es más largo.",
+   "verificar": [
+    {
+     "ref": "17:5",
+     "contiene": [
+      "un nombre escrito, un misterio: BABILONIA LA GRANDE"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "babilonia",
+    "babilonia la grande",
+    "la gran babilonia"
+   ],
+   "mostrar": "Babilonia"
+  },
+  {
+   "id": "AP17-F11",
+   "dif": "facil",
+   "ref": "Ap 17:6",
+   "pregunta": "¿Cómo quedó Juan al ver a la mujer?",
+   "explicacion": "El ángel le preguntó el porqué.",
+   "verificar": [
+    {
+     "ref": "17:6",
+     "contiene": [
+      "cuando la vi, quedé asombrado con gran asombro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Asombrado",
+    "Enojado",
+    "Dormido",
+    "Ciego"
+   ]
+  },
+  {
+   "id": "AP17-F12",
+   "dif": "facil",
+   "ref": "Ap 17:8",
+   "pregunta": "¿De dónde está para subir la bestia que Juan ha visto?",
+   "explicacion": "Se lo dice el ángel.",
+   "verificar": [
+    {
+     "ref": "17:8",
+     "contiene": [
+      "está para subir del abismo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "del abismo",
+    "abismo",
+    "el abismo",
+    "desde el abismo"
+   ],
+   "mostrar": "Del abismo"
+  },
+  {
+   "id": "AP17-F13",
+   "dif": "facil",
+   "ref": "Ap 17:8",
+   "pregunta": "¿En qué libro no están escritos los nombres de los que se asombrarán viendo la bestia?",
+   "explicacion": "Son moradores de la tierra.",
+   "verificar": [
+    {
+     "ref": "17:8",
+     "contiene": [
+      "cuyos nombres no están escritos desde la fundación del mundo en el libro de la vida"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "en el libro de la vida",
+    "el libro de la vida",
+    "libro de la vida",
+    "de la vida",
+    "el de la vida",
+    "en el de la vida"
+   ],
+   "mostrar": "En el libro de la vida"
+  },
+  {
+   "id": "AP17-F14",
+   "dif": "facil",
+   "ref": "Ap 17:12",
+   "pregunta": "¿Qué son los cuernos de la bestia, según la explicación del ángel?",
+   "explicacion": "El ángel añade que aún no han recibido reino.",
+   "verificar": [
+    {
+     "ref": "17:12",
+     "contiene": [
+      "los diez cuernos que has visto, son diez reyes"
+     ]
+    },
+    {
+     "ref": "17:7",
+     "contiene": [
+      "el ángel me dijo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "reyes",
+    "diez reyes",
+    "los reyes",
+    "los diez reyes",
+    "10 reyes",
+    "son reyes"
+   ],
+   "mostrar": "Diez reyes"
+  },
+  {
+   "id": "AP17-F15",
+   "dif": "facil",
+   "ref": "Ap 17:14",
+   "pregunta": "¿Contra quién pelearán los reyes que recibirán autoridad con la bestia?",
+   "explicacion": "El ángel dice también que serán vencidos.",
+   "verificar": [
+    {
+     "ref": "17:14",
+     "contiene": [
+      "Pelearán contra el Cordero"
+     ]
+    },
+    {
+     "ref": "17:12",
+     "contiene": [
+      "recibirán autoridad como reyes juntamente con la bestia"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "contra el cordero",
+    "el cordero",
+    "cordero",
+    "al cordero"
+   ],
+   "mostrar": "Contra el Cordero"
+  },
+  {
+   "id": "AP17-F16",
+   "dif": "facil",
+   "ref": "Ap 17:15",
+   "pregunta": "¿Qué son las aguas donde se sienta la ramera, según se le explica a Juan?",
+   "explicacion": "Juan recibe la explicación de lo que ha visto.",
+   "verificar": [
+    {
+     "ref": "17:15",
+     "contiene": [
+      "Las aguas que has visto donde la ramera se sienta, son pueblos, muchedumbres, naciones y lenguas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Pueblos, muchedumbres, naciones y lenguas",
+    "Ríos, fuentes, lagos y mares",
+    "Ejércitos, carros, caballos y jinetes",
+    "Días, meses, años y siglos"
+   ]
+  },
+  {
+   "id": "AP17-F17",
+   "dif": "facil",
+   "ref": "Ap 17:16",
+   "pregunta": "¿Qué harán con la ramera los cuernos que Juan vio en la bestia?",
+   "explicacion": "Acabará quemada con fuego.",
+   "verificar": [
+    {
+     "ref": "17:16",
+     "contiene": [
+      "los diez cuernos que viste en la bestia, éstos aborrecerán a la ramera"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La aborrecerán",
+    "La coronarán",
+    "La defenderán",
+    "La obedecerán"
+   ]
+  },
+  {
+   "id": "AP17-F18",
+   "dif": "facil",
+   "ref": "Ap 17:18",
+   "pregunta": "¿Qué es la mujer que Juan ha visto, según se le explica al final?",
+   "explicacion": "El texto añade que reina sobre los reyes de la tierra.",
+   "verificar": [
+    {
+     "ref": "17:18",
+     "contiene": [
+      "la mujer que has visto es la gran ciudad que reina"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "la gran ciudad",
+    "gran ciudad",
+    "una gran ciudad",
+    "una ciudad",
+    "ciudad",
+    "la ciudad",
+    "la gran ciudad que reina sobre los reyes de la tierra"
+   ],
+   "mostrar": "La gran ciudad"
+  },
+  {
+   "id": "AP17-D01",
+   "dif": "dificil",
+   "ref": "Ap 17:4",
+   "pregunta": "¿De qué estaba vestida la mujer sentada sobre la bestia?",
+   "explicacion": "También llevaba muchos adornos.",
+   "verificar": [
+    {
+     "ref": "17:4",
+     "contiene": [
+      "la mujer estaba vestida de púrpura y escarlata"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De púrpura y escarlata",
+    "De lino blanco y limpio",
+    "De cilicio y ceniza",
+    "De azul y verde"
+   ]
+  },
+  {
+   "id": "AP17-D02",
+   "dif": "dificil",
+   "ref": "Ap 17:4",
+   "pregunta": "¿De qué estaba lleno lo que la mujer tenía en la mano?",
+   "explicacion": "Y también de inmundicia.",
+   "verificar": [
+    {
+     "ref": "17:4",
+     "contiene": [
+      "un cáliz de oro lleno de abominaciones"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De abominaciones",
+    "De incienso",
+    "De aceite",
+    "De ceniza"
+   ]
+  },
+  {
+   "id": "AP17-D03",
+   "dif": "dificil",
+   "ref": "Ap 17:6",
+   "pregunta": "¿De qué sangre estaba ebria la mujer que vio Juan?",
+   "explicacion": "Juan lo cuenta tras hablar del nombre escrito.",
+   "verificar": [
+    {
+     "ref": "17:6",
+     "contiene": [
+      "ebria de la sangre de los santos, y de la sangre de los mártires de Jesús"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De la de los santos y los mártires de Jesús",
+    "De la de los reyes y los capitanes",
+    "De la de los toros y los corderos",
+    "De la de los mercaderes y los marineros"
+   ]
+  },
+  {
+   "id": "AP17-D04",
+   "dif": "dificil",
+   "ref": "Ap 17:7",
+   "pregunta": "¿Qué dice el ángel que le dirá a Juan acerca de la mujer y de la bestia?",
+   "explicacion": "La explicación viene a continuación.",
+   "verificar": [
+    {
+     "ref": "17:7",
+     "contiene": [
+      "el ángel me dijo",
+      "Yo te diré el misterio de la mujer, y de la bestia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su misterio",
+    "Su linaje",
+    "Su edad",
+    "Su tierra natal"
+   ]
+  },
+  {
+   "id": "AP17-D05",
+   "dif": "dificil",
+   "ref": "Ap 17:8",
+   "pregunta": "¿Adónde ha de ir la bestia que «era, y no es»?",
+   "explicacion": "El ángel se lo dice a Juan dos veces.",
+   "verificar": [
+    {
+     "ref": "17:8",
+     "contiene": [
+      "era, y no es; y está para subir del abismo e ir a perdición"
+     ]
+    },
+    {
+     "ref": "17:11",
+     "contiene": [
+      "va a la perdición"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "a perdicion",
+    "perdicion",
+    "a la perdicion",
+    "la perdicion"
+   ],
+   "mostrar": "A perdición"
+  },
+  {
+   "id": "AP17-D06",
+   "dif": "dificil",
+   "ref": "Ap 17:8",
+   "pregunta": "¿Desde cuándo no están escritos en el libro los nombres de ciertos moradores de la tierra?",
+   "explicacion": "El ángel los menciona al hablar de la bestia.",
+   "verificar": [
+    {
+     "ref": "17:8",
+     "contiene": [
+      "cuyos nombres no están escritos desde la fundación del mundo en el libro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Desde la fundación del mundo",
+    "Desde los días del diluvio",
+    "Desde la salida de Egipto",
+    "Desde la caída de los reyes"
+   ]
+  },
+  {
+   "id": "AP17-D07",
+   "dif": "dificil",
+   "ref": "Ap 17:9",
+   "pregunta": "¿Para quién es la explicación de las cabezas de la bestia, según el ángel?",
+   "explicacion": "Lo advierte antes de explicarlas.",
+   "verificar": [
+    {
+     "ref": "17:9",
+     "contiene": [
+      "Esto, para la mente que tenga sabiduría: Las siete cabezas son"
+     ]
+    },
+    {
+     "ref": "17:7",
+     "contiene": [
+      "el ángel me dijo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para la mente que tenga sabiduría",
+    "Para el oído que quiera oír",
+    "Para el corazón que no tema",
+    "Para el ojo que haya velado"
+   ]
+  },
+  {
+   "id": "AP17-D08",
+   "dif": "dificil",
+   "ref": "Ap 17:9",
+   "pregunta": "¿Qué son las cabezas de la bestia, sobre las que se sienta la mujer?",
+   "explicacion": "El ángel añade que son también reyes.",
+   "verificar": [
+    {
+     "ref": "17:9",
+     "contiene": [
+      "Las siete cabezas son siete montes, sobre los cuales se sienta la mujer"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Montes",
+    "Ríos",
+    "Torres",
+    "Islas"
+   ]
+  },
+  {
+   "id": "AP17-D09",
+   "dif": "dificil",
+   "ref": "Ap 17:10",
+   "pregunta": "De los reyes que el ángel relaciona con las cabezas de la bestia, ¿cuántos han caído? (escribe el número)",
+   "explicacion": "Del resto, uno es y otro aún no ha venido.",
+   "verificar": [
+    {
+     "ref": "17:10",
+     "contiene": [
+      "son siete reyes. Cinco de ellos han caído"
+     ]
+    },
+    {
+     "ref": "17:9",
+     "contiene": [
+      "Las siete cabezas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cinco",
+    "5",
+    "cinco reyes",
+    "5 reyes"
+   ],
+   "mostrar": "Cinco"
+  },
+  {
+   "id": "AP17-D10",
+   "dif": "dificil",
+   "ref": "Ap 17:10",
+   "pregunta": "¿Cuánto es necesario que dure, cuando venga, el rey que «aún no ha venido»?",
+   "explicacion": "El ángel habla de los reyes ligados a las cabezas de la bestia.",
+   "verificar": [
+    {
+     "ref": "17:10",
+     "contiene": [
+      "el otro aún no ha venido; y cuando venga, es necesario que dure breve tiempo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Breve tiempo",
+    "Mil años",
+    "Cuarenta y dos meses",
+    "Siete años"
+   ]
+  },
+  {
+   "id": "AP17-D11",
+   "dif": "dificil",
+   "ref": "Ap 17:11",
+   "pregunta": "¿Qué número de orden da el ángel a la bestia que «era, y no es»?",
+   "explicacion": "Dice además que es de entre los siete.",
+   "verificar": [
+    {
+     "ref": "17:11",
+     "contiene": [
+      "La bestia que era, y no es, es también el octavo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "octavo",
+    "el octavo",
+    "8",
+    "ocho"
+   ],
+   "mostrar": "El octavo"
+  },
+  {
+   "id": "AP17-D12",
+   "dif": "dificil",
+   "ref": "Ap 17:12",
+   "pregunta": "¿Por cuánto tiempo recibirán autoridad, junto con la bestia, los que aún no han recibido reino?",
+   "explicacion": "La recibirán como reyes.",
+   "verificar": [
+    {
+     "ref": "17:12",
+     "contiene": [
+      "aún no han recibido reino; pero por una hora recibirán autoridad"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "por una hora",
+    "una hora",
+    "1 hora",
+    "por 1 hora",
+    "hora"
+   ],
+   "mostrar": "Por una hora"
+  },
+  {
+   "id": "AP17-D13",
+   "dif": "dificil",
+   "ref": "Ap 17:13",
+   "pregunta": "¿Qué entregarán a la bestia los reyes que tienen un mismo propósito?",
+   "explicacion": "Todos actúan de acuerdo.",
+   "verificar": [
+    {
+     "ref": "17:13",
+     "contiene": [
+      "Estos tienen un mismo propósito, y entregarán su poder y su autoridad a la bestia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su poder y su autoridad",
+    "Su oro y su plata",
+    "Sus hijos y sus siervos",
+    "Sus naves y sus caballos"
+   ]
+  },
+  {
+   "id": "AP17-D14",
+   "dif": "dificil",
+   "ref": "Ap 17:14",
+   "pregunta": "¿Qué son los que están con el Cordero, según el ángel?",
+   "explicacion": "Son tres palabras para describirlos.",
+   "verificar": [
+    {
+     "ref": "17:14",
+     "contiene": [
+      "los que están con él son llamados y elegidos y fieles"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Llamados y elegidos y fieles",
+    "Ricos y fuertes y poderosos",
+    "Pastores y maestros y ancianos",
+    "Jueces y príncipes y capitanes"
+   ]
+  },
+  {
+   "id": "AP17-D15",
+   "dif": "dificil",
+   "ref": "Ap 17:14",
+   "pregunta": "¿Qué título da el ángel al Cordero?",
+   "explicacion": "El ángel lo da como razón de su victoria.",
+   "verificar": [
+    {
+     "ref": "17:14",
+     "contiene": [
+      "porque él es Señor de señores y Rey de reyes"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "senor de senores y rey de reyes",
+    "rey de reyes y senor de senores",
+    "senor de senores",
+    "rey de reyes",
+    "el senor de senores",
+    "el rey de reyes"
+   ],
+   "mostrar": "Señor de señores y Rey de reyes"
+  },
+  {
+   "id": "AP17-D16",
+   "dif": "dificil",
+   "ref": "Ap 17:17",
+   "pregunta": "¿Quién ha puesto en los corazones de los que darán su reino a la bestia el ponerse de acuerdo?",
+   "explicacion": "Así ejecutan lo que él quiso.",
+   "verificar": [
+    {
+     "ref": "17:17",
+     "contiene": [
+      "porque Dios ha puesto en sus corazones el ejecutar lo que él quiso: ponerse de acuerdo, y dar su reino a la bestia"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "dios"
+   ],
+   "mostrar": "Dios"
+  },
+  {
+   "id": "AP17-D17",
+   "dif": "dificil",
+   "ref": "Ap 17:17",
+   "pregunta": "¿Hasta cuándo darán los cuernos su reino a la bestia?",
+   "explicacion": "Actúan todos de común acuerdo.",
+   "verificar": [
+    {
+     "ref": "17:17",
+     "contiene": [
+      "dar su reino a la bestia, hasta que se cumplan las palabras de Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hasta que se cumplan las palabras de Dios",
+    "Hasta que se seque el gran río",
+    "Hasta que suene la última trompeta",
+    "Hasta que termine la siega de la tierra"
+   ]
+  }
+ ]
+}
