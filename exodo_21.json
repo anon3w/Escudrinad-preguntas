@@ -1,0 +1,559 @@
+{
+ "libro": "Éxodo",
+ "nivel": "Éxodo 21",
+ "titulo": "Leyes para la convivencia",
+ "capitulos": [
+  21
+ ],
+ "preguntas": [
+  {
+   "id": "EX21-F01",
+   "dif": "facil",
+   "ref": "Éx 21:2",
+   "pregunta": "Según la ley que Jehová da a Israel, ¿cuántos años servía el siervo hebreo comprado antes de salir libre?",
+   "explicacion": "Después salía de balde, sin pagar nada.",
+   "verificar": [
+    {
+     "ref": "21:2",
+     "contiene": [
+      "seis años servirá; mas al séptimo saldrá libre"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "seis",
+    "6",
+    "seis anos",
+    "6 anos"
+   ],
+   "mostrar": "Seis años"
+  },
+  {
+   "id": "EX21-F02",
+   "dif": "facil",
+   "ref": "Éx 21:13",
+   "pregunta": "En la ley dada a Israel, ¿qué señalará Jehová para el que mate a otro sin haberlo pretendido?",
+   "explicacion": "La ley distingue este caso del que mata con alevosía.",
+   "verificar": [
+    {
+     "ref": "21:13",
+     "contiene": [
+      "entonces yo te señalaré lugar al cual ha de huir"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un lugar al cual huir",
+    "Una multa que pagar",
+    "Un sacrificio que ofrecer",
+    "Un plazo para defenderse"
+   ]
+  },
+  {
+   "id": "EX21-F03",
+   "dif": "facil",
+   "ref": "Éx 21:17",
+   "pregunta": "En la ley dada a Israel, además de herir a su padre o a su madre, ¿qué otra ofensa contra ellos se castiga con la muerte?",
+   "explicacion": "Las dos ofensas reciben la misma pena.",
+   "verificar": [
+    {
+     "ref": "21:17",
+     "contiene": [
+      "el que maldijere a su padre o a su madre, morirá"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Maldecirlos",
+    "Abandonarlos",
+    "Mentirles",
+    "Robarles"
+   ]
+  },
+  {
+   "id": "EX21-F04",
+   "dif": "facil",
+   "ref": "Éx 21:19",
+   "pregunta": "Un israelita hiere a su prójimo en una riña y lo deja en cama. Además de pagarle el tiempo sin trabajar, ¿qué manda la ley que haga?",
+   "explicacion": "Responde así por el daño que causó.",
+   "verificar": [
+    {
+     "ref": "21:19",
+     "contiene": [
+      "le satisfará por lo que estuvo sin trabajar, y hará que le curen"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que haga que le curen",
+    "Que trabaje su campo",
+    "Que le pida perdón ante los jueces",
+    "Que le entregue un buey"
+   ]
+  },
+  {
+   "id": "EX21-F05",
+   "dif": "facil",
+   "ref": "Éx 21:26",
+   "pregunta": "En la ley dada a Israel, ¿qué debe dar el amo al siervo a quien hiere y daña un ojo?",
+   "explicacion": "La ley lo manda también en favor de la sierva.",
+   "verificar": [
+    {
+     "ref": "21:26",
+     "contiene": [
+      "le dará libertad por razón de su ojo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "libertad",
+    "la libertad",
+    "su libertad",
+    "le dara libertad"
+   ],
+   "mostrar": "La libertad"
+  },
+  {
+   "id": "EX21-F06",
+   "dif": "facil",
+   "ref": "Éx 21:28",
+   "pregunta": "En la ley dada a Israel, ¿qué se hará con el buey que acornea a una persona y le causa la muerte?",
+   "explicacion": "Se aplica tanto si muere un hombre como si muere una mujer.",
+   "verificar": [
+    {
+     "ref": "21:28",
+     "contiene": [
+      "a causa de ello muriere, el buey será apedreado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Será apedreado",
+    "Será vendido",
+    "Será degollado en el altar",
+    "Será entregado a los jueces"
+   ]
+  },
+  {
+   "id": "EX21-F07",
+   "dif": "facil",
+   "ref": "Éx 21:28",
+   "pregunta": "Un buey mata a una persona a cornadas. ¿Qué prohíbe la ley dada a Israel hacer con la carne de ese buey?",
+   "explicacion": "El animal no se podía aprovechar como alimento.",
+   "verificar": [
+    {
+     "ref": "21:28",
+     "contiene": [
+      "y no será comida su carne"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Comerla",
+    "Quemarla",
+    "Enterrarla",
+    "Echarla a los perros"
+   ]
+  },
+  {
+   "id": "EX21-F08",
+   "dif": "facil",
+   "ref": "Éx 21:29",
+   "pregunta": "El dueño de un buey acorneador, ya avisado, no lo guarda, y el buey mata a una persona. ¿Qué dice la ley del dueño?",
+   "explicacion": "Sabía que el animal era peligroso desde tiempo atrás.",
+   "verificar": [
+    {
+     "ref": "21:29",
+     "contiene": [
+      "el buey será apedreado, y también morirá su dueño"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "También morirá",
+    "Será absuelto",
+    "Será desterrado",
+    "Será vendido por siervo"
+   ]
+  },
+  {
+   "id": "EX21-F09",
+   "dif": "facil",
+   "ref": "Éx 21:33-34",
+   "pregunta": "Alguien cava una cisterna, no la cubre, y un animal ajeno cae en ella y muere. ¿Qué debe hacer según la ley dada a Israel?",
+   "explicacion": "La ley lo hace responsable de lo que dejó sin tapar.",
+   "verificar": [
+    {
+     "ref": "21:33-34",
+     "contiene": [
+      "el dueño de la cisterna pagará el daño"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Pagar el daño al dueño del animal",
+    "Cegar la cisterna con piedras",
+    "Ofrecer un sacrificio por su culpa",
+    "Repartir el agua con el dueño del animal"
+   ]
+  },
+  {
+   "id": "EX21-F10",
+   "dif": "facil",
+   "ref": "Éx 21:35",
+   "pregunta": "Un buey que no tenía fama de acorneador mata al buey de otro israelita. ¿Qué manda la ley hacer con el buey vivo?",
+   "explicacion": "Los dos dueños comparten la pérdida.",
+   "verificar": [
+    {
+     "ref": "21:35",
+     "contiene": [
+      "venderán el buey vivo y partirán el dinero de él"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Venderlo y partir el dinero",
+    "Apedrearlo ante el pueblo",
+    "Entregarlo a los jueces",
+    "Ofrecerlo en holocausto"
+   ]
+  },
+  {
+   "id": "EX21-D01",
+   "dif": "dificil",
+   "ref": "Éx 21:6",
+   "pregunta": "En la ley dada a Israel, ¿con qué horada el amo la oreja del siervo hebreo que no quiere salir libre?",
+   "explicacion": "Se hacía junto a la puerta o al poste.",
+   "verificar": [
+    {
+     "ref": "21:6",
+     "contiene": [
+      "su amo le horadará la oreja con lesna"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "lesna",
+    "con lesna",
+    "una lesna",
+    "con una lesna",
+    "la lesna"
+   ],
+   "mostrar": "Con lesna"
+  },
+  {
+   "id": "EX21-D02",
+   "dif": "dificil",
+   "ref": "Éx 21:6",
+   "pregunta": "En la ley dada a Israel, ¿ante quiénes lleva el amo al siervo hebreo que decide quedarse con él?",
+   "explicacion": "El siervo ha declarado que ama a su señor y a su familia.",
+   "verificar": [
+    {
+     "ref": "21:6",
+     "contiene": [
+      "entonces su amo lo llevará ante los jueces"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ante los jueces",
+    "Ante los sacerdotes",
+    "Ante los ancianos",
+    "Ante los testigos"
+   ]
+  },
+  {
+   "id": "EX21-D03",
+   "dif": "dificil",
+   "ref": "Éx 21:14",
+   "pregunta": "En la ley dada a Israel, ¿de dónde se quitará al que mató con alevosía, para que muera?",
+   "explicacion": "Ni siquiera ese lugar lo libraba.",
+   "verificar": [
+    {
+     "ref": "21:14",
+     "contiene": [
+      "de mi altar lo quitarás para que muera"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "del altar",
+    "altar",
+    "el altar",
+    "de mi altar",
+    "mi altar",
+    "del altar de jehova",
+    "de su altar",
+    "altar de jehova"
+   ],
+   "mostrar": "Del altar de Jehová"
+  },
+  {
+   "id": "EX21-D04",
+   "dif": "dificil",
+   "ref": "Éx 21:16",
+   "pregunta": "En la ley dada a Israel, morirá el que robe a una persona y la venda. ¿En qué otro caso morirá el que la robó?",
+   "explicacion": "No hacía falta que llegara a venderla.",
+   "verificar": [
+    {
+     "ref": "21:16",
+     "contiene": [
+      "o si fuere hallada en sus manos, morirá"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Si la persona es hallada en sus manos",
+    "Si la persona era un anciano",
+    "Si la persona era su pariente",
+    "Si la persona fue robada de noche"
+   ]
+  },
+  {
+   "id": "EX21-D05",
+   "dif": "dificil",
+   "ref": "Éx 21:18",
+   "pregunta": "En la ley sobre el israelita que hiere a su prójimo en una riña y lo deja en cama, ¿con qué lo hiere?",
+   "explicacion": "El caso trata de un herido que no llega a morir.",
+   "verificar": [
+    {
+     "ref": "21:18",
+     "contiene": [
+      "uno hiriere a su prójimo con piedra o con el puño"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con piedra o con el puño",
+    "Con espada o con lanza",
+    "Con palo o con cuerda",
+    "Con hierro o con fuego"
+   ]
+  },
+  {
+   "id": "EX21-D06",
+   "dif": "dificil",
+   "ref": "Éx 21:19",
+   "pregunta": "El herido en una riña cae en cama y luego se levanta. Según la ley, ¿sobre qué debe andar fuera para que quien lo hirió sea absuelto?",
+   "explicacion": "Aun absuelto, el agresor debe compensarle.",
+   "verificar": [
+    {
+     "ref": "21:19",
+     "contiene": [
+      "se levantare y anduviere fuera sobre su báculo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "su baculo",
+    "baculo",
+    "sobre su baculo",
+    "el baculo",
+    "un baculo",
+    "baston",
+    "su baston",
+    "sobre su baston"
+   ],
+   "mostrar": "Sobre su báculo"
+  },
+  {
+   "id": "EX21-D07",
+   "dif": "dificil",
+   "ref": "Éx 21:25",
+   "pregunta": "¿Cuál de estos pagos aparece en la ley que manda pagar «vida por vida» y «ojo por ojo»?",
+   "explicacion": "La lista termina hablando de heridas y golpes.",
+   "verificar": [
+    {
+     "ref": "21:25",
+     "contiene": [
+      "quemadura por quemadura, herida por herida, golpe por golpe"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Quemadura por quemadura",
+    "Hueso por hueso",
+    "Oreja por oreja",
+    "Dedo por dedo"
+   ]
+  },
+  {
+   "id": "EX21-D08",
+   "dif": "dificil",
+   "ref": "Éx 21:28",
+   "pregunta": "Un buey que nunca había acorneado mata a una persona. ¿Qué dice la ley dada a Israel sobre su dueño?",
+   "explicacion": "No se le culpa, aunque se queda sin el animal.",
+   "verificar": [
+    {
+     "ref": "21:28",
+     "contiene": [
+      "mas el dueño del buey será absuelto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Será absuelto",
+    "Será azotado",
+    "Pagará cien siclos",
+    "Perderá su campo"
+   ]
+  },
+  {
+   "id": "EX21-D09",
+   "dif": "dificil",
+   "ref": "Éx 21:30",
+   "pregunta": "Un buey peligroso mata a alguien, y a su dueño se le impone un precio. Según la ley, ¿qué rescata al pagarlo?",
+   "explicacion": "Debía dar todo lo que le fuera impuesto.",
+   "verificar": [
+    {
+     "ref": "21:30",
+     "contiene": [
+      "dará por el rescate de su persona cuanto le fuere impuesto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su propia persona",
+    "El buey que mató",
+    "El campo de su familia",
+    "A su hijo primogénito"
+   ]
+  },
+  {
+   "id": "EX21-D10",
+   "dif": "dificil",
+   "ref": "Éx 21:32",
+   "pregunta": "En la ley dada a Israel, ¿cuántos siclos de plata paga el dueño de un buey que acornea a un siervo o a una sierva?",
+   "explicacion": "La cantidad es la misma por el siervo que por la sierva.",
+   "verificar": [
+    {
+     "ref": "21:32",
+     "contiene": [
+      "pagará su dueño treinta siclos de plata"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "treinta",
+    "30",
+    "treinta siclos",
+    "30 siclos",
+    "treinta siclos de plata",
+    "30 siclos de plata"
+   ],
+   "mostrar": "Treinta"
+  },
+  {
+   "id": "EX21-D11",
+   "dif": "dificil",
+   "ref": "Éx 21:33",
+   "pregunta": "¿Qué dos animales menciona la ley al hablar de los que caen en un pozo o cisterna sin cubrir?",
+   "explicacion": "Eran animales de trabajo y de carga.",
+   "verificar": [
+    {
+     "ref": "21:33",
+     "contiene": [
+      "no la cubriere, y cayere allí buey o asno"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "buey asno",
+    "buey y asno",
+    "buey o asno",
+    "un buey y un asno",
+    "un buey o un asno",
+    "el buey y el asno"
+   ],
+   "mostrar": "Buey y asno",
+   "conjunto": true
+  },
+  {
+   "id": "EX21-D12",
+   "dif": "dificil",
+   "ref": "Éx 21:34",
+   "pregunta": "Un animal ajeno muere al caer en una cisterna sin cubrir. Resuelto el caso según la ley dada a Israel, ¿de quién será el animal muerto?",
+   "explicacion": "Lo recibe después de resarcir al otro.",
+   "verificar": [
+    {
+     "ref": "21:34",
+     "contiene": [
+      "resarciendo a su dueño, y lo que fue muerto será suyo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Del dueño de la cisterna",
+    "Del dueño del animal",
+    "De los jueces del pueblo",
+    "De los pobres del lugar"
+   ]
+  },
+  {
+   "id": "EX21-D13",
+   "dif": "dificil",
+   "ref": "Éx 21:35",
+   "pregunta": "Un buey que no tenía fama de acorneador mata al buey de otro israelita. ¿Qué manda la ley hacer con el buey muerto?",
+   "explicacion": "Ninguno de los dos carga solo con la pérdida.",
+   "verificar": [
+    {
+     "ref": "21:35",
+     "contiene": [
+      "y también partirán el buey muerto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Partirlo entre los dos dueños",
+    "Dejarlo entero a su dueño",
+    "Quemarlo fuera del campamento",
+    "Darlo entero al dueño del vivo"
+   ]
+  },
+  {
+   "id": "EX21-D14",
+   "dif": "dificil",
+   "ref": "Éx 21:36",
+   "pregunta": "Un buey con fama de acorneador, que su dueño no guardó, mata al buey de otro israelita. ¿Qué debe pagar el dueño según la ley?",
+   "explicacion": "A cambio se queda con el animal muerto.",
+   "verificar": [
+    {
+     "ref": "21:36",
+     "contiene": [
+      "pagará buey por buey, y el buey muerto será suyo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Buey por buey",
+    "Dos bueyes por uno",
+    "Cuatro bueyes por uno",
+    "Cinco bueyes por uno"
+   ]
+  }
+ ]
+}

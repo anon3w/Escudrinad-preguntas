@@ -1,0 +1,655 @@
+{
+ "libro": "Éxodo",
+ "nivel": "Éxodo 22",
+ "titulo": "Leyes de restitución y justicia",
+ "capitulos": [
+  22
+ ],
+ "preguntas": [
+  {
+   "id": "EX22-F01",
+   "dif": "facil",
+   "ref": "Éx 22:1",
+   "pregunta": "En la ley dada a Israel, ¿cuántos bueyes paga el que hurta un buey y lo degüella o lo vende?",
+   "explicacion": "Por la oveja se paga un número distinto.",
+   "verificar": [
+    {
+     "ref": "22:1",
+     "contiene": [
+      "por aquel buey pagará cinco bueyes"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cinco",
+    "5",
+    "cinco bueyes",
+    "5 bueyes"
+   ],
+   "mostrar": "Cinco"
+  },
+  {
+   "id": "EX22-F02",
+   "dif": "facil",
+   "ref": "Éx 22:4",
+   "pregunta": "En la ley dada a Israel, ¿cuánto paga el ladrón a quien le hallan vivo en la mano el animal que hurtó?",
+   "explicacion": "La regla vale para buey, asno u oveja.",
+   "verificar": [
+    {
+     "ref": "22:4",
+     "contiene": [
+      "vivo, sea buey o asno u oveja, pagará el doble"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El doble",
+    "El triple",
+    "La mitad",
+    "Siete veces más"
+   ]
+  },
+  {
+   "id": "EX22-F03",
+   "dif": "facil",
+   "ref": "Éx 22:5",
+   "pregunta": "Un israelita mete su bestia a pastar en campo de otro. Según la ley, ¿con qué debe pagar?",
+   "explicacion": "No bastaba con dar cualquier fruto.",
+   "verificar": [
+    {
+     "ref": "22:5",
+     "contiene": [
+      "de lo mejor de su campo y de lo mejor de su viña pagará"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con lo mejor de su campo y de su viña",
+    "Con la bestia que entró en el campo",
+    "Con la plata que fijen los jueces",
+    "Con el trabajo de sus siervos"
+   ]
+  },
+  {
+   "id": "EX22-F04",
+   "dif": "facil",
+   "ref": "Éx 22:6",
+   "pregunta": "En la ley dada a Israel, ¿quién paga cuando un fuego quema las mieses de otro?",
+   "explicacion": "También responde si se quema el campo.",
+   "verificar": [
+    {
+     "ref": "22:6",
+     "contiene": [
+      "el que encendió el fuego pagará lo quemado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El que encendió el fuego",
+    "El dueño de las mieses",
+    "Los vecinos del lugar",
+    "Los que no lo apagaron"
+   ]
+  },
+  {
+   "id": "EX22-F05",
+   "dif": "facil",
+   "ref": "Éx 22:12",
+   "pregunta": "A un israelita le hurtan el buey que su prójimo le había dado a guardar. ¿Qué debe hacer según la ley?",
+   "explicacion": "Es distinto del caso en que el animal muere sin verlo nadie.",
+   "verificar": [
+    {
+     "ref": "22:12",
+     "contiene": [
+      "si le hubiere sido hurtado, resarcirá a su dueño"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Resarcir al dueño",
+    "Buscar al ladrón siete días",
+    "Ofrecer un sacrificio",
+    "Servir al dueño un año"
+   ]
+  },
+  {
+   "id": "EX22-F06",
+   "dif": "facil",
+   "ref": "Éx 22:15",
+   "pregunta": "Una bestia prestada queda estropeada o muerta. Según la ley dada a Israel, ¿en qué caso no la paga el que la tomó prestada?",
+   "explicacion": "La ley atiende a dónde estaba el dueño.",
+   "verificar": [
+    {
+     "ref": "22:15",
+     "contiene": [
+      "Si el dueño estaba presente no la pagará"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Si el dueño estaba presente",
+    "Si la bestia era vieja",
+    "Si la tuvo un solo día",
+    "Si el dueño era su hermano"
+   ]
+  },
+  {
+   "id": "EX22-F07",
+   "dif": "facil",
+   "ref": "Éx 22:20",
+   "pregunta": "En la ley dada a Israel, ¿a quién solamente se puede ofrecer sacrificio?",
+   "explicacion": "Ofrecerlo a otros dioses se castigaba con la muerte.",
+   "verificar": [
+    {
+     "ref": "22:20",
+     "contiene": [
+      "sacrificio a dioses excepto solamente a Jehová"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jehova",
+    "a jehova",
+    "dios",
+    "a dios",
+    "jehova dios",
+    "a jehova dios",
+    "el senor",
+    "al senor",
+    "solamente a jehova"
+   ],
+   "mostrar": "A Jehová"
+  },
+  {
+   "id": "EX22-F08",
+   "dif": "facil",
+   "ref": "Éx 22:21",
+   "pregunta": "¿A quién prohíbe la ley engañar y angustiar, recordando a los israelitas lo que ellos mismos fueron en Egipto?",
+   "explicacion": "El recuerdo de su propia historia debía guiarlos.",
+   "verificar": [
+    {
+     "ref": "22:21",
+     "contiene": [
+      "al extranjero no engañarás ni angustiarás"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "al extranjero",
+    "extranjero",
+    "el extranjero",
+    "extranjeros",
+    "los extranjeros",
+    "a los extranjeros"
+   ],
+   "mostrar": "Al extranjero"
+  },
+  {
+   "id": "EX22-F09",
+   "dif": "facil",
+   "ref": "Éx 22:22",
+   "pregunta": "Jehová advierte a Israel que, si aflige a estas personas y ellas claman, él oirá su clamor. ¿A quiénes prohíbe afligir?",
+   "explicacion": "Jehová anuncia que se encenderá su furor contra quien lo haga.",
+   "verificar": [
+    {
+     "ref": "22:22",
+     "contiene": [
+      "A ninguna viuda ni huérfano afligiréis"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A viudas y huérfanos",
+    "A ciegos y cojos",
+    "A ancianos y enfermos",
+    "A siervos y jornaleros"
+   ]
+  },
+  {
+   "id": "EX22-F10",
+   "dif": "facil",
+   "ref": "Éx 22:25",
+   "pregunta": "En la ley dada a Israel, ¿qué no se debe imponer al pobre del pueblo cuando se le presta dinero?",
+   "explicacion": "El préstamo no debía servir para aprovecharse de él.",
+   "verificar": [
+    {
+     "ref": "22:25",
+     "contiene": [
+      "ni le impondrás usura"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "usura",
+    "la usura",
+    "interes",
+    "intereses"
+   ],
+   "mostrar": "Usura"
+  },
+  {
+   "id": "EX22-F11",
+   "dif": "facil",
+   "ref": "Éx 22:26",
+   "pregunta": "En la ley dada a Israel, ¿cuándo se debe devolver el vestido que se tomó en prenda al prójimo?",
+   "explicacion": "Era lo único que tenía para cubrirse al dormir.",
+   "verificar": [
+    {
+     "ref": "22:26",
+     "contiene": [
+      "a la puesta del sol se lo devolverás"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A la puesta del sol",
+    "Al séptimo día",
+    "Al salir el sol",
+    "Al terminar el mes"
+   ]
+  },
+  {
+   "id": "EX22-F12",
+   "dif": "facil",
+   "ref": "Éx 22:28",
+   "pregunta": "En la ley dada a Israel, ¿a quién se prohíbe maldecir?",
+   "explicacion": "El mismo versículo prohíbe también injuriar.",
+   "verificar": [
+    {
+     "ref": "22:28",
+     "contiene": [
+      "ni maldecirás al príncipe de tu pueblo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al príncipe del pueblo",
+    "Al sacerdote del altar",
+    "Al anciano de la ciudad",
+    "Al jefe del ejército"
+   ]
+  },
+  {
+   "id": "EX22-F13",
+   "dif": "facil",
+   "ref": "Éx 22:29",
+   "pregunta": "En la ley dada a Israel, ¿cuál de los hijos pide Jehová que le den?",
+   "explicacion": "También pide el del ganado.",
+   "verificar": [
+    {
+     "ref": "22:29",
+     "contiene": [
+      "Me darás el primogénito de tus hijos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "el primogenito",
+    "primogenito",
+    "al primogenito",
+    "el primero",
+    "el hijo primogenito",
+    "el mayor"
+   ],
+   "mostrar": "El primogénito"
+  },
+  {
+   "id": "EX22-F14",
+   "dif": "facil",
+   "ref": "Éx 22:31",
+   "pregunta": "En la ley dada a Israel, ¿a qué animales se echa la carne destrozada por las fieras en el campo?",
+   "explicacion": "El pueblo no debía comerla.",
+   "verificar": [
+    {
+     "ref": "22:31",
+     "contiene": [
+      "a los perros la echaréis"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "a los perros",
+    "perros",
+    "los perros",
+    "al perro",
+    "perro"
+   ],
+   "mostrar": "A los perros"
+  },
+  {
+   "id": "EX22-D01",
+   "dif": "dificil",
+   "ref": "Éx 22:1",
+   "pregunta": "En la ley dada a Israel, ¿cuántas ovejas paga el que hurta una oveja y la degüella o la vende?",
+   "explicacion": "Por el buey se paga un número distinto.",
+   "verificar": [
+    {
+     "ref": "22:1",
+     "contiene": [
+      "y por aquella oveja cuatro ovejas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cuatro",
+    "4",
+    "cuatro ovejas",
+    "4 ovejas"
+   ],
+   "mostrar": "Cuatro"
+  },
+  {
+   "id": "EX22-D02",
+   "dif": "dificil",
+   "ref": "Éx 22:3",
+   "pregunta": "En la ley dada a Israel, ¿de qué será reo el que mata a un ladrón que forzaba una casa, si era de día?",
+   "explicacion": "Si no era de día, no se le culpaba.",
+   "verificar": [
+    {
+     "ref": "22:3",
+     "contiene": [
+      "si fuere de día, el autor de la muerte será reo de homicidio"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "homicidio",
+    "de homicidio",
+    "del homicidio"
+   ],
+   "mostrar": "De homicidio"
+  },
+  {
+   "id": "EX22-D03",
+   "dif": "dificil",
+   "ref": "Éx 22:3",
+   "pregunta": "En la ley dada a Israel, ¿qué se hará con el ladrón que no tiene con qué restituir?",
+   "explicacion": "Lo normal era que hiciera completa restitución.",
+   "verificar": [
+    {
+     "ref": "22:3",
+     "contiene": [
+      "si no tuviere con qué, será vendido por su hurto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Será vendido por su hurto",
+    "Será apedreado por el pueblo",
+    "Será echado de la tierra",
+    "Será azotado ante los jueces"
+   ]
+  },
+  {
+   "id": "EX22-D04",
+   "dif": "dificil",
+   "ref": "Éx 22:6",
+   "pregunta": "En la ley sobre el fuego que se extiende y quema las mieses de otro, ¿qué se estaba quemando al principio?",
+   "explicacion": "El daño alcanza a las mieses amontonadas o en pie.",
+   "verificar": [
+    {
+     "ref": "22:6",
+     "contiene": [
+      "al quemar espinos quemare mieses amontonadas o en pie"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "espinos",
+    "los espinos",
+    "unos espinos"
+   ],
+   "mostrar": "Espinos"
+  },
+  {
+   "id": "EX22-D05",
+   "dif": "dificil",
+   "ref": "Éx 22:7",
+   "pregunta": "¿Qué bienes menciona la ley al hablar de lo que se da a guardar al prójimo y es hurtado de su casa?",
+   "explicacion": "Si aparecía el ladrón, pagaba el doble.",
+   "verificar": [
+    {
+     "ref": "22:7",
+     "contiene": [
+      "diere a su prójimo plata o alhajas a guardar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Plata o alhajas",
+    "Vino o aceite",
+    "Trigo o cebada",
+    "Lino o púrpura"
+   ]
+  },
+  {
+   "id": "EX22-D06",
+   "dif": "dificil",
+   "ref": "Éx 22:8",
+   "pregunta": "Hurtan de una casa bienes ajenos que se guardaban allí, y el ladrón no aparece. Según la ley, ¿ante quiénes será presentado el dueño de la casa?",
+   "explicacion": "Se quería ver si él mismo los había tomado.",
+   "verificar": [
+    {
+     "ref": "22:8",
+     "contiene": [
+      "el dueño de la casa será presentado a los jueces"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "los jueces",
+    "jueces",
+    "ante los jueces",
+    "a los jueces"
+   ],
+   "mostrar": "Ante los jueces"
+  },
+  {
+   "id": "EX22-D07",
+   "dif": "dificil",
+   "ref": "Éx 22:10-11",
+   "pregunta": "Un animal dado a guardar muere sin que nadie lo vea. Según la ley dada a Israel, ¿qué habrá entre el dueño y el que lo guardaba?",
+   "explicacion": "El dueño lo aceptaba y el otro no pagaba.",
+   "verificar": [
+    {
+     "ref": "22:10-11",
+     "contiene": [
+      "juramento de Jehová habrá entre ambos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Juramento de Jehová",
+    "Reparto del animal",
+    "Pago del doble",
+    "Pleito de siete días"
+   ]
+  },
+  {
+   "id": "EX22-D08",
+   "dif": "dificil",
+   "ref": "Éx 22:13",
+   "pregunta": "Una fiera arrebata un animal dado a guardar. Según la ley dada a Israel, ¿qué debe traer al dueño el que lo guardaba?",
+   "explicacion": "Así no pagaba lo arrebatado.",
+   "verificar": [
+    {
+     "ref": "22:13",
+     "contiene": [
+      "arrebatado por fiera, le traerá testimonio"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Testimonio",
+    "Otro animal",
+    "Plata",
+    "Una ofrenda"
+   ]
+  },
+  {
+   "id": "EX22-D09",
+   "dif": "dificil",
+   "ref": "Éx 22:25",
+   "pregunta": "En la ley dada a Israel, ¿como quién no debe portarse el que presta dinero al pobre?",
+   "explicacion": "El pobre pertenece al pueblo de Jehová.",
+   "verificar": [
+    {
+     "ref": "22:25",
+     "contiene": [
+      "no te portarás con él como logrero"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como logrero",
+    "Como fiador",
+    "Como siervo",
+    "Como juez"
+   ]
+  },
+  {
+   "id": "EX22-D10",
+   "dif": "dificil",
+   "ref": "Éx 22:27",
+   "pregunta": "Jehová dice que oirá al prójimo que clame por el vestido que dio en prenda. ¿Qué razón da?",
+   "explicacion": "Ese vestido era lo único que tenía para cubrir su cuerpo.",
+   "verificar": [
+    {
+     "ref": "22:27",
+     "contiene": [
+      "yo le oiré, porque soy misericordioso"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que es misericordioso",
+    "Que es celoso",
+    "Que es santo",
+    "Que es eterno"
+   ]
+  },
+  {
+   "id": "EX22-D11",
+   "dif": "dificil",
+   "ref": "Éx 22:28",
+   "pregunta": "En la ley dada a Israel, ¿a quiénes se prohíbe injuriar?",
+   "explicacion": "El mismo versículo habla de otra autoridad del pueblo.",
+   "verificar": [
+    {
+     "ref": "22:28",
+     "contiene": [
+      "No injuriarás a los jueces"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los jueces",
+    "A los pastores",
+    "A los mercaderes",
+    "A los labradores"
+   ]
+  },
+  {
+   "id": "EX22-D12",
+   "dif": "dificil",
+   "ref": "Éx 22:29",
+   "pregunta": "En la ley dada a Israel, ¿de qué dos cosas no se debe demorar la primicia?",
+   "explicacion": "Había que entregarla a tiempo.",
+   "verificar": [
+    {
+     "ref": "22:29",
+     "contiene": [
+      "No demorarás la primicia de tu cosecha ni de tu lagar"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cosecha lagar",
+    "cosecha y lagar",
+    "la cosecha y el lagar",
+    "de la cosecha y del lagar",
+    "de la cosecha y el lagar",
+    "de tu cosecha y de tu lagar",
+    "su cosecha y su lagar"
+   ],
+   "mostrar": "La cosecha y el lagar",
+   "conjunto": true
+  },
+  {
+   "id": "EX22-D13",
+   "dif": "dificil",
+   "ref": "Éx 22:30",
+   "pregunta": "En la ley dada a Israel, ¿en qué día de vida se da a Jehová la primera cría del buey y de la oveja?",
+   "explicacion": "Antes permanecía con su madre.",
+   "verificar": [
+    {
+     "ref": "22:30",
+     "contiene": [
+      "y al octavo día me lo darás"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "octavo",
+    "el octavo",
+    "al octavo",
+    "octavo dia",
+    "el octavo dia",
+    "al octavo dia",
+    "8",
+    "dia 8",
+    "el dia octavo"
+   ],
+   "mostrar": "Al octavo día"
+  },
+  {
+   "id": "EX22-D14",
+   "dif": "dificil",
+   "ref": "Éx 22:31",
+   "pregunta": "En la ley sobre la carne destrozada por las fieras, ¿qué dice Jehová que le serán los israelitas?",
+   "explicacion": "Justo después les prohíbe comer esa carne.",
+   "verificar": [
+    {
+     "ref": "22:31",
+     "contiene": [
+      "Y me seréis varones santos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Varones santos",
+    "Varones fuertes",
+    "Varones sabios",
+    "Varones justos"
+   ]
+  }
+ ]
+}

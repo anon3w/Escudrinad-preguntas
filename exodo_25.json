@@ -1,0 +1,838 @@
+{
+ "libro": "Éxodo",
+ "nivel": "Éxodo 25",
+ "titulo": "El arca, la mesa y el candelero",
+ "capitulos": [
+  25
+ ],
+ "preguntas": [
+  {
+   "id": "EX25-F01",
+   "dif": "facil",
+   "ref": "Éx 25:2",
+   "pregunta": "¿De quiénes había de tomarse la ofrenda para Jehová?",
+   "explicacion": "La ofrenda era voluntaria.",
+   "verificar": [
+    {
+     "ref": "25:2",
+     "contiene": [
+      "de todo varón que la diere de su voluntad, de corazón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De todo el que la diere de corazón",
+    "De todo varón mayor de veinte años",
+    "De los ancianos de cada tribu",
+    "De los primogénitos de cada casa"
+   ]
+  },
+  {
+   "id": "EX25-F02",
+   "dif": "facil",
+   "ref": "Éx 25:3",
+   "pregunta": "¿Qué metales se pedían en la ofrenda para Jehová?",
+   "explicacion": "También se pedían telas, pieles y madera.",
+   "verificar": [
+    {
+     "ref": "25:3",
+     "contiene": [
+      "oro, plata, cobre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Oro, plata y cobre",
+    "Oro, plata y hierro",
+    "Oro, cobre y estaño",
+    "Plata, hierro y plomo"
+   ]
+  },
+  {
+   "id": "EX25-F03",
+   "dif": "facil",
+   "ref": "Éx 25:4",
+   "pregunta": "¿Pelo de qué animales se pedía en la ofrenda para Jehová?",
+   "explicacion": "Se nombra después del lino fino.",
+   "verificar": [
+    {
+     "ref": "25:4",
+     "contiene": [
+      "lino fino, pelo de cabras"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De cabras",
+    "De camellos",
+    "De ovejas",
+    "De bueyes"
+   ]
+  },
+  {
+   "id": "EX25-F04",
+   "dif": "facil",
+   "ref": "Éx 25:6",
+   "pregunta": "¿Para qué se pedía aceite en la ofrenda para Jehová?",
+   "explicacion": "Las especias eran para la unción y el incienso.",
+   "verificar": [
+    {
+     "ref": "25:6",
+     "contiene": [
+      "aceite para el alumbrado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para el alumbrado",
+    "Para la comida de los sacerdotes",
+    "Para sanar a los enfermos",
+    "Para amasar los panes"
+   ]
+  },
+  {
+   "id": "EX25-F05",
+   "dif": "facil",
+   "ref": "Éx 25:8",
+   "pregunta": "¿Qué mandó Jehová que le hiciesen para habitar en medio de Israel?",
+   "explicacion": "Jehová mostraría a Moisés el diseño.",
+   "verificar": [
+    {
+     "ref": "25:8",
+     "contiene": [
+      "harán un santuario para mí, y habitaré en medio de ellos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "santuario",
+    "un santuario",
+    "el santuario",
+    "tabernaculo",
+    "un tabernaculo",
+    "el tabernaculo"
+   ],
+   "mostrar": "Un santuario"
+  },
+  {
+   "id": "EX25-F06",
+   "dif": "facil",
+   "ref": "Éx 25:10",
+   "pregunta": "¿De qué madera se harían el arca, la mesa y sus varas?",
+   "explicacion": "Esa madera estaba entre las ofrendas pedidas.",
+   "verificar": [
+    {
+     "ref": "25:10",
+     "contiene": [
+      "un arca de madera de acacia"
+     ]
+    },
+    {
+     "ref": "25:23",
+     "contiene": [
+      "una mesa de madera de acacia"
+     ]
+    },
+    {
+     "ref": "25:28",
+     "contiene": [
+      "Harás las varas de madera de acacia"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "acacia",
+    "de acacia",
+    "madera de acacia",
+    "de madera de acacia",
+    "la acacia"
+   ],
+   "mostrar": "De acacia"
+  },
+  {
+   "id": "EX25-F07",
+   "dif": "facil",
+   "ref": "Éx 25:11",
+   "pregunta": "¿De qué metal se cubriría el arca por dentro y por fuera?",
+   "explicacion": "Llevaría además una cornisa alrededor.",
+   "verificar": [
+    {
+     "ref": "25:11",
+     "contiene": [
+      "la cubrirás de oro puro por dentro y por fuera"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "oro",
+    "de oro",
+    "oro puro",
+    "de oro puro"
+   ],
+   "mostrar": "De oro puro"
+  },
+  {
+   "id": "EX25-F08",
+   "dif": "facil",
+   "ref": "Éx 25:12",
+   "pregunta": "¿Cuántos anillos se fundirían para el arca?",
+   "explicacion": "Irían repartidos a un lado y al otro.",
+   "verificar": [
+    {
+     "ref": "25:12",
+     "contiene": [
+      "Fundirás para ella cuatro anillos de oro"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cuatro",
+    "4",
+    "cuatro anillos",
+    "4 anillos"
+   ],
+   "mostrar": "Cuatro"
+  },
+  {
+   "id": "EX25-F09",
+   "dif": "facil",
+   "ref": "Éx 25:14",
+   "pregunta": "¿Para qué se meterían unas varas por los anillos del arca?",
+   "explicacion": "Las varas irían a los lados.",
+   "verificar": [
+    {
+     "ref": "25:14",
+     "contiene": [
+      "para llevar el arca con ellas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para llevar el arca",
+    "Para cerrar el arca",
+    "Para adornar el arca",
+    "Para levantar su cubierta"
+   ]
+  },
+  {
+   "id": "EX25-F10",
+   "dif": "facil",
+   "ref": "Éx 25:16",
+   "pregunta": "¿Qué había de poner Moisés dentro del arca?",
+   "explicacion": "Jehová lo manda dos veces en el capítulo.",
+   "verificar": [
+    {
+     "ref": "25:16",
+     "contiene": [
+      "pondrás en el arca el testimonio que yo te daré"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El testimonio que Jehová le daría",
+    "Las piedras de ónice del efod",
+    "El aceite para el alumbrado",
+    "Las especias para el incienso"
+   ]
+  },
+  {
+   "id": "EX25-F11",
+   "dif": "facil",
+   "ref": "Éx 25:18",
+   "pregunta": "¿Cuántos querubines de oro se harían para el propiciatorio?",
+   "explicacion": "Formarían una sola pieza con el propiciatorio.",
+   "verificar": [
+    {
+     "ref": "25:18",
+     "contiene": [
+      "Harás también dos querubines de oro"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "dos",
+    "2",
+    "dos querubines",
+    "2 querubines"
+   ],
+   "mostrar": "Dos"
+  },
+  {
+   "id": "EX25-F12",
+   "dif": "facil",
+   "ref": "Éx 25:20",
+   "pregunta": "¿Con qué cubrirían los querubines el propiciatorio?",
+   "explicacion": "Las extenderían por encima.",
+   "verificar": [
+    {
+     "ref": "25:20",
+     "contiene": [
+      "cubriendo con sus alas el propiciatorio"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "con sus alas",
+    "sus alas",
+    "alas",
+    "las alas",
+    "con las alas",
+    "con alas"
+   ],
+   "mostrar": "Con sus alas"
+  },
+  {
+   "id": "EX25-F13",
+   "dif": "facil",
+   "ref": "Éx 25:21",
+   "pregunta": "¿Dónde se pondría el propiciatorio?",
+   "explicacion": "Era de oro fino.",
+   "verificar": [
+    {
+     "ref": "25:21",
+     "contiene": [
+      "pondrás el propiciatorio encima del arca"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Encima del arca",
+    "Encima de la mesa",
+    "Delante del candelero",
+    "Debajo de la mesa"
+   ]
+  },
+  {
+   "id": "EX25-F14",
+   "dif": "facil",
+   "ref": "Éx 25:22",
+   "pregunta": "¿Desde dónde hablaría Jehová con Moisés?",
+   "explicacion": "Le daría allí los mandatos para los hijos de Israel.",
+   "verificar": [
+    {
+     "ref": "25:22",
+     "contiene": [
+      "hablaré contigo de sobre el propiciatorio"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De sobre el propiciatorio",
+    "De sobre la mesa",
+    "De junto al candelero",
+    "De la puerta del santuario"
+   ]
+  },
+  {
+   "id": "EX25-F15",
+   "dif": "facil",
+   "ref": "Éx 25:30",
+   "pregunta": "¿Qué se pondría continuamente sobre la mesa, delante de Jehová?",
+   "explicacion": "Debía estar allí siempre.",
+   "verificar": [
+    {
+     "ref": "25:30",
+     "contiene": [
+      "pondrás sobre la mesa el pan de la proposición delante de mí continuamente"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "pan",
+    "el pan",
+    "pan de la proposicion",
+    "el pan de la proposicion",
+    "panes",
+    "los panes",
+    "panes de la proposicion",
+    "los panes de la proposicion"
+   ],
+   "mostrar": "El pan de la proposición"
+  },
+  {
+   "id": "EX25-F16",
+   "dif": "facil",
+   "ref": "Éx 25:32",
+   "pregunta": "¿Cuántos brazos saldrían de los lados del candelero?",
+   "explicacion": "La mitad saldría a cada lado.",
+   "verificar": [
+    {
+     "ref": "25:32",
+     "contiene": [
+      "saldrán seis brazos de sus lados"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "seis",
+    "6",
+    "seis brazos",
+    "6 brazos"
+   ],
+   "mostrar": "Seis"
+  },
+  {
+   "id": "EX25-F17",
+   "dif": "facil",
+   "ref": "Éx 25:37",
+   "pregunta": "¿Cuántas lamparillas tendría el candelero?",
+   "explicacion": "Se encenderían para alumbrar.",
+   "verificar": [
+    {
+     "ref": "25:37",
+     "contiene": [
+      "le harás siete lamparillas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "siete",
+    "7",
+    "siete lamparillas",
+    "7 lamparillas"
+   ],
+   "mostrar": "Siete"
+  },
+  {
+   "id": "EX25-F18",
+   "dif": "facil",
+   "ref": "Éx 25:40",
+   "pregunta": "¿Dónde le fue mostrado a Moisés el modelo de los utensilios?",
+   "explicacion": "Debía hacerlos conforme a lo que vio.",
+   "verificar": [
+    {
+     "ref": "25:40",
+     "contiene": [
+      "conforme al modelo que te ha sido mostrado en el monte"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "en el monte",
+    "monte",
+    "el monte",
+    "en el monte sinai",
+    "monte sinai",
+    "el monte sinai",
+    "sinai",
+    "en el sinai"
+   ],
+   "mostrar": "En el monte"
+  },
+  {
+   "id": "EX25-D01",
+   "dif": "dificil",
+   "ref": "Éx 25:5",
+   "pregunta": "¿De qué color estarían teñidas las pieles de carneros de la ofrenda?",
+   "explicacion": "Se piden junto con otras pieles.",
+   "verificar": [
+    {
+     "ref": "25:5",
+     "contiene": [
+      "pieles de carneros teñidas de rojo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "rojo",
+    "de rojo",
+    "el rojo",
+    "color rojo",
+    "de color rojo",
+    "rojas"
+   ],
+   "mostrar": "De rojo"
+  },
+  {
+   "id": "EX25-D02",
+   "dif": "dificil",
+   "ref": "Éx 25:5",
+   "pregunta": "Además de las de carneros, ¿pieles de qué animales se pedían en la ofrenda?",
+   "explicacion": "Se nombran antes de la madera.",
+   "verificar": [
+    {
+     "ref": "25:5",
+     "contiene": [
+      "pieles de tejones"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tejones",
+    "de tejones",
+    "tejon",
+    "de tejon",
+    "los tejones"
+   ],
+   "mostrar": "De tejones"
+  },
+  {
+   "id": "EX25-D03",
+   "dif": "dificil",
+   "ref": "Éx 25:7",
+   "pregunta": "¿Qué piedras se pedían en la ofrenda, además de las de engaste?",
+   "explicacion": "Es la única piedra que se llama por su nombre en el capítulo.",
+   "verificar": [
+    {
+     "ref": "25:7",
+     "contiene": [
+      "piedras de ónice, y piedras de engaste"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De ónice",
+    "De jaspe",
+    "De zafiro",
+    "De esmeralda"
+   ]
+  },
+  {
+   "id": "EX25-D04",
+   "dif": "dificil",
+   "ref": "Éx 25:7",
+   "pregunta": "¿Para qué dos prendas eran las piedras de engaste?",
+   "explicacion": "Las piedras formaban parte de la ofrenda.",
+   "verificar": [
+    {
+     "ref": "25:7",
+     "contiene": [
+      "piedras de engaste para el efod y para el pectoral"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "efod pectoral",
+    "efod y pectoral",
+    "el efod y el pectoral",
+    "para el efod y el pectoral",
+    "para el efod y para el pectoral",
+    "el efod el pectoral"
+   ],
+   "mostrar": "El efod y el pectoral",
+   "conjunto": true
+  },
+  {
+   "id": "EX25-D05",
+   "dif": "dificil",
+   "ref": "Éx 25:10",
+   "pregunta": "¿Qué longitud tendría el arca?",
+   "explicacion": "Era mayor que su anchura y su altura.",
+   "verificar": [
+    {
+     "ref": "25:10",
+     "contiene": [
+      "cuya longitud será de dos codos y medio"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Dos codos y medio",
+    "Un codo y medio",
+    "Tres codos y medio",
+    "Cuatro codos y medio"
+   ]
+  },
+  {
+   "id": "EX25-D06",
+   "dif": "dificil",
+   "ref": "Éx 25:15",
+   "pregunta": "¿Qué se manda sobre las varas del arca una vez puestas en los anillos?",
+   "explicacion": "Debían quedar siempre en su sitio.",
+   "verificar": [
+    {
+     "ref": "25:15",
+     "contiene": [
+      "Las varas quedarán en los anillos del arca; no se quitarán de ella"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que no se quiten",
+    "Que se cubran con un velo",
+    "Que se guarden cada noche",
+    "Que solo las toque Aarón"
+   ]
+  },
+  {
+   "id": "EX25-D07",
+   "dif": "dificil",
+   "ref": "Éx 25:17",
+   "pregunta": "¿Qué objeto tendría la misma longitud y anchura que el arca?",
+   "explicacion": "Las dos medidas coinciden exactamente.",
+   "verificar": [
+    {
+     "ref": "25:17",
+     "contiene": [
+      "un propiciatorio de oro fino, cuya longitud será de dos codos y medio, y su anchura de codo y medio"
+     ]
+    },
+    {
+     "ref": "25:10",
+     "contiene": [
+      "cuya longitud será de dos codos y medio, su anchura de codo y medio"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El propiciatorio",
+    "La mesa",
+    "El candelero",
+    "El pectoral"
+   ]
+  },
+  {
+   "id": "EX25-D08",
+   "dif": "dificil",
+   "ref": "Éx 25:20",
+   "pregunta": "¿Hacia dónde mirarían los rostros de los querubines?",
+   "explicacion": "Estarían el uno enfrente del otro.",
+   "verificar": [
+    {
+     "ref": "25:20",
+     "contiene": [
+      "mirando al propiciatorio los rostros de los querubines"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hacia el propiciatorio",
+    "Hacia el cielo",
+    "Hacia la mesa",
+    "Hacia el candelero"
+   ]
+  },
+  {
+   "id": "EX25-D09",
+   "dif": "dificil",
+   "ref": "Éx 25:23",
+   "pregunta": "¿Qué longitud tendría la mesa?",
+   "explicacion": "La anchura era la mitad.",
+   "verificar": [
+    {
+     "ref": "25:23",
+     "contiene": [
+      "su longitud será de dos codos, y de un codo su anchura"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Dos codos",
+    "Tres codos",
+    "Cuatro codos",
+    "Cinco codos"
+   ]
+  },
+  {
+   "id": "EX25-D10",
+   "dif": "dificil",
+   "ref": "Éx 25:25",
+   "pregunta": "¿Qué anchura tendría la moldura de alrededor de la mesa?",
+   "explicacion": "La moldura llevaría su propia cornisa.",
+   "verificar": [
+    {
+     "ref": "25:25",
+     "contiene": [
+      "una moldura alrededor, de un palmo menor de anchura"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un palmo menor",
+    "Un codo y medio",
+    "Medio codo",
+    "Dos palmos"
+   ]
+  },
+  {
+   "id": "EX25-D11",
+   "dif": "dificil",
+   "ref": "Éx 25:29",
+   "pregunta": "¿Qué utensilios se harían para la mesa?",
+   "explicacion": "Serían de oro fino.",
+   "verificar": [
+    {
+     "ref": "25:29",
+     "contiene": [
+      "sus platos, sus cucharas, sus cubiertas y sus tazones"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Platos, cucharas, cubiertas y tazones",
+    "Calderos, paletas, garfios y braseros",
+    "Ollas, cuchillos, jarros y vasos",
+    "Tenazas, hachas, cestas y copas"
+   ]
+  },
+  {
+   "id": "EX25-D12",
+   "dif": "dificil",
+   "ref": "Éx 25:31",
+   "pregunta": "¿Cómo se labrarían los querubines y el candelero?",
+   "explicacion": "El texto dice lo mismo de ambos.",
+   "verificar": [
+    {
+     "ref": "25:31",
+     "contiene": [
+      "labrado a martillo se hará el candelero"
+     ]
+    },
+    {
+     "ref": "25:18",
+     "contiene": [
+      "labrados a martillo los harás"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A martillo",
+    "A cincel",
+    "Con buril",
+    "En un molde"
+   ]
+  },
+  {
+   "id": "EX25-D13",
+   "dif": "dificil",
+   "ref": "Éx 25:33",
+   "pregunta": "¿De qué árbol sería la flor que imitarían las copas del candelero?",
+   "explicacion": "Así serían las de los brazos y las de la caña central.",
+   "verificar": [
+    {
+     "ref": "25:33",
+     "contiene": [
+      "copas en forma de flor de almendro"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "almendro",
+    "de almendro",
+    "del almendro",
+    "el almendro"
+   ],
+   "mostrar": "Del almendro"
+  },
+  {
+   "id": "EX25-D14",
+   "dif": "dificil",
+   "ref": "Éx 25:34",
+   "pregunta": "¿Cuántas copas tendría la caña central del candelero?",
+   "explicacion": "Era una más que en cada brazo.",
+   "verificar": [
+    {
+     "ref": "25:34",
+     "contiene": [
+      "en la caña central del candelero cuatro copas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cuatro",
+    "4",
+    "cuatro copas",
+    "4 copas"
+   ],
+   "mostrar": "Cuatro"
+  },
+  {
+   "id": "EX25-D15",
+   "dif": "dificil",
+   "ref": "Éx 25:37",
+   "pregunta": "¿Hacia dónde alumbrarían las lamparillas del candelero?",
+   "explicacion": "Para eso había que encenderlas.",
+   "verificar": [
+    {
+     "ref": "25:37",
+     "contiene": [
+      "para que alumbren hacia adelante"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hacia adelante",
+    "Hacia atrás",
+    "Hacia arriba",
+    "Hacia el suelo"
+   ]
+  },
+  {
+   "id": "EX25-D16",
+   "dif": "dificil",
+   "ref": "Éx 25:38",
+   "pregunta": "¿Qué utensilios de oro puro acompañarían al candelero?",
+   "explicacion": "Se nombran después de las lamparillas.",
+   "verificar": [
+    {
+     "ref": "25:38",
+     "contiene": [
+      "También sus despabiladeras y sus platillos, de oro puro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Despabiladeras y platillos",
+    "Paletas y braseros",
+    "Garfios y calderos",
+    "Incensarios y jarros"
+   ]
+  },
+  {
+   "id": "EX25-D17",
+   "dif": "dificil",
+   "ref": "Éx 25:39",
+   "pregunta": "¿Cuánto oro se usaría para el candelero con todos sus utensilios?",
+   "explicacion": "Debía ser oro fino.",
+   "verificar": [
+    {
+     "ref": "25:39",
+     "contiene": [
+      "De un talento de oro fino lo harás"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un talento",
+    "Dos talentos",
+    "Cinco talentos",
+    "Diez talentos"
+   ]
+  }
+ ]
+}

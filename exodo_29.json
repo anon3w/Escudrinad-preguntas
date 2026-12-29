@@ -1,0 +1,926 @@
+{
+ "libro": "Éxodo",
+ "nivel": "Éxodo 29",
+ "titulo": "La consagración de los sacerdotes",
+ "capitulos": [
+  29
+ ],
+ "preguntas": [
+  {
+   "id": "EX29-F01",
+   "dif": "facil",
+   "ref": "Éx 29:1",
+   "pregunta": "¿Qué animales se tomarían para consagrar a Aarón y a sus hijos?",
+   "explicacion": "Los carneros debían ser sin defecto.",
+   "verificar": [
+    {
+     "ref": "29:1",
+     "contiene": [
+      "Toma un becerro de la vacada, y dos carneros sin defecto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un becerro y dos carneros",
+    "Dos becerros y un carnero",
+    "Un becerro y dos cabritos",
+    "Dos becerros y dos palominos"
+   ]
+  },
+  {
+   "id": "EX29-F02",
+   "dif": "facil",
+   "ref": "Éx 29:2",
+   "pregunta": "¿Qué no llevarían los panes preparados para la consagración?",
+   "explicacion": "Tampoco la llevaban las tortas ni las hojaldres.",
+   "verificar": [
+    {
+     "ref": "29:2",
+     "contiene": [
+      "panes sin levadura, y tortas sin levadura amasadas con aceite"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "levadura",
+    "la levadura"
+   ],
+   "mostrar": "Levadura"
+  },
+  {
+   "id": "EX29-F03",
+   "dif": "facil",
+   "ref": "Éx 29:3",
+   "pregunta": "¿En qué se pondrían los panes, las tortas y las hojaldres para ofrecerlos?",
+   "explicacion": "Se ofrecían junto con los animales.",
+   "verificar": [
+    {
+     "ref": "29:3",
+     "contiene": [
+      "las pondrás en un canastillo, y en el canastillo las ofrecerás"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En un canastillo",
+    "En una mesa",
+    "En una vasija",
+    "En un paño de lino"
+   ]
+  },
+  {
+   "id": "EX29-F04",
+   "dif": "facil",
+   "ref": "Éx 29:4",
+   "pregunta": "¿Qué haría Moisés con Aarón y sus hijos antes de vestirlos para el sacerdocio?",
+   "explicacion": "Después venían las vestiduras y la unción.",
+   "verificar": [
+    {
+     "ref": "29:4",
+     "contiene": [
+      "llevarás a Aarón y a sus hijos a la puerta del tabernáculo de reunión, y los lavarás con agua"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lavarlos con agua",
+    "Cortarles el cabello",
+    "Cubrirlos de ceniza",
+    "Contarlos por familias"
+   ]
+  },
+  {
+   "id": "EX29-F05",
+   "dif": "facil",
+   "ref": "Éx 29:7",
+   "pregunta": "¿Qué se derramaría sobre la cabeza de Aarón?",
+   "explicacion": "Ya tenía puestas las vestiduras.",
+   "verificar": [
+    {
+     "ref": "29:7",
+     "contiene": [
+      "tomarás el aceite de la unción, y lo derramarás sobre su cabeza"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "aceite",
+    "el aceite",
+    "aceite de la uncion",
+    "el aceite de la uncion"
+   ],
+   "mostrar": "El aceite de la unción"
+  },
+  {
+   "id": "EX29-F06",
+   "dif": "facil",
+   "ref": "Éx 29:9",
+   "pregunta": "¿Por cuánto tiempo tendrían el sacerdocio Aarón y sus hijos?",
+   "explicacion": "Se dice al ceñirles el cinto.",
+   "verificar": [
+    {
+     "ref": "29:9",
+     "contiene": [
+      "tendrán el sacerdocio por derecho perpetuo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por derecho perpetuo",
+    "Por cuarenta años",
+    "Hasta entrar en Canaán",
+    "Hasta morir Moisés"
+   ]
+  },
+  {
+   "id": "EX29-F07",
+   "dif": "facil",
+   "ref": "Éx 29:10",
+   "pregunta": "¿Qué pondrían Aarón y sus hijos sobre la cabeza del becerro?",
+   "explicacion": "Harían lo mismo con cada carnero.",
+   "verificar": [
+    {
+     "ref": "29:10",
+     "contiene": [
+      "Aarón y sus hijos pondrán sus manos sobre la cabeza del becerro"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "manos",
+    "las manos",
+    "sus manos"
+   ],
+   "mostrar": "Sus manos"
+  },
+  {
+   "id": "EX29-F08",
+   "dif": "facil",
+   "ref": "Éx 29:11",
+   "pregunta": "¿Dónde se mataría el becerro de la consagración?",
+   "explicacion": "Se hacía delante de Jehová.",
+   "verificar": [
+    {
+     "ref": "29:11",
+     "contiene": [
+      "matarás el becerro delante de Jehová, a la puerta del tabernáculo de reunión"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A la puerta del tabernáculo",
+    "Al pie del monte",
+    "Junto al arca",
+    "En medio del campamento"
+   ]
+  },
+  {
+   "id": "EX29-F09",
+   "dif": "facil",
+   "ref": "Éx 29:12",
+   "pregunta": "¿Sobre qué parte del altar se pondría sangre del becerro?",
+   "explicacion": "Era solo una porción de la sangre.",
+   "verificar": [
+    {
+     "ref": "29:12",
+     "contiene": [
+      "de la sangre del becerro tomarás y pondrás sobre los cuernos del altar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sobre los cuernos",
+    "Sobre las varas",
+    "Sobre los anillos",
+    "Sobre las gradas"
+   ]
+  },
+  {
+   "id": "EX29-F10",
+   "dif": "facil",
+   "ref": "Éx 29:14",
+   "pregunta": "¿Dónde se quemarían la carne y la piel del becerro de la consagración?",
+   "explicacion": "También se quemaría allí su estiércol.",
+   "verificar": [
+    {
+     "ref": "29:14",
+     "contiene": [
+      "la carne del becerro, y su piel y su estiércol, los quemarás a fuego fuera del campamento"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Fuera del campamento",
+    "Sobre el altar",
+    "Delante del velo",
+    "Dentro del tabernáculo"
+   ]
+  },
+  {
+   "id": "EX29-F11",
+   "dif": "facil",
+   "ref": "Éx 29:18",
+   "pregunta": "En la consagración, ¿qué parte del primer carnero se quemaría sobre el altar?",
+   "explicacion": "Era un holocausto de olor grato.",
+   "verificar": [
+    {
+     "ref": "29:18",
+     "contiene": [
+      "quemarás todo el carnero sobre el altar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Todo el carnero",
+    "Solo la grosura",
+    "Solo la cabeza",
+    "Solo las piernas"
+   ]
+  },
+  {
+   "id": "EX29-F12",
+   "dif": "facil",
+   "ref": "Éx 29:20",
+   "pregunta": "¿En qué oreja de Aarón se pondría sangre del segundo carnero?",
+   "explicacion": "La sangre se ponía sobre el lóbulo.",
+   "verificar": [
+    {
+     "ref": "29:20",
+     "contiene": [
+      "la pondrás sobre el lóbulo de la oreja derecha de Aarón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "derecha",
+    "la derecha",
+    "en la derecha",
+    "oreja derecha",
+    "la oreja derecha",
+    "en la oreja derecha"
+   ],
+   "mostrar": "En la derecha"
+  },
+  {
+   "id": "EX29-F13",
+   "dif": "facil",
+   "ref": "Éx 29:29",
+   "pregunta": "¿De quiénes serían las vestiduras santas después de Aarón?",
+   "explicacion": "Con ellas serían ungidos y consagrados.",
+   "verificar": [
+    {
+     "ref": "29:29",
+     "contiene": [
+      "las vestiduras santas, que son de Aarón, serán de sus hijos después de él"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De sus hijos",
+    "De sus hermanos",
+    "De los ancianos",
+    "De los hijos de Moisés"
+   ]
+  },
+  {
+   "id": "EX29-F14",
+   "dif": "facil",
+   "ref": "Éx 29:32",
+   "pregunta": "¿Qué comerían Aarón y sus hijos junto con la carne del carnero?",
+   "explicacion": "Lo tomarían del canastillo.",
+   "verificar": [
+    {
+     "ref": "29:32",
+     "contiene": [
+      "comerán la carne del carnero, y el pan que estará en el canastillo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "pan",
+    "el pan",
+    "panes",
+    "los panes",
+    "pan sin levadura",
+    "panes sin levadura"
+   ],
+   "mostrar": "Pan"
+  },
+  {
+   "id": "EX29-F15",
+   "dif": "facil",
+   "ref": "Éx 29:34",
+   "pregunta": "¿Qué se haría con la carne de las consagraciones que sobrara hasta la mañana?",
+   "explicacion": "No debía comerse, porque era cosa santa.",
+   "verificar": [
+    {
+     "ref": "29:34",
+     "contiene": [
+      "quemarás al fuego lo que hubiere sobrado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Quemarla al fuego",
+    "Repartirla al pueblo",
+    "Enterrarla en la arena",
+    "Comerla al mediodía"
+   ]
+  },
+  {
+   "id": "EX29-F16",
+   "dif": "facil",
+   "ref": "Éx 29:35",
+   "pregunta": "¿Cuántos días duraría la consagración de Aarón y sus hijos?",
+   "explicacion": "Moisés debía hacerlo conforme a todo lo mandado.",
+   "verificar": [
+    {
+     "ref": "29:35",
+     "contiene": [
+      "por siete días los consagrarás"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "siete",
+    "7",
+    "siete dias",
+    "7 dias"
+   ],
+   "mostrar": "Siete días"
+  },
+  {
+   "id": "EX29-F17",
+   "dif": "facil",
+   "ref": "Éx 29:37",
+   "pregunta": "¿Qué ocurriría con cualquier cosa que tocara el altar santísimo?",
+   "explicacion": "Antes se hacía expiación por el altar y se ungía.",
+   "verificar": [
+    {
+     "ref": "29:37",
+     "contiene": [
+      "cualquiera cosa que tocare el altar, será santificada"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sería santificada",
+    "Sería destruida",
+    "Sería lavada",
+    "Sería vendida"
+   ]
+  },
+  {
+   "id": "EX29-F18",
+   "dif": "facil",
+   "ref": "Éx 29:38",
+   "pregunta": "¿Qué animales se ofrecerían continuamente sobre el altar cada día?",
+   "explicacion": "Formaban el holocausto continuo.",
+   "verificar": [
+    {
+     "ref": "29:38",
+     "contiene": [
+      "dos corderos de un año cada día, continuamente"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Dos corderos de un año",
+    "Dos cabritos de un año",
+    "Dos palominos",
+    "Dos bueyes"
+   ]
+  },
+  {
+   "id": "EX29-F19",
+   "dif": "facil",
+   "ref": "Éx 29:39",
+   "pregunta": "¿En qué momentos del día se ofrecería el holocausto continuo?",
+   "explicacion": "En cada momento se ofrecía un animal.",
+   "verificar": [
+    {
+     "ref": "29:39",
+     "contiene": [
+      "uno de los corderos por la mañana, y el otro cordero ofrecerás a la caída de la tarde"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por la mañana y a la caída de la tarde",
+    "A mediodía y a medianoche",
+    "Al amanecer y a mediodía",
+    "A media tarde y a medianoche"
+   ]
+  },
+  {
+   "id": "EX29-F20",
+   "dif": "facil",
+   "ref": "Éx 29:45",
+   "pregunta": "¿Dónde dice Jehová que habitaría?",
+   "explicacion": "También promete ser su Dios.",
+   "verificar": [
+    {
+     "ref": "29:45",
+     "contiene": [
+      "habitaré entre los hijos de Israel, y seré su Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Entre los hijos de Israel",
+    "En la cumbre del monte",
+    "En la tierra de Canaán",
+    "En las ciudades de los reyes"
+   ]
+  },
+  {
+   "id": "EX29-F21",
+   "dif": "facil",
+   "ref": "Éx 29:46",
+   "pregunta": "¿De qué tierra había sacado Jehová a los hijos de Israel?",
+   "explicacion": "Por ello conocerían que él es Jehová su Dios.",
+   "verificar": [
+    {
+     "ref": "29:46",
+     "contiene": [
+      "los saqué de la tierra de Egipto"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "egipto",
+    "de egipto",
+    "la tierra de egipto",
+    "de la tierra de egipto"
+   ],
+   "mostrar": "De Egipto"
+  },
+  {
+   "id": "EX29-D01",
+   "dif": "dificil",
+   "ref": "Éx 29:2",
+   "pregunta": "¿De qué cereal era la flor de harina de los panes de la consagración?",
+   "explicacion": "Con ella se hacían también las tortas y las hojaldres.",
+   "verificar": [
+    {
+     "ref": "29:2",
+     "contiene": [
+      "las harás de flor de harina de trigo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "trigo",
+    "de trigo",
+    "el trigo"
+   ],
+   "mostrar": "Trigo"
+  },
+  {
+   "id": "EX29-D02",
+   "dif": "dificil",
+   "ref": "Éx 29:2",
+   "pregunta": "¿Con qué se untarían las hojaldres de la consagración?",
+   "explicacion": "Las tortas, en cambio, iban amasadas con ello.",
+   "verificar": [
+    {
+     "ref": "29:2",
+     "contiene": [
+      "hojaldres sin levadura untadas con aceite"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con aceite",
+    "Con miel",
+    "Con leche",
+    "Con grosura"
+   ]
+  },
+  {
+   "id": "EX29-D03",
+   "dif": "dificil",
+   "ref": "Éx 29:6",
+   "pregunta": "¿Qué se pondría sobre la mitra de Aarón al vestirlo?",
+   "explicacion": "La mitra iba sobre su cabeza.",
+   "verificar": [
+    {
+     "ref": "29:6",
+     "contiene": [
+      "sobre la mitra pondrás la diadema santa"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "diadema",
+    "la diadema",
+    "diadema santa",
+    "la diadema santa",
+    "una diadema"
+   ],
+   "mostrar": "La diadema santa"
+  },
+  {
+   "id": "EX29-D04",
+   "dif": "dificil",
+   "ref": "Éx 29:9",
+   "pregunta": "¿Qué se les ataría a Aarón y a sus hijos al consagrarlos?",
+   "explicacion": "Además se les ceñía el cinto.",
+   "verificar": [
+    {
+     "ref": "29:9",
+     "contiene": [
+      "les atarás las tiaras"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las tiaras",
+    "Las sandalias",
+    "Los velos",
+    "Los brazaletes"
+   ]
+  },
+  {
+   "id": "EX29-D05",
+   "dif": "dificil",
+   "ref": "Éx 29:12",
+   "pregunta": "¿Con qué pondría Moisés la sangre del becerro sobre el altar?",
+   "explicacion": "No se usaba ningún utensilio para ello.",
+   "verificar": [
+    {
+     "ref": "29:12",
+     "contiene": [
+      "pondrás sobre los cuernos del altar con tu dedo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "dedo",
+    "su dedo",
+    "con su dedo",
+    "con el dedo",
+    "el dedo",
+    "con un dedo"
+   ],
+   "mostrar": "Con su dedo"
+  },
+  {
+   "id": "EX29-D06",
+   "dif": "dificil",
+   "ref": "Éx 29:12",
+   "pregunta": "¿Dónde se derramaría el resto de la sangre del becerro?",
+   "explicacion": "Antes se había puesto una parte sobre el altar.",
+   "verificar": [
+    {
+     "ref": "29:12",
+     "contiene": [
+      "derramarás toda la demás sangre al pie del altar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al pie del altar",
+    "A la entrada del campamento",
+    "Sobre la leña",
+    "En una fuente de bronce"
+   ]
+  },
+  {
+   "id": "EX29-D07",
+   "dif": "dificil",
+   "ref": "Éx 29:13",
+   "pregunta": "Además de la grosura, ¿qué parte del becerro se quemaría sobre el altar?",
+   "explicacion": "La grosura era la de los intestinos, el hígado y esta misma parte.",
+   "verificar": [
+    {
+     "ref": "29:13",
+     "contiene": [
+      "los dos riñones, y la grosura que está sobre ellos, y lo quemarás sobre el altar"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "rinones",
+    "los rinones",
+    "dos rinones",
+    "los dos rinones",
+    "rinones",
+    "los rinones",
+    "dos rinones",
+    "los dos rinones"
+   ],
+   "mostrar": "Los dos riñones"
+  },
+  {
+   "id": "EX29-D08",
+   "dif": "dificil",
+   "ref": "Éx 29:14",
+   "pregunta": "¿Qué clase de ofrenda era el becerro de la consagración?",
+   "explicacion": "Solo una parte del animal se quemaba en el altar.",
+   "verificar": [
+    {
+     "ref": "29:14",
+     "contiene": [
+      "es ofrenda por el pecado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ofrenda por el pecado",
+    "Ofrenda mecida",
+    "Ofrenda elevada",
+    "Ofrenda de libación"
+   ]
+  },
+  {
+   "id": "EX29-D09",
+   "dif": "dificil",
+   "ref": "Éx 29:17",
+   "pregunta": "¿Qué partes del primer carnero se lavarían en la consagración?",
+   "explicacion": "Luego se colocaban sobre los trozos y la cabeza.",
+   "verificar": [
+    {
+     "ref": "29:17",
+     "contiene": [
+      "lavarás sus intestinos y sus piernas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los intestinos y las piernas",
+    "La cabeza y la cola",
+    "Los riñones y el hígado",
+    "El pecho y la espaldilla"
+   ]
+  },
+  {
+   "id": "EX29-D10",
+   "dif": "dificil",
+   "ref": "Éx 29:20",
+   "pregunta": "¿Sobre qué dedo de las manos y de los pies se pondría sangre del segundo carnero?",
+   "explicacion": "Se hacía con Aarón y también con sus hijos.",
+   "verificar": [
+    {
+     "ref": "29:20",
+     "contiene": [
+      "sobre el dedo pulgar de las manos derechas de ellos, y sobre el dedo pulgar de los pies derechos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "pulgar",
+    "el pulgar",
+    "dedo pulgar",
+    "el dedo pulgar",
+    "sobre el pulgar",
+    "sobre el dedo pulgar",
+    "pulgares",
+    "los pulgares"
+   ],
+   "mostrar": "El pulgar"
+  },
+  {
+   "id": "EX29-D11",
+   "dif": "dificil",
+   "ref": "Éx 29:21",
+   "pregunta": "¿Qué se rociaría, junto con la sangre, sobre Aarón y sus vestiduras?",
+   "explicacion": "También se rociaba a sus hijos y las vestiduras de estos.",
+   "verificar": [
+    {
+     "ref": "29:21",
+     "contiene": [
+      "con la sangre que estará sobre el altar, y el aceite de la unción, rociarás sobre Aarón, sobre sus vestiduras"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El aceite de la unción",
+    "El agua de la fuente",
+    "El vino de la libación",
+    "La ceniza del altar"
+   ]
+  },
+  {
+   "id": "EX29-D12",
+   "dif": "dificil",
+   "ref": "Éx 29:22",
+   "pregunta": "¿Qué parte del segundo carnero se tomaría, junto con la grosura y los riñones?",
+   "explicacion": "Se ponía en las manos de Aarón y de sus hijos para mecerla.",
+   "verificar": [
+    {
+     "ref": "29:22",
+     "contiene": [
+      "tomarás del carnero la grosura, y la cola",
+      "los dos riñones"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La cola",
+    "La cabeza",
+    "La piel",
+    "El cuello"
+   ]
+  },
+  {
+   "id": "EX29-D13",
+   "dif": "dificil",
+   "ref": "Éx 29:26",
+   "pregunta": "¿Qué parte del carnero de las consagraciones sería porción de Moisés?",
+   "explicacion": "Antes debía mecerse delante de Jehová.",
+   "verificar": [
+    {
+     "ref": "29:26",
+     "contiene": [
+      "tomarás el pecho del carnero de las consagraciones",
+      "y será porción tuya"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "pecho",
+    "el pecho"
+   ],
+   "mostrar": "El pecho"
+  },
+  {
+   "id": "EX29-D14",
+   "dif": "dificil",
+   "ref": "Éx 29:27",
+   "pregunta": "¿Qué parte del carnero de las consagraciones se apartaría como ofrenda elevada?",
+   "explicacion": "Sería para Aarón y sus hijos como estatuto perpetuo.",
+   "verificar": [
+    {
+     "ref": "29:27",
+     "contiene": [
+      "la espaldilla de la ofrenda elevada"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La espaldilla",
+    "El hígado",
+    "La cabeza",
+    "El lomo"
+   ]
+  },
+  {
+   "id": "EX29-D15",
+   "dif": "dificil",
+   "ref": "Éx 29:31",
+   "pregunta": "¿Dónde se cocería la carne del carnero de las consagraciones?",
+   "explicacion": "Después la comerían Aarón y sus hijos.",
+   "verificar": [
+    {
+     "ref": "29:31",
+     "contiene": [
+      "cocerás su carne en lugar santo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En lugar santo",
+    "En casa de Aarón",
+    "Fuera de las tiendas",
+    "Junto a un arroyo"
+   ]
+  },
+  {
+   "id": "EX29-D16",
+   "dif": "dificil",
+   "ref": "Éx 29:33",
+   "pregunta": "¿Quién no debía comer de las cosas santas de la consagración?",
+   "explicacion": "Con aquellas cosas se había hecho expiación.",
+   "verificar": [
+    {
+     "ref": "29:33",
+     "contiene": [
+      "el extraño no las comerá, porque son santas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "extrano",
+    "el extrano",
+    "un extrano",
+    "extranos",
+    "los extranos",
+    "ningun extrano",
+    "extrano",
+    "el extrano",
+    "un extrano",
+    "extranos",
+    "los extranos",
+    "ningun extrano"
+   ],
+   "mostrar": "El extraño"
+  },
+  {
+   "id": "EX29-D17",
+   "dif": "dificil",
+   "ref": "Éx 29:40",
+   "pregunta": "¿Qué cantidad de flor de harina acompañaría a cada animal del holocausto continuo?",
+   "explicacion": "Iba amasada con aceite de olivas machacadas.",
+   "verificar": [
+    {
+     "ref": "29:40",
+     "contiene": [
+      "con cada cordero una décima parte de un efa de flor de harina"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La décima parte de un efa",
+    "La cuarta parte de un efa",
+    "La mitad de un efa",
+    "Un efa entero"
+   ]
+  },
+  {
+   "id": "EX29-D18",
+   "dif": "dificil",
+   "ref": "Éx 29:40",
+   "pregunta": "¿Qué bebida se usaría para la libación del holocausto continuo?",
+   "explicacion": "Se usaba la cuarta parte de un hin.",
+   "verificar": [
+    {
+     "ref": "29:40",
+     "contiene": [
+      "para la libación, la cuarta parte de un hin de vino"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "vino",
+    "el vino",
+    "de vino"
+   ],
+   "mostrar": "Vino"
+  },
+  {
+   "id": "EX29-D19",
+   "dif": "dificil",
+   "ref": "Éx 29:43",
+   "pregunta": "¿Con qué santificaría Jehová el lugar de reunión con los hijos de Israel?",
+   "explicacion": "Allí se reuniría él con el pueblo.",
+   "verificar": [
+    {
+     "ref": "29:43",
+     "contiene": [
+      "el lugar será santificado con mi gloria"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "gloria",
+    "su gloria",
+    "con su gloria",
+    "con gloria",
+    "con la gloria",
+    "la gloria"
+   ],
+   "mostrar": "Con su gloria"
+  }
+ ]
+}

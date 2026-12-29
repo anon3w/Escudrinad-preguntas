@@ -1,0 +1,897 @@
+{
+ "libro": "Éxodo",
+ "nivel": "Éxodo 30",
+ "titulo": "El altar del incienso y el aceite de la unción",
+ "capitulos": [
+  30
+ ],
+ "preguntas": [
+  {
+   "id": "EX30-F01",
+   "dif": "facil",
+   "ref": "Éx 30:1",
+   "pregunta": "¿De qué madera se haría el altar del incienso?",
+   "explicacion": "Sus varas serían de la misma madera.",
+   "verificar": [
+    {
+     "ref": "30:1",
+     "contiene": [
+      "altar para quemar el incienso; de madera de acacia lo harás"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "acacia",
+    "de acacia",
+    "madera de acacia",
+    "de madera de acacia"
+   ],
+   "mostrar": "De acacia"
+  },
+  {
+   "id": "EX30-F02",
+   "dif": "facil",
+   "ref": "Éx 30:3",
+   "pregunta": "¿De qué se cubriría el altar del incienso?",
+   "explicacion": "También se cubrían sus paredes y sus cuernos.",
+   "verificar": [
+    {
+     "ref": "30:3",
+     "contiene": [
+      "lo cubrirás de oro puro"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "oro",
+    "oro puro",
+    "de oro",
+    "de oro puro"
+   ],
+   "mostrar": "De oro puro"
+  },
+  {
+   "id": "EX30-F03",
+   "dif": "facil",
+   "ref": "Éx 30:6",
+   "pregunta": "¿Dónde se pondría el altar del incienso?",
+   "explicacion": "El velo estaba junto al arca del testimonio.",
+   "verificar": [
+    {
+     "ref": "30:6",
+     "contiene": [
+      "lo pondrás delante del velo que está junto al arca del testimonio"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Delante del velo",
+    "A la entrada del campamento",
+    "Al lado de la fuente",
+    "Fuera del tabernáculo"
+   ]
+  },
+  {
+   "id": "EX30-F04",
+   "dif": "facil",
+   "ref": "Éx 30:7",
+   "pregunta": "¿Quién quemaría el incienso aromático sobre el altar?",
+   "explicacion": "Era un rito perpetuo.",
+   "verificar": [
+    {
+     "ref": "30:7",
+     "contiene": [
+      "Aarón quemará incienso aromático sobre él"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "aaron"
+   ],
+   "mostrar": "Aarón"
+  },
+  {
+   "id": "EX30-F05",
+   "dif": "facil",
+   "ref": "Éx 30:8",
+   "pregunta": "¿En qué momento, además de la mañana, se quemaría el incienso?",
+   "explicacion": "Coincidía con el momento de encender las lámparas.",
+   "verificar": [
+    {
+     "ref": "30:8",
+     "contiene": [
+      "cuando Aarón encienda las lámparas al anochecer, quemará el incienso"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al anochecer",
+    "A mediodía",
+    "A medianoche",
+    "A media tarde"
+   ]
+  },
+  {
+   "id": "EX30-F06",
+   "dif": "facil",
+   "ref": "Éx 30:10",
+   "pregunta": "¿Cada cuánto se haría expiación sobre los cuernos del altar del incienso?",
+   "explicacion": "Se haría así por todas las generaciones.",
+   "verificar": [
+    {
+     "ref": "30:10",
+     "contiene": [
+      "sobre sus cuernos hará Aarón expiación una vez en el año"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Una vez en el año",
+    "Una vez en el mes",
+    "Una vez en la semana",
+    "Una vez cada siete años"
+   ]
+  },
+  {
+   "id": "EX30-F07",
+   "dif": "facil",
+   "ref": "Éx 30:12",
+   "pregunta": "¿Qué se evitaría si cada israelita daba su ofrenda al ser contado?",
+   "explicacion": "La ofrenda se daba a Jehová al hacer la cuenta.",
+   "verificar": [
+    {
+     "ref": "30:12",
+     "contiene": [
+      "para que no haya en ellos mortandad cuando los hayas contado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que hubiera mortandad",
+    "Que faltara el pan",
+    "Que viniera la guerra",
+    "Que se dividieran las tribus"
+   ]
+  },
+  {
+   "id": "EX30-F08",
+   "dif": "facil",
+   "ref": "Éx 30:13",
+   "pregunta": "¿Cuánto daría a Jehová cada israelita que fuera contado?",
+   "explicacion": "Se calculaba conforme al siclo del santuario.",
+   "verificar": [
+    {
+     "ref": "30:13",
+     "contiene": [
+      "medio siclo, conforme al siclo del santuario"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "medio siclo",
+    "la mitad de un siclo",
+    "mitad de un siclo",
+    "1 2 siclo",
+    "0 5 siclos",
+    "un medio siclo"
+   ],
+   "mostrar": "Medio siclo"
+  },
+  {
+   "id": "EX30-F09",
+   "dif": "facil",
+   "ref": "Éx 30:14",
+   "pregunta": "¿Desde qué edad daría la ofrenda todo el que fuera contado?",
+   "explicacion": "Todos los de esa edad en adelante debían darla.",
+   "verificar": [
+    {
+     "ref": "30:14",
+     "contiene": [
+      "Todo el que sea contado, de veinte años arriba, dará la ofrenda"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Desde los veinte años",
+    "Desde los doce años",
+    "Desde los treinta años",
+    "Desde los cuarenta años"
+   ]
+  },
+  {
+   "id": "EX30-F10",
+   "dif": "facil",
+   "ref": "Éx 30:15",
+   "pregunta": "Al ser contados los israelitas, ¿cuánto daría el rico en comparación con el pobre?",
+   "explicacion": "Ninguno de los dos podía cambiar la cantidad.",
+   "verificar": [
+    {
+     "ref": "30:15",
+     "contiene": [
+      "Ni el rico aumentará, ni el pobre disminuirá del medio siclo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo mismo",
+    "El doble",
+    "Diez veces más",
+    "Cuatro veces más"
+   ]
+  },
+  {
+   "id": "EX30-F11",
+   "dif": "facil",
+   "ref": "Éx 30:18",
+   "pregunta": "¿De qué metal sería la fuente para lavarse?",
+   "explicacion": "Su base sería del mismo metal.",
+   "verificar": [
+    {
+     "ref": "30:18",
+     "contiene": [
+      "Harás también una fuente de bronce, con su base de bronce, para lavar"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "bronce",
+    "de bronce",
+    "el bronce"
+   ],
+   "mostrar": "De bronce"
+  },
+  {
+   "id": "EX30-F12",
+   "dif": "facil",
+   "ref": "Éx 30:19",
+   "pregunta": "¿Qué partes del cuerpo se lavarían Aarón y sus hijos en la fuente?",
+   "explicacion": "Era estatuto perpetuo para ellos y su descendencia.",
+   "verificar": [
+    {
+     "ref": "30:19",
+     "contiene": [
+      "se lavarán Aarón y sus hijos las manos y los pies"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "manos pies",
+    "manos y pies",
+    "las manos y los pies",
+    "las manos los pies",
+    "las manos y pies"
+   ],
+   "mostrar": "Las manos y los pies",
+   "conjunto": true
+  },
+  {
+   "id": "EX30-F13",
+   "dif": "facil",
+   "ref": "Éx 30:20",
+   "pregunta": "¿Qué les pasaría a Aarón y a sus hijos si entraban en el tabernáculo sin lavarse?",
+   "explicacion": "Lo mismo valía al acercarse al altar para ministrar.",
+   "verificar": [
+    {
+     "ref": "30:20",
+     "contiene": [
+      "Cuando entren en el tabernáculo de reunión, se lavarán con agua, para que no mueran"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Morirían",
+    "Quedarían ciegos",
+    "Enfermarían de lepra",
+    "Perderían la voz"
+   ]
+  },
+  {
+   "id": "EX30-F14",
+   "dif": "facil",
+   "ref": "Éx 30:23",
+   "pregunta": "¿Cuál de estas especias llevaría el aceite de la santa unción?",
+   "explicacion": "Era una de las especias finas que Moisés debía tomar.",
+   "verificar": [
+    {
+     "ref": "30:23",
+     "contiene": [
+      "Tomarás especias finas",
+      "de canela aromática la mitad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La canela",
+    "El gálbano",
+    "El estacte",
+    "El azafrán"
+   ]
+  },
+  {
+   "id": "EX30-F15",
+   "dif": "facil",
+   "ref": "Éx 30:24",
+   "pregunta": "¿De qué fruto era el aceite que se mezclaría con las especias de la unción?",
+   "explicacion": "Se mezclaba con especias finas.",
+   "verificar": [
+    {
+     "ref": "30:24",
+     "contiene": [
+      "de aceite de olivas un hin"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "olivas",
+    "de olivas",
+    "oliva",
+    "de oliva",
+    "aceitunas",
+    "de aceitunas",
+    "la oliva",
+    "las olivas",
+    "aceituna",
+    "la aceituna"
+   ],
+   "mostrar": "De olivas"
+  },
+  {
+   "id": "EX30-F16",
+   "dif": "facil",
+   "ref": "Éx 30:30",
+   "pregunta": "¿A qué personas se ungiría con el aceite de la santa unción?",
+   "explicacion": "Así quedaban consagrados como sacerdotes.",
+   "verificar": [
+    {
+     "ref": "30:30",
+     "contiene": [
+      "Ungirás también a Aarón y a sus hijos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A Aarón y a sus hijos",
+    "A los ancianos de Israel",
+    "A los príncipes de las tribus",
+    "A todos los primogénitos"
+   ]
+  },
+  {
+   "id": "EX30-F17",
+   "dif": "facil",
+   "ref": "Éx 30:33",
+   "pregunta": "¿Qué le pasaría a quien compusiera un ungüento como el de la santa unción?",
+   "explicacion": "También se aplicaba a quien lo pusiera sobre un extraño.",
+   "verificar": [
+    {
+     "ref": "30:33",
+     "contiene": [
+      "Cualquiera que compusiere ungüento semejante",
+      "será cortado de entre su pueblo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sería cortado de entre su pueblo",
+    "Pagaría el doble de su valor",
+    "Tendría que ofrecer un becerro",
+    "Quedaría inmundo siete días"
+   ]
+  },
+  {
+   "id": "EX30-F18",
+   "dif": "facil",
+   "ref": "Éx 30:36",
+   "pregunta": "¿Cómo se prepararía la parte del incienso que se pondría delante del testimonio?",
+   "explicacion": "Se ponía en el tabernáculo de reunión.",
+   "verificar": [
+    {
+     "ref": "30:36",
+     "contiene": [
+      "molerás parte de él en polvo fino, y lo pondrás delante del testimonio"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Molida en polvo fino",
+    "Mojada en vino",
+    "Envuelta en lino",
+    "Fundida al fuego"
+   ]
+  },
+  {
+   "id": "EX30-D01",
+   "dif": "dificil",
+   "ref": "Éx 30:2",
+   "pregunta": "¿Cuántos codos de altura tendría el altar del incienso?",
+   "explicacion": "Era más alto que ancho.",
+   "verificar": [
+    {
+     "ref": "30:2",
+     "contiene": [
+      "será cuadrado, y su altura de dos codos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "dos",
+    "2",
+    "dos codos",
+    "2 codos"
+   ],
+   "mostrar": "Dos codos"
+  },
+  {
+   "id": "EX30-D02",
+   "dif": "dificil",
+   "ref": "Éx 30:3",
+   "pregunta": "¿Qué se haría de oro alrededor del altar del incienso?",
+   "explicacion": "Debajo de ella irían los anillos.",
+   "verificar": [
+    {
+     "ref": "30:3",
+     "contiene": [
+      "le harás en derredor una cornisa de oro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Una cornisa",
+    "Una cadena",
+    "Una reja",
+    "Una escalera"
+   ]
+  },
+  {
+   "id": "EX30-D03",
+   "dif": "dificil",
+   "ref": "Éx 30:4",
+   "pregunta": "¿Cuántos anillos de oro se harían para el altar del incienso?",
+   "explicacion": "Iban en sus esquinas, a ambos lados.",
+   "verificar": [
+    {
+     "ref": "30:4",
+     "contiene": [
+      "Le harás también dos anillos de oro debajo de su cornisa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Dos",
+    "Tres",
+    "Seis",
+    "Ocho"
+   ]
+  },
+  {
+   "id": "EX30-D04",
+   "dif": "dificil",
+   "ref": "Éx 30:4",
+   "pregunta": "¿Para qué servirían los anillos del altar del incienso?",
+   "explicacion": "Así el altar podía ser llevado.",
+   "verificar": [
+    {
+     "ref": "30:4",
+     "contiene": [
+      "para meter las varas con que será llevado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para meter las varas",
+    "Para colgar las lámparas",
+    "Para atar los sacrificios",
+    "Para sujetar el velo"
+   ]
+  },
+  {
+   "id": "EX30-D05",
+   "dif": "dificil",
+   "ref": "Éx 30:7",
+   "pregunta": "¿Qué se alistaría cada mañana al quemar el incienso?",
+   "explicacion": "El incienso que quemaba era aromático.",
+   "verificar": [
+    {
+     "ref": "30:7",
+     "contiene": [
+      "cada mañana cuando aliste las lámparas lo quemará"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "lamparas",
+    "las lamparas"
+   ],
+   "mostrar": "Las lámparas"
+  },
+  {
+   "id": "EX30-D06",
+   "dif": "dificil",
+   "ref": "Éx 30:9",
+   "pregunta": "¿Qué clase de incienso no se debía ofrecer sobre el altar?",
+   "explicacion": "Tampoco se permitían allí el holocausto ni la ofrenda.",
+   "verificar": [
+    {
+     "ref": "30:9",
+     "contiene": [
+      "No ofreceréis sobre él incienso extraño"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Incienso extraño",
+    "Incienso molido",
+    "Incienso puro",
+    "Incienso aromático"
+   ]
+  },
+  {
+   "id": "EX30-D07",
+   "dif": "dificil",
+   "ref": "Éx 30:9",
+   "pregunta": "¿Qué no se debía derramar sobre el altar del incienso?",
+   "explicacion": "El altar se reservaba para quemar incienso.",
+   "verificar": [
+    {
+     "ref": "30:9",
+     "contiene": [
+      "ni tampoco derramaréis sobre él libación"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "libacion",
+    "libaciones",
+    "la libacion",
+    "una libacion",
+    "ninguna libacion",
+    "las libaciones"
+   ],
+   "mostrar": "Libación"
+  },
+  {
+   "id": "EX30-D08",
+   "dif": "dificil",
+   "ref": "Éx 30:10",
+   "pregunta": "¿Con qué se haría expiación sobre los cuernos del altar del incienso?",
+   "explicacion": "El sacrificio era por el pecado.",
+   "verificar": [
+    {
+     "ref": "30:10",
+     "contiene": [
+      "hará Aarón expiación una vez en el año con la sangre del sacrificio por el pecado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con la sangre del sacrificio",
+    "Con el agua de la fuente",
+    "Con la harina de la ofrenda",
+    "Con la ceniza del holocausto"
+   ]
+  },
+  {
+   "id": "EX30-D09",
+   "dif": "dificil",
+   "ref": "Éx 30:12",
+   "pregunta": "¿Qué daría a Jehová cada israelita cuando se tomara el número del pueblo?",
+   "explicacion": "La orden se dio a Moisés para cuando los contara.",
+   "verificar": [
+    {
+     "ref": "30:12",
+     "contiene": [
+      "cada uno dará a Jehová el rescate de su persona"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El rescate de su persona",
+    "El diezmo de su ganado",
+    "Las primicias de su campo",
+    "El primogénito de sus ovejas"
+   ]
+  },
+  {
+   "id": "EX30-D10",
+   "dif": "dificil",
+   "ref": "Éx 30:13",
+   "pregunta": "¿Cuántas geras tenía el siclo del santuario?",
+   "explicacion": "La gera era una parte pequeña del siclo.",
+   "verificar": [
+    {
+     "ref": "30:13",
+     "contiene": [
+      "El siclo es de veinte geras"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "veinte",
+    "20",
+    "veinte geras",
+    "20 geras"
+   ],
+   "mostrar": "Veinte"
+  },
+  {
+   "id": "EX30-D11",
+   "dif": "dificil",
+   "ref": "Éx 30:16",
+   "pregunta": "¿Para qué se daría el dinero de las expiaciones?",
+   "explicacion": "Sería además un memorial para los hijos de Israel.",
+   "verificar": [
+    {
+     "ref": "30:16",
+     "contiene": [
+      "el dinero de las expiaciones, y lo darás para el servicio del tabernáculo de reunión"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para el servicio del tabernáculo",
+    "Para el sustento de los pobres",
+    "Para la compra de ganado",
+    "Para el salario de los guerreros"
+   ]
+  },
+  {
+   "id": "EX30-D12",
+   "dif": "dificil",
+   "ref": "Éx 30:18",
+   "pregunta": "¿Dónde se colocaría la fuente para lavarse?",
+   "explicacion": "En ella se pondría agua.",
+   "verificar": [
+    {
+     "ref": "30:18",
+     "contiene": [
+      "la colocarás entre el tabernáculo de reunión y el altar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Entre el tabernáculo y el altar",
+    "Entre el velo y el arca",
+    "Entre la mesa y el candelero",
+    "Entre el atrio y el campamento"
+   ]
+  },
+  {
+   "id": "EX30-D13",
+   "dif": "dificil",
+   "ref": "Éx 30:23",
+   "pregunta": "¿Cuántos siclos de mirra excelente llevaría el aceite de la santa unción?",
+   "explicacion": "El peso se medía según el siclo del santuario.",
+   "verificar": [
+    {
+     "ref": "30:23",
+     "contiene": [
+      "de mirra excelente quinientos siclos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Quinientos",
+    "Doscientos cincuenta",
+    "Cien",
+    "Mil"
+   ]
+  },
+  {
+   "id": "EX30-D14",
+   "dif": "dificil",
+   "ref": "Éx 30:24",
+   "pregunta": "En el aceite de la unción, ¿qué especia llevaría el mismo peso que la mirra?",
+   "explicacion": "Las otras dos especias pesaban la mitad.",
+   "verificar": [
+    {
+     "ref": "30:23",
+     "contiene": [
+      "de mirra excelente quinientos siclos"
+     ]
+    },
+    {
+     "ref": "30:24",
+     "contiene": [
+      "de casia quinientos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "casia",
+    "la casia",
+    "de casia"
+   ],
+   "mostrar": "La casia"
+  },
+  {
+   "id": "EX30-D15",
+   "dif": "dificil",
+   "ref": "Éx 30:24",
+   "pregunta": "¿Cuánto aceite se mezclaría con las especias de la santa unción?",
+   "explicacion": "Las especias, en cambio, se pesaban en siclos.",
+   "verificar": [
+    {
+     "ref": "30:24",
+     "contiene": [
+      "de aceite de olivas un hin"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un hin",
+    "Medio hin",
+    "Dos hines",
+    "Tres hines"
+   ]
+  },
+  {
+   "id": "EX30-D16",
+   "dif": "dificil",
+   "ref": "Éx 30:25",
+   "pregunta": "¿Según el arte de qué oficio se haría el aceite de la santa unción?",
+   "explicacion": "El resultado se describe como superior ungüento.",
+   "verificar": [
+    {
+     "ref": "30:25",
+     "contiene": [
+      "superior ungüento, según el arte del perfumador"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "perfumador",
+    "del perfumador",
+    "el perfumador",
+    "el del perfumador",
+    "perfumista",
+    "perfumadores",
+    "el de perfumador"
+   ],
+   "mostrar": "Del perfumador"
+  },
+  {
+   "id": "EX30-D17",
+   "dif": "dificil",
+   "ref": "Éx 30:29",
+   "pregunta": "¿Qué pasaría con lo que tocara los utensilios ungidos con el aceite santo?",
+   "explicacion": "Esos utensilios serían cosas santísimas.",
+   "verificar": [
+    {
+     "ref": "30:29",
+     "contiene": [
+      "todo lo que tocare en ellos, será santificado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sería santificado",
+    "Sería quemado",
+    "Sería enterrado",
+    "Sería lavado"
+   ]
+  },
+  {
+   "id": "EX30-D18",
+   "dif": "dificil",
+   "ref": "Éx 30:32",
+   "pregunta": "¿Sobre qué no debía derramarse el aceite de la santa unción?",
+   "explicacion": "Tampoco se podía hacer otro igual.",
+   "verificar": [
+    {
+     "ref": "30:32",
+     "contiene": [
+      "Sobre carne de hombre no será derramado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sobre carne de hombre",
+    "Sobre piedra labrada",
+    "Sobre tela de lino",
+    "Sobre piel de animal"
+   ]
+  },
+  {
+   "id": "EX30-D19",
+   "dif": "dificil",
+   "ref": "Éx 30:34",
+   "pregunta": "¿Cuál de estas especias llevaría el incienso sagrado?",
+   "explicacion": "Se mezclaba con estacte, uña aromática e incienso puro.",
+   "verificar": [
+    {
+     "ref": "30:34",
+     "contiene": [
+      "estacte y uña aromática y gálbano aromático e incienso puro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El gálbano",
+    "La casia",
+    "La canela",
+    "El cálamo"
+   ]
+  },
+  {
+   "id": "EX30-D20",
+   "dif": "dificil",
+   "ref": "Éx 30:34",
+   "pregunta": "¿En qué proporción se mezclarían las especias del incienso sagrado?",
+   "explicacion": "La mezcla debía quedar pura y santa.",
+   "verificar": [
+    {
+     "ref": "30:34",
+     "contiene": [
+      "de todo en igual peso"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Todas en igual peso",
+    "Una el doble que las demás",
+    "Dos de ellas a la mitad",
+    "Cada una con más peso que la anterior"
+   ]
+  },
+  {
+   "id": "EX30-D21",
+   "dif": "dificil",
+   "ref": "Éx 30:38",
+   "pregunta": "¿Para qué no debía nadie hacer otro incienso como el sagrado?",
+   "explicacion": "Quien lo hiciera sería cortado de entre su pueblo.",
+   "verificar": [
+    {
+     "ref": "30:38",
+     "contiene": [
+      "Cualquiera que hiciere otro como este para olerlo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para olerlo",
+    "Para venderlo",
+    "Para regalarlo",
+    "Para comerlo"
+   ]
+  }
+ ]
+}

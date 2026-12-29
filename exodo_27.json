@@ -1,0 +1,610 @@
+{
+ "libro": "Éxodo",
+ "nivel": "Éxodo 27",
+ "titulo": "El altar y el atrio",
+ "capitulos": [
+  27
+ ],
+ "preguntas": [
+  {
+   "id": "EX27-F01",
+   "dif": "facil",
+   "ref": "Éx 27:1",
+   "pregunta": "¿Qué forma tendría el altar?",
+   "explicacion": "Su longitud y su anchura eran iguales.",
+   "verificar": [
+    {
+     "ref": "27:1",
+     "contiene": [
+      "será cuadrado el altar"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cuadrado",
+    "cuadrada",
+    "un cuadrado",
+    "forma cuadrada",
+    "forma de cuadrado",
+    "de cuadrado"
+   ],
+   "mostrar": "Cuadrado"
+  },
+  {
+   "id": "EX27-F02",
+   "dif": "facil",
+   "ref": "Éx 27:2",
+   "pregunta": "¿Qué se haría en las cuatro esquinas del altar, como parte de él?",
+   "explicacion": "No serían piezas aparte.",
+   "verificar": [
+    {
+     "ref": "27:2",
+     "contiene": [
+      "le harás cuernos en sus cuatro esquinas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cuernos",
+    "Querubines",
+    "Flores",
+    "Copas"
+   ]
+  },
+  {
+   "id": "EX27-F03",
+   "dif": "facil",
+   "ref": "Éx 27:2",
+   "pregunta": "En Éxodo 27, ¿de qué metal se cubriría el altar?",
+   "explicacion": "La madera del altar sería de acacia.",
+   "verificar": [
+    {
+     "ref": "27:2",
+     "contiene": [
+      "lo cubrirás de bronce"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "bronce",
+    "de bronce",
+    "el bronce"
+   ],
+   "mostrar": "De bronce"
+  },
+  {
+   "id": "EX27-F04",
+   "dif": "facil",
+   "ref": "Éx 27:3",
+   "pregunta": "¿Para recoger qué servirían los calderos del altar?",
+   "explicacion": "Eran parte de los utensilios del altar.",
+   "verificar": [
+    {
+     "ref": "27:3",
+     "contiene": [
+      "sus calderos para recoger la ceniza"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ceniza",
+    "la ceniza",
+    "cenizas",
+    "las cenizas"
+   ],
+   "mostrar": "La ceniza"
+  },
+  {
+   "id": "EX27-F05",
+   "dif": "facil",
+   "ref": "Éx 27:7",
+   "pregunta": "¿Con qué se llevaría el altar de un lugar a otro?",
+   "explicacion": "Irían metidas por los anillos.",
+   "verificar": [
+    {
+     "ref": "27:7",
+     "contiene": [
+      "estarán aquellas varas a ambos lados del altar cuando sea llevado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con varas",
+    "Con cuerdas",
+    "Con un carro",
+    "Con correas"
+   ]
+  },
+  {
+   "id": "EX27-F06",
+   "dif": "facil",
+   "ref": "Éx 27:8",
+   "pregunta": "¿Cómo sería por dentro el altar de tablas?",
+   "explicacion": "Moisés lo haría como le fue mostrado en el monte.",
+   "verificar": [
+    {
+     "ref": "27:8",
+     "contiene": [
+      "Lo harás hueco, de tablas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hueco",
+    "Macizo",
+    "Lleno de tierra",
+    "Relleno de piedras"
+   ]
+  },
+  {
+   "id": "EX27-F07",
+   "dif": "facil",
+   "ref": "Éx 27:9",
+   "pregunta": "¿De qué serían las cortinas del lado sur del atrio?",
+   "explicacion": "Las del lado norte medirían lo mismo.",
+   "verificar": [
+    {
+     "ref": "27:9",
+     "contiene": [
+      "tendrá el atrio cortinas de lino torcido"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De lino torcido",
+    "De pelo de cabra",
+    "De lana teñida",
+    "De pieles de carneros"
+   ]
+  },
+  {
+   "id": "EX27-F08",
+   "dif": "facil",
+   "ref": "Éx 27:16",
+   "pregunta": "¿Qué colores tendría la cortina de la puerta del atrio?",
+   "explicacion": "Sería obra de recamador.",
+   "verificar": [
+    {
+     "ref": "27:16",
+     "contiene": [
+      "de azul, púrpura y carmesí, y lino torcido"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Azul, púrpura y carmesí",
+    "Blanco, negro y carmesí",
+    "Verde, amarillo y azul",
+    "Negro, púrpura y blanco"
+   ]
+  },
+  {
+   "id": "EX27-F09",
+   "dif": "facil",
+   "ref": "Éx 27:17",
+   "pregunta": "¿De qué metal serían los capiteles de las columnas del atrio?",
+   "explicacion": "Las columnas también estarían ceñidas de ese metal.",
+   "verificar": [
+    {
+     "ref": "27:17",
+     "contiene": [
+      "sus capiteles de plata"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "plata",
+    "de plata",
+    "la plata"
+   ],
+   "mostrar": "De plata"
+  },
+  {
+   "id": "EX27-F10",
+   "dif": "facil",
+   "ref": "Éx 27:20",
+   "pregunta": "¿De qué fruto sería el aceite para las lámparas?",
+   "explicacion": "Lo traerían los hijos de Israel.",
+   "verificar": [
+    {
+     "ref": "27:20",
+     "contiene": [
+      "aceite puro de olivas machacadas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "olivas",
+    "de olivas",
+    "oliva",
+    "de oliva",
+    "la oliva",
+    "las olivas",
+    "aceituna",
+    "aceitunas",
+    "de aceituna",
+    "de aceitunas",
+    "olivas machacadas",
+    "de olivas machacadas"
+   ],
+   "mostrar": "De olivas"
+  },
+  {
+   "id": "EX27-F11",
+   "dif": "facil",
+   "ref": "Éx 27:21",
+   "pregunta": "¿Quiénes pondrían en orden las lámparas?",
+   "explicacion": "Lo harían en el tabernáculo de reunión.",
+   "verificar": [
+    {
+     "ref": "27:21",
+     "contiene": [
+      "las pondrá en orden Aarón y sus hijos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Aarón y sus hijos",
+    "Moisés y Josué",
+    "Los ancianos de Israel",
+    "Los príncipes de las tribus"
+   ]
+  },
+  {
+   "id": "EX27-F12",
+   "dif": "facil",
+   "ref": "Éx 27:21",
+   "pregunta": "¿Desde cuándo hasta cuándo arderían las lámparas?",
+   "explicacion": "Alumbraban durante la noche.",
+   "verificar": [
+    {
+     "ref": "27:21",
+     "contiene": [
+      "para que ardan delante de Jehová desde la tarde hasta la mañana"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Desde la tarde hasta la mañana",
+    "Desde la mañana hasta la tarde",
+    "Desde el mediodía hasta la tarde",
+    "Desde la mañana hasta el mediodía"
+   ]
+  },
+  {
+   "id": "EX27-F13",
+   "dif": "facil",
+   "ref": "Éx 27:21",
+   "pregunta": "¿Delante de quién arderían las lámparas del tabernáculo?",
+   "explicacion": "Había que mantenerlas en orden.",
+   "verificar": [
+    {
+     "ref": "27:21",
+     "contiene": [
+      "para que ardan delante de Jehová"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jehova",
+    "de jehova",
+    "delante de jehova",
+    "dios",
+    "de dios",
+    "delante de dios",
+    "jehova dios",
+    "el senor",
+    "senor",
+    "del senor",
+    "delante del senor"
+   ],
+   "mostrar": "De Jehová"
+  },
+  {
+   "id": "EX27-D01",
+   "dif": "dificil",
+   "ref": "Éx 27:1",
+   "pregunta": "En Éxodo 27, ¿qué longitud tendría el altar?",
+   "explicacion": "Medía lo mismo de anchura.",
+   "verificar": [
+    {
+     "ref": "27:1",
+     "contiene": [
+      "un altar de madera de acacia de cinco codos de longitud"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cinco codos",
+    "Cuatro codos",
+    "Siete codos",
+    "Diez codos"
+   ]
+  },
+  {
+   "id": "EX27-D02",
+   "dif": "dificil",
+   "ref": "Éx 27:1",
+   "pregunta": "En Éxodo 27, ¿qué altura tendría el altar?",
+   "explicacion": "Era menor que su anchura.",
+   "verificar": [
+    {
+     "ref": "27:1",
+     "contiene": [
+      "su altura de tres codos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tres codos",
+    "3 codos",
+    "tres",
+    "3",
+    "de tres codos"
+   ],
+   "mostrar": "Tres codos"
+  },
+  {
+   "id": "EX27-D03",
+   "dif": "dificil",
+   "ref": "Éx 27:3",
+   "pregunta": "Además de los calderos, ¿qué utensilios se harían para el altar?",
+   "explicacion": "También se harían tazones.",
+   "verificar": [
+    {
+     "ref": "27:3",
+     "contiene": [
+      "sus paletas, sus tazones, sus garfios y sus braseros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Paletas, garfios y braseros",
+    "Lámparas, platillos y despabiladeras",
+    "Cucharas, platos y cubiertas",
+    "Cuchillos, ollas y tenazas"
+   ]
+  },
+  {
+   "id": "EX27-D04",
+   "dif": "dificil",
+   "ref": "Éx 27:4",
+   "pregunta": "¿Cuántos anillos se harían sobre la rejilla del altar?",
+   "explicacion": "Irían a sus esquinas.",
+   "verificar": [
+    {
+     "ref": "27:4",
+     "contiene": [
+      "sobre la rejilla harás cuatro anillos de bronce"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cuatro",
+    "4",
+    "cuatro anillos",
+    "4 anillos"
+   ],
+   "mostrar": "Cuatro"
+  },
+  {
+   "id": "EX27-D05",
+   "dif": "dificil",
+   "ref": "Éx 27:5",
+   "pregunta": "¿Hasta dónde llegaría la rejilla del altar?",
+   "explicacion": "Estaría dentro del cerco del altar.",
+   "verificar": [
+    {
+     "ref": "27:5",
+     "contiene": [
+      "llegará la rejilla hasta la mitad del altar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hasta la mitad del altar",
+    "Hasta el borde superior del altar",
+    "Hasta un codo del suelo",
+    "Hasta la base del altar"
+   ]
+  },
+  {
+   "id": "EX27-D06",
+   "dif": "dificil",
+   "ref": "Éx 27:11",
+   "pregunta": "¿Cuántas columnas tendría el atrio en su lado norte?",
+   "explicacion": "Tenía las mismas en el lado sur.",
+   "verificar": [
+    {
+     "ref": "27:11",
+     "contiene": [
+      "sus veinte columnas con sus veinte basas de bronce"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "veinte",
+    "20",
+    "veinte columnas",
+    "20 columnas"
+   ],
+   "mostrar": "Veinte"
+  },
+  {
+   "id": "EX27-D07",
+   "dif": "dificil",
+   "ref": "Éx 27:12",
+   "pregunta": "¿Cuántas columnas tendría el atrio en su lado occidental?",
+   "explicacion": "Cada una tenía su basa.",
+   "verificar": [
+    {
+     "ref": "27:12",
+     "contiene": [
+      "sus columnas diez, con sus diez basas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "diez",
+    "10",
+    "diez columnas",
+    "10 columnas"
+   ],
+   "mostrar": "Diez"
+  },
+  {
+   "id": "EX27-D08",
+   "dif": "dificil",
+   "ref": "Éx 27:16",
+   "pregunta": "¿Cuánto mediría la cortina de la puerta del atrio?",
+   "explicacion": "Tendría sus propias columnas.",
+   "verificar": [
+    {
+     "ref": "27:16",
+     "contiene": [
+      "para la puerta del atrio habrá una cortina de veinte codos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Veinte codos",
+    "Treinta codos",
+    "Cuarenta codos",
+    "Doce codos"
+   ]
+  },
+  {
+   "id": "EX27-D09",
+   "dif": "dificil",
+   "ref": "Éx 27:18",
+   "pregunta": "¿Qué longitud tendría el atrio?",
+   "explicacion": "Era el doble de su anchura.",
+   "verificar": [
+    {
+     "ref": "27:18",
+     "contiene": [
+      "La longitud del atrio será de cien codos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cien codos",
+    "100 codos",
+    "cien",
+    "100",
+    "de cien codos"
+   ],
+   "mostrar": "Cien codos"
+  },
+  {
+   "id": "EX27-D10",
+   "dif": "dificil",
+   "ref": "Éx 27:18",
+   "pregunta": "¿Qué altura tendría el atrio?",
+   "explicacion": "Sus cortinas se sostenían en columnas.",
+   "verificar": [
+    {
+     "ref": "27:18",
+     "contiene": [
+      "y la altura de cinco codos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cinco codos",
+    "Ocho codos",
+    "Diez codos",
+    "Quince codos"
+   ]
+  },
+  {
+   "id": "EX27-D11",
+   "dif": "dificil",
+   "ref": "Éx 27:19",
+   "pregunta": "¿Qué piezas del atrio serían de bronce?",
+   "explicacion": "Las del tabernáculo serían del mismo metal.",
+   "verificar": [
+    {
+     "ref": "27:19",
+     "contiene": [
+      "todas las estacas del atrio, serán de bronce"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las estacas",
+    "Los capiteles",
+    "Las molduras",
+    "Las cortinas"
+   ]
+  },
+  {
+   "id": "EX27-D12",
+   "dif": "dificil",
+   "ref": "Éx 27:21",
+   "pregunta": "¿Dónde se pondrían en orden las lámparas?",
+   "explicacion": "El velo estaba delante del testimonio.",
+   "verificar": [
+    {
+     "ref": "27:21",
+     "contiene": [
+      "afuera del velo que está delante del testimonio"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Afuera del velo",
+    "Detrás del velo",
+    "En la puerta del atrio",
+    "Junto a la rejilla del altar"
+   ]
+  },
+  {
+   "id": "EX27-D13",
+   "dif": "dificil",
+   "ref": "Éx 27:21",
+   "pregunta": "¿Qué sería para Israel, por sus generaciones, el mantener las lámparas ardiendo?",
+   "explicacion": "No era un mandato para un solo día.",
+   "verificar": [
+    {
+     "ref": "27:21",
+     "contiene": [
+      "como estatuto perpetuo de los hijos de Israel por sus generaciones"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un estatuto perpetuo",
+    "Un pacto de sal",
+    "Un voto voluntario",
+    "Un día de reposo"
+   ]
+  }
+ ]
+}
