@@ -1,0 +1,580 @@
+{
+ "libro": "Levítico",
+ "nivel": "Levítico 5",
+ "titulo": "Ofrendas por las faltas",
+ "capitulos": [
+  5
+ ],
+ "preguntas": [
+  {
+   "id": "LV05-F01",
+   "dif": "facil",
+   "ref": "Lv 5:1",
+   "pregunta": "¿Qué falta comete el testigo llamado a testificar que «llevará su pecado»?",
+   "explicacion": "Callar lo que sabía lo hace responsable.",
+   "verificar": [
+    {
+     "ref": "5:1",
+     "contiene": [
+      "fuere testigo que vio, o supo, y no lo denunciare"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No denunciar lo que vio o supo",
+    "Llegar tarde ante los jueces",
+    "Hablar sin haber sido llamado",
+    "Aceptar dinero de su prójimo"
+   ]
+  },
+  {
+   "id": "LV05-F02",
+   "dif": "facil",
+   "ref": "Lv 5:5",
+   "pregunta": "¿Qué hará con su pecado quien tocó algo inmundo o juró a la ligera?",
+   "explicacion": "Después trae su ofrenda a Jehová.",
+   "verificar": [
+    {
+     "ref": "5:5",
+     "contiene": [
+      "confesará aquello en que pecó"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo confesará",
+    "Lo pagará con plata",
+    "Lo llorará siete días",
+    "Lo jurará ante los jueces"
+   ]
+  },
+  {
+   "id": "LV05-F03",
+   "dif": "facil",
+   "ref": "Lv 5:6",
+   "pregunta": "¿Qué animal traerá como expiación quien tocó algo inmundo o juró a la ligera?",
+   "explicacion": "Tenía que ser una hembra de los rebaños.",
+   "verificar": [
+    {
+     "ref": "5:6",
+     "contiene": [
+      "una cordera o una cabra como ofrenda de expiación"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Una cordera o una cabra",
+    "Un novillo o un becerro",
+    "Una vaca o una ternera",
+    "Un camello o un asno"
+   ]
+  },
+  {
+   "id": "LV05-F04",
+   "dif": "facil",
+   "ref": "Lv 5:7",
+   "pregunta": "¿Qué traerá en expiación por su pecado quien no tenga lo suficiente para un animal del rebaño?",
+   "explicacion": "La ley preveía una ofrenda menos costosa.",
+   "verificar": [
+    {
+     "ref": "5:7",
+     "contiene": [
+      "dos tórtolas o dos palominos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Dos tórtolas o dos palominos",
+    "Dos codornices o dos perdices",
+    "Dos gorriones o dos golondrinas",
+    "Dos gallinas o dos gallos"
+   ]
+  },
+  {
+   "id": "LV05-F05",
+   "dif": "facil",
+   "ref": "Lv 5:10",
+   "pregunta": "¿Qué recibe el que pecó cuando el sacerdote hace expiación por él con las dos aves?",
+   "explicacion": "El sacerdote ofrece las dos aves en favor suyo.",
+   "verificar": [
+    {
+     "ref": "5:10",
+     "contiene": [
+      "por el pecado de aquel que lo cometió, y será perdonado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Es perdonado",
+    "Es ungido",
+    "Es consagrado",
+    "Es circuncidado"
+   ]
+  },
+  {
+   "id": "LV05-F06",
+   "dif": "facil",
+   "ref": "Lv 5:11",
+   "pregunta": "¿Qué dos cosas no se pondrán sobre la flor de harina que trae por su pecado quien no tiene para dos aves?",
+   "explicacion": "El motivo que da el texto es que se trata de una expiación.",
+   "verificar": [
+    {
+     "ref": "5:11",
+     "contiene": [
+      "No pondrá sobre ella aceite, ni sobre ella pondrá incienso"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "aceite incienso",
+    "aceite e incienso",
+    "aceite ni incienso",
+    "aceite y incienso",
+    "incienso y aceite",
+    "el aceite y el incienso",
+    "el incienso y el aceite",
+    "ni aceite ni incienso",
+    "ni incienso ni aceite"
+   ],
+   "mostrar": "Aceite e incienso",
+   "conjunto": true
+  },
+  {
+   "id": "LV05-F07",
+   "dif": "facil",
+   "ref": "Lv 5:12",
+   "pregunta": "¿Cuánta flor de harina toma el sacerdote de la ofrenda por el pecado para hacerla arder?",
+   "explicacion": "La hace arder sobre el altar.",
+   "verificar": [
+    {
+     "ref": "5:12",
+     "contiene": [
+      "el sacerdote tomará de ella su puño lleno"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su puño lleno",
+    "Dos panes enteros",
+    "Una vasija llena",
+    "La mitad exacta"
+   ]
+  },
+  {
+   "id": "LV05-F08",
+   "dif": "facil",
+   "ref": "Lv 5:13",
+   "pregunta": "¿Para quién es lo que sobra de la flor de harina ofrecida por el pecado?",
+   "explicacion": "Solo una porción se hacía arder en el altar.",
+   "verificar": [
+    {
+     "ref": "5:13",
+     "contiene": [
+      "el sobrante será del sacerdote"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para el sacerdote",
+    "Para el que pecó",
+    "Para los pobres",
+    "Para los ancianos"
+   ]
+  },
+  {
+   "id": "LV05-F09",
+   "dif": "facil",
+   "ref": "Lv 5:14",
+   "pregunta": "¿A quién habló Jehová para darle la ley sobre los yerros en las cosas santas?",
+   "explicacion": "Jehová le explica qué ofrenda corresponde a esa falta.",
+   "verificar": [
+    {
+     "ref": "5:14",
+     "contiene": [
+      "Habló más Jehová a Moisés"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "moises",
+    "a moises"
+   ],
+   "mostrar": "A Moisés"
+  },
+  {
+   "id": "LV05-F10",
+   "dif": "facil",
+   "ref": "Lv 5:15",
+   "pregunta": "¿Qué animal traerá quien peque por yerro en las cosas santas de Jehová?",
+   "explicacion": "Se elegía de entre los rebaños.",
+   "verificar": [
+    {
+     "ref": "5:15",
+     "contiene": [
+      "traerá por su culpa a Jehová un carnero"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "carnero",
+    "un carnero",
+    "el carnero",
+    "un carnero sin defecto",
+    "carnero sin defecto"
+   ],
+   "mostrar": "Un carnero"
+  },
+  {
+   "id": "LV05-F11",
+   "dif": "facil",
+   "ref": "Lv 5:16",
+   "pregunta": "¿Cuánto añadirá a su pago el que defraudó en las cosas santas de Jehová?",
+   "explicacion": "Se sumaba a lo que había defraudado.",
+   "verificar": [
+    {
+     "ref": "5:16",
+     "contiene": [
+      "añadirá a ello la quinta parte"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La quinta parte",
+    "La tercera parte",
+    "La cuarta parte",
+    "La séptima parte"
+   ]
+  },
+  {
+   "id": "LV05-F12",
+   "dif": "facil",
+   "ref": "Lv 5:17",
+   "pregunta": "¿Cómo se considera a quien hace algo prohibido por Jehová sin saberlo?",
+   "explicacion": "El no saberlo no lo libra de llevar su pecado.",
+   "verificar": [
+    {
+     "ref": "5:17",
+     "contiene": [
+      "aun sin hacerlo a sabiendas, es culpable"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Culpable",
+    "Inocente",
+    "Inmundo",
+    "Maldito"
+   ]
+  },
+  {
+   "id": "LV05-D01",
+   "dif": "dificil",
+   "ref": "Lv 5:2",
+   "pregunta": "¿Cómo queda quien toca el cadáver de un animal inmundo, aunque no lo sepa?",
+   "explicacion": "No darse cuenta no cambia su estado.",
+   "verificar": [
+    {
+     "ref": "5:2",
+     "contiene": [
+      "bien que no lo supiere, será inmunda y habrá delinquido"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Inmundo y habiendo delinquido",
+    "Inmundo, pero sin haber delinquido",
+    "Limpio, pero apartado siete días",
+    "Limpio y sin haber delinquido"
+   ]
+  },
+  {
+   "id": "LV05-D02",
+   "dif": "dificil",
+   "ref": "Lv 5:2",
+   "pregunta": "Además de la bestia y del animal inmundos, ¿el cadáver de qué otro ser inmundo se menciona?",
+   "explicacion": "Tocar cualquiera de esos cadáveres volvía inmunda a la persona.",
+   "verificar": [
+    {
+     "ref": "5:2",
+     "contiene": [
+      "o cadáver de reptil inmundo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "reptil",
+    "un reptil",
+    "el reptil",
+    "de reptil",
+    "de un reptil",
+    "reptil inmundo",
+    "reptiles",
+    "los reptiles"
+   ],
+   "mostrar": "Reptil"
+  },
+  {
+   "id": "LV05-D03",
+   "dif": "dificil",
+   "ref": "Lv 5:3",
+   "pregunta": "Si alguien toca inmundicia de hombre y no se da cuenta, ¿cuándo será culpable?",
+   "explicacion": "Al principio no lo había echado de ver.",
+   "verificar": [
+    {
+     "ref": "5:3",
+     "contiene": [
+      "si después llegare a saberlo, será culpable"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cuando llegue a saberlo",
+    "Cuando se ponga el sol",
+    "Cuando pasen siete días",
+    "Cuando entre en su casa"
+   ]
+  },
+  {
+   "id": "LV05-D04",
+   "dif": "dificil",
+   "ref": "Lv 5:4",
+   "pregunta": "¿Qué juraba hacer quien es culpable por jurar a la ligera con sus labios?",
+   "explicacion": "Cuenta cualquier cosa que se diga con juramento.",
+   "verificar": [
+    {
+     "ref": "5:4",
+     "contiene": [
+      "jurare a la ligera con sus labios hacer mal o hacer bien"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Mal o bien",
+    "Guerra o paz",
+    "Compras o ventas",
+    "Votos o ayunos"
+   ]
+  },
+  {
+   "id": "LV05-D05",
+   "dif": "dificil",
+   "ref": "Lv 5:7",
+   "pregunta": "De las dos aves que trae el que no tiene para un animal del rebaño, una es para expiación. ¿Y la otra?",
+   "explicacion": "El sacerdote ofrece cada una con su propio fin.",
+   "verificar": [
+    {
+     "ref": "5:7",
+     "contiene": [
+      "el uno para expiación, y el otro para holocausto"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "holocausto",
+    "para holocausto",
+    "para el holocausto",
+    "el holocausto",
+    "un holocausto"
+   ],
+   "mostrar": "Para holocausto"
+  },
+  {
+   "id": "LV05-D06",
+   "dif": "dificil",
+   "ref": "Lv 5:9",
+   "pregunta": "¿Dónde rocía el sacerdote sangre del ave ofrecida para expiación?",
+   "explicacion": "El resto de la sangre va al pie del altar.",
+   "verificar": [
+    {
+     "ref": "5:9",
+     "contiene": [
+      "rociará de la sangre de la expiación sobre la pared del altar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sobre la pared del altar",
+    "Sobre el velo del santuario",
+    "Sobre la puerta del atrio",
+    "Sobre el arca del pacto"
+   ]
+  },
+  {
+   "id": "LV05-D07",
+   "dif": "dificil",
+   "ref": "Lv 5:11",
+   "pregunta": "¿Qué medida de flor de harina trae el que no puede ofrecer dos aves por su pecado?",
+   "explicacion": "Es la ofrenda prevista para quien menos tiene.",
+   "verificar": [
+    {
+     "ref": "5:11",
+     "contiene": [
+      "la décima parte de un efa de flor de harina"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La décima parte de un efa",
+    "La mitad de un efa",
+    "La sexta parte de un efa",
+    "La tercera parte de un efa"
+   ]
+  },
+  {
+   "id": "LV05-D08",
+   "dif": "dificil",
+   "ref": "Lv 5:12",
+   "pregunta": "¿Para qué hace arder el sacerdote una porción de la flor de harina del que pecó?",
+   "explicacion": "Arde sobre las ofrendas encendidas a Jehová.",
+   "verificar": [
+    {
+     "ref": "5:12",
+     "contiene": [
+      "para memoria de él, y la hará arder en el altar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para memoria",
+    "Para perfume",
+    "Para alimento",
+    "Para señal"
+   ]
+  },
+  {
+   "id": "LV05-D09",
+   "dif": "dificil",
+   "ref": "Lv 5:13",
+   "pregunta": "¿Como qué otra ofrenda se trata el sobrante de la flor de harina traída por el pecado?",
+   "explicacion": "En las dos, lo que sobra tiene el mismo destinatario.",
+   "verificar": [
+    {
+     "ref": "5:13",
+     "contiene": [
+      "el sobrante será del sacerdote, como la ofrenda de vianda"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La ofrenda de vianda",
+    "La ofrenda mecida",
+    "La ofrenda de paz",
+    "La ofrenda de primicias"
+   ]
+  },
+  {
+   "id": "LV05-D10",
+   "dif": "dificil",
+   "ref": "Lv 5:15",
+   "pregunta": "¿De qué metal son los siclos con que se estima la ofrenda por un yerro en las cosas santas?",
+   "explicacion": "Se usaba como medida el siclo del santuario.",
+   "verificar": [
+    {
+     "ref": "5:15",
+     "contiene": [
+      "conforme a tu estimación en siclos de plata"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "plata",
+    "de plata",
+    "la plata"
+   ],
+   "mostrar": "De plata"
+  },
+  {
+   "id": "LV05-D11",
+   "dif": "dificil",
+   "ref": "Lv 5:15",
+   "pregunta": "¿Qué condición debe cumplir el animal que se trae por un yerro en las cosas santas?",
+   "explicacion": "Lo mismo se exige a quien peca por ignorancia.",
+   "verificar": [
+    {
+     "ref": "5:15",
+     "contiene": [
+      "un carnero sin defecto de los rebaños"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No tener defecto",
+    "Ser primogénito",
+    "Tener tres años",
+    "Ser todo blanco"
+   ]
+  },
+  {
+   "id": "LV05-D12",
+   "dif": "dificil",
+   "ref": "Lv 5:16",
+   "pregunta": "¿A quién entrega su pago el que defraudó en las cosas santas de Jehová?",
+   "explicacion": "Es también quien hace expiación por él.",
+   "verificar": [
+    {
+     "ref": "5:16",
+     "contiene": [
+      "y lo dará al sacerdote"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al sacerdote",
+    "A los jueces",
+    "A los ancianos",
+    "A los pobres"
+   ]
+  },
+  {
+   "id": "LV05-D13",
+   "dif": "dificil",
+   "ref": "Lv 5:19",
+   "pregunta": "El capítulo termina diciendo que hubo infracción. ¿Contra quién se delinquió?",
+   "explicacion": "Se refiere a quien hizo algo que Jehová había mandado no hacer.",
+   "verificar": [
+    {
+     "ref": "5:19",
+     "contiene": [
+      "ciertamente delinquió contra Jehová"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jehova",
+    "contra jehova",
+    "dios",
+    "contra dios",
+    "jehova dios",
+    "contra jehova dios",
+    "el senor",
+    "contra el senor"
+   ],
+   "mostrar": "Contra Jehová"
+  }
+ ]
+}

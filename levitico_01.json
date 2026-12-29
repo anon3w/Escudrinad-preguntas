@@ -1,0 +1,580 @@
+{
+ "libro": "Levítico",
+ "nivel": "Levítico 1",
+ "titulo": "Los holocaustos",
+ "capitulos": [
+  1
+ ],
+ "preguntas": [
+  {
+   "id": "LV01-F01",
+   "dif": "facil",
+   "ref": "Lv 1:1",
+   "pregunta": "¿A quién llamó Jehová para darle las instrucciones sobre las ofrendas?",
+   "explicacion": "Él debía transmitirlas después.",
+   "verificar": [
+    {
+     "ref": "1:1",
+     "contiene": [
+      "Llamó Jehová a Moisés"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "moises",
+    "a moises"
+   ],
+   "mostrar": "Moisés"
+  },
+  {
+   "id": "LV01-F02",
+   "dif": "facil",
+   "ref": "Lv 1:1",
+   "pregunta": "¿Desde dónde habló Jehová al dar las leyes del holocausto?",
+   "explicacion": "Así comienza el capítulo.",
+   "verificar": [
+    {
+     "ref": "1:1",
+     "contiene": [
+      "habló con él desde el tabernáculo de reunión"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Desde el tabernáculo de reunión",
+    "Desde la cumbre del monte Sinaí",
+    "Desde una zarza que ardía",
+    "Desde la entrada del campamento"
+   ]
+  },
+  {
+   "id": "LV01-F03",
+   "dif": "facil",
+   "ref": "Lv 1:2",
+   "pregunta": "¿A quiénes había que comunicar las leyes sobre las ofrendas de ganado?",
+   "explicacion": "Cualquiera de ellos podía traer una ofrenda.",
+   "verificar": [
+    {
+     "ref": "1:2",
+     "contiene": [
+      "Habla a los hijos de Israel y diles"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los hijos de Israel",
+    "Solo a los hijos de Aarón",
+    "Solo a los ancianos",
+    "Solo a los jefes de las tribus"
+   ]
+  },
+  {
+   "id": "LV01-F04",
+   "dif": "facil",
+   "ref": "Lv 1:3",
+   "pregunta": "¿Cómo debía ser el animal del holocausto de ganado vacuno?",
+   "explicacion": "Se ofrecía de forma voluntaria.",
+   "verificar": [
+    {
+     "ref": "1:3",
+     "contiene": [
+      "Si su ofrenda fuere holocausto vacuno, macho sin defecto lo ofrecerá"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Macho sin defecto",
+    "Hembra sin defecto",
+    "Macho o hembra sin defecto",
+    "Hembra de tres años"
+   ]
+  },
+  {
+   "id": "LV01-F05",
+   "dif": "facil",
+   "ref": "Lv 1:4",
+   "pregunta": "¿Sobre qué parte del holocausto vacuno ponía la mano el que lo ofrecía?",
+   "explicacion": "Lo hacía antes de degollar al animal.",
+   "verificar": [
+    {
+     "ref": "1:4",
+     "contiene": [
+      "pondrá su mano sobre la cabeza del holocausto"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cabeza",
+    "la cabeza",
+    "sobre la cabeza",
+    "en la cabeza"
+   ],
+   "mostrar": "La cabeza"
+  },
+  {
+   "id": "LV01-F06",
+   "dif": "facil",
+   "ref": "Lv 1:5",
+   "pregunta": "¿Quiénes rociaban la sangre del holocausto vacuno sobre el altar?",
+   "explicacion": "La rociaban alrededor del altar.",
+   "verificar": [
+    {
+     "ref": "1:5",
+     "contiene": [
+      "los sacerdotes hijos de Aarón ofrecerán la sangre, y la rociarán"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los sacerdotes hijos de Aarón",
+    "Los ancianos de Israel",
+    "Los jefes de las tribus",
+    "Los hijos de Moisés"
+   ]
+  },
+  {
+   "id": "LV01-F07",
+   "dif": "facil",
+   "ref": "Lv 1:7",
+   "pregunta": "¿Qué se componía sobre el fuego del altar al preparar el holocausto vacuno?",
+   "explicacion": "Sobre ella se colocaba después la ofrenda.",
+   "verificar": [
+    {
+     "ref": "1:7",
+     "contiene": [
+      "compondrán la leña sobre el fuego"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La leña",
+    "El incienso",
+    "Las brasas",
+    "Las cenizas"
+   ]
+  },
+  {
+   "id": "LV01-F08",
+   "dif": "facil",
+   "ref": "Lv 1:9",
+   "pregunta": "¿Con qué se lavaban algunas partes del holocausto vacuno antes de quemarlo?",
+   "explicacion": "Luego el sacerdote lo hacía arder todo.",
+   "verificar": [
+    {
+     "ref": "1:9",
+     "contiene": [
+      "lavará con agua los intestinos y las piernas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "agua",
+    "con agua",
+    "con el agua",
+    "el agua"
+   ],
+   "mostrar": "Con agua"
+  },
+  {
+   "id": "LV01-F09",
+   "dif": "facil",
+   "ref": "Lv 1:9",
+   "pregunta": "¿Cómo se describe el holocausto vacuno que ardía sobre el altar?",
+   "explicacion": "También se dice así de los otros holocaustos.",
+   "verificar": [
+    {
+     "ref": "1:9",
+     "contiene": [
+      "holocausto es, ofrenda encendida de olor grato para Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ofrenda encendida de olor grato",
+    "Ofrenda mecida de primicias",
+    "Ofrenda secreta de los sacerdotes",
+    "Ofrenda de rescate por los primogénitos"
+   ]
+  },
+  {
+   "id": "LV01-F10",
+   "dif": "facil",
+   "ref": "Lv 1:10",
+   "pregunta": "¿Qué dos clases de animales del rebaño se podían ofrecer en holocausto?",
+   "explicacion": "Era otra posibilidad distinta del ganado vacuno.",
+   "verificar": [
+    {
+     "ref": "1:10",
+     "contiene": [
+      "fuere del rebaño, de las ovejas o de las cabras"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ovejas cabras",
+    "ovejas y cabras",
+    "ovejas o cabras",
+    "cabras y ovejas",
+    "cabras o ovejas",
+    "cabras u ovejas",
+    "las ovejas y las cabras",
+    "de las ovejas o de las cabras",
+    "oveja cabra",
+    "oveja y cabra",
+    "oveja o cabra"
+   ],
+   "mostrar": "Ovejas y cabras",
+   "conjunto": true
+  },
+  {
+   "id": "LV01-F11",
+   "dif": "facil",
+   "ref": "Lv 1:14",
+   "pregunta": "¿Qué aves se podían ofrecer en holocausto?",
+   "explicacion": "El capítulo las trata después del ganado.",
+   "verificar": [
+    {
+     "ref": "1:14",
+     "contiene": [
+      "presentará su ofrenda de tórtolas, o de palominos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tórtolas o palominos",
+    "Codornices o perdices",
+    "Gorriones o golondrinas",
+    "Gallinas o gansos"
+   ]
+  },
+  {
+   "id": "LV01-F12",
+   "dif": "facil",
+   "ref": "Lv 1:15",
+   "pregunta": "En el holocausto de aves, ¿quién le quitaba la cabeza al ave?",
+   "explicacion": "Después la hacía arder en el altar.",
+   "verificar": [
+    {
+     "ref": "1:15",
+     "contiene": [
+      "el sacerdote la ofrecerá sobre el altar, y le quitará la cabeza"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El sacerdote",
+    "El que traía la ofrenda",
+    "Un anciano del pueblo",
+    "El jefe de la tribu"
+   ]
+  },
+  {
+   "id": "LV01-D01",
+   "dif": "dificil",
+   "ref": "Lv 1:3",
+   "pregunta": "¿Dónde debía ofrecerse el holocausto vacuno?",
+   "explicacion": "Se presentaba delante de Jehová.",
+   "verificar": [
+    {
+     "ref": "1:3",
+     "contiene": [
+      "lo ofrecerá a la puerta del tabernáculo de reunión"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A la puerta del tabernáculo",
+    "A la puerta de la tienda propia",
+    "A la entrada del campamento",
+    "Al pie del monte Sinaí"
+   ]
+  },
+  {
+   "id": "LV01-D02",
+   "dif": "dificil",
+   "ref": "Lv 1:4",
+   "pregunta": "¿Para qué era aceptado el holocausto vacuno en favor de quien lo ofrecía?",
+   "explicacion": "Se dice al hablar del gesto de poner la mano.",
+   "verificar": [
+    {
+     "ref": "1:4",
+     "contiene": [
+      "será aceptado para expiación suya"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para expiación suya",
+    "Para cumplir su voto",
+    "Para sanar su enfermedad",
+    "Para consagrar su casa"
+   ]
+  },
+  {
+   "id": "LV01-D03",
+   "dif": "dificil",
+   "ref": "Lv 1:5",
+   "pregunta": "¿Qué animal vacuno se degollaba en el holocausto?",
+   "explicacion": "Se hacía en la presencia de Jehová.",
+   "verificar": [
+    {
+     "ref": "1:5",
+     "contiene": [
+      "degollará el becerro en la presencia de Jehová"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "becerro",
+    "el becerro",
+    "un becerro"
+   ],
+   "mostrar": "Un becerro"
+  },
+  {
+   "id": "LV01-D04",
+   "dif": "dificil",
+   "ref": "Lv 1:6",
+   "pregunta": "¿Qué se hacía con el holocausto vacuno después de desollarlo?",
+   "explicacion": "Luego se acomodaba sobre el altar.",
+   "verificar": [
+    {
+     "ref": "1:6",
+     "contiene": [
+      "desollará el holocausto, y lo dividirá en sus piezas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Dividirlo en sus piezas",
+    "Cocerlo en una caldera",
+    "Untarlo con aceite",
+    "Envolverlo en un lienzo"
+   ]
+  },
+  {
+   "id": "LV01-D05",
+   "dif": "dificil",
+   "ref": "Lv 1:8",
+   "pregunta": "En el holocausto vacuno, ¿qué acomodaban los sacerdotes sobre el altar además de las piezas y la cabeza?",
+   "explicacion": "Iba encima de la leña encendida.",
+   "verificar": [
+    {
+     "ref": "1:8",
+     "contiene": [
+      "acomodarán las piezas, la cabeza y la grosura de los intestinos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La grosura de los intestinos",
+    "La piel del animal",
+    "Las plumas de un ave",
+    "Las tortas con aceite"
+   ]
+  },
+  {
+   "id": "LV01-D06",
+   "dif": "dificil",
+   "ref": "Lv 1:11",
+   "pregunta": "¿A qué lado del altar se degollaba el holocausto del rebaño?",
+   "explicacion": "El capítulo solo da este detalle para el rebaño.",
+   "verificar": [
+    {
+     "ref": "1:11",
+     "contiene": [
+      "lo degollará al lado norte del altar"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "norte",
+    "al norte",
+    "el norte",
+    "lado norte",
+    "al lado norte",
+    "el lado norte"
+   ],
+   "mostrar": "Al lado norte"
+  },
+  {
+   "id": "LV01-D07",
+   "dif": "dificil",
+   "ref": "Lv 1:13",
+   "pregunta": "¿Qué partes del holocausto del rebaño se lavaban?",
+   "explicacion": "Después se ofrecía todo sobre el altar.",
+   "verificar": [
+    {
+     "ref": "1:13",
+     "contiene": [
+      "lavará las entrañas y las piernas con agua"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las entrañas y las piernas",
+    "La cabeza y los cuernos",
+    "La piel y la lana",
+    "El cuello y el lomo"
+   ]
+  },
+  {
+   "id": "LV01-D08",
+   "dif": "dificil",
+   "ref": "Lv 1:15",
+   "pregunta": "En el holocausto de aves, ¿dónde se exprimía la sangre?",
+   "explicacion": "En el ganado, en cambio, se rociaba.",
+   "verificar": [
+    {
+     "ref": "1:15",
+     "contiene": [
+      "su sangre será exprimida sobre la pared del altar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sobre la pared del altar",
+    "Sobre los cuernos del altar",
+    "Sobre el velo del santuario",
+    "Sobre las piedras del camino"
+   ]
+  },
+  {
+   "id": "LV01-D09",
+   "dif": "dificil",
+   "ref": "Lv 1:16",
+   "pregunta": "En el holocausto de aves, ¿qué se quitaba al ave además de la cabeza?",
+   "explicacion": "Esas partes no se quemaban con el ave.",
+   "verificar": [
+    {
+     "ref": "1:16",
+     "contiene": [
+      "le quitará el buche y las plumas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El buche y las plumas",
+    "Las alas y la cola",
+    "El pico y las patas",
+    "El corazón y el hígado"
+   ]
+  },
+  {
+   "id": "LV01-D10",
+   "dif": "dificil",
+   "ref": "Lv 1:16",
+   "pregunta": "En el holocausto de aves, ¿hacia qué punto cardinal, junto al altar, se echaba lo que no se quemaba?",
+   "explicacion": "Es un detalle propio del holocausto de aves.",
+   "verificar": [
+    {
+     "ref": "1:16",
+     "contiene": [
+      "lo cual echará junto al altar, hacia el oriente"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "oriente",
+    "al oriente",
+    "hacia el oriente",
+    "el oriente",
+    "este",
+    "el este",
+    "al este",
+    "hacia el este"
+   ],
+   "mostrar": "Hacia el oriente"
+  },
+  {
+   "id": "LV01-D11",
+   "dif": "dificil",
+   "ref": "Lv 1:16",
+   "pregunta": "En el holocausto de aves, ¿en qué lugar se echaban las partes que no se quemaban?",
+   "explicacion": "Estaba junto al altar.",
+   "verificar": [
+    {
+     "ref": "1:16",
+     "contiene": [
+      "junto al altar, hacia el oriente, en el lugar de las cenizas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el lugar de las cenizas",
+    "En el lugar de la leña",
+    "En el lugar de las vasijas",
+    "En el lugar de los panes"
+   ]
+  },
+  {
+   "id": "LV01-D12",
+   "dif": "dificil",
+   "ref": "Lv 1:17",
+   "pregunta": "¿Por dónde hendía el sacerdote el ave del holocausto?",
+   "explicacion": "Luego la hacía arder sobre la leña.",
+   "verificar": [
+    {
+     "ref": "1:17",
+     "contiene": [
+      "la henderá por sus alas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "alas",
+    "las alas",
+    "por las alas",
+    "por sus alas",
+    "sus alas"
+   ],
+   "mostrar": "Por las alas"
+  },
+  {
+   "id": "LV01-D13",
+   "dif": "dificil",
+   "ref": "Lv 1:17",
+   "pregunta": "Al hender el ave del holocausto, ¿qué no debía hacer el sacerdote?",
+   "explicacion": "El ganado sí se partía en piezas.",
+   "verificar": [
+    {
+     "ref": "1:17",
+     "contiene": [
+      "pero no la dividirá en dos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Dividirla en dos",
+    "Ponerla sobre la leña",
+    "Hacerla arder",
+    "Acercarla al altar"
+   ]
+  }
+ ]
+}

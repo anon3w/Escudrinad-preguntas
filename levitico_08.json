@@ -1,0 +1,892 @@
+{
+ "libro": "Levítico",
+ "nivel": "Levítico 8",
+ "titulo": "El comienzo del sacerdocio",
+ "capitulos": [
+  8
+ ],
+ "preguntas": [
+  {
+   "id": "LV08-F01",
+   "dif": "facil",
+   "ref": "Lv 8:3",
+   "pregunta": "¿A quién debía reunir Moisés a la puerta del tabernáculo de reunión?",
+   "explicacion": "Todos acudieron a la puerta.",
+   "verificar": [
+    {
+     "ref": "8:3",
+     "contiene": [
+      "reúne toda la congregación a la puerta del tabernáculo de reunión"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A toda la congregación",
+    "Solo a los ancianos",
+    "Solo a los levitas",
+    "Solo a los jefes de las tribus"
+   ]
+  },
+  {
+   "id": "LV08-F02",
+   "dif": "facil",
+   "ref": "Lv 8:5",
+   "pregunta": "Según Moisés, ¿quién había mandado lo que se iba a hacer con Aarón?",
+   "explicacion": "Moisés lo anunció antes de empezar.",
+   "verificar": [
+    {
+     "ref": "8:5",
+     "contiene": [
+      "Esto es lo que Jehová ha mandado hacer"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jehova",
+    "dios",
+    "jehova dios",
+    "el senor",
+    "senor"
+   ],
+   "mostrar": "Jehová"
+  },
+  {
+   "id": "LV08-F03",
+   "dif": "facil",
+   "ref": "Lv 8:6",
+   "pregunta": "¿Con qué lavó Moisés a Aarón y a sus hijos?",
+   "explicacion": "Lo hizo antes de ponerles las vestiduras.",
+   "verificar": [
+    {
+     "ref": "8:6",
+     "contiene": [
+      "hizo acercarse a Aarón y a sus hijos, y los lavó con agua"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "agua",
+    "con agua",
+    "con el agua",
+    "el agua"
+   ],
+   "mostrar": "Con agua"
+  },
+  {
+   "id": "LV08-F04",
+   "dif": "facil",
+   "ref": "Lv 8:7",
+   "pregunta": "¿Qué prenda puso Moisés primero sobre Aarón?",
+   "explicacion": "Enseguida se la ciñó con el cinto.",
+   "verificar": [
+    {
+     "ref": "8:7",
+     "contiene": [
+      "puso sobre él la túnica, y le ciñó con el cinto; le vistió después el manto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La túnica",
+    "El manto",
+    "El efod",
+    "La mitra"
+   ]
+  },
+  {
+   "id": "LV08-F05",
+   "dif": "facil",
+   "ref": "Lv 8:8",
+   "pregunta": "¿Qué puso Moisés dentro del pectoral de Aarón?",
+   "explicacion": "El pectoral iba encima de las demás vestiduras.",
+   "verificar": [
+    {
+     "ref": "8:8",
+     "contiene": [
+      "el pectoral, y puso dentro del mismo los Urim y Tumim"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "urim tumim",
+    "urim y tumim",
+    "los urim y tumim",
+    "los urim y los tumim",
+    "el urim y el tumim",
+    "urim y el tumim"
+   ],
+   "mostrar": "Los Urim y Tumim",
+   "conjunto": true
+  },
+  {
+   "id": "LV08-F06",
+   "dif": "facil",
+   "ref": "Lv 8:9",
+   "pregunta": "¿De qué metal era la lámina que Moisés puso sobre la mitra de Aarón?",
+   "explicacion": "El texto la llama también diadema santa.",
+   "verificar": [
+    {
+     "ref": "8:9",
+     "contiene": [
+      "puso la lámina de oro, la diadema santa"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "oro",
+    "de oro",
+    "el oro"
+   ],
+   "mostrar": "De oro"
+  },
+  {
+   "id": "LV08-F07",
+   "dif": "facil",
+   "ref": "Lv 8:10",
+   "pregunta": "¿Qué ungió Moisés antes de ungir a Aarón?",
+   "explicacion": "Así santificó todas aquellas cosas.",
+   "verificar": [
+    {
+     "ref": "8:10",
+     "contiene": [
+      "ungió el tabernáculo y todas las cosas que estaban en él"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El tabernáculo y lo que había en él",
+    "El campamento y sus tiendas",
+    "El becerro y los dos carneros",
+    "La congregación y sus ancianos"
+   ]
+  },
+  {
+   "id": "LV08-F08",
+   "dif": "facil",
+   "ref": "Lv 8:11",
+   "pregunta": "¿Cuántas veces roció Moisés el altar con el aceite de la unción?",
+   "explicacion": "También ungió sus utensilios.",
+   "verificar": [
+    {
+     "ref": "8:11",
+     "contiene": [
+      "roció de él sobre el altar siete veces"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "siete",
+    "7",
+    "siete veces",
+    "7 veces"
+   ],
+   "mostrar": "Siete veces"
+  },
+  {
+   "id": "LV08-F09",
+   "dif": "facil",
+   "ref": "Lv 8:12",
+   "pregunta": "¿Para qué derramó Moisés aceite de la unción sobre la cabeza de Aarón?",
+   "explicacion": "Aarón ya llevaba puestas sus vestiduras.",
+   "verificar": [
+    {
+     "ref": "8:12",
+     "contiene": [
+      "sobre la cabeza de Aarón, y lo ungió para santificarlo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para santificarlo",
+    "Para sanarlo",
+    "Para consolarlo",
+    "Para despedirlo"
+   ]
+  },
+  {
+   "id": "LV08-F10",
+   "dif": "facil",
+   "ref": "Lv 8:13",
+   "pregunta": "¿Qué ajustó Moisés a los hijos de Aarón al vestirlos?",
+   "explicacion": "Lo hizo como Jehová lo había mandado.",
+   "verificar": [
+    {
+     "ref": "8:13",
+     "contiene": [
+      "les ciñó con cintos, y les ajustó las tiaras"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las tiaras",
+    "Los pectorales",
+    "Los mantos",
+    "Las sandalias"
+   ]
+  },
+  {
+   "id": "LV08-F11",
+   "dif": "facil",
+   "ref": "Lv 8:14",
+   "pregunta": "¿Sobre la cabeza de qué animal pusieron primero las manos Aarón y sus hijos?",
+   "explicacion": "Después harían lo mismo con otros dos animales.",
+   "verificar": [
+    {
+     "ref": "8:14",
+     "contiene": [
+      "pusieron sus manos sobre la cabeza del becerro de la expiación"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "becerro",
+    "el becerro",
+    "un becerro",
+    "becerro de la expiacion",
+    "el becerro de la expiacion",
+    "del becerro",
+    "sobre el becerro"
+   ],
+   "mostrar": "El becerro de la expiación"
+  },
+  {
+   "id": "LV08-F12",
+   "dif": "facil",
+   "ref": "Lv 8:15",
+   "pregunta": "¿Qué hizo Moisés con la sangre que quedó del becerro?",
+   "explicacion": "Antes había usado una parte para purificar el altar.",
+   "verificar": [
+    {
+     "ref": "8:15",
+     "contiene": [
+      "echó la demás sangre al pie del altar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La echó al pie del altar",
+    "La roció sobre la congregación",
+    "La derramó fuera del campamento",
+    "La guardó en una vasija"
+   ]
+  },
+  {
+   "id": "LV08-F13",
+   "dif": "facil",
+   "ref": "Lv 8:17",
+   "pregunta": "¿Qué hizo Moisés con la piel, la carne y el estiércol del becerro?",
+   "explicacion": "Solo algunas partes del animal ardieron en el altar.",
+   "verificar": [
+    {
+     "ref": "8:17",
+     "contiene": [
+      "su piel, su carne y su estiércol, lo quemó al fuego fuera del campamento"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los quemó fuera del campamento",
+    "Los quemó sobre el altar",
+    "Los enterró junto al tabernáculo",
+    "Los entregó a los levitas"
+   ]
+  },
+  {
+   "id": "LV08-F14",
+   "dif": "facil",
+   "ref": "Lv 8:18",
+   "pregunta": "¿Qué clase de ofrenda fue el primer carnero que trajeron?",
+   "explicacion": "El segundo carnero tuvo otro uso.",
+   "verificar": [
+    {
+     "ref": "8:18",
+     "contiene": [
+      "hizo que trajeran el carnero del holocausto"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "holocausto",
+    "un holocausto",
+    "el holocausto",
+    "de holocausto",
+    "ofrenda de holocausto"
+   ],
+   "mostrar": "Holocausto"
+  },
+  {
+   "id": "LV08-F15",
+   "dif": "facil",
+   "ref": "Lv 8:22",
+   "pregunta": "¿Cómo se llama en el relato al segundo carnero que trajeron?",
+   "explicacion": "Aarón y sus hijos pusieron también las manos sobre él.",
+   "verificar": [
+    {
+     "ref": "8:22",
+     "contiene": [
+      "trajeran el otro carnero, el carnero de las consagraciones"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El carnero de las consagraciones",
+    "El carnero de la expiación",
+    "El carnero de la reconciliación",
+    "El carnero del sacrificio de paz"
+   ]
+  },
+  {
+   "id": "LV08-F16",
+   "dif": "facil",
+   "ref": "Lv 8:23",
+   "pregunta": "¿En qué partes del cuerpo de Aarón puso Moisés sangre del segundo carnero?",
+   "explicacion": "Las tres eran del lado derecho.",
+   "verificar": [
+    {
+     "ref": "8:23",
+     "contiene": [
+      "sobre el lóbulo de la oreja derecha de Aarón, sobre el dedo pulgar de su mano derecha, y sobre el dedo pulgar de su pie derecho"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En la oreja, la mano y el pie",
+    "En la frente, el pecho y la mano",
+    "En la boca, la frente y el pie",
+    "En la oreja, el pecho y la rodilla"
+   ]
+  },
+  {
+   "id": "LV08-F17",
+   "dif": "facil",
+   "ref": "Lv 8:31",
+   "pregunta": "¿Qué mandó Moisés a Aarón y a sus hijos que hicieran con la carne?",
+   "explicacion": "La acompañarían con pan.",
+   "verificar": [
+    {
+     "ref": "8:31",
+     "contiene": [
+      "Hervid la carne a la puerta del tabernáculo de reunión; y comedla allí"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hervirla y comerla",
+    "Asarla y repartirla",
+    "Salarla y guardarla",
+    "Secarla y venderla"
+   ]
+  },
+  {
+   "id": "LV08-F18",
+   "dif": "facil",
+   "ref": "Lv 8:33",
+   "pregunta": "¿Durante cuántos días no saldrían Aarón y sus hijos de la puerta del tabernáculo?",
+   "explicacion": "Era el tiempo de sus consagraciones.",
+   "verificar": [
+    {
+     "ref": "8:33",
+     "contiene": [
+      "De la puerta del tabernáculo de reunión no saldréis en siete días"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "siete",
+    "7",
+    "siete dias",
+    "7 dias",
+    "durante siete dias"
+   ],
+   "mostrar": "Siete días"
+  },
+  {
+   "id": "LV08-F19",
+   "dif": "facil",
+   "ref": "Lv 8:35",
+   "pregunta": "Según Moisés, ¿para qué debían Aarón y sus hijos guardar la ordenanza de Jehová?",
+   "explicacion": "Moisés dijo que así le había sido mandado.",
+   "verificar": [
+    {
+     "ref": "8:35",
+     "contiene": [
+      "guardaréis la ordenanza delante de Jehová, para que no muráis"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para no morir",
+    "Para no enfermar",
+    "Para no ser expulsados",
+    "Para no perder las vestiduras"
+   ]
+  },
+  {
+   "id": "LV08-F20",
+   "dif": "facil",
+   "ref": "Lv 8:36",
+   "pregunta": "¿Cómo cumplieron Aarón y sus hijos lo que Jehová mandó por medio de Moisés?",
+   "explicacion": "Así termina el capítulo.",
+   "verificar": [
+    {
+     "ref": "8:36",
+     "contiene": [
+      "Aarón y sus hijos hicieron todas las cosas que mandó Jehová por medio de Moisés"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo hicieron todo",
+    "Lo hicieron solo en parte",
+    "Lo dejaron para otro día",
+    "Lo encargaron a otros"
+   ]
+  },
+  {
+   "id": "LV08-D01",
+   "dif": "dificil",
+   "ref": "Lv 8:7",
+   "pregunta": "¿Qué prenda vistió Moisés a Aarón justo antes de ponerle el efod?",
+   "explicacion": "Moisés lo fue vistiendo prenda por prenda.",
+   "verificar": [
+    {
+     "ref": "8:7",
+     "contiene": [
+      "le vistió después el manto, y puso sobre él el efod"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "manto",
+    "el manto",
+    "un manto"
+   ],
+   "mostrar": "El manto"
+  },
+  {
+   "id": "LV08-D02",
+   "dif": "dificil",
+   "ref": "Lv 8:7",
+   "pregunta": "¿Con qué ajustó Moisés el efod sobre Aarón?",
+   "explicacion": "Después le puso encima el pectoral.",
+   "verificar": [
+    {
+     "ref": "8:7",
+     "contiene": [
+      "lo ciñó con el cinto del efod, y lo ajustó con él"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con su cinto",
+    "Con cadenillas de oro",
+    "Con un cordón de azul",
+    "Con anillos de bronce"
+   ]
+  },
+  {
+   "id": "LV08-D03",
+   "dif": "dificil",
+   "ref": "Lv 8:9",
+   "pregunta": "¿En qué parte de la mitra de Aarón puso Moisés la lámina?",
+   "explicacion": "Lo hizo como Jehová había mandado.",
+   "verificar": [
+    {
+     "ref": "8:9",
+     "contiene": [
+      "sobre la mitra, en frente, puso la lámina de oro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En frente",
+    "Por detrás",
+    "A un lado",
+    "Por dentro"
+   ]
+  },
+  {
+   "id": "LV08-D04",
+   "dif": "dificil",
+   "ref": "Lv 8:11",
+   "pregunta": "¿Qué ungió Moisés junto con su base?",
+   "explicacion": "También ungió el altar con todos sus utensilios.",
+   "verificar": [
+    {
+     "ref": "8:11",
+     "contiene": [
+      "ungió el altar y todos sus utensilios, y la fuente y su base"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "fuente",
+    "la fuente"
+   ],
+   "mostrar": "La fuente"
+  },
+  {
+   "id": "LV08-D05",
+   "dif": "dificil",
+   "ref": "Lv 8:15",
+   "pregunta": "¿En qué parte del altar puso Moisés con su dedo la sangre del becerro?",
+   "explicacion": "Con ello purificó el altar.",
+   "verificar": [
+    {
+     "ref": "8:15",
+     "contiene": [
+      "puso con su dedo sobre los cuernos del altar alrededor"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cuernos",
+    "los cuernos",
+    "en los cuernos",
+    "sobre los cuernos",
+    "cuernos del altar",
+    "los cuernos del altar",
+    "en los cuernos del altar",
+    "sobre los cuernos del altar"
+   ],
+   "mostrar": "En los cuernos"
+  },
+  {
+   "id": "LV08-D06",
+   "dif": "dificil",
+   "ref": "Lv 8:15",
+   "pregunta": "¿Para qué santificó Moisés el altar con la sangre del becerro?",
+   "explicacion": "Antes lo había purificado.",
+   "verificar": [
+    {
+     "ref": "8:15",
+     "contiene": [
+      "lo santificó para reconciliar sobre él"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para reconciliar sobre él",
+    "Para quemar incienso en él",
+    "Para poner los panes en él",
+    "Para trasladarlo a otro lugar"
+   ]
+  },
+  {
+   "id": "LV08-D07",
+   "dif": "dificil",
+   "ref": "Lv 8:16",
+   "pregunta": "¿Qué órganos del becerro hizo arder Moisés sobre el altar, con su grosura?",
+   "explicacion": "También ardió la grosura del hígado.",
+   "verificar": [
+    {
+     "ref": "8:16",
+     "contiene": [
+      "los dos riñones, y la grosura de ellos, y lo hizo arder Moisés sobre el altar"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "rinones",
+    "los rinones",
+    "dos rinones",
+    "los dos rinones"
+   ],
+   "mostrar": "Los dos riñones"
+  },
+  {
+   "id": "LV08-D08",
+   "dif": "dificil",
+   "ref": "Lv 8:20",
+   "pregunta": "¿Qué se hizo con el primer carnero antes de quemarlo sobre el altar?",
+   "explicacion": "Al final ardió todo el animal.",
+   "verificar": [
+    {
+     "ref": "8:20",
+     "contiene": [
+      "cortó el carnero en trozos; y Moisés hizo arder la cabeza, y los trozos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se cortó en trozos",
+    "Se untó con aceite",
+    "Se cubrió de incienso",
+    "Se envolvió en lino"
+   ]
+  },
+  {
+   "id": "LV08-D09",
+   "dif": "dificil",
+   "ref": "Lv 8:21",
+   "pregunta": "¿Qué se hizo con los intestinos y las piernas del primer carnero?",
+   "explicacion": "Después ardieron con el resto del animal.",
+   "verificar": [
+    {
+     "ref": "8:21",
+     "contiene": [
+      "Lavó luego con agua los intestinos y las piernas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se lavaron con agua",
+    "Se frotaron con sal",
+    "Se dieron a los sacerdotes",
+    "Se enterraron en la arena"
+   ]
+  },
+  {
+   "id": "LV08-D10",
+   "dif": "dificil",
+   "ref": "Lv 8:24",
+   "pregunta": "Después de Aarón, ¿a quiénes puso Moisés sangre del segundo carnero?",
+   "explicacion": "Hizo con ellos lo mismo que con Aarón.",
+   "verificar": [
+    {
+     "ref": "8:24",
+     "contiene": [
+      "Hizo acercarse luego los hijos de Aarón, y puso Moisés de la sangre sobre el lóbulo de sus orejas derechas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los hijos de Aarón",
+    "A los ancianos de Israel",
+    "A los jefes de las tribus",
+    "A los hijos de Moisés"
+   ]
+  },
+  {
+   "id": "LV08-D11",
+   "dif": "dificil",
+   "ref": "Lv 8:25",
+   "pregunta": "¿Qué tomó Moisés del segundo carnero junto con la grosura, la cola y los riñones?",
+   "explicacion": "Luego lo puso en manos de los sacerdotes.",
+   "verificar": [
+    {
+     "ref": "8:25",
+     "contiene": [
+      "los dos riñones y la grosura de ellos, y la espaldilla derecha"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La espaldilla derecha",
+    "La cabeza",
+    "Las piernas",
+    "La piel"
+   ]
+  },
+  {
+   "id": "LV08-D12",
+   "dif": "dificil",
+   "ref": "Lv 8:26",
+   "pregunta": "Además de dos tortas, ¿qué tomó Moisés del canastillo?",
+   "explicacion": "Una de las tortas era de pan de aceite.",
+   "verificar": [
+    {
+     "ref": "8:26",
+     "contiene": [
+      "una torta sin levadura, y una torta de pan de aceite, y una hojaldre"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "hojaldre",
+    "una hojaldre",
+    "un hojaldre",
+    "la hojaldre",
+    "1 hojaldre"
+   ],
+   "mostrar": "Una hojaldre"
+  },
+  {
+   "id": "LV08-D13",
+   "dif": "dificil",
+   "ref": "Lv 8:27",
+   "pregunta": "¿Qué se hizo con lo que Moisés puso en las manos de Aarón y de sus hijos?",
+   "explicacion": "Luego Moisés lo tomó de sus manos.",
+   "verificar": [
+    {
+     "ref": "8:27",
+     "contiene": [
+      "en las manos de sus hijos, e hizo mecerlo como ofrenda mecida delante de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se meció delante de Jehová",
+    "Se repartió a la congregación",
+    "Se comió junto al altar",
+    "Se guardó en el tabernáculo"
+   ]
+  },
+  {
+   "id": "LV08-D14",
+   "dif": "dificil",
+   "ref": "Lv 8:28",
+   "pregunta": "¿Dónde hizo arder Moisés lo que tomó de las manos de Aarón y de sus hijos?",
+   "explicacion": "Ardió en olor grato.",
+   "verificar": [
+    {
+     "ref": "8:28",
+     "contiene": [
+      "tomó aquellas cosas Moisés de las manos de ellos, y las hizo arder en el altar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el altar",
+    "Fuera del campamento",
+    "A la puerta del tabernáculo",
+    "Delante del velo"
+   ]
+  },
+  {
+   "id": "LV08-D15",
+   "dif": "dificil",
+   "ref": "Lv 8:29",
+   "pregunta": "¿Qué parte del segundo carnero fue para Moisés?",
+   "explicacion": "Moisés la meció delante de Jehová.",
+   "verificar": [
+    {
+     "ref": "8:29",
+     "contiene": [
+      "tomó Moisés el pecho, y lo meció",
+      "aquella fue la parte de Moisés"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "pecho",
+    "el pecho"
+   ],
+   "mostrar": "El pecho"
+  },
+  {
+   "id": "LV08-D16",
+   "dif": "dificil",
+   "ref": "Lv 8:30",
+   "pregunta": "¿Dónde estaba la sangre que Moisés roció, con aceite, sobre Aarón y sus vestiduras?",
+   "explicacion": "También roció a los hijos de Aarón.",
+   "verificar": [
+    {
+     "ref": "8:30",
+     "contiene": [
+      "de la sangre que estaba sobre el altar, y roció sobre Aarón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "altar",
+    "el altar",
+    "en el altar",
+    "sobre el altar"
+   ],
+   "mostrar": "Sobre el altar"
+  },
+  {
+   "id": "LV08-D17",
+   "dif": "dificil",
+   "ref": "Lv 8:32",
+   "pregunta": "¿Qué mandó Moisés hacer con la carne y el pan que sobraran?",
+   "explicacion": "Se lo dijo a Aarón y a sus hijos.",
+   "verificar": [
+    {
+     "ref": "8:32",
+     "contiene": [
+      "lo que sobre de la carne y del pan, lo quemaréis al fuego"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Quemarlos al fuego",
+    "Darlos a los pobres",
+    "Guardarlos para el día siguiente",
+    "Llevarlos a los ancianos"
+   ]
+  },
+  {
+   "id": "LV08-D18",
+   "dif": "dificil",
+   "ref": "Lv 8:34",
+   "pregunta": "¿Para qué mandó Jehová hacer lo que se hizo aquel día con Aarón y sus hijos?",
+   "explicacion": "Así se lo explicó Moisés.",
+   "verificar": [
+    {
+     "ref": "8:34",
+     "contiene": [
+      "mandó hacer Jehová para expiaros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para expiarlos",
+    "Para probarlos",
+    "Para contarlos",
+    "Para castigarlos"
+   ]
+  },
+  {
+   "id": "LV08-D19",
+   "dif": "dificil",
+   "ref": "Lv 8:35",
+   "pregunta": "¿En qué momentos estarían Aarón y sus hijos a la puerta del tabernáculo durante su consagración?",
+   "explicacion": "No debían apartarse de allí.",
+   "verificar": [
+    {
+     "ref": "8:35",
+     "contiene": [
+      "estaréis día y noche por siete días"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De día y de noche",
+    "Solo de noche",
+    "Solo por la mañana",
+    "Solo a la caída de la tarde"
+   ]
+  }
+ ]
+}

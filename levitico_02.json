@@ -1,0 +1,412 @@
+{
+ "libro": "Levítico",
+ "nivel": "Levítico 2",
+ "titulo": "Las oblaciones",
+ "capitulos": [
+  2
+ ],
+ "preguntas": [
+  {
+   "id": "LV02-F01",
+   "dif": "facil",
+   "ref": "Lv 2:1",
+   "pregunta": "¿De qué debía ser la oblación ofrecida a Jehová?",
+   "explicacion": "En esta ofrenda no había animales.",
+   "verificar": [
+    {
+     "ref": "2:1",
+     "contiene": [
+      "su ofrenda será flor de harina"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "flor de harina",
+    "de flor de harina",
+    "la flor de harina",
+    "harina",
+    "de harina"
+   ],
+   "mostrar": "Flor de harina"
+  },
+  {
+   "id": "LV02-F02",
+   "dif": "facil",
+   "ref": "Lv 2:1",
+   "pregunta": "¿Qué líquido se echaba sobre la oblación?",
+   "explicacion": "Se echaba antes de entregarla.",
+   "verificar": [
+    {
+     "ref": "2:1",
+     "contiene": [
+      "sobre la cual echará aceite"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "aceite",
+    "el aceite"
+   ],
+   "mostrar": "Aceite"
+  },
+  {
+   "id": "LV02-F03",
+   "dif": "facil",
+   "ref": "Lv 2:2",
+   "pregunta": "¿A quiénes se llevaba la oblación para que hicieran arder una parte?",
+   "explicacion": "Eran los hijos de Aarón.",
+   "verificar": [
+    {
+     "ref": "2:2",
+     "contiene": [
+      "la traerá a los sacerdotes, hijos de Aarón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los sacerdotes",
+    "A los ancianos",
+    "A los jueces",
+    "A los jefes de tribu"
+   ]
+  },
+  {
+   "id": "LV02-F04",
+   "dif": "facil",
+   "ref": "Lv 2:3",
+   "pregunta": "¿Para quién era lo que restaba de la oblación?",
+   "explicacion": "Solo una parte se quemaba en el altar.",
+   "verificar": [
+    {
+     "ref": "2:3",
+     "contiene": [
+      "lo que resta de la ofrenda será de Aarón y de sus hijos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para Aarón y sus hijos",
+    "Para los pobres del pueblo",
+    "Para quien la había traído",
+    "Para los ancianos de Israel"
+   ]
+  },
+  {
+   "id": "LV02-F05",
+   "dif": "facil",
+   "ref": "Lv 2:4",
+   "pregunta": "¿Qué se ofrecía cuando la oblación era cocida en horno?",
+   "explicacion": "El texto explica cómo prepararlos.",
+   "verificar": [
+    {
+     "ref": "2:4",
+     "contiene": [
+      "será de tortas de flor de harina sin levadura amasadas con aceite, y hojaldres"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tortas y hojaldres",
+    "Panes de higos y pasas",
+    "Roscas y buñuelos",
+    "Espigas y habas"
+   ]
+  },
+  {
+   "id": "LV02-F06",
+   "dif": "facil",
+   "ref": "Lv 2:4",
+   "pregunta": "¿Sin qué debía hacerse la oblación cocida en horno?",
+   "explicacion": "El capítulo amplía después esta norma a las demás ofrendas.",
+   "verificar": [
+    {
+     "ref": "2:4",
+     "contiene": [
+      "tortas de flor de harina sin levadura"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "levadura",
+    "sin levadura",
+    "la levadura"
+   ],
+   "mostrar": "Sin levadura"
+  },
+  {
+   "id": "LV02-F07",
+   "dif": "facil",
+   "ref": "Lv 2:9",
+   "pregunta": "¿Cómo era para Jehová el olor de la oblación que ardía en el altar? (una palabra)",
+   "explicacion": "El sacerdote quemaba solo una parte.",
+   "verificar": [
+    {
+     "ref": "2:9",
+     "contiene": [
+      "ofrenda encendida de olor grato a Jehová"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "grato",
+    "olor grato",
+    "de olor grato",
+    "un olor grato",
+    "agradable"
+   ],
+   "mostrar": "Grato"
+  },
+  {
+   "id": "LV02-F08",
+   "dif": "facil",
+   "ref": "Lv 2:11",
+   "pregunta": "¿Qué alimento dulce no se había de quemar en ofrenda para Jehová?",
+   "explicacion": "No subía al altar en olor grato.",
+   "verificar": [
+    {
+     "ref": "2:11",
+     "contiene": [
+      "ni de ninguna miel, se ha de quemar ofrenda para Jehová"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "miel",
+    "la miel",
+    "ninguna miel"
+   ],
+   "mostrar": "La miel"
+  },
+  {
+   "id": "LV02-F09",
+   "dif": "facil",
+   "ref": "Lv 2:13",
+   "pregunta": "¿Con qué se debía sazonar la ofrenda?",
+   "explicacion": "No debía faltar jamás.",
+   "verificar": [
+    {
+     "ref": "2:13",
+     "contiene": [
+      "sazonarás con sal toda ofrenda que presentes"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sal",
+    "con sal",
+    "la sal",
+    "con la sal"
+   ],
+   "mostrar": "Con sal"
+  },
+  {
+   "id": "LV02-F10",
+   "dif": "facil",
+   "ref": "Lv 2:14",
+   "pregunta": "En la ofrenda de primicias, ¿qué se tostaba al fuego?",
+   "explicacion": "Eran parte de los primeros frutos.",
+   "verificar": [
+    {
+     "ref": "2:14",
+     "contiene": [
+      "tostarás al fuego las espigas verdes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las espigas verdes",
+    "Las hojas de olivo",
+    "Las habas tiernas",
+    "Los higos secos"
+   ]
+  },
+  {
+   "id": "LV02-D01",
+   "dif": "dificil",
+   "ref": "Lv 2:2",
+   "pregunta": "¿Cuánto tomaba el sacerdote de la oblación para hacerlo arder?",
+   "explicacion": "El resto no se quemaba.",
+   "verificar": [
+    {
+     "ref": "2:2",
+     "contiene": [
+      "tomará el sacerdote su puño lleno de la flor de harina"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su puño lleno",
+    "La décima parte",
+    "La mitad exacta",
+    "Un gomer colmado"
+   ]
+  },
+  {
+   "id": "LV02-D02",
+   "dif": "dificil",
+   "ref": "Lv 2:2",
+   "pregunta": "¿Para qué hacía arder el sacerdote una parte de la oblación sobre el altar?",
+   "explicacion": "Esa palabra se repite varias veces en el capítulo.",
+   "verificar": [
+    {
+     "ref": "2:2",
+     "contiene": [
+      "lo hará arder sobre el altar para memorial"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para memorial",
+    "Para rescate",
+    "Para expiación",
+    "Para cumplir un voto"
+   ]
+  },
+  {
+   "id": "LV02-D03",
+   "dif": "dificil",
+   "ref": "Lv 2:2",
+   "pregunta": "Además del líquido que se le echaba, ¿qué se ponía sobre la oblación y se quemaba por completo?",
+   "explicacion": "De lo demás solo ardía una parte.",
+   "verificar": [
+    {
+     "ref": "2:2",
+     "contiene": [
+      "con todo el incienso, y lo hará arder sobre el altar"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "incienso",
+    "el incienso",
+    "todo el incienso",
+    "con todo el incienso"
+   ],
+   "mostrar": "El incienso"
+  },
+  {
+   "id": "LV02-D04",
+   "dif": "dificil",
+   "ref": "Lv 2:3",
+   "pregunta": "¿Cómo se califica lo que restaba de la oblación?",
+   "explicacion": "Procedía de las ofrendas quemadas para Jehová.",
+   "verificar": [
+    {
+     "ref": "2:3",
+     "contiene": [
+      "es cosa santísima de las ofrendas que se queman para Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cosa santísima",
+    "Cosa común",
+    "Cosa mecida",
+    "Cosa inmunda"
+   ]
+  },
+  {
+   "id": "LV02-D05",
+   "dif": "dificil",
+   "ref": "Lv 2:5-6",
+   "pregunta": "¿Qué clase de oblación había que partir en piezas?",
+   "explicacion": "Una vez partida, se le echaba aceite.",
+   "verificar": [
+    {
+     "ref": "2:5-6",
+     "contiene": [
+      "si ofrecieres ofrenda de sartén",
+      "la cual partirás en piezas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La de sartén",
+    "La de cazuela",
+    "La de horno",
+    "La de primicias"
+   ]
+  },
+  {
+   "id": "LV02-D06",
+   "dif": "dificil",
+   "ref": "Lv 2:12",
+   "pregunta": "Lo que no se había de quemar para Jehová, ¿como qué clase de ofrenda sí se podía ofrecer?",
+   "explicacion": "Se ofrecía, pero no subía sobre el altar.",
+   "verificar": [
+    {
+     "ref": "2:12",
+     "contiene": [
+      "Como ofrenda de primicias las ofreceréis a Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como ofrenda de primicias",
+    "Como ofrenda de paz",
+    "Como ofrenda por el pecado",
+    "Como ofrenda de holocausto"
+   ]
+  },
+  {
+   "id": "LV02-D07",
+   "dif": "dificil",
+   "ref": "Lv 2:14",
+   "pregunta": "¿Cómo se ofrecía el grano en la ofrenda de primicias?",
+   "explicacion": "Parte de él ardía en el altar.",
+   "verificar": [
+    {
+     "ref": "2:14",
+     "contiene": [
+      "el grano desmenuzado ofrecerás como ofrenda de tus primicias"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Desmenuzado",
+    "Entero",
+    "Remojado",
+    "Amasado con miel"
+   ]
+  },
+  {
+   "id": "LV02-D08",
+   "dif": "dificil",
+   "ref": "Lv 2:13",
+   "pregunta": "¿Qué ofrendas había que sazonar?",
+   "explicacion": "El texto insiste en que la sazón no falte jamás.",
+   "verificar": [
+    {
+     "ref": "2:13",
+     "contiene": [
+      "en toda ofrenda tuya ofrecerás sal"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Todas",
+    "Solo las cocidas en horno",
+    "Solo las de primicias",
+    "Solo las de sartén y cazuela"
+   ]
+  }
+ ]
+}

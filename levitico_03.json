@@ -1,0 +1,346 @@
+{
+ "libro": "Levítico",
+ "nivel": "Levítico 3",
+ "titulo": "La ofrenda de paz",
+ "capitulos": [
+  3
+ ],
+ "preguntas": [
+  {
+   "id": "LV03-F01",
+   "dif": "facil",
+   "ref": "Lv 3:1",
+   "pregunta": "¿Cómo podía ser el animal vacuno del sacrificio de paz?",
+   "explicacion": "Se ofrecía delante de Jehová.",
+   "verificar": [
+    {
+     "ref": "3:1",
+     "contiene": [
+      "sea macho o hembra, sin defecto la ofrecerá"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Macho o hembra, sin defecto",
+    "Solo macho, sin defecto",
+    "Solo hembra, sin defecto",
+    "Macho o hembra, aun con defecto"
+   ]
+  },
+  {
+   "id": "LV03-F02",
+   "dif": "facil",
+   "ref": "Lv 3:2",
+   "pregunta": "En el sacrificio de paz de ganado vacuno, ¿qué ponía el que ofrecía sobre la cabeza del animal?",
+   "explicacion": "Lo mismo se hacía con los animales del rebaño.",
+   "verificar": [
+    {
+     "ref": "3:2",
+     "contiene": [
+      "Pondrá su mano sobre la cabeza de su ofrenda"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "mano",
+    "la mano",
+    "su mano",
+    "una mano"
+   ],
+   "mostrar": "Su mano"
+  },
+  {
+   "id": "LV03-F03",
+   "dif": "facil",
+   "ref": "Lv 3:2",
+   "pregunta": "¿Dónde se degollaba el animal vacuno del sacrificio de paz?",
+   "explicacion": "Allí intervenían también los sacerdotes.",
+   "verificar": [
+    {
+     "ref": "3:2",
+     "contiene": [
+      "la degollará a la puerta del tabernáculo de reunión"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A la puerta del tabernáculo",
+    "A la puerta del campamento",
+    "Dentro del lugar santísimo",
+    "En la casa de quien lo ofrecía"
+   ]
+  },
+  {
+   "id": "LV03-F04",
+   "dif": "facil",
+   "ref": "Lv 3:5",
+   "pregunta": "¿Quiénes hacían arder en el altar lo separado del sacrificio de paz de ganado vacuno?",
+   "explicacion": "Era una ofrenda de olor grato.",
+   "verificar": [
+    {
+     "ref": "3:5",
+     "contiene": [
+      "los hijos de Aarón harán arder esto en el altar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los hijos de Aarón",
+    "Los ancianos de Israel",
+    "Los jefes de las tribus",
+    "Los hijos de Moisés"
+   ]
+  },
+  {
+   "id": "LV03-F05",
+   "dif": "facil",
+   "ref": "Lv 3:12",
+   "pregunta": "Además del ganado vacuno y de las ovejas, ¿qué animal se podía ofrecer en sacrificio de paz?",
+   "explicacion": "Es el último caso del capítulo.",
+   "verificar": [
+    {
+     "ref": "3:12",
+     "contiene": [
+      "Si fuere cabra su ofrenda, la ofrecerá delante de Jehová"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cabra",
+    "la cabra",
+    "una cabra",
+    "cabras",
+    "las cabras"
+   ],
+   "mostrar": "La cabra"
+  },
+  {
+   "id": "LV03-F06",
+   "dif": "facil",
+   "ref": "Lv 3:16",
+   "pregunta": "Al terminar las leyes del sacrificio de paz, ¿qué parte del animal se dice que es toda de Jehová?",
+   "explicacion": "El sacerdote la hacía arder en el altar.",
+   "verificar": [
+    {
+     "ref": "3:16",
+     "contiene": [
+      "toda la grosura es de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La grosura",
+    "La piel",
+    "La carne",
+    "La cabeza"
+   ]
+  },
+  {
+   "id": "LV03-F07",
+   "dif": "facil",
+   "ref": "Lv 3:17",
+   "pregunta": "¿Qué prohíbe comer el estatuto final, además de la parte del animal que es toda de Jehová?",
+   "explicacion": "La prohibición cierra el capítulo.",
+   "verificar": [
+    {
+     "ref": "3:17",
+     "contiene": [
+      "que ninguna grosura ni ninguna sangre comeréis"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sangre",
+    "la sangre",
+    "ninguna sangre"
+   ],
+   "mostrar": "La sangre"
+  },
+  {
+   "id": "LV03-F08",
+   "dif": "facil",
+   "ref": "Lv 3:17",
+   "pregunta": "¿Cuánto duraría el estatuto que cierra las leyes del sacrificio de paz?",
+   "explicacion": "Alcanzaba a todas sus edades.",
+   "verificar": [
+    {
+     "ref": "3:17",
+     "contiene": [
+      "Estatuto perpetuo será por vuestras edades"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sería perpetuo",
+    "Cuarenta años",
+    "Hasta el año del jubileo",
+    "Hasta entrar en Canaán"
+   ]
+  },
+  {
+   "id": "LV03-D01",
+   "dif": "dificil",
+   "ref": "Lv 3:2",
+   "pregunta": "¿Dónde se rociaba la sangre del sacrificio de paz de ganado vacuno?",
+   "explicacion": "Lo hacían después de degollado el animal.",
+   "verificar": [
+    {
+     "ref": "3:2",
+     "contiene": [
+      "rociarán su sangre sobre el altar alrededor"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sobre el altar, alrededor",
+    "Siete veces hacia el velo",
+    "Solo en los cuernos del altar",
+    "Al pie del altar del incienso"
+   ]
+  },
+  {
+   "id": "LV03-D02",
+   "dif": "dificil",
+   "ref": "Lv 3:4",
+   "pregunta": "En el sacrificio de paz de ganado vacuno, ¿con qué órganos se quitaba lo que estaba sobre el hígado?",
+   "explicacion": "Todo ello ardía después en el altar.",
+   "verificar": [
+    {
+     "ref": "3:4",
+     "contiene": [
+      "con los riñones quitará la grosura de los intestinos que está sobre el hígado"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "rinones",
+    "los rinones",
+    "los dos rinones",
+    "dos rinones",
+    "con los rinones"
+   ],
+   "mostrar": "Los riñones"
+  },
+  {
+   "id": "LV03-D03",
+   "dif": "dificil",
+   "ref": "Lv 3:5",
+   "pregunta": "¿Sobre qué otra ofrenda hacían arder lo separado del sacrificio de paz de ganado vacuno?",
+   "explicacion": "Debajo estaba la leña encendida.",
+   "verificar": [
+    {
+     "ref": "3:5",
+     "contiene": [
+      "harán arder esto en el altar, sobre el holocausto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sobre el holocausto",
+    "Sobre la oblación",
+    "Sobre las primicias",
+    "Sobre los panes sin levadura"
+   ]
+  },
+  {
+   "id": "LV03-D04",
+   "dif": "dificil",
+   "ref": "Lv 3:7",
+   "pregunta": "Cuando el sacrificio de paz era de ovejas, ¿qué animal menciona el texto como ofrenda?",
+   "explicacion": "Lo ofrecía delante de Jehová.",
+   "verificar": [
+    {
+     "ref": "3:7",
+     "contiene": [
+      "Si ofreciere cordero por su ofrenda"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cordero",
+    "un cordero",
+    "el cordero"
+   ],
+   "mostrar": "Un cordero"
+  },
+  {
+   "id": "LV03-D05",
+   "dif": "dificil",
+   "ref": "Lv 3:9",
+   "pregunta": "En el sacrificio de paz, ¿qué parte entera se quitaba a raíz del espinazo?",
+   "explicacion": "Es un detalle propio de la ofrenda de ovejas.",
+   "verificar": [
+    {
+     "ref": "3:9",
+     "contiene": [
+      "la cola entera, la cual quitará a raíz del espinazo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cola",
+    "la cola",
+    "la cola entera",
+    "cola entera"
+   ],
+   "mostrar": "La cola"
+  },
+  {
+   "id": "LV03-D06",
+   "dif": "dificil",
+   "ref": "Lv 3:11",
+   "pregunta": "En el sacrificio de paz de ovejas, ¿cómo se llama a lo que el sacerdote hacía arder para Jehová?",
+   "explicacion": "Se dice algo parecido de la ofrenda de cabra.",
+   "verificar": [
+    {
+     "ref": "3:11",
+     "contiene": [
+      "vianda es de ofrenda encendida para Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Vianda de ofrenda encendida",
+    "Libación de vino nuevo",
+    "Rescate de los primogénitos",
+    "Diezmo de los rebaños"
+   ]
+  },
+  {
+   "id": "LV03-D07",
+   "dif": "dificil",
+   "ref": "Lv 3:17",
+   "pregunta": "¿Dónde debía cumplirse la prohibición de comer con que termina el capítulo?",
+   "explicacion": "No dependía del lugar.",
+   "verificar": [
+    {
+     "ref": "3:17",
+     "contiene": [
+      "dondequiera que habitéis, que ninguna grosura"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Dondequiera que habitaran",
+    "Solo dentro del campamento",
+    "Solo en el tabernáculo",
+    "Solo en la tierra de Canaán"
+   ]
+  }
+ ]
+}

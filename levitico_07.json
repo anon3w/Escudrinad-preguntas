@@ -1,0 +1,621 @@
+{
+ "libro": "Levítico",
+ "nivel": "Levítico 7",
+ "titulo": "El sacrificio por la culpa y el de paz",
+ "capitulos": [
+  7
+ ],
+ "preguntas": [
+  {
+   "id": "LV07-F01",
+   "dif": "facil",
+   "ref": "Lv 7:1",
+   "pregunta": "¿Cómo se describe el sacrificio por la culpa?",
+   "explicacion": "Debía comerse en lugar santo.",
+   "verificar": [
+    {
+     "ref": "7:1",
+     "contiene": [
+      "la ley del sacrificio por la culpa; es cosa muy santa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como cosa muy santa",
+    "Como cosa pasajera",
+    "Como cosa voluntaria",
+    "Como cosa secreta"
+   ]
+  },
+  {
+   "id": "LV07-F02",
+   "dif": "facil",
+   "ref": "Lv 7:6",
+   "pregunta": "¿Quiénes pueden comer del sacrificio por la culpa?",
+   "explicacion": "Lo hacían en lugar santo.",
+   "verificar": [
+    {
+     "ref": "7:6",
+     "contiene": [
+      "Todo varón de entre los sacerdotes la comerá"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los varones de entre los sacerdotes",
+    "Las familias de los que lo ofrecen",
+    "Los jefes de las doce tribus",
+    "Los extranjeros y los pobres"
+   ]
+  },
+  {
+   "id": "LV07-F03",
+   "dif": "facil",
+   "ref": "Lv 7:8",
+   "pregunta": "¿Qué parte del holocausto queda para el sacerdote que lo ofrece?",
+   "explicacion": "Es lo que le corresponde por ofrecer el holocausto de otro.",
+   "verificar": [
+    {
+     "ref": "7:8",
+     "contiene": [
+      "la piel del holocausto que ofreciere será para él"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "piel",
+    "la piel",
+    "su piel",
+    "la piel del holocausto"
+   ],
+   "mostrar": "La piel"
+  },
+  {
+   "id": "LV07-F04",
+   "dif": "facil",
+   "ref": "Lv 7:15",
+   "pregunta": "¿Cuándo se come la carne del sacrificio de paz ofrecido en acción de gracias?",
+   "explicacion": "No debía quedar nada para otro día.",
+   "verificar": [
+    {
+     "ref": "7:15",
+     "contiene": [
+      "se comerá en el día que fuere ofrecida"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El mismo día en que se ofrece",
+    "Al día siguiente de ofrecerla",
+    "Al séptimo día de ofrecerla",
+    "El primer día del mes"
+   ]
+  },
+  {
+   "id": "LV07-F05",
+   "dif": "facil",
+   "ref": "Lv 7:17",
+   "pregunta": "¿Qué se hace con la carne del sacrificio de paz que quede hasta el tercer día?",
+   "explicacion": "Ya había pasado el tiempo permitido para comerla.",
+   "verificar": [
+    {
+     "ref": "7:17",
+     "contiene": [
+      "hasta el tercer día, será quemado en el fuego"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se quema en el fuego",
+    "Se da a los pobres",
+    "Se sala y se guarda",
+    "Se entierra en el campo"
+   ]
+  },
+  {
+   "id": "LV07-F06",
+   "dif": "facil",
+   "ref": "Lv 7:20",
+   "pregunta": "¿Qué le ocurre a quien come carne del sacrificio de paz estando inmundo?",
+   "explicacion": "El texto recuerda que ese sacrificio es de Jehová.",
+   "verificar": [
+    {
+     "ref": "7:20",
+     "contiene": [
+      "estando inmunda, aquella persona será cortada de entre su pueblo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Es cortado de entre su pueblo",
+    "Es llevado ante los ancianos",
+    "Es apartado durante siete días",
+    "Es obligado a pagar el doble"
+   ]
+  },
+  {
+   "id": "LV07-F07",
+   "dif": "facil",
+   "ref": "Lv 7:23",
+   "pregunta": "¿Qué parte del buey, del cordero y de la cabra se prohíbe comer a los hijos de Israel?",
+   "explicacion": "Jehová se lo hace saber por medio de Moisés.",
+   "verificar": [
+    {
+     "ref": "7:23",
+     "contiene": [
+      "Ninguna grosura de buey ni de cordero ni de cabra comeréis"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La grosura",
+    "La lengua",
+    "El corazón",
+    "La espalda"
+   ]
+  },
+  {
+   "id": "LV07-F08",
+   "dif": "facil",
+   "ref": "Lv 7:26",
+   "pregunta": "¿Qué no comerán los israelitas, ni de aves ni de bestias, en ningún lugar donde habiten?",
+   "explicacion": "La prohibición valía dondequiera que vivieran.",
+   "verificar": [
+    {
+     "ref": "7:26",
+     "contiene": [
+      "ninguna sangre comeréis en ningún lugar en donde habitéis"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sangre",
+    "la sangre",
+    "ninguna sangre",
+    "su sangre"
+   ],
+   "mostrar": "Sangre"
+  },
+  {
+   "id": "LV07-F09",
+   "dif": "facil",
+   "ref": "Lv 7:30",
+   "pregunta": "¿Qué parte del animal del sacrificio de paz se mece delante de Jehová?",
+   "explicacion": "Se traía junto con la grosura.",
+   "verificar": [
+    {
+     "ref": "7:30",
+     "contiene": [
+      "el pecho para que sea mecido como sacrificio mecido"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "pecho",
+    "el pecho",
+    "su pecho"
+   ],
+   "mostrar": "El pecho"
+  },
+  {
+   "id": "LV07-F10",
+   "dif": "facil",
+   "ref": "Lv 7:31",
+   "pregunta": "¿Qué hace el sacerdote con la grosura del sacrificio de paz?",
+   "explicacion": "No todas las partes del animal tenían el mismo destino.",
+   "verificar": [
+    {
+     "ref": "7:31",
+     "contiene": [
+      "la grosura la hará arder el sacerdote en el altar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La hace arder en el altar",
+    "La devuelve al que la trajo",
+    "La saca fuera del campamento",
+    "La reparte entre sus hijos"
+   ]
+  },
+  {
+   "id": "LV07-F11",
+   "dif": "facil",
+   "ref": "Lv 7:34",
+   "pregunta": "¿Cuánto durará el estatuto que da a los sacerdotes su parte de los sacrificios de paz?",
+   "explicacion": "Jehová se la asigna de lo que ofrecen los hijos de Israel.",
+   "verificar": [
+    {
+     "ref": "7:34",
+     "contiene": [
+      "lo he dado a Aarón el sacerdote y a sus hijos, como estatuto perpetuo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Será perpetuo",
+    "Hasta llegar a Canaán",
+    "Mientras viva Aarón",
+    "Hasta el año del jubileo"
+   ]
+  },
+  {
+   "id": "LV07-F12",
+   "dif": "facil",
+   "ref": "Lv 7:38",
+   "pregunta": "¿En qué monte mandó Jehová estas leyes de los sacrificios?",
+   "explicacion": "El desierto de la zona lleva el mismo nombre.",
+   "verificar": [
+    {
+     "ref": "7:38",
+     "contiene": [
+      "la cual mandó Jehová a Moisés en el monte de Sinaí"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sinai",
+    "en sinai",
+    "monte sinai",
+    "el monte sinai",
+    "en el monte sinai",
+    "monte de sinai",
+    "el monte de sinai",
+    "en el monte de sinai",
+    "el sinai",
+    "en el sinai"
+   ],
+   "mostrar": "En el monte de Sinaí"
+  },
+  {
+   "id": "LV07-F13",
+   "dif": "facil",
+   "ref": "Lv 7:38",
+   "pregunta": "¿A quién dio Jehová en el monte la ley de los sacrificios que cierra el capítulo?",
+   "explicacion": "Él debía transmitirla a los hijos de Israel.",
+   "verificar": [
+    {
+     "ref": "7:38",
+     "contiene": [
+      "la cual mandó Jehová a Moisés en el monte"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A Moisés",
+    "A Aarón",
+    "A Josué",
+    "A Eleazar"
+   ]
+  },
+  {
+   "id": "LV07-D01",
+   "dif": "dificil",
+   "ref": "Lv 7:2",
+   "pregunta": "¿Dónde se rocía la sangre del sacrificio por la culpa?",
+   "explicacion": "La víctima se degollaba en el mismo lugar que el holocausto.",
+   "verificar": [
+    {
+     "ref": "7:2",
+     "contiene": [
+      "rociará su sangre alrededor sobre el altar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Alrededor, sobre el altar",
+    "Delante del velo",
+    "A la puerta del atrio",
+    "Fuera del campamento"
+   ]
+  },
+  {
+   "id": "LV07-D02",
+   "dif": "dificil",
+   "ref": "Lv 7:7",
+   "pregunta": "¿Qué otro sacrificio tiene la misma ley que el sacrificio por la culpa?",
+   "explicacion": "En ambos, la ofrenda es del sacerdote que hace la expiación.",
+   "verificar": [
+    {
+     "ref": "7:7",
+     "contiene": [
+      "Como el sacrificio por el pecado, así es el sacrificio por la culpa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El sacrificio por el pecado",
+    "El sacrificio de paz",
+    "El sacrificio de la Pascua",
+    "El sacrificio de la mañana"
+   ]
+  },
+  {
+   "id": "LV07-D03",
+   "dif": "dificil",
+   "ref": "Lv 7:9",
+   "pregunta": "¿Para quién es la ofrenda cocida en horno o preparada en sartén o en cazuela?",
+   "explicacion": "Con la ofrenda amasada con aceite o seca se hacía de otro modo.",
+   "verificar": [
+    {
+     "ref": "7:9",
+     "contiene": [
+      "será del sacerdote que lo ofreciere"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para el sacerdote que la ofrece",
+    "Para todos los hijos de Aarón",
+    "Para quien la ha cocinado",
+    "Para Moisés y su familia"
+   ]
+  },
+  {
+   "id": "LV07-D04",
+   "dif": "dificil",
+   "ref": "Lv 7:10",
+   "pregunta": "¿Para quién es la ofrenda amasada con aceite, o seca?",
+   "explicacion": "Se reparte por igual, tanto a uno como a otro.",
+   "verificar": [
+    {
+     "ref": "7:10",
+     "contiene": [
+      "será de todos los hijos de Aarón, tanto de uno como de otro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para todos los hijos de Aarón",
+    "Solo para el que la ofrece",
+    "Solo para el sumo sacerdote",
+    "Para todos los ancianos"
+   ]
+  },
+  {
+   "id": "LV07-D05",
+   "dif": "dificil",
+   "ref": "Lv 7:12",
+   "pregunta": "¿Con qué se untan los hojaldres del sacrificio de acción de gracias?",
+   "explicacion": "Se presentaban junto con tortas y flor de harina frita.",
+   "verificar": [
+    {
+     "ref": "7:12",
+     "contiene": [
+      "hojaldres sin levadura untadas con aceite"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "aceite",
+    "con aceite",
+    "el aceite",
+    "con el aceite"
+   ],
+   "mostrar": "Con aceite"
+  },
+  {
+   "id": "LV07-D06",
+   "dif": "dificil",
+   "ref": "Lv 7:13",
+   "pregunta": "¿De qué pan son las tortas que se añaden a los panes sin levadura en la acción de gracias?",
+   "explicacion": "Se presentaban con el sacrificio de acciones de gracias de paz.",
+   "verificar": [
+    {
+     "ref": "7:13",
+     "contiene": [
+      "Con tortas de pan leudo presentará su ofrenda"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De pan leudo",
+    "De pan de cebada",
+    "De pan de centeno",
+    "De pan de higos"
+   ]
+  },
+  {
+   "id": "LV07-D07",
+   "dif": "dificil",
+   "ref": "Lv 7:14",
+   "pregunta": "¿Qué sacerdote recibe la parte de las tortas presentada como ofrenda elevada?",
+   "explicacion": "Se refiere a la sangre de los sacrificios de paz.",
+   "verificar": [
+    {
+     "ref": "7:14",
+     "contiene": [
+      "será del sacerdote que rociare la sangre de los sacrificios de paz"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El que rocía la sangre",
+    "El que enciende el fuego",
+    "El de más edad",
+    "El que saca las cenizas"
+   ]
+  },
+  {
+   "id": "LV07-D08",
+   "dif": "dificil",
+   "ref": "Lv 7:16",
+   "pregunta": "Si el sacrificio de paz es por un voto o voluntario, ¿hasta cuándo se puede comer lo que quede?",
+   "explicacion": "Tenía un plazo mayor que el de acción de gracias.",
+   "verificar": [
+    {
+     "ref": "7:16",
+     "contiene": [
+      "lo que de él quedare, lo comerán al día siguiente"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hasta el día siguiente",
+    "Hasta esa misma noche",
+    "Hasta el quinto día",
+    "Hasta el séptimo día"
+   ]
+  },
+  {
+   "id": "LV07-D09",
+   "dif": "dificil",
+   "ref": "Lv 7:18",
+   "pregunta": "¿Qué será la carne del sacrificio de paz si se come al tercer día?",
+   "explicacion": "Al que ofreció el sacrificio no le será contado.",
+   "verificar": [
+    {
+     "ref": "7:18",
+     "contiene": [
+      "abominación será, y la persona que de él comiere llevará su pecado"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "abominacion",
+    "una abominacion",
+    "sera abominacion"
+   ],
+   "mostrar": "Abominación"
+  },
+  {
+   "id": "LV07-D10",
+   "dif": "dificil",
+   "ref": "Lv 7:24",
+   "pregunta": "¿Qué se podía hacer con la grosura de un animal despedazado por fieras?",
+   "explicacion": "Lo mismo valía para la de un animal muerto.",
+   "verificar": [
+    {
+     "ref": "7:24",
+     "contiene": [
+      "se dispondrá para cualquier otro uso, mas no la comeréis"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Darle cualquier otro uso",
+    "Ofrecerla en el altar",
+    "Darla a los sacerdotes",
+    "Venderla al santuario"
+   ]
+  },
+  {
+   "id": "LV07-D11",
+   "dif": "dificil",
+   "ref": "Lv 7:30",
+   "pregunta": "¿Quién trae ante Jehová lo que se ha de quemar del sacrificio de paz?",
+   "explicacion": "Debía hacerlo con sus propias manos.",
+   "verificar": [
+    {
+     "ref": "7:29",
+     "contiene": [
+      "El que ofreciere sacrificio de paz a Jehová, traerá su ofrenda"
+     ]
+    },
+    {
+     "ref": "7:30",
+     "contiene": [
+      "Sus manos traerán las ofrendas que se han de quemar ante Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El mismo que lo ofrece",
+    "El hijo mayor de Aarón",
+    "El más anciano de su casa",
+    "El levita de su ciudad"
+   ]
+  },
+  {
+   "id": "LV07-D12",
+   "dif": "dificil",
+   "ref": "Lv 7:32",
+   "pregunta": "¿Qué parte del sacrificio de paz se da al sacerdote para ser elevada en ofrenda?",
+   "explicacion": "La recibe el que ofrece la sangre y la grosura.",
+   "verificar": [
+    {
+     "ref": "7:32",
+     "contiene": [
+      "para ser elevada en ofrenda, la espaldilla derecha"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "espaldilla derecha",
+    "la espaldilla derecha",
+    "espaldilla",
+    "la espaldilla"
+   ],
+   "mostrar": "La espaldilla derecha"
+  },
+  {
+   "id": "LV07-D13",
+   "dif": "dificil",
+   "ref": "Lv 7:35",
+   "pregunta": "¿Desde cuándo tienen Aarón y sus hijos su porción de las ofrendas encendidas?",
+   "explicacion": "Es la parte que les corresponde como sacerdotes.",
+   "verificar": [
+    {
+     "ref": "7:35",
+     "contiene": [
+      "desde el día que él los consagró para ser sacerdotes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Desde el día en que fueron consagrados",
+    "Desde el día en que salieron de Egipto",
+    "Desde el día en que cruzaron el mar",
+    "Desde el día en que se alzó el tabernáculo"
+   ]
+  },
+  {
+   "id": "LV07-D14",
+   "dif": "dificil",
+   "ref": "Lv 7:37",
+   "pregunta": "¿Cuál de estas leyes figura en el resumen final, junto a las del holocausto y la ofrenda?",
+   "explicacion": "El resumen incluye también los sacrificios tratados en el capítulo.",
+   "verificar": [
+    {
+     "ref": "7:37",
+     "contiene": [
+      "del sacrificio por la culpa, de las consagraciones y del sacrificio de paz"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La de las consagraciones",
+    "La del día de reposo",
+    "La de las primicias",
+    "La de las ciudades de refugio"
+   ]
+  }
+ ]
+}

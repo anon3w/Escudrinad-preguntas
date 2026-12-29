@@ -1,0 +1,727 @@
+{
+ "libro": "Levítico",
+ "nivel": "Levítico 6",
+ "titulo": "Leyes para los sacerdotes",
+ "capitulos": [
+  6
+ ],
+ "preguntas": [
+  {
+   "id": "LV06-F01",
+   "dif": "facil",
+   "ref": "Lv 6:2",
+   "pregunta": "¿Contra quién prevarica quien niega a su prójimo lo que este le encomendó?",
+   "explicacion": "El daño se hace al prójimo, pero la falta va más allá.",
+   "verificar": [
+    {
+     "ref": "6:2",
+     "contiene": [
+      "hiciere prevaricación contra Jehová, y negare a su prójimo lo encomendado"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jehova",
+    "contra jehova",
+    "dios",
+    "contra dios",
+    "jehova dios",
+    "contra jehova dios",
+    "el senor",
+    "contra el senor"
+   ],
+   "mostrar": "Contra Jehová"
+  },
+  {
+   "id": "LV06-F02",
+   "dif": "facil",
+   "ref": "Lv 6:3",
+   "pregunta": "¿Qué pecado se menciona sobre quien halla algo perdido?",
+   "explicacion": "Se nombra junto con el jurar en falso.",
+   "verificar": [
+    {
+     "ref": "6:3",
+     "contiene": [
+      "habiendo hallado lo perdido después lo negare"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Negar que lo halló",
+    "Venderlo a un extranjero",
+    "Repartirlo con sus vecinos",
+    "Enterrarlo en su campo"
+   ]
+  },
+  {
+   "id": "LV06-F03",
+   "dif": "facil",
+   "ref": "Lv 6:4-5",
+   "pregunta": "¿Qué debe hacer con lo robado quien robó a su prójimo?",
+   "explicacion": "Vuelve a manos de aquel a quien pertenece.",
+   "verificar": [
+    {
+     "ref": "6:4-5",
+     "contiene": [
+      "restituirá aquello que robó",
+      "lo restituirá por entero a aquel a quien pertenece"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Restituirlo por entero",
+    "Restituir solo la mitad",
+    "Restituir el doble",
+    "Restituir cuatro veces más"
+   ]
+  },
+  {
+   "id": "LV06-F04",
+   "dif": "facil",
+   "ref": "Lv 6:6",
+   "pregunta": "¿Qué animal trae a Jehová por su culpa quien robó o calumnió a su prójimo?",
+   "explicacion": "Lo entrega al sacerdote para la expiación.",
+   "verificar": [
+    {
+     "ref": "6:6",
+     "contiene": [
+      "traerá a Jehová un carnero sin defecto de los rebaños"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "carnero",
+    "un carnero",
+    "el carnero",
+    "un carnero sin defecto",
+    "carnero sin defecto"
+   ],
+   "mostrar": "Un carnero"
+  },
+  {
+   "id": "LV06-F05",
+   "dif": "facil",
+   "ref": "Lv 6:7",
+   "pregunta": "¿Qué obtendrá el que robó a su prójimo cuando el sacerdote haga expiación por él?",
+   "explicacion": "La expiación se hace delante de Jehová.",
+   "verificar": [
+    {
+     "ref": "6:7",
+     "contiene": [
+      "obtendrá perdón de cualquiera de todas las cosas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "perdon",
+    "el perdon",
+    "su perdon",
+    "ser perdonado",
+    "sera perdonado"
+   ],
+   "mostrar": "Perdón"
+  },
+  {
+   "id": "LV06-F06",
+   "dif": "facil",
+   "ref": "Lv 6:9",
+   "pregunta": "¿Cuánto tiempo estará el holocausto sobre el fuego del altar?",
+   "explicacion": "Lo indica la ley del holocausto dada a Aarón y a sus hijos.",
+   "verificar": [
+    {
+     "ref": "6:9",
+     "contiene": [
+      "sobre el altar toda la noche, hasta la mañana"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Toda la noche, hasta la mañana",
+    "Todo el día, hasta la tarde",
+    "Desde el mediodía hasta la noche",
+    "Desde la mañana hasta el mediodía"
+   ]
+  },
+  {
+   "id": "LV06-F07",
+   "dif": "facil",
+   "ref": "Lv 6:10",
+   "pregunta": "¿De qué tela es la vestidura que se pone el sacerdote para apartar las cenizas del holocausto?",
+   "explicacion": "También los calzoncillos eran de la misma tela.",
+   "verificar": [
+    {
+     "ref": "6:10",
+     "contiene": [
+      "el sacerdote se pondrá su vestidura de lino"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "lino",
+    "de lino",
+    "el lino"
+   ],
+   "mostrar": "De lino"
+  },
+  {
+   "id": "LV06-F08",
+   "dif": "facil",
+   "ref": "Lv 6:11",
+   "pregunta": "¿Adónde saca finalmente el sacerdote las cenizas del holocausto?",
+   "explicacion": "No las deja dentro del campamento.",
+   "verificar": [
+    {
+     "ref": "6:11",
+     "contiene": [
+      "sacará las cenizas fuera del campamento a un lugar limpio"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A un lugar limpio fuera del campamento",
+    "A un arroyo cercano al campamento",
+    "A un pozo cavado dentro del atrio",
+    "A un sepulcro a la entrada del campamento"
+   ]
+  },
+  {
+   "id": "LV06-F09",
+   "dif": "facil",
+   "ref": "Lv 6:12",
+   "pregunta": "¿Qué pone el sacerdote cada mañana en el fuego del altar para que no se apague?",
+   "explicacion": "Después acomoda encima el holocausto.",
+   "verificar": [
+    {
+     "ref": "6:12",
+     "contiene": [
+      "el sacerdote pondrá en él leña cada mañana"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "lena",
+    "la lena"
+   ],
+   "mostrar": "Leña"
+  },
+  {
+   "id": "LV06-F10",
+   "dif": "facil",
+   "ref": "Lv 6:13",
+   "pregunta": "¿Cómo debía arder el fuego del altar?",
+   "explicacion": "No se permitía que se apagara.",
+   "verificar": [
+    {
+     "ref": "6:13",
+     "contiene": [
+      "El fuego arderá continuamente en el altar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Continuamente",
+    "Solo de noche",
+    "Solo en las fiestas",
+    "Una vez al mes"
+   ]
+  },
+  {
+   "id": "LV06-F11",
+   "dif": "facil",
+   "ref": "Lv 6:16",
+   "pregunta": "¿Quiénes comen lo que sobra de la ofrenda de flor de harina después de quemar un puñado?",
+   "explicacion": "Es la porción que Jehová les da de sus ofrendas encendidas.",
+   "verificar": [
+    {
+     "ref": "6:16",
+     "contiene": [
+      "el sobrante de ella lo comerán Aarón y sus hijos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Aarón y sus hijos",
+    "Moisés y los ancianos",
+    "Los que la trajeron",
+    "Los pobres y las viudas"
+   ]
+  },
+  {
+   "id": "LV06-F12",
+   "dif": "facil",
+   "ref": "Lv 6:17",
+   "pregunta": "¿Con qué no se debe cocer lo que se come de la ofrenda de flor de harina?",
+   "explicacion": "Debían comerla además en lugar santo.",
+   "verificar": [
+    {
+     "ref": "6:17",
+     "contiene": [
+      "No se cocerá con levadura"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "levadura",
+    "con levadura",
+    "la levadura",
+    "con la levadura"
+   ],
+   "mostrar": "Con levadura"
+  },
+  {
+   "id": "LV06-F13",
+   "dif": "facil",
+   "ref": "Lv 6:20",
+   "pregunta": "¿Qué día ofrecerán Aarón y sus hijos su propia ofrenda de flor de harina?",
+   "explicacion": "Es una ofrenda propia de los sacerdotes.",
+   "verificar": [
+    {
+     "ref": "6:20",
+     "contiene": [
+      "que ofrecerán a Jehová el día que fueren ungidos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El día en que sean ungidos",
+    "El día en que nazca un hijo",
+    "El día en que muera un pariente",
+    "El día en que cumplan treinta años"
+   ]
+  },
+  {
+   "id": "LV06-F14",
+   "dif": "facil",
+   "ref": "Lv 6:23",
+   "pregunta": "¿Qué se hace con toda ofrenda que presenta un sacerdote por sí mismo?",
+   "explicacion": "De ella no se comía ninguna parte.",
+   "verificar": [
+    {
+     "ref": "6:23",
+     "contiene": [
+      "Toda ofrenda de sacerdote será enteramente quemada"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se quema por entero",
+    "Se reparte entre los levitas",
+    "Se guarda en el santuario",
+    "Se come en el atrio"
+   ]
+  },
+  {
+   "id": "LV06-F15",
+   "dif": "facil",
+   "ref": "Lv 6:29",
+   "pregunta": "¿Quiénes comerán la ofrenda por el pecado, según la ley del sacrificio expiatorio?",
+   "explicacion": "Tenían que comerla en lugar santo.",
+   "verificar": [
+    {
+     "ref": "6:29",
+     "contiene": [
+      "Todo varón de entre los sacerdotes la comerá"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los varones de entre los sacerdotes",
+    "Los ancianos de cada tribu",
+    "Los parientes del que pecó",
+    "Los primogénitos de Israel"
+   ]
+  },
+  {
+   "id": "LV06-F16",
+   "dif": "facil",
+   "ref": "Lv 6:28",
+   "pregunta": "¿Qué se hace con la vasija de barro en que se cuece la ofrenda por el pecado?",
+   "explicacion": "Con la de bronce se actuaba de otra manera.",
+   "verificar": [
+    {
+     "ref": "6:28",
+     "contiene": [
+      "la vasija de barro en que fuere cocida, será quebrada"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se quiebra",
+    "Se entierra",
+    "Se vende",
+    "Se unge"
+   ]
+  },
+  {
+   "id": "LV06-D01",
+   "dif": "dificil",
+   "ref": "Lv 6:5",
+   "pregunta": "¿Cuánto añade a lo que devuelve el que robó a su prójimo?",
+   "explicacion": "El dueño recibe más de lo que perdió.",
+   "verificar": [
+    {
+     "ref": "6:5",
+     "contiene": [
+      "añadirá a ello la quinta parte"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La quinta parte",
+    "La décima parte",
+    "La tercera parte",
+    "La mitad"
+   ]
+  },
+  {
+   "id": "LV06-D02",
+   "dif": "dificil",
+   "ref": "Lv 6:5",
+   "pregunta": "¿Qué día debe devolver lo robado el que robó a su prójimo?",
+   "explicacion": "La restitución va unida a su ofrenda por la culpa.",
+   "verificar": [
+    {
+     "ref": "6:5",
+     "contiene": [
+      "en el día de su expiación"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El día de su expiación",
+    "El primer día del mes",
+    "El séptimo día",
+    "El día de la cosecha"
+   ]
+  },
+  {
+   "id": "LV06-D03",
+   "dif": "dificil",
+   "ref": "Lv 6:10",
+   "pregunta": "Al apartar las cenizas del holocausto, ¿dónde las pone primero el sacerdote?",
+   "explicacion": "Más tarde las llevará a otro sitio.",
+   "verificar": [
+    {
+     "ref": "6:10",
+     "contiene": [
+      "apartará él las cenizas de sobre el altar, y las pondrá junto al altar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Junto al altar",
+    "Junto a la fuente",
+    "Junto al arca",
+    "Junto al candelero"
+   ]
+  },
+  {
+   "id": "LV06-D04",
+   "dif": "dificil",
+   "ref": "Lv 6:11",
+   "pregunta": "¿Qué hace el sacerdote justo antes de sacar las cenizas del holocausto?",
+   "explicacion": "No lleva las cenizas con la vestidura usada ante el altar.",
+   "verificar": [
+    {
+     "ref": "6:11",
+     "contiene": [
+      "se quitará sus vestiduras y se pondrá otras ropas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se cambia de ropa",
+    "Se unge con aceite",
+    "Se rasura la cabeza",
+    "Se cubre el rostro"
+   ]
+  },
+  {
+   "id": "LV06-D05",
+   "dif": "dificil",
+   "ref": "Lv 6:12",
+   "pregunta": "¿Qué quema el sacerdote en el altar tras acomodar el holocausto por la mañana?",
+   "explicacion": "Se dice al hablar del fuego que no debe apagarse.",
+   "verificar": [
+    {
+     "ref": "6:12",
+     "contiene": [
+      "quemará sobre él las grosuras de los sacrificios de paz"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las grosuras de los sacrificios de paz",
+    "Las pieles de los corderos",
+    "Los panes de la proposición",
+    "Las primicias de los frutos"
+   ]
+  },
+  {
+   "id": "LV06-D06",
+   "dif": "dificil",
+   "ref": "Lv 6:15",
+   "pregunta": "Además del puñado de flor de harina y del aceite, ¿qué hace arder el sacerdote de esa ofrenda?",
+   "explicacion": "Todo ello arde por memorial en olor grato a Jehová.",
+   "verificar": [
+    {
+     "ref": "6:15",
+     "contiene": [
+      "todo el incienso que está sobre la ofrenda, y lo hará arder"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "incienso",
+    "el incienso",
+    "todo el incienso"
+   ],
+   "mostrar": "El incienso"
+  },
+  {
+   "id": "LV06-D07",
+   "dif": "dificil",
+   "ref": "Lv 6:16",
+   "pregunta": "¿En qué parte del tabernáculo de reunión se come el sobrante de la ofrenda de flor de harina?",
+   "explicacion": "El texto lo llama lugar santo.",
+   "verificar": [
+    {
+     "ref": "6:16",
+     "contiene": [
+      "en el atrio del tabernáculo de reunión lo comerán"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el atrio",
+    "En el lugar santísimo",
+    "Detrás del velo",
+    "Junto al arca"
+   ]
+  },
+  {
+   "id": "LV06-D08",
+   "dif": "dificil",
+   "ref": "Lv 6:17",
+   "pregunta": "¿Cómo llama Jehová a lo que se come de la ofrenda de flor de harina?",
+   "explicacion": "La compara con los sacrificios por el pecado y por la culpa.",
+   "verificar": [
+    {
+     "ref": "6:17",
+     "contiene": [
+      "es cosa santísima, como el sacrificio por el pecado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cosa santísima",
+    "Cosa voluntaria",
+    "Cosa mecida",
+    "Cosa común"
+   ]
+  },
+  {
+   "id": "LV06-D09",
+   "dif": "dificil",
+   "ref": "Lv 6:18",
+   "pregunta": "¿Qué ocurre con toda cosa que toque las ofrendas encendidas para Jehová?",
+   "explicacion": "Se dice al hablar de la porción de los hijos de Aarón.",
+   "verificar": [
+    {
+     "ref": "6:18",
+     "contiene": [
+      "toda cosa que tocare en ellas será santificada"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Será santificada",
+    "Será quebrada",
+    "Será inmunda",
+    "Será vendida"
+   ]
+  },
+  {
+   "id": "LV06-D10",
+   "dif": "dificil",
+   "ref": "Lv 6:20",
+   "pregunta": "¿Qué cantidad de flor de harina ofrecen Aarón y sus hijos en su propia ofrenda?",
+   "explicacion": "El texto la llama ofrenda perpetua.",
+   "verificar": [
+    {
+     "ref": "6:20",
+     "contiene": [
+      "la décima parte de un efa de flor de harina, ofrenda perpetua"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La décima parte de un efa",
+    "La quinta parte de un efa",
+    "La mitad de un efa",
+    "Un efa entero"
+   ]
+  },
+  {
+   "id": "LV06-D11",
+   "dif": "dificil",
+   "ref": "Lv 6:20",
+   "pregunta": "¿En qué momentos se presenta la ofrenda de harina de Aarón y de sus hijos?",
+   "explicacion": "La misma ofrenda se divide en dos partes iguales.",
+   "verificar": [
+    {
+     "ref": "6:20",
+     "contiene": [
+      "la mitad a la mañana y la mitad a la tarde"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Mitad por la mañana y mitad por la tarde",
+    "Toda por la mañana, al salir el sol",
+    "Toda por la tarde, al ponerse el sol",
+    "Mitad al mediodía y mitad a medianoche"
+   ]
+  },
+  {
+   "id": "LV06-D12",
+   "dif": "dificil",
+   "ref": "Lv 6:21",
+   "pregunta": "¿En qué utensilio se prepara con aceite la ofrenda de harina de Aarón y de sus hijos?",
+   "explicacion": "Se ofrecía frita y en pedazos.",
+   "verificar": [
+    {
+     "ref": "6:21",
+     "contiene": [
+      "En sartén se preparará con aceite"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sarten",
+    "en sarten",
+    "en una sarten",
+    "la sarten",
+    "en la sarten",
+    "una sarten"
+   ],
+   "mostrar": "En sartén"
+  },
+  {
+   "id": "LV06-D13",
+   "dif": "dificil",
+   "ref": "Lv 6:25",
+   "pregunta": "¿En qué lugar se degüella la ofrenda por el pecado?",
+   "explicacion": "Se hace delante de Jehová.",
+   "verificar": [
+    {
+     "ref": "6:25",
+     "contiene": [
+      "en el lugar donde se degüella el holocausto, será degollada la ofrenda por el pecado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Donde se degüella el holocausto",
+    "Donde se guardan las cenizas",
+    "Donde acampan los levitas",
+    "Donde se cuece el pan"
+   ]
+  },
+  {
+   "id": "LV06-D14",
+   "dif": "dificil",
+   "ref": "Lv 6:27",
+   "pregunta": "¿Qué se hace si la sangre de la ofrenda por el pecado salpica un vestido?",
+   "explicacion": "Lo que tocaba esa ofrenda recibía un trato especial.",
+   "verificar": [
+    {
+     "ref": "6:27",
+     "contiene": [
+      "lavarás aquello sobre que cayere, en lugar santo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se lava en lugar santo",
+    "Se quema fuera del campamento",
+    "Se entrega al sumo sacerdote",
+    "Se rasga en dos pedazos"
+   ]
+  },
+  {
+   "id": "LV06-D15",
+   "dif": "dificil",
+   "ref": "Lv 6:28",
+   "pregunta": "¿Qué se hace con la vasija de bronce en que se cuece la ofrenda por el pecado?",
+   "explicacion": "La de barro recibía un trato distinto.",
+   "verificar": [
+    {
+     "ref": "6:28",
+     "contiene": [
+      "en vasija de bronce, será fregada y lavada con agua"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se friega y se lava con agua",
+    "Se pasa por el fuego y se unge",
+    "Se rompe y se entierra",
+    "Se cubre con un paño de lino"
+   ]
+  },
+  {
+   "id": "LV06-D16",
+   "dif": "dificil",
+   "ref": "Lv 6:30",
+   "pregunta": "¿Qué ofrenda por el pecado no se come nunca?",
+   "explicacion": "Esa ofrenda se quemaba al fuego.",
+   "verificar": [
+    {
+     "ref": "6:30",
+     "contiene": [
+      "no se comerá ninguna ofrenda de cuya sangre se metiere en el tabernáculo de reunión"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Aquella cuya sangre se mete en el tabernáculo",
+    "Aquella que presenta un hombre pobre",
+    "Aquella que se cuece en vasija de barro",
+    "Aquella que se degüella por la mañana"
+   ]
+  }
+ ]
+}

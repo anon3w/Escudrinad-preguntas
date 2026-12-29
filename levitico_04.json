@@ -1,0 +1,528 @@
+{
+ "libro": "Levítico",
+ "nivel": "Levítico 4",
+ "titulo": "La ofrenda por el pecado",
+ "capitulos": [
+  4
+ ],
+ "preguntas": [
+  {
+   "id": "LV04-F01",
+   "dif": "facil",
+   "ref": "Lv 4:2",
+   "pregunta": "¿De qué manera se cometían los pecados de los que trata este capítulo?",
+   "explicacion": "Se hacía algo que Jehová había mandado no hacer.",
+   "verificar": [
+    {
+     "ref": "4:2",
+     "contiene": [
+      "Cuando alguna persona pecare por yerro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por yerro",
+    "Por soberbia",
+    "Por venganza",
+    "Por codicia"
+   ]
+  },
+  {
+   "id": "LV04-F02",
+   "dif": "facil",
+   "ref": "Lv 4:3",
+   "pregunta": "¿Qué animal se ofrecía por el pecado del sacerdote ungido y también por el de toda la congregación?",
+   "explicacion": "En los demás casos se traía otro animal.",
+   "verificar": [
+    {
+     "ref": "4:3",
+     "contiene": [
+      "ofrecerá a Jehová, por su pecado que habrá cometido, un becerro"
+     ]
+    },
+    {
+     "ref": "4:14",
+     "contiene": [
+      "la congregación ofrecerá un becerro por expiación"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un becerro",
+    "Un carnero",
+    "Un macho cabrío",
+    "Un palomino"
+   ]
+  },
+  {
+   "id": "LV04-F03",
+   "dif": "facil",
+   "ref": "Lv 4:4",
+   "pregunta": "¿A dónde llevaba el sacerdote ungido el animal que ofrecía por su propio pecado?",
+   "explicacion": "Allí ponía la mano sobre la cabeza del animal.",
+   "verificar": [
+    {
+     "ref": "4:4",
+     "contiene": [
+      "Traerá el becerro a la puerta del tabernáculo de reunión"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A la puerta del tabernáculo",
+    "A la entrada del campamento",
+    "Al altar del incienso",
+    "A la tienda de los ancianos"
+   ]
+  },
+  {
+   "id": "LV04-F04",
+   "dif": "facil",
+   "ref": "Lv 4:6",
+   "pregunta": "En la ofrenda por el pecado del sacerdote ungido, ¿cuántas veces se rociaba la sangre delante de Jehová?",
+   "explicacion": "El mismo número vale para la ofrenda de la congregación.",
+   "verificar": [
+    {
+     "ref": "4:6",
+     "contiene": [
+      "rociará de aquella sangre siete veces delante de Jehová"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "siete",
+    "7",
+    "siete veces",
+    "7 veces"
+   ],
+   "mostrar": "Siete veces"
+  },
+  {
+   "id": "LV04-F05",
+   "dif": "facil",
+   "ref": "Lv 4:6",
+   "pregunta": "En la ofrenda por el pecado del sacerdote ungido, ¿qué mojaba el sacerdote en la sangre?",
+   "explicacion": "Con él la rociaba delante de Jehová.",
+   "verificar": [
+    {
+     "ref": "4:6",
+     "contiene": [
+      "mojará el sacerdote su dedo en la sangre"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "dedo",
+    "su dedo",
+    "el dedo",
+    "un dedo"
+   ],
+   "mostrar": "Su dedo"
+  },
+  {
+   "id": "LV04-F06",
+   "dif": "facil",
+   "ref": "Lv 4:12",
+   "pregunta": "¿Dónde se quemaba el resto del animal ofrecido por el sacerdote ungido, tras separar lo que ardía en el altar?",
+   "explicacion": "El lugar debía ser limpio.",
+   "verificar": [
+    {
+     "ref": "4:12",
+     "contiene": [
+      "todo el becerro sacará fuera del campamento a un lugar limpio"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Fuera del campamento",
+    "Dentro del santuario",
+    "Sobre el altar del incienso",
+    "Delante del velo"
+   ]
+  },
+  {
+   "id": "LV04-F07",
+   "dif": "facil",
+   "ref": "Lv 4:15",
+   "pregunta": "¿Quiénes ponían las manos sobre el animal ofrecido por el pecado de toda la congregación?",
+   "explicacion": "Lo hacían delante de Jehová.",
+   "verificar": [
+    {
+     "ref": "4:15",
+     "contiene": [
+      "los ancianos de la congregación pondrán sus manos sobre la cabeza del becerro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los ancianos",
+    "Los jueces",
+    "Los levitas",
+    "Los primogénitos"
+   ]
+  },
+  {
+   "id": "LV04-F08",
+   "dif": "facil",
+   "ref": "Lv 4:20",
+   "pregunta": "¿Qué obtenía la congregación cuando el sacerdote hacía expiación por ella?",
+   "explicacion": "El capítulo promete lo mismo al jefe y a la persona del pueblo.",
+   "verificar": [
+    {
+     "ref": "4:20",
+     "contiene": [
+      "así hará el sacerdote expiación por ellos, y obtendrán perdón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "perdon",
+    "el perdon",
+    "su perdon",
+    "obtenia perdon",
+    "ser perdonada"
+   ],
+   "mostrar": "Perdón"
+  },
+  {
+   "id": "LV04-F09",
+   "dif": "facil",
+   "ref": "Lv 4:23",
+   "pregunta": "¿Qué animal presentaba un jefe por su pecado?",
+   "explicacion": "Lo hacía al conocer el pecado cometido.",
+   "verificar": [
+    {
+     "ref": "4:23",
+     "contiene": [
+      "presentará por su ofrenda un macho cabrío sin defecto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un macho cabrío",
+    "Un becerro",
+    "Un carnero",
+    "Un cordero"
+   ]
+  },
+  {
+   "id": "LV04-F10",
+   "dif": "facil",
+   "ref": "Lv 4:23",
+   "pregunta": "¿Qué condición debía cumplir el animal que un jefe ofrecía por su pecado?",
+   "explicacion": "Se exige lo mismo del animal del sacerdote ungido.",
+   "verificar": [
+    {
+     "ref": "4:23",
+     "contiene": [
+      "un macho cabrío sin defecto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No tener defecto",
+    "Ser primogénito",
+    "Tener un año cumplido",
+    "Ser de un solo color"
+   ]
+  },
+  {
+   "id": "LV04-F11",
+   "dif": "facil",
+   "ref": "Lv 4:28",
+   "pregunta": "Además de un cordero, ¿qué animal podía traer por su pecado una persona del pueblo?",
+   "explicacion": "Es la primera posibilidad que se menciona.",
+   "verificar": [
+    {
+     "ref": "4:28",
+     "contiene": [
+      "traerá por su ofrenda una cabra, una cabra sin defecto"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cabra",
+    "una cabra",
+    "la cabra"
+   ],
+   "mostrar": "Una cabra"
+  },
+  {
+   "id": "LV04-F12",
+   "dif": "facil",
+   "ref": "Lv 4:31",
+   "pregunta": "De la ofrenda por el pecado de una persona del pueblo, ¿qué hacía arder el sacerdote sobre el altar?",
+   "explicacion": "Subía en olor grato a Jehová.",
+   "verificar": [
+    {
+     "ref": "4:31",
+     "contiene": [
+      "le quitará toda su grosura",
+      "el sacerdote la hará arder sobre el altar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Toda su grosura",
+    "Toda su carne",
+    "Toda su piel",
+    "Toda su sangre"
+   ]
+  },
+  {
+   "id": "LV04-D01",
+   "dif": "dificil",
+   "ref": "Lv 4:6",
+   "pregunta": "En la ofrenda por el pecado del sacerdote ungido, ¿hacia dónde se rociaba la sangre?",
+   "explicacion": "Ocurría dentro del tabernáculo de reunión.",
+   "verificar": [
+    {
+     "ref": "4:6",
+     "contiene": [
+      "siete veces delante de Jehová, hacia el velo del santuario"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hacia el velo del santuario",
+    "Hacia la puerta del campamento",
+    "Hacia el altar del holocausto",
+    "Hacia la salida del sol"
+   ]
+  },
+  {
+   "id": "LV04-D02",
+   "dif": "dificil",
+   "ref": "Lv 4:7",
+   "pregunta": "En la ofrenda por el pecado del sacerdote ungido, ¿sobre los cuernos de qué altar se ponía sangre?",
+   "explicacion": "Ese altar estaba en el tabernáculo de reunión.",
+   "verificar": [
+    {
+     "ref": "4:7",
+     "contiene": [
+      "sobre los cuernos del altar del incienso aromático"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El del incienso aromático",
+    "El del holocausto",
+    "El de piedras sin labrar",
+    "El de tierra"
+   ]
+  },
+  {
+   "id": "LV04-D03",
+   "dif": "dificil",
+   "ref": "Lv 4:7",
+   "pregunta": "En la ofrenda por el pecado del sacerdote ungido, ¿dónde se echaba el resto de la sangre?",
+   "explicacion": "Ese altar estaba a la puerta del tabernáculo.",
+   "verificar": [
+    {
+     "ref": "4:7",
+     "contiene": [
+      "echará el resto de la sangre del becerro al pie del altar del holocausto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al pie del altar del holocausto",
+    "Al pie del altar del incienso",
+    "A la entrada del campamento",
+    "Al otro lado del velo"
+   ]
+  },
+  {
+   "id": "LV04-D04",
+   "dif": "dificil",
+   "ref": "Lv 4:12",
+   "pregunta": "¿Qué se echaba en el lugar limpio donde se quemaba el animal ofrecido por el sacerdote ungido?",
+   "explicacion": "El versículo menciona dos veces este detalle.",
+   "verificar": [
+    {
+     "ref": "4:12",
+     "contiene": [
+      "a un lugar limpio, donde se echan las cenizas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cenizas",
+    "las cenizas",
+    "ceniza",
+    "la ceniza"
+   ],
+   "mostrar": "Las cenizas"
+  },
+  {
+   "id": "LV04-D05",
+   "dif": "dificil",
+   "ref": "Lv 4:13",
+   "pregunta": "¿A los ojos de quién podía estar oculto el pecado de toda la congregación?",
+   "explicacion": "Aun así, eran culpables.",
+   "verificar": [
+    {
+     "ref": "4:13",
+     "contiene": [
+      "el yerro estuviere oculto a los ojos del pueblo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Del pueblo",
+    "Del sacerdote ungido",
+    "De Moisés",
+    "De los sacerdotes"
+   ]
+  },
+  {
+   "id": "LV04-D06",
+   "dif": "dificil",
+   "ref": "Lv 4:14",
+   "pregunta": "¿Cuándo debía presentar toda la congregación su ofrenda por el pecado?",
+   "explicacion": "Hasta entonces podía permanecer oculto.",
+   "verificar": [
+    {
+     "ref": "4:14",
+     "contiene": [
+      "luego que llegue a ser conocido el pecado que cometieren"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cuando el pecado llegaba a conocerse",
+    "Cuando acababa la cosecha",
+    "Cuando se cumplía un año del pecado",
+    "Cuando moría el sacerdote ungido"
+   ]
+  },
+  {
+   "id": "LV04-D07",
+   "dif": "dificil",
+   "ref": "Lv 4:16",
+   "pregunta": "¿Quién metía en el tabernáculo la sangre de la ofrenda por el pecado de la congregación?",
+   "explicacion": "Hacía lo mismo que en su propia ofrenda.",
+   "verificar": [
+    {
+     "ref": "4:16",
+     "contiene": [
+      "el sacerdote ungido meterá de la sangre del becerro en el tabernáculo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El sacerdote ungido",
+    "El anciano de más edad",
+    "El jefe de una tribu",
+    "El que había pecado"
+   ]
+  },
+  {
+   "id": "LV04-D08",
+   "dif": "dificil",
+   "ref": "Lv 4:24",
+   "pregunta": "¿En qué lugar se degollaba el animal que ofrecía un jefe por su pecado?",
+   "explicacion": "Se hacía delante de Jehová.",
+   "verificar": [
+    {
+     "ref": "4:24",
+     "contiene": [
+      "lo degollará en el lugar donde se degüella el holocausto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Donde se degollaba el holocausto",
+    "Donde se quemaba el incienso",
+    "Donde acampaba su tribu",
+    "Donde había cometido el pecado"
+   ]
+  },
+  {
+   "id": "LV04-D09",
+   "dif": "dificil",
+   "ref": "Lv 4:25",
+   "pregunta": "En la ofrenda por el pecado de un jefe, ¿dónde ponía sangre el sacerdote?",
+   "explicacion": "El resto se derramaba al pie del mismo altar.",
+   "verificar": [
+    {
+     "ref": "4:25",
+     "contiene": [
+      "la pondrá sobre los cuernos del altar del holocausto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En los cuernos del altar del holocausto",
+    "En los cuernos del altar del incienso",
+    "En el velo del santuario",
+    "En la puerta del tabernáculo"
+   ]
+  },
+  {
+   "id": "LV04-D10",
+   "dif": "dificil",
+   "ref": "Lv 4:26",
+   "pregunta": "Lo que ardía en el altar de la ofrenda por el pecado de un jefe se quemaba como en otro sacrificio, ¿en cuál?",
+   "explicacion": "La comparación aparece en varios casos del capítulo.",
+   "verificar": [
+    {
+     "ref": "4:26",
+     "contiene": [
+      "quemará toda su grosura sobre el altar, como la grosura del sacrificio de paz"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el sacrificio de paz",
+    "En el sacrificio de la Pascua",
+    "En la ofrenda de primicias",
+    "En el holocausto de aves"
+   ]
+  },
+  {
+   "id": "LV04-D11",
+   "dif": "dificil",
+   "ref": "Lv 4:32",
+   "pregunta": "Si una persona del pueblo traía un cordero por su pecado, ¿cómo debía ser?",
+   "explicacion": "También podía traer otro animal del rebaño.",
+   "verificar": [
+    {
+     "ref": "4:32",
+     "contiene": [
+      "si por su ofrenda por el pecado trajere cordero, hembra sin defecto traerá"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hembra sin defecto",
+    "Macho sin defecto",
+    "Hembra recién nacida",
+    "Macho de un año"
+   ]
+  }
+ ]
+}
