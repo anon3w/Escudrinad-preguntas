@@ -1,0 +1,691 @@
+{
+ "libro": "1 Timoteo",
+ "nivel": "1 Timoteo 1",
+ "titulo": "El encargo a Timoteo",
+ "capitulos": [
+  1
+ ],
+ "preguntas": [
+  {
+   "id": "1TI01-F01",
+   "dif": "facil",
+   "ref": "1 Ti 1:1",
+   "pregunta": "¿Quién escribe esta carta a Timoteo?",
+   "explicacion": "Se presenta como apóstol de Jesucristo.",
+   "verificar": [
+    {
+     "ref": "1:1",
+     "contiene": [
+      "Pablo, apóstol de Jesucristo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "pablo",
+    "el apostol pablo",
+    "apostol pablo",
+    "san pablo"
+   ],
+   "mostrar": "Pablo"
+  },
+  {
+   "id": "1TI01-F02",
+   "dif": "facil",
+   "ref": "1 Ti 1:2",
+   "pregunta": "¿Cómo llama Pablo a Timoteo en el saludo?",
+   "explicacion": "Muestra el cariño que le tenía.",
+   "verificar": [
+    {
+     "ref": "1:2",
+     "contiene": [
+      "a Timoteo, verdadero hijo en la fe"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Verdadero hijo en la fe",
+    "Compañero de prisiones",
+    "Médico amado",
+    "Siervo de la iglesia"
+   ]
+  },
+  {
+   "id": "1TI01-F03",
+   "dif": "facil",
+   "ref": "1 Ti 1:3",
+   "pregunta": "¿En qué ciudad rogó Pablo a Timoteo que se quedase?",
+   "explicacion": "Allí debía corregir a algunos que enseñaban.",
+   "verificar": [
+    {
+     "ref": "1:3",
+     "contiene": [
+      "Como te rogué que te quedases en Efeso"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "efeso",
+    "en efeso",
+    "la ciudad de efeso"
+   ],
+   "mostrar": "Efeso"
+  },
+  {
+   "id": "1TI01-F04",
+   "dif": "facil",
+   "ref": "1 Ti 1:3",
+   "pregunta": "¿Qué debía mandar Timoteo a algunos por encargo de Pablo?",
+   "explicacion": "Para eso le pidió Pablo que no se marchara.",
+   "verificar": [
+    {
+     "ref": "1:3",
+     "contiene": [
+      "para que mandases a algunos que no enseñen diferente doctrina"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que no enseñasen diferente doctrina",
+    "Que no saliesen de la ciudad",
+    "Que no escribiesen más cartas",
+    "Que no recibiesen a extranjeros"
+   ]
+  },
+  {
+   "id": "1TI01-F05",
+   "dif": "facil",
+   "ref": "1 Ti 1:4",
+   "pregunta": "¿Qué acarrean las fábulas y genealogías interminables?",
+   "explicacion": "No sirven para la edificación de Dios.",
+   "verificar": [
+    {
+     "ref": "1:4",
+     "contiene": [
+      "que acarrean disputas más bien que edificación de Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Disputas",
+    "Enfermedades",
+    "Persecuciones",
+    "Pobreza"
+   ]
+  },
+  {
+   "id": "1TI01-F06",
+   "dif": "facil",
+   "ref": "1 Ti 1:5",
+   "pregunta": "¿Qué propósito del mandamiento nace de corazón limpio y buena conciencia?",
+   "explicacion": "También nace de una fe no fingida.",
+   "verificar": [
+    {
+     "ref": "1:5",
+     "contiene": [
+      "el propósito de este mandamiento es el amor"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "el amor",
+    "amor"
+   ],
+   "mostrar": "El amor"
+  },
+  {
+   "id": "1TI01-F07",
+   "dif": "facil",
+   "ref": "1 Ti 1:7",
+   "pregunta": "¿Qué querían ser los que se apartaron a vana palabrería?",
+   "explicacion": "No entendían ni lo que ellos mismos decían.",
+   "verificar": [
+    {
+     "ref": "1:7",
+     "contiene": [
+      "queriendo ser doctores de la ley"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Doctores de la ley",
+    "Jueces del pueblo",
+    "Reyes de la tierra",
+    "Sacerdotes del templo"
+   ]
+  },
+  {
+   "id": "1TI01-F08",
+   "dif": "facil",
+   "ref": "1 Ti 1:8",
+   "pregunta": "¿Cómo hay que usar la ley para que sea buena?",
+   "explicacion": "La ley es buena si se le da su debido uso.",
+   "verificar": [
+    {
+     "ref": "1:8",
+     "contiene": [
+      "la ley es buena, si uno la usa legítimamente"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Legítimamente",
+    "Secretamente",
+    "Rápidamente",
+    "Parcialmente"
+   ]
+  },
+  {
+   "id": "1TI01-F09",
+   "dif": "facil",
+   "ref": "1 Ti 1:9",
+   "pregunta": "¿Para quién no fue dada la ley, según escribe Pablo?",
+   "explicacion": "Fue dada para los transgresores.",
+   "verificar": [
+    {
+     "ref": "1:9",
+     "contiene": [
+      "la ley no fue dada para el justo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para el justo",
+    "Para el mentiroso",
+    "Para el desobediente",
+    "Para el homicida"
+   ]
+  },
+  {
+   "id": "1TI01-F10",
+   "dif": "facil",
+   "ref": "1 Ti 1:12",
+   "pregunta": "¿A quién da gracias Pablo por haberlo fortalecido?",
+   "explicacion": "Lo tuvo por fiel y le confió una tarea.",
+   "verificar": [
+    {
+     "ref": "1:12",
+     "contiene": [
+      "Doy gracias al que me fortaleció, a Cristo Jesús nuestro Señor"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A Cristo Jesús",
+    "A Timoteo",
+    "A los ancianos",
+    "A los ángeles"
+   ]
+  },
+  {
+   "id": "1TI01-F11",
+   "dif": "facil",
+   "ref": "1 Ti 1:13",
+   "pregunta": "¿Qué había sido Pablo antes de servir a Cristo?",
+   "explicacion": "También se llama a sí mismo injuriador.",
+   "verificar": [
+    {
+     "ref": "1:13",
+     "contiene": [
+      "habiendo yo sido antes blasfemo, perseguidor e injuriador"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Blasfemo y perseguidor",
+    "Pescador y pastor",
+    "Publicano y recaudador",
+    "Copero y soldado"
+   ]
+  },
+  {
+   "id": "1TI01-F12",
+   "dif": "facil",
+   "ref": "1 Ti 1:15",
+   "pregunta": "¿Para qué vino Cristo Jesús al mundo?",
+   "explicacion": "Pablo lo llama palabra fiel y digna de ser recibida.",
+   "verificar": [
+    {
+     "ref": "1:15",
+     "contiene": [
+      "Cristo Jesús vino al mundo para salvar a los pecadores"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para salvar a los pecadores",
+    "Para reinar en Roma",
+    "Para escribir la ley",
+    "Para castigar a los gentiles"
+   ]
+  },
+  {
+   "id": "1TI01-F13",
+   "dif": "facil",
+   "ref": "1 Ti 1:17",
+   "pregunta": "¿Qué tributa Pablo al único y sabio Dios en su alabanza?",
+   "explicacion": "Pablo termina esta alabanza con un amén.",
+   "verificar": [
+    {
+     "ref": "1:17",
+     "contiene": [
+      "sea honor y gloria por los siglos de los siglos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Honor y gloria",
+    "Oro e incienso",
+    "Pan y vino",
+    "Plata y perlas"
+   ]
+  },
+  {
+   "id": "1TI01-F14",
+   "dif": "facil",
+   "ref": "1 Ti 1:18",
+   "pregunta": "¿Qué encarga Pablo a Timoteo conforme a las profecías?",
+   "explicacion": "Se habían hecho antes en cuanto a él.",
+   "verificar": [
+    {
+     "ref": "1:18",
+     "contiene": [
+      "milites por ellas la buena milicia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que milite la buena milicia",
+    "Que funde otra iglesia",
+    "Que vuelva a su tierra",
+    "Que reúna una ofrenda"
+   ]
+  },
+  {
+   "id": "1TI01-F15",
+   "dif": "facil",
+   "ref": "1 Ti 1:20",
+   "pregunta": "¿A quién entregó Pablo a Himeneo y a Alejandro?",
+   "explicacion": "Quería que recibieran una lección.",
+   "verificar": [
+    {
+     "ref": "1:20",
+     "contiene": [
+      "a quienes entregué a Satanás"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "a satanas",
+    "satanas"
+   ],
+   "mostrar": "A Satanás"
+  },
+  {
+   "id": "1TI01-D01",
+   "dif": "dificil",
+   "ref": "1 Ti 1:1",
+   "pregunta": "¿Por mandato de quién es apóstol Pablo, además del Señor Jesucristo?",
+   "explicacion": "Presenta su apostolado como un encargo recibido.",
+   "verificar": [
+    {
+     "ref": "1:1",
+     "contiene": [
+      "por mandato de Dios nuestro Salvador"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Dios nuestro Salvador",
+    "De los doce apóstoles",
+    "De la iglesia de Jerusalén",
+    "Del sumo sacerdote"
+   ]
+  },
+  {
+   "id": "1TI01-D02",
+   "dif": "dificil",
+   "ref": "1 Ti 1:1",
+   "pregunta": "¿Cómo llama Pablo al Señor Jesucristo al comienzo de la carta?",
+   "explicacion": "Forma parte de su presentación como apóstol.",
+   "verificar": [
+    {
+     "ref": "1:1",
+     "contiene": [
+      "del Señor Jesucristo nuestra esperanza"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Nuestra esperanza",
+    "Nuestra roca",
+    "Nuestra paz",
+    "Nuestro pastor"
+   ]
+  },
+  {
+   "id": "1TI01-D03",
+   "dif": "dificil",
+   "ref": "1 Ti 1:2",
+   "pregunta": "En el saludo, ¿qué desea Pablo a Timoteo además de gracia y paz?",
+   "explicacion": "Vienen de Dios Padre y de Cristo Jesús.",
+   "verificar": [
+    {
+     "ref": "1:2",
+     "contiene": [
+      "Gracia, misericordia y paz"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "misericordia",
+    "la misericordia"
+   ],
+   "mostrar": "Misericordia"
+  },
+  {
+   "id": "1TI01-D04",
+   "dif": "dificil",
+   "ref": "1 Ti 1:3",
+   "pregunta": "¿Adónde iba Pablo cuando rogó a Timoteo que se quedase?",
+   "explicacion": "Los dos se separaron en aquella ocasión.",
+   "verificar": [
+    {
+     "ref": "1:3",
+     "contiene": [
+      "cuando fui a Macedonia"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "macedonia",
+    "a macedonia"
+   ],
+   "mostrar": "A Macedonia"
+  },
+  {
+   "id": "1TI01-D05",
+   "dif": "dificil",
+   "ref": "1 Ti 1:5",
+   "pregunta": "¿Cómo es la fe de la que nace el amor, según escribe Pablo?",
+   "explicacion": "Se trata de una fe sincera.",
+   "verificar": [
+    {
+     "ref": "1:5",
+     "contiene": [
+      "y de fe no fingida"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No fingida",
+    "No probada",
+    "No pequeña",
+    "No heredada"
+   ]
+  },
+  {
+   "id": "1TI01-D06",
+   "dif": "dificil",
+   "ref": "1 Ti 1:9",
+   "pregunta": "¿Para cuáles de estos fue dada la ley?",
+   "explicacion": "Están en una larga lista de transgresores.",
+   "verificar": [
+    {
+     "ref": "1:9",
+     "contiene": [
+      "para los irreverentes y profanos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para los irreverentes y profanos",
+    "Para los mansos y piadosos",
+    "Para los humildes y sencillos",
+    "Para los fieles y prudentes"
+   ]
+  },
+  {
+   "id": "1TI01-D07",
+   "dif": "dificil",
+   "ref": "1 Ti 1:10",
+   "pregunta": "¿A qué se oponen los mentirosos, los perjuros y los demás transgresores que nombra Pablo?",
+   "explicacion": "Con esa expresión cierra Pablo una larga lista.",
+   "verificar": [
+    {
+     "ref": "1:10",
+     "contiene": [
+      "y para cuanto se oponga a la sana doctrina"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A la sana doctrina",
+    "A la ley de Roma",
+    "A la costumbre judía",
+    "Al consejo de los ancianos"
+   ]
+  },
+  {
+   "id": "1TI01-D08",
+   "dif": "dificil",
+   "ref": "1 Ti 1:11",
+   "pregunta": "¿Qué le ha sido encomendado a Pablo?",
+   "explicacion": "Es el evangelio del Dios bendito.",
+   "verificar": [
+    {
+     "ref": "1:11",
+     "contiene": [
+      "según el glorioso evangelio del Dios bendito, que a mí me ha sido encomendado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El glorioso evangelio",
+    "El arca del pacto",
+    "El libro de la ley",
+    "El tesoro del templo"
+   ]
+  },
+  {
+   "id": "1TI01-D09",
+   "dif": "dificil",
+   "ref": "1 Ti 1:12",
+   "pregunta": "¿En qué puso Cristo Jesús a Pablo al tenerlo por fiel?",
+   "explicacion": "Pablo se lo agradece.",
+   "verificar": [
+    {
+     "ref": "1:12",
+     "contiene": [
+      "porque me tuvo por fiel, poniéndome en el ministerio"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "en el ministerio",
+    "ministerio",
+    "el ministerio"
+   ],
+   "mostrar": "En el ministerio"
+  },
+  {
+   "id": "1TI01-D10",
+   "dif": "dificil",
+   "ref": "1 Ti 1:13",
+   "pregunta": "¿Por qué fue recibido Pablo a misericordia, pese a lo que había hecho?",
+   "explicacion": "Actuó así en incredulidad.",
+   "verificar": [
+    {
+     "ref": "1:13",
+     "contiene": [
+      "fui recibido a misericordia porque lo hice por ignorancia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque lo hizo por ignorancia",
+    "Porque pagó una ofrenda",
+    "Porque era muy joven",
+    "Porque cumplió un voto"
+   ]
+  },
+  {
+   "id": "1TI01-D11",
+   "dif": "dificil",
+   "ref": "1 Ti 1:14",
+   "pregunta": "¿Con qué fue más abundante la gracia del Señor hacia Pablo?",
+   "explicacion": "Son la fe y el amor que hay en Cristo Jesús.",
+   "verificar": [
+    {
+     "ref": "1:14",
+     "contiene": [
+      "la gracia de nuestro Señor fue más abundante con la fe y el amor"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con la fe y el amor",
+    "Con el oro y la plata",
+    "Con el ayuno y el voto",
+    "Con la ley y las obras"
+   ]
+  },
+  {
+   "id": "1TI01-D12",
+   "dif": "dificil",
+   "ref": "1 Ti 1:15",
+   "pregunta": "¿Qué lugar dice ocupar Pablo entre los pecadores?",
+   "explicacion": "Reconoce así cuánto necesitaba ser salvado.",
+   "verificar": [
+    {
+     "ref": "1:15",
+     "contiene": [
+      "de los cuales yo soy el primero"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "el primero",
+    "primero",
+    "el primer lugar",
+    "primer lugar",
+    "1"
+   ],
+   "mostrar": "El primero"
+  },
+  {
+   "id": "1TI01-D13",
+   "dif": "dificil",
+   "ref": "1 Ti 1:16",
+   "pregunta": "¿Qué quiso mostrar Jesucristo en Pablo como ejemplo para otros?",
+   "explicacion": "Ejemplo para los que habrían de creer en él.",
+   "verificar": [
+    {
+     "ref": "1:16",
+     "contiene": [
+      "para que Jesucristo mostrase en mí el primero toda su clemencia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Toda su clemencia",
+    "Toda su ira",
+    "Toda su sabiduría",
+    "Toda su riqueza"
+   ]
+  },
+  {
+   "id": "1TI01-D14",
+   "dif": "dificil",
+   "ref": "1 Ti 1:17",
+   "pregunta": "¿Cómo llama Pablo a Dios en su alabanza?",
+   "explicacion": "Añade que es inmortal e invisible.",
+   "verificar": [
+    {
+     "ref": "1:17",
+     "contiene": [
+      "Por tanto, al Rey de los siglos, inmortal, invisible"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Rey de los siglos",
+    "Pastor de Israel",
+    "Juez de la tierra",
+    "Padre de las luces"
+   ]
+  },
+  {
+   "id": "1TI01-D15",
+   "dif": "dificil",
+   "ref": "1 Ti 1:19",
+   "pregunta": "¿Qué les pasó a algunos por desechar la buena conciencia?",
+   "explicacion": "Pablo usa una imagen del mar.",
+   "verificar": [
+    {
+     "ref": "1:19",
+     "contiene": [
+      "desechando la cual naufragaron en cuanto a la fe algunos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Naufragaron en cuanto a la fe",
+    "Enfermaron de lepra",
+    "Perdieron todos sus bienes",
+    "Fueron echados en la cárcel"
+   ]
+  },
+  {
+   "id": "1TI01-D16",
+   "dif": "dificil",
+   "ref": "1 Ti 1:20",
+   "pregunta": "¿Qué debían aprender Himeneo y Alejandro?",
+   "explicacion": "Pablo tomó una medida severa con ellos.",
+   "verificar": [
+    {
+     "ref": "1:20",
+     "contiene": [
+      "para que aprendan a no blasfemar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A no blasfemar",
+    "A no codiciar",
+    "A no mentir",
+    "A no hurtar"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,592 @@
+{
+ "libro": "1 Timoteo",
+ "nivel": "1 Timoteo 3",
+ "titulo": "Requisitos para servir",
+ "capitulos": [
+  3
+ ],
+ "preguntas": [
+  {
+   "id": "1TI03-F01",
+   "dif": "facil",
+   "ref": "1 Ti 3:1",
+   "pregunta": "¿Qué desea quien anhela obispado?",
+   "explicacion": "Pablo lo introduce como palabra fiel.",
+   "verificar": [
+    {
+     "ref": "3:1",
+     "contiene": [
+      "Si alguno anhela obispado, buena obra desea"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Buena obra",
+    "Gran riqueza",
+    "Larga vida",
+    "Mucho descanso"
+   ]
+  },
+  {
+   "id": "1TI03-F02",
+   "dif": "facil",
+   "ref": "1 Ti 3:2",
+   "pregunta": "¿De cuántas mujeres debe ser marido el obispo?",
+   "explicacion": "Es uno de los requisitos para el cargo.",
+   "verificar": [
+    {
+     "ref": "3:2",
+     "contiene": [
+      "marido de una sola mujer"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "una",
+    "de una",
+    "una sola",
+    "de una sola",
+    "1",
+    "una mujer",
+    "una sola mujer",
+    "de una sola mujer"
+   ],
+   "mostrar": "De una sola"
+  },
+  {
+   "id": "1TI03-F03",
+   "dif": "facil",
+   "ref": "1 Ti 3:2",
+   "pregunta": "¿Para qué debe ser apto el obispo?",
+   "explicacion": "También debe ser hospedador y prudente.",
+   "verificar": [
+    {
+     "ref": "3:2",
+     "contiene": [
+      "hospedador, apto para enseñar"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "para ensenar",
+    "ensenar",
+    "para la ensenanza",
+    "ensenanza",
+    "la ensenanza"
+   ],
+   "mostrar": "Para enseñar"
+  },
+  {
+   "id": "1TI03-F04",
+   "dif": "facil",
+   "ref": "1 Ti 3:3",
+   "pregunta": "¿A qué bebida no debe ser dado el obispo?",
+   "explicacion": "Debe ser amable y apacible.",
+   "verificar": [
+    {
+     "ref": "3:3",
+     "contiene": [
+      "no dado al vino"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "al vino",
+    "vino",
+    "el vino"
+   ],
+   "mostrar": "Al vino"
+  },
+  {
+   "id": "1TI03-F05",
+   "dif": "facil",
+   "ref": "1 Ti 3:4",
+   "pregunta": "¿Qué debe gobernar bien el obispo?",
+   "explicacion": "Si no sabe hacerlo, no está listo para el cargo.",
+   "verificar": [
+    {
+     "ref": "3:4",
+     "contiene": [
+      "que gobierne bien su casa"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "su casa",
+    "casa",
+    "la casa",
+    "su propia casa"
+   ],
+   "mostrar": "Su casa"
+  },
+  {
+   "id": "1TI03-F06",
+   "dif": "facil",
+   "ref": "1 Ti 3:7",
+   "pregunta": "¿De quiénes debe tener buen testimonio el obispo?",
+   "explicacion": "Así evita caer en descrédito.",
+   "verificar": [
+    {
+     "ref": "3:7",
+     "contiene": [
+      "que tenga buen testimonio de los de afuera"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De los de afuera",
+    "De los reyes",
+    "De los ángeles",
+    "De los sacerdotes"
+   ]
+  },
+  {
+   "id": "1TI03-F07",
+   "dif": "facil",
+   "ref": "1 Ti 3:8",
+   "pregunta": "¿Cómo deben ser los diáconos?",
+   "explicacion": "Una persona sin doblez no engaña.",
+   "verificar": [
+    {
+     "ref": "3:8",
+     "contiene": [
+      "Los diáconos asimismo deben ser honestos, sin doblez"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Honestos y sin doblez",
+    "Ricos y sin deudas",
+    "Ancianos y sin hijos",
+    "Fuertes y sin miedo"
+   ]
+  },
+  {
+   "id": "1TI03-F08",
+   "dif": "facil",
+   "ref": "1 Ti 3:11",
+   "pregunta": "¿Cómo deben ser las mujeres, según escribe Pablo?",
+   "explicacion": "Y fieles en todo.",
+   "verificar": [
+    {
+     "ref": "3:11",
+     "contiene": [
+      "Las mujeres asimismo sean honestas, no calumniadoras, sino sobrias"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Honestas y sobrias",
+    "Ricas y elegantes",
+    "Fuertes y valientes",
+    "Jóvenes y hermosas"
+   ]
+  },
+  {
+   "id": "1TI03-F09",
+   "dif": "facil",
+   "ref": "1 Ti 3:14",
+   "pregunta": "¿Qué esperaba hacer pronto Pablo?",
+   "explicacion": "Aun así, prefirió escribirle.",
+   "verificar": [
+    {
+     "ref": "3:14",
+     "contiene": [
+      "aunque tengo la esperanza de ir pronto a verte"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ir a ver a Timoteo",
+    "Embarcarse para España",
+    "Salir de la prisión",
+    "Subir a Jerusalén"
+   ]
+  },
+  {
+   "id": "1TI03-F10",
+   "dif": "facil",
+   "ref": "1 Ti 3:15",
+   "pregunta": "¿Qué es la casa de Dios?",
+   "explicacion": "Pablo la nombra al explicar por qué escribe.",
+   "verificar": [
+    {
+     "ref": "3:15",
+     "contiene": [
+      "en la casa de Dios, que es la iglesia del Dios viviente"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La iglesia del Dios viviente",
+    "El templo de Jerusalén",
+    "El monte de Sion",
+    "La sinagoga de Efeso"
+   ]
+  },
+  {
+   "id": "1TI03-F11",
+   "dif": "facil",
+   "ref": "1 Ti 3:16",
+   "pregunta": "¿En qué fue manifestado Dios?",
+   "explicacion": "Así comienza el misterio de la piedad.",
+   "verificar": [
+    {
+     "ref": "3:16",
+     "contiene": [
+      "Dios fue manifestado en carne"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "en carne",
+    "carne",
+    "en la carne",
+    "la carne"
+   ],
+   "mostrar": "En carne"
+  },
+  {
+   "id": "1TI03-F12",
+   "dif": "facil",
+   "ref": "1 Ti 3:16",
+   "pregunta": "En el misterio de la piedad, ¿cómo fue recibido Dios arriba?",
+   "explicacion": "Con esto acaba la descripción del misterio.",
+   "verificar": [
+    {
+     "ref": "3:16",
+     "contiene": [
+      "Recibido arriba en gloria"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En gloria",
+    "En secreto",
+    "En silencio",
+    "En tinieblas"
+   ]
+  },
+  {
+   "id": "1TI03-D01",
+   "dif": "dificil",
+   "ref": "1 Ti 3:3",
+   "pregunta": "¿Qué no debe codiciar el obispo?",
+   "explicacion": "Tampoco debe ser avaro.",
+   "verificar": [
+    {
+     "ref": "3:3",
+     "contiene": [
+      "no codicioso de ganancias deshonestas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ganancias deshonestas",
+    "Casas ajenas",
+    "Coronas reales",
+    "Tierras lejanas"
+   ]
+  },
+  {
+   "id": "1TI03-D02",
+   "dif": "dificil",
+   "ref": "1 Ti 3:4",
+   "pregunta": "¿Cómo debe tener el obispo a sus hijos?",
+   "explicacion": "Con toda honestidad.",
+   "verificar": [
+    {
+     "ref": "3:4",
+     "contiene": [
+      "que tenga a sus hijos en sujeción con toda honestidad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En sujeción",
+    "En la escuela",
+    "En el templo",
+    "En ayuno"
+   ]
+  },
+  {
+   "id": "1TI03-D03",
+   "dif": "dificil",
+   "ref": "1 Ti 3:5",
+   "pregunta": "Si un obispo no sabe gobernar lo suyo, ¿de qué no podrá cuidar?",
+   "explicacion": "Pablo lo plantea como pregunta.",
+   "verificar": [
+    {
+     "ref": "3:5",
+     "contiene": [
+      "¿cómo cuidará de la iglesia de Dios?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De la iglesia de Dios",
+    "De los pobres de Judea",
+    "De los rebaños del campo",
+    "De los bienes del rey"
+   ]
+  },
+  {
+   "id": "1TI03-D04",
+   "dif": "dificil",
+   "ref": "1 Ti 3:6",
+   "pregunta": "¿Qué no debe ser el obispo, para que no se envanezca?",
+   "explicacion": "Neófito es el recién convertido.",
+   "verificar": [
+    {
+     "ref": "3:6",
+     "contiene": [
+      "no un neófito, no sea que envaneciéndose"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un neófito",
+    "Un extranjero",
+    "Un artesano",
+    "Un anciano"
+   ]
+  },
+  {
+   "id": "1TI03-D05",
+   "dif": "dificil",
+   "ref": "1 Ti 3:6",
+   "pregunta": "¿En la condenación de quién podría caer el que se envanece?",
+   "explicacion": "Es un aviso sobre la soberbia.",
+   "verificar": [
+    {
+     "ref": "3:6",
+     "contiene": [
+      "caiga en la condenación del diablo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "del diablo",
+    "diablo",
+    "el diablo"
+   ],
+   "mostrar": "Del diablo"
+  },
+  {
+   "id": "1TI03-D06",
+   "dif": "dificil",
+   "ref": "1 Ti 3:9",
+   "pregunta": "¿Con qué deben guardar los diáconos el misterio de la fe?",
+   "explicacion": "No basta con aparentar por fuera.",
+   "verificar": [
+    {
+     "ref": "3:9",
+     "contiene": [
+      "que guarden el misterio de la fe con limpia conciencia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con limpia conciencia",
+    "Con ayuno y ceniza",
+    "Con espada y escudo",
+    "Con gran secreto"
+   ]
+  },
+  {
+   "id": "1TI03-D07",
+   "dif": "dificil",
+   "ref": "1 Ti 3:10",
+   "pregunta": "¿Qué debe hacerse con los diáconos antes de que ejerzan?",
+   "explicacion": "Solo ejercen si son irreprensibles.",
+   "verificar": [
+    {
+     "ref": "3:10",
+     "contiene": [
+      "sean sometidos a prueba primero, y entonces ejerzan el diaconado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Someterlos a prueba",
+    "Enviarlos a Macedonia",
+    "Presentarlos al rey",
+    "Ungirlos con aceite"
+   ]
+  },
+  {
+   "id": "1TI03-D08",
+   "dif": "dificil",
+   "ref": "1 Ti 3:11",
+   "pregunta": "¿Qué dice Pablo que no sean las mujeres?",
+   "explicacion": "Deben cuidar lo que dicen de otros.",
+   "verificar": [
+    {
+     "ref": "3:11",
+     "contiene": [
+      "no calumniadoras"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Calumniadoras",
+    "Perezosas",
+    "Miedosas",
+    "Derrochadoras"
+   ]
+  },
+  {
+   "id": "1TI03-D09",
+   "dif": "dificil",
+   "ref": "1 Ti 3:13",
+   "pregunta": "¿Qué ganan para sí los que ejercen bien el diaconado?",
+   "explicacion": "Y también mucha confianza en la fe.",
+   "verificar": [
+    {
+     "ref": "3:13",
+     "contiene": [
+      "ganan para sí un grado honroso"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un grado honroso",
+    "Un salario doble",
+    "Un lugar en el templo",
+    "Una corona de oro"
+   ]
+  },
+  {
+   "id": "1TI03-D10",
+   "dif": "dificil",
+   "ref": "1 Ti 3:15",
+   "pregunta": "¿Qué sabrá Timoteo por esta carta si Pablo tarda?",
+   "explicacion": "Pablo no quería dejarlo sin instrucciones.",
+   "verificar": [
+    {
+     "ref": "3:15",
+     "contiene": [
+      "sepas cómo debes conducirte en la casa de Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cómo conducirse en la casa de Dios",
+    "Cómo viajar hasta Macedonia",
+    "Cómo defenderse ante los jueces",
+    "Cómo repartir los bienes de Pablo"
+   ]
+  },
+  {
+   "id": "1TI03-D11",
+   "dif": "dificil",
+   "ref": "1 Ti 3:15",
+   "pregunta": "¿De qué es la iglesia columna y baluarte?",
+   "explicacion": "La imagen es la de algo que sostiene y defiende.",
+   "verificar": [
+    {
+     "ref": "3:15",
+     "contiene": [
+      "columna y baluarte de la verdad"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "de la verdad",
+    "la verdad",
+    "verdad"
+   ],
+   "mostrar": "De la verdad"
+  },
+  {
+   "id": "1TI03-D12",
+   "dif": "dificil",
+   "ref": "1 Ti 3:16",
+   "pregunta": "¿Cómo es, indiscutiblemente, el misterio de la piedad?",
+   "explicacion": "Pablo lo describe en varias frases breves.",
+   "verificar": [
+    {
+     "ref": "3:16",
+     "contiene": [
+      "indiscutiblemente, grande es el misterio de la piedad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Grande",
+    "Breve",
+    "Terrible",
+    "Reciente"
+   ]
+  },
+  {
+   "id": "1TI03-D13",
+   "dif": "dificil",
+   "ref": "1 Ti 3:16",
+   "pregunta": "En el misterio de la piedad, ¿por quiénes fue visto Dios?",
+   "explicacion": "Además fue predicado a los gentiles.",
+   "verificar": [
+    {
+     "ref": "3:16",
+     "contiene": [
+      "Visto de los ángeles"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "por los angeles",
+    "los angeles",
+    "angeles",
+    "de los angeles"
+   ],
+   "mostrar": "Por los ángeles"
+  },
+  {
+   "id": "1TI03-D14",
+   "dif": "dificil",
+   "ref": "1 Ti 3:16",
+   "pregunta": "En el misterio de la piedad, ¿dónde fue creído Dios?",
+   "explicacion": "Pablo une la predicación con la fe.",
+   "verificar": [
+    {
+     "ref": "3:16",
+     "contiene": [
+      "Creído en el mundo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "en el mundo",
+    "el mundo",
+    "mundo"
+   ],
+   "mostrar": "En el mundo"
+  }
+ ]
+}
