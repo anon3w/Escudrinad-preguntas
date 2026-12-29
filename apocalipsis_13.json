@@ -1,0 +1,923 @@
+{
+ "libro": "Apocalipsis",
+ "nivel": "Apocalipsis 13",
+ "titulo": "Las dos bestias",
+ "capitulos": [
+  13
+ ],
+ "preguntas": [
+  {
+   "id": "AP13-F01",
+   "dif": "facil",
+   "ref": "Ap 13:1",
+   "pregunta": "¿Cuántas cabezas tenía la bestia que sube del mar?",
+   "explicacion": "Tenía además varios cuernos.",
+   "verificar": [
+    {
+     "ref": "13:1",
+     "contiene": [
+      "vi subir del mar una bestia que tenía siete cabezas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "siete",
+    "7",
+    "siete cabezas",
+    "7 cabezas"
+   ],
+   "mostrar": "Siete"
+  },
+  {
+   "id": "AP13-F02",
+   "dif": "facil",
+   "ref": "Ap 13:1",
+   "pregunta": "¿Qué había sobre las cabezas de la bestia que sube del mar?",
+   "explicacion": "Juan lo ve cuando ella sube.",
+   "verificar": [
+    {
+     "ref": "13:1",
+     "contiene": [
+      "sobre sus cabezas, un nombre blasfemo",
+      "vi subir del mar una bestia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un nombre blasfemo",
+    "Un velo de púrpura",
+    "Una corona de olivo",
+    "Un sello de oro"
+   ]
+  },
+  {
+   "id": "AP13-F03",
+   "dif": "facil",
+   "ref": "Ap 13:2",
+   "pregunta": "¿A qué animal era semejante la bestia que sube del mar?",
+   "explicacion": "Sus pies y su boca se comparan con los de otros animales.",
+   "verificar": [
+    {
+     "ref": "13:2",
+     "contiene": [
+      "la bestia que vi era semejante a un leopardo"
+     ]
+    },
+    {
+     "ref": "13:1",
+     "contiene": [
+      "vi subir del mar una bestia"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "a un leopardo",
+    "leopardo",
+    "un leopardo",
+    "al leopardo",
+    "el leopardo"
+   ],
+   "mostrar": "A un leopardo"
+  },
+  {
+   "id": "AP13-F04",
+   "dif": "facil",
+   "ref": "Ap 13:2",
+   "pregunta": "¿Quién dio su poder, su trono y grande autoridad a la bestia que sube del mar?",
+   "explicacion": "También a él lo adoraron.",
+   "verificar": [
+    {
+     "ref": "13:2",
+     "contiene": [
+      "el dragón le dio su poder y su trono, y grande autoridad"
+     ]
+    },
+    {
+     "ref": "13:1",
+     "contiene": [
+      "vi subir del mar una bestia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El dragón",
+    "Un ángel fuerte",
+    "Uno de los ancianos",
+    "El rey del abismo"
+   ]
+  },
+  {
+   "id": "AP13-F05",
+   "dif": "facil",
+   "ref": "Ap 13:3",
+   "pregunta": "¿Qué ocurrió con la herida mortal que tenía una de las cabezas de la bestia que sube del mar?",
+   "explicacion": "Juan vio la cabeza «como herida de muerte».",
+   "verificar": [
+    {
+     "ref": "13:3",
+     "contiene": [
+      "su herida mortal fue sanada"
+     ]
+    },
+    {
+     "ref": "13:1",
+     "contiene": [
+      "vi subir del mar una bestia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Fue sanada",
+    "Fue vendada",
+    "Quedó oculta",
+    "Volvió a abrirse"
+   ]
+  },
+  {
+   "id": "AP13-F06",
+   "dif": "facil",
+   "ref": "Ap 13:4",
+   "pregunta": "¿Qué preguntaban los que adoraron a la bestia que sube del mar?",
+   "explicacion": "Decían también: «¿Quién como la bestia?».",
+   "verificar": [
+    {
+     "ref": "13:4",
+     "contiene": [
+      "quién podrá luchar contra ella",
+      "adoraron a la bestia, diciendo"
+     ]
+    },
+    {
+     "ref": "13:1",
+     "contiene": [
+      "vi subir del mar una bestia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Quién podría luchar contra ella",
+    "Quién podría contar su ejército",
+    "Quién podría sentarse en su trono",
+    "Quién podría conocer su nombre"
+   ]
+  },
+  {
+   "id": "AP13-F07",
+   "dif": "facil",
+   "ref": "Ap 13:7",
+   "pregunta": "¿Contra quiénes se le permitió hacer guerra a la bestia que sube del mar?",
+   "explicacion": "También se le permitió vencerlos.",
+   "verificar": [
+    {
+     "ref": "13:7",
+     "contiene": [
+      "se le permitió hacer guerra contra los santos"
+     ]
+    },
+    {
+     "ref": "13:1",
+     "contiene": [
+      "vi subir del mar una bestia"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "contra los santos",
+    "los santos",
+    "santos",
+    "a los santos"
+   ],
+   "mostrar": "Contra los santos"
+  },
+  {
+   "id": "AP13-F08",
+   "dif": "facil",
+   "ref": "Ap 13:8",
+   "pregunta": "¿En qué libro no estaban escritos los nombres de los que adoraron a la bestia que sube del mar?",
+   "explicacion": "Eran moradores de la tierra.",
+   "verificar": [
+    {
+     "ref": "13:8",
+     "contiene": [
+      "cuyos nombres no estaban escritos en el libro de la vida del Cordero"
+     ]
+    },
+    {
+     "ref": "13:1",
+     "contiene": [
+      "vi subir del mar una bestia"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "en el libro de la vida",
+    "el libro de la vida",
+    "libro de la vida",
+    "en el libro de la vida del cordero",
+    "el libro de la vida del cordero",
+    "libro de la vida del cordero",
+    "el de la vida",
+    "en el de la vida"
+   ],
+   "mostrar": "En el libro de la vida del Cordero"
+  },
+  {
+   "id": "AP13-F09",
+   "dif": "facil",
+   "ref": "Ap 13:11",
+   "pregunta": "¿A los cuernos de qué animal eran semejantes los de la bestia que sube de la tierra?",
+   "explicacion": "Su forma de hablar se compara con otra criatura.",
+   "verificar": [
+    {
+     "ref": "13:11",
+     "contiene": [
+      "otra bestia que subía de la tierra; y tenía dos cuernos semejantes a los de un cordero"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "a los de un cordero",
+    "los de un cordero",
+    "de un cordero",
+    "de cordero",
+    "un cordero",
+    "cordero",
+    "del cordero"
+   ],
+   "mostrar": "A los de un cordero"
+  },
+  {
+   "id": "AP13-F10",
+   "dif": "facil",
+   "ref": "Ap 13:11",
+   "pregunta": "¿Cómo hablaba la bestia que sube de la tierra?",
+   "explicacion": "El texto lo pone en contraste con sus cuernos.",
+   "verificar": [
+    {
+     "ref": "13:11",
+     "contiene": [
+      "otra bestia que subía de la tierra",
+      "hablaba como dragón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "como dragon",
+    "como un dragon",
+    "dragon",
+    "un dragon",
+    "como el dragon"
+   ],
+   "mostrar": "Como dragón"
+  },
+  {
+   "id": "AP13-F11",
+   "dif": "facil",
+   "ref": "Ap 13:12",
+   "pregunta": "¿A quién hace la bestia que sube de la tierra que adoren los moradores de la tierra?",
+   "explicacion": "Ejerce autoridad en su presencia.",
+   "verificar": [
+    {
+     "ref": "13:12",
+     "contiene": [
+      "hace que la tierra y los moradores de ella adoren a la primera bestia"
+     ]
+    },
+    {
+     "ref": "13:11",
+     "contiene": [
+      "otra bestia que subía de la tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A la primera bestia",
+    "A los reyes de la tierra",
+    "A las estrellas del cielo",
+    "A ella misma"
+   ]
+  },
+  {
+   "id": "AP13-F12",
+   "dif": "facil",
+   "ref": "Ap 13:13",
+   "pregunta": "¿Qué hace descender del cielo a la tierra la bestia que sube de la tierra?",
+   "explicacion": "Lo hace delante de los hombres.",
+   "verificar": [
+    {
+     "ref": "13:13",
+     "contiene": [
+      "hace descender fuego del cielo a la tierra"
+     ]
+    },
+    {
+     "ref": "13:11",
+     "contiene": [
+      "otra bestia que subía de la tierra"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "fuego",
+    "el fuego"
+   ],
+   "mostrar": "Fuego"
+  },
+  {
+   "id": "AP13-F13",
+   "dif": "facil",
+   "ref": "Ap 13:15",
+   "pregunta": "¿Qué debía hacerse a los que no adorasen la imagen de la bestia?",
+   "explicacion": "La orden alcanzaba a todos los que se negasen.",
+   "verificar": [
+    {
+     "ref": "13:15",
+     "contiene": [
+      "hiciese matar a todo el que no la adorase",
+      "la imagen de la bestia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Matarlos",
+    "Desterrarlos",
+    "Azotarlos",
+    "Encarcelarlos"
+   ]
+  },
+  {
+   "id": "AP13-F14",
+   "dif": "facil",
+   "ref": "Ap 13:16",
+   "pregunta": "¿Dónde se ponía la marca que hacía poner la bestia que sube de la tierra?",
+   "explicacion": "El texto da dos lugares posibles.",
+   "verificar": [
+    {
+     "ref": "13:16",
+     "contiene": [
+      "una marca en la mano derecha, o en la frente"
+     ]
+    },
+    {
+     "ref": "13:11",
+     "contiene": [
+      "otra bestia que subía de la tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En la mano derecha, o en la frente",
+    "En la mano izquierda, o en el pecho",
+    "En el brazo derecho, o en el cuello",
+    "En el hombro izquierdo, o en la espalda"
+   ]
+  },
+  {
+   "id": "AP13-F15",
+   "dif": "facil",
+   "ref": "Ap 13:17",
+   "pregunta": "¿Qué no podía hacer el que no tuviese la marca, o el nombre de la bestia, o el número de su nombre?",
+   "explicacion": "El que la tuviese sí podía hacerlo.",
+   "verificar": [
+    {
+     "ref": "13:17",
+     "contiene": [
+      "que ninguno pudiese comprar ni vender, sino el que tuviese la marca o el nombre de la bestia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Comprar ni vender",
+    "Sembrar ni segar",
+    "Entrar ni salir",
+    "Comer ni beber"
+   ]
+  },
+  {
+   "id": "AP13-F16",
+   "dif": "facil",
+   "ref": "Ap 13:18",
+   "pregunta": "¿Cuál es el número de la bestia?",
+   "explicacion": "El versículo comienza diciendo: «Aquí hay sabiduría».",
+   "verificar": [
+    {
+     "ref": "13:18",
+     "contiene": [
+      "su número es seiscientos sesenta y seis",
+      "cuente el número de la bestia"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "seiscientos sesenta y seis",
+    "666",
+    "el 666",
+    "el seiscientos sesenta y seis"
+   ],
+   "mostrar": "Seiscientos sesenta y seis"
+  },
+  {
+   "id": "AP13-D01",
+   "dif": "dificil",
+   "ref": "Ap 13:1",
+   "pregunta": "¿Sobre qué se paró Juan cuando vio subir a la primera bestia?",
+   "explicacion": "Estaba junto al mar cuando la vio subir.",
+   "verificar": [
+    {
+     "ref": "13:1",
+     "contiene": [
+      "Me paré sobre la arena del mar, y vi subir del mar una bestia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sobre la arena",
+    "Sobre una roca",
+    "Sobre una barca",
+    "Sobre un muro"
+   ]
+  },
+  {
+   "id": "AP13-D02",
+   "dif": "dificil",
+   "ref": "Ap 13:1",
+   "pregunta": "¿Cuántos cuernos tenía la bestia que sube del mar?",
+   "explicacion": "Tenía más cuernos que cabezas.",
+   "verificar": [
+    {
+     "ref": "13:1",
+     "contiene": [
+      "vi subir del mar una bestia que tenía siete cabezas y diez cuernos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "diez",
+    "10",
+    "diez cuernos",
+    "10 cuernos"
+   ],
+   "mostrar": "Diez"
+  },
+  {
+   "id": "AP13-D03",
+   "dif": "dificil",
+   "ref": "Ap 13:1",
+   "pregunta": "¿Qué había en los cuernos de la bestia que sube del mar?",
+   "explicacion": "Había tantas como cuernos.",
+   "verificar": [
+    {
+     "ref": "13:1",
+     "contiene": [
+      "en sus cuernos diez diademas",
+      "vi subir del mar una bestia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Diademas",
+    "Estrellas",
+    "Ojos",
+    "Cadenas"
+   ]
+  },
+  {
+   "id": "AP13-D04",
+   "dif": "dificil",
+   "ref": "Ap 13:2",
+   "pregunta": "¿De qué animal parecían los pies de la bestia que sube del mar?",
+   "explicacion": "La bestia y su boca se comparan con otros animales.",
+   "verificar": [
+    {
+     "ref": "13:2",
+     "contiene": [
+      "sus pies como de oso"
+     ]
+    },
+    {
+     "ref": "13:1",
+     "contiene": [
+      "vi subir del mar una bestia"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "de oso",
+    "oso",
+    "de un oso",
+    "un oso",
+    "del oso",
+    "como de oso"
+   ],
+   "mostrar": "De oso"
+  },
+  {
+   "id": "AP13-D05",
+   "dif": "dificil",
+   "ref": "Ap 13:2",
+   "pregunta": "¿Como la boca de qué animal era la boca de la bestia que sube del mar?",
+   "explicacion": "Más adelante se dice lo que hablaba esa boca.",
+   "verificar": [
+    {
+     "ref": "13:2",
+     "contiene": [
+      "su boca como boca de león"
+     ]
+    },
+    {
+     "ref": "13:1",
+     "contiene": [
+      "vi subir del mar una bestia"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "de leon",
+    "leon",
+    "un leon",
+    "de un leon",
+    "del leon",
+    "el leon",
+    "como boca de leon",
+    "boca de leon"
+   ],
+   "mostrar": "De león"
+  },
+  {
+   "id": "AP13-D06",
+   "dif": "dificil",
+   "ref": "Ap 13:3",
+   "pregunta": "¿Quién se maravilló en pos de la bestia que sube del mar?",
+   "explicacion": "Después de maravillarse, la adoraron.",
+   "verificar": [
+    {
+     "ref": "13:3",
+     "contiene": [
+      "se maravilló toda la tierra en pos de la bestia"
+     ]
+    },
+    {
+     "ref": "13:1",
+     "contiene": [
+      "vi subir del mar una bestia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Toda la tierra",
+    "Todo el ejército del cielo",
+    "Toda la casa de Israel",
+    "Todos los ancianos"
+   ]
+  },
+  {
+   "id": "AP13-D07",
+   "dif": "dificil",
+   "ref": "Ap 13:5",
+   "pregunta": "¿Qué hablaba la boca que se le dio a la bestia que sube del mar?",
+   "explicacion": "También se le dio autoridad para actuar.",
+   "verificar": [
+    {
+     "ref": "13:5",
+     "contiene": [
+      "se le dio boca que hablaba grandes cosas y blasfemias"
+     ]
+    },
+    {
+     "ref": "13:1",
+     "contiene": [
+      "vi subir del mar una bestia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Grandes cosas y blasfemias",
+    "Falsas promesas y blasfemias",
+    "Oscuros enigmas y blasfemias",
+    "Duras amenazas y blasfemias"
+   ]
+  },
+  {
+   "id": "AP13-D08",
+   "dif": "dificil",
+   "ref": "Ap 13:5",
+   "pregunta": "¿Durante cuántos meses se le dio autoridad para actuar a la bestia que sube del mar?",
+   "explicacion": "El mismo versículo menciona la boca que se le dio.",
+   "verificar": [
+    {
+     "ref": "13:5",
+     "contiene": [
+      "se le dio autoridad para actuar cuarenta y dos meses"
+     ]
+    },
+    {
+     "ref": "13:1",
+     "contiene": [
+      "vi subir del mar una bestia"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cuarenta y dos",
+    "42",
+    "cuarenta y dos meses",
+    "42 meses"
+   ],
+   "mostrar": "Cuarenta y dos"
+  },
+  {
+   "id": "AP13-D09",
+   "dif": "dificil",
+   "ref": "Ap 13:6",
+   "pregunta": "¿De qué blasfemó la bestia que sube del mar, además del nombre de Dios y de los que moran en el cielo?",
+   "explicacion": "Abrió su boca en blasfemias contra Dios.",
+   "verificar": [
+    {
+     "ref": "13:6",
+     "contiene": [
+      "para blasfemar de su nombre, de su tabernáculo, y de los que moran en el cielo"
+     ]
+    },
+    {
+     "ref": "13:1",
+     "contiene": [
+      "vi subir del mar una bestia"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "de su tabernaculo",
+    "su tabernaculo",
+    "tabernaculo",
+    "el tabernaculo",
+    "del tabernaculo",
+    "del tabernaculo de dios",
+    "el tabernaculo de dios",
+    "tabernaculo de dios"
+   ],
+   "mostrar": "De su tabernáculo"
+  },
+  {
+   "id": "AP13-D10",
+   "dif": "dificil",
+   "ref": "Ap 13:7",
+   "pregunta": "¿Sobre qué se le dio autoridad a la bestia que sube del mar?",
+   "explicacion": "Se dice justo después de hablar de la guerra que hace.",
+   "verificar": [
+    {
+     "ref": "13:7",
+     "contiene": [
+      "se le dio autoridad sobre toda tribu, pueblo, lengua y nación"
+     ]
+    },
+    {
+     "ref": "13:1",
+     "contiene": [
+      "vi subir del mar una bestia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sobre toda tribu, pueblo, lengua y nación",
+    "Sobre todo mar, río, fuente y lluvia",
+    "Sobre toda ave, fiera, reptil y pez",
+    "Sobre el sol, la luna, las estrellas y el viento"
+   ]
+  },
+  {
+   "id": "AP13-D11",
+   "dif": "dificil",
+   "ref": "Ap 13:10",
+   "pregunta": "Después de hablar del que lleva en cautividad, ¿qué dos cosas de los santos dice el texto que están «aquí»?",
+   "explicacion": "La frase cierra las palabras que siguen a «Si alguno tiene oído, oiga».",
+   "verificar": [
+    {
+     "ref": "13:10",
+     "contiene": [
+      "Aquí está la paciencia y la fe de los santos",
+      "Si alguno lleva en cautividad"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "paciencia fe",
+    "paciencia y fe",
+    "la paciencia la fe",
+    "la paciencia y la fe",
+    "la paciencia y fe"
+   ],
+   "mostrar": "La paciencia y la fe",
+   "conjunto": true
+  },
+  {
+   "id": "AP13-D12",
+   "dif": "dificil",
+   "ref": "Ap 13:11",
+   "pregunta": "¿Cuántos cuernos tenía la bestia que sube de la tierra?",
+   "explicacion": "Tenía menos que la primera bestia.",
+   "verificar": [
+    {
+     "ref": "13:11",
+     "contiene": [
+      "otra bestia que subía de la tierra; y tenía dos cuernos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "dos",
+    "2",
+    "dos cuernos",
+    "2 cuernos"
+   ],
+   "mostrar": "Dos"
+  },
+  {
+   "id": "AP13-D13",
+   "dif": "dificil",
+   "ref": "Ap 13:14",
+   "pregunta": "¿Con qué engaña a los moradores de la tierra la bestia que sube de la tierra?",
+   "explicacion": "Las hace en presencia de la primera bestia.",
+   "verificar": [
+    {
+     "ref": "13:14",
+     "contiene": [
+      "engaña a los moradores de la tierra con las señales"
+     ]
+    },
+    {
+     "ref": "13:11",
+     "contiene": [
+      "otra bestia que subía de la tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con señales",
+    "Con riquezas",
+    "Con sueños",
+    "Con cánticos"
+   ]
+  },
+  {
+   "id": "AP13-D14",
+   "dif": "dificil",
+   "ref": "Ap 13:14",
+   "pregunta": "¿De qué arma era la herida que tenía la primera bestia?",
+   "explicacion": "El texto añade: «y vivió».",
+   "verificar": [
+    {
+     "ref": "13:14",
+     "contiene": [
+      "la bestia que tiene la herida de espada, y vivió"
+     ]
+    },
+    {
+     "ref": "13:12",
+     "contiene": [
+      "la primera bestia, cuya herida mortal fue sanada"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "de espada",
+    "espada",
+    "una espada",
+    "de una espada",
+    "la espada",
+    "de la espada"
+   ],
+   "mostrar": "De espada"
+  },
+  {
+   "id": "AP13-D15",
+   "dif": "dificil",
+   "ref": "Ap 13:15",
+   "pregunta": "¿Qué se le permitió a la bestia que sube de la tierra infundir a la imagen de la primera bestia?",
+   "explicacion": "Así la imagen podría hablar.",
+   "verificar": [
+    {
+     "ref": "13:15",
+     "contiene": [
+      "se le permitió infundir aliento a la imagen de la bestia"
+     ]
+    },
+    {
+     "ref": "13:11",
+     "contiene": [
+      "otra bestia que subía de la tierra"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "aliento",
+    "el aliento",
+    "un aliento"
+   ],
+   "mostrar": "Aliento"
+  },
+  {
+   "id": "AP13-D16",
+   "dif": "dificil",
+   "ref": "Ap 13:16",
+   "pregunta": "¿A quiénes hacía la bestia que sube de la tierra que se les pusiese una marca?",
+   "explicacion": "El texto nombra después otros grupos de personas.",
+   "verificar": [
+    {
+     "ref": "13:16",
+     "contiene": [
+      "hacía que a todos, pequeños y grandes",
+      "se les pusiese una marca"
+     ]
+    },
+    {
+     "ref": "13:11",
+     "contiene": [
+      "otra bestia que subía de la tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A todos, pequeños y grandes",
+    "A los ricos, y no a los pobres",
+    "A los libres, y no a los esclavos",
+    "A los grandes, y no a los pequeños"
+   ]
+  },
+  {
+   "id": "AP13-D17",
+   "dif": "dificil",
+   "ref": "Ap 13:18",
+   "pregunta": "¿Quién debe contar el número de la bestia?",
+   "explicacion": "Antes se dice: «Aquí hay sabiduría».",
+   "verificar": [
+    {
+     "ref": "13:18",
+     "contiene": [
+      "El que tiene entendimiento, cuente el número de la bestia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El que tiene entendimiento",
+    "El que tiene autoridad",
+    "El que tiene riquezas",
+    "El que tiene la marca"
+   ]
+  },
+  {
+   "id": "AP13-D18",
+   "dif": "dificil",
+   "ref": "Ap 13:18",
+   "pregunta": "El texto dice que el número de la bestia es número de alguien. ¿De quién?",
+   "explicacion": "Se dice para el que tiene entendimiento.",
+   "verificar": [
+    {
+     "ref": "13:18",
+     "contiene": [
+      "pues es número de hombre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De hombre",
+    "De ángel",
+    "De profeta",
+    "De rey"
+   ]
+  }
+ ]
+}

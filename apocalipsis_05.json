@@ -1,0 +1,750 @@
+{
+ "libro": "Apocalipsis",
+ "nivel": "Apocalipsis 5",
+ "titulo": "¿Quién es digno?",
+ "capitulos": [
+  5
+ ],
+ "preguntas": [
+  {
+   "id": "AP05-F01",
+   "dif": "facil",
+   "ref": "Ap 5:1",
+   "pregunta": "¿En qué mano tenía el libro el que estaba sentado en el trono?",
+   "explicacion": "Es lo primero que cuenta Juan en este capítulo.",
+   "verificar": [
+    {
+     "ref": "5:1",
+     "contiene": [
+      "vi en la mano derecha del que estaba sentado en el trono un libro"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "derecha",
+    "la derecha",
+    "en la derecha",
+    "mano derecha",
+    "la mano derecha",
+    "en la mano derecha"
+   ],
+   "mostrar": "En la derecha"
+  },
+  {
+   "id": "AP05-F02",
+   "dif": "facil",
+   "ref": "Ap 5:1",
+   "pregunta": "¿Con cuántos sellos estaba sellado el libro del que estaba sentado en el trono?",
+   "explicacion": "El libro estaba además escrito.",
+   "verificar": [
+    {
+     "ref": "5:1",
+     "contiene": [
+      "sentado en el trono un libro escrito por dentro y por fuera, sellado con siete sellos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "siete",
+    "7",
+    "con siete",
+    "siete sellos",
+    "con siete sellos",
+    "7 sellos"
+   ],
+   "mostrar": "Con siete"
+  },
+  {
+   "id": "AP05-F03",
+   "dif": "facil",
+   "ref": "Ap 5:2",
+   "pregunta": "¿Quién preguntaba a gran voz quién era digno de abrir el libro?",
+   "explicacion": "Juan dice que lo vio pregonar esa pregunta.",
+   "verificar": [
+    {
+     "ref": "5:2",
+     "contiene": [
+      "vi a un ángel fuerte que pregonaba a gran voz: ¿Quién es digno de abrir el libro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un ángel fuerte",
+    "Uno de los ancianos",
+    "Uno de los seres vivientes",
+    "El que estaba sentado en el trono"
+   ]
+  },
+  {
+   "id": "AP05-F04",
+   "dif": "facil",
+   "ref": "Ap 5:4",
+   "pregunta": "¿Qué hacía Juan porque no se había hallado a ninguno digno de abrir el libro?",
+   "explicacion": "Lo cuenta él mismo, en primera persona.",
+   "verificar": [
+    {
+     "ref": "5:4",
+     "contiene": [
+      "Y lloraba yo mucho, porque no se había hallado a ninguno digno de abrir el libro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lloraba mucho",
+    "Clamaba a gran voz",
+    "Se postraba en tierra",
+    "Guardaba silencio"
+   ]
+  },
+  {
+   "id": "AP05-F05",
+   "dif": "facil",
+   "ref": "Ap 5:5",
+   "pregunta": "¿Quién le dijo a Juan que alguien había vencido para abrir el libro?",
+   "explicacion": "Habló directamente con Juan.",
+   "verificar": [
+    {
+     "ref": "5:5",
+     "contiene": [
+      "Y uno de los ancianos me dijo: No llores",
+      "ha vencido para abrir el libro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Uno de los ancianos",
+    "Un ángel fuerte",
+    "Uno de los seres vivientes",
+    "Una voz que salía del trono"
+   ]
+  },
+  {
+   "id": "AP05-F06",
+   "dif": "facil",
+   "ref": "Ap 5:5",
+   "pregunta": "¿De qué tribu es el León que ha vencido para abrir el libro?",
+   "explicacion": "Así lo nombra quien habla con Juan.",
+   "verificar": [
+    {
+     "ref": "5:5",
+     "contiene": [
+      "el León de la tribu de Judá, la raíz de David, ha vencido para abrir el libro"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "juda",
+    "de juda",
+    "la de juda",
+    "de la de juda",
+    "la tribu de juda",
+    "de la tribu de juda"
+   ],
+   "mostrar": "De Judá"
+  },
+  {
+   "id": "AP05-F07",
+   "dif": "facil",
+   "ref": "Ap 5:6",
+   "pregunta": "¿Cómo estaba el Cordero que vio Juan en medio del trono y de los seres vivientes?",
+   "explicacion": "Juan lo vio también en medio de los ancianos.",
+   "verificar": [
+    {
+     "ref": "5:6",
+     "contiene": [
+      "en medio del trono y de los cuatro seres vivientes",
+      "estaba en pie un Cordero como inmolado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En pie, como inmolado",
+    "Sentado, como coronado",
+    "Echado, como dormido",
+    "De rodillas, como orando"
+   ]
+  },
+  {
+   "id": "AP05-F08",
+   "dif": "facil",
+   "ref": "Ap 5:6",
+   "pregunta": "¿Cuántos cuernos tenía el Cordero que vio Juan?",
+   "explicacion": "Juan habla enseguida también de sus ojos.",
+   "verificar": [
+    {
+     "ref": "5:6",
+     "contiene": [
+      "un Cordero como inmolado, que tenía siete cuernos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "siete",
+    "7",
+    "siete cuernos",
+    "7 cuernos"
+   ],
+   "mostrar": "Siete"
+  },
+  {
+   "id": "AP05-F09",
+   "dif": "facil",
+   "ref": "Ap 5:7",
+   "pregunta": "¿Quién tomó el libro de la mano del que estaba sentado en el trono?",
+   "explicacion": "Lo que sigue es la reacción de los que estaban junto al trono.",
+   "verificar": [
+    {
+     "ref": "5:7",
+     "contiene": [
+      "Y vino, y tomó el libro de la mano derecha del que estaba sentado en el trono"
+     ]
+    },
+    {
+     "ref": "5:8",
+     "contiene": [
+      "Y cuando hubo tomado el libro",
+      "se postraron delante del Cordero"
+     ]
+    },
+    {
+     "ref": "5:9",
+     "contiene": [
+      "Digno eres de tomar el libro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El Cordero",
+    "Uno de los ancianos",
+    "Un ángel fuerte",
+    "Uno de los seres vivientes"
+   ]
+  },
+  {
+   "id": "AP05-F10",
+   "dif": "facil",
+   "ref": "Ap 5:8",
+   "pregunta": "¿Qué instrumento musical tenían los seres vivientes y los ancianos después de ser tomado el libro?",
+   "explicacion": "El texto dice que lo tenían todos.",
+   "verificar": [
+    {
+     "ref": "5:8",
+     "contiene": [
+      "los cuatro seres vivientes y los veinticuatro ancianos se postraron delante del Cordero; todos tenían arpas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "arpas",
+    "arpa",
+    "el arpa",
+    "las arpas",
+    "un arpa",
+    "una arpa"
+   ],
+   "mostrar": "Arpas"
+  },
+  {
+   "id": "AP05-F11",
+   "dif": "facil",
+   "ref": "Ap 5:8",
+   "pregunta": "¿De qué estaban llenas las copas que tenían los seres vivientes y los ancianos?",
+   "explicacion": "El mismo versículo añade una explicación sobre ello.",
+   "verificar": [
+    {
+     "ref": "5:8",
+     "contiene": [
+      "se postraron delante del Cordero",
+      "copas de oro llenas de incienso"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "incienso",
+    "de incienso",
+    "oraciones",
+    "de oraciones",
+    "de las oraciones de los santos",
+    "las oraciones de los santos",
+    "oraciones de los santos"
+   ],
+   "mostrar": "De incienso"
+  },
+  {
+   "id": "AP05-F12",
+   "dif": "facil",
+   "ref": "Ap 5:9",
+   "pregunta": "¿Cómo era el cántico que cantaban los seres vivientes y los ancianos delante del Cordero?",
+   "explicacion": "El capítulo recoge también lo que decía.",
+   "verificar": [
+    {
+     "ref": "5:9",
+     "contiene": [
+      "cantaban un nuevo cántico, diciendo"
+     ]
+    },
+    {
+     "ref": "5:8",
+     "contiene": [
+      "los cuatro seres vivientes y los veinticuatro ancianos se postraron delante del Cordero"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Nuevo",
+    "Antiguo",
+    "Breve",
+    "Triste"
+   ]
+  },
+  {
+   "id": "AP05-F13",
+   "dif": "facil",
+   "ref": "Ap 5:9",
+   "pregunta": "Según el cántico dirigido al Cordero, ¿con qué ha redimido él para Dios?",
+   "explicacion": "Es una de las razones por las que el cántico lo llama digno.",
+   "verificar": [
+    {
+     "ref": "5:9",
+     "contiene": [
+      "con tu sangre nos has redimido para Dios"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "con su sangre",
+    "su sangre",
+    "sangre",
+    "con sangre",
+    "con la sangre",
+    "la sangre"
+   ],
+   "mostrar": "Con su sangre"
+  },
+  {
+   "id": "AP05-F14",
+   "dif": "facil",
+   "ref": "Ap 5:11",
+   "pregunta": "¿De quiénes era la voz que oyó Juan alrededor del trono, de los seres vivientes y de los ancianos?",
+   "explicacion": "Hablaban a gran voz acerca del Cordero.",
+   "verificar": [
+    {
+     "ref": "5:11",
+     "contiene": [
+      "oí la voz de muchos ángeles alrededor del trono, y de los seres vivientes, y de los ancianos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De muchos ángeles",
+    "De muchos profetas",
+    "De muchos reyes",
+    "De muchos sacerdotes"
+   ]
+  },
+  {
+   "id": "AP05-F15",
+   "dif": "facil",
+   "ref": "Ap 5:13",
+   "pregunta": "¿A quién dirige su alabanza todo lo creado, además de al que está sentado en el trono?",
+   "explicacion": "A los dos se les desea lo mismo.",
+   "verificar": [
+    {
+     "ref": "5:13",
+     "contiene": [
+      "todo lo creado",
+      "Al que está sentado en el trono, y al Cordero, sea la alabanza"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "al cordero",
+    "cordero",
+    "el cordero"
+   ],
+   "mostrar": "Al Cordero"
+  },
+  {
+   "id": "AP05-F16",
+   "dif": "facil",
+   "ref": "Ap 5:13",
+   "pregunta": "¿Por cuánto tiempo dice todo lo creado que sean la alabanza, la honra, la gloria y el poder?",
+   "explicacion": "Son palabras que oyó Juan.",
+   "verificar": [
+    {
+     "ref": "5:13",
+     "contiene": [
+      "todo lo creado",
+      "sea la alabanza, la honra, la gloria y el poder, por los siglos de los siglos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por los siglos de los siglos",
+    "Por mil generaciones",
+    "Por setenta semanas",
+    "Por cuarenta jubileos"
+   ]
+  },
+  {
+   "id": "AP05-F17",
+   "dif": "facil",
+   "ref": "Ap 5:14",
+   "pregunta": "¿Qué palabra decían los cuatro seres vivientes después de la alabanza de todo lo creado?",
+   "explicacion": "Mientras tanto, los ancianos adoraron.",
+   "verificar": [
+    {
+     "ref": "5:14",
+     "contiene": [
+      "Los cuatro seres vivientes decían: Amén"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "amen"
+   ],
+   "mostrar": "Amén"
+  },
+  {
+   "id": "AP05-D01",
+   "dif": "dificil",
+   "ref": "Ap 5:1",
+   "pregunta": "¿Por dónde estaba escrito el libro del que estaba sentado en el trono?",
+   "explicacion": "Juan describe el libro antes de que nadie lo abra.",
+   "verificar": [
+    {
+     "ref": "5:1",
+     "contiene": [
+      "un libro escrito por dentro y por fuera"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por dentro y por fuera",
+    "Solamente por dentro",
+    "Solamente por fuera",
+    "Solamente en los sellos"
+   ]
+  },
+  {
+   "id": "AP05-D02",
+   "dif": "dificil",
+   "ref": "Ap 5:2",
+   "pregunta": "Se pregonó a gran voz quién era digno de abrir el libro ¿y de hacer qué más?",
+   "explicacion": "Las dos acciones forman parte de una misma pregunta.",
+   "verificar": [
+    {
+     "ref": "5:2",
+     "contiene": [
+      "pregonaba a gran voz: ¿Quién es digno de abrir el libro y desatar sus sellos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Desatar sus sellos",
+    "Copiar sus palabras",
+    "Llevarlo a las naciones",
+    "Guardarlo en el templo"
+   ]
+  },
+  {
+   "id": "AP05-D03",
+   "dif": "dificil",
+   "ref": "Ap 5:3",
+   "pregunta": "Completa lo que dice Juan: ninguno «podía abrir el libro, ni aun…»",
+   "explicacion": "Juan lo dice tras oír la pregunta sobre quién era digno.",
+   "verificar": [
+    {
+     "ref": "5:3",
+     "contiene": [
+      "podía abrir el libro, ni aun mirarlo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "mirarlo",
+    "ni aun mirarlo",
+    "mirar",
+    "mirar el libro"
+   ],
+   "mostrar": "Mirarlo"
+  },
+  {
+   "id": "AP05-D04",
+   "dif": "dificil",
+   "ref": "Ap 5:5",
+   "pregunta": "¿De quién es «la raíz» el que ha vencido para abrir el libro?",
+   "explicacion": "Es uno de los dos nombres que le da el anciano.",
+   "verificar": [
+    {
+     "ref": "5:5",
+     "contiene": [
+      "uno de los ancianos me dijo",
+      "la raíz de David, ha vencido para abrir el libro"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "de david",
+    "david",
+    "del rey david",
+    "rey david",
+    "el rey david"
+   ],
+   "mostrar": "De David"
+  },
+  {
+   "id": "AP05-D05",
+   "dif": "dificil",
+   "ref": "Ap 5:6",
+   "pregunta": "Según explica el propio capítulo, ¿qué son los ojos del Cordero?",
+   "explicacion": "El texto dice que fueron enviados por toda la tierra.",
+   "verificar": [
+    {
+     "ref": "5:6",
+     "contiene": [
+      "un Cordero",
+      "siete ojos, los cuales son los siete espíritus de Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los siete espíritus de Dios",
+    "Los siete ángeles de las iglesias",
+    "Las siete iglesias de Asia",
+    "Las siete estrellas del cielo"
+   ]
+  },
+  {
+   "id": "AP05-D06",
+   "dif": "dificil",
+   "ref": "Ap 5:8",
+   "pregunta": "¿De qué metal eran las copas que tenían los seres vivientes y los ancianos?",
+   "explicacion": "Las copas no estaban vacías.",
+   "verificar": [
+    {
+     "ref": "5:8",
+     "contiene": [
+      "los cuatro seres vivientes y los veinticuatro ancianos se postraron delante del Cordero",
+      "copas de oro"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "oro",
+    "de oro"
+   ],
+   "mostrar": "De oro"
+  },
+  {
+   "id": "AP05-D07",
+   "dif": "dificil",
+   "ref": "Ap 5:8",
+   "pregunta": "¿De quiénes son las oraciones que menciona Juan al hablar de las copas?",
+   "explicacion": "Las menciona para explicar lo que había en las copas.",
+   "verificar": [
+    {
+     "ref": "5:8",
+     "contiene": [
+      "copas de oro llenas de incienso, que son las oraciones de los santos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "de los santos",
+    "los santos",
+    "santos",
+    "de santos"
+   ],
+   "mostrar": "De los santos"
+  },
+  {
+   "id": "AP05-D08",
+   "dif": "dificil",
+   "ref": "Ap 5:9",
+   "pregunta": "Según el cántico dirigido al Cordero, él ha redimido de todo linaje, pueblo y nación, ¿y de toda qué más?",
+   "explicacion": "El cántico nombra cuatro procedencias.",
+   "verificar": [
+    {
+     "ref": "5:9",
+     "contiene": [
+      "nos has redimido para Dios, de todo linaje y lengua y pueblo y nación"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "lengua",
+    "lenguas",
+    "de toda lengua",
+    "toda lengua"
+   ],
+   "mostrar": "Lengua"
+  },
+  {
+   "id": "AP05-D09",
+   "dif": "dificil",
+   "ref": "Ap 5:10",
+   "pregunta": "El cántico dirigido al Cordero dice «nos has hecho para nuestro Dios reyes», ¿y qué más?",
+   "explicacion": "Lo cantan los seres vivientes y los ancianos.",
+   "verificar": [
+    {
+     "ref": "5:10",
+     "contiene": [
+      "nos has hecho para nuestro Dios reyes y sacerdotes"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sacerdotes",
+    "y sacerdotes"
+   ],
+   "mostrar": "Sacerdotes"
+  },
+  {
+   "id": "AP05-D10",
+   "dif": "dificil",
+   "ref": "Ap 5:10",
+   "pregunta": "En el cántico dirigido al Cordero se dice «reinaremos». ¿Sobre qué?",
+   "explicacion": "Son las últimas palabras del cántico.",
+   "verificar": [
+    {
+     "ref": "5:10",
+     "contiene": [
+      "y reinaremos sobre la tierra"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sobre la tierra",
+    "la tierra",
+    "tierra",
+    "en la tierra"
+   ],
+   "mostrar": "Sobre la tierra"
+  },
+  {
+   "id": "AP05-D11",
+   "dif": "dificil",
+   "ref": "Ap 5:11",
+   "pregunta": "¿Qué número da Juan de los que decían a gran voz alrededor del trono que el Cordero es digno?",
+   "explicacion": "Juan oyó su voz alrededor del trono.",
+   "verificar": [
+    {
+     "ref": "5:11",
+     "contiene": [
+      "y su número era millones de millones"
+     ]
+    },
+    {
+     "ref": "5:12",
+     "contiene": [
+      "que decían a gran voz: El Cordero que fue inmolado es digno"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Millones de millones",
+    "Setenta mil",
+    "Doce mil",
+    "Cuarenta mil"
+   ]
+  },
+  {
+   "id": "AP05-D12",
+   "dif": "dificil",
+   "ref": "Ap 5:12",
+   "pregunta": "Alrededor del trono dicen que el Cordero es digno de tomar el poder, la sabiduría, la fortaleza, la honra, la gloria, la alabanza, ¿y qué más?",
+   "explicacion": "En total se nombran siete cosas.",
+   "verificar": [
+    {
+     "ref": "5:12",
+     "contiene": [
+      "digno de tomar el poder, las riquezas, la sabiduría, la fortaleza, la honra, la gloria y la alabanza"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "las riquezas",
+    "riquezas",
+    "la riqueza",
+    "riqueza"
+   ],
+   "mostrar": "Las riquezas"
+  },
+  {
+   "id": "AP05-D13",
+   "dif": "dificil",
+   "ref": "Ap 5:13",
+   "pregunta": "Juan oyó a todo lo creado que está en el cielo, sobre la tierra, debajo de la tierra, ¿y en qué otro lugar?",
+   "explicacion": "El texto añade todas las cosas que hay en esos lugares.",
+   "verificar": [
+    {
+     "ref": "5:13",
+     "contiene": [
+      "todo lo creado que está en el cielo, y sobre la tierra, y debajo de la tierra, y en el mar"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "en el mar",
+    "el mar",
+    "mar",
+    "en la mar",
+    "la mar"
+   ],
+   "mostrar": "En el mar"
+  },
+  {
+   "id": "AP05-D14",
+   "dif": "dificil",
+   "ref": "Ap 5:14",
+   "pregunta": "¿Cómo adoraron los ancianos tras la alabanza de todo lo creado?",
+   "explicacion": "Los seres vivientes, por su parte, respondieron con una palabra.",
+   "verificar": [
+    {
+     "ref": "5:14",
+     "contiene": [
+      "los veinticuatro ancianos se postraron sobre sus rostros y adoraron al que vive por los siglos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Postrados sobre sus rostros",
+    "De pie junto al trono",
+    "Sentados en sus tronos",
+    "Con las manos alzadas"
+   ]
+  }
+ ]
+}
