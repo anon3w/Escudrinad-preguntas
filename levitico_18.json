@@ -1,0 +1,367 @@
+{
+ "libro": "Levítico",
+ "nivel": "Levítico 18",
+ "titulo": "No como las otras naciones",
+ "capitulos": [
+  18
+ ],
+ "preguntas": [
+  {
+   "id": "LV18-F01",
+   "dif": "facil",
+   "ref": "Lv 18:3",
+   "pregunta": "¿En qué tierra habían morado antes los israelitas?",
+   "explicacion": "No debían imitar lo que se hacía allí.",
+   "verificar": [
+    {
+     "ref": "18:3",
+     "contiene": [
+      "en la tierra de Egipto, en la cual morasteis"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "egipto",
+    "en egipto",
+    "la tierra de egipto",
+    "en la tierra de egipto"
+   ],
+   "mostrar": "En Egipto"
+  },
+  {
+   "id": "LV18-F02",
+   "dif": "facil",
+   "ref": "Lv 18:3",
+   "pregunta": "¿A qué tierra conducía Jehová a los israelitas?",
+   "explicacion": "Tampoco debían copiar sus costumbres.",
+   "verificar": [
+    {
+     "ref": "18:3",
+     "contiene": [
+      "la tierra de Canaán, a la cual yo os conduzco"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "canaan",
+    "a canaan",
+    "la tierra de canaan",
+    "a la tierra de canaan"
+   ],
+   "mostrar": "A Canaán"
+  },
+  {
+   "id": "LV18-F03",
+   "dif": "facil",
+   "ref": "Lv 18:5",
+   "pregunta": "¿Qué dice Jehová del hombre que hace lo que él ha ordenado?",
+   "explicacion": "Por eso pide que se guarde.",
+   "verificar": [
+    {
+     "ref": "18:5",
+     "contiene": [
+      "los cuales haciendo el hombre, vivirá en ellos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que vivirá en ello",
+    "Que reinará en su tribu",
+    "Que tendrá muchos ganados",
+    "Que vencerá en la guerra"
+   ]
+  },
+  {
+   "id": "LV18-F04",
+   "dif": "facil",
+   "ref": "Lv 18:6",
+   "pregunta": "¿A quién no debía llegarse ningún varón, según la ley sobre la familia?",
+   "explicacion": "El capítulo da después varios casos.",
+   "verificar": [
+    {
+     "ref": "18:6",
+     "contiene": [
+      "Ningún varón se llegue a parienta próxima alguna"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A una parienta próxima",
+    "A una mujer extranjera",
+    "A una mujer viuda",
+    "A una mujer pobre"
+   ]
+  },
+  {
+   "id": "LV18-F05",
+   "dif": "facil",
+   "ref": "Lv 18:21",
+   "pregunta": "¿A qué dios prohíbe Jehová ofrecer un hijo?",
+   "explicacion": "Es el único dios ajeno nombrado en el capítulo.",
+   "verificar": [
+    {
+     "ref": "18:21",
+     "contiene": [
+      "no des hijo tuyo para ofrecerlo por fuego a Moloc"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "moloc",
+    "a moloc"
+   ],
+   "mostrar": "A Moloc"
+  },
+  {
+   "id": "LV18-F06",
+   "dif": "facil",
+   "ref": "Lv 18:25",
+   "pregunta": "¿Qué hizo la tierra con los moradores que obraron mal?",
+   "explicacion": "Israel recibe el aviso de que podría pasarle igual.",
+   "verificar": [
+    {
+     "ref": "18:25",
+     "contiene": [
+      "la tierra vomitó sus moradores"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los vomitó",
+    "Los tragó",
+    "Los alimentó",
+    "Los escondió"
+   ]
+  },
+  {
+   "id": "LV18-F07",
+   "dif": "facil",
+   "ref": "Lv 18:26",
+   "pregunta": "Además del natural de Israel, ¿quién debía apartarse de las abominaciones?",
+   "explicacion": "La ley valía para todos los que vivían allí.",
+   "verificar": [
+    {
+     "ref": "18:26",
+     "contiene": [
+      "ni el natural ni el extranjero que mora entre vosotros"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "el extranjero",
+    "extranjero",
+    "extranjeros",
+    "los extranjeros",
+    "el extranjero que mora entre ellos"
+   ],
+   "mostrar": "El extranjero"
+  },
+  {
+   "id": "LV18-F08",
+   "dif": "facil",
+   "ref": "Lv 18:27",
+   "pregunta": "¿Cómo quedó la tierra a causa de las abominaciones?",
+   "explicacion": "El capítulo lo dice más de una vez.",
+   "verificar": [
+    {
+     "ref": "18:27",
+     "contiene": [
+      "que fueron antes de vosotros, y la tierra fue contaminada"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Contaminada",
+    "Dividida",
+    "Endeudada",
+    "Inundada"
+   ]
+  },
+  {
+   "id": "LV18-D01",
+   "dif": "dificil",
+   "ref": "Lv 18:4",
+   "pregunta": "Además de poner por obra las ordenanzas de Jehová, ¿qué debía guardar Israel?",
+   "explicacion": "Se oponen a los de Egipto y Canaán.",
+   "verificar": [
+    {
+     "ref": "18:4",
+     "contiene": [
+      "mis estatutos guardaréis, andando en ellos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sus estatutos",
+    "Sus fiestas",
+    "Sus votos",
+    "Sus ofrendas"
+   ]
+  },
+  {
+   "id": "LV18-D02",
+   "dif": "dificil",
+   "ref": "Lv 18:18",
+   "pregunta": "¿A quién no debía tomar un hombre por mujer, para no hacerla rival de su esposa?",
+   "explicacion": "La prohibición vale mientras viva la esposa.",
+   "verificar": [
+    {
+     "ref": "18:18",
+     "contiene": [
+      "No tomarás mujer juntamente con su hermana, para hacerla su rival"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A la hermana de su esposa",
+    "A la sierva de su esposa",
+    "A la amiga de su esposa",
+    "A la prima de su esposa"
+   ]
+  },
+  {
+   "id": "LV18-D03",
+   "dif": "dificil",
+   "ref": "Lv 18:21",
+   "pregunta": "¿De qué manera se ofrecían los hijos a un dios ajeno, según prohíbe el capítulo?",
+   "explicacion": "Israel no debía hacerlo con ninguno.",
+   "verificar": [
+    {
+     "ref": "18:21",
+     "contiene": [
+      "hijo tuyo para ofrecerlo por fuego"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "por fuego",
+    "fuego",
+    "con fuego",
+    "en el fuego",
+    "por el fuego"
+   ],
+   "mostrar": "Por fuego"
+  },
+  {
+   "id": "LV18-D04",
+   "dif": "dificil",
+   "ref": "Lv 18:21",
+   "pregunta": "¿Qué contaminaría el israelita que ofreciera a su hijo a un dios ajeno?",
+   "explicacion": "La ofensa alcanzaba a Dios mismo.",
+   "verificar": [
+    {
+     "ref": "18:21",
+     "contiene": [
+      "no contamines así el nombre de tu Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El nombre de su Dios",
+    "El arca del pacto",
+    "El agua de los pozos",
+    "La casa de su padre"
+   ]
+  },
+  {
+   "id": "LV18-D05",
+   "dif": "dificil",
+   "ref": "Lv 18:24",
+   "pregunta": "¿Qué hace Jehová con las naciones que se corrompieron?",
+   "explicacion": "Israel no debía seguir sus pasos.",
+   "verificar": [
+    {
+     "ref": "18:24",
+     "contiene": [
+      "se han corrompido las naciones que yo echo de delante de vosotros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las echa de delante de Israel",
+    "Las une al pueblo de Israel",
+    "Las envía a vivir a Egipto",
+    "Las pone a servir en el tabernáculo"
+   ]
+  },
+  {
+   "id": "LV18-D06",
+   "dif": "dificil",
+   "ref": "Lv 18:25",
+   "pregunta": "¿Qué visitó Jehová sobre la tierra de aquellas naciones?",
+   "explicacion": "Después de eso, sus moradores la perdieron.",
+   "verificar": [
+    {
+     "ref": "18:25",
+     "contiene": [
+      "yo visité su maldad sobre ella"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "su maldad",
+    "maldad",
+    "la maldad"
+   ],
+   "mostrar": "Su maldad"
+  },
+  {
+   "id": "LV18-D07",
+   "dif": "dificil",
+   "ref": "Lv 18:27",
+   "pregunta": "¿Quiénes habían hecho ya las abominaciones que Jehová prohíbe a Israel?",
+   "explicacion": "Israel iba a ocupar su lugar.",
+   "verificar": [
+    {
+     "ref": "18:27",
+     "contiene": [
+      "todas estas abominaciones hicieron los hombres de aquella tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los que habitaron antes aquella tierra",
+    "Los que salieron de Egipto con Moisés",
+    "Los que servían en el tabernáculo",
+    "Los que descendían de Aarón"
+   ]
+  },
+  {
+   "id": "LV18-D08",
+   "dif": "dificil",
+   "ref": "Lv 18:29",
+   "pregunta": "¿Qué les ocurriría a las personas que hicieran estas abominaciones?",
+   "explicacion": "El castigo es para cualquiera que las haga.",
+   "verificar": [
+    {
+     "ref": "18:29",
+     "contiene": [
+      "las personas que las hicieren serán cortadas de entre su pueblo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Serían cortadas de su pueblo",
+    "Serían vendidas como siervas",
+    "Pagarían una multa en plata",
+    "Trabajarían para el sacerdote"
+   ]
+  }
+ ]
+}

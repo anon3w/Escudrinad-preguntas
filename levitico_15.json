@@ -1,0 +1,488 @@
+{
+ "libro": "Levítico",
+ "nivel": "Levítico 15",
+ "titulo": "Leyes sobre el flujo",
+ "capitulos": [
+  15
+ ],
+ "preguntas": [
+  {
+   "id": "LV15-F01",
+   "dif": "facil",
+   "ref": "Lv 15:1",
+   "pregunta": "¿A quiénes habla Jehová para dar las leyes sobre el flujo?",
+   "explicacion": "Ellos deben transmitir el mensaje.",
+   "verificar": [
+    {
+     "ref": "15:1",
+     "contiene": [
+      "Habló Jehová a Moisés y a Aarón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "moises aaron",
+    "moises y aaron",
+    "a moises y a aaron",
+    "a moises y aaron"
+   ],
+   "mostrar": "Moisés y Aarón",
+   "conjunto": true
+  },
+  {
+   "id": "LV15-F02",
+   "dif": "facil",
+   "ref": "Lv 15:2",
+   "pregunta": "¿A quiénes hay que comunicar las leyes sobre el flujo?",
+   "explicacion": "Son leyes para todo el pueblo.",
+   "verificar": [
+    {
+     "ref": "15:2",
+     "contiene": [
+      "Hablad a los hijos de Israel y decidles"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los hijos de Israel",
+    "A los hijos de Leví",
+    "A los moradores de Canaán",
+    "A los ancianos de Egipto"
+   ]
+  },
+  {
+   "id": "LV15-F03",
+   "dif": "facil",
+   "ref": "Lv 15:4",
+   "pregunta": "Además de su cama, ¿qué queda inmundo por el que tiene flujo?",
+   "explicacion": "Quien se siente después allí también queda inmundo.",
+   "verificar": [
+    {
+     "ref": "15:4",
+     "contiene": [
+      "y toda cosa sobre que se sentare, inmunda será"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Todo aquello en que se sienta",
+    "Toda casa que visita",
+    "Todo campo que atraviesa",
+    "Todo pozo del que bebe"
+   ]
+  },
+  {
+   "id": "LV15-F04",
+   "dif": "facil",
+   "ref": "Lv 15:5",
+   "pregunta": "¿Hasta cuándo es inmundo quien toca la cama del que tiene flujo?",
+   "explicacion": "También tiene que lavarse.",
+   "verificar": [
+    {
+     "ref": "15:5",
+     "contiene": [
+      "y será inmundo hasta la noche"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "hasta la noche",
+    "la noche",
+    "noche",
+    "hasta esa noche"
+   ],
+   "mostrar": "Hasta la noche"
+  },
+  {
+   "id": "LV15-F05",
+   "dif": "facil",
+   "ref": "Lv 15:5",
+   "pregunta": "Además de lavarse a sí mismo, ¿qué lava el que toca la cama del que tiene flujo?",
+   "explicacion": "La misma norma se repite en otros casos.",
+   "verificar": [
+    {
+     "ref": "15:5",
+     "contiene": [
+      "cualquiera que tocare su cama lavará sus vestidos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "vestidos",
+    "sus vestidos",
+    "los vestidos",
+    "su vestido",
+    "vestido"
+   ],
+   "mostrar": "Sus vestidos"
+  },
+  {
+   "id": "LV15-F06",
+   "dif": "facil",
+   "ref": "Lv 15:12",
+   "pregunta": "¿Qué se hace con la vasija de barro que toca el que tiene flujo?",
+   "explicacion": "Ya no se vuelve a usar.",
+   "verificar": [
+    {
+     "ref": "15:12",
+     "contiene": [
+      "La vasija de barro que tocare el que tiene flujo será quebrada"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se quiebra",
+    "Se pasa por el fuego",
+    "Se llena de ceniza",
+    "Se entrega al sacerdote"
+   ]
+  },
+  {
+   "id": "LV15-F07",
+   "dif": "facil",
+   "ref": "Lv 15:13",
+   "pregunta": "¿Cuántos días cuenta desde su purificación el hombre que se ha limpiado de su flujo?",
+   "explicacion": "Después se lava y queda limpio.",
+   "verificar": [
+    {
+     "ref": "15:13",
+     "contiene": [
+      "contará siete días desde su purificación"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "siete",
+    "7",
+    "siete dias",
+    "7 dias"
+   ],
+   "mostrar": "Siete"
+  },
+  {
+   "id": "LV15-F08",
+   "dif": "facil",
+   "ref": "Lv 15:14",
+   "pregunta": "¿Qué ofrenda trae el hombre que se ha limpiado de su flujo?",
+   "explicacion": "Son animales pequeños.",
+   "verificar": [
+    {
+     "ref": "15:14",
+     "contiene": [
+      "tomará dos tórtolas o dos palominos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Dos tórtolas o dos palominos",
+    "Dos corderos sin defecto",
+    "Un becerro y un carnero",
+    "Una cabra de un año"
+   ]
+  },
+  {
+   "id": "LV15-F09",
+   "dif": "facil",
+   "ref": "Lv 15:14",
+   "pregunta": "¿Adónde acude con su ofrenda el hombre que se ha limpiado de su flujo?",
+   "explicacion": "Viene delante de Jehová.",
+   "verificar": [
+    {
+     "ref": "15:14",
+     "contiene": [
+      "a la puerta del tabernáculo de reunión"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A la puerta del tabernáculo",
+    "A la puerta de la ciudad",
+    "Al monte Sinaí",
+    "A la casa de Moisés"
+   ]
+  },
+  {
+   "id": "LV15-F10",
+   "dif": "facil",
+   "ref": "Lv 15:30",
+   "pregunta": "¿Quién purifica delante de Jehová a la mujer que quedó libre de su flujo?",
+   "explicacion": "Lo hace por medio de las ofrendas.",
+   "verificar": [
+    {
+     "ref": "15:30",
+     "contiene": [
+      "la purificará el sacerdote delante de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El sacerdote",
+    "Su marido",
+    "Su padre",
+    "El más anciano"
+   ]
+  },
+  {
+   "id": "LV15-F11",
+   "dif": "facil",
+   "ref": "Lv 15:31",
+   "pregunta": "¿De qué hay que apartar al pueblo para que no muera?",
+   "explicacion": "Es la razón que da Jehová para estas leyes.",
+   "verificar": [
+    {
+     "ref": "15:31",
+     "contiene": [
+      "a fin de que no mueran por sus impurezas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De sus impurezas",
+    "De sus enemigos",
+    "De sus riquezas",
+    "De sus vecinos"
+   ]
+  },
+  {
+   "id": "LV15-D01",
+   "dif": "dificil",
+   "ref": "Lv 15:8",
+   "pregunta": "¿Qué acción del que tiene flujo obliga a lavarse a una persona limpia?",
+   "explicacion": "La persona afectada debe lavar también su ropa.",
+   "verificar": [
+    {
+     "ref": "15:8",
+     "contiene": [
+      "si el que tiene flujo escupiere sobre el limpio"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Escupir sobre ella",
+    "Hablar con ella",
+    "Mirarla de cerca",
+    "Pasar por delante de ella"
+   ]
+  },
+  {
+   "id": "LV15-D02",
+   "dif": "dificil",
+   "ref": "Lv 15:9",
+   "pregunta": "Si cabalga el que tiene flujo, ¿qué queda inmundo?",
+   "explicacion": "Es el lugar sobre el que va sentado.",
+   "verificar": [
+    {
+     "ref": "15:9",
+     "contiene": [
+      "toda montura sobre que cabalgare el que tuviere flujo será inmunda"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La montura",
+    "El camino",
+    "El establo",
+    "El pesebre"
+   ]
+  },
+  {
+   "id": "LV15-D03",
+   "dif": "dificil",
+   "ref": "Lv 15:11",
+   "pregunta": "¿Qué parte del cuerpo debe haberse lavado el que tiene flujo antes de tocar a otro?",
+   "explicacion": "Se las debe lavar con agua.",
+   "verificar": [
+    {
+     "ref": "15:11",
+     "contiene": [
+      "y no lavare con agua sus manos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "manos",
+    "las manos",
+    "sus manos",
+    "la mano"
+   ],
+   "mostrar": "Las manos"
+  },
+  {
+   "id": "LV15-D04",
+   "dif": "dificil",
+   "ref": "Lv 15:12",
+   "pregunta": "¿Qué se hace con la vasija de madera que toca el que tiene flujo?",
+   "explicacion": "Recibe un trato distinto que la de barro.",
+   "verificar": [
+    {
+     "ref": "15:12",
+     "contiene": [
+      "toda vasija de madera será lavada con agua"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se lava con agua",
+    "Se quema en el fuego",
+    "Se rocía con sangre",
+    "Se unge con aceite"
+   ]
+  },
+  {
+   "id": "LV15-D05",
+   "dif": "dificil",
+   "ref": "Lv 15:13",
+   "pregunta": "¿En qué aguas lava su cuerpo el hombre que se ha limpiado de su flujo?",
+   "explicacion": "Con ese lavado termina el plazo de espera.",
+   "verificar": [
+    {
+     "ref": "15:13",
+     "contiene": [
+      "y lavará su cuerpo en aguas corrientes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En aguas corrientes",
+    "En aguas del mar",
+    "En aguas de un pozo",
+    "En aguas de lluvia"
+   ]
+  },
+  {
+   "id": "LV15-D06",
+   "dif": "dificil",
+   "ref": "Lv 15:15",
+   "pregunta": "¿Qué se hace con las dos ofrendas del hombre que se ha limpiado de su flujo?",
+   "explicacion": "Las presenta el sacerdote.",
+   "verificar": [
+    {
+     "ref": "15:15",
+     "contiene": [
+      "hará del uno ofrenda por el pecado, y del otro holocausto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Una es por el pecado y otra, holocausto",
+    "Una es degollada y otra, soltada",
+    "Las dos son holocausto",
+    "Las dos son por la culpa"
+   ]
+  },
+  {
+   "id": "LV15-D07",
+   "dif": "dificil",
+   "ref": "Lv 15:19",
+   "pregunta": "¿Cuántos días está apartada la mujer cuando tiene su flujo de sangre?",
+   "explicacion": "Es el plazo señalado para su costumbre.",
+   "verificar": [
+    {
+     "ref": "15:19",
+     "contiene": [
+      "siete días estará apartada"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Siete",
+    "Tres",
+    "Catorce",
+    "Cuarenta"
+   ]
+  },
+  {
+   "id": "LV15-D08",
+   "dif": "dificil",
+   "ref": "Lv 15:25",
+   "pregunta": "¿Cuánto tiempo es inmunda la mujer cuyo flujo dura más de su costumbre?",
+   "explicacion": "Se la considera como en los días de su costumbre.",
+   "verificar": [
+    {
+     "ref": "15:25",
+     "contiene": [
+      "todo el tiempo de su flujo será inmunda"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Todo el tiempo de su flujo",
+    "Solo los primeros días",
+    "Solo el último día",
+    "Un mes completo"
+   ]
+  },
+  {
+   "id": "LV15-D09",
+   "dif": "dificil",
+   "ref": "Lv 15:29",
+   "pregunta": "¿Qué día lleva su ofrenda la mujer que quedó libre de su flujo?",
+   "explicacion": "Antes ha contado los días señalados.",
+   "verificar": [
+    {
+     "ref": "15:29",
+     "contiene": [
+      "el octavo día tomará consigo dos tórtolas o dos palominos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "octavo",
+    "el octavo",
+    "el octavo dia",
+    "octavo dia",
+    "el dia octavo",
+    "dia octavo",
+    "8",
+    "el dia 8",
+    "el 8"
+   ],
+   "mostrar": "El octavo"
+  },
+  {
+   "id": "LV15-D10",
+   "dif": "dificil",
+   "ref": "Lv 15:31",
+   "pregunta": "¿Qué tiene Jehová en medio del pueblo que no debe ser contaminado?",
+   "explicacion": "Contaminarlo podía costar la vida.",
+   "verificar": [
+    {
+     "ref": "15:31",
+     "contiene": [
+      "por haber contaminado mi tabernáculo que está entre ellos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tabernaculo",
+    "el tabernaculo",
+    "su tabernaculo",
+    "mi tabernaculo",
+    "tabernaculo de reunion",
+    "el tabernaculo de reunion"
+   ],
+   "mostrar": "Su tabernáculo"
+  }
+ ]
+}

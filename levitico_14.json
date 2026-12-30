@@ -1,0 +1,963 @@
+{
+ "libro": "Levítico",
+ "nivel": "Levítico 14",
+ "titulo": "Purificación de la lepra",
+ "capitulos": [
+  14
+ ],
+ "preguntas": [
+  {
+   "id": "LV14-F01",
+   "dif": "facil",
+   "ref": "Lv 14:3",
+   "pregunta": "¿Adónde sale el sacerdote para examinar al leproso que va a ser purificado?",
+   "explicacion": "Comprueba si la plaga ha sanado.",
+   "verificar": [
+    {
+     "ref": "14:3",
+     "contiene": [
+      "éste saldrá fuera del campamento y lo examinará"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Fuera del campamento",
+    "Al patio del tabernáculo",
+    "A la orilla del río",
+    "A la tienda del leproso"
+   ]
+  },
+  {
+   "id": "LV14-F02",
+   "dif": "facil",
+   "ref": "Lv 14:4",
+   "pregunta": "¿De qué árbol es la madera que se toma para purificar al leproso?",
+   "explicacion": "También se toman grana e hisopo.",
+   "verificar": [
+    {
+     "ref": "14:4",
+     "contiene": [
+      "y madera de cedro, grana e hisopo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cedro",
+    "de cedro",
+    "el cedro",
+    "madera de cedro"
+   ],
+   "mostrar": "Cedro"
+  },
+  {
+   "id": "LV14-F03",
+   "dif": "facil",
+   "ref": "Lv 14:7",
+   "pregunta": "¿Cuántas veces rocía el sacerdote al que se purifica de la lepra?",
+   "explicacion": "Después lo declara limpio.",
+   "verificar": [
+    {
+     "ref": "14:7",
+     "contiene": [
+      "y rociará siete veces sobre el que se purifica de la lepra"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "siete",
+    "7",
+    "siete veces",
+    "7 veces"
+   ],
+   "mostrar": "Siete"
+  },
+  {
+   "id": "LV14-F04",
+   "dif": "facil",
+   "ref": "Lv 14:7",
+   "pregunta": "¿Qué hace el sacerdote con la avecilla viva después de rociar al leproso?",
+   "explicacion": "La otra avecilla ya había sido muerta.",
+   "verificar": [
+    {
+     "ref": "14:7",
+     "contiene": [
+      "y soltará la avecilla viva en el campo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La suelta en el campo",
+    "La ofrece en holocausto",
+    "La entrega al leproso",
+    "La guarda en el santuario"
+   ]
+  },
+  {
+   "id": "LV14-F05",
+   "dif": "facil",
+   "ref": "Lv 14:8",
+   "pregunta": "Al volver al campamento, ¿dónde mora siete días el que se purifica de la lepra?",
+   "explicacion": "Antes ha lavado sus vestidos y su cuerpo.",
+   "verificar": [
+    {
+     "ref": "14:8",
+     "contiene": [
+      "y morará fuera de su tienda siete días"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Fuera de su tienda",
+    "En casa del sacerdote",
+    "Junto al altar",
+    "En la tienda de su padre"
+   ]
+  },
+  {
+   "id": "LV14-F06",
+   "dif": "facil",
+   "ref": "Lv 14:10",
+   "pregunta": "¿Qué día trae sus corderos y su harina el leproso que se purifica?",
+   "explicacion": "El día anterior se ha lavado y ha quedado limpio.",
+   "verificar": [
+    {
+     "ref": "14:10",
+     "contiene": [
+      "El día octavo tomará dos corderos sin defecto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El octavo",
+    "El tercero",
+    "El décimo",
+    "El duodécimo"
+   ]
+  },
+  {
+   "id": "LV14-F07",
+   "dif": "facil",
+   "ref": "Lv 14:10",
+   "pregunta": "Además de una cordera, ¿cuántos corderos trae el leproso que no es pobre?",
+   "explicacion": "Han de ser sin defecto.",
+   "verificar": [
+    {
+     "ref": "14:10",
+     "contiene": [
+      "tomará dos corderos sin defecto, y una cordera"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "dos",
+    "2",
+    "dos corderos",
+    "2 corderos"
+   ],
+   "mostrar": "Dos"
+  },
+  {
+   "id": "LV14-F08",
+   "dif": "facil",
+   "ref": "Lv 14:11",
+   "pregunta": "¿Dónde presenta el sacerdote al leproso que se ha de limpiar?",
+   "explicacion": "Lo presenta delante de Jehová con sus ofrendas.",
+   "verificar": [
+    {
+     "ref": "14:11",
+     "contiene": [
+      "a la puerta del tabernáculo de reunión"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A la puerta del tabernáculo",
+    "Detrás del velo",
+    "A la entrada del campamento",
+    "Delante de los ancianos"
+   ]
+  },
+  {
+   "id": "LV14-F09",
+   "dif": "facil",
+   "ref": "Lv 14:14",
+   "pregunta": "¿En qué oreja del leproso que se purifica pone sangre el sacerdote?",
+   "explicacion": "También la pone en su mano y en su pie.",
+   "verificar": [
+    {
+     "ref": "14:14",
+     "contiene": [
+      "sobre el lóbulo de la oreja derecha del que se purifica"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "derecha",
+    "la derecha",
+    "en la derecha",
+    "oreja derecha",
+    "la oreja derecha",
+    "en la oreja derecha"
+   ],
+   "mostrar": "En la derecha"
+  },
+  {
+   "id": "LV14-F10",
+   "dif": "facil",
+   "ref": "Lv 14:18",
+   "pregunta": "¿Dónde pone el sacerdote lo que le queda del aceite al purificar al leproso?",
+   "explicacion": "Es el aceite que aún tenía en la mano.",
+   "verificar": [
+    {
+     "ref": "14:18",
+     "contiene": [
+      "lo pondrá sobre la cabeza del que se purifica"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sobre la cabeza del purificado",
+    "Sobre los cuernos del altar",
+    "Sobre la flor de harina",
+    "Sobre los vestidos del purificado"
+   ]
+  },
+  {
+   "id": "LV14-F11",
+   "dif": "facil",
+   "ref": "Lv 14:21",
+   "pregunta": "¿Cuántos corderos trae el leproso que es pobre?",
+   "explicacion": "La ley tiene en cuenta que no tiene para tanto.",
+   "verificar": [
+    {
+     "ref": "14:21",
+     "contiene": [
+      "entonces tomará un cordero para ser ofrecido"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "uno",
+    "un",
+    "1",
+    "un cordero",
+    "1 cordero",
+    "uno solo",
+    "solo uno"
+   ],
+   "mostrar": "Uno"
+  },
+  {
+   "id": "LV14-F12",
+   "dif": "facil",
+   "ref": "Lv 14:22",
+   "pregunta": "¿Qué aves puede traer el leproso pobre para sus ofrendas?",
+   "explicacion": "Trae dos, según pueda.",
+   "verificar": [
+    {
+     "ref": "14:22",
+     "contiene": [
+      "y dos tórtolas o dos palominos, según pueda"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tórtolas o palominos",
+    "Codornices o perdices",
+    "Gallinas o gorriones",
+    "Golondrinas o grullas"
+   ]
+  },
+  {
+   "id": "LV14-F13",
+   "dif": "facil",
+   "ref": "Lv 14:33",
+   "pregunta": "¿A quiénes da Jehová la ley sobre la casa con plaga?",
+   "explicacion": "Les habla de casas que todavía no poseen.",
+   "verificar": [
+    {
+     "ref": "14:33",
+     "contiene": [
+      "Habló también Jehová a Moisés y a Aarón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "moises aaron",
+    "moises y aaron",
+    "a moises y a aaron",
+    "a moises y aaron"
+   ],
+   "mostrar": "Moisés y Aarón",
+   "conjunto": true
+  },
+  {
+   "id": "LV14-F14",
+   "dif": "facil",
+   "ref": "Lv 14:34",
+   "pregunta": "¿En qué tierra estarían las casas de las que trata la ley de la plaga?",
+   "explicacion": "Jehová se la da en posesión.",
+   "verificar": [
+    {
+     "ref": "14:34",
+     "contiene": [
+      "Cuando hayáis entrado en la tierra de Canaán"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "canaan",
+    "en canaan",
+    "la tierra de canaan",
+    "tierra de canaan",
+    "en la tierra de canaan"
+   ],
+   "mostrar": "Canaán"
+  },
+  {
+   "id": "LV14-F15",
+   "dif": "facil",
+   "ref": "Lv 14:35",
+   "pregunta": "¿Qué hace el dueño cuando aparece algo como plaga en su casa?",
+   "explicacion": "No decide él mismo si es plaga.",
+   "verificar": [
+    {
+     "ref": "14:35",
+     "contiene": [
+      "vendrá aquel de quien fuere la casa y dará aviso al sacerdote"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Da aviso al sacerdote",
+    "Pinta las paredes",
+    "Ofrece un cordero",
+    "Se muda a otra ciudad"
+   ]
+  },
+  {
+   "id": "LV14-F16",
+   "dif": "facil",
+   "ref": "Lv 14:36",
+   "pregunta": "¿Qué manda hacer el sacerdote antes de entrar a mirar la casa con plaga?",
+   "explicacion": "Así no se contamina lo que hay dentro.",
+   "verificar": [
+    {
+     "ref": "14:36",
+     "contiene": [
+      "el sacerdote mandará desocupar la casa antes que entre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Desocuparla",
+    "Barrerla",
+    "Perfumarla",
+    "Alumbrarla"
+   ]
+  },
+  {
+   "id": "LV14-F17",
+   "dif": "facil",
+   "ref": "Lv 14:38",
+   "pregunta": "¿Cuántos días cierra el sacerdote la casa en que ve manchas?",
+   "explicacion": "Al terminar el plazo vuelve a examinarla.",
+   "verificar": [
+    {
+     "ref": "14:38",
+     "contiene": [
+      "y cerrará la casa por siete días"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "siete",
+    "7",
+    "siete dias",
+    "7 dias",
+    "por siete dias"
+   ],
+   "mostrar": "Siete"
+  },
+  {
+   "id": "LV14-F18",
+   "dif": "facil",
+   "ref": "Lv 14:40",
+   "pregunta": "Si la plaga se ha extendido por las paredes de la casa, ¿qué arrancan de ellas?",
+   "explicacion": "Se quitan solo las que tienen la plaga.",
+   "verificar": [
+    {
+     "ref": "14:40",
+     "contiene": [
+      "arrancarán las piedras en que estuviere la plaga"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "piedras",
+    "las piedras",
+    "unas piedras",
+    "las piedras con plaga"
+   ],
+   "mostrar": "Las piedras"
+  },
+  {
+   "id": "LV14-F19",
+   "dif": "facil",
+   "ref": "Lv 14:45",
+   "pregunta": "¿Qué se hace con la casa ya recubierta si la plaga vuelve a extenderse en ella?",
+   "explicacion": "No queda en pie ninguna parte.",
+   "verificar": [
+    {
+     "ref": "14:45",
+     "contiene": [
+      "Derribará, por tanto, la tal casa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se derriba",
+    "Se vende",
+    "Se deja abandonada",
+    "Se recubre otra vez"
+   ]
+  },
+  {
+   "id": "LV14-F20",
+   "dif": "facil",
+   "ref": "Lv 14:47",
+   "pregunta": "¿Qué debe hacer el que come o duerme en la casa cerrada por plaga?",
+   "explicacion": "La norma es igual para ambos casos.",
+   "verificar": [
+    {
+     "ref": "14:47",
+     "contiene": [
+      "el que durmiere en aquella casa, lavará sus vestidos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lavar sus vestidos",
+    "Raerse la barba",
+    "Pagar una multa",
+    "Salir de la ciudad"
+   ]
+  },
+  {
+   "id": "LV14-F21",
+   "dif": "facil",
+   "ref": "Lv 14:48",
+   "pregunta": "¿Por qué declara limpia el sacerdote una casa que fue recubierta?",
+   "explicacion": "Antes de declararlo entra y la examina.",
+   "verificar": [
+    {
+     "ref": "14:48",
+     "contiene": [
+      "declarará limpia la casa, porque la plaga ha desaparecido"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque la plaga ha desaparecido",
+    "Porque se ofreció un cordero",
+    "Porque se quemaron sus maderos",
+    "Porque pasó un año entero"
+   ]
+  },
+  {
+   "id": "LV14-D01",
+   "dif": "dificil",
+   "ref": "Lv 14:5",
+   "pregunta": "¿Sobre qué se mata una avecilla en la purificación del leproso?",
+   "explicacion": "Se hace en un vaso de barro.",
+   "verificar": [
+    {
+     "ref": "14:5",
+     "contiene": [
+      "matar una avecilla en un vaso de barro sobre aguas corrientes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sobre aguas corrientes",
+    "Sobre el altar del holocausto",
+    "Sobre un montón de ceniza",
+    "Sobre una piedra lisa"
+   ]
+  },
+  {
+   "id": "LV14-D02",
+   "dif": "dificil",
+   "ref": "Lv 14:6",
+   "pregunta": "¿En qué se moja la avecilla viva al purificar al leproso?",
+   "explicacion": "Se moja junto con la madera, la grana y el hisopo.",
+   "verificar": [
+    {
+     "ref": "14:6",
+     "contiene": [
+      "los mojará con la avecilla viva en la sangre de la avecilla muerta"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En la sangre de la avecilla muerta",
+    "En la sangre de un cordero",
+    "En el aceite de la ofrenda",
+    "En el agua de la fuente de bronce"
+   ]
+  },
+  {
+   "id": "LV14-D03",
+   "dif": "dificil",
+   "ref": "Lv 14:9",
+   "pregunta": "Además de la cabeza y la barba, ¿qué parte de la cara se rae el séptimo día el leproso que se purifica?",
+   "explicacion": "Ese día rae todo su pelo.",
+   "verificar": [
+    {
+     "ref": "14:9",
+     "contiene": [
+      "su barba y las cejas de sus ojos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cejas",
+    "las cejas",
+    "las cejas de sus ojos",
+    "sus cejas"
+   ],
+   "mostrar": "Las cejas"
+  },
+  {
+   "id": "LV14-D04",
+   "dif": "dificil",
+   "ref": "Lv 14:10",
+   "pregunta": "¿Cuánta flor de harina trae el leproso que no es pobre?",
+   "explicacion": "Va amasada con aceite.",
+   "verificar": [
+    {
+     "ref": "14:10",
+     "contiene": [
+      "y tres décimas de efa de flor de harina"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tres décimas de efa",
+    "Una décima de efa",
+    "Dos décimas de efa",
+    "Un efa entero"
+   ]
+  },
+  {
+   "id": "LV14-D05",
+   "dif": "dificil",
+   "ref": "Lv 14:10",
+   "pregunta": "¿Qué edad tiene la cordera que trae el leproso que se purifica?",
+   "explicacion": "Debe ser una cordera sin tacha.",
+   "verificar": [
+    {
+     "ref": "14:10",
+     "contiene": [
+      "y una cordera de un año sin tacha"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "un ano",
+    "de un ano",
+    "1 ano",
+    "de 1 ano",
+    "uno"
+   ],
+   "mostrar": "Un año"
+  },
+  {
+   "id": "LV14-D06",
+   "dif": "dificil",
+   "ref": "Lv 14:10",
+   "pregunta": "¿Qué cantidad de aceite trae el leproso que se purifica?",
+   "explicacion": "El pobre trae la misma medida.",
+   "verificar": [
+    {
+     "ref": "14:10",
+     "contiene": [
+      "y un log de aceite"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un log",
+    "Un hin",
+    "Un bato",
+    "Un coro"
+   ]
+  },
+  {
+   "id": "LV14-D07",
+   "dif": "dificil",
+   "ref": "Lv 14:13",
+   "pregunta": "¿Dónde se degüella el cordero por la culpa del leproso?",
+   "explicacion": "Es un lugar del santuario.",
+   "verificar": [
+    {
+     "ref": "14:13",
+     "contiene": [
+      "en el lugar donde se degüella el sacrificio por el pecado y el holocausto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Donde se degüella el holocausto",
+    "Donde se echan las cenizas",
+    "Donde moraba el leproso",
+    "Donde se queman los becerros"
+   ]
+  },
+  {
+   "id": "LV14-D08",
+   "dif": "dificil",
+   "ref": "Lv 14:13",
+   "pregunta": "¿De quién es la víctima por la culpa que se ofrece por el leproso?",
+   "explicacion": "Ocurre igual con la víctima por el pecado.",
+   "verificar": [
+    {
+     "ref": "14:13",
+     "contiene": [
+      "así también la víctima por la culpa es del sacerdote"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Del sacerdote",
+    "Del leproso",
+    "De toda la congregación",
+    "De los pobres"
+   ]
+  },
+  {
+   "id": "LV14-D09",
+   "dif": "dificil",
+   "ref": "Lv 14:14",
+   "pregunta": "¿En qué dedo de la mano y del pie del leproso pone sangre el sacerdote?",
+   "explicacion": "Más tarde pone allí también aceite.",
+   "verificar": [
+    {
+     "ref": "14:14",
+     "contiene": [
+      "sobre el pulgar de su mano derecha y sobre el pulgar de su pie derecho"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "pulgar",
+    "el pulgar",
+    "en el pulgar",
+    "pulgares",
+    "los pulgares",
+    "en los pulgares",
+    "dedo pulgar"
+   ],
+   "mostrar": "En el pulgar"
+  },
+  {
+   "id": "LV14-D10",
+   "dif": "dificil",
+   "ref": "Lv 14:14",
+   "pregunta": "¿En qué parte de la oreja del leproso pone sangre el sacerdote?",
+   "explicacion": "Es sangre de la víctima por la culpa.",
+   "verificar": [
+    {
+     "ref": "14:14",
+     "contiene": [
+      "sobre el lóbulo de la oreja derecha"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "lobulo",
+    "el lobulo",
+    "en el lobulo"
+   ],
+   "mostrar": "En el lóbulo"
+  },
+  {
+   "id": "LV14-D11",
+   "dif": "dificil",
+   "ref": "Lv 14:15",
+   "pregunta": "¿Dónde echa el sacerdote el aceite antes de esparcirlo delante de Jehová por el leproso?",
+   "explicacion": "Luego moja en él un dedo de la otra mano.",
+   "verificar": [
+    {
+     "ref": "14:15",
+     "contiene": [
+      "lo echará sobre la palma de su mano izquierda"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En la palma de su mano izquierda",
+    "En la palma de su mano derecha",
+    "En un vaso de barro",
+    "En un tazón de plata"
+   ]
+  },
+  {
+   "id": "LV14-D12",
+   "dif": "dificil",
+   "ref": "Lv 14:21",
+   "pregunta": "¿Cuánta flor de harina trae el leproso que es pobre?",
+   "explicacion": "Trae menos harina, pero la misma medida de aceite.",
+   "verificar": [
+    {
+     "ref": "14:21",
+     "contiene": [
+      "y una décima de efa de flor de harina amasada con aceite"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Una décima de efa",
+    "Tres décimas de efa",
+    "Dos décimas de efa",
+    "Medio efa"
+   ]
+  },
+  {
+   "id": "LV14-D13",
+   "dif": "dificil",
+   "ref": "Lv 14:22",
+   "pregunta": "¿Para qué son las dos aves que trae el leproso pobre?",
+   "explicacion": "Cada ave tiene un uso distinto.",
+   "verificar": [
+    {
+     "ref": "14:22",
+     "contiene": [
+      "uno será para expiación por el pecado, y el otro para holocausto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Una por el pecado y otra para holocausto",
+    "Una por la culpa y otra para la paz",
+    "Las dos para holocausto",
+    "Las dos para comida del sacerdote"
+   ]
+  },
+  {
+   "id": "LV14-D14",
+   "dif": "dificil",
+   "ref": "Lv 14:37",
+   "pregunta": "¿De qué color son las manchas que el sacerdote busca en las paredes de la casa?",
+   "explicacion": "Además parecen más profundas que la superficie.",
+   "verificar": [
+    {
+     "ref": "14:37",
+     "contiene": [
+      "manchas verdosas o rojizas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Verdosas o rojizas",
+    "Blancas o negras",
+    "Amarillas o pardas",
+    "Azules o grises"
+   ]
+  },
+  {
+   "id": "LV14-D15",
+   "dif": "dificil",
+   "ref": "Lv 14:40",
+   "pregunta": "¿Adónde se echa lo que se quita de una casa con plaga?",
+   "explicacion": "No puede quedar dentro de la población.",
+   "verificar": [
+    {
+     "ref": "14:40",
+     "contiene": [
+      "las echarán fuera de la ciudad en lugar inmundo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Fuera de la ciudad, en lugar inmundo",
+    "Junto a la puerta de la ciudad",
+    "Al lado oriental del altar",
+    "Al arroyo más cercano"
+   ]
+  },
+  {
+   "id": "LV14-D16",
+   "dif": "dificil",
+   "ref": "Lv 14:41",
+   "pregunta": "¿Qué se hace con el interior de la casa cuando la plaga se ha extendido?",
+   "explicacion": "Se hace todo alrededor.",
+   "verificar": [
+    {
+     "ref": "14:41",
+     "contiene": [
+      "Y hará raspar la casa por dentro alrededor"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se raspa",
+    "Se quema",
+    "Se lava con agua",
+    "Se unge con aceite"
+   ]
+  },
+  {
+   "id": "LV14-D17",
+   "dif": "dificil",
+   "ref": "Lv 14:42",
+   "pregunta": "¿Qué material nuevo se usa para recubrir la casa reparada tras la plaga?",
+   "explicacion": "El anterior se ha sacado fuera.",
+   "verificar": [
+    {
+     "ref": "14:42",
+     "contiene": [
+      "y tomarán otro barro y recubrirán la casa"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "barro",
+    "otro barro",
+    "con barro",
+    "con otro barro",
+    "el barro",
+    "barro nuevo"
+   ],
+   "mostrar": "Barro"
+  },
+  {
+   "id": "LV14-D18",
+   "dif": "dificil",
+   "ref": "Lv 14:44",
+   "pregunta": "¿Cómo se llama la plaga que vuelve a extenderse en la casa recubierta?",
+   "explicacion": "Por ella la casa es inmunda.",
+   "verificar": [
+    {
+     "ref": "14:44",
+     "contiene": [
+      "es lepra maligna en la casa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lepra maligna",
+    "Lepra crónica",
+    "Lepra blanca",
+    "Lepra antigua"
+   ]
+  },
+  {
+   "id": "LV14-D19",
+   "dif": "dificil",
+   "ref": "Lv 14:46",
+   "pregunta": "¿Hasta cuándo es inmundo el que entra en una casa mientras está cerrada por plaga?",
+   "explicacion": "Basta con haber entrado en ella.",
+   "verificar": [
+    {
+     "ref": "14:46",
+     "contiene": [
+      "será inmundo hasta la noche"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "hasta la noche",
+    "la noche",
+    "noche",
+    "hasta esa noche"
+   ],
+   "mostrar": "Hasta la noche"
+  },
+  {
+   "id": "LV14-D20",
+   "dif": "dificil",
+   "ref": "Lv 14:54",
+   "pregunta": "En el resumen final de las leyes, ¿qué plaga se nombra junto a la de lepra?",
+   "explicacion": "Después se mencionan el vestido y la casa.",
+   "verificar": [
+    {
+     "ref": "14:54",
+     "contiene": [
+      "acerca de toda plaga de lepra y de tiña"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tina",
+    "la tina",
+    "de tina",
+    "la de tina"
+   ],
+   "mostrar": "La tiña"
+  },
+  {
+   "id": "LV14-D21",
+   "dif": "dificil",
+   "ref": "Lv 14:57",
+   "pregunta": "¿Qué enseña la ley tocante a la lepra, según el final del capítulo?",
+   "explicacion": "Así concluye toda esta ley.",
+   "verificar": [
+    {
+     "ref": "14:57",
+     "contiene": [
+      "para enseñar cuándo es inmundo, y cuándo limpio"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cuándo es inmundo y cuándo limpio",
+    "Cuándo ofrecer cordero y cuándo aves",
+    "Cuándo lavar y cuándo quemar",
+    "Cuándo encerrar y cuándo rasurar"
+   ]
+  }
+ ]
+}

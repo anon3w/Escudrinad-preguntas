@@ -1,0 +1,670 @@
+{
+ "libro": "Levítico",
+ "nivel": "Levítico 11",
+ "titulo": "Los alimentos y la santidad",
+ "capitulos": [
+  11
+ ],
+ "preguntas": [
+  {
+   "id": "LV11-F01",
+   "dif": "facil",
+   "ref": "Lv 11:1",
+   "pregunta": "¿A qué dos hombres dio Jehová la ley sobre los animales que se podían comer?",
+   "explicacion": "Los dos recibieron juntos estas normas.",
+   "verificar": [
+    {
+     "ref": "11:1",
+     "contiene": [
+      "Habló Jehová a Moisés y a Aarón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "moises aaron",
+    "moises y aaron"
+   ],
+   "mostrar": "Moisés y Aarón",
+   "conjunto": true
+  },
+  {
+   "id": "LV11-F02",
+   "dif": "facil",
+   "ref": "Lv 11:2",
+   "pregunta": "¿A quiénes había que anunciar qué animales se podían comer?",
+   "explicacion": "La norma era para todo el pueblo.",
+   "verificar": [
+    {
+     "ref": "11:2",
+     "contiene": [
+      "Hablad a los hijos de Israel y decidles"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los hijos de Israel",
+    "A los reyes de Canaán",
+    "A los hijos de Coat",
+    "A los siervos de Faraón"
+   ]
+  },
+  {
+   "id": "LV11-F03",
+   "dif": "facil",
+   "ref": "Lv 11:3",
+   "pregunta": "¿Qué debía cumplir un animal terrestre para que Israel pudiera comerlo?",
+   "explicacion": "Hacían falta las dos señales a la vez.",
+   "verificar": [
+    {
+     "ref": "11:3",
+     "contiene": [
+      "todo el que tiene pezuña hendida y que rumia, éste comeréis"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tener pezuña hendida y rumiar",
+    "Tener cuernos y dar leche",
+    "Tener lana y vivir en rebaño",
+    "Tener pezuña entera y comer hierba"
+   ]
+  },
+  {
+   "id": "LV11-F04",
+   "dif": "facil",
+   "ref": "Lv 11:7",
+   "pregunta": "¿Qué animal se declara inmundo en el mismo grupo que el camello, el conejo y la liebre?",
+   "explicacion": "Cumplía solo una de las dos señales exigidas.",
+   "verificar": [
+    {
+     "ref": "11:7",
+     "contiene": [
+      "También el cerdo",
+      "lo tendréis por inmundo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El cerdo",
+    "El buey",
+    "La cabra",
+    "La oveja"
+   ]
+  },
+  {
+   "id": "LV11-F05",
+   "dif": "facil",
+   "ref": "Lv 11:9",
+   "pregunta": "¿Qué dos cosas debían tener los animales de las aguas para poder comerse?",
+   "explicacion": "Valía tanto para los del mar como para los de los ríos.",
+   "verificar": [
+    {
+     "ref": "11:9",
+     "contiene": [
+      "todos los que tienen aletas y escamas en las aguas del mar"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "aletas escamas",
+    "aletas y escamas",
+    "escamas y aletas"
+   ],
+   "mostrar": "Aletas y escamas",
+   "conjunto": true
+  },
+  {
+   "id": "LV11-F06",
+   "dif": "facil",
+   "ref": "Lv 11:13",
+   "pregunta": "¿Cuál de estas aves no podían comer los israelitas?",
+   "explicacion": "Es la primera de una larga lista de aves.",
+   "verificar": [
+    {
+     "ref": "11:13",
+     "contiene": [
+      "no se comerán, serán abominación: el águila"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El águila",
+    "La paloma",
+    "La codorniz",
+    "La tórtola"
+   ]
+  },
+  {
+   "id": "LV11-F07",
+   "dif": "facil",
+   "ref": "Lv 11:22",
+   "pregunta": "¿Cuál de estos insectos alados sí podían comer los israelitas?",
+   "explicacion": "Era una excepción entre los insectos alados.",
+   "verificar": [
+    {
+     "ref": "11:22",
+     "contiene": [
+      "estos comeréis de ellos: la langosta según su especie"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La langosta",
+    "La mosca",
+    "La abeja",
+    "La avispa"
+   ]
+  },
+  {
+   "id": "LV11-F08",
+   "dif": "facil",
+   "ref": "Lv 11:24",
+   "pregunta": "¿Hasta cuándo quedaba inmundo quien tocaba el cadáver de un animal inmundo?",
+   "explicacion": "El plazo terminaba el mismo día.",
+   "verificar": [
+    {
+     "ref": "11:24",
+     "contiene": [
+      "cualquiera que tocare sus cuerpos muertos será inmundo hasta la noche"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "hasta la noche",
+    "la noche",
+    "a la noche",
+    "hasta anochecer",
+    "hasta el anochecer"
+   ],
+   "mostrar": "Hasta la noche"
+  },
+  {
+   "id": "LV11-F09",
+   "dif": "facil",
+   "ref": "Lv 11:25",
+   "pregunta": "¿Qué debía lavar quien llevaba algo del cadáver de un animal inmundo?",
+   "explicacion": "Llevar el cadáver exigía más que solo tocarlo.",
+   "verificar": [
+    {
+     "ref": "11:25",
+     "contiene": [
+      "llevare algo de sus cadáveres lavará sus vestidos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sus vestidos",
+    "vestidos",
+    "los vestidos",
+    "su vestido",
+    "el vestido",
+    "la ropa",
+    "su ropa",
+    "ropa",
+    "sus ropas"
+   ],
+   "mostrar": "Sus vestidos"
+  },
+  {
+   "id": "LV11-F10",
+   "dif": "facil",
+   "ref": "Lv 11:30",
+   "pregunta": "¿Cuál de estos animales figura entre los inmundos que se mueven sobre la tierra?",
+   "explicacion": "Está en la misma lista que el erizo y el lagarto.",
+   "verificar": [
+    {
+     "ref": "11:30",
+     "contiene": [
+      "el erizo, el cocodrilo, el lagarto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El cocodrilo",
+    "El ciervo",
+    "La gacela",
+    "El corzo"
+   ]
+  },
+  {
+   "id": "LV11-F11",
+   "dif": "facil",
+   "ref": "Lv 11:32",
+   "pregunta": "¿Qué se hacía con un objeto de madera sobre el que caía un animal inmundo muerto?",
+   "explicacion": "La misma norma valía para vestidos, pieles y sacos.",
+   "verificar": [
+    {
+     "ref": "11:32",
+     "contiene": [
+      "sea cosa de madera",
+      "será metido en agua"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se metía en agua",
+    "Se quemaba al fuego",
+    "Se enterraba fuera",
+    "Se ungía con aceite"
+   ]
+  },
+  {
+   "id": "LV11-F12",
+   "dif": "facil",
+   "ref": "Lv 11:33",
+   "pregunta": "¿Qué se hacía con la vasija de barro si caía dentro un animal inmundo muerto?",
+   "explicacion": "También quedaba inmundo todo lo que hubiera en ella.",
+   "verificar": [
+    {
+     "ref": "11:33",
+     "contiene": [
+      "Toda vasija de barro",
+      "y quebraréis la vasija"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Quebrarla",
+    "Lavarla",
+    "Venderla",
+    "Enterrarla"
+   ]
+  },
+  {
+   "id": "LV11-F13",
+   "dif": "facil",
+   "ref": "Lv 11:41",
+   "pregunta": "¿Qué se manda acerca de los reptiles que se arrastran sobre la tierra?",
+   "explicacion": "La prohibición abarca a todos ellos.",
+   "verificar": [
+    {
+     "ref": "11:41",
+     "contiene": [
+      "todo reptil que se arrastra sobre la tierra es abominación; no se comerá"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que no se coman",
+    "Que se coman asados",
+    "Que se ofrezcan en el altar",
+    "Que se coman solo en las fiestas"
+   ]
+  },
+  {
+   "id": "LV11-F14",
+   "dif": "facil",
+   "ref": "Lv 11:44",
+   "pregunta": "¿Qué razón da Jehová para que los israelitas sean santos?",
+   "explicacion": "La razón se da dos veces casi seguidas.",
+   "verificar": [
+    {
+     "ref": "11:44",
+     "contiene": [
+      "seréis santos, porque yo soy santo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que él es santo",
+    "Que Aarón es santo",
+    "Que el altar es santo",
+    "Que su tierra es santa"
+   ]
+  },
+  {
+   "id": "LV11-F15",
+   "dif": "facil",
+   "ref": "Lv 11:45",
+   "pregunta": "¿De qué tierra dice Jehová que hizo subir a los israelitas?",
+   "explicacion": "Les recuerda lo que había hecho por ellos.",
+   "verificar": [
+    {
+     "ref": "11:45",
+     "contiene": [
+      "os hago subir de la tierra de Egipto"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "egipto",
+    "de egipto",
+    "la tierra de egipto",
+    "de la tierra de egipto",
+    "tierra de egipto"
+   ],
+   "mostrar": "De Egipto"
+  },
+  {
+   "id": "LV11-F16",
+   "dif": "facil",
+   "ref": "Lv 11:47",
+   "pregunta": "¿Entre qué cosas debía hacer diferencia la ley de los animales?",
+   "explicacion": "Con ese propósito termina el capítulo.",
+   "verificar": [
+    {
+     "ref": "11:47",
+     "contiene": [
+      "para hacer diferencia entre lo inmundo y lo limpio"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Entre lo inmundo y lo limpio",
+    "Entre lo propio y lo ajeno",
+    "Entre lo nuevo y lo viejo",
+    "Entre lo comprado y lo criado"
+   ]
+  },
+  {
+   "id": "LV11-D01",
+   "dif": "dificil",
+   "ref": "Lv 11:8",
+   "pregunta": "¿Qué se prohíbe hacer con el camello, el conejo y la liebre, además de comer su carne?",
+   "explicacion": "La norma no se limitaba a la mesa.",
+   "verificar": [
+    {
+     "ref": "11:8",
+     "contiene": [
+      "De la carne de ellos no comeréis, ni tocaréis su cuerpo muerto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tocar su cuerpo muerto",
+    "Criarlos en el campamento",
+    "Venderlos a extranjeros",
+    "Usarlos para llevar carga"
+   ]
+  },
+  {
+   "id": "LV11-D02",
+   "dif": "dificil",
+   "ref": "Lv 11:17",
+   "pregunta": "¿En qué grupo de animales prohibidos aparece el somormujo?",
+   "explicacion": "Se nombra al lado del búho.",
+   "verificar": [
+    {
+     "ref": "11:13",
+     "contiene": [
+      "Y de las aves, éstas tendréis en abominación"
+     ]
+    },
+    {
+     "ref": "11:17",
+     "contiene": [
+      "el búho, el somormujo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el de las aves",
+    "En el de los insectos",
+    "En el de los reptiles",
+    "En el de los peces"
+   ]
+  },
+  {
+   "id": "LV11-D03",
+   "dif": "dificil",
+   "ref": "Lv 11:19",
+   "pregunta": "¿Cuál de estos animales está en la lista de las aves que no se comerán?",
+   "explicacion": "Se nombra junto a la abubilla.",
+   "verificar": [
+    {
+     "ref": "11:19",
+     "contiene": [
+      "la abubilla y el murciélago"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El murciélago",
+    "El gorrión",
+    "La perdiz",
+    "La gallina"
+   ]
+  },
+  {
+   "id": "LV11-D04",
+   "dif": "dificil",
+   "ref": "Lv 11:21",
+   "pregunta": "¿Qué debía tener un insecto alado de cuatro patas para poder comerse?",
+   "explicacion": "Sin ellas, el insecto era abominación.",
+   "verificar": [
+    {
+     "ref": "11:21",
+     "contiene": [
+      "que tuviere piernas además de sus patas para saltar con ellas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Piernas para saltar",
+    "Escamas en el cuerpo",
+    "Alas de dos colores",
+    "Garras para cavar"
+   ]
+  },
+  {
+   "id": "LV11-D05",
+   "dif": "dificil",
+   "ref": "Lv 11:22",
+   "pregunta": "¿Cuál de estos nombres es el de un insecto alado que sí se podía comer?",
+   "explicacion": "Se permitía según su especie.",
+   "verificar": [
+    {
+     "ref": "11:22",
+     "contiene": [
+      "el argol según su especie"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El argol",
+    "El azor",
+    "El milano",
+    "El calamón"
+   ]
+  },
+  {
+   "id": "LV11-D06",
+   "dif": "dificil",
+   "ref": "Lv 11:22",
+   "pregunta": "¿Cuántos insectos alados se nombran como permitidos para comer? (escribe el número)",
+   "explicacion": "De cada uno se añade «según su especie».",
+   "verificar": [
+    {
+     "ref": "11:22",
+     "contiene": [
+      "la langosta según su especie, el langostín según su especie, el argol según su especie, y el hagab según su especie"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cuatro",
+    "4"
+   ],
+   "mostrar": "Cuatro"
+  },
+  {
+   "id": "LV11-D07",
+   "dif": "dificil",
+   "ref": "Lv 11:27",
+   "pregunta": "Entre los animales de cuatro patas, ¿a cuáles se tiene por inmundos por su manera de andar?",
+   "explicacion": "Tampoco se debían tocar sus cadáveres.",
+   "verificar": [
+    {
+     "ref": "11:27",
+     "contiene": [
+      "tendréis por inmundo a cualquiera que ande sobre sus garras"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los que andan sobre sus garras",
+    "A los que andan en manada",
+    "A los que andan de noche",
+    "A los que andan por el desierto"
+   ]
+  },
+  {
+   "id": "LV11-D08",
+   "dif": "dificil",
+   "ref": "Lv 11:34",
+   "pregunta": "¿Qué volvía inmundo un alimento si le caía encima?",
+   "explicacion": "La bebida de esas mismas vasijas también era inmunda.",
+   "verificar": [
+    {
+     "ref": "11:34",
+     "contiene": [
+      "sobre el cual cayere el agua de tales vasijas, será inmundo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El agua de una vasija inmunda",
+    "El aceite de una lámpara",
+    "La ceniza de un horno",
+    "La sangre de un cordero"
+   ]
+  },
+  {
+   "id": "LV11-D09",
+   "dif": "dificil",
+   "ref": "Lv 11:35",
+   "pregunta": "¿Qué se hacía con el horno sobre el que caía algo del cadáver de un animal inmundo?",
+   "explicacion": "Lo mismo se mandaba para los hornillos.",
+   "verificar": [
+    {
+     "ref": "11:35",
+     "contiene": [
+      "el horno u hornillos se derribarán"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se derribaba",
+    "Se lavaba",
+    "Se rociaba con sangre",
+    "Se cerraba siete días"
+   ]
+  },
+  {
+   "id": "LV11-D10",
+   "dif": "dificil",
+   "ref": "Lv 11:36",
+   "pregunta": "Además de la cisterna, ¿qué lugar donde se recogen aguas seguía siendo limpio?",
+   "explicacion": "En cambio, lo que tocaba los cadáveres era inmundo.",
+   "verificar": [
+    {
+     "ref": "11:36",
+     "contiene": [
+      "la fuente y la cisterna donde se recogen aguas serán limpias"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "la fuente",
+    "fuente",
+    "una fuente",
+    "las fuentes",
+    "fuentes"
+   ],
+   "mostrar": "La fuente"
+  },
+  {
+   "id": "LV11-D11",
+   "dif": "dificil",
+   "ref": "Lv 11:38",
+   "pregunta": "¿En qué caso era inmunda la semilla sobre la que caía algo de un cadáver?",
+   "explicacion": "La semilla destinada a la siembra seguía siendo limpia.",
+   "verificar": [
+    {
+     "ref": "11:38",
+     "contiene": [
+      "si se hubiere puesto agua en la semilla",
+      "la tendréis por inmunda"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Si se le había puesto agua",
+    "Si se había de sembrar",
+    "Si se había comprado",
+    "Si era de otra cosecha"
+   ]
+  },
+  {
+   "id": "LV11-D12",
+   "dif": "dificil",
+   "ref": "Lv 11:42",
+   "pregunta": "¿Sobre qué parte del cuerpo andan algunos de los animales que no se debían comer?",
+   "explicacion": "Se cuentan entre los que se arrastran.",
+   "verificar": [
+    {
+     "ref": "11:42",
+     "contiene": [
+      "Todo lo que anda sobre el pecho"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sobre el pecho",
+    "Sobre el lomo",
+    "Sobre la cola",
+    "Sobre el costado"
+   ]
+  },
+  {
+   "id": "LV11-D13",
+   "dif": "dificil",
+   "ref": "Lv 11:45",
+   "pregunta": "¿Para qué dice Jehová que hizo subir a los israelitas?",
+   "explicacion": "Lo recuerda al pedirles que sean santos.",
+   "verificar": [
+    {
+     "ref": "11:45",
+     "contiene": [
+      "para ser vuestro Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para ser su Dios",
+    "Para darles un rey",
+    "Para probar su fe",
+    "Para vengar a sus padres"
+   ]
+  }
+ ]
+}

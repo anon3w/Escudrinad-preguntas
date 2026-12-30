@@ -1,0 +1,734 @@
+{
+ "libro": "Levítico",
+ "nivel": "Levítico 13",
+ "titulo": "Leyes acerca de la lepra",
+ "capitulos": [
+  13
+ ],
+ "preguntas": [
+  {
+   "id": "LV13-F01",
+   "dif": "facil",
+   "ref": "Lv 13:2",
+   "pregunta": "¿Cómo se llama el sacerdote al que, si no a uno de sus hijos, era traído el que tenía como llaga de lepra?",
+   "explicacion": "A sus hijos también les correspondía examinar estos casos.",
+   "verificar": [
+    {
+     "ref": "13:2",
+     "contiene": [
+      "será traído a Aarón el sacerdote o a uno de sus hijos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "aaron",
+    "a aaron",
+    "aaron el sacerdote",
+    "a aaron el sacerdote",
+    "al sacerdote aaron",
+    "el sacerdote aaron"
+   ],
+   "mostrar": "A Aarón"
+  },
+  {
+   "id": "LV13-F02",
+   "dif": "facil",
+   "ref": "Lv 13:3",
+   "pregunta": "En una llaga de la piel del cuerpo, ¿de qué color se volvía el pelo como señal de lepra?",
+   "explicacion": "Era una de las señales que miraba el sacerdote.",
+   "verificar": [
+    {
+     "ref": "13:3",
+     "contiene": [
+      "si el pelo en la llaga se ha vuelto blanco"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "blanco",
+    "de blanco",
+    "color blanco",
+    "de color blanco"
+   ],
+   "mostrar": "Blanco"
+  },
+  {
+   "id": "LV13-F03",
+   "dif": "facil",
+   "ref": "Lv 13:4",
+   "pregunta": "¿Cuántos días encerraba el sacerdote al que tenía en la piel una mancha dudosa?",
+   "explicacion": "Cumplido el plazo, volvía a mirarlo.",
+   "verificar": [
+    {
+     "ref": "13:4",
+     "contiene": [
+      "el sacerdote encerrará al llagado por siete días"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "siete",
+    "7",
+    "siete dias",
+    "7 dias"
+   ],
+   "mostrar": "Siete días"
+  },
+  {
+   "id": "LV13-F04",
+   "dif": "facil",
+   "ref": "Lv 13:6",
+   "pregunta": "¿Qué debía lavar aquel cuya llaga resultaba ser una simple erupción?",
+   "explicacion": "El sacerdote ya lo había declarado limpio.",
+   "verificar": [
+    {
+     "ref": "13:6",
+     "contiene": [
+      "era erupción; y lavará sus vestidos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sus vestidos",
+    "vestidos",
+    "los vestidos",
+    "su vestido",
+    "el vestido",
+    "la ropa",
+    "su ropa",
+    "ropa",
+    "sus ropas"
+   ],
+   "mostrar": "Sus vestidos"
+  },
+  {
+   "id": "LV13-F05",
+   "dif": "facil",
+   "ref": "Lv 13:8",
+   "pregunta": "¿Qué declaraba el sacerdote del que se mostraba otra vez con la erupción extendida en la piel?",
+   "explicacion": "Al extenderse, se consideraba lepra.",
+   "verificar": [
+    {
+     "ref": "13:8",
+     "contiene": [
+      "la erupción se ha extendido en la piel, lo declarará inmundo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que era inmundo",
+    "Que era limpio",
+    "Que tenía tiña",
+    "Que tenía un divieso"
+   ]
+  },
+  {
+   "id": "LV13-F06",
+   "dif": "facil",
+   "ref": "Lv 13:24",
+   "pregunta": "Además del divieso, ¿qué lesión ya sanada examinaba el sacerdote si salía en ella una mancha?",
+   "explicacion": "La mancha podía ser lepra o una simple señal.",
+   "verificar": [
+    {
+     "ref": "13:24",
+     "contiene": [
+      "quemadura de fuego, y hubiere en lo sanado del fuego mancha"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La quemadura de fuego",
+    "La herida de espada",
+    "La mordedura de serpiente",
+    "El golpe de piedra"
+   ]
+  },
+  {
+   "id": "LV13-F07",
+   "dif": "facil",
+   "ref": "Lv 13:30",
+   "pregunta": "¿En qué parte del cuerpo salía la tiña?",
+   "explicacion": "Podía afectar a hombres y a mujeres.",
+   "verificar": [
+    {
+     "ref": "13:30",
+     "contiene": [
+      "es tiña, es lepra de la cabeza o de la barba"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En la cabeza o en la barba",
+    "En las manos o en los pies",
+    "En el pecho o en la espalda",
+    "En los brazos o en el cuello"
+   ]
+  },
+  {
+   "id": "LV13-F08",
+   "dif": "facil",
+   "ref": "Lv 13:40",
+   "pregunta": "¿Qué se dice del hombre al que simplemente se le cae el cabello?",
+   "explicacion": "Perder el cabello no era lepra.",
+   "verificar": [
+    {
+     "ref": "13:40",
+     "contiene": [
+      "cuando se le cayere el cabello, es calvo, pero limpio"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que es calvo, pero limpio",
+    "Que es calvo e inmundo",
+    "Que ha de ser encerrado",
+    "Que debe cubrirse la cabeza"
+   ]
+  },
+  {
+   "id": "LV13-F09",
+   "dif": "facil",
+   "ref": "Lv 13:45",
+   "pregunta": "¿Qué palabra pregonaba dos veces el leproso?",
+   "explicacion": "Así avisaba de su estado.",
+   "verificar": [
+    {
+     "ref": "13:45",
+     "contiene": [
+      "embozado pregonará: ¡Inmundo! ¡Inmundo!"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "inmundo",
+    "inmundo inmundo"
+   ],
+   "mostrar": "¡Inmundo!"
+  },
+  {
+   "id": "LV13-F10",
+   "dif": "facil",
+   "ref": "Lv 13:45",
+   "pregunta": "¿Cómo debían ser los vestidos del leproso?",
+   "explicacion": "Formaba parte de lo que lo distinguía.",
+   "verificar": [
+    {
+     "ref": "13:45",
+     "contiene": [
+      "llevará vestidos rasgados"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Rasgados",
+    "Blancos",
+    "Ásperos",
+    "Teñidos"
+   ]
+  },
+  {
+   "id": "LV13-F11",
+   "dif": "facil",
+   "ref": "Lv 13:46",
+   "pregunta": "¿Dónde debía tener su morada el leproso?",
+   "explicacion": "Duraba mientras tuviera la llaga.",
+   "verificar": [
+    {
+     "ref": "13:46",
+     "contiene": [
+      "fuera del campamento será su morada"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Fuera del campamento",
+    "Junto al tabernáculo",
+    "En casa del sacerdote",
+    "En una ciudad de refugio"
+   ]
+  },
+  {
+   "id": "LV13-F12",
+   "dif": "facil",
+   "ref": "Lv 13:46",
+   "pregunta": "¿Cómo habitaba el leproso mientras tenía la llaga?",
+   "explicacion": "Se le consideraba impuro todo ese tiempo.",
+   "verificar": [
+    {
+     "ref": "13:46",
+     "contiene": [
+      "estará impuro, y habitará solo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Solo",
+    "Con otros leprosos",
+    "Con un hijo de Aarón",
+    "Con sus padres"
+   ]
+  },
+  {
+   "id": "LV13-F13",
+   "dif": "facil",
+   "ref": "Lv 13:47",
+   "pregunta": "¿De qué dos materiales podía ser el vestido con plaga de lepra?",
+   "explicacion": "La norma alcanzaba también a la urdimbre y la trama.",
+   "verificar": [
+    {
+     "ref": "13:47",
+     "contiene": [
+      "ya sea vestido de lana, o de lino"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "lana lino",
+    "lana y lino",
+    "lino y lana",
+    "lana o lino",
+    "lino o lana",
+    "de lana o de lino",
+    "de lino o de lana",
+    "de lana o lino",
+    "de lino o lana",
+    "de lana y de lino",
+    "de lana y lino"
+   ],
+   "mostrar": "Lana y lino",
+   "conjunto": true
+  },
+  {
+   "id": "LV13-F14",
+   "dif": "facil",
+   "ref": "Lv 13:48",
+   "pregunta": "Además de los tejidos, ¿qué material podía tener plaga de lepra?",
+   "explicacion": "Se incluía cualquier objeto hecho con él.",
+   "verificar": [
+    {
+     "ref": "13:48",
+     "contiene": [
+      "o en cuero, o en cualquiera obra de cuero"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El cuero",
+    "La madera",
+    "El barro",
+    "El bronce"
+   ]
+  },
+  {
+   "id": "LV13-F15",
+   "dif": "facil",
+   "ref": "Lv 13:52",
+   "pregunta": "¿Qué se hacía con el vestido en el que la plaga se había extendido?",
+   "explicacion": "Ya no se podía conservar.",
+   "verificar": [
+    {
+     "ref": "13:52",
+     "contiene": [
+      "Será quemado el vestido"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se quemaba",
+    "Se enterraba",
+    "Se vendía",
+    "Se remendaba"
+   ]
+  },
+  {
+   "id": "LV13-D01",
+   "dif": "dificil",
+   "ref": "Lv 13:3",
+   "pregunta": "En una llaga de la piel, ¿qué señal de lepra se miraba además del color del pelo?",
+   "explicacion": "Con las dos señales, el hombre era inmundo.",
+   "verificar": [
+    {
+     "ref": "13:3",
+     "contiene": [
+      "pareciere la llaga más profunda que la piel de la carne"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que pareciera más profunda que la piel",
+    "Que diera mucho dolor al tocarla",
+    "Que tuviera más de un año",
+    "Que saliera en los dos brazos"
+   ]
+  },
+  {
+   "id": "LV13-D02",
+   "dif": "dificil",
+   "ref": "Lv 13:5",
+   "pregunta": "Si, tras el primer encierro, la llaga de la piel seguía igual y sin extenderse, ¿qué hacía el sacerdote?",
+   "explicacion": "Aún no había un veredicto definitivo.",
+   "verificar": [
+    {
+     "ref": "13:5",
+     "contiene": [
+      "no habiéndose extendido en la piel, entonces el sacerdote le volverá a encerrar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Volver a encerrar al llagado",
+    "Declararlo limpio",
+    "Declararlo inmundo",
+    "Enviarlo fuera del campamento"
+   ]
+  },
+  {
+   "id": "LV13-D03",
+   "dif": "dificil",
+   "ref": "Lv 13:11",
+   "pregunta": "¿Qué clase de lepra era la del tumor blanco con el pelo mudado de color y la carne viva a la vista?",
+   "explicacion": "El sacerdote daba su veredicto sin más espera.",
+   "verificar": [
+    {
+     "ref": "13:11",
+     "contiene": [
+      "es lepra crónica en la piel de su cuerpo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Crónica",
+    "Maligna",
+    "Reciente",
+    "Pasajera"
+   ]
+  },
+  {
+   "id": "LV13-D04",
+   "dif": "dificil",
+   "ref": "Lv 13:13",
+   "pregunta": "¿Qué declaraba el sacerdote si la lepra cubría todo el cuerpo y se había vuelto blanca?",
+   "explicacion": "Es un caso que sorprende dentro del capítulo.",
+   "verificar": [
+    {
+     "ref": "13:13",
+     "contiene": [
+      "si la lepra hubiere cubierto todo su cuerpo, declarará limpio al llagado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que el llagado era limpio",
+    "Que el llagado era inmundo",
+    "Que debía ser encerrado",
+    "Que debía rasurarse"
+   ]
+  },
+  {
+   "id": "LV13-D05",
+   "dif": "dificil",
+   "ref": "Lv 13:14",
+   "pregunta": "¿Qué hacía inmundo al hombre cubierto por entero de lepra el día que le aparecía?",
+   "explicacion": "Si volvía a ponerse blanca, regresaba al sacerdote.",
+   "verificar": [
+    {
+     "ref": "13:14",
+     "contiene": [
+      "el día que apareciere en él la carne viva, será inmundo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La carne viva",
+    "El empeine",
+    "La tiña",
+    "El divieso"
+   ]
+  },
+  {
+   "id": "LV13-D06",
+   "dif": "dificil",
+   "ref": "Lv 13:19",
+   "pregunta": "¿De qué color podía ser la mancha en el lugar de un divieso sanado que se mostraba al sacerdote?",
+   "explicacion": "También se mostraba si había una hinchazón.",
+   "verificar": [
+    {
+     "ref": "13:19",
+     "contiene": [
+      "una mancha blanca rojiza, será mostrado al sacerdote"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Blanca rojiza",
+    "Verde oscura",
+    "Amarilla clara",
+    "Negra azulada"
+   ]
+  },
+  {
+   "id": "LV13-D07",
+   "dif": "dificil",
+   "ref": "Lv 13:23",
+   "pregunta": "En el lugar de un divieso sanado queda una mancha que no se extiende. ¿Qué es?",
+   "explicacion": "Por eso el hombre era declarado limpio.",
+   "verificar": [
+    {
+     "ref": "13:23",
+     "contiene": [
+      "no se hubiere extendido, es la cicatriz del divieso"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Una cicatriz",
+    "Lepra crónica",
+    "Empeine",
+    "Tiña"
+   ]
+  },
+  {
+   "id": "LV13-D08",
+   "dif": "dificil",
+   "ref": "Lv 13:30",
+   "pregunta": "¿Cómo era el pelo que delataba la tiña?",
+   "explicacion": "La llaga parecía, además, más profunda que la piel.",
+   "verificar": [
+    {
+     "ref": "13:30",
+     "contiene": [
+      "el pelo de ella fuere amarillento y delgado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Amarillento y delgado",
+    "Rojizo y áspero",
+    "Blanco y grueso",
+    "Negro y rizado"
+   ]
+  },
+  {
+   "id": "LV13-D09",
+   "dif": "dificil",
+   "ref": "Lv 13:33",
+   "pregunta": "Si la tiña no se había extendido, ¿qué se le mandaba hacer al enfermo, salvo en el lugar afectado?",
+   "explicacion": "Después era encerrado de nuevo.",
+   "verificar": [
+    {
+     "ref": "13:33",
+     "contiene": [
+      "le hará que se rasure, pero no rasurará el lugar afectado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Rasurarse",
+    "Ungirse con aceite",
+    "Cubrirse con ceniza",
+    "Vendarse"
+   ]
+  },
+  {
+   "id": "LV13-D10",
+   "dif": "dificil",
+   "ref": "Lv 13:37",
+   "pregunta": "¿De qué color era el pelo que indicaba que la tiña estaba sanada?",
+   "explicacion": "Al verlo, el sacerdote declaraba limpio al enfermo.",
+   "verificar": [
+    {
+     "ref": "13:37",
+     "contiene": [
+      "ha salido en ella el pelo negro, la tiña está sanada"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "negro",
+    "de negro",
+    "color negro",
+    "de color negro"
+   ],
+   "mostrar": "Negro"
+  },
+  {
+   "id": "LV13-D11",
+   "dif": "dificil",
+   "ref": "Lv 13:39",
+   "pregunta": "¿Qué eran las manchas blancas algo oscurecidas en la piel del cuerpo?",
+   "explicacion": "Quien las tenía estaba limpio.",
+   "verificar": [
+    {
+     "ref": "13:39",
+     "contiene": [
+      "manchas blancas algo oscurecidas, es empeine"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Empeine",
+    "Tiña",
+    "Lepra crónica",
+    "Carne viva"
+   ]
+  },
+  {
+   "id": "LV13-D12",
+   "dif": "dificil",
+   "ref": "Lv 13:45",
+   "pregunta": "¿Cómo debía llevar la cabeza el leproso?",
+   "explicacion": "Así se le podía reconocer.",
+   "verificar": [
+    {
+     "ref": "13:45",
+     "contiene": [
+      "llevará vestidos rasgados y su cabeza descubierta"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Descubierta",
+    "Rasurada",
+    "Vendada",
+    "Cubierta de ceniza"
+   ]
+  },
+  {
+   "id": "LV13-D13",
+   "dif": "dificil",
+   "ref": "Lv 13:49",
+   "pregunta": "¿De qué color era la plaga del vestido que había que mostrar al sacerdote?",
+   "explicacion": "Valía igual para la urdimbre y la trama.",
+   "verificar": [
+    {
+     "ref": "13:49",
+     "contiene": [
+      "la plaga fuere verdosa, o rojiza, en vestido o en cuero"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Verdosa o rojiza",
+    "Blanca o negra",
+    "Amarilla o parda",
+    "Azulada o gris"
+   ]
+  },
+  {
+   "id": "LV13-D14",
+   "dif": "dificil",
+   "ref": "Lv 13:51",
+   "pregunta": "¿Cómo se llama la plaga que se ha extendido en el vestido tras el encierro?",
+   "explicacion": "El sacerdote la reconocía al volver a mirarla.",
+   "verificar": [
+    {
+     "ref": "13:51",
+     "contiene": [
+      "lepra maligna es la plaga"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lepra maligna",
+    "Lepra crónica",
+    "Corrosión penetrante",
+    "Empeine"
+   ]
+  },
+  {
+   "id": "LV13-D15",
+   "dif": "dificil",
+   "ref": "Lv 13:54",
+   "pregunta": "Si la plaga no se había extendido en el vestido encerrado, ¿qué mandaba el sacerdote?",
+   "explicacion": "Después el vestido se encerraba otra vez.",
+   "verificar": [
+    {
+     "ref": "13:54",
+     "contiene": [
+      "el sacerdote mandará que laven donde está la plaga"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que lavaran donde estaba la plaga",
+    "Que quemaran todo el vestido",
+    "Que lo devolvieran a su dueño",
+    "Que lo rociaran con aceite"
+   ]
+  },
+  {
+   "id": "LV13-D16",
+   "dif": "dificil",
+   "ref": "Lv 13:55",
+   "pregunta": "¿Cómo se llama la plaga del vestido que, después de lavada, no cambia de aspecto, aunque no se haya extendido?",
+   "explicacion": "Podía estar en el derecho o en el revés.",
+   "verificar": [
+    {
+     "ref": "13:55",
+     "contiene": [
+      "es corrosión penetrante"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Corrosión penetrante",
+    "Lepra maligna",
+    "Lepra crónica",
+    "Mancha sanada"
+   ]
+  },
+  {
+   "id": "LV13-D17",
+   "dif": "dificil",
+   "ref": "Lv 13:56",
+   "pregunta": "¿Qué hacía el sacerdote si veía que la plaga del vestido se había oscurecido?",
+   "explicacion": "Si reaparecía más tarde, el remedio era otro.",
+   "verificar": [
+    {
+     "ref": "13:56",
+     "contiene": [
+      "la plaga se ha oscurecido después que fue lavada, la cortará del vestido"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La cortaba del vestido",
+    "La cubría con un remiendo",
+    "La raspaba con un cuchillo",
+    "La untaba con aceite"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,986 @@
+{
+ "libro": "Levítico",
+ "nivel": "Levítico 19",
+ "titulo": "Leyes para cada día",
+ "capitulos": [
+  19
+ ],
+ "preguntas": [
+  {
+   "id": "LV19-F01",
+   "dif": "facil",
+   "ref": "Lv 19:2",
+   "pregunta": "¿Cómo deben ser los israelitas, porque así es Jehová?",
+   "explicacion": "Con ese mandato empiezan las leyes del capítulo.",
+   "verificar": [
+    {
+     "ref": "19:2",
+     "contiene": [
+      "Santos seréis, porque santo soy yo Jehová"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "santos",
+    "santo"
+   ],
+   "mostrar": "Santos"
+  },
+  {
+   "id": "LV19-F02",
+   "dif": "facil",
+   "ref": "Lv 19:3",
+   "pregunta": "¿A qué dos personas debe temer cada israelita?",
+   "explicacion": "El texto nombra primero a la madre.",
+   "verificar": [
+    {
+     "ref": "19:3",
+     "contiene": [
+      "Cada uno temerá a su madre y a su padre"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "madre padre",
+    "madre y padre",
+    "su madre y su padre",
+    "a su madre y a su padre",
+    "la madre y el padre",
+    "a su madre y su padre"
+   ],
+   "mostrar": "A su madre y a su padre",
+   "conjunto": true
+  },
+  {
+   "id": "LV19-F03",
+   "dif": "facil",
+   "ref": "Lv 19:3",
+   "pregunta": "¿Qué días de Jehová deben guardar los israelitas?",
+   "explicacion": "El mandato se repite más adelante en el capítulo.",
+   "verificar": [
+    {
+     "ref": "19:3",
+     "contiene": [
+      "mis días de reposo guardaréis"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "de reposo",
+    "reposo",
+    "dias de reposo",
+    "los dias de reposo",
+    "los de reposo"
+   ],
+   "mostrar": "Los días de reposo"
+  },
+  {
+   "id": "LV19-F04",
+   "dif": "facil",
+   "ref": "Lv 19:4",
+   "pregunta": "Junto a la prohibición de hacerse dioses, ¿a qué se prohíbe volverse?",
+   "explicacion": "Es uno de los primeros mandatos del capítulo.",
+   "verificar": [
+    {
+     "ref": "19:4",
+     "contiene": [
+      "No os volveréis a los ídolos, ni haréis para vosotros dioses"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "los idolos",
+    "idolos",
+    "a los idolos",
+    "a idolos"
+   ],
+   "mostrar": "A los ídolos"
+  },
+  {
+   "id": "LV19-F05",
+   "dif": "facil",
+   "ref": "Lv 19:6",
+   "pregunta": "¿Qué se hacía con lo que quedara de la ofrenda de paz para el tercer día?",
+   "explicacion": "Ya no era acepto comerlo.",
+   "verificar": [
+    {
+     "ref": "19:6",
+     "contiene": [
+      "lo que quedare para el tercer día, será quemado en el fuego"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se quemaba en el fuego",
+    "Se daba a los levitas",
+    "Se enterraba en el campo",
+    "Se guardaba con sal"
+   ]
+  },
+  {
+   "id": "LV19-F06",
+   "dif": "facil",
+   "ref": "Lv 19:9",
+   "pregunta": "Al segar la mies, ¿hasta dónde no debía llegar el segador?",
+   "explicacion": "Algo tenía que quedar sin segar.",
+   "verificar": [
+    {
+     "ref": "19:9",
+     "contiene": [
+      "no segarás hasta el último rincón de ella"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hasta el último rincón",
+    "Hasta el campo vecino",
+    "Hasta el camino real",
+    "Hasta la orilla del río"
+   ]
+  },
+  {
+   "id": "LV19-F07",
+   "dif": "facil",
+   "ref": "Lv 19:10",
+   "pregunta": "¿Para quiénes debía dejarse el fruto caído de la viña?",
+   "explicacion": "El dueño no debía recogerlo.",
+   "verificar": [
+    {
+     "ref": "19:10",
+     "contiene": [
+      "para el pobre y para el extranjero lo dejarás"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "pobre extranjero",
+    "pobres extranjeros",
+    "pobre y extranjero",
+    "pobres y extranjeros",
+    "el pobre y el extranjero",
+    "los pobres y los extranjeros",
+    "para el pobre y para el extranjero",
+    "para el pobre y el extranjero"
+   ],
+   "mostrar": "Para el pobre y el extranjero",
+   "conjunto": true
+  },
+  {
+   "id": "LV19-F08",
+   "dif": "facil",
+   "ref": "Lv 19:13",
+   "pregunta": "¿A quién no se le debe retener el salario?",
+   "explicacion": "Había que pagarle pronto.",
+   "verificar": [
+    {
+     "ref": "19:13",
+     "contiene": [
+      "No retendrás el salario del jornalero"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "al jornalero",
+    "jornalero",
+    "el jornalero",
+    "jornaleros",
+    "a los jornaleros",
+    "los jornaleros"
+   ],
+   "mostrar": "Al jornalero"
+  },
+  {
+   "id": "LV19-F09",
+   "dif": "facil",
+   "ref": "Lv 19:14",
+   "pregunta": "¿A quién se prohíbe maldecir?",
+   "explicacion": "El mandato termina pidiendo temor de Dios.",
+   "verificar": [
+    {
+     "ref": "19:14",
+     "contiene": [
+      "No maldecirás al sordo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "al sordo",
+    "sordo",
+    "el sordo",
+    "a los sordos",
+    "los sordos",
+    "sordos"
+   ],
+   "mostrar": "Al sordo"
+  },
+  {
+   "id": "LV19-F10",
+   "dif": "facil",
+   "ref": "Lv 19:14",
+   "pregunta": "¿Qué no se debe poner delante del ciego?",
+   "explicacion": "Nadie debía aprovecharse de su falta de vista.",
+   "verificar": [
+    {
+     "ref": "19:14",
+     "contiene": [
+      "delante del ciego no pondrás tropiezo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tropiezo",
+    "un tropiezo",
+    "tropiezos",
+    "ningun tropiezo"
+   ],
+   "mostrar": "Tropiezo"
+  },
+  {
+   "id": "LV19-F11",
+   "dif": "facil",
+   "ref": "Lv 19:15",
+   "pregunta": "¿Cómo debe juzgar el israelita a su prójimo?",
+   "explicacion": "Sin inclinarse a favor de nadie.",
+   "verificar": [
+    {
+     "ref": "19:15",
+     "contiene": [
+      "con justicia juzgarás a tu prójimo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "con justicia",
+    "justicia",
+    "justamente"
+   ],
+   "mostrar": "Con justicia"
+  },
+  {
+   "id": "LV19-F12",
+   "dif": "facil",
+   "ref": "Lv 19:16",
+   "pregunta": "¿Cómo no se debe andar entre el pueblo?",
+   "explicacion": "La lengua también hace daño.",
+   "verificar": [
+    {
+     "ref": "19:16",
+     "contiene": [
+      "No andarás chismeando entre tu pueblo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Chismeando",
+    "Mendigando",
+    "Presumiendo",
+    "Regateando"
+   ]
+  },
+  {
+   "id": "LV19-F13",
+   "dif": "facil",
+   "ref": "Lv 19:17",
+   "pregunta": "¿Dónde no debe aborrecer el israelita a su hermano?",
+   "explicacion": "La ley alcanza también lo que no se ve.",
+   "verificar": [
+    {
+     "ref": "19:17",
+     "contiene": [
+      "No aborrecerás a tu hermano en tu corazón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "en su corazon",
+    "corazon",
+    "en el corazon",
+    "el corazon",
+    "su corazon"
+   ],
+   "mostrar": "En su corazón"
+  },
+  {
+   "id": "LV19-F14",
+   "dif": "facil",
+   "ref": "Lv 19:18",
+   "pregunta": "¿Cómo se debe amar al prójimo?",
+   "explicacion": "Va unido a la orden de no vengarse.",
+   "verificar": [
+    {
+     "ref": "19:18",
+     "contiene": [
+      "amarás a tu prójimo como a ti mismo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como a uno mismo",
+    "Como a un padre",
+    "Como a un rey",
+    "Como a un hijo"
+   ]
+  },
+  {
+   "id": "LV19-F15",
+   "dif": "facil",
+   "ref": "Lv 19:23",
+   "pregunta": "¿Cuántos años no se comería el fruto de los árboles recién plantados?",
+   "explicacion": "Se contaban tras plantar en la tierra prometida.",
+   "verificar": [
+    {
+     "ref": "19:23",
+     "contiene": [
+      "tres años os será incircunciso; su fruto no se comerá"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tres",
+    "3",
+    "tres anos",
+    "3 anos"
+   ],
+   "mostrar": "Tres años"
+  },
+  {
+   "id": "LV19-F16",
+   "dif": "facil",
+   "ref": "Lv 19:28",
+   "pregunta": "¿Qué no debían hacerse los israelitas en el cuerpo por un muerto?",
+   "explicacion": "También se prohíbe imprimirse señales.",
+   "verificar": [
+    {
+     "ref": "19:28",
+     "contiene": [
+      "no haréis rasguños en vuestro cuerpo por un muerto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Rasguños",
+    "Vendajes",
+    "Lavados",
+    "Unciones"
+   ]
+  },
+  {
+   "id": "LV19-F17",
+   "dif": "facil",
+   "ref": "Lv 19:31",
+   "pregunta": "Además de a los adivinos, ¿a quiénes no debían volverse ni consultar?",
+   "explicacion": "Consultarlos contaminaba.",
+   "verificar": [
+    {
+     "ref": "19:31",
+     "contiene": [
+      "No os volváis a los encantadores ni a los adivinos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los encantadores",
+    "A los ancianos",
+    "A los sacerdotes",
+    "A los escribas"
+   ]
+  },
+  {
+   "id": "LV19-F18",
+   "dif": "facil",
+   "ref": "Lv 19:32",
+   "pregunta": "¿Delante de qué debía levantarse el israelita?",
+   "explicacion": "Era una muestra de respeto a los mayores.",
+   "verificar": [
+    {
+     "ref": "19:32",
+     "contiene": [
+      "Delante de las canas te levantarás"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De las canas",
+    "De las banderas",
+    "De las coronas",
+    "De las ofrendas"
+   ]
+  },
+  {
+   "id": "LV19-F19",
+   "dif": "facil",
+   "ref": "Lv 19:34",
+   "pregunta": "¿A quién debían tratar los israelitas como a un natural?",
+   "explicacion": "Tampoco podían oprimirlo.",
+   "verificar": [
+    {
+     "ref": "19:34",
+     "contiene": [
+      "Como a un natural de vosotros tendréis al extranjero"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "al extranjero",
+    "extranjero",
+    "el extranjero",
+    "extranjeros",
+    "a los extranjeros",
+    "los extranjeros"
+   ],
+   "mostrar": "Al extranjero"
+  },
+  {
+   "id": "LV19-F20",
+   "dif": "facil",
+   "ref": "Lv 19:34",
+   "pregunta": "¿En qué tierra habían sido extranjeros los israelitas?",
+   "explicacion": "Ese recuerdo debía cambiar su trato a otros.",
+   "verificar": [
+    {
+     "ref": "19:34",
+     "contiene": [
+      "porque extranjeros fuisteis en la tierra de Egipto"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "egipto",
+    "en egipto",
+    "la tierra de egipto",
+    "en la tierra de egipto"
+   ],
+   "mostrar": "En Egipto"
+  },
+  {
+   "id": "LV19-F21",
+   "dif": "facil",
+   "ref": "Lv 19:36",
+   "pregunta": "¿Cómo debían ser las balanzas y las pesas?",
+   "explicacion": "Y también todas las medidas.",
+   "verificar": [
+    {
+     "ref": "19:36",
+     "contiene": [
+      "Balanzas justas, pesas justas y medidas justas tendréis"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "justas",
+    "justa"
+   ],
+   "mostrar": "Justas"
+  },
+  {
+   "id": "LV19-D01",
+   "dif": "dificil",
+   "ref": "Lv 19:2",
+   "pregunta": "¿A quiénes debía hablar Moisés al dar las leyes de Levítico 19?",
+   "explicacion": "Nadie en Israel quedaba fuera.",
+   "verificar": [
+    {
+     "ref": "19:2",
+     "contiene": [
+      "Habla a toda la congregación de los hijos de Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A toda la congregación",
+    "Solo a los levitas",
+    "Solo a los ancianos",
+    "Solo a los hijos de Aarón"
+   ]
+  },
+  {
+   "id": "LV19-D02",
+   "dif": "dificil",
+   "ref": "Lv 19:4",
+   "pregunta": "¿De qué clase son los dioses que se prohíbe hacer en Levítico 19?",
+   "explicacion": "Se hacían derritiendo metal.",
+   "verificar": [
+    {
+     "ref": "19:4",
+     "contiene": [
+      "ni haréis para vosotros dioses de fundición"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "de fundicion",
+    "fundicion",
+    "dioses de fundicion",
+    "fundidos"
+   ],
+   "mostrar": "De fundición"
+  },
+  {
+   "id": "LV19-D03",
+   "dif": "dificil",
+   "ref": "Lv 19:6",
+   "pregunta": "¿Cuándo se podía comer la ofrenda de paz, además del día en que se ofrecía?",
+   "explicacion": "Después de ese plazo ya no era acepta.",
+   "verificar": [
+    {
+     "ref": "19:6",
+     "contiene": [
+      "Será comido el día que lo ofreciereis, y el día siguiente"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "el dia siguiente",
+    "dia siguiente",
+    "al dia siguiente",
+    "siguiente",
+    "el siguiente",
+    "el segundo dia",
+    "segundo dia",
+    "al siguiente"
+   ],
+   "mostrar": "El día siguiente"
+  },
+  {
+   "id": "LV19-D04",
+   "dif": "dificil",
+   "ref": "Lv 19:8",
+   "pregunta": "¿Por qué llevaría su delito quien comiera la ofrenda de paz al tercer día?",
+   "explicacion": "El plazo formaba parte de la ley de la ofrenda.",
+   "verificar": [
+    {
+     "ref": "19:8",
+     "contiene": [
+      "llevará su delito, por cuanto profanó lo santo de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por profanar lo santo de Jehová",
+    "Por robar la parte del sacerdote",
+    "Por negar su ración al pobre",
+    "Por quebrar un voto a su padre"
+   ]
+  },
+  {
+   "id": "LV19-D05",
+   "dif": "dificil",
+   "ref": "Lv 19:12",
+   "pregunta": "¿Qué profana quien jura falsamente?",
+   "explicacion": "La mentira se agrava al ponerlo por testigo.",
+   "verificar": [
+    {
+     "ref": "19:12",
+     "contiene": [
+      "no juraréis falsamente por mi nombre, profanando así el nombre de tu Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El nombre de su Dios",
+    "El altar del holocausto",
+    "La memoria de sus padres",
+    "La tierra de su heredad"
+   ]
+  },
+  {
+   "id": "LV19-D06",
+   "dif": "dificil",
+   "ref": "Lv 19:13",
+   "pregunta": "¿Hasta cuándo no se podía retener en casa la paga de un trabajador?",
+   "explicacion": "La paga no debía pasar la noche en casa del amo.",
+   "verificar": [
+    {
+     "ref": "19:13",
+     "contiene": [
+      "en tu casa hasta la mañana"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hasta la mañana",
+    "Hasta la luna nueva",
+    "Hasta la siega",
+    "Hasta el séptimo día"
+   ]
+  },
+  {
+   "id": "LV19-D07",
+   "dif": "dificil",
+   "ref": "Lv 19:15",
+   "pregunta": "En el juicio no se debe favorecer al pobre. ¿Y a quién no se debe complacer?",
+   "explicacion": "Ni la pobreza ni el poder deben torcer la sentencia.",
+   "verificar": [
+    {
+     "ref": "19:15",
+     "contiene": [
+      "ni favoreciendo al pobre ni complaciendo al grande"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "al grande",
+    "grande",
+    "el grande",
+    "a los grandes",
+    "los grandes"
+   ],
+   "mostrar": "Al grande"
+  },
+  {
+   "id": "LV19-D08",
+   "dif": "dificil",
+   "ref": "Lv 19:16",
+   "pregunta": "¿Contra qué del prójimo se prohíbe atentar?",
+   "explicacion": "Es el mandato que sigue al de los chismes.",
+   "verificar": [
+    {
+     "ref": "19:16",
+     "contiene": [
+      "No atentarás contra la vida de tu prójimo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Contra su vida",
+    "Contra su viña",
+    "Contra su ganado",
+    "Contra su herencia"
+   ]
+  },
+  {
+   "id": "LV19-D09",
+   "dif": "dificil",
+   "ref": "Lv 19:17",
+   "pregunta": "¿Qué se debe hacer con el prójimo para no participar de su pecado?",
+   "explicacion": "Se pide hablar en vez de aborrecer.",
+   "verificar": [
+    {
+     "ref": "19:17",
+     "contiene": [
+      "razonarás con tu prójimo, para que no participes de su pecado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Razonar con él",
+    "Apartarse de él",
+    "Orar por él",
+    "Acusarlo ante el juez"
+   ]
+  },
+  {
+   "id": "LV19-D10",
+   "dif": "dificil",
+   "ref": "Lv 19:18",
+   "pregunta": "¿Qué no se debe guardar a los hijos del propio pueblo?",
+   "explicacion": "Tampoco se permite la venganza.",
+   "verificar": [
+    {
+     "ref": "19:18",
+     "contiene": [
+      "ni guardarás rencor a los hijos de tu pueblo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "rencor",
+    "el rencor"
+   ],
+   "mostrar": "Rencor"
+  },
+  {
+   "id": "LV19-D11",
+   "dif": "dificil",
+   "ref": "Lv 19:19",
+   "pregunta": "¿Qué se prohíbe en los vestidos?",
+   "explicacion": "Con el campo y el ganado hay leyes parecidas.",
+   "verificar": [
+    {
+     "ref": "19:19",
+     "contiene": [
+      "no te pondrás vestidos con mezcla de hilos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La mezcla de hilos",
+    "El color púrpura",
+    "El bordado de oro",
+    "La lana sin teñir"
+   ]
+  },
+  {
+   "id": "LV19-D12",
+   "dif": "dificil",
+   "ref": "Lv 19:21",
+   "pregunta": "¿Qué animal traía en expiación por su culpa el hombre que pecaba con una sierva desposada?",
+   "explicacion": "Con él lo reconciliaba el sacerdote.",
+   "verificar": [
+    {
+     "ref": "19:21",
+     "contiene": [
+      "un carnero en expiación por su culpa"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "un carnero",
+    "carnero",
+    "el carnero"
+   ],
+   "mostrar": "Un carnero"
+  },
+  {
+   "id": "LV19-D13",
+   "dif": "dificil",
+   "ref": "Lv 19:23",
+   "pregunta": "¿Cómo debían considerar lo primero del fruto de los árboles plantados?",
+   "explicacion": "Por eso no se comía.",
+   "verificar": [
+    {
+     "ref": "19:23",
+     "contiene": [
+      "consideraréis como incircunciso lo primero de su fruto"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "incircunciso",
+    "como incircunciso"
+   ],
+   "mostrar": "Como incircunciso"
+  },
+  {
+   "id": "LV19-D14",
+   "dif": "dificil",
+   "ref": "Lv 19:24",
+   "pregunta": "¿En qué año se consagraba en alabanzas todo el fruto de los árboles?",
+   "explicacion": "Ese año el fruto era para Jehová.",
+   "verificar": [
+    {
+     "ref": "19:24",
+     "contiene": [
+      "el cuarto año todo su fruto será consagrado en alabanzas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cuarto",
+    "el cuarto",
+    "cuarto ano",
+    "el cuarto ano",
+    "en el cuarto ano",
+    "en el cuarto",
+    "4",
+    "ano 4",
+    "ano cuatro",
+    "cuatro",
+    "el ano cuarto"
+   ],
+   "mostrar": "En el cuarto año"
+  },
+  {
+   "id": "LV19-D15",
+   "dif": "dificil",
+   "ref": "Lv 19:25",
+   "pregunta": "¿En qué año podían por fin comer el fruto de los árboles plantados?",
+   "explicacion": "Dios promete hacer crecer su fruto.",
+   "verificar": [
+    {
+     "ref": "19:25",
+     "contiene": [
+      "al quinto año comeréis el fruto de él"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "quinto",
+    "el quinto",
+    "quinto ano",
+    "el quinto ano",
+    "en el quinto ano",
+    "al quinto ano",
+    "al quinto",
+    "en el quinto",
+    "5",
+    "ano 5",
+    "ano cinco",
+    "cinco",
+    "el ano quinto"
+   ],
+   "mostrar": "En el quinto año"
+  },
+  {
+   "id": "LV19-D16",
+   "dif": "dificil",
+   "ref": "Lv 19:26",
+   "pregunta": "¿Con qué no se debía comer cosa alguna?",
+   "explicacion": "La misma ley aparece en otros lugares de Levítico.",
+   "verificar": [
+    {
+     "ref": "19:26",
+     "contiene": [
+      "No comeréis cosa alguna con sangre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con sangre",
+    "Con miel",
+    "Con vinagre",
+    "Con levadura"
+   ]
+  },
+  {
+   "id": "LV19-D17",
+   "dif": "dificil",
+   "ref": "Lv 19:26",
+   "pregunta": "¿Qué no debían ser los israelitas, además de adivinos?",
+   "explicacion": "Eran quienes interpretaban presagios.",
+   "verificar": [
+    {
+     "ref": "19:26",
+     "contiene": [
+      "No seréis agoreros, ni adivinos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "agoreros",
+    "agorero"
+   ],
+   "mostrar": "Agoreros"
+  },
+  {
+   "id": "LV19-D18",
+   "dif": "dificil",
+   "ref": "Lv 19:27",
+   "pregunta": "¿Qué se prohíbe hacer en la cabeza?",
+   "explicacion": "El mismo versículo protege también la barba.",
+   "verificar": [
+    {
+     "ref": "19:27",
+     "contiene": [
+      "No haréis tonsura en vuestras cabezas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tonsura",
+    "Trenzas",
+    "Coronas",
+    "Nudos"
+   ]
+  },
+  {
+   "id": "LV19-D19",
+   "dif": "dificil",
+   "ref": "Lv 19:27",
+   "pregunta": "¿Qué parte de la barba no se debía dañar?",
+   "explicacion": "Es una ley sobre el aspecto exterior.",
+   "verificar": [
+    {
+     "ref": "19:27",
+     "contiene": [
+      "ni dañaréis la punta de vuestra barba"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "la punta",
+    "punta",
+    "las puntas",
+    "puntas",
+    "la punta de la barba"
+   ],
+   "mostrar": "La punta"
+  },
+  {
+   "id": "LV19-D20",
+   "dif": "dificil",
+   "ref": "Lv 19:30",
+   "pregunta": "¿Qué lugar debían tener en reverencia los israelitas?",
+   "explicacion": "Se manda junto con guardar los días de reposo.",
+   "verificar": [
+    {
+     "ref": "19:30",
+     "contiene": [
+      "mi santuario tendréis en reverencia"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "el santuario",
+    "santuario",
+    "su santuario",
+    "el santuario de jehova",
+    "al santuario"
+   ],
+   "mostrar": "El santuario"
+  },
+  {
+   "id": "LV19-D21",
+   "dif": "dificil",
+   "ref": "Lv 19:32",
+   "pregunta": "¿Qué se debe honrar del anciano?",
+   "explicacion": "Va unido al temor de Dios.",
+   "verificar": [
+    {
+     "ref": "19:32",
+     "contiene": [
+      "honrarás el rostro del anciano"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El rostro",
+    "El oficio",
+    "El linaje",
+    "El sepulcro"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,982 @@
+{
+ "libro": "Levítico",
+ "nivel": "Levítico 16",
+ "titulo": "El día de la expiación",
+ "capitulos": [
+  16
+ ],
+ "preguntas": [
+  {
+   "id": "LV16-F01",
+   "dif": "facil",
+   "ref": "Lv 16:1",
+   "pregunta": "¿Tras la muerte de quiénes dio Jehová a Moisés las normas del día de la expiación?",
+   "explicacion": "Murieron al acercarse delante de Jehová.",
+   "verificar": [
+    {
+     "ref": "16:1",
+     "contiene": [
+      "después de la muerte de los dos hijos de Aarón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De los dos hijos de Aarón",
+    "De los dos hijos de Moisés",
+    "De los ancianos de Israel",
+    "De los primogénitos de Egipto"
+   ]
+  },
+  {
+   "id": "LV16-F02",
+   "dif": "facil",
+   "ref": "Lv 16:2",
+   "pregunta": "¿A quién debe decir Moisés que no entre en todo tiempo en el santuario?",
+   "explicacion": "Desobedecer podía costarle la vida.",
+   "verificar": [
+    {
+     "ref": "16:2",
+     "contiene": [
+      "Di a Aarón tu hermano, que no en todo tiempo entre en el santuario"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "aaron",
+    "a aaron",
+    "a su hermano aaron",
+    "su hermano aaron",
+    "aaron su hermano"
+   ],
+   "mostrar": "A Aarón"
+  },
+  {
+   "id": "LV16-F03",
+   "dif": "facil",
+   "ref": "Lv 16:2",
+   "pregunta": "¿En qué dice Jehová que aparecerá sobre el propiciatorio?",
+   "explicacion": "Por eso no se puede entrar en cualquier momento.",
+   "verificar": [
+    {
+     "ref": "16:2",
+     "contiene": [
+      "yo apareceré en la nube sobre el propiciatorio"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "nube",
+    "la nube",
+    "en la nube",
+    "en una nube",
+    "una nube"
+   ],
+   "mostrar": "En la nube"
+  },
+  {
+   "id": "LV16-F04",
+   "dif": "facil",
+   "ref": "Lv 16:4",
+   "pregunta": "¿De qué material son las santas vestiduras con que Aarón entra en el santuario?",
+   "explicacion": "Se las pone para hacer la expiación.",
+   "verificar": [
+    {
+     "ref": "16:4",
+     "contiene": [
+      "Se vestirá la túnica santa de lino"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "lino",
+    "de lino",
+    "el lino"
+   ],
+   "mostrar": "De lino"
+  },
+  {
+   "id": "LV16-F05",
+   "dif": "facil",
+   "ref": "Lv 16:5",
+   "pregunta": "¿De quién toma Aarón los dos machos cabríos para expiación?",
+   "explicacion": "También recibe de ella un carnero.",
+   "verificar": [
+    {
+     "ref": "16:5",
+     "contiene": [
+      "de la congregación de los hijos de Israel tomará dos machos cabríos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De la congregación de Israel",
+    "De su propio rebaño",
+    "De los hijos de Leví",
+    "De los extranjeros"
+   ]
+  },
+  {
+   "id": "LV16-F06",
+   "dif": "facil",
+   "ref": "Lv 16:6",
+   "pregunta": "¿Por quiénes hace Aarón la reconciliación con el becerro?",
+   "explicacion": "Ese becerro es suyo.",
+   "verificar": [
+    {
+     "ref": "16:6",
+     "contiene": [
+      "hará la reconciliación por sí y por su casa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por sí y por su casa",
+    "Por Moisés y sus hijos",
+    "Por los ancianos del pueblo",
+    "Por los reyes de Israel"
+   ]
+  },
+  {
+   "id": "LV16-F07",
+   "dif": "facil",
+   "ref": "Lv 16:7",
+   "pregunta": "¿Dónde presenta Aarón los dos machos cabríos delante de Jehová?",
+   "explicacion": "Después se decide el destino de cada uno.",
+   "verificar": [
+    {
+     "ref": "16:7",
+     "contiene": [
+      "los presentará delante de Jehová, a la puerta del tabernáculo de reunión"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A la puerta del tabernáculo",
+    "Detrás del velo",
+    "A la entrada del campamento",
+    "Al pie del monte Sinaí"
+   ]
+  },
+  {
+   "id": "LV16-F08",
+   "dif": "facil",
+   "ref": "Lv 16:8",
+   "pregunta": "Sobre los machos cabríos, una suerte es por Jehová, ¿y la otra por quién?",
+   "explicacion": "Cada macho cabrío recibe un destino distinto.",
+   "verificar": [
+    {
+     "ref": "16:8",
+     "contiene": [
+      "una suerte por Jehová, y otra suerte por Azazel"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "azazel",
+    "por azazel",
+    "para azazel"
+   ],
+   "mostrar": "Azazel"
+  },
+  {
+   "id": "LV16-F09",
+   "dif": "facil",
+   "ref": "Lv 16:9",
+   "pregunta": "¿Qué se hace con el macho cabrío sobre el que cae la suerte por Jehová?",
+   "explicacion": "Al otro lo presentan vivo.",
+   "verificar": [
+    {
+     "ref": "16:9",
+     "contiene": [
+      "la suerte por Jehová, y lo ofrecerá en expiación"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se ofrece en expiación",
+    "Se entrega a los pobres",
+    "Se guarda para otro año",
+    "Se devuelve al rebaño"
+   ]
+  },
+  {
+   "id": "LV16-F10",
+   "dif": "facil",
+   "ref": "Lv 16:10",
+   "pregunta": "¿Adónde se envía el macho cabrío vivo?",
+   "explicacion": "Antes se hace sobre él la reconciliación.",
+   "verificar": [
+    {
+     "ref": "16:10",
+     "contiene": [
+      "para enviarlo a Azazel al desierto"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "al desierto",
+    "a azazel",
+    "azazel",
+    "a azazel al desierto",
+    "por el desierto",
+    "desierto",
+    "el desierto",
+    "a tierra inhabitada",
+    "tierra inhabitada",
+    "a una tierra inhabitada"
+   ],
+   "mostrar": "Al desierto"
+  },
+  {
+   "id": "LV16-F11",
+   "dif": "facil",
+   "ref": "Lv 16:12",
+   "pregunta": "¿Qué objeto lleva Aarón lleno de brasas detrás del velo?",
+   "explicacion": "También lleva los puños llenos.",
+   "verificar": [
+    {
+     "ref": "16:12",
+     "contiene": [
+      "tomará un incensario lleno de brasas de fuego"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "incensario",
+    "un incensario",
+    "el incensario"
+   ],
+   "mostrar": "Un incensario"
+  },
+  {
+   "id": "LV16-F12",
+   "dif": "facil",
+   "ref": "Lv 16:15",
+   "pregunta": "¿Por el pecado de quién se degüella uno de los machos cabríos?",
+   "explicacion": "Su sangre se lleva detrás del velo.",
+   "verificar": [
+    {
+     "ref": "16:15",
+     "contiene": [
+      "degollará el macho cabrío en expiación por el pecado del pueblo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Del pueblo",
+    "De Aarón",
+    "De Moisés",
+    "De los hijos de Aarón"
+   ]
+  },
+  {
+   "id": "LV16-F13",
+   "dif": "facil",
+   "ref": "Lv 16:17",
+   "pregunta": "¿Quién puede estar en el tabernáculo de reunión mientras Aarón hace la expiación en el santuario?",
+   "explicacion": "La norma dura hasta que él salga.",
+   "verificar": [
+    {
+     "ref": "16:17",
+     "contiene": [
+      "Ningún hombre estará en el tabernáculo de reunión"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ningún hombre",
+    "Solo Moisés",
+    "Solo sus hijos",
+    "Solo los ancianos"
+   ]
+  },
+  {
+   "id": "LV16-F14",
+   "dif": "facil",
+   "ref": "Lv 16:21",
+   "pregunta": "¿Qué pone Aarón sobre la cabeza del macho cabrío vivo?",
+   "explicacion": "Así lo prepara antes de enviarlo.",
+   "verificar": [
+    {
+     "ref": "16:21",
+     "contiene": [
+      "pondrá Aarón sus dos manos sobre la cabeza del macho cabrío vivo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sus dos manos",
+    "Un cinto de lana",
+    "Aceite de la unción",
+    "Ceniza del altar"
+   ]
+  },
+  {
+   "id": "LV16-F15",
+   "dif": "facil",
+   "ref": "Lv 16:21",
+   "pregunta": "¿Qué hace Aarón con las iniquidades de los hijos de Israel ante el macho cabrío vivo?",
+   "explicacion": "También nombra sus rebeliones y sus pecados.",
+   "verificar": [
+    {
+     "ref": "16:21",
+     "contiene": [
+      "confesará sobre él todas las iniquidades de los hijos de Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las confiesa",
+    "Las escribe",
+    "Las cuenta",
+    "Las calla"
+   ]
+  },
+  {
+   "id": "LV16-F16",
+   "dif": "facil",
+   "ref": "Lv 16:27",
+   "pregunta": "¿Dónde se queman los animales inmolados por el pecado cuya sangre fue llevada al santuario?",
+   "explicacion": "Se quema su cuerpo en el fuego.",
+   "verificar": [
+    {
+     "ref": "16:27",
+     "contiene": [
+      "sacarán fuera del campamento el becerro y el macho cabrío"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Fuera del campamento",
+    "Detrás del velo",
+    "A la puerta del tabernáculo",
+    "Junto a la tienda de Aarón"
+   ]
+  },
+  {
+   "id": "LV16-F17",
+   "dif": "facil",
+   "ref": "Lv 16:29",
+   "pregunta": "¿En qué mes es el día de la expiación?",
+   "explicacion": "Es un estatuto perpetuo para Israel.",
+   "verificar": [
+    {
+     "ref": "16:29",
+     "contiene": [
+      "En el mes séptimo, a los diez días del mes"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "septimo",
+    "el septimo",
+    "en el septimo",
+    "mes septimo",
+    "septimo mes",
+    "el septimo mes",
+    "el mes septimo",
+    "en el mes septimo",
+    "en el septimo mes",
+    "7",
+    "siete"
+   ],
+   "mostrar": "El séptimo"
+  },
+  {
+   "id": "LV16-F18",
+   "dif": "facil",
+   "ref": "Lv 16:29",
+   "pregunta": "¿Qué obra pueden hacer los israelitas el día de la expiación?",
+   "explicacion": "Es un día de reposo.",
+   "verificar": [
+    {
+     "ref": "16:29",
+     "contiene": [
+      "y ninguna obra haréis"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ninguna",
+    "Solo la del campo",
+    "Solo la de la casa",
+    "Solo la de la mañana"
+   ]
+  },
+  {
+   "id": "LV16-F19",
+   "dif": "facil",
+   "ref": "Lv 16:30",
+   "pregunta": "¿De qué quedan limpios los israelitas en el día de la expiación?",
+   "explicacion": "Es así delante de Jehová.",
+   "verificar": [
+    {
+     "ref": "16:30",
+     "contiene": [
+      "seréis limpios de todos vuestros pecados delante de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De todos sus pecados",
+    "De todas sus deudas",
+    "De todas sus enfermedades",
+    "De todos sus votos"
+   ]
+  },
+  {
+   "id": "LV16-F20",
+   "dif": "facil",
+   "ref": "Lv 16:31",
+   "pregunta": "¿Qué deben afligir los israelitas el día de la expiación?",
+   "explicacion": "El mandato aparece dos veces en el capítulo.",
+   "verificar": [
+    {
+     "ref": "16:31",
+     "contiene": [
+      "y afligiréis vuestras almas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "almas",
+    "sus almas",
+    "las almas",
+    "alma",
+    "su alma",
+    "el alma"
+   ],
+   "mostrar": "Sus almas"
+  },
+  {
+   "id": "LV16-F21",
+   "dif": "facil",
+   "ref": "Lv 16:34",
+   "pregunta": "¿Cada cuánto se hace la expiación por todos los pecados de Israel?",
+   "explicacion": "Queda como estatuto perpetuo.",
+   "verificar": [
+    {
+     "ref": "16:34",
+     "contiene": [
+      "para hacer expiación una vez al año"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Una vez al año",
+    "Una vez al mes",
+    "Una vez por semana",
+    "Una vez cada siete años"
+   ]
+  },
+  {
+   "id": "LV16-D01",
+   "dif": "dificil",
+   "ref": "Lv 16:2",
+   "pregunta": "¿Sobre qué está el propiciatorio?",
+   "explicacion": "Se encuentra detrás del velo.",
+   "verificar": [
+    {
+     "ref": "16:2",
+     "contiene": [
+      "delante del propiciatorio que está sobre el arca"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "arca",
+    "el arca",
+    "sobre el arca",
+    "en el arca",
+    "testimonio",
+    "el testimonio",
+    "sobre el testimonio",
+    "arca del testimonio",
+    "el arca del testimonio",
+    "sobre el arca del testimonio"
+   ],
+   "mostrar": "Sobre el arca"
+  },
+  {
+   "id": "LV16-D02",
+   "dif": "dificil",
+   "ref": "Lv 16:3",
+   "pregunta": "¿Para qué lleva Aarón un carnero al entrar en el santuario?",
+   "explicacion": "El becerro tiene otro propósito.",
+   "verificar": [
+    {
+     "ref": "16:3",
+     "contiene": [
+      "y un carnero para holocausto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para holocausto",
+    "Para ofrenda de paz",
+    "Para comida de sus hijos",
+    "Para ofrenda mecida"
+   ]
+  },
+  {
+   "id": "LV16-D03",
+   "dif": "dificil",
+   "ref": "Lv 16:4",
+   "pregunta": "¿Qué hace Aarón antes de ponerse las santas vestiduras?",
+   "explicacion": "Al quitárselas volverá a hacerlo.",
+   "verificar": [
+    {
+     "ref": "16:4",
+     "contiene": [
+      "con ellas se ha de vestir después de lavar su cuerpo con agua"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lava su cuerpo con agua",
+    "Unge su cabeza con aceite",
+    "Rae todo su pelo",
+    "Enciende las lámparas"
+   ]
+  },
+  {
+   "id": "LV16-D04",
+   "dif": "dificil",
+   "ref": "Lv 16:4",
+   "pregunta": "Además de la túnica, los calzoncillos y el cinto, ¿qué prenda usa Aarón para entrar en el santuario?",
+   "explicacion": "Es del mismo material que las demás.",
+   "verificar": [
+    {
+     "ref": "16:4",
+     "contiene": [
+      "y con la mitra de lino se cubrirá"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "mitra",
+    "la mitra",
+    "una mitra"
+   ],
+   "mostrar": "La mitra"
+  },
+  {
+   "id": "LV16-D05",
+   "dif": "dificil",
+   "ref": "Lv 16:12",
+   "pregunta": "¿De dónde toma Aarón las brasas de fuego que lleva detrás del velo?",
+   "explicacion": "Está delante de Jehová.",
+   "verificar": [
+    {
+     "ref": "16:12",
+     "contiene": [
+      "brasas de fuego del altar de delante de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Del altar",
+    "Del candelero",
+    "Del horno",
+    "Del hogar de su tienda"
+   ]
+  },
+  {
+   "id": "LV16-D06",
+   "dif": "dificil",
+   "ref": "Lv 16:12",
+   "pregunta": "¿De qué lleva Aarón llenos los puños cuando va detrás del velo?",
+   "explicacion": "Lo echará sobre las brasas.",
+   "verificar": [
+    {
+     "ref": "16:12",
+     "contiene": [
+      "y sus puños llenos del perfume aromático molido"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De perfume aromático molido",
+    "De flor de harina amasada",
+    "De ceniza del altar",
+    "De sal de la ofrenda"
+   ]
+  },
+  {
+   "id": "LV16-D07",
+   "dif": "dificil",
+   "ref": "Lv 16:13",
+   "pregunta": "¿Qué debe quedar cubierto detrás del velo para que Aarón no muera?",
+   "explicacion": "Aarón se ocupa de ello antes de rociar la sangre.",
+   "verificar": [
+    {
+     "ref": "16:13",
+     "contiene": [
+      "la nube del perfume cubrirá el propiciatorio"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El propiciatorio",
+    "El altar",
+    "El candelero",
+    "La mesa"
+   ]
+  },
+  {
+   "id": "LV16-D08",
+   "dif": "dificil",
+   "ref": "Lv 16:14",
+   "pregunta": "¿Con qué rocía Aarón la sangre del becerro hacia el propiciatorio?",
+   "explicacion": "Después hará lo mismo con otra sangre.",
+   "verificar": [
+    {
+     "ref": "16:14",
+     "contiene": [
+      "tomará luego de la sangre del becerro, y la rociará con su dedo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con su dedo",
+    "Con un hisopo",
+    "Con un tazón",
+    "Con un paño"
+   ]
+  },
+  {
+   "id": "LV16-D09",
+   "dif": "dificil",
+   "ref": "Lv 16:14",
+   "pregunta": "¿Hacia qué lado del propiciatorio rocía Aarón la sangre del becerro?",
+   "explicacion": "Lo hace estando detrás del velo.",
+   "verificar": [
+    {
+     "ref": "16:14",
+     "contiene": [
+      "hacia el propiciatorio al lado oriental"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hacia el oriental",
+    "Hacia el occidental",
+    "Hacia el del norte",
+    "Hacia el del sur"
+   ]
+  },
+  {
+   "id": "LV16-D10",
+   "dif": "dificil",
+   "ref": "Lv 16:14",
+   "pregunta": "¿Cuántas veces esparce Aarón la sangre del becerro hacia el propiciatorio?",
+   "explicacion": "El mismo número se repite después en el altar.",
+   "verificar": [
+    {
+     "ref": "16:14",
+     "contiene": [
+      "esparcirá con su dedo siete veces de aquella sangre"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "siete",
+    "7",
+    "siete veces",
+    "7 veces"
+   ],
+   "mostrar": "Siete"
+  },
+  {
+   "id": "LV16-D11",
+   "dif": "dificil",
+   "ref": "Lv 16:16",
+   "pregunta": "¿A causa de qué hay que purificar el santuario?",
+   "explicacion": "También se citan rebeliones y pecados.",
+   "verificar": [
+    {
+     "ref": "16:16",
+     "contiene": [
+      "purificará el santuario, a causa de las impurezas de los hijos de Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De las impurezas de Israel",
+    "De la entrada de extranjeros",
+    "De una plaga de lepra",
+    "Del humo de los sacrificios"
+   ]
+  },
+  {
+   "id": "LV16-D12",
+   "dif": "dificil",
+   "ref": "Lv 16:18",
+   "pregunta": "¿En qué parte del altar pone Aarón la sangre al expiarlo?",
+   "explicacion": "La pone alrededor.",
+   "verificar": [
+    {
+     "ref": "16:18",
+     "contiene": [
+      "y la pondrá sobre los cuernos del altar alrededor"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cuernos",
+    "los cuernos",
+    "en los cuernos",
+    "sobre los cuernos",
+    "los cuernos del altar",
+    "en los cuernos del altar",
+    "sobre los cuernos del altar"
+   ],
+   "mostrar": "En los cuernos"
+  },
+  {
+   "id": "LV16-D13",
+   "dif": "dificil",
+   "ref": "Lv 16:18",
+   "pregunta": "¿De qué animales es la sangre que Aarón pone en el altar para expiarlo?",
+   "explicacion": "Es sangre de los sacrificios por el pecado.",
+   "verificar": [
+    {
+     "ref": "16:18",
+     "contiene": [
+      "tomará de la sangre del becerro y de la sangre del macho cabrío"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Del becerro y del macho cabrío",
+    "Del becerro y del carnero",
+    "De los dos carneros",
+    "De los dos machos cabríos"
+   ]
+  },
+  {
+   "id": "LV16-D14",
+   "dif": "dificil",
+   "ref": "Lv 16:21",
+   "pregunta": "¿Quién se lleva el macho cabrío vivo?",
+   "explicacion": "Lo hace después de la confesión de los pecados.",
+   "verificar": [
+    {
+     "ref": "16:21",
+     "contiene": [
+      "por mano de un hombre destinado para esto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un hombre destinado para ello",
+    "El propio Aarón",
+    "El hijo mayor de Aarón",
+    "El dueño del animal"
+   ]
+  },
+  {
+   "id": "LV16-D15",
+   "dif": "dificil",
+   "ref": "Lv 16:23",
+   "pregunta": "Acabada la expiación, ¿dónde deja Aarón las vestiduras con que entró en el santuario?",
+   "explicacion": "Luego se pone sus otros vestidos.",
+   "verificar": [
+    {
+     "ref": "16:23",
+     "contiene": [
+      "las vestiduras de lino que había vestido para entrar en el santuario, y las pondrá allí",
+      "vendrá Aarón al tabernáculo de reunión"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el tabernáculo de reunión",
+    "En su propia tienda",
+    "Fuera del campamento",
+    "Al pie del altar"
+   ]
+  },
+  {
+   "id": "LV16-D16",
+   "dif": "dificil",
+   "ref": "Lv 16:25",
+   "pregunta": "¿Qué parte del sacrificio por el pecado quema Aarón en el altar?",
+   "explicacion": "Lo demás no se quema allí.",
+   "verificar": [
+    {
+     "ref": "16:25",
+     "contiene": [
+      "quemará en el altar la grosura del sacrificio por el pecado"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "grosura",
+    "la grosura",
+    "su grosura"
+   ],
+   "mostrar": "La grosura"
+  },
+  {
+   "id": "LV16-D17",
+   "dif": "dificil",
+   "ref": "Lv 16:26",
+   "pregunta": "¿Qué debe hacer el que se llevó el macho cabrío vivo para entrar de nuevo en el campamento?",
+   "explicacion": "Cumplido eso, puede entrar.",
+   "verificar": [
+    {
+     "ref": "16:26",
+     "contiene": [
+      "lavará sus vestidos, lavará también con agua su cuerpo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lavar sus vestidos y su cuerpo",
+    "Esperar hasta el octavo día",
+    "Ofrecer dos tórtolas",
+    "Raerse el pelo y la barba"
+   ]
+  },
+  {
+   "id": "LV16-D18",
+   "dif": "dificil",
+   "ref": "Lv 16:27",
+   "pregunta": "Además de la piel y la carne, ¿qué se quema del becerro y del macho cabrío inmolados?",
+   "explicacion": "El que los quema debe lavarse después.",
+   "verificar": [
+    {
+     "ref": "16:27",
+     "contiene": [
+      "quemarán en el fuego su piel, su carne y su estiércol"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "estiercol",
+    "el estiercol",
+    "su estiercol"
+   ],
+   "mostrar": "El estiércol"
+  },
+  {
+   "id": "LV16-D19",
+   "dif": "dificil",
+   "ref": "Lv 16:29",
+   "pregunta": "¿Qué día del mes es el día de la expiación?",
+   "explicacion": "La fecha queda fijada como estatuto perpetuo.",
+   "verificar": [
+    {
+     "ref": "16:29",
+     "contiene": [
+      "a los diez días del mes"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "diez",
+    "el diez",
+    "10",
+    "el 10",
+    "dia diez",
+    "el dia diez",
+    "dia 10",
+    "el dia 10",
+    "a los diez dias",
+    "decimo",
+    "el decimo",
+    "el decimo dia",
+    "el dia decimo"
+   ],
+   "mostrar": "El día diez"
+  },
+  {
+   "id": "LV16-D20",
+   "dif": "dificil",
+   "ref": "Lv 16:29",
+   "pregunta": "Además del natural, ¿a quién obligan las normas del día de la expiación?",
+   "explicacion": "Se refiere al que mora entre los israelitas.",
+   "verificar": [
+    {
+     "ref": "16:29",
+     "contiene": [
+      "ni el natural ni el extranjero que mora entre vosotros"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "extranjero",
+    "el extranjero",
+    "al extranjero",
+    "a los extranjeros",
+    "los extranjeros",
+    "extranjeros"
+   ],
+   "mostrar": "El extranjero"
+  },
+  {
+   "id": "LV16-D21",
+   "dif": "dificil",
+   "ref": "Lv 16:32",
+   "pregunta": "Según el estatuto perpetuo, ¿qué sacerdote ha de hacer la expiación?",
+   "explicacion": "También debe haber sido ungido.",
+   "verificar": [
+    {
+     "ref": "16:32",
+     "contiene": [
+      "ungido y consagrado para ser sacerdote en lugar de su padre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El consagrado en lugar de su padre",
+    "El de más edad entre todos",
+    "El escogido por el pueblo",
+    "El señalado por las suertes"
+   ]
+  }
+ ]
+}
