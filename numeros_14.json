@@ -1,0 +1,967 @@
+{
+ "libro": "Números",
+ "nivel": "Números 14",
+ "titulo": "El pueblo se niega a entrar",
+ "capitulos": [
+  14
+ ],
+ "preguntas": [
+  {
+   "id": "NM14-F01",
+   "dif": "facil",
+   "ref": "Nm 14:1",
+   "pregunta": "¿Qué hizo el pueblo la noche en que toda la congregación gritó y dio voces?",
+   "explicacion": "Después vinieron las quejas.",
+   "verificar": [
+    {
+     "ref": "14:1",
+     "contiene": [
+      "y el pueblo lloró aquella noche"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lloró",
+    "Ayunó",
+    "Danzó",
+    "Huyó"
+   ]
+  },
+  {
+   "id": "NM14-F02",
+   "dif": "facil",
+   "ref": "Nm 14:4",
+   "pregunta": "¿A qué tierra querían volverse los hijos de Israel?",
+   "explicacion": "Se lo decían el uno al otro.",
+   "verificar": [
+    {
+     "ref": "14:4",
+     "contiene": [
+      "y volvámonos a Egipto"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "egipto",
+    "a egipto",
+    "la tierra de egipto",
+    "a la tierra de egipto"
+   ],
+   "mostrar": "Egipto"
+  },
+  {
+   "id": "NM14-F03",
+   "dif": "facil",
+   "ref": "Nm 14:5",
+   "pregunta": "¿Qué hicieron Moisés y Aarón delante de toda la multitud que se quejaba?",
+   "explicacion": "Lo hicieron a la vista de toda la congregación.",
+   "verificar": [
+    {
+     "ref": "14:5",
+     "contiene": [
+      "Moisés y Aarón se postraron sobre sus rostros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se postraron sobre sus rostros",
+    "Echaron ceniza en sus cabezas",
+    "Tocaron las trompetas de plata",
+    "Levantaron sus varas al cielo"
+   ]
+  },
+  {
+   "id": "NM14-F04",
+   "dif": "facil",
+   "ref": "Nm 14:6",
+   "pregunta": "¿Qué hicieron con sus vestidos dos de los que habían reconocido la tierra?",
+   "explicacion": "Luego hablaron a toda la congregación.",
+   "verificar": [
+    {
+     "ref": "14:6",
+     "contiene": [
+      "que eran de los que habían reconocido la tierra, rompieron sus vestidos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los rompieron",
+    "Los lavaron",
+    "Los quemaron",
+    "Los repartieron"
+   ]
+  },
+  {
+   "id": "NM14-F05",
+   "dif": "facil",
+   "ref": "Nm 14:7",
+   "pregunta": "¿Cómo dijeron que era la tierra dos de los que la habían reconocido?",
+   "explicacion": "Se lo dijeron a toda la congregación.",
+   "verificar": [
+    {
+     "ref": "14:7",
+     "contiene": [
+      "es tierra en gran manera buena"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Muy buena",
+    "Muy seca",
+    "Muy lejana",
+    "Muy pequeña"
+   ]
+  },
+  {
+   "id": "NM14-F06",
+   "dif": "facil",
+   "ref": "Nm 14:9",
+   "pregunta": "¿Como qué comerían los israelitas a los habitantes de la tierra, según los dos que pedían no temerlos?",
+   "explicacion": "Con esa comparación animaban al pueblo.",
+   "verificar": [
+    {
+     "ref": "14:9",
+     "contiene": [
+      "porque nosotros los comeremos como pan"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "pan",
+    "como pan",
+    "como el pan",
+    "el pan"
+   ],
+   "mostrar": "Como pan"
+  },
+  {
+   "id": "NM14-F07",
+   "dif": "facil",
+   "ref": "Nm 14:10",
+   "pregunta": "¿Qué habló de hacer la multitud con los que pedían no temer a los habitantes de la tierra?",
+   "explicacion": "Entonces se mostró la gloria de Jehová.",
+   "verificar": [
+    {
+     "ref": "14:10",
+     "contiene": [
+      "toda la multitud habló de apedrearlos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Apedrearlos",
+    "Quemarlos",
+    "Encarcelarlos",
+    "Venderlos"
+   ]
+  },
+  {
+   "id": "NM14-F08",
+   "dif": "facil",
+   "ref": "Nm 14:10",
+   "pregunta": "¿Dónde se mostró la gloria de Jehová a todos los hijos de Israel?",
+   "explicacion": "Ocurrió cuando la multitud amenazaba a los que la animaban.",
+   "verificar": [
+    {
+     "ref": "14:10",
+     "contiene": [
+      "la gloria de Jehová se mostró en el tabernáculo de reunión"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el tabernáculo de reunión",
+    "En la cumbre del monte",
+    "En las aguas del Mar Rojo",
+    "En la tienda de Moisés"
+   ]
+  },
+  {
+   "id": "NM14-F09",
+   "dif": "facil",
+   "ref": "Nm 14:14",
+   "pregunta": "¿En qué iba Jehová de noche delante del pueblo?",
+   "explicacion": "De día la columna era de nube.",
+   "verificar": [
+    {
+     "ref": "14:14",
+     "contiene": [
+      "y de noche en columna de fuego"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En columna de fuego",
+    "En columna de nube",
+    "En un carro de fuego",
+    "En un viento recio"
+   ]
+  },
+  {
+   "id": "NM14-F10",
+   "dif": "facil",
+   "ref": "Nm 14:19",
+   "pregunta": "¿Según la grandeza de qué pidió Moisés a Jehová que perdonara al pueblo?",
+   "explicacion": "Recordó que lo había perdonado desde Egipto.",
+   "verificar": [
+    {
+     "ref": "14:19",
+     "contiene": [
+      "según la grandeza de tu misericordia"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "misericordia",
+    "su misericordia",
+    "la misericordia",
+    "de su misericordia",
+    "tu misericordia"
+   ],
+   "mostrar": "De su misericordia"
+  },
+  {
+   "id": "NM14-F11",
+   "dif": "facil",
+   "ref": "Nm 14:20",
+   "pregunta": "¿Qué contestó Jehová cuando Moisés le pidió perdón para el pueblo?",
+   "explicacion": "Lo hizo conforme al dicho de Moisés.",
+   "verificar": [
+    {
+     "ref": "14:20",
+     "contiene": [
+      "Yo lo he perdonado conforme a tu dicho"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que lo había perdonado",
+    "Que nunca lo perdonaría",
+    "Que esperara cuarenta días",
+    "Que ofreciera un becerro"
+   ]
+  },
+  {
+   "id": "NM14-F12",
+   "dif": "facil",
+   "ref": "Nm 14:24",
+   "pregunta": "¿En qué siervo suyo dijo Jehová que hubo otro espíritu?",
+   "explicacion": "Había decidido ir en pos de Jehová.",
+   "verificar": [
+    {
+     "ref": "14:24",
+     "contiene": [
+      "a mi siervo Caleb, por cuanto hubo en él otro espíritu"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "caleb",
+    "en caleb",
+    "su siervo caleb",
+    "caleb hijo de jefone"
+   ],
+   "mostrar": "Caleb"
+  },
+  {
+   "id": "NM14-F13",
+   "dif": "facil",
+   "ref": "Nm 14:29",
+   "pregunta": "¿De cuántos años arriba eran los contados que caerían en el desierto por murmurar?",
+   "explicacion": "Eran los que habían murmurado contra Jehová.",
+   "verificar": [
+    {
+     "ref": "14:29",
+     "contiene": [
+      "de veinte años arriba, los cuales han murmurado contra mí"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "20",
+    "veinte",
+    "20 anos",
+    "veinte anos",
+    "de veinte anos",
+    "de 20 anos"
+   ],
+   "mostrar": "Veinte años"
+  },
+  {
+   "id": "NM14-F14",
+   "dif": "facil",
+   "ref": "Nm 14:31",
+   "pregunta": "¿Quiénes conocerían la tierra que despreciaron los que murmuraban?",
+   "explicacion": "Jehová mismo prometió introducirlos.",
+   "verificar": [
+    {
+     "ref": "14:31",
+     "contiene": [
+      "Pero a vuestros niños",
+      "yo los introduciré, y ellos conocerán la tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sus niños",
+    "Sus ancianos",
+    "Sus siervos",
+    "Sus capitanes"
+   ]
+  },
+  {
+   "id": "NM14-F15",
+   "dif": "facil",
+   "ref": "Nm 14:33",
+   "pregunta": "¿Cuántos años andarían pastoreando en el desierto los hijos de los que murmuraron?",
+   "explicacion": "Llevarían las rebeldías de sus padres.",
+   "verificar": [
+    {
+     "ref": "14:33",
+     "contiene": [
+      "andarán pastoreando en el desierto cuarenta años"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "40",
+    "cuarenta",
+    "40 anos",
+    "cuarenta anos"
+   ],
+   "mostrar": "Cuarenta años"
+  },
+  {
+   "id": "NM14-F16",
+   "dif": "facil",
+   "ref": "Nm 14:28",
+   "pregunta": "¿Conforme a qué dijo Jehová que haría con los que se quejaban de él?",
+   "explicacion": "Él había oído sus palabras.",
+   "verificar": [
+    {
+     "ref": "14:28",
+     "contiene": [
+      "según habéis hablado a mis oídos, así haré yo con vosotros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A lo que habían hablado",
+    "A lo que habían sembrado",
+    "A lo que habían prometido",
+    "A lo que habían ofrecido"
+   ]
+  },
+  {
+   "id": "NM14-F17",
+   "dif": "facil",
+   "ref": "Nm 14:37",
+   "pregunta": "¿De qué murieron los varones que habían hablado mal de la tierra?",
+   "explicacion": "Murieron delante de Jehová.",
+   "verificar": [
+    {
+     "ref": "14:37",
+     "contiene": [
+      "murieron de plaga delante de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De plaga",
+    "De hambre",
+    "A espada",
+    "De sed"
+   ]
+  },
+  {
+   "id": "NM14-F18",
+   "dif": "facil",
+   "ref": "Nm 14:38",
+   "pregunta": "¿Qué dos hombres quedaron con vida de entre los que fueron a reconocer la tierra?",
+   "explicacion": "Los demás enviados murieron.",
+   "verificar": [
+    {
+     "ref": "14:38",
+     "contiene": [
+      "Pero Josué hijo de Nun y Caleb hijo de Jefone quedaron con vida"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "josue caleb",
+    "josue y caleb",
+    "josue o caleb",
+    "josue e caleb"
+   ],
+   "mostrar": "Josué y Caleb",
+   "conjunto": true
+  },
+  {
+   "id": "NM14-F19",
+   "dif": "facil",
+   "ref": "Nm 14:40",
+   "pregunta": "¿Adónde subieron los israelitas al levantarse por la mañana?",
+   "explicacion": "Decían que iban al lugar del que habló Jehová.",
+   "verificar": [
+    {
+     "ref": "14:40",
+     "contiene": [
+      "se levantaron por la mañana y subieron a la cumbre del monte"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A la cumbre del monte",
+    "A los muros de Hebrón",
+    "A las torres de Jericó",
+    "A la ciudad de Arad"
+   ]
+  },
+  {
+   "id": "NM14-F20",
+   "dif": "facil",
+   "ref": "Nm 14:42",
+   "pregunta": "¿Por qué dijo Moisés al pueblo que no subiera?",
+   "explicacion": "Les advirtió que serían heridos.",
+   "verificar": [
+    {
+     "ref": "14:42",
+     "contiene": [
+      "No subáis, porque Jehová no está en medio de vosotros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque Jehová no estaba en medio de ellos",
+    "Porque aún no era el tiempo de la siega",
+    "Porque Aarón no los había bendecido",
+    "Porque el monte temblaba y humeaba"
+   ]
+  },
+  {
+   "id": "NM14-F21",
+   "dif": "facil",
+   "ref": "Nm 14:45",
+   "pregunta": "¿Qué dos pueblos descendieron y derrotaron a los israelitas?",
+   "explicacion": "Moisés ya había avisado de que estaban allí.",
+   "verificar": [
+    {
+     "ref": "14:45",
+     "contiene": [
+      "descendieron el amalecita y el cananeo que habitaban en aquel monte"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "amalecita cananeo",
+    "amalecita y cananeo",
+    "amalecita o cananeo",
+    "amalecitas cananeos",
+    "amalecitas y cananeos",
+    "amalecitas o cananeos",
+    "el amalecita y el cananeo",
+    "los amalecitas y los cananeos",
+    "el amalecita el cananeo",
+    "los amalecitas los cananeos"
+   ],
+   "mostrar": "Amalecitas y cananeos",
+   "conjunto": true
+  },
+  {
+   "id": "NM14-D01",
+   "dif": "dificil",
+   "ref": "Nm 14:2",
+   "pregunta": "¿En qué dos lugares dijo la multitud que ojalá hubiera muerto?",
+   "explicacion": "Lo decían al quejarse contra Moisés y Aarón.",
+   "verificar": [
+    {
+     "ref": "14:2",
+     "contiene": [
+      "¡Ojalá muriéramos en la tierra de Egipto",
+      "o en este desierto ojalá muriéramos!"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "egipto desierto",
+    "egipto y desierto",
+    "egipto o desierto",
+    "en egipto y en el desierto",
+    "en egipto o en el desierto",
+    "egipto y el desierto",
+    "egipto o el desierto",
+    "en egipto en el desierto"
+   ],
+   "mostrar": "En Egipto o en el desierto",
+   "conjunto": true
+  },
+  {
+   "id": "NM14-D02",
+   "dif": "dificil",
+   "ref": "Nm 14:3",
+   "pregunta": "¿Qué temía el pueblo que fuera de sus mujeres y sus niños al entrar en la tierra?",
+   "explicacion": "Por eso dudaban de seguir adelante.",
+   "verificar": [
+    {
+     "ref": "14:3",
+     "contiene": [
+      "que nuestras mujeres y nuestros niños sean por presa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que fueran por presa",
+    "Que murieran de sed",
+    "Que enfermaran de lepra",
+    "Que adoraran ídolos"
+   ]
+  },
+  {
+   "id": "NM14-D03",
+   "dif": "dificil",
+   "ref": "Nm 14:4",
+   "pregunta": "¿A quién se decían unos a otros los israelitas que debían designar?",
+   "explicacion": "Querían que los guiara de vuelta.",
+   "verificar": [
+    {
+     "ref": "14:4",
+     "contiene": [
+      "Designemos un capitán"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A un capitán",
+    "A un rey",
+    "A un juez",
+    "A un profeta"
+   ]
+  },
+  {
+   "id": "NM14-D04",
+   "dif": "dificil",
+   "ref": "Nm 14:6",
+   "pregunta": "¿Cómo se llamaba el padre de Josué?",
+   "explicacion": "El texto lo nombra así varias veces.",
+   "verificar": [
+    {
+     "ref": "14:6",
+     "contiene": [
+      "Y Josué hijo de Nun"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "nun"
+   ],
+   "mostrar": "Nun"
+  },
+  {
+   "id": "NM14-D05",
+   "dif": "dificil",
+   "ref": "Nm 14:8",
+   "pregunta": "¿En qué caso los llevaría Jehová a la tierra, según los dos que animaban al pueblo?",
+   "explicacion": "Decían que él mismo se la entregaría.",
+   "verificar": [
+    {
+     "ref": "14:8",
+     "contiene": [
+      "Si Jehová se agradare de nosotros, él nos llevará a esta tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Si se agradare de ellos",
+    "Si ofrecieren holocaustos",
+    "Si fueren más numerosos",
+    "Si ayunaren tres días"
+   ]
+  },
+  {
+   "id": "NM14-D06",
+   "dif": "dificil",
+   "ref": "Nm 14:9",
+   "pregunta": "¿Qué se había apartado de los habitantes de la tierra, según los que pedían no temerlos?",
+   "explicacion": "En cambio, Jehová estaba con Israel.",
+   "verificar": [
+    {
+     "ref": "14:9",
+     "contiene": [
+      "su amparo se ha apartado de ellos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su amparo",
+    "Su rey",
+    "Su riqueza",
+    "Su alimento"
+   ]
+  },
+  {
+   "id": "NM14-D07",
+   "dif": "dificil",
+   "ref": "Nm 14:11",
+   "pregunta": "¿Qué no hacía el pueblo con Jehová, pese a todas las señales vistas en medio de ellos?",
+   "explicacion": "Jehová preguntó a Moisés hasta cuándo duraría aquello.",
+   "verificar": [
+    {
+     "ref": "14:11",
+     "contiene": [
+      "¿Hasta cuándo no me creerán, con todas las señales que he hecho"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Creerle",
+    "Ofrecerle incienso",
+    "Pagarle el diezmo",
+    "Cantarle salmos"
+   ]
+  },
+  {
+   "id": "NM14-D08",
+   "dif": "dificil",
+   "ref": "Nm 14:12",
+   "pregunta": "¿Con qué dijo Jehová a Moisés que heriría al pueblo que lo irritaba?",
+   "explicacion": "Moisés intercedió enseguida por el pueblo.",
+   "verificar": [
+    {
+     "ref": "14:12",
+     "contiene": [
+      "Yo los heriré de mortandad y los destruiré"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con mortandad",
+    "Con ceguera",
+    "Con granizo",
+    "Con serpientes"
+   ]
+  },
+  {
+   "id": "NM14-D09",
+   "dif": "dificil",
+   "ref": "Nm 14:12",
+   "pregunta": "¿Qué dijo Jehová que haría con Moisés si destruía al pueblo?",
+   "explicacion": "Moisés, en lugar de aceptarlo, rogó por el pueblo.",
+   "verificar": [
+    {
+     "ref": "14:12",
+     "contiene": [
+      "a ti te pondré sobre gente más grande y más fuerte que ellos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ponerlo sobre gente más grande y fuerte",
+    "Llevarlo solo a la tierra de sus padres",
+    "Devolverlo a la casa de su suegro",
+    "Sepultarlo en la cumbre de un monte"
+   ]
+  },
+  {
+   "id": "NM14-D10",
+   "dif": "dificil",
+   "ref": "Nm 14:13",
+   "pregunta": "¿Quiénes oirían la muerte del pueblo y la contarían a los habitantes de la tierra, según Moisés?",
+   "explicacion": "Moisés usó ese argumento al rogar a Jehová.",
+   "verificar": [
+    {
+     "ref": "14:13",
+     "contiene": [
+      "Lo oirán luego los egipcios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los egipcios",
+    "Los moabitas",
+    "Los edomitas",
+    "Los madianitas"
+   ]
+  },
+  {
+   "id": "NM14-D11",
+   "dif": "dificil",
+   "ref": "Nm 14:16",
+   "pregunta": "¿Qué dirían las gentes que Jehová no había podido hacer, según Moisés?",
+   "explicacion": "Dirían que por eso los mató en el desierto.",
+   "verificar": [
+    {
+     "ref": "14:16",
+     "contiene": [
+      "Por cuanto no pudo Jehová meter este pueblo en la tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Meter al pueblo en la tierra",
+    "Dar agua a los ganados",
+    "Vencer a los carros de Faraón",
+    "Hallar un guía para el pueblo"
+   ]
+  },
+  {
+   "id": "NM14-D12",
+   "dif": "dificil",
+   "ref": "Nm 14:18",
+   "pregunta": "¿Para qué es tardo Jehová, según las palabras que recordó Moisés?",
+   "explicacion": "También es quien perdona la iniquidad y la rebelión.",
+   "verificar": [
+    {
+     "ref": "14:18",
+     "contiene": [
+      "Jehová, tardo para la ira"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ira",
+    "la ira",
+    "para la ira"
+   ],
+   "mostrar": "Para la ira"
+  },
+  {
+   "id": "NM14-D13",
+   "dif": "dificil",
+   "ref": "Nm 14:18",
+   "pregunta": "¿Hasta quiénes visita Jehová la maldad de los padres sobre los hijos?",
+   "explicacion": "Moisés lo mencionó en su ruego por el pueblo.",
+   "verificar": [
+    {
+     "ref": "14:18",
+     "contiene": [
+      "la maldad de los padres sobre los hijos hasta los terceros y hasta los cuartos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hasta los terceros y los cuartos",
+    "Hasta los segundos y los terceros",
+    "Hasta los quintos y los sextos",
+    "Hasta los séptimos y los octavos"
+   ]
+  },
+  {
+   "id": "NM14-D14",
+   "dif": "dificil",
+   "ref": "Nm 14:22",
+   "pregunta": "¿Cuántas veces dijo Jehová que lo habían tentado los que vieron su gloria?",
+   "explicacion": "Tampoco habían oído su voz.",
+   "verificar": [
+    {
+     "ref": "14:22",
+     "contiene": [
+      "me han tentado ya diez veces"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "10",
+    "diez",
+    "diez veces",
+    "10 veces"
+   ],
+   "mostrar": "Diez veces"
+  },
+  {
+   "id": "NM14-D15",
+   "dif": "dificil",
+   "ref": "Nm 14:25",
+   "pregunta": "¿Camino de qué mar mandó Jehová que salieran al desierto al día siguiente?",
+   "explicacion": "Debían volverse en lugar de entrar en la tierra.",
+   "verificar": [
+    {
+     "ref": "14:25",
+     "contiene": [
+      "salid al desierto, camino del Mar Rojo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "rojo",
+    "mar rojo",
+    "el mar rojo",
+    "del mar rojo"
+   ],
+   "mostrar": "Mar Rojo"
+  },
+  {
+   "id": "NM14-D16",
+   "dif": "dificil",
+   "ref": "Nm 14:30",
+   "pregunta": "¿Qué dijo Jehová que alzó al jurar que Israel habitaría en la tierra?",
+   "explicacion": "Aun así, los que murmuraron no entrarían.",
+   "verificar": [
+    {
+     "ref": "14:30",
+     "contiene": [
+      "por la cual alcé mi mano y juré"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "mano",
+    "la mano",
+    "su mano",
+    "mi mano"
+   ],
+   "mostrar": "Su mano"
+  },
+  {
+   "id": "NM14-D17",
+   "dif": "dificil",
+   "ref": "Nm 14:34",
+   "pregunta": "¿Qué castigo correspondería a cada día empleado en reconocer la tierra?",
+   "explicacion": "Así conocerían el castigo de Jehová.",
+   "verificar": [
+    {
+     "ref": "14:34",
+     "contiene": [
+      "un año por cada día"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un año",
+    "Un mes",
+    "Una semana",
+    "Una década"
+   ]
+  },
+  {
+   "id": "NM14-D18",
+   "dif": "dificil",
+   "ref": "Nm 14:39",
+   "pregunta": "¿Cómo reaccionó el pueblo cuando Moisés le dijo que no entraría en la tierra?",
+   "explicacion": "A la mañana siguiente cambiaron de idea.",
+   "verificar": [
+    {
+     "ref": "14:39",
+     "contiene": [
+      "Moisés dijo estas cosas a todos los hijos de Israel, y el pueblo se enlutó mucho"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se enlutó mucho",
+    "Se alegró mucho",
+    "Se burló de él",
+    "Guardó silencio"
+   ]
+  },
+  {
+   "id": "NM14-D19",
+   "dif": "dificil",
+   "ref": "Nm 14:40",
+   "pregunta": "¿Qué reconocieron los israelitas al presentarse para ir al lugar del que habló Jehová?",
+   "explicacion": "Aun así, Moisés no aprobó lo que hacían.",
+   "verificar": [
+    {
+     "ref": "14:40",
+     "contiene": [
+      "al lugar del cual ha hablado Jehová",
+      "porque hemos pecado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que habían pecado",
+    "Que tenían miedo",
+    "Que estaban cansados",
+    "Que eran pocos"
+   ]
+  },
+  {
+   "id": "NM14-D20",
+   "dif": "dificil",
+   "ref": "Nm 14:44",
+   "pregunta": "¿Qué permaneció en el campamento con Moisés cuando el pueblo se obstinó en subir?",
+   "explicacion": "El pueblo subió por su cuenta.",
+   "verificar": [
+    {
+     "ref": "14:44",
+     "contiene": [
+      "pero el arca del pacto de Jehová, y Moisés, no se apartaron de en medio del campamento"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "arca",
+    "el arca",
+    "arca del pacto",
+    "el arca del pacto",
+    "arca del pacto de jehova",
+    "el arca del pacto de jehova",
+    "arca de jehova",
+    "el arca de jehova"
+   ],
+   "mostrar": "El arca del pacto"
+  },
+  {
+   "id": "NM14-D21",
+   "dif": "dificil",
+   "ref": "Nm 14:45",
+   "pregunta": "¿Hasta qué lugar fueron perseguidos los israelitas derrotados?",
+   "explicacion": "Habían subido pese a la advertencia de Moisés.",
+   "verificar": [
+    {
+     "ref": "14:45",
+     "contiene": [
+      "persiguiéndolos hasta Horma"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "horma",
+    "hasta horma"
+   ],
+   "mostrar": "Horma"
+  }
+ ]
+}

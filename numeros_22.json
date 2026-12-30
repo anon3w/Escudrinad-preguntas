@@ -1,0 +1,963 @@
+{
+ "libro": "Números",
+ "nivel": "Números 22",
+ "titulo": "El viaje de Balaam",
+ "capitulos": [
+  22
+ ],
+ "preguntas": [
+  {
+   "id": "NM22-F01",
+   "dif": "facil",
+   "ref": "Nm 22:1",
+   "pregunta": "¿Frente a qué ciudad acampó Israel, junto al Jordán?",
+   "explicacion": "Estaba en los campos de Moab.",
+   "verificar": [
+    {
+     "ref": "22:1",
+     "contiene": [
+      "junto al Jordán, frente a Jericó"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jerico",
+    "frente a jerico",
+    "la ciudad de jerico"
+   ],
+   "mostrar": "Jericó"
+  },
+  {
+   "id": "NM22-F02",
+   "dif": "facil",
+   "ref": "Nm 22:3",
+   "pregunta": "¿Por qué tuvo Moab gran temor del pueblo de Israel?",
+   "explicacion": "El texto añade que Moab se angustió.",
+   "verificar": [
+    {
+     "ref": "22:3",
+     "contiene": [
+      "Moab tuvo gran temor a causa del pueblo, porque era mucho"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque era mucho",
+    "Porque tenía carros",
+    "Porque era gigante",
+    "Porque traía plagas"
+   ]
+  },
+  {
+   "id": "NM22-F03",
+   "dif": "facil",
+   "ref": "Nm 22:4",
+   "pregunta": "¿De qué pueblo era rey Balac?",
+   "explicacion": "Había visto lo que Israel hizo al amorreo.",
+   "verificar": [
+    {
+     "ref": "22:4",
+     "contiene": [
+      "Y Balac hijo de Zipor era entonces rey de Moab"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "moab",
+    "de moab",
+    "los moabitas",
+    "moabitas",
+    "de los moabitas"
+   ],
+   "mostrar": "Moab"
+  },
+  {
+   "id": "NM22-F04",
+   "dif": "facil",
+   "ref": "Nm 22:5",
+   "pregunta": "¿De dónde dijo Balac que había salido el pueblo que cubría la faz de la tierra?",
+   "explicacion": "Se lo hizo saber a Balaam por mensajeros.",
+   "verificar": [
+    {
+     "ref": "22:5",
+     "contiene": [
+      "Un pueblo ha salido de Egipto"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "egipto",
+    "de egipto",
+    "la tierra de egipto",
+    "tierra de egipto",
+    "de la tierra de egipto"
+   ],
+   "mostrar": "Egipto"
+  },
+  {
+   "id": "NM22-F05",
+   "dif": "facil",
+   "ref": "Nm 22:6",
+   "pregunta": "¿Qué quería Balac que hiciera Balaam con el pueblo de Israel?",
+   "explicacion": "Esperaba poder echarlo así de la tierra.",
+   "verificar": [
+    {
+     "ref": "22:6",
+     "contiene": [
+      "te ruego, maldíceme este pueblo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Maldecirlo",
+    "Contarlo",
+    "Guiarlo",
+    "Espiarlo"
+   ]
+  },
+  {
+   "id": "NM22-F06",
+   "dif": "facil",
+   "ref": "Nm 22:8",
+   "pregunta": "¿Qué pidió Balaam a los enviados de Balac antes de darles respuesta?",
+   "explicacion": "Quería oír primero a Jehová.",
+   "verificar": [
+    {
+     "ref": "22:8",
+     "contiene": [
+      "Reposad aquí esta noche, y yo os daré respuesta"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que reposaran allí esa noche",
+    "Que le mostraran una señal",
+    "Que ofrecieran un becerro",
+    "Que esperaran siete días"
+   ]
+  },
+  {
+   "id": "NM22-F07",
+   "dif": "facil",
+   "ref": "Nm 22:12",
+   "pregunta": "¿Qué ordenó Dios a Balaam cuando llegaron los primeros enviados de Balac?",
+   "explicacion": "Por la mañana, Balaam los despidió.",
+   "verificar": [
+    {
+     "ref": "22:12",
+     "contiene": [
+      "No vayas con ellos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que no fuera con ellos",
+    "Que los echara de su casa",
+    "Que les tomara las dádivas",
+    "Que los acompañara al Jordán"
+   ]
+  },
+  {
+   "id": "NM22-F08",
+   "dif": "facil",
+   "ref": "Nm 22:12",
+   "pregunta": "¿Cómo dijo Dios a Balaam que era el pueblo de Israel?",
+   "explicacion": "Lo dijo la noche en que llegaron los primeros enviados.",
+   "verificar": [
+    {
+     "ref": "22:12",
+     "contiene": [
+      "ni maldigas al pueblo, porque bendito es"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Bendito",
+    "Rebelde",
+    "Pequeño",
+    "Temeroso"
+   ]
+  },
+  {
+   "id": "NM22-F09",
+   "dif": "facil",
+   "ref": "Nm 22:17",
+   "pregunta": "¿Qué prometió Balac a Balaam por medio de los segundos enviados?",
+   "explicacion": "Le aseguró también que haría cuanto le dijera.",
+   "verificar": [
+    {
+     "ref": "22:17",
+     "contiene": [
+      "porque sin duda te honraré mucho"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Honrarlo mucho",
+    "Darle a su hija",
+    "Hacerlo sacerdote",
+    "Darle una ciudad"
+   ]
+  },
+  {
+   "id": "NM22-F10",
+   "dif": "facil",
+   "ref": "Nm 22:22",
+   "pregunta": "¿Cuántos criados acompañaban a Balaam cuando iba montado sobre su asna?",
+   "explicacion": "También iban con él los príncipes.",
+   "verificar": [
+    {
+     "ref": "22:22",
+     "contiene": [
+      "montado sobre su asna, y con él dos criados suyos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "dos",
+    "2",
+    "dos criados",
+    "2 criados"
+   ],
+   "mostrar": "Dos"
+  },
+  {
+   "id": "NM22-F11",
+   "dif": "facil",
+   "ref": "Nm 22:23",
+   "pregunta": "¿Quién vio primero al ángel de Jehová en el camino?",
+   "explicacion": "Balaam no lo vio hasta más tarde.",
+   "verificar": [
+    {
+     "ref": "22:23",
+     "contiene": [
+      "Y el asna vio al ángel de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El asna",
+    "Balaam",
+    "Un criado",
+    "Un príncipe"
+   ]
+  },
+  {
+   "id": "NM22-F12",
+   "dif": "facil",
+   "ref": "Nm 22:23",
+   "pregunta": "¿Qué tenía en su mano el ángel de Jehová que estaba en el camino?",
+   "explicacion": "Se había puesto allí por adversario de Balaam.",
+   "verificar": [
+    {
+     "ref": "22:23",
+     "contiene": [
+      "con su espada desnuda en su mano"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Una espada desnuda",
+    "Una vara florecida",
+    "Un rollo escrito",
+    "Una antorcha encendida"
+   ]
+  },
+  {
+   "id": "NM22-F13",
+   "dif": "facil",
+   "ref": "Nm 22:23",
+   "pregunta": "¿Por dónde se fue el asna de Balaam al apartarse del camino?",
+   "explicacion": "Balaam la azotó para hacerla volver.",
+   "verificar": [
+    {
+     "ref": "22:23",
+     "contiene": [
+      "se apartó el asna del camino, e iba por el campo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por el campo",
+    "Por el río",
+    "Por el monte",
+    "Por el bosque"
+   ]
+  },
+  {
+   "id": "NM22-F14",
+   "dif": "facil",
+   "ref": "Nm 22:25",
+   "pregunta": "¿Qué parte del cuerpo de Balaam apretó el asna contra la pared?",
+   "explicacion": "Balaam volvió a azotarla.",
+   "verificar": [
+    {
+     "ref": "22:25",
+     "contiene": [
+      "apretó contra la pared el pie de Balaam"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "el pie",
+    "pie",
+    "su pie",
+    "un pie"
+   ],
+   "mostrar": "El pie"
+  },
+  {
+   "id": "NM22-F15",
+   "dif": "facil",
+   "ref": "Nm 22:27",
+   "pregunta": "¿Qué hizo el asna de Balaam en la angostura sin salida?",
+   "explicacion": "No podía apartarse ni a derecha ni a izquierda.",
+   "verificar": [
+    {
+     "ref": "22:27",
+     "contiene": [
+      "se echó debajo de Balaam"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se echó debajo de él",
+    "Saltó sobre la pared",
+    "Volvió hacia atrás",
+    "Lo derribó al suelo"
+   ]
+  },
+  {
+   "id": "NM22-F16",
+   "dif": "facil",
+   "ref": "Nm 22:28",
+   "pregunta": "¿Cuántas veces azotó Balaam a su asna?",
+   "explicacion": "Se lo reprocharon el asna y el ángel.",
+   "verificar": [
+    {
+     "ref": "22:28",
+     "contiene": [
+      "que me has azotado estas tres veces"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tres",
+    "3",
+    "tres veces",
+    "3 veces"
+   ],
+   "mostrar": "Tres veces"
+  },
+  {
+   "id": "NM22-F17",
+   "dif": "facil",
+   "ref": "Nm 22:28",
+   "pregunta": "¿Quién abrió la boca al asna de Balaam?",
+   "explicacion": "El asna se quejó entonces a su amo.",
+   "verificar": [
+    {
+     "ref": "22:28",
+     "contiene": [
+      "Entonces Jehová abrió la boca al asna"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jehova",
+    "dios",
+    "jehova dios",
+    "el senor"
+   ],
+   "mostrar": "Jehová"
+  },
+  {
+   "id": "NM22-F18",
+   "dif": "facil",
+   "ref": "Nm 22:29",
+   "pregunta": "¿De qué acusó Balaam a su asna?",
+   "explicacion": "Respondía así a la queja del animal.",
+   "verificar": [
+    {
+     "ref": "22:29",
+     "contiene": [
+      "Porque te has burlado de mí"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De burlarse de él",
+    "De comer en las viñas",
+    "De huir de su casa",
+    "De herir a un criado"
+   ]
+  },
+  {
+   "id": "NM22-F19",
+   "dif": "facil",
+   "ref": "Nm 22:31",
+   "pregunta": "¿Qué hizo Balaam al ver al ángel de Jehová?",
+   "explicacion": "Jehová acababa de abrirle los ojos.",
+   "verificar": [
+    {
+     "ref": "22:31",
+     "contiene": [
+      "Balaam hizo reverencia, y se inclinó sobre su rostro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se inclinó sobre su rostro",
+    "Rasgó sus vestidos",
+    "Edificó un altar",
+    "Huyó por las viñas"
+   ]
+  },
+  {
+   "id": "NM22-F20",
+   "dif": "facil",
+   "ref": "Nm 22:37",
+   "pregunta": "¿Qué reprochó Balac a Balaam cuando salió a recibirlo?",
+   "explicacion": "Le preguntó si acaso no podía honrarlo.",
+   "verificar": [
+    {
+     "ref": "22:37",
+     "contiene": [
+      "¿No envié yo a llamarte? ¿Por qué no has venido a mí?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No haber acudido a su llamada",
+    "Haber azotado a su asna",
+    "Haber traído a sus criados",
+    "No haberle traído dádivas"
+   ]
+  },
+  {
+   "id": "NM22-F21",
+   "dif": "facil",
+   "ref": "Nm 22:38",
+   "pregunta": "¿Qué dijo Balaam a Balac, al llegar, que hablaría?",
+   "explicacion": "Le advirtió que no podía decir cualquier cosa.",
+   "verificar": [
+    {
+     "ref": "22:38",
+     "contiene": [
+      "La palabra que Dios pusiere en mi boca, esa hablaré"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La palabra que Dios le pusiera en la boca",
+    "La palabra que Balac le mandara",
+    "La palabra que oyera a los ancianos",
+    "La palabra que hallara en los agüeros"
+   ]
+  },
+  {
+   "id": "NM22-D01",
+   "dif": "dificil",
+   "ref": "Nm 22:4",
+   "pregunta": "¿A los ancianos de qué pueblo habló Moab de su temor a Israel?",
+   "explicacion": "Esos ancianos fueron luego a ver a Balaam.",
+   "verificar": [
+    {
+     "ref": "22:4",
+     "contiene": [
+      "Y dijo Moab a los ancianos de Madián"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "madian",
+    "de madian",
+    "a los de madian",
+    "los madianitas",
+    "madianitas"
+   ],
+   "mostrar": "Madián"
+  },
+  {
+   "id": "NM22-D02",
+   "dif": "dificil",
+   "ref": "Nm 22:4",
+   "pregunta": "¿Con qué animal comparó Moab a Israel al decir que lamería sus contornos?",
+   "explicacion": "Es el que lame la grama del campo.",
+   "verificar": [
+    {
+     "ref": "22:4",
+     "contiene": [
+      "como lame el buey la grama del campo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "buey",
+    "el buey",
+    "un buey",
+    "con un buey",
+    "con el buey",
+    "al buey"
+   ],
+   "mostrar": "El buey"
+  },
+  {
+   "id": "NM22-D03",
+   "dif": "dificil",
+   "ref": "Nm 22:2",
+   "pregunta": "¿De quién era hijo Balac?",
+   "explicacion": "Vio lo que Israel había hecho al amorreo.",
+   "verificar": [
+    {
+     "ref": "22:2",
+     "contiene": [
+      "Y vio Balac hijo de Zipor"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "zipor",
+    "de zipor"
+   ],
+   "mostrar": "Zipor"
+  },
+  {
+   "id": "NM22-D04",
+   "dif": "dificil",
+   "ref": "Nm 22:5",
+   "pregunta": "¿De quién era hijo Balaam?",
+   "explicacion": "Vivía junto al río.",
+   "verificar": [
+    {
+     "ref": "22:5",
+     "contiene": [
+      "envió mensajeros a Balaam hijo de Beor"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "beor",
+    "de beor"
+   ],
+   "mostrar": "Beor"
+  },
+  {
+   "id": "NM22-D05",
+   "dif": "dificil",
+   "ref": "Nm 22:5",
+   "pregunta": "¿En qué lugar estaba Balaam cuando Balac envió a llamarlo?",
+   "explicacion": "Está junto al río, en la tierra de los hijos de su pueblo.",
+   "verificar": [
+    {
+     "ref": "22:5",
+     "contiene": [
+      "a Balaam hijo de Beor, en Petor"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Petor",
+    "Hesbón",
+    "Edrei",
+    "Dibón"
+   ]
+  },
+  {
+   "id": "NM22-D06",
+   "dif": "dificil",
+   "ref": "Nm 22:6",
+   "pregunta": "¿Cómo describió Balac a Israel, comparándolo consigo mismo?",
+   "explicacion": "Por eso buscaba la ayuda de Balaam.",
+   "verificar": [
+    {
+     "ref": "22:6",
+     "contiene": [
+      "porque es más fuerte que yo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Más fuerte que él",
+    "Más rico que él",
+    "Más sabio que él",
+    "Más justo que él"
+   ]
+  },
+  {
+   "id": "NM22-D07",
+   "dif": "dificil",
+   "ref": "Nm 22:7",
+   "pregunta": "¿Qué llevaban en su mano los ancianos que fueron a Balaam?",
+   "explicacion": "Eran ancianos de dos pueblos.",
+   "verificar": [
+    {
+     "ref": "22:7",
+     "contiene": [
+      "con las dádivas de adivinación en su mano"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Dádivas de adivinación",
+    "Cartas selladas",
+    "Vasos de bronce",
+    "Panes y vino"
+   ]
+  },
+  {
+   "id": "NM22-D08",
+   "dif": "dificil",
+   "ref": "Nm 22:9",
+   "pregunta": "¿Sobre qué preguntó Dios a Balaam la noche en que llegaron los primeros enviados?",
+   "explicacion": "Balaam le contó el mensaje de Balac.",
+   "verificar": [
+    {
+     "ref": "22:9",
+     "contiene": [
+      "¿Qué varones son estos que están contigo?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Qué varones estaban con él",
+    "Qué camino iba a tomar",
+    "Qué precio había pedido",
+    "Qué altar había edificado"
+   ]
+  },
+  {
+   "id": "NM22-D09",
+   "dif": "dificil",
+   "ref": "Nm 22:15",
+   "pregunta": "¿Cómo eran los príncipes de la segunda embajada de Balac, comparados con los primeros?",
+   "explicacion": "También eran más en número.",
+   "verificar": [
+    {
+     "ref": "22:15",
+     "contiene": [
+      "más príncipes, y más honorables que los otros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Más honorables",
+    "Más jóvenes",
+    "Más valientes",
+    "Más ancianos"
+   ]
+  },
+  {
+   "id": "NM22-D10",
+   "dif": "dificil",
+   "ref": "Nm 22:18",
+   "pregunta": "Según el ejemplo de Balaam, ¿llena de qué dos cosas podría darle Balac su casa?",
+   "explicacion": "Ni así podría desobedecer a Jehová.",
+   "verificar": [
+    {
+     "ref": "22:18",
+     "contiene": [
+      "Aunque Balac me diese su casa llena de plata y oro"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "plata oro",
+    "plata y oro",
+    "oro y plata",
+    "plata u oro",
+    "oro o plata",
+    "de plata y oro",
+    "de oro y plata",
+    "de plata y de oro",
+    "la plata y el oro"
+   ],
+   "mostrar": "Plata y oro",
+   "conjunto": true
+  },
+  {
+   "id": "NM22-D11",
+   "dif": "dificil",
+   "ref": "Nm 22:22",
+   "pregunta": "¿Por qué se encendió la ira de Dios la mañana en que Balaam enalbardó su asna?",
+   "explicacion": "El ángel se puso entonces en su camino.",
+   "verificar": [
+    {
+     "ref": "22:22",
+     "contiene": [
+      "Y la ira de Dios se encendió porque él iba"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque él iba con los príncipes",
+    "Porque llevaba oro de Balac",
+    "Porque había maldecido a Israel",
+    "Porque azotó a sus criados"
+   ]
+  },
+  {
+   "id": "NM22-D12",
+   "dif": "dificil",
+   "ref": "Nm 22:24",
+   "pregunta": "¿De qué era la senda con pared a ambos lados donde se puso el ángel de Jehová?",
+   "explicacion": "Allí el asna no tenía mucho espacio.",
+   "verificar": [
+    {
+     "ref": "22:24",
+     "contiene": [
+      "se puso en una senda de viñas que tenía pared a un lado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De viñas",
+    "De olivos",
+    "De higueras",
+    "De cedros"
+   ]
+  },
+  {
+   "id": "NM22-D13",
+   "dif": "dificil",
+   "ref": "Nm 22:27",
+   "pregunta": "¿Con qué azotó Balaam a su asna en la angostura?",
+   "explicacion": "Lo hizo enojado.",
+   "verificar": [
+    {
+     "ref": "22:27",
+     "contiene": [
+      "Balaam se enojó y azotó al asna con un palo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "palo",
+    "un palo",
+    "con un palo",
+    "con palo",
+    "el palo"
+   ],
+   "mostrar": "Con un palo"
+  },
+  {
+   "id": "NM22-D14",
+   "dif": "dificil",
+   "ref": "Nm 22:29",
+   "pregunta": "¿Qué deseó Balaam tener en la mano para matar a su asna?",
+   "explicacion": "Se lo dijo a ella misma.",
+   "verificar": [
+    {
+     "ref": "22:29",
+     "contiene": [
+      "¡Ojalá tuviera espada en mi mano, que ahora te mataría!"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "espada",
+    "una espada",
+    "la espada"
+   ],
+   "mostrar": "Una espada"
+  },
+  {
+   "id": "NM22-D15",
+   "dif": "dificil",
+   "ref": "Nm 22:30",
+   "pregunta": "¿Desde cuándo cabalgaba Balaam sobre su asna, según dijo ella?",
+   "explicacion": "Le recordó que nunca acostumbraba portarse así.",
+   "verificar": [
+    {
+     "ref": "22:30",
+     "contiene": [
+      "Sobre mí has cabalgado desde que tú me tienes hasta este día"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Desde que la tenía",
+    "Desde aquella mañana",
+    "Desde la luna nueva",
+    "Desde hacía siete días"
+   ]
+  },
+  {
+   "id": "NM22-D16",
+   "dif": "dificil",
+   "ref": "Nm 22:32",
+   "pregunta": "¿Cómo dijo el ángel de Jehová que era el camino de Balaam?",
+   "explicacion": "Por eso había salido a resistirle.",
+   "verificar": [
+    {
+     "ref": "22:32",
+     "contiene": [
+      "porque tu camino es perverso delante de mí"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Perverso",
+    "Inútil",
+    "Largo",
+    "Oscuro"
+   ]
+  },
+  {
+   "id": "NM22-D17",
+   "dif": "dificil",
+   "ref": "Nm 22:34",
+   "pregunta": "¿Qué ofreció hacer Balaam si al ángel de Jehová le parecía mal su viaje?",
+   "explicacion": "Antes había dicho: «He pecado».",
+   "verificar": [
+    {
+     "ref": "22:34",
+     "contiene": [
+      "mas ahora, si te parece mal, yo me volveré"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Volverse",
+    "Ofrecer un carnero",
+    "Ayunar",
+    "Soltar al asna"
+   ]
+  },
+  {
+   "id": "NM22-D18",
+   "dif": "dificil",
+   "ref": "Nm 22:36",
+   "pregunta": "¿Junto a qué límite está la ciudad donde Balac salió a recibir a Balaam?",
+   "explicacion": "Queda al extremo del territorio de Balac.",
+   "verificar": [
+    {
+     "ref": "22:36",
+     "contiene": [
+      "que está junto al límite de Arnón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "arnon",
+    "el de arnon",
+    "de arnon",
+    "el limite de arnon",
+    "limite de arnon",
+    "el arnon",
+    "rio arnon"
+   ],
+   "mostrar": "Arnón"
+  },
+  {
+   "id": "NM22-D19",
+   "dif": "dificil",
+   "ref": "Nm 22:39",
+   "pregunta": "¿A qué lugar vinieron Balaam y Balac después de encontrarse?",
+   "explicacion": "Allí se mataron animales.",
+   "verificar": [
+    {
+     "ref": "22:39",
+     "contiene": [
+      "Y fue Balaam con Balac, y vinieron a Quiriat-huzot"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Quiriat-huzot",
+    "Quiriat-jearim",
+    "Quiriat-arba",
+    "Quiriat-sefer"
+   ]
+  },
+  {
+   "id": "NM22-D20",
+   "dif": "dificil",
+   "ref": "Nm 22:40",
+   "pregunta": "¿Qué dos clases de animales hizo matar Balac tras la llegada de Balaam?",
+   "explicacion": "Envió de ello a Balaam y a los príncipes.",
+   "verificar": [
+    {
+     "ref": "22:40",
+     "contiene": [
+      "Y Balac hizo matar bueyes y ovejas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "bueyes ovejas",
+    "bueyes y ovejas",
+    "ovejas y bueyes",
+    "bueyes u ovejas",
+    "ovejas o bueyes",
+    "los bueyes y las ovejas",
+    "buey y oveja"
+   ],
+   "mostrar": "Bueyes y ovejas",
+   "conjunto": true
+  },
+  {
+   "id": "NM22-D21",
+   "dif": "dificil",
+   "ref": "Nm 22:41",
+   "pregunta": "¿A dónde hizo subir Balac a Balaam para que viera a los más cercanos del pueblo?",
+   "explicacion": "Fue al día siguiente.",
+   "verificar": [
+    {
+     "ref": "22:41",
+     "contiene": [
+      "lo hizo subir a Bamot-baal, y desde allí vio a los más cercanos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Bamot-baal",
+    "Baal-gad",
+    "Baal-zefón",
+    "Baal-hermón"
+   ]
+  }
+ ]
+}

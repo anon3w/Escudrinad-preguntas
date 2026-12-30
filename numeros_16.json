@@ -1,0 +1,929 @@
+{
+ "libro": "Números",
+ "nivel": "Números 16",
+ "titulo": "La rebelión contra Moisés",
+ "capitulos": [
+  16
+ ],
+ "preguntas": [
+  {
+   "id": "NM16-F01",
+   "dif": "facil",
+   "ref": "Nm 16:1",
+   "pregunta": "¿De quién eran descendientes Datán y Abiram?",
+   "explicacion": "Su padre se llamaba Eliab.",
+   "verificar": [
+    {
+     "ref": "16:1",
+     "contiene": [
+      "y Datán y Abiram hijos de Eliab",
+      "de los hijos de Rubén"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Rubén",
+    "De Judá",
+    "De Efraín",
+    "De Benjamín"
+   ]
+  },
+  {
+   "id": "NM16-F02",
+   "dif": "facil",
+   "ref": "Nm 16:2",
+   "pregunta": "¿Cuántos príncipes de la congregación se levantaron con Coré contra Moisés?",
+   "explicacion": "Eran del consejo y varones de renombre.",
+   "verificar": [
+    {
+     "ref": "16:2",
+     "contiene": [
+      "con doscientos cincuenta varones de los hijos de Israel, príncipes de la congregación"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "250",
+    "doscientos cincuenta",
+    "doscientos cincuenta varones",
+    "250 varones"
+   ],
+   "mostrar": "Doscientos cincuenta"
+  },
+  {
+   "id": "NM16-F03",
+   "dif": "facil",
+   "ref": "Nm 16:3",
+   "pregunta": "¿Qué decían Coré y los suyos que eran todos los de la congregación?",
+   "explicacion": "Por eso reprochaban a Moisés y Aarón que se levantaran sobre ella.",
+   "verificar": [
+    {
+     "ref": "16:3",
+     "contiene": [
+      "toda la congregación, todos ellos son santos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "santos",
+    "santo",
+    "santa"
+   ],
+   "mostrar": "Santos"
+  },
+  {
+   "id": "NM16-F04",
+   "dif": "facil",
+   "ref": "Nm 16:4",
+   "pregunta": "¿Qué hizo Moisés al oír las palabras de Coré y los suyos?",
+   "explicacion": "Después habló a Coré y a todo su séquito.",
+   "verificar": [
+    {
+     "ref": "16:4",
+     "contiene": [
+      "Cuando oyó esto Moisés, se postró sobre su rostro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se postró sobre su rostro",
+    "Rompió sus vestidos",
+    "Subió al monte",
+    "Golpeó la peña"
+   ]
+  },
+  {
+   "id": "NM16-F05",
+   "dif": "facil",
+   "ref": "Nm 16:10",
+   "pregunta": "¿Qué procuraban también los hijos de Leví, según la pregunta de Moisés?",
+   "explicacion": "Ya habían sido apartados para ministrar.",
+   "verificar": [
+    {
+     "ref": "16:10",
+     "contiene": [
+      "¿Procuráis también el sacerdocio?"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sacerdocio",
+    "el sacerdocio"
+   ],
+   "mostrar": "El sacerdocio"
+  },
+  {
+   "id": "NM16-F06",
+   "dif": "facil",
+   "ref": "Nm 16:12",
+   "pregunta": "¿Qué respondieron Datán y Abiram cuando Moisés los mandó llamar?",
+   "explicacion": "Además le hicieron varios reproches.",
+   "verificar": [
+    {
+     "ref": "16:12",
+     "contiene": [
+      "mas ellos respondieron: No iremos allá"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que no irían",
+    "Que irían al día siguiente",
+    "Que viniera él",
+    "Que estaban enfermos"
+   ]
+  },
+  {
+   "id": "NM16-F07",
+   "dif": "facil",
+   "ref": "Nm 16:13",
+   "pregunta": "¿Qué dos cosas destilaba, según Datán y Abiram, la tierra de donde Moisés los hizo venir?",
+   "explicacion": "Lo acusaban de llevarlos a morir en el desierto.",
+   "verificar": [
+    {
+     "ref": "16:13",
+     "contiene": [
+      "nos hayas hecho venir de una tierra que destila leche y miel"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "leche miel",
+    "leche y miel",
+    "leche o miel",
+    "leche e miel"
+   ],
+   "mostrar": "Leche y miel",
+   "conjunto": true
+  },
+  {
+   "id": "NM16-F08",
+   "dif": "facil",
+   "ref": "Nm 16:15",
+   "pregunta": "¿Qué animal dijo Moisés a Jehová que no había tomado de los que se le oponían?",
+   "explicacion": "Tampoco había hecho mal a ninguno.",
+   "verificar": [
+    {
+     "ref": "16:15",
+     "contiene": [
+      "ni aun un asno he tomado de ellos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "asno",
+    "un asno",
+    "ni un asno",
+    "ni aun un asno"
+   ],
+   "mostrar": "Un asno"
+  },
+  {
+   "id": "NM16-F09",
+   "dif": "facil",
+   "ref": "Nm 16:18",
+   "pregunta": "¿Dónde se pusieron Coré y los suyos con sus incensarios?",
+   "explicacion": "Allí estaban también Moisés y Aarón.",
+   "verificar": [
+    {
+     "ref": "16:18",
+     "contiene": [
+      "se pusieron a la puerta del tabernáculo de reunión"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A la puerta del tabernáculo de reunión",
+    "Alrededor de la tienda de Moisés",
+    "En la cumbre del monte",
+    "A la entrada del campamento"
+   ]
+  },
+  {
+   "id": "NM16-F10",
+   "dif": "facil",
+   "ref": "Nm 16:24",
+   "pregunta": "¿De dónde mandó Jehová que se apartara la congregación?",
+   "explicacion": "Moisés transmitió la orden al pueblo.",
+   "verificar": [
+    {
+     "ref": "16:24",
+     "contiene": [
+      "Apartaos de en derredor de la tienda de Coré, Datán y Abiram"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De la tienda de Coré, Datán y Abiram",
+    "Del altar de los holocaustos",
+    "Del monte donde acampaban",
+    "De la tienda de Moisés y Aarón"
+   ]
+  },
+  {
+   "id": "NM16-F11",
+   "dif": "facil",
+   "ref": "Nm 16:26",
+   "pregunta": "¿Qué prohibió Moisés tocar a la congregación?",
+   "explicacion": "Así no perecerían en los pecados de ellos.",
+   "verificar": [
+    {
+     "ref": "16:26",
+     "contiene": [
+      "estos hombres impíos, y no toquéis ninguna cosa suya"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las cosas de los hombres impíos",
+    "Las vestiduras de los sacerdotes",
+    "Los vasos del tabernáculo",
+    "Los cuerpos de los muertos"
+   ]
+  },
+  {
+   "id": "NM16-F12",
+   "dif": "facil",
+   "ref": "Nm 16:32",
+   "pregunta": "¿Qué les pasó a Datán, a Abiram y a los hombres de Coré que estaban con ellos?",
+   "explicacion": "También desaparecieron sus casas y sus bienes.",
+   "verificar": [
+    {
+     "ref": "16:32",
+     "contiene": [
+      "Abrió la tierra su boca, y los tragó a ellos, a sus casas, a todos los hombres de Coré"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La tierra los tragó",
+    "Los mató una plaga",
+    "Los apedreó el pueblo",
+    "Murieron a espada"
+   ]
+  },
+  {
+   "id": "NM16-F13",
+   "dif": "facil",
+   "ref": "Nm 16:33",
+   "pregunta": "¿A qué lugar fueron a parar Datán, Abiram y los suyos con todo lo que tenían?",
+   "explicacion": "Perecieron de en medio de la congregación.",
+   "verificar": [
+    {
+     "ref": "16:33",
+     "contiene": [
+      "con todo lo que tenían, descendieron vivos al Seol"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "seol",
+    "al seol",
+    "el seol"
+   ],
+   "mostrar": "Al Seol"
+  },
+  {
+   "id": "NM16-F14",
+   "dif": "facil",
+   "ref": "Nm 16:34",
+   "pregunta": "¿Qué hicieron los israelitas al oír el grito de Datán, Abiram y los suyos?",
+   "explicacion": "Temían acabar como ellos.",
+   "verificar": [
+    {
+     "ref": "16:34",
+     "contiene": [
+      "huyeron al grito de ellos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Huyeron",
+    "Lloraron",
+    "Se postraron",
+    "Se burlaron"
+   ]
+  },
+  {
+   "id": "NM16-F15",
+   "dif": "facil",
+   "ref": "Nm 16:35",
+   "pregunta": "¿Qué salió de delante de Jehová y consumió a los que ofrecían el incienso?",
+   "explicacion": "Eran los príncipes que apoyaban a Coré.",
+   "verificar": [
+    {
+     "ref": "16:35",
+     "contiene": [
+      "También salió fuego de delante de Jehová"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "fuego",
+    "el fuego",
+    "un fuego"
+   ],
+   "mostrar": "Fuego"
+  },
+  {
+   "id": "NM16-F16",
+   "dif": "facil",
+   "ref": "Nm 16:38",
+   "pregunta": "¿Qué se hizo con los incensarios de los que pecaron?",
+   "explicacion": "Los incensarios habían quedado santificados.",
+   "verificar": [
+    {
+     "ref": "16:38",
+     "contiene": [
+      "harán de ellos planchas batidas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Planchas batidas",
+    "Campanillas",
+    "Vasos para el aceite",
+    "Puntas de lanza"
+   ]
+  },
+  {
+   "id": "NM16-F17",
+   "dif": "facil",
+   "ref": "Nm 16:39",
+   "pregunta": "¿Qué sacerdote tomó los incensarios de los que habían pecado?",
+   "explicacion": "Jehová se lo encargó por medio de Moisés.",
+   "verificar": [
+    {
+     "ref": "16:39",
+     "contiene": [
+      "Y el sacerdote Eleazar tomó los incensarios"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "eleazar",
+    "el sacerdote eleazar",
+    "sacerdote eleazar"
+   ],
+   "mostrar": "Eleazar"
+  },
+  {
+   "id": "NM16-F18",
+   "dif": "facil",
+   "ref": "Nm 16:41",
+   "pregunta": "¿De qué acusó la congregación a Moisés y Aarón al día siguiente?",
+   "explicacion": "La murmuración llegó tras la muerte de los rebeldes.",
+   "verificar": [
+    {
+     "ref": "16:41",
+     "contiene": [
+      "Vosotros habéis dado muerte al pueblo de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De dar muerte al pueblo de Jehová",
+    "De quedarse con los bienes de Coré",
+    "De abandonar el tabernáculo",
+    "De ocultar un mandamiento"
+   ]
+  },
+  {
+   "id": "NM16-F19",
+   "dif": "facil",
+   "ref": "Nm 16:46",
+   "pregunta": "¿Qué mandó Moisés a Aarón hacer por la congregación con el incensario?",
+   "explicacion": "Debía ir pronto, porque la mortandad había comenzado.",
+   "verificar": [
+    {
+     "ref": "16:46",
+     "contiene": [
+      "ve pronto a la congregación, y haz expiación por ellos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "expiacion",
+    "la expiacion",
+    "hacer expiacion",
+    "haz expiacion"
+   ],
+   "mostrar": "Expiación"
+  },
+  {
+   "id": "NM16-F20",
+   "dif": "facil",
+   "ref": "Nm 16:48",
+   "pregunta": "¿Entre quiénes se puso Aarón cuando cesó la mortandad?",
+   "explicacion": "Había puesto incienso por el pueblo.",
+   "verificar": [
+    {
+     "ref": "16:48",
+     "contiene": [
+      "y se puso entre los muertos y los vivos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "muertos vivos",
+    "muertos y vivos",
+    "muertos o vivos",
+    "los muertos y los vivos",
+    "los muertos los vivos",
+    "los muertos o los vivos",
+    "entre los muertos y los vivos",
+    "entre muertos y vivos",
+    "entre los muertos los vivos"
+   ],
+   "mostrar": "Entre los muertos y los vivos",
+   "conjunto": true
+  },
+  {
+   "id": "NM16-F21",
+   "dif": "facil",
+   "ref": "Nm 16:49",
+   "pregunta": "¿Cuántos murieron en la mortandad, sin contar los muertos por la rebelión de Coré?",
+   "explicacion": "La mortandad cesó tras la intervención de Aarón.",
+   "verificar": [
+    {
+     "ref": "16:49",
+     "contiene": [
+      "los que murieron en aquella mortandad fueron catorce mil setecientos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Catorce mil setecientos",
+    "Veinticuatro mil",
+    "Tres mil",
+    "Siete mil quinientos"
+   ]
+  },
+  {
+   "id": "NM16-D01",
+   "dif": "dificil",
+   "ref": "Nm 16:1",
+   "pregunta": "¿Cómo se llamaba el padre de Coré?",
+   "explicacion": "Coré era descendiente de Leví.",
+   "verificar": [
+    {
+     "ref": "16:1",
+     "contiene": [
+      "Coré hijo de Izhar, hijo de Coat"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Izhar",
+    "Amram",
+    "Uziel",
+    "Merari"
+   ]
+  },
+  {
+   "id": "NM16-D02",
+   "dif": "dificil",
+   "ref": "Nm 16:1",
+   "pregunta": "¿Quién, hijo de Pelet, tomó gente junto con Coré, Datán y Abiram?",
+   "explicacion": "Era de los hijos de Rubén.",
+   "verificar": [
+    {
+     "ref": "16:1",
+     "contiene": [
+      "y On hijo de Pelet"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "on"
+   ],
+   "mostrar": "On"
+  },
+  {
+   "id": "NM16-D03",
+   "dif": "dificil",
+   "ref": "Nm 16:5",
+   "pregunta": "¿Cuándo dijo Moisés a Coré que Jehová mostraría quién era suyo?",
+   "explicacion": "Sería acercado aquel a quien Jehová escogiera.",
+   "verificar": [
+    {
+     "ref": "16:5",
+     "contiene": [
+      "Mañana mostrará Jehová quién es suyo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al día siguiente",
+    "Aquella misma noche",
+    "Al tercer día",
+    "Al séptimo día"
+   ]
+  },
+  {
+   "id": "NM16-D04",
+   "dif": "dificil",
+   "ref": "Nm 16:9",
+   "pregunta": "¿Para qué había acercado Dios a los hijos de Leví, según Moisés?",
+   "explicacion": "Moisés les preguntó si eso les era poco.",
+   "verificar": [
+    {
+     "ref": "16:9",
+     "contiene": [
+      "para que ministréis en el servicio del tabernáculo de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para el servicio del tabernáculo",
+    "Para el gobierno de las tribus",
+    "Para la guerra contra Canaán",
+    "Para la enseñanza de los niños"
+   ]
+  },
+  {
+   "id": "NM16-D05",
+   "dif": "dificil",
+   "ref": "Nm 16:11",
+   "pregunta": "¿Contra quién se juntaban Coré y todo su séquito, según les dijo Moisés?",
+   "explicacion": "Moisés añadió una pregunta sobre Aarón.",
+   "verificar": [
+    {
+     "ref": "16:11",
+     "contiene": [
+      "tú y todo tu séquito sois los que os juntáis contra Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Contra Jehová",
+    "Contra Josué",
+    "Contra los ancianos",
+    "Contra las tribus"
+   ]
+  },
+  {
+   "id": "NM16-D06",
+   "dif": "dificil",
+   "ref": "Nm 16:13",
+   "pregunta": "¿Qué reprocharon Datán y Abiram a Moisés?",
+   "explicacion": "Decían que lo hacía imperiosamente.",
+   "verificar": [
+    {
+     "ref": "16:13",
+     "contiene": [
+      "también te enseñorees de nosotros imperiosamente"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que se enseñoreaba de ellos",
+    "Que les ocultaba la ley",
+    "Que les quitaba los ganados",
+    "Que favorecía a los egipcios"
+   ]
+  },
+  {
+   "id": "NM16-D07",
+   "dif": "dificil",
+   "ref": "Nm 16:14",
+   "pregunta": "¿De qué dos cosas no les había dado Moisés heredades, según Datán y Abiram?",
+   "explicacion": "Era uno de sus reproches.",
+   "verificar": [
+    {
+     "ref": "16:14",
+     "contiene": [
+      "ni nos has dado heredades de tierras y viñas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tierras vinas",
+    "tierras y vinas",
+    "tierras o vinas",
+    "tierra vinas",
+    "tierra y vinas",
+    "tierra o vinas",
+    "de tierras y vinas",
+    "de tierras y de vinas",
+    "de tierras o vinas"
+   ],
+   "mostrar": "Tierras y viñas",
+   "conjunto": true
+  },
+  {
+   "id": "NM16-D08",
+   "dif": "dificil",
+   "ref": "Nm 16:14",
+   "pregunta": "¿Qué parte del cuerpo preguntaron Datán y Abiram a Moisés si sacaría a los hombres?",
+   "explicacion": "Era parte de su respuesta a Moisés.",
+   "verificar": [
+    {
+     "ref": "16:14",
+     "contiene": [
+      "¿Sacarás los ojos de estos hombres?"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ojos",
+    "los ojos",
+    "sus ojos"
+   ],
+   "mostrar": "Los ojos"
+  },
+  {
+   "id": "NM16-D09",
+   "dif": "dificil",
+   "ref": "Nm 16:15",
+   "pregunta": "¿Qué pidió Moisés a Jehová, enojado con Datán y Abiram?",
+   "explicacion": "Aseguró que no les había hecho ningún mal.",
+   "verificar": [
+    {
+     "ref": "16:15",
+     "contiene": [
+      "Moisés se enojó en gran manera, y dijo a Jehová: No mires a su ofrenda"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que no mirara a su ofrenda",
+    "Que no oyera su oración",
+    "Que les quitara los hijos",
+    "Que les enviara lepra"
+   ]
+  },
+  {
+   "id": "NM16-D10",
+   "dif": "dificil",
+   "ref": "Nm 16:19",
+   "pregunta": "¿Qué apareció a toda la congregación cuando Coré la juntó contra Moisés y Aarón?",
+   "explicacion": "Enseguida Jehová habló a Moisés y a Aarón.",
+   "verificar": [
+    {
+     "ref": "16:19",
+     "contiene": [
+      "entonces la gloria de Jehová apareció a toda la congregación"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La gloria de Jehová",
+    "Un ángel con espada",
+    "Una columna de humo",
+    "Un arco en las nubes"
+   ]
+  },
+  {
+   "id": "NM16-D11",
+   "dif": "dificil",
+   "ref": "Nm 16:21",
+   "pregunta": "¿En cuánto tiempo dijo Jehová que consumiría a la congregación?",
+   "explicacion": "Antes, Moisés y Aarón debían apartarse de ella.",
+   "verificar": [
+    {
+     "ref": "16:21",
+     "contiene": [
+      "Apartaos de entre esta congregación, y los consumiré en un momento"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En un momento",
+    "En un día",
+    "En tres días",
+    "En una noche"
+   ]
+  },
+  {
+   "id": "NM16-D12",
+   "dif": "dificil",
+   "ref": "Nm 16:22",
+   "pregunta": "¿Cómo llamaron a Dios Moisés y Aarón al rogarle por la congregación?",
+   "explicacion": "Preguntaron por qué airarse contra todos.",
+   "verificar": [
+    {
+     "ref": "16:22",
+     "contiene": [
+      "Dios, Dios de los espíritus de toda carne"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Dios de los espíritus de toda carne",
+    "Dios de los ejércitos de Israel",
+    "Dios de Abraham, Isaac y Jacob",
+    "Dios de los cielos y de la tierra"
+   ]
+  },
+  {
+   "id": "NM16-D13",
+   "dif": "dificil",
+   "ref": "Nm 16:25",
+   "pregunta": "¿Quiénes fueron en pos de Moisés cuando se levantó para ir a Datán y Abiram?",
+   "explicacion": "Allí Moisés habló a la congregación.",
+   "verificar": [
+    {
+     "ref": "16:25",
+     "contiene": [
+      "y los ancianos de Israel fueron en pos de él"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los ancianos de Israel",
+    "Los hijos de Aarón",
+    "Los jefes de millares",
+    "Los cantores levitas"
+   ]
+  },
+  {
+   "id": "NM16-D14",
+   "dif": "dificil",
+   "ref": "Nm 16:27",
+   "pregunta": "¿Dónde se pusieron Datán y Abiram al salir con sus mujeres y sus hijos?",
+   "explicacion": "El pueblo ya se había apartado de ellos.",
+   "verificar": [
+    {
+     "ref": "16:27",
+     "contiene": [
+      "se pusieron a las puertas de sus tiendas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A las puertas de sus tiendas",
+    "Delante del altar",
+    "En medio de la congregación",
+    "A los pies de Moisés"
+   ]
+  },
+  {
+   "id": "NM16-D15",
+   "dif": "dificil",
+   "ref": "Nm 16:29",
+   "pregunta": "¿Qué significaría que Datán y Abiram murieran como todos los hombres, según Moisés?",
+   "explicacion": "Moisés propuso así una prueba ante el pueblo.",
+   "verificar": [
+    {
+     "ref": "16:29",
+     "contiene": [
+      "la suerte de todos los hombres, Jehová no me envió"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que Jehová no lo había enviado",
+    "Que Jehová los había perdonado",
+    "Que el pueblo era inocente",
+    "Que Coré había dicho la verdad"
+   ]
+  },
+  {
+   "id": "NM16-D16",
+   "dif": "dificil",
+   "ref": "Nm 16:39",
+   "pregunta": "¿De qué metal eran los incensarios con que ofrecieron los que pecaron?",
+   "explicacion": "Fueron batidos para darles otro uso.",
+   "verificar": [
+    {
+     "ref": "16:39",
+     "contiene": [
+      "los incensarios de bronce"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "bronce",
+    "de bronce",
+    "el bronce"
+   ],
+   "mostrar": "De bronce"
+  },
+  {
+   "id": "NM16-D17",
+   "dif": "dificil",
+   "ref": "Nm 16:39",
+   "pregunta": "¿Qué cubrieron con el metal de los incensarios de los que pecaron?",
+   "explicacion": "Serviría de señal a los hijos de Israel.",
+   "verificar": [
+    {
+     "ref": "16:39",
+     "contiene": [
+      "y los batieron para cubrir el altar"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "altar",
+    "el altar",
+    "al altar"
+   ],
+   "mostrar": "El altar"
+  },
+  {
+   "id": "NM16-D18",
+   "dif": "dificil",
+   "ref": "Nm 16:40",
+   "pregunta": "¿De quién debía ser descendiente el que se acercara a ofrecer incienso delante de Jehová?",
+   "explicacion": "Ningún extraño debía hacerlo.",
+   "verificar": [
+    {
+     "ref": "16:40",
+     "contiene": [
+      "que no sea de la descendencia de Aarón se acerque para ofrecer incienso"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "aaron",
+    "de aaron",
+    "del sacerdote aaron"
+   ],
+   "mostrar": "De Aarón"
+  },
+  {
+   "id": "NM16-D19",
+   "dif": "dificil",
+   "ref": "Nm 16:42",
+   "pregunta": "¿Qué había cubierto el tabernáculo de reunión cuando el pueblo volvió a juntarse contra Moisés y Aarón?",
+   "explicacion": "Moisés y Aarón fueron entonces delante del tabernáculo.",
+   "verificar": [
+    {
+     "ref": "16:42",
+     "contiene": [
+      "he aquí la nube lo había cubierto"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "nube",
+    "la nube",
+    "una nube"
+   ],
+   "mostrar": "La nube"
+  },
+  {
+   "id": "NM16-D20",
+   "dif": "dificil",
+   "ref": "Nm 16:47",
+   "pregunta": "¿Cómo fue Aarón con el incensario en medio de la congregación?",
+   "explicacion": "Hizo lo que Moisés le había dicho.",
+   "verificar": [
+    {
+     "ref": "16:47",
+     "contiene": [
+      "y corrió en medio de la congregación"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Corriendo",
+    "Llorando",
+    "Cantando",
+    "Descalzo"
+   ]
+  }
+ ]
+}

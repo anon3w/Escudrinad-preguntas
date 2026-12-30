@@ -1,0 +1,821 @@
+{
+ "libro": "Números",
+ "nivel": "Números 23",
+ "titulo": "Balaam ante Balac",
+ "capitulos": [
+  23
+ ],
+ "preguntas": [
+  {
+   "id": "NM23-F01",
+   "dif": "facil",
+   "ref": "Nm 23:1",
+   "pregunta": "¿Cuántos altares pidió Balaam a Balac que le edificara?",
+   "explicacion": "En los tres lugares se edificó el mismo número.",
+   "verificar": [
+    {
+     "ref": "23:1",
+     "contiene": [
+      "Edifícame aquí siete altares"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "siete",
+    "7",
+    "siete altares",
+    "7 altares"
+   ],
+   "mostrar": "Siete"
+  },
+  {
+   "id": "NM23-F02",
+   "dif": "facil",
+   "ref": "Nm 23:2",
+   "pregunta": "¿Qué dos animales se ofrecían en cada altar que edificaba Balac?",
+   "explicacion": "Balaam los había pedido.",
+   "verificar": [
+    {
+     "ref": "23:2",
+     "contiene": [
+      "un becerro y un carnero en cada altar"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "becerro carnero",
+    "becerro y carnero",
+    "un becerro y un carnero",
+    "un becerro o un carnero",
+    "un carnero o un becerro",
+    "becerro o carnero",
+    "carnero o becerro",
+    "becerros carneros",
+    "becerros y carneros",
+    "becerros o carneros",
+    "el becerro y el carnero"
+   ],
+   "mostrar": "Un becerro y un carnero",
+   "conjunto": true
+  },
+  {
+   "id": "NM23-F03",
+   "dif": "facil",
+   "ref": "Nm 23:5",
+   "pregunta": "¿Qué puso Jehová en la boca de Balaam?",
+   "explicacion": "Luego lo mandó volver a Balac.",
+   "verificar": [
+    {
+     "ref": "23:5",
+     "contiene": [
+      "Y Jehová puso palabra en la boca de Balaam"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Palabra",
+    "Un carbón",
+    "Miel",
+    "Un freno"
+   ]
+  },
+  {
+   "id": "NM23-F04",
+   "dif": "facil",
+   "ref": "Nm 23:6",
+   "pregunta": "¿Quiénes estaban con Balac cuando Balaam volvió a él?",
+   "explicacion": "Todos esperaban su mensaje.",
+   "verificar": [
+    {
+     "ref": "23:6",
+     "contiene": [
+      "él y todos los príncipes de Moab"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los príncipes de Moab",
+    "Los sacerdotes de Baal",
+    "Los ancianos de Israel",
+    "Los criados de Balaam"
+   ]
+  },
+  {
+   "id": "NM23-F05",
+   "dif": "facil",
+   "ref": "Nm 23:7",
+   "pregunta": "En sus parábolas, ¿con qué otro nombre llama Balaam a Israel?",
+   "explicacion": "Usa los dos nombres para el mismo pueblo.",
+   "verificar": [
+    {
+     "ref": "23:7",
+     "contiene": [
+      "Ven, maldíceme a Jacob, Y ven, execra a Israel"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jacob",
+    "con el de jacob",
+    "el de jacob"
+   ],
+   "mostrar": "Jacob"
+  },
+  {
+   "id": "NM23-F06",
+   "dif": "facil",
+   "ref": "Nm 23:8",
+   "pregunta": "En su primera parábola, ¿a quién no ve Balaam razón para maldecir?",
+   "explicacion": "Lo expresa con una pregunta.",
+   "verificar": [
+    {
+     "ref": "23:8",
+     "contiene": [
+      "¿Por qué maldeciré yo al que Dios no maldijo?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al que Dios no maldijo",
+    "Al que ofrece holocausto",
+    "Al que habita en Moab",
+    "Al que le paga con oro"
+   ]
+  },
+  {
+   "id": "NM23-F07",
+   "dif": "facil",
+   "ref": "Nm 23:11",
+   "pregunta": "¿Qué reprochó Balac a Balaam tras oír la primera parábola?",
+   "explicacion": "Lo había traído para lo contrario.",
+   "verificar": [
+    {
+     "ref": "23:11",
+     "contiene": [
+      "y he aquí has proferido bendiciones"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Haber proferido bendiciones",
+    "Haber llegado tarde",
+    "Haber pedido plata",
+    "Haber hablado en secreto"
+   ]
+  },
+  {
+   "id": "NM23-F08",
+   "dif": "facil",
+   "ref": "Nm 23:15",
+   "pregunta": "¿A quién iba a encontrar Balaam mientras Balac esperaba en la cumbre de Pisga?",
+   "explicacion": "Balac se quedó aguardando.",
+   "verificar": [
+    {
+     "ref": "23:15",
+     "contiene": [
+      "yo iré a encontrar a Dios allí"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A Dios",
+    "A Moisés",
+    "A los ancianos",
+    "A sus criados"
+   ]
+  },
+  {
+   "id": "NM23-F09",
+   "dif": "facil",
+   "ref": "Nm 23:17",
+   "pregunta": "¿Qué preguntó Balac a Balaam cuando volvió a él en la cumbre de Pisga?",
+   "explicacion": "Después escuchó la segunda parábola.",
+   "verificar": [
+    {
+     "ref": "23:17",
+     "contiene": [
+      "y le dijo Balac: ¿Qué ha dicho Jehová?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Qué había dicho Jehová",
+    "Dónde había estado",
+    "Cuántos eran en Israel",
+    "Quién lo acompañaba"
+   ]
+  },
+  {
+   "id": "NM23-F10",
+   "dif": "facil",
+   "ref": "Nm 23:19",
+   "pregunta": "Completa las palabras de Balaam: «Dios no es hombre, para que…» (una palabra)",
+   "explicacion": "Son de la segunda parábola.",
+   "verificar": [
+    {
+     "ref": "23:19",
+     "contiene": [
+      "Dios no es hombre, para que mienta"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "mienta",
+    "mentir",
+    "miente"
+   ],
+   "mostrar": "Mienta"
+  },
+  {
+   "id": "NM23-F11",
+   "dif": "facil",
+   "ref": "Nm 23:22",
+   "pregunta": "En la segunda parábola, ¿de dónde dice Balaam que Dios ha sacado al pueblo?",
+   "explicacion": "Lo dice después de afirmar que Jehová está con él.",
+   "verificar": [
+    {
+     "ref": "23:22",
+     "contiene": [
+      "Dios los ha sacado de Egipto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Egipto",
+    "De Babilonia",
+    "De Madián",
+    "De Canaán"
+   ]
+  },
+  {
+   "id": "NM23-F12",
+   "dif": "facil",
+   "ref": "Nm 23:22",
+   "pregunta": "En la segunda parábola, ¿fuerzas como de qué animal se mencionan?",
+   "explicacion": "La comparación viene tras recordar la salida del pueblo.",
+   "verificar": [
+    {
+     "ref": "23:22",
+     "contiene": [
+      "Tiene fuerzas como de búfalo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "bufalo",
+    "de bufalo",
+    "el bufalo",
+    "un bufalo",
+    "como de bufalo"
+   ],
+   "mostrar": "Búfalo"
+  },
+  {
+   "id": "NM23-F13",
+   "dif": "facil",
+   "ref": "Nm 23:24",
+   "pregunta": "En la segunda parábola, ¿como qué animal se levantará el pueblo?",
+   "explicacion": "También dice que se erguirá como él.",
+   "verificar": [
+    {
+     "ref": "23:24",
+     "contiene": [
+      "He aquí el pueblo que como león se levantará"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "León",
+    "Oso",
+    "Lobo",
+    "Águila"
+   ]
+  },
+  {
+   "id": "NM23-F14",
+   "dif": "facil",
+   "ref": "Nm 23:25",
+   "pregunta": "¿Qué pidió Balac a Balaam después de la segunda parábola?",
+   "explicacion": "Pese a ello, volvió a intentarlo en otro lugar.",
+   "verificar": [
+    {
+     "ref": "23:25",
+     "contiene": [
+      "Ya que no lo maldices, tampoco lo bendigas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que ni maldijera ni bendijera al pueblo",
+    "Que repitiera despacio la parábola",
+    "Que orara a Jehová por Moab",
+    "Que se volviera a su tierra"
+   ]
+  },
+  {
+   "id": "NM23-F15",
+   "dif": "facil",
+   "ref": "Nm 23:26",
+   "pregunta": "Tras la segunda parábola, ¿qué contestó Balaam que tenía que hacer?",
+   "explicacion": "Recordó a Balac que ya se lo había dicho.",
+   "verificar": [
+    {
+     "ref": "23:26",
+     "contiene": [
+      "todo lo que Jehová me diga, eso tengo que hacer"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo que Jehová le dijera",
+    "Lo que Balac le pagara",
+    "Lo que el pueblo quisiera",
+    "Lo que los príncipes votaran"
+   ]
+  },
+  {
+   "id": "NM23-F16",
+   "dif": "facil",
+   "ref": "Nm 23:27",
+   "pregunta": "¿Qué esperaba Balac que le pareciera bien a Dios en el tercer lugar?",
+   "explicacion": "Por eso lo llevó a otra cumbre.",
+   "verificar": [
+    {
+     "ref": "23:27",
+     "contiene": [
+      "por ventura parecerá bien a Dios que desde allí me lo maldigas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que Balaam maldijera al pueblo",
+    "Que Moab saliera a la guerra",
+    "Que Israel pagara tributo",
+    "Que Balaam reinara con él"
+   ]
+  },
+  {
+   "id": "NM23-D01",
+   "dif": "dificil",
+   "ref": "Nm 23:3",
+   "pregunta": "¿Junto a qué mandó Balaam a Balac que se pusiera mientras él se apartaba?",
+   "explicacion": "Se lo dijo en los dos primeros lugares.",
+   "verificar": [
+    {
+     "ref": "23:3",
+     "contiene": [
+      "Ponte junto a tu holocausto, y yo iré"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "su holocausto",
+    "holocausto",
+    "el holocausto",
+    "junto a su holocausto",
+    "a su holocausto",
+    "junto al holocausto"
+   ],
+   "mostrar": "Su holocausto"
+  },
+  {
+   "id": "NM23-D02",
+   "dif": "dificil",
+   "ref": "Nm 23:3",
+   "pregunta": "¿A dónde se fue Balaam después de los primeros sacrificios?",
+   "explicacion": "Pensaba que quizá Jehová le vendría al encuentro.",
+   "verificar": [
+    {
+     "ref": "23:3",
+     "contiene": [
+      "Y se fue a un monte descubierto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A un monte descubierto",
+    "A una cueva cercana",
+    "A la orilla del río",
+    "A la tienda de Balac"
+   ]
+  },
+  {
+   "id": "NM23-D03",
+   "dif": "dificil",
+   "ref": "Nm 23:7",
+   "pregunta": "¿De dónde dijo Balaam que lo había traído Balac?",
+   "explicacion": "Habla también de los montes del oriente.",
+   "verificar": [
+    {
+     "ref": "23:7",
+     "contiene": [
+      "De Aram me trajo Balac"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Aram",
+    "De Edom",
+    "De Basán",
+    "De Galaad"
+   ]
+  },
+  {
+   "id": "NM23-D04",
+   "dif": "dificil",
+   "ref": "Nm 23:9",
+   "pregunta": "En su primera parábola, ¿desde dónde dice Balaam que verá al pueblo?",
+   "explicacion": "Dice que lo mirará también desde los collados.",
+   "verificar": [
+    {
+     "ref": "23:9",
+     "contiene": [
+      "Porque de la cumbre de las peñas lo veré"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Desde la cumbre de las peñas",
+    "Desde la puerta de la ciudad",
+    "Desde el otro lado del Jordán",
+    "Desde los campos de Zoán"
+   ]
+  },
+  {
+   "id": "NM23-D05",
+   "dif": "dificil",
+   "ref": "Nm 23:9",
+   "pregunta": "En su primera parábola, ¿cómo dice Balaam que habitará el pueblo? (una palabra)",
+   "explicacion": "Lo dice al contemplarlo desde lo alto.",
+   "verificar": [
+    {
+     "ref": "23:9",
+     "contiene": [
+      "He aquí un pueblo que habitará confiado"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "confiado",
+    "confiadamente"
+   ],
+   "mostrar": "Confiado"
+  },
+  {
+   "id": "NM23-D06",
+   "dif": "dificil",
+   "ref": "Nm 23:9",
+   "pregunta": "En su primera parábola, ¿entre quiénes dice Balaam que no será contado el pueblo?",
+   "explicacion": "Lo dice al mirarlo desde los collados.",
+   "verificar": [
+    {
+     "ref": "23:9",
+     "contiene": [
+      "Y no será contado entre las naciones"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "las naciones",
+    "naciones",
+    "entre las naciones",
+    "entre naciones"
+   ],
+   "mostrar": "Las naciones"
+  },
+  {
+   "id": "NM23-D07",
+   "dif": "dificil",
+   "ref": "Nm 23:10",
+   "pregunta": "En su primera parábola, ¿de qué parte de Israel pregunta Balaam quién contará el número?",
+   "explicacion": "Pregunta también por el polvo de Jacob.",
+   "verificar": [
+    {
+     "ref": "23:10",
+     "contiene": [
+      "O el número de la cuarta parte de Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De la cuarta parte",
+    "De la tercera parte",
+    "De la décima parte",
+    "De la quinta parte"
+   ]
+  },
+  {
+   "id": "NM23-D08",
+   "dif": "dificil",
+   "ref": "Nm 23:10",
+   "pregunta": "¿La muerte de quiénes deseó para sí Balaam?",
+   "explicacion": "Quería que su postrimería fuera como la de ellos.",
+   "verificar": [
+    {
+     "ref": "23:10",
+     "contiene": [
+      "Muera yo la muerte de los rectos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "los rectos",
+    "rectos",
+    "de los rectos",
+    "la de los rectos",
+    "la muerte de los rectos"
+   ],
+   "mostrar": "Los rectos"
+  },
+  {
+   "id": "NM23-D09",
+   "dif": "dificil",
+   "ref": "Nm 23:13",
+   "pregunta": "¿A quiénes del pueblo vería Balaam desde el segundo lugar, según Balac?",
+   "explicacion": "No los vería a todos.",
+   "verificar": [
+    {
+     "ref": "23:13",
+     "contiene": [
+      "solamente los más cercanos verás, y no los verás todos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los más cercanos",
+    "A los más ancianos",
+    "A los más fuertes",
+    "A los más jóvenes"
+   ]
+  },
+  {
+   "id": "NM23-D10",
+   "dif": "dificil",
+   "ref": "Nm 23:14",
+   "pregunta": "¿A qué campo, en la cumbre de Pisga, llevó Balac a Balaam?",
+   "explicacion": "Fue el segundo lugar desde donde miró al pueblo.",
+   "verificar": [
+    {
+     "ref": "23:14",
+     "contiene": [
+      "Y lo llevó al campo de Zofim, a la cumbre de Pisga"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "zofim",
+    "campo de zofim",
+    "el campo de zofim",
+    "al campo de zofim",
+    "el de zofim",
+    "a zofim",
+    "al de zofim"
+   ],
+   "mostrar": "Zofim"
+  },
+  {
+   "id": "NM23-D11",
+   "dif": "dificil",
+   "ref": "Nm 23:18",
+   "pregunta": "Al empezar la segunda parábola, ¿cómo llama Balaam a Balac, además de por su nombre?",
+   "explicacion": "Le pide que se levante y escuche.",
+   "verificar": [
+    {
+     "ref": "23:18",
+     "contiene": [
+      "Escucha mis palabras, hijo de Zipor"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hijo de Zipor",
+    "Hijo de Beor",
+    "Hijo de Nun",
+    "Hijo de Jefone"
+   ]
+  },
+  {
+   "id": "NM23-D12",
+   "dif": "dificil",
+   "ref": "Nm 23:19",
+   "pregunta": "Completa las palabras de Balaam sobre Dios: «Ni hijo de hombre para que…»",
+   "explicacion": "Añade que Dios cumple lo que habla.",
+   "verificar": [
+    {
+     "ref": "23:19",
+     "contiene": [
+      "Ni hijo de hombre para que se arrepienta"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "se arrepienta",
+    "arrepienta",
+    "arrepentirse",
+    "se arrepiente"
+   ],
+   "mostrar": "Se arrepienta"
+  },
+  {
+   "id": "NM23-D13",
+   "dif": "dificil",
+   "ref": "Nm 23:20",
+   "pregunta": "En la segunda parábola, ¿qué dice Balaam que ha recibido orden de hacer?",
+   "explicacion": "Reconoce que no podrá revocarlo.",
+   "verificar": [
+    {
+     "ref": "23:20",
+     "contiene": [
+      "He aquí, he recibido orden de bendecir"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "bendecir",
+    "bendecirlo",
+    "bendecirlos",
+    "bendecir al pueblo",
+    "bendecir a israel",
+    "bendecir a jacob",
+    "dar bendicion"
+   ],
+   "mostrar": "Bendecir"
+  },
+  {
+   "id": "NM23-D14",
+   "dif": "dificil",
+   "ref": "Nm 23:21",
+   "pregunta": "En la segunda parábola, ¿qué dice Balaam que Dios no ha notado en el pueblo?",
+   "explicacion": "Lo afirma antes de decir que Jehová está con él.",
+   "verificar": [
+    {
+     "ref": "23:21",
+     "contiene": [
+      "No ha notado iniquidad en Jacob"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Iniquidad",
+    "Debilidad",
+    "Tristeza",
+    "Pobreza"
+   ]
+  },
+  {
+   "id": "NM23-D15",
+   "dif": "dificil",
+   "ref": "Nm 23:21",
+   "pregunta": "En la segunda parábola, ¿júbilo de quién hay en el pueblo?",
+   "explicacion": "Lo dice junto con que Jehová está con él.",
+   "verificar": [
+    {
+     "ref": "23:21",
+     "contiene": [
+      "Y júbilo de rey en él"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "de rey",
+    "rey",
+    "un rey",
+    "de un rey",
+    "el rey",
+    "del rey"
+   ],
+   "mostrar": "De rey"
+  },
+  {
+   "id": "NM23-D16",
+   "dif": "dificil",
+   "ref": "Nm 23:23",
+   "pregunta": "En la segunda parábola, ¿qué dos cosas no hay contra el pueblo?",
+   "explicacion": "En su lugar se hablará de lo que ha hecho Dios.",
+   "verificar": [
+    {
+     "ref": "23:23",
+     "contiene": [
+      "contra Jacob no hay agüero, Ni adivinación contra Israel"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "aguero adivinacion",
+    "aguero y adivinacion",
+    "aguero ni adivinacion",
+    "ni aguero ni adivinacion",
+    "aguero o adivinacion",
+    "adivinacion o aguero",
+    "agueros y adivinacion",
+    "agueros y adivinaciones",
+    "agueros o adivinaciones",
+    "agueros adivinaciones"
+   ],
+   "mostrar": "Agüero y adivinación",
+   "conjunto": true
+  },
+  {
+   "id": "NM23-D17",
+   "dif": "dificil",
+   "ref": "Nm 23:24",
+   "pregunta": "En la segunda parábola, ¿hasta cuándo no se echará el pueblo?",
+   "explicacion": "Lo dice al compararlo con un animal.",
+   "verificar": [
+    {
+     "ref": "23:24",
+     "contiene": [
+      "No se echará hasta que devore la presa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hasta que devore la presa",
+    "Hasta que pase el Jordán",
+    "Hasta que amanezca el día",
+    "Hasta que llegue la siega"
+   ]
+  },
+  {
+   "id": "NM23-D18",
+   "dif": "dificil",
+   "ref": "Nm 23:28",
+   "pregunta": "¿Cómo se llama la cumbre que fue el tercer lugar al que Balac llevó a Balaam?",
+   "explicacion": "Allí se levantaron altares de nuevo.",
+   "verificar": [
+    {
+     "ref": "23:28",
+     "contiene": [
+      "Y Balac llevó a Balaam a la cumbre de Peor"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "peor",
+    "de peor",
+    "monte peor",
+    "la cumbre de peor",
+    "el monte peor",
+    "cumbre de peor",
+    "a la cumbre de peor"
+   ],
+   "mostrar": "Peor"
+  },
+  {
+   "id": "NM23-D19",
+   "dif": "dificil",
+   "ref": "Nm 23:28",
+   "pregunta": "¿Hacia dónde mira la última cumbre a la que Balac llevó a Balaam?",
+   "explicacion": "Balac esperaba tener allí mejor resultado.",
+   "verificar": [
+    {
+     "ref": "23:28",
+     "contiene": [
+      "la cumbre de Peor, que mira hacia el desierto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hacia el desierto",
+    "Hacia el Jordán",
+    "Hacia el Mar Rojo",
+    "Hacia Jericó"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,771 @@
+{
+ "libro": "Números",
+ "nivel": "Números 20",
+ "titulo": "Dificultades en el camino",
+ "capitulos": [
+  20
+ ],
+ "preguntas": [
+  {
+   "id": "NM20-F01",
+   "dif": "facil",
+   "ref": "Nm 20:1",
+   "pregunta": "¿Qué mujer murió en Cades?",
+   "explicacion": "También fue sepultada allí.",
+   "verificar": [
+    {
+     "ref": "20:1",
+     "contiene": [
+      "allí murió María, y allí fue sepultada"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "maria",
+    "maria la hermana de moises",
+    "maria hermana de moises",
+    "maria la hermana de aaron",
+    "maria hermana de aaron"
+   ],
+   "mostrar": "María"
+  },
+  {
+   "id": "NM20-F02",
+   "dif": "facil",
+   "ref": "Nm 20:2",
+   "pregunta": "¿Contra quiénes se juntó la congregación cuando faltó el agua en Cades?",
+   "explicacion": "El pueblo no tenía qué beber.",
+   "verificar": [
+    {
+     "ref": "20:2",
+     "contiene": [
+      "se juntaron contra Moisés y Aarón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Contra Moisés y Aarón",
+    "Contra Josué y Caleb",
+    "Contra los jefes de las tribus",
+    "Contra los hijos de Coat"
+   ]
+  },
+  {
+   "id": "NM20-F03",
+   "dif": "facil",
+   "ref": "Nm 20:6",
+   "pregunta": "¿Qué hicieron Moisés y Aarón a la puerta del tabernáculo de reunión?",
+   "explicacion": "Venían de estar delante de la congregación.",
+   "verificar": [
+    {
+     "ref": "20:6",
+     "contiene": [
+      "se postraron sobre sus rostros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se postraron sobre sus rostros",
+    "Rasgaron todos sus vestidos",
+    "Ofrecieron incienso a Jehová",
+    "Tocaron las trompetas de plata"
+   ]
+  },
+  {
+   "id": "NM20-F04",
+   "dif": "facil",
+   "ref": "Nm 20:6",
+   "pregunta": "¿Qué apareció sobre Moisés y Aarón a la puerta del tabernáculo?",
+   "explicacion": "Después Jehová habló a Moisés.",
+   "verificar": [
+    {
+     "ref": "20:6",
+     "contiene": [
+      "la gloria de Jehová apareció sobre ellos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La gloria de Jehová",
+    "El ángel de Jehová",
+    "Una estrella del cielo",
+    "Un arco en las nubes"
+   ]
+  },
+  {
+   "id": "NM20-F05",
+   "dif": "facil",
+   "ref": "Nm 20:8",
+   "pregunta": "¿Qué mandó Jehová hacer con la peña a Moisés y a Aarón?",
+   "explicacion": "Debía hacerse a la vista de la congregación.",
+   "verificar": [
+    {
+     "ref": "20:8",
+     "contiene": [
+      "hablad a la peña a vista de ellos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que le hablaran",
+    "Que la golpearan",
+    "Que la ungieran",
+    "Que la rodearan"
+   ]
+  },
+  {
+   "id": "NM20-F06",
+   "dif": "facil",
+   "ref": "Nm 20:9",
+   "pregunta": "¿Qué tomó Moisés de delante de Jehová antes de reunir a la congregación junto a la peña?",
+   "explicacion": "Lo hizo como Jehová le mandó.",
+   "verificar": [
+    {
+     "ref": "20:9",
+     "contiene": [
+      "Moisés tomó la vara de delante de Jehová"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "vara",
+    "la vara",
+    "una vara",
+    "su vara"
+   ],
+   "mostrar": "La vara"
+  },
+  {
+   "id": "NM20-F07",
+   "dif": "facil",
+   "ref": "Nm 20:10",
+   "pregunta": "¿Cómo llamó Moisés a la congregación delante de la peña?",
+   "explicacion": "Luego les hizo una pregunta.",
+   "verificar": [
+    {
+     "ref": "20:10",
+     "contiene": [
+      "¡Oíd ahora, rebeldes!"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "rebeldes",
+    "rebelde"
+   ],
+   "mostrar": "Rebeldes"
+  },
+  {
+   "id": "NM20-F08",
+   "dif": "facil",
+   "ref": "Nm 20:11",
+   "pregunta": "¿Cuántas veces golpeó Moisés la peña?",
+   "explicacion": "Salieron muchas aguas.",
+   "verificar": [
+    {
+     "ref": "20:11",
+     "contiene": [
+      "golpeó la peña con su vara dos veces"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "dos",
+    "2",
+    "dos veces",
+    "2 veces"
+   ],
+   "mostrar": "Dos"
+  },
+  {
+   "id": "NM20-F09",
+   "dif": "facil",
+   "ref": "Nm 20:12",
+   "pregunta": "¿Qué les pasaría a Moisés y a Aarón por no haber creído en Jehová?",
+   "explicacion": "Se lo dijo Jehová después de salir el agua.",
+   "verificar": [
+    {
+     "ref": "20:12",
+     "contiene": [
+      "no meteréis esta congregación en la tierra que les he dado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No meterían al pueblo en la tierra",
+    "No volverían a hablar al pueblo",
+    "No servirían más en el altar",
+    "No tendrían más descendencia"
+   ]
+  },
+  {
+   "id": "NM20-F10",
+   "dif": "facil",
+   "ref": "Nm 20:13",
+   "pregunta": "¿Cómo se llama a las aguas que salieron de la peña?",
+   "explicacion": "El nombre recuerda lo que hizo el pueblo con Jehová.",
+   "verificar": [
+    {
+     "ref": "20:13",
+     "contiene": [
+      "Estas son las aguas de la rencilla"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las aguas de la rencilla",
+    "Las aguas de la promesa",
+    "Las aguas de la amargura",
+    "Las aguas de la alegría"
+   ]
+  },
+  {
+   "id": "NM20-F11",
+   "dif": "facil",
+   "ref": "Nm 20:14",
+   "pregunta": "¿A quiénes envió Moisés desde Cades al rey de Edom?",
+   "explicacion": "Llevaban un mensaje de parte de Israel.",
+   "verificar": [
+    {
+     "ref": "20:14",
+     "contiene": [
+      "Envió Moisés embajadores al rey de Edom desde Cades"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A unos embajadores",
+    "A unos espías",
+    "A unos sacerdotes",
+    "A unos arqueros"
+   ]
+  },
+  {
+   "id": "NM20-F12",
+   "dif": "facil",
+   "ref": "Nm 20:21",
+   "pregunta": "¿Qué hizo Israel cuando Edom no lo dejó pasar por su territorio?",
+   "explicacion": "El pueblo siguió su viaje.",
+   "verificar": [
+    {
+     "ref": "20:21",
+     "contiene": [
+      "se desvió Israel de él"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se desvió de él",
+    "Lo atacó de noche",
+    "Regresó a Egipto",
+    "Pagó un tributo"
+   ]
+  },
+  {
+   "id": "NM20-F13",
+   "dif": "facil",
+   "ref": "Nm 20:22",
+   "pregunta": "¿A qué monte llegó Israel después de partir de Cades?",
+   "explicacion": "Llegó toda la congregación.",
+   "verificar": [
+    {
+     "ref": "20:22",
+     "contiene": [
+      "partiendo de Cades los hijos de Israel, toda aquella congregación, vinieron al monte de Hor"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "hor",
+    "monte de hor",
+    "el monte de hor",
+    "al monte de hor",
+    "monte hor",
+    "el monte hor",
+    "al monte hor",
+    "al hor",
+    "al de hor",
+    "el de hor"
+   ],
+   "mostrar": "Al monte de Hor"
+  },
+  {
+   "id": "NM20-F14",
+   "dif": "facil",
+   "ref": "Nm 20:28",
+   "pregunta": "¿Dónde murió Aarón?",
+   "explicacion": "Jehová lo había anunciado antes.",
+   "verificar": [
+    {
+     "ref": "20:28",
+     "contiene": [
+      "Aarón murió allí en la cumbre del monte"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En la cumbre de un monte",
+    "A la puerta del tabernáculo",
+    "A la orilla de un río",
+    "En medio del campamento"
+   ]
+  },
+  {
+   "id": "NM20-F15",
+   "dif": "facil",
+   "ref": "Nm 20:28",
+   "pregunta": "¿A quién se vistió con las vestiduras de Aarón?",
+   "explicacion": "Ocurrió poco antes de la muerte de Aarón.",
+   "verificar": [
+    {
+     "ref": "20:28",
+     "contiene": [
+      "se las vistió a Eleazar su hijo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "eleazar",
+    "a eleazar",
+    "eleazar su hijo",
+    "a eleazar su hijo",
+    "eleazar hijo de aaron",
+    "a su hijo eleazar",
+    "su hijo eleazar"
+   ],
+   "mostrar": "A Eleazar"
+  },
+  {
+   "id": "NM20-F16",
+   "dif": "facil",
+   "ref": "Nm 20:29",
+   "pregunta": "¿Cuántos días duró el duelo de Israel por Aarón?",
+   "explicacion": "Participaron todas las familias.",
+   "verificar": [
+    {
+     "ref": "20:29",
+     "contiene": [
+      "le hicieron duelo por treinta días"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "treinta",
+    "30",
+    "treinta dias",
+    "30 dias"
+   ],
+   "mostrar": "Treinta"
+  },
+  {
+   "id": "NM20-D01",
+   "dif": "dificil",
+   "ref": "Nm 20:1",
+   "pregunta": "¿A qué desierto llegó toda la congregación en el mes primero?",
+   "explicacion": "El pueblo acampó allí.",
+   "verificar": [
+    {
+     "ref": "20:1",
+     "contiene": [
+      "al desierto de Zin, en el mes primero"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "zin",
+    "de zin",
+    "al de zin",
+    "el de zin",
+    "desierto de zin",
+    "al desierto de zin",
+    "el desierto de zin",
+    "a zin"
+   ],
+   "mostrar": "Al de Zin"
+  },
+  {
+   "id": "NM20-D02",
+   "dif": "dificil",
+   "ref": "Nm 20:3",
+   "pregunta": "¿Qué lamentó el pueblo cuando le faltó el agua en Cades?",
+   "explicacion": "Lo dijo al quejarse.",
+   "verificar": [
+    {
+     "ref": "20:3",
+     "contiene": [
+      "¡Ojalá hubiéramos muerto cuando perecieron nuestros hermanos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No haber muerto con sus hermanos",
+    "No haber seguido a los espías",
+    "No haber guardado más maná",
+    "No haber cruzado antes el Jordán"
+   ]
+  },
+  {
+   "id": "NM20-D03",
+   "dif": "dificil",
+   "ref": "Nm 20:5",
+   "pregunta": "Al quejarse en Cades, el pueblo nombró higueras, viñas y otro fruto que no había allí. ¿Cuál?",
+   "explicacion": "También dijo que no era lugar de sementera.",
+   "verificar": [
+    {
+     "ref": "20:5",
+     "contiene": [
+      "No es lugar de sementera, de higueras, de viñas ni de granadas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "granadas",
+    "granada",
+    "las granadas",
+    "granado",
+    "granados",
+    "de granadas"
+   ],
+   "mostrar": "Granadas"
+  },
+  {
+   "id": "NM20-D04",
+   "dif": "dificil",
+   "ref": "Nm 20:8",
+   "pregunta": "Además de a la congregación, ¿a quiénes se daría de beber del agua de la peña?",
+   "explicacion": "El agua salió en abundancia.",
+   "verificar": [
+    {
+     "ref": "20:8",
+     "contiene": [
+      "darás de beber a la congregación y a sus bestias"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "bestias",
+    "las bestias",
+    "a las bestias",
+    "sus bestias",
+    "a sus bestias",
+    "animales",
+    "los animales",
+    "a los animales",
+    "sus animales",
+    "a sus animales",
+    "ganado",
+    "ganados",
+    "el ganado",
+    "los ganados",
+    "sus ganados",
+    "al ganado",
+    "a sus ganados",
+    "su ganado",
+    "a su ganado"
+   ],
+   "mostrar": "A sus bestias"
+  },
+  {
+   "id": "NM20-D05",
+   "dif": "dificil",
+   "ref": "Nm 20:11",
+   "pregunta": "¿Qué hizo Moisés justo antes de golpear la peña?",
+   "explicacion": "La congregación estaba reunida delante.",
+   "verificar": [
+    {
+     "ref": "20:11",
+     "contiene": [
+      "Entonces alzó Moisés su mano y golpeó la peña"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Alzó su mano",
+    "Se quitó el calzado",
+    "Edificó un altar",
+    "Lavó sus pies"
+   ]
+  },
+  {
+   "id": "NM20-D06",
+   "dif": "dificil",
+   "ref": "Nm 20:14",
+   "pregunta": "En el mensaje al rey de Edom, ¿qué parentesco decía tener Israel con él?",
+   "explicacion": "Con esas palabras empezaba el mensaje.",
+   "verificar": [
+    {
+     "ref": "20:14",
+     "contiene": [
+      "Así dice Israel tu hermano"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "hermano",
+    "su hermano",
+    "tu hermano",
+    "hermanos",
+    "el de hermano",
+    "eran hermanos",
+    "de hermano"
+   ],
+   "mostrar": "Hermano"
+  },
+  {
+   "id": "NM20-D07",
+   "dif": "dificil",
+   "ref": "Nm 20:16",
+   "pregunta": "Según el mensaje al rey de Edom, ¿a quién envió Jehová para sacar a Israel de Egipto?",
+   "explicacion": "Antes el pueblo había clamado a Jehová.",
+   "verificar": [
+    {
+     "ref": "20:16",
+     "contiene": [
+      "envió un ángel, y nos sacó de Egipto"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "angel",
+    "un angel",
+    "a un angel",
+    "el angel",
+    "al angel",
+    "su angel",
+    "a su angel"
+   ],
+   "mostrar": "A un ángel"
+  },
+  {
+   "id": "NM20-D08",
+   "dif": "dificil",
+   "ref": "Nm 20:16",
+   "pregunta": "Según el mensaje al rey de Edom, ¿dónde estaba la ciudad de Cades?",
+   "explicacion": "Allí se encontraba entonces Israel.",
+   "verificar": [
+    {
+     "ref": "20:16",
+     "contiene": [
+      "estamos en Cades, ciudad cercana a tus fronteras"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cerca de sus fronteras",
+    "A orillas del Jordán",
+    "Al pie del Sinaí",
+    "En medio de Canaán"
+   ]
+  },
+  {
+   "id": "NM20-D09",
+   "dif": "dificil",
+   "ref": "Nm 20:17",
+   "pregunta": "¿Por qué lugares prometió Israel no pasar si entraba en la tierra de Edom?",
+   "explicacion": "Tampoco se apartaría a los lados.",
+   "verificar": [
+    {
+     "ref": "20:17",
+     "contiene": [
+      "No pasaremos por labranza, ni por viña"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por labranza ni por viña",
+    "Por aldea ni por ciudad",
+    "Por monte ni por valle",
+    "Por mercado ni por plaza"
+   ]
+  },
+  {
+   "id": "NM20-D10",
+   "dif": "dificil",
+   "ref": "Nm 20:17",
+   "pregunta": "En el primer mensaje al rey de Edom, ¿de dónde prometió Israel no beber agua?",
+   "explicacion": "Era una de las condiciones que Israel ofrecía.",
+   "verificar": [
+    {
+     "ref": "20:17",
+     "contiene": [
+      "ni beberemos agua de pozos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "pozos",
+    "de pozos",
+    "de los pozos",
+    "los pozos",
+    "pozo",
+    "de sus pozos",
+    "sus pozos",
+    "del pozo",
+    "de ningun pozo"
+   ],
+   "mostrar": "De los pozos"
+  },
+  {
+   "id": "NM20-D11",
+   "dif": "dificil",
+   "ref": "Nm 20:17",
+   "pregunta": "En el primer mensaje al rey de Edom, ¿por qué camino dijo Israel que iría?",
+   "explicacion": "No se apartaría a diestra ni a siniestra.",
+   "verificar": [
+    {
+     "ref": "20:17",
+     "contiene": [
+      "por el camino real iremos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "real",
+    "el real",
+    "camino real",
+    "el camino real",
+    "por el camino real",
+    "por el real"
+   ],
+   "mostrar": "Por el camino real"
+  },
+  {
+   "id": "NM20-D12",
+   "dif": "dificil",
+   "ref": "Nm 20:18",
+   "pregunta": "Si Israel pasaba por su país, ¿cómo dijo Edom que saldría contra él? (una palabra)",
+   "explicacion": "Fue su primera respuesta.",
+   "verificar": [
+    {
+     "ref": "20:18",
+     "contiene": [
+      "saldré contra ti armado"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "armado",
+    "armados",
+    "con armas"
+   ],
+   "mostrar": "Armado"
+  },
+  {
+   "id": "NM20-D13",
+   "dif": "dificil",
+   "ref": "Nm 20:19",
+   "pregunta": "¿Qué ofreció Israel pagar a Edom?",
+   "explicacion": "Lo ofreció para él y para sus ganados.",
+   "verificar": [
+    {
+     "ref": "20:19",
+     "contiene": [
+      "si bebiéremos tus aguas yo y mis ganados, daré el precio de ellas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El agua que bebiera",
+    "El pan que comiera",
+    "La leña que quemara",
+    "La hierba que pisara"
+   ]
+  },
+  {
+   "id": "NM20-D14",
+   "dif": "dificil",
+   "ref": "Nm 20:20",
+   "pregunta": "¿Con qué salió Edom contra Israel?",
+   "explicacion": "Salió con mano fuerte.",
+   "verificar": [
+    {
+     "ref": "20:20",
+     "contiene": [
+      "salió Edom contra él con mucho pueblo, y mano fuerte"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con mucho pueblo",
+    "Con carros de hierro",
+    "Con muchos caballos",
+    "Con reyes aliados"
+   ]
+  },
+  {
+   "id": "NM20-D15",
+   "dif": "dificil",
+   "ref": "Nm 20:24",
+   "pregunta": "¿Con qué palabras anunció Jehová la muerte de Aarón?",
+   "explicacion": "Jehová lo dijo a Moisés y al propio Aarón.",
+   "verificar": [
+    {
+     "ref": "20:24",
+     "contiene": [
+      "Aarón será reunido a su pueblo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "«Será reunido a su pueblo»",
+    "«Volverá al polvo»",
+    "«Dormirá con sus padres»",
+    "«Descenderá al Seol»"
+   ]
+  },
+  {
+   "id": "NM20-D16",
+   "dif": "dificil",
+   "ref": "Nm 20:28",
+   "pregunta": "¿Quién desnudó a Aarón de sus vestiduras?",
+   "explicacion": "Lo hizo por mandato de Jehová.",
+   "verificar": [
+    {
+     "ref": "20:28",
+     "contiene": [
+      "Moisés desnudó a Aarón de sus vestiduras"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "moises",
+    "su hermano",
+    "su hermano moises",
+    "moises su hermano"
+   ],
+   "mostrar": "Moisés"
+  }
+ ]
+}

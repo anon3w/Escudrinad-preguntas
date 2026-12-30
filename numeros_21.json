@@ -1,0 +1,941 @@
+{
+ "libro": "Números",
+ "nivel": "Números 21",
+ "titulo": "Camino de Basán",
+ "capitulos": [
+  21
+ ],
+ "preguntas": [
+  {
+   "id": "NM21-F01",
+   "dif": "facil",
+   "ref": "Nm 21:1",
+   "pregunta": "¿Qué tomó de Israel el rey de Arad cuando peleó contra él?",
+   "explicacion": "Salió a pelear al oír que Israel se acercaba.",
+   "verificar": [
+    {
+     "ref": "21:1",
+     "contiene": [
+      "y tomó de él prisioneros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Prisioneros",
+    "Ganado",
+    "Oro y plata",
+    "Tiendas"
+   ]
+  },
+  {
+   "id": "NM21-F02",
+   "dif": "facil",
+   "ref": "Nm 21:2",
+   "pregunta": "¿Qué prometió hacer Israel, en su voto a Jehová, si vencía al pueblo del rey de Arad?",
+   "explicacion": "Jehová escuchó aquel voto.",
+   "verificar": [
+    {
+     "ref": "21:2",
+     "contiene": [
+      "yo destruiré sus ciudades"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Destruir sus ciudades",
+    "Repartir sus campos",
+    "Perdonar a sus hijos",
+    "Levantar un altar"
+   ]
+  },
+  {
+   "id": "NM21-F03",
+   "dif": "facil",
+   "ref": "Nm 21:4",
+   "pregunta": "¿Qué tierra quiso rodear Israel al ir camino del Mar Rojo?",
+   "explicacion": "Ocurrió después de vencer al rey de Arad.",
+   "verificar": [
+    {
+     "ref": "21:4",
+     "contiene": [
+      "camino del Mar Rojo, para rodear la tierra de Edom"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "edom",
+    "la tierra de edom",
+    "tierra de edom",
+    "la de edom"
+   ],
+   "mostrar": "Edom"
+  },
+  {
+   "id": "NM21-F04",
+   "dif": "facil",
+   "ref": "Nm 21:4",
+   "pregunta": "¿Qué le pasó al pueblo por el camino del Mar Rojo?",
+   "explicacion": "Poco después empezaron las quejas.",
+   "verificar": [
+    {
+     "ref": "21:4",
+     "contiene": [
+      "y se desanimó el pueblo por el camino"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se desanimó",
+    "Se dividió",
+    "Se perdió",
+    "Se enriqueció"
+   ]
+  },
+  {
+   "id": "NM21-F05",
+   "dif": "facil",
+   "ref": "Nm 21:5",
+   "pregunta": "¿Dónde temía morir el pueblo después de haber subido de Egipto?",
+   "explicacion": "Así se lo reprochó a Dios y a Moisés.",
+   "verificar": [
+    {
+     "ref": "21:5",
+     "contiene": [
+      "para que muramos en este desierto"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "en el desierto",
+    "desierto",
+    "el desierto",
+    "en este desierto",
+    "en un desierto"
+   ],
+   "mostrar": "En el desierto"
+  },
+  {
+   "id": "NM21-F06",
+   "dif": "facil",
+   "ref": "Nm 21:5",
+   "pregunta": "¿Qué dos cosas dijo el pueblo que no había, mientras iba camino del Mar Rojo?",
+   "explicacion": "Era parte de su queja.",
+   "verificar": [
+    {
+     "ref": "21:5",
+     "contiene": [
+      "Pues no hay pan ni agua"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "pan agua",
+    "pan y agua",
+    "pan ni agua",
+    "pan o agua",
+    "agua o pan",
+    "ni pan ni agua",
+    "el pan y el agua"
+   ],
+   "mostrar": "Pan y agua",
+   "conjunto": true
+  },
+  {
+   "id": "NM21-F07",
+   "dif": "facil",
+   "ref": "Nm 21:6",
+   "pregunta": "¿Qué animales envió Jehová entre el pueblo?",
+   "explicacion": "El texto dice que eran ardientes y que murió mucha gente.",
+   "verificar": [
+    {
+     "ref": "21:6",
+     "contiene": [
+      "Jehová envió entre el pueblo serpientes ardientes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Serpientes",
+    "Leones",
+    "Lobos",
+    "Osos"
+   ]
+  },
+  {
+   "id": "NM21-F08",
+   "dif": "facil",
+   "ref": "Nm 21:7",
+   "pregunta": "¿Qué hizo Moisés cuando el pueblo le dijo que había pecado?",
+   "explicacion": "El pueblo mismo se lo había pedido.",
+   "verificar": [
+    {
+     "ref": "21:7",
+     "contiene": [
+      "Y Moisés oró por el pueblo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Oró por el pueblo",
+    "Subió al monte",
+    "Rasgó sus vestidos",
+    "Reunió a los jueces"
+   ]
+  },
+  {
+   "id": "NM21-F09",
+   "dif": "facil",
+   "ref": "Nm 21:8",
+   "pregunta": "¿Qué tenía que hacer con la figura hecha por Moisés quien hubiera sido mordido?",
+   "explicacion": "Quien lo hacía, vivía.",
+   "verificar": [
+    {
+     "ref": "21:8",
+     "contiene": [
+      "cualquiera que fuere mordido y mirare a ella, vivirá"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Mirarla",
+    "Tocarla",
+    "Besarla",
+    "Ungirla"
+   ]
+  },
+  {
+   "id": "NM21-F10",
+   "dif": "facil",
+   "ref": "Nm 21:9",
+   "pregunta": "¿De qué metal era la figura que hizo Moisés para los mordidos?",
+   "explicacion": "Jehová le había mandado hacer la figura.",
+   "verificar": [
+    {
+     "ref": "21:9",
+     "contiene": [
+      "Moisés hizo una serpiente de bronce"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "bronce",
+    "de bronce",
+    "el bronce"
+   ],
+   "mostrar": "Bronce"
+  },
+  {
+   "id": "NM21-F11",
+   "dif": "facil",
+   "ref": "Nm 21:9",
+   "pregunta": "¿Sobre qué puso Moisés la figura que Jehová le mandó hacer?",
+   "explicacion": "Es lo que Jehová le había indicado.",
+   "verificar": [
+    {
+     "ref": "21:9",
+     "contiene": [
+      "y la puso sobre una asta"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Una asta",
+    "Un altar",
+    "Una piedra",
+    "Una mesa"
+   ]
+  },
+  {
+   "id": "NM21-F12",
+   "dif": "facil",
+   "ref": "Nm 21:16",
+   "pregunta": "¿Qué mandó Jehová hacer a Moisés en el pozo de Beer?",
+   "explicacion": "Jehová iba a darles agua allí.",
+   "verificar": [
+    {
+     "ref": "21:16",
+     "contiene": [
+      "Reúne al pueblo, y les daré agua"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Reunir al pueblo",
+    "Golpear la peña",
+    "Contar a los varones",
+    "Edificar un altar"
+   ]
+  },
+  {
+   "id": "NM21-F13",
+   "dif": "facil",
+   "ref": "Nm 21:17",
+   "pregunta": "¿Qué hizo Israel junto al pozo de Beer?",
+   "explicacion": "Las primeras palabras fueron: «Sube, oh pozo».",
+   "verificar": [
+    {
+     "ref": "21:16",
+     "contiene": [
+      "De allí vinieron a Beer: este es el pozo"
+     ]
+    },
+    {
+     "ref": "21:17",
+     "contiene": [
+      "cantó Israel este cántico: Sube, oh pozo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cantó un cántico",
+    "Ofreció un becerro",
+    "Hizo un pacto",
+    "Guardó ayuno"
+   ]
+  },
+  {
+   "id": "NM21-F14",
+   "dif": "facil",
+   "ref": "Nm 21:21",
+   "pregunta": "¿Cómo se llamaba el rey de los amorreos?",
+   "explicacion": "Israel le envió embajadores.",
+   "verificar": [
+    {
+     "ref": "21:21",
+     "contiene": [
+      "envió Israel embajadores a Sehón rey de los amorreos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sehon",
+    "rey sehon",
+    "el rey sehon"
+   ],
+   "mostrar": "Sehón"
+  },
+  {
+   "id": "NM21-F15",
+   "dif": "facil",
+   "ref": "Nm 21:24",
+   "pregunta": "¿Cómo hirió Israel al rey de los amorreos?",
+   "explicacion": "Después tomó su tierra.",
+   "verificar": [
+    {
+     "ref": "21:24",
+     "contiene": [
+      "Y lo hirió Israel a filo de espada"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A filo de espada",
+    "Con piedras de honda",
+    "Con saetas",
+    "Con carros de hierro"
+   ]
+  },
+  {
+   "id": "NM21-F16",
+   "dif": "facil",
+   "ref": "Nm 21:26",
+   "pregunta": "¿Cuál era la ciudad del rey de los amorreos?",
+   "explicacion": "Israel habitó en ella y en sus aldeas.",
+   "verificar": [
+    {
+     "ref": "21:26",
+     "contiene": [
+      "Hesbón era la ciudad de Sehón rey de los amorreos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hesbón",
+    "Jericó",
+    "Dibón",
+    "Medeba"
+   ]
+  },
+  {
+   "id": "NM21-F17",
+   "dif": "facil",
+   "ref": "Nm 21:33",
+   "pregunta": "¿Cómo se llamaba el rey de Basán?",
+   "explicacion": "Salió contra Israel con todo su pueblo.",
+   "verificar": [
+    {
+     "ref": "21:33",
+     "contiene": [
+      "salió contra ellos Og rey de Basán"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "og",
+    "rey og",
+    "el rey og"
+   ],
+   "mostrar": "Og"
+  },
+  {
+   "id": "NM21-F18",
+   "dif": "facil",
+   "ref": "Nm 21:34",
+   "pregunta": "¿Qué dijo Jehová a Moisés acerca del rey de Basán?",
+   "explicacion": "Le aseguró que ya lo había entregado en su mano.",
+   "verificar": [
+    {
+     "ref": "21:34",
+     "contiene": [
+      "No le tengas miedo, porque en tu mano lo he entregado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que no le tuviera miedo",
+    "Que hiciera pacto con él",
+    "Que le enviara un presente",
+    "Que se apartara de su tierra"
+   ]
+  },
+  {
+   "id": "NM21-F19",
+   "dif": "facil",
+   "ref": "Nm 21:35",
+   "pregunta": "¿Cuántos quedaron de la gente del rey de Basán?",
+   "explicacion": "También fueron heridos el rey y sus hijos.",
+   "verificar": [
+    {
+     "ref": "21:35",
+     "contiene": [
+      "a toda su gente, sin que le quedara uno"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ninguno",
+    "Siete",
+    "Cincuenta",
+    "Cien"
+   ]
+  },
+  {
+   "id": "NM21-F20",
+   "dif": "facil",
+   "ref": "Nm 21:35",
+   "pregunta": "¿Qué hizo Israel con la tierra del rey de Basán?",
+   "explicacion": "Fue después de herir al rey y a su gente.",
+   "verificar": [
+    {
+     "ref": "21:35",
+     "contiene": [
+      "y se apoderaron de su tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se apoderó de ella",
+    "Le prendió fuego",
+    "La sembró de sal",
+    "La entregó a Moab"
+   ]
+  },
+  {
+   "id": "NM21-D01",
+   "dif": "dificil",
+   "ref": "Nm 21:1",
+   "pregunta": "¿Dónde habitaba el cananeo, rey de Arad?",
+   "explicacion": "Oyó que Israel venía por el camino de Atarim.",
+   "verificar": [
+    {
+     "ref": "21:1",
+     "contiene": [
+      "el rey de Arad, que habitaba en el Neguev"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el Neguev",
+    "En el Líbano",
+    "En Galaad",
+    "En Sarón"
+   ]
+  },
+  {
+   "id": "NM21-D02",
+   "dif": "dificil",
+   "ref": "Nm 21:3",
+   "pregunta": "¿Qué nombre recibió el lugar donde Israel venció al rey de Arad?",
+   "explicacion": "Jehová había escuchado la voz de Israel.",
+   "verificar": [
+    {
+     "ref": "21:3",
+     "contiene": [
+      "y llamó el nombre de aquel lugar Horma"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "horma"
+   ],
+   "mostrar": "Horma"
+  },
+  {
+   "id": "NM21-D03",
+   "dif": "dificil",
+   "ref": "Nm 21:4",
+   "pregunta": "¿De qué monte partió Israel para ir camino del Mar Rojo?",
+   "explicacion": "Fue después de vencer al rey de Arad.",
+   "verificar": [
+    {
+     "ref": "21:4",
+     "contiene": [
+      "Después partieron del monte de Hor"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "hor",
+    "monte hor",
+    "monte de hor",
+    "del monte de hor",
+    "el monte de hor",
+    "del monte hor",
+    "el monte hor",
+    "de hor"
+   ],
+   "mostrar": "Monte de Hor"
+  },
+  {
+   "id": "NM21-D04",
+   "dif": "dificil",
+   "ref": "Nm 21:5",
+   "pregunta": "¿Cómo llamó el pueblo al alimento que le causaba fastidio?",
+   "explicacion": "Lo dijo al hablar contra Dios y contra Moisés.",
+   "verificar": [
+    {
+     "ref": "21:5",
+     "contiene": [
+      "nuestra alma tiene fastidio de este pan tan liviano"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Liviano",
+    "Amargo",
+    "Duro",
+    "Impuro"
+   ]
+  },
+  {
+   "id": "NM21-D05",
+   "dif": "dificil",
+   "ref": "Nm 21:7",
+   "pregunta": "¿Por qué reconoció el pueblo ante Moisés que había pecado?",
+   "explicacion": "También reconoció su falta contra Moisés.",
+   "verificar": [
+    {
+     "ref": "21:7",
+     "contiene": [
+      "Hemos pecado por haber hablado contra Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por hablar contra Jehová",
+    "Por adorar a otros dioses",
+    "Por tomar del anatema",
+    "Por quebrantar el día de reposo"
+   ]
+  },
+  {
+   "id": "NM21-D06",
+   "dif": "dificil",
+   "ref": "Nm 21:11",
+   "pregunta": "¿Hacia dónde queda, respecto a Moab, el desierto de Ije-abarim?",
+   "explicacion": "Israel acampó allí después de salir de Obot.",
+   "verificar": [
+    {
+     "ref": "21:11",
+     "contiene": [
+      "en el desierto que está enfrente de Moab, al nacimiento del sol"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al nacimiento del sol",
+    "A la puesta del sol",
+    "Al norte",
+    "Al sur"
+   ]
+  },
+  {
+   "id": "NM21-D07",
+   "dif": "dificil",
+   "ref": "Nm 21:13",
+   "pregunta": "¿Entre el amorreo y qué otro pueblo era Arnón el límite?",
+   "explicacion": "Israel acampó al otro lado de Arnón.",
+   "verificar": [
+    {
+     "ref": "21:13",
+     "contiene": [
+      "Arnón es límite de Moab, entre Moab y el amorreo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "moab",
+    "el de moab",
+    "los moabitas",
+    "moabitas",
+    "el pueblo de moab"
+   ],
+   "mostrar": "Moab"
+  },
+  {
+   "id": "NM21-D08",
+   "dif": "dificil",
+   "ref": "Nm 21:14",
+   "pregunta": "¿Qué libro se cita al hablar de los arroyos de Arnón?",
+   "explicacion": "La cita recuerda también el Mar Rojo.",
+   "verificar": [
+    {
+     "ref": "21:14",
+     "contiene": [
+      "se dice en el libro de las batallas de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El de las batallas de Jehová",
+    "El de Jaser",
+    "El de las crónicas de los reyes",
+    "El de las generaciones de Adán"
+   ]
+  },
+  {
+   "id": "NM21-D09",
+   "dif": "dificil",
+   "ref": "Nm 21:18",
+   "pregunta": "¿Con qué cavaron los príncipes y el legislador el pozo de Beer?",
+   "explicacion": "Lo dice el propio Israel.",
+   "verificar": [
+    {
+     "ref": "21:18",
+     "contiene": [
+      "Lo cavaron los príncipes del pueblo, Y el legislador, con sus báculos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con sus báculos",
+    "Con sus espadas",
+    "Con sus manos",
+    "Con sus lanzas"
+   ]
+  },
+  {
+   "id": "NM21-D10",
+   "dif": "dificil",
+   "ref": "Nm 21:20",
+   "pregunta": "¿Hacia dónde mira la cumbre de Pisga?",
+   "explicacion": "Israel llegó allí pasando por los campos de Moab.",
+   "verificar": [
+    {
+     "ref": "21:20",
+     "contiene": [
+      "a la cumbre de Pisga, que mira hacia el desierto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hacia el desierto",
+    "Hacia el Mar Grande",
+    "Hacia Egipto",
+    "Hacia el Líbano"
+   ]
+  },
+  {
+   "id": "NM21-D11",
+   "dif": "dificil",
+   "ref": "Nm 21:22",
+   "pregunta": "¿Por dónde dijo Israel que iría si el rey de los amorreos lo dejaba pasar?",
+   "explicacion": "Prometió seguirlo hasta salir de su territorio.",
+   "verificar": [
+    {
+     "ref": "21:22",
+     "contiene": [
+      "por el camino real iremos, hasta que pasemos tu territorio"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por el camino real",
+    "Por la orilla del Jordán",
+    "Por la senda de los montes",
+    "Por el valle de Zered"
+   ]
+  },
+  {
+   "id": "NM21-D12",
+   "dif": "dificil",
+   "ref": "Nm 21:22",
+   "pregunta": "¿Qué dos clases de terreno dijo Israel al rey de los amorreos que no pisaría?",
+   "explicacion": "También prometió no beber de los pozos.",
+   "verificar": [
+    {
+     "ref": "21:22",
+     "contiene": [
+      "no nos iremos por los sembrados, ni por las viñas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sembrados vinas",
+    "sembrados y vinas",
+    "los sembrados y las vinas",
+    "sembrados o vinas",
+    "sembrados ni vinas",
+    "los sembrados ni las vinas",
+    "los sembrados o las vinas",
+    "por los sembrados y por las vinas",
+    "por los sembrados ni por las vinas"
+   ],
+   "mostrar": "Sembrados y viñas",
+   "conjunto": true
+  },
+  {
+   "id": "NM21-D13",
+   "dif": "dificil",
+   "ref": "Nm 21:23",
+   "pregunta": "¿En qué lugar pelearon Israel y el rey de los amorreos?",
+   "explicacion": "El rey había juntado a todo su pueblo.",
+   "verificar": [
+    {
+     "ref": "21:23",
+     "contiene": [
+      "y vino a Jahaza y peleó contra Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Jahaza",
+    "Horma",
+    "Matana",
+    "Jazer"
+   ]
+  },
+  {
+   "id": "NM21-D14",
+   "dif": "dificil",
+   "ref": "Nm 21:24",
+   "pregunta": "¿Hasta dónde tomó Israel la tierra del rey de los amorreos, empezando desde Arnón?",
+   "explicacion": "Llegó así hasta los hijos de Amón.",
+   "verificar": [
+    {
+     "ref": "21:24",
+     "contiene": [
+      "tomó su tierra desde Arnón hasta Jaboc"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hasta Jaboc",
+    "Hasta Zered",
+    "Hasta Obot",
+    "Hasta Matana"
+   ]
+  },
+  {
+   "id": "NM21-D15",
+   "dif": "dificil",
+   "ref": "Nm 21:24",
+   "pregunta": "¿Cómo era la frontera de los hijos de Amón?",
+   "explicacion": "El texto la menciona al decir hasta dónde llegó Israel.",
+   "verificar": [
+    {
+     "ref": "21:24",
+     "contiene": [
+      "la frontera de los hijos de Amón era fuerte"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "fuerte",
+    "muy fuerte",
+    "era fuerte"
+   ],
+   "mostrar": "Fuerte"
+  },
+  {
+   "id": "NM21-D16",
+   "dif": "dificil",
+   "ref": "Nm 21:26",
+   "pregunta": "¿Con qué rey había tenido guerra antes el rey de los amorreos?",
+   "explicacion": "Le había quitado toda su tierra hasta Arnón.",
+   "verificar": [
+    {
+     "ref": "21:26",
+     "contiene": [
+      "había tenido guerra antes con el rey de Moab"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con el de Moab",
+    "Con el de Edom",
+    "Con el de Basán",
+    "Con el de Arad"
+   ]
+  },
+  {
+   "id": "NM21-D17",
+   "dif": "dificil",
+   "ref": "Nm 21:27",
+   "pregunta": "¿Quiénes dicen: «Venid a Hesbón»?",
+   "explicacion": "Piden que la ciudad sea reparada.",
+   "verificar": [
+    {
+     "ref": "21:27",
+     "contiene": [
+      "Por tanto dicen los proverbistas: Venid a Hesbón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los proverbistas",
+    "Los embajadores",
+    "Los ancianos",
+    "Los sacerdotes"
+   ]
+  },
+  {
+   "id": "NM21-D18",
+   "dif": "dificil",
+   "ref": "Nm 21:28",
+   "pregunta": "¿Qué salió de Hesbón y consumió a Ar de Moab?",
+   "explicacion": "También alcanzó a los señores de las alturas de Arnón.",
+   "verificar": [
+    {
+     "ref": "21:28",
+     "contiene": [
+      "Porque fuego salió de Hesbón",
+      "Y consumió a Ar de Moab"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "fuego",
+    "el fuego",
+    "un fuego",
+    "llama",
+    "una llama",
+    "fuego y llama"
+   ],
+   "mostrar": "Fuego"
+  },
+  {
+   "id": "NM21-D19",
+   "dif": "dificil",
+   "ref": "Nm 21:29",
+   "pregunta": "Tras el «¡Ay de ti, Moab!», ¿qué nombre se da a los moabitas?",
+   "explicacion": "Se dice que sus hijos fueron puestos en huida.",
+   "verificar": [
+    {
+     "ref": "21:29",
+     "contiene": [
+      "Pereciste, pueblo de Quemos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Pueblo de Quemos",
+    "Pueblo de Dagón",
+    "Pueblo de Moloc",
+    "Pueblo de Baal"
+   ]
+  },
+  {
+   "id": "NM21-D20",
+   "dif": "dificil",
+   "ref": "Nm 21:32",
+   "pregunta": "¿Qué lugar envió Moisés a reconocer, cuyas aldeas tomó Israel?",
+   "explicacion": "Echaron de allí al amorreo.",
+   "verificar": [
+    {
+     "ref": "21:32",
+     "contiene": [
+      "También envió Moisés a reconocer a Jazer; y tomaron sus aldeas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Jazer",
+    "Edrei",
+    "Nofa",
+    "Obot"
+   ]
+  },
+  {
+   "id": "NM21-D21",
+   "dif": "dificil",
+   "ref": "Nm 21:33",
+   "pregunta": "¿En qué lugar salió a pelear contra Israel el rey de Basán?",
+   "explicacion": "Fue con todo su pueblo.",
+   "verificar": [
+    {
+     "ref": "21:33",
+     "contiene": [
+      "él y todo su pueblo, para pelear en Edrei"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "edrei",
+    "en edrei"
+   ],
+   "mostrar": "Edrei"
+  }
+ ]
+}
