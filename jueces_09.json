@@ -1,0 +1,971 @@
+{
+ "libro": "Jueces",
+ "nivel": "Jueces 9",
+ "titulo": "El reinado de Abimelec",
+ "capitulos": [
+  9
+ ],
+ "preguntas": [
+  {
+   "id": "JUE09-F01",
+   "dif": "facil",
+   "ref": "Jue 9:1",
+   "pregunta": "¿A qué parientes acudió Abimelec en Siquem para buscar apoyo?",
+   "explicacion": "Ellos hablaron en su favor a los de la ciudad.",
+   "verificar": [
+    {
+     "ref": "9:1",
+     "contiene": [
+      "Abimelec hijo de Jerobaal fue a Siquem, a los hermanos de su madre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los hermanos de su madre",
+    "A los hermanos de su padre",
+    "A los hermanos de su mujer",
+    "A los hijos de su hermana"
+   ]
+  },
+  {
+   "id": "JUE09-F02",
+   "dif": "facil",
+   "ref": "Jue 9:4",
+   "pregunta": "¿Qué clase de hombres alquiló Abimelec para que lo siguieran?",
+   "explicacion": "Les pagó con plata de un templo.",
+   "verificar": [
+    {
+     "ref": "9:4",
+     "contiene": [
+      "Abimelec alquiló hombres ociosos y vagabundos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ociosos y vagabundos",
+    "Valientes y diestros",
+    "Pobres y endeudados",
+    "Ancianos y principales"
+   ]
+  },
+  {
+   "id": "JUE09-F03",
+   "dif": "facil",
+   "ref": "Jue 9:5",
+   "pregunta": "¿Cómo se llamaba el hijo menor de Jerobaal, que se escondió de Abimelec?",
+   "explicacion": "Fue el que quedó con vida.",
+   "verificar": [
+    {
+     "ref": "9:5",
+     "contiene": [
+      "quedó Jotam el hijo menor de Jerobaal, que se escondió"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jotam",
+    "yotam"
+   ],
+   "mostrar": "Jotam"
+  },
+  {
+   "id": "JUE09-F04",
+   "dif": "facil",
+   "ref": "Jue 9:7",
+   "pregunta": "¿Desde qué monte habló a los de Siquem el hijo menor de Jerobaal?",
+   "explicacion": "Se puso en la cumbre y alzó la voz.",
+   "verificar": [
+    {
+     "ref": "9:7",
+     "contiene": [
+      "se puso en la cumbre del monte de Gerizim"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "gerizim",
+    "de gerizim",
+    "desde gerizim",
+    "el de gerizim",
+    "desde el de gerizim",
+    "monte gerizim",
+    "monte de gerizim",
+    "el monte gerizim",
+    "el monte de gerizim",
+    "desde el monte gerizim",
+    "desde el monte de gerizim"
+   ],
+   "mostrar": "Desde el monte de Gerizim"
+  },
+  {
+   "id": "JUE09-F05",
+   "dif": "facil",
+   "ref": "Jue 9:8",
+   "pregunta": "En el relato contado a los de Siquem, ¿a qué árbol pidieron primero los árboles que reinara?",
+   "explicacion": "No quiso ser grande sobre los demás.",
+   "verificar": [
+    {
+     "ref": "9:8",
+     "contiene": [
+      "dijeron al olivo: Reina sobre nosotros"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "olivo",
+    "el olivo",
+    "al olivo",
+    "a el olivo"
+   ],
+   "mostrar": "Al olivo"
+  },
+  {
+   "id": "JUE09-F06",
+   "dif": "facil",
+   "ref": "Jue 9:14",
+   "pregunta": "En el relato contado a los de Siquem, ¿a qué planta acudieron los árboles por último?",
+   "explicacion": "Las otras plantas no habían aceptado reinar.",
+   "verificar": [
+    {
+     "ref": "9:14",
+     "contiene": [
+      "Dijeron entonces todos los árboles a la zarza"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "zarza",
+    "la zarza",
+    "a la zarza",
+    "una zarza"
+   ],
+   "mostrar": "A la zarza"
+  },
+  {
+   "id": "JUE09-F07",
+   "dif": "facil",
+   "ref": "Jue 9:15",
+   "pregunta": "En el relato de los árboles, ¿a qué árboles devoraría el fuego?",
+   "explicacion": "Lo dijo la planta que respondió la última.",
+   "verificar": [
+    {
+     "ref": "9:15",
+     "contiene": [
+      "devore a los cedros del Líbano"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los cedros del Líbano",
+    "A las encinas de Basán",
+    "A las palmeras de Jericó",
+    "A los sicómoros de los valles"
+   ]
+  },
+  {
+   "id": "JUE09-F08",
+   "dif": "facil",
+   "ref": "Jue 9:17",
+   "pregunta": "¿Qué había hecho Jerobaal por los de Siquem, según su hijo menor?",
+   "explicacion": "Peleó por ellos contra Madián.",
+   "verificar": [
+    {
+     "ref": "9:17",
+     "contiene": [
+      "expuso su vida al peligro para libraros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Exponer su vida para librarlos",
+    "Repartirles la tierra",
+    "Edificarles una fortaleza",
+    "Darles pan en la escasez"
+   ]
+  },
+  {
+   "id": "JUE09-F09",
+   "dif": "facil",
+   "ref": "Jue 9:22",
+   "pregunta": "¿Cuántos años dominó Abimelec sobre Israel?",
+   "explicacion": "Después los de Siquem se levantaron contra él.",
+   "verificar": [
+    {
+     "ref": "9:22",
+     "contiene": [
+      "Abimelec hubo dominado sobre Israel tres años"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tres",
+    "3",
+    "tres anos",
+    "3 anos"
+   ],
+   "mostrar": "Tres años"
+  },
+  {
+   "id": "JUE09-F10",
+   "dif": "facil",
+   "ref": "Jue 9:23",
+   "pregunta": "¿Qué envió Dios entre Abimelec y los hombres de Siquem?",
+   "explicacion": "Los de Siquem se levantaron contra Abimelec.",
+   "verificar": [
+    {
+     "ref": "9:23",
+     "contiene": [
+      "envió Dios un mal espíritu entre Abimelec y los hombres de Siquem"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un mal espíritu",
+    "Una gran hambre",
+    "Un varón profeta",
+    "Una plaga mortal"
+   ]
+  },
+  {
+   "id": "JUE09-F11",
+   "dif": "facil",
+   "ref": "Jue 9:25",
+   "pregunta": "¿Qué hacían los asechadores que los de Siquem pusieron en los montes?",
+   "explicacion": "Abimelec recibió aviso de ello.",
+   "verificar": [
+    {
+     "ref": "9:25",
+     "contiene": [
+      "asechadores que robaban a todos los que pasaban"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Robar a los que pasaban",
+    "Avisar con fuego a la ciudad",
+    "Cobrar tributo a los pastores",
+    "Guardar los viñedos"
+   ]
+  },
+  {
+   "id": "JUE09-F12",
+   "dif": "facil",
+   "ref": "Jue 9:30",
+   "pregunta": "¿Qué cargo tenía Zebul en Siquem?",
+   "explicacion": "Se encendió en ira al oír a Gaal.",
+   "verificar": [
+    {
+     "ref": "9:30",
+     "contiene": [
+      "Zebul gobernador de la ciudad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Gobernador",
+    "Sacerdote",
+    "Escriba",
+    "Copero"
+   ]
+  },
+  {
+   "id": "JUE09-F13",
+   "dif": "facil",
+   "ref": "Jue 9:31",
+   "pregunta": "¿Qué hizo Zebul cuando oyó las palabras de Gaal contra Abimelec?",
+   "explicacion": "Le contó que estaban sublevando la ciudad.",
+   "verificar": [
+    {
+     "ref": "9:31",
+     "contiene": [
+      "envió secretamente mensajeros a Abimelec"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Avisó en secreto a Abimelec",
+    "Se unió en secreto a Gaal",
+    "Huyó de noche a otra ciudad",
+    "Convocó a los ancianos"
+   ]
+  },
+  {
+   "id": "JUE09-F14",
+   "dif": "facil",
+   "ref": "Jue 9:36",
+   "pregunta": "Según Zebul, ¿qué tomaba Gaal por hombres?",
+   "explicacion": "Gaal veía bajar gente de las cumbres.",
+   "verificar": [
+    {
+     "ref": "9:36",
+     "contiene": [
+      "Tú ves la sombra de los montes como si fueran hombres"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La sombra de los montes",
+    "Las ramas de los árboles",
+    "Los rebaños de ovejas",
+    "Las piedras del camino"
+   ]
+  },
+  {
+   "id": "JUE09-F15",
+   "dif": "facil",
+   "ref": "Jue 9:40",
+   "pregunta": "¿Cómo acabó la pelea de Gaal contra Abimelec?",
+   "explicacion": "Cayeron heridos muchos hasta la puerta.",
+   "verificar": [
+    {
+     "ref": "9:40",
+     "contiene": [
+      "lo persiguió Abimelec, y Gaal huyó delante de él"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Gaal huyó",
+    "Gaal venció",
+    "Gaal murió",
+    "Gaal se rindió"
+   ]
+  },
+  {
+   "id": "JUE09-F16",
+   "dif": "facil",
+   "ref": "Jue 9:45",
+   "pregunta": "¿De qué sembró Abimelec la ciudad de Siquem después de asolarla?",
+   "explicacion": "Había peleado contra ella todo el día.",
+   "verificar": [
+    {
+     "ref": "9:45",
+     "contiene": [
+      "asoló la ciudad, y la sembró de sal"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sal",
+    "de sal",
+    "con sal"
+   ],
+   "mostrar": "De sal"
+  },
+  {
+   "id": "JUE09-F17",
+   "dif": "facil",
+   "ref": "Jue 9:48",
+   "pregunta": "¿Qué cortó Abimelec y se puso sobre los hombros?",
+   "explicacion": "Mandó a su gente que hiciera lo mismo.",
+   "verificar": [
+    {
+     "ref": "9:48",
+     "contiene": [
+      "cortó una rama de los árboles, y levantándola se la puso sobre sus hombros"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "rama",
+    "una rama",
+    "la rama",
+    "una rama de los arboles",
+    "una rama de arbol"
+   ],
+   "mostrar": "Una rama"
+  },
+  {
+   "id": "JUE09-F18",
+   "dif": "facil",
+   "ref": "Jue 9:50",
+   "pregunta": "¿Qué ciudad sitió y tomó Abimelec después de Siquem?",
+   "explicacion": "En medio de ella había una torre.",
+   "verificar": [
+    {
+     "ref": "9:50",
+     "contiene": [
+      "Abimelec se fue a Tebes, y puso sitio a Tebes, y la tomó"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tebes",
+    "a tebes"
+   ],
+   "mostrar": "Tebes"
+  },
+  {
+   "id": "JUE09-F19",
+   "dif": "facil",
+   "ref": "Jue 9:53",
+   "pregunta": "¿Qué cayó sobre la cabeza de Abimelec junto a la torre?",
+   "explicacion": "Le rompió el cráneo.",
+   "verificar": [
+    {
+     "ref": "9:53",
+     "contiene": [
+      "dejó caer un pedazo de una rueda de molino sobre la cabeza de Abimelec"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un pedazo de rueda de molino",
+    "Una viga del techo",
+    "Una piedra de honda",
+    "Un cántaro de barro"
+   ]
+  },
+  {
+   "id": "JUE09-F20",
+   "dif": "facil",
+   "ref": "Jue 9:54",
+   "pregunta": "¿Por qué quiso Abimelec, ya herido, que lo mataran a espada?",
+   "explicacion": "Le preocupaba lo que se contaría de él.",
+   "verificar": [
+    {
+     "ref": "9:54",
+     "contiene": [
+      "para que no se diga de mí: Una mujer lo mató"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para que no se dijera que lo mató una mujer",
+    "Para que no lo tomaran preso sus enemigos",
+    "Para que no lo vieran sufrir sus soldados",
+    "Para que no lo juzgaran los de Siquem"
+   ]
+  },
+  {
+   "id": "JUE09-F21",
+   "dif": "facil",
+   "ref": "Jue 9:55",
+   "pregunta": "¿Qué hicieron los israelitas al ver muerto a Abimelec?",
+   "explicacion": "Así terminó el sitio de la torre.",
+   "verificar": [
+    {
+     "ref": "9:55",
+     "contiene": [
+      "se fueron cada uno a su casa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se fueron a sus casas",
+    "Eligieron otro rey",
+    "Quemaron la torre",
+    "Lo llevaron a Siquem"
+   ]
+  },
+  {
+   "id": "JUE09-D01",
+   "dif": "dificil",
+   "ref": "Jue 9:2",
+   "pregunta": "¿Qué dijo Abimelec que era él de los habitantes de Siquem?",
+   "explicacion": "Quería que lo prefirieran como gobernante.",
+   "verificar": [
+    {
+     "ref": "9:2",
+     "contiene": [
+      "Acordaos que yo soy hueso vuestro, y carne vuestra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su hueso y su carne",
+    "Su escudo y su espada",
+    "Su pastor y su guía",
+    "Su siervo y su amigo"
+   ]
+  },
+  {
+   "id": "JUE09-D02",
+   "dif": "dificil",
+   "ref": "Jue 9:4",
+   "pregunta": "¿Cuántos siclos de plata dieron los de Siquem a Abimelec?",
+   "explicacion": "Los sacaron del templo de su dios.",
+   "verificar": [
+    {
+     "ref": "9:4",
+     "contiene": [
+      "le dieron setenta siclos de plata"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Setenta",
+    "Treinta",
+    "Cincuenta",
+    "Cien"
+   ]
+  },
+  {
+   "id": "JUE09-D03",
+   "dif": "dificil",
+   "ref": "Jue 9:5",
+   "pregunta": "¿Sobre qué mató Abimelec a los hijos de Jerobaal?",
+   "explicacion": "Ocurrió en Ofra, en la casa de su padre.",
+   "verificar": [
+    {
+     "ref": "9:5",
+     "contiene": [
+      "sobre una misma piedra"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "piedra",
+    "una piedra",
+    "una misma piedra",
+    "sobre una piedra",
+    "sobre una misma piedra",
+    "la misma piedra",
+    "sobre la misma piedra"
+   ],
+   "mostrar": "Sobre una misma piedra"
+  },
+  {
+   "id": "JUE09-D04",
+   "dif": "dificil",
+   "ref": "Jue 9:6",
+   "pregunta": "¿Qué casa se juntó con los de Siquem para hacer rey a Abimelec?",
+   "explicacion": "Lo eligieron cerca de la llanura del pilar.",
+   "verificar": [
+    {
+     "ref": "9:6",
+     "contiene": [
+      "se juntaron todos los de Siquem con toda la casa de Milo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "milo",
+    "de milo",
+    "la de milo",
+    "casa de milo",
+    "la casa de milo"
+   ],
+   "mostrar": "La casa de Milo"
+  },
+  {
+   "id": "JUE09-D05",
+   "dif": "dificil",
+   "ref": "Jue 9:11",
+   "pregunta": "En el relato de los árboles, ¿qué no quiso dejar la higuera?",
+   "explicacion": "Por eso no aceptó reinar.",
+   "verificar": [
+    {
+     "ref": "9:11",
+     "contiene": [
+      "¿He de dejar mi dulzura y mi buen fruto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su dulzura y su buen fruto",
+    "Su tronco y su raíz",
+    "Su descanso y su tierra",
+    "Su altura y sus hojas"
+   ]
+  },
+  {
+   "id": "JUE09-D06",
+   "dif": "dificil",
+   "ref": "Jue 9:13",
+   "pregunta": "En el relato de los árboles, ¿qué no quiso dejar la vid?",
+   "explicacion": "Dijo que alegra a Dios y a los hombres.",
+   "verificar": [
+    {
+     "ref": "9:13",
+     "contiene": [
+      "¿He de dejar mi mosto, que alegra a Dios y a los hombres"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su mosto",
+    "Su aceite",
+    "Sus hojas",
+    "Su viña"
+   ]
+  },
+  {
+   "id": "JUE09-D07",
+   "dif": "dificil",
+   "ref": "Jue 9:15",
+   "pregunta": "¿Bajo qué invitó a abrigarse la última planta a la que los árboles pidieron reinar?",
+   "explicacion": "Era su condición si la elegían en verdad.",
+   "verificar": [
+    {
+     "ref": "9:15",
+     "contiene": [
+      "abrigaos bajo de mi sombra"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sombra",
+    "su sombra",
+    "la sombra",
+    "mi sombra",
+    "bajo su sombra",
+    "bajo de su sombra"
+   ],
+   "mostrar": "Bajo su sombra"
+  },
+  {
+   "id": "JUE09-D08",
+   "dif": "dificil",
+   "ref": "Jue 9:18",
+   "pregunta": "¿Cómo llamó el hijo menor de Jerobaal a la madre de Abimelec?",
+   "explicacion": "Hablaba a los que habían hecho rey a Abimelec.",
+   "verificar": [
+    {
+     "ref": "9:18",
+     "contiene": [
+      "a Abimelec hijo de su criada"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Criada de su padre",
+    "Hermana de su padre",
+    "Nodriza de su padre",
+    "Enemiga de su padre"
+   ]
+  },
+  {
+   "id": "JUE09-D09",
+   "dif": "dificil",
+   "ref": "Jue 9:21",
+   "pregunta": "¿Adónde huyó por miedo de Abimelec el hijo menor de Jerobaal?",
+   "explicacion": "Allí se estuvo.",
+   "verificar": [
+    {
+     "ref": "9:21",
+     "contiene": [
+      "huyó, y se fue a Beer"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A Beer",
+    "A Betel",
+    "A Hebrón",
+    "A Mizpa"
+   ]
+  },
+  {
+   "id": "JUE09-D10",
+   "dif": "dificil",
+   "ref": "Jue 9:26",
+   "pregunta": "¿De quién era hijo Gaal, en quien confiaron los de Siquem?",
+   "explicacion": "Había llegado con sus hermanos.",
+   "verificar": [
+    {
+     "ref": "9:26",
+     "contiene": [
+      "Gaal hijo de Ebed vino con sus hermanos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ebed",
+    "de ebed",
+    "hijo de ebed"
+   ],
+   "mostrar": "De Ebed"
+  },
+  {
+   "id": "JUE09-D11",
+   "dif": "dificil",
+   "ref": "Jue 9:28",
+   "pregunta": "¿A los varones de quién propuso Gaal que sirvieran, y no a Abimelec?",
+   "explicacion": "Lo llamó padre de Siquem.",
+   "verificar": [
+    {
+     "ref": "9:28",
+     "contiene": [
+      "Servid a los varones de Hamor padre de Siquem"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "hamor",
+    "de hamor",
+    "a los de hamor",
+    "los de hamor",
+    "a los varones de hamor",
+    "los varones de hamor"
+   ],
+   "mostrar": "A los de Hamor"
+  },
+  {
+   "id": "JUE09-D12",
+   "dif": "dificil",
+   "ref": "Jue 9:29",
+   "pregunta": "¿Con qué palabras desafiaría Gaal a Abimelec?",
+   "explicacion": "Decía que lo arrojaría si tuviera mando.",
+   "verificar": [
+    {
+     "ref": "9:29",
+     "contiene": [
+      "diría a Abimelec: Aumenta tus ejércitos, y sal"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Aumenta tus ejércitos, y sal",
+    "Entrega tu corona, y huye",
+    "Toma tu espada, y ven solo",
+    "Junta a tus hermanos, y ríndete"
+   ]
+  },
+  {
+   "id": "JUE09-D13",
+   "dif": "dificil",
+   "ref": "Jue 9:34",
+   "pregunta": "¿Con cuántas compañías puso Abimelec de noche la emboscada contra Siquem?",
+   "explicacion": "Siguió el consejo de Zebul.",
+   "verificar": [
+    {
+     "ref": "9:34",
+     "contiene": [
+      "pusieron emboscada contra Siquem con cuatro compañías"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cuatro",
+    "4",
+    "con cuatro",
+    "cuatro companias",
+    "4 companias",
+    "con cuatro companias"
+   ],
+   "mostrar": "Con cuatro"
+  },
+  {
+   "id": "JUE09-D14",
+   "dif": "dificil",
+   "ref": "Jue 9:37",
+   "pregunta": "¿Por el camino de qué encina vio Gaal que venía una tropa?",
+   "explicacion": "Vio también a otros en medio de la tierra.",
+   "verificar": [
+    {
+     "ref": "9:37",
+     "contiene": [
+      "por el camino de la encina de los adivinos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De la encina de los adivinos",
+    "De la encina de los profetas",
+    "De la encina de los ancianos",
+    "De la encina de los pastores"
+   ]
+  },
+  {
+   "id": "JUE09-D15",
+   "dif": "dificil",
+   "ref": "Jue 9:41",
+   "pregunta": "¿Dónde se quedó Abimelec después de la pelea con Gaal?",
+   "explicacion": "Al día siguiente volvió contra la ciudad.",
+   "verificar": [
+    {
+     "ref": "9:41",
+     "contiene": [
+      "Abimelec se quedó en Aruma"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En Aruma",
+    "En Ofra",
+    "En Gabaa",
+    "En Silo"
+   ]
+  },
+  {
+   "id": "JUE09-D16",
+   "dif": "dificil",
+   "ref": "Jue 9:41",
+   "pregunta": "¿Quién echó de Siquem a Gaal y a sus hermanos?",
+   "explicacion": "No quería que morasen en la ciudad.",
+   "verificar": [
+    {
+     "ref": "9:41",
+     "contiene": [
+      "Zebul echó fuera a Gaal y a sus hermanos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "zebul"
+   ],
+   "mostrar": "Zebul"
+  },
+  {
+   "id": "JUE09-D17",
+   "dif": "dificil",
+   "ref": "Jue 9:43",
+   "pregunta": "Cuando el pueblo de Siquem salió al campo al día siguiente, ¿en cuántas compañías repartió Abimelec su gente?",
+   "explicacion": "Con la suya se detuvo a la puerta de la ciudad.",
+   "verificar": [
+    {
+     "ref": "9:43",
+     "contiene": [
+      "la repartió en tres compañías"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tres",
+    "3",
+    "en tres",
+    "tres companias",
+    "3 companias",
+    "en tres companias"
+   ],
+   "mostrar": "En tres"
+  },
+  {
+   "id": "JUE09-D18",
+   "dif": "dificil",
+   "ref": "Jue 9:48",
+   "pregunta": "¿A qué monte subió Abimelec antes de atacar la fortaleza de Siquem?",
+   "explicacion": "Subió con toda su gente.",
+   "verificar": [
+    {
+     "ref": "9:48",
+     "contiene": [
+      "subió Abimelec al monte de Salmón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "salmon",
+    "de salmon",
+    "al salmon",
+    "a salmon",
+    "al de salmon",
+    "monte salmon",
+    "monte de salmon",
+    "el monte salmon",
+    "el monte de salmon",
+    "al monte salmon",
+    "al monte de salmon"
+   ],
+   "mostrar": "Al monte de Salmón"
+  },
+  {
+   "id": "JUE09-D19",
+   "dif": "dificil",
+   "ref": "Jue 9:49",
+   "pregunta": "¿Cuántos hombres y mujeres murieron en la torre de Siquem?",
+   "explicacion": "Se habían metido en la fortaleza de un templo.",
+   "verificar": [
+    {
+     "ref": "9:49",
+     "contiene": [
+      "como unos mil hombres y mujeres"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Unos mil",
+    "Unos tres mil",
+    "Unos quinientos",
+    "Unos dos mil"
+   ]
+  },
+  {
+   "id": "JUE09-D20",
+   "dif": "dificil",
+   "ref": "Jue 9:51",
+   "pregunta": "¿A qué parte de la torre subieron los que se encerraron huyendo de Abimelec?",
+   "explicacion": "Habían cerrado tras sí las puertas.",
+   "verificar": [
+    {
+     "ref": "9:51",
+     "contiene": [
+      "se subieron al techo de la torre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al techo",
+    "A las ventanas",
+    "A la escalera",
+    "Al granero"
+   ]
+  },
+  {
+   "id": "JUE09-D21",
+   "dif": "dificil",
+   "ref": "Jue 9:54",
+   "pregunta": "¿A quién pidió Abimelec, ya herido, que sacara la espada?",
+   "explicacion": "Lo llamó apresuradamente.",
+   "verificar": [
+    {
+     "ref": "9:54",
+     "contiene": [
+      "llamó apresuradamente a su escudero"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "escudero",
+    "su escudero",
+    "a su escudero",
+    "al escudero",
+    "el escudero"
+   ],
+   "mostrar": "A su escudero"
+  }
+ ]
+}

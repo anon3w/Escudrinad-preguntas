@@ -1,0 +1,934 @@
+{
+ "libro": "Jueces",
+ "nivel": "Jueces 5",
+ "titulo": "El cántico de victoria",
+ "capitulos": [
+  5
+ ],
+ "preguntas": [
+  {
+   "id": "JUE05-F01",
+   "dif": "facil",
+   "ref": "Jue 5:1",
+   "pregunta": "¿Quién cantó con Débora el día de la victoria?",
+   "explicacion": "El capítulo recoge su cántico.",
+   "verificar": [
+    {
+     "ref": "5:1",
+     "contiene": [
+      "Aquel día cantó Débora con Barac hijo de Abinoam"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "barac",
+    "barac hijo de abinoam"
+   ],
+   "mostrar": "Barac"
+  },
+  {
+   "id": "JUE05-F02",
+   "dif": "facil",
+   "ref": "Jue 5:2",
+   "pregunta": "Según el cántico, ¿cómo se ofreció el pueblo?",
+   "explicacion": "Es uno de los motivos para alabar a Jehová.",
+   "verificar": [
+    {
+     "ref": "5:2",
+     "contiene": [
+      "Por haberse ofrecido voluntariamente el pueblo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Voluntariamente",
+    "Por obligación",
+    "Por dinero",
+    "Por temor"
+   ]
+  },
+  {
+   "id": "JUE05-F03",
+   "dif": "facil",
+   "ref": "Jue 5:3",
+   "pregunta": "¿A quién dice el cántico que se cantarán salmos?",
+   "explicacion": "Se pide a reyes y príncipes que escuchen.",
+   "verificar": [
+    {
+     "ref": "5:3",
+     "contiene": [
+      "Cantaré salmos a Jehová, el Dios de Israel"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jehova",
+    "a jehova",
+    "dios",
+    "a dios",
+    "jehova dios",
+    "el senor",
+    "al senor",
+    "jehova dios de israel",
+    "jehova el dios de israel"
+   ],
+   "mostrar": "A Jehová"
+  },
+  {
+   "id": "JUE05-F04",
+   "dif": "facil",
+   "ref": "Jue 5:4",
+   "pregunta": "Según el cántico, ¿qué hizo la tierra cuando Jehová salió de Seir?",
+   "explicacion": "También los cielos destilaron.",
+   "verificar": [
+    {
+     "ref": "5:4",
+     "contiene": [
+      "La tierra tembló, y los cielos destilaron"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tembló",
+    "Floreció",
+    "Se secó",
+    "Se abrió"
+   ]
+  },
+  {
+   "id": "JUE05-F05",
+   "dif": "facil",
+   "ref": "Jue 5:6",
+   "pregunta": "Según el cántico, ¿qué quedó abandonado en los días de Samgar?",
+   "explicacion": "La gente buscaba otros pasos.",
+   "verificar": [
+    {
+     "ref": "5:6",
+     "contiene": [
+      "quedaron abandonados los caminos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los caminos",
+    "Los pozos",
+    "Las viñas",
+    "Los altares"
+   ]
+  },
+  {
+   "id": "JUE05-F06",
+   "dif": "facil",
+   "ref": "Jue 5:7",
+   "pregunta": "Según el cántico, ¿como qué se levantó Débora en Israel?",
+   "explicacion": "Lo dice ella misma.",
+   "verificar": [
+    {
+     "ref": "5:7",
+     "contiene": [
+      "Me levanté como madre en Israel"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "como madre",
+    "madre",
+    "madre en israel",
+    "como madre en israel",
+    "una madre",
+    "como una madre"
+   ],
+   "mostrar": "Como madre"
+  },
+  {
+   "id": "JUE05-F07",
+   "dif": "facil",
+   "ref": "Jue 5:8",
+   "pregunta": "Según el cántico, ¿qué escogían cuando la guerra estaba a las puertas?",
+   "explicacion": "El cántico recuerda así los tiempos difíciles.",
+   "verificar": [
+    {
+     "ref": "5:8",
+     "contiene": [
+      "Cuando escogían nuevos dioses"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Nuevos dioses",
+    "Nuevos reyes",
+    "Nuevas tierras",
+    "Nuevos jueces"
+   ]
+  },
+  {
+   "id": "JUE05-F08",
+   "dif": "facil",
+   "ref": "Jue 5:12",
+   "pregunta": "¿Qué se le pide a Débora en el cántico, además de que despierte?",
+   "explicacion": "La llamada a despertar se repite varias veces.",
+   "verificar": [
+    {
+     "ref": "5:12",
+     "contiene": [
+      "Despierta, despierta, entona cántico"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que entone cántico",
+    "Que toque el cuerno",
+    "Que reparta la tierra",
+    "Que guarde silencio"
+   ]
+  },
+  {
+   "id": "JUE05-F09",
+   "dif": "facil",
+   "ref": "Jue 5:17",
+   "pregunta": "Según el cántico, ¿dónde se quedó Galaad?",
+   "explicacion": "El cántico menciona también a otros que no acudieron.",
+   "verificar": [
+    {
+     "ref": "5:17",
+     "contiene": [
+      "Galaad se quedó al otro lado del Jordán"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al otro lado del Jordán",
+    "Al pie del monte Sinaí",
+    "En los campos de Edom",
+    "A las puertas de Jericó"
+   ]
+  },
+  {
+   "id": "JUE05-F10",
+   "dif": "facil",
+   "ref": "Jue 5:18",
+   "pregunta": "Además de Neftalí, ¿qué pueblo expuso su vida a la muerte, según el cántico?",
+   "explicacion": "El cántico destaca su entrega.",
+   "verificar": [
+    {
+     "ref": "5:18",
+     "contiene": [
+      "El pueblo de Zabulón expuso su vida a la muerte"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Zabulón",
+    "Dan",
+    "Aser",
+    "Rubén"
+   ]
+  },
+  {
+   "id": "JUE05-F11",
+   "dif": "facil",
+   "ref": "Jue 5:19",
+   "pregunta": "Según el cántico, ¿quiénes vinieron y pelearon en Taanac?",
+   "explicacion": "No sacaron provecho de la batalla.",
+   "verificar": [
+    {
+     "ref": "5:19",
+     "contiene": [
+      "Entonces pelearon los reyes de Canaán, En Taanac"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los reyes de Canaán",
+    "Los príncipes de Moab",
+    "Los capitanes de Siria",
+    "Los jefes de Edom"
+   ]
+  },
+  {
+   "id": "JUE05-F12",
+   "dif": "facil",
+   "ref": "Jue 5:20",
+   "pregunta": "Según el cántico, ¿qué peleó desde los cielos contra Sísara?",
+   "explicacion": "Lo hicieron desde sus órbitas.",
+   "verificar": [
+    {
+     "ref": "5:20",
+     "contiene": [
+      "Desde los cielos pelearon las estrellas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "las estrellas",
+    "estrellas"
+   ],
+   "mostrar": "Las estrellas"
+  },
+  {
+   "id": "JUE05-F13",
+   "dif": "facil",
+   "ref": "Jue 5:21",
+   "pregunta": "Según el cántico, ¿qué barrió a los que vinieron a pelear contra Israel?",
+   "explicacion": "El cántico lo llama antiguo.",
+   "verificar": [
+    {
+     "ref": "5:21",
+     "contiene": [
+      "Los barrió el torrente"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un torrente",
+    "Un viento",
+    "Un fuego",
+    "Un terremoto"
+   ]
+  },
+  {
+   "id": "JUE05-F14",
+   "dif": "facil",
+   "ref": "Jue 5:24",
+   "pregunta": "¿A quién llama el cántico «bendita entre las mujeres»?",
+   "explicacion": "Era la mujer de Heber.",
+   "verificar": [
+    {
+     "ref": "5:24",
+     "contiene": [
+      "Bendita sea entre las mujeres Jael"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jael",
+    "a jael",
+    "jael mujer de heber",
+    "jael mujer de heber ceneo"
+   ],
+   "mostrar": "Jael"
+  },
+  {
+   "id": "JUE05-F15",
+   "dif": "facil",
+   "ref": "Jue 5:28",
+   "pregunta": "Según el cántico, ¿quién se asoma a la ventana?",
+   "explicacion": "Espera el regreso de Sísara.",
+   "verificar": [
+    {
+     "ref": "5:28",
+     "contiene": [
+      "La madre de Sísara se asoma a la ventana"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La madre de Sísara",
+    "La hermana de Sísara",
+    "La hija de Sísara",
+    "La nodriza de Sísara"
+   ]
+  },
+  {
+   "id": "JUE05-F16",
+   "dif": "facil",
+   "ref": "Jue 5:28",
+   "pregunta": "¿Qué tarda en venir, según la voz que habla desde la ventana en el cántico?",
+   "explicacion": "La pregunta se hace a voces.",
+   "verificar": [
+    {
+     "ref": "5:28",
+     "contiene": [
+      "¿Por qué tarda su carro en venir?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El carro de Sísara",
+    "El mensajero de Sísara",
+    "El escudero de Sísara",
+    "El caballo de Sísara"
+   ]
+  },
+  {
+   "id": "JUE05-F17",
+   "dif": "facil",
+   "ref": "Jue 5:30",
+   "pregunta": "En el cántico, ¿qué se imaginan en casa de Sísara que han hallado él y los suyos?",
+   "explicacion": "Imaginan que lo están repartiendo.",
+   "verificar": [
+    {
+     "ref": "5:30",
+     "contiene": [
+      "¿No han hallado botín, y lo están repartiendo?"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "el botin",
+    "botin",
+    "un botin"
+   ],
+   "mostrar": "El botín"
+  },
+  {
+   "id": "JUE05-F18",
+   "dif": "facil",
+   "ref": "Jue 5:31",
+   "pregunta": "¿Qué pide el cántico para los enemigos de Jehová?",
+   "explicacion": "Se pide en el último versículo del cántico.",
+   "verificar": [
+    {
+     "ref": "5:31",
+     "contiene": [
+      "Así perezcan todos tus enemigos, oh Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que perezcan",
+    "Que se arrepientan",
+    "Que paguen tributo",
+    "Que huyan lejos"
+   ]
+  },
+  {
+   "id": "JUE05-F19",
+   "dif": "facil",
+   "ref": "Jue 5:31",
+   "pregunta": "¿Como qué pide el cántico que sean los que aman a Jehová?",
+   "explicacion": "Habla de su salida con fuerza.",
+   "verificar": [
+    {
+     "ref": "5:31",
+     "contiene": [
+      "sean como el sol cuando sale en su fuerza"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "como el sol",
+    "el sol",
+    "sol",
+    "como el sol cuando sale",
+    "el sol cuando sale",
+    "como el sol cuando sale en su fuerza",
+    "el sol cuando sale en su fuerza"
+   ],
+   "mostrar": "Como el sol"
+  },
+  {
+   "id": "JUE05-F20",
+   "dif": "facil",
+   "ref": "Jue 5:31",
+   "pregunta": "Tras el cántico de Débora, ¿cuántos años reposó la tierra?",
+   "explicacion": "Con ese dato se cierra el capítulo.",
+   "verificar": [
+    {
+     "ref": "5:31",
+     "contiene": [
+      "Y la tierra reposó cuarenta años"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cuarenta",
+    "40",
+    "cuarenta anos"
+   ],
+   "mostrar": "Cuarenta"
+  },
+  {
+   "id": "JUE05-D01",
+   "dif": "dificil",
+   "ref": "Jue 5:4",
+   "pregunta": "Según el cántico, ¿de los campos de qué lugar se marchó Jehová?",
+   "explicacion": "En el mismo versículo se nombra Seir.",
+   "verificar": [
+    {
+     "ref": "5:4",
+     "contiene": [
+      "Cuando te marchaste de los campos de Edom"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Edom",
+    "De Moab",
+    "De Madián",
+    "De Basán"
+   ]
+  },
+  {
+   "id": "JUE05-D02",
+   "dif": "dificil",
+   "ref": "Jue 5:5",
+   "pregunta": "¿Qué monte nombra el cántico al hablar de la salida de Jehová de Seir?",
+   "explicacion": "Es el único que se nombra en ese versículo.",
+   "verificar": [
+    {
+     "ref": "5:5",
+     "contiene": [
+      "Aquel Sinaí, delante de Jehová Dios de Israel"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sinai",
+    "el sinai",
+    "monte sinai",
+    "el monte sinai",
+    "aquel sinai"
+   ],
+   "mostrar": "Sinaí"
+  },
+  {
+   "id": "JUE05-D03",
+   "dif": "dificil",
+   "ref": "Jue 5:6",
+   "pregunta": "Según el cántico, ¿por dónde se apartaban los que andaban por las sendas?",
+   "explicacion": "Sucedía antes de levantarse Débora.",
+   "verificar": [
+    {
+     "ref": "5:6",
+     "contiene": [
+      "se apartaban por senderos torcidos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por senderos torcidos",
+    "Por valles profundos",
+    "Por campos sembrados",
+    "Por montes nevados"
+   ]
+  },
+  {
+   "id": "JUE05-D04",
+   "dif": "dificil",
+   "ref": "Jue 5:7",
+   "pregunta": "Según el cántico, ¿qué había decaído en Israel hasta que se levantó Débora?",
+   "explicacion": "El cambio llegó con ella.",
+   "verificar": [
+    {
+     "ref": "5:7",
+     "contiene": [
+      "Las aldeas quedaron abandonadas en Israel, habían decaído"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las aldeas",
+    "Las murallas",
+    "Las cosechas",
+    "Las fiestas"
+   ]
+  },
+  {
+   "id": "JUE05-D05",
+   "dif": "dificil",
+   "ref": "Jue 5:8",
+   "pregunta": "¿Entre cuántos en Israel pregunta el cántico si se veían armas?",
+   "explicacion": "Se refiere a un tiempo de guerra.",
+   "verificar": [
+    {
+     "ref": "5:8",
+     "contiene": [
+      "Entre cuarenta mil en Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cuarenta mil",
+    "Diez mil",
+    "Veinte mil",
+    "Setenta mil"
+   ]
+  },
+  {
+   "id": "JUE05-D06",
+   "dif": "dificil",
+   "ref": "Jue 5:8",
+   "pregunta": "¿Qué dos objetos de guerra pregunta el cántico si se veían en Israel?",
+   "explicacion": "La guerra estaba entonces a las puertas.",
+   "verificar": [
+    {
+     "ref": "5:8",
+     "contiene": [
+      "¿Se veía escudo o lanza"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "escudo lanza",
+    "escudo o lanza",
+    "escudo y lanza",
+    "escudos y lanzas",
+    "escudos lanzas",
+    "un escudo o una lanza",
+    "un escudo y una lanza",
+    "el escudo y la lanza"
+   ],
+   "mostrar": "Escudo y lanza",
+   "conjunto": true
+  },
+  {
+   "id": "JUE05-D07",
+   "dif": "dificil",
+   "ref": "Jue 5:10",
+   "pregunta": "¿De qué color son las asnas que cabalgan aquellos a quienes el cántico pide que hablen?",
+   "explicacion": "También se dirige a los que presiden en juicio.",
+   "verificar": [
+    {
+     "ref": "5:10",
+     "contiene": [
+      "Vosotros los que cabalgáis en asnas blancas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Blancas",
+    "Negras",
+    "Pardas",
+    "Rojizas"
+   ]
+  },
+  {
+   "id": "JUE05-D08",
+   "dif": "dificil",
+   "ref": "Jue 5:11",
+   "pregunta": "Según el cántico, ¿en qué lugares se repetirán los triunfos de Jehová?",
+   "explicacion": "Sería lejos del ruido de los arqueros.",
+   "verificar": [
+    {
+     "ref": "5:11",
+     "contiene": [
+      "en los abrevaderos, Allí repetirán los triunfos de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En los abrevaderos",
+    "En los palacios",
+    "En los sembrados",
+    "En los lagares"
+   ]
+  },
+  {
+   "id": "JUE05-D09",
+   "dif": "dificil",
+   "ref": "Jue 5:14",
+   "pregunta": "Según el cántico, ¿de qué tribu vinieron los que tenían vara de mando?",
+   "explicacion": "El cántico enumera a los que acudieron.",
+   "verificar": [
+    {
+     "ref": "5:14",
+     "contiene": [
+      "de Zabulón los que tenían vara de mando"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Zabulón",
+    "De Simeón",
+    "De Judá",
+    "De Gad"
+   ]
+  },
+  {
+   "id": "JUE05-D10",
+   "dif": "dificil",
+   "ref": "Jue 5:15",
+   "pregunta": "Según el cántico, ¿de qué tribu eran los caudillos que fueron con Débora?",
+   "explicacion": "Esa tribu se precipitó a pie en el valle.",
+   "verificar": [
+    {
+     "ref": "5:15",
+     "contiene": [
+      "Caudillos también de Isacar fueron con Débora"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "isacar",
+    "de isacar",
+    "la de isacar",
+    "la tribu de isacar"
+   ],
+   "mostrar": "De Isacar"
+  },
+  {
+   "id": "JUE05-D11",
+   "dif": "dificil",
+   "ref": "Jue 5:15",
+   "pregunta": "Según el cántico, ¿entre las familias de qué tribu hubo grandes resoluciones del corazón?",
+   "explicacion": "El cántico lo dice dos veces, con palabras parecidas.",
+   "verificar": [
+    {
+     "ref": "5:15",
+     "contiene": [
+      "Entre las familias de Rubén Hubo grandes resoluciones del corazón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ruben",
+    "de ruben",
+    "la de ruben",
+    "la tribu de ruben"
+   ],
+   "mostrar": "De Rubén"
+  },
+  {
+   "id": "JUE05-D12",
+   "dif": "dificil",
+   "ref": "Jue 5:16",
+   "pregunta": "Según el cántico, ¿qué oía el que se quedó entre los rediles?",
+   "explicacion": "El cántico le pregunta por qué se quedó.",
+   "verificar": [
+    {
+     "ref": "5:16",
+     "contiene": [
+      "Para oír los balidos de los rebaños"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los balidos de los rebaños",
+    "El canto de los pastores",
+    "El toque de los cuernos",
+    "El agua de los pozos"
+   ]
+  },
+  {
+   "id": "JUE05-D13",
+   "dif": "dificil",
+   "ref": "Jue 5:17",
+   "pregunta": "Según el cántico, ¿quién se estuvo junto a las naves?",
+   "explicacion": "El cántico pregunta por qué lo hizo.",
+   "verificar": [
+    {
+     "ref": "5:17",
+     "contiene": [
+      "Y Dan, ¿por qué se estuvo junto a las naves?"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "dan",
+    "la tribu de dan",
+    "tribu de dan"
+   ],
+   "mostrar": "Dan"
+  },
+  {
+   "id": "JUE05-D14",
+   "dif": "dificil",
+   "ref": "Jue 5:19",
+   "pregunta": "Según el cántico, ¿junto a las aguas de qué lugar se peleó?",
+   "explicacion": "Se nombra junto con Taanac.",
+   "verificar": [
+    {
+     "ref": "5:19",
+     "contiene": [
+      "En Taanac, junto a las aguas de Meguido"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Meguido",
+    "Merom",
+    "Jericó",
+    "Gabaón"
+   ]
+  },
+  {
+   "id": "JUE05-D15",
+   "dif": "dificil",
+   "ref": "Jue 5:22",
+   "pregunta": "¿Qué dice el cántico que resonó en la batalla?",
+   "explicacion": "Se debía al galopar.",
+   "verificar": [
+    {
+     "ref": "5:22",
+     "contiene": [
+      "Entonces resonaron los cascos de los caballos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los cascos de los caballos",
+    "Las ruedas de los carros",
+    "Las trompetas de los sacerdotes",
+    "Los escudos de los valientes"
+   ]
+  },
+  {
+   "id": "JUE05-D16",
+   "dif": "dificil",
+   "ref": "Jue 5:23",
+   "pregunta": "¿Los moradores de qué lugar no vinieron al socorro de Jehová, según el cántico?",
+   "explicacion": "El cántico recoge una maldición contra ellos.",
+   "verificar": [
+    {
+     "ref": "5:23",
+     "contiene": [
+      "Maldecid a Meroz",
+      "Porque no vinieron al socorro de Jehová"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "meroz",
+    "de meroz"
+   ],
+   "mostrar": "Meroz"
+  },
+  {
+   "id": "JUE05-D17",
+   "dif": "dificil",
+   "ref": "Jue 5:23",
+   "pregunta": "Según el cántico, ¿quién mandó maldecir a los que no vinieron al socorro de Jehová?",
+   "explicacion": "Eran los moradores de un lugar concreto.",
+   "verificar": [
+    {
+     "ref": "5:23",
+     "contiene": [
+      "dijo el ángel de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El ángel de Jehová",
+    "El sumo sacerdote",
+    "El padre de Débora",
+    "El rey de Hazor"
+   ]
+  },
+  {
+   "id": "JUE05-D18",
+   "dif": "dificil",
+   "ref": "Jue 5:25",
+   "pregunta": "Según el cántico, ¿en qué presentó la mujer de Heber crema a Sísara?",
+   "explicacion": "Él solo había pedido agua.",
+   "verificar": [
+    {
+     "ref": "5:25",
+     "contiene": [
+      "En tazón de nobles le presentó crema"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En tazón de nobles",
+    "En copa de plata",
+    "En cántaro de barro",
+    "En vaso de bronce"
+   ]
+  },
+  {
+   "id": "JUE05-D19",
+   "dif": "dificil",
+   "ref": "Jue 5:28",
+   "pregunta": "Según el cántico, ¿por entre qué da voces la que se asoma a la ventana?",
+   "explicacion": "Pregunta por la tardanza de Sísara.",
+   "verificar": [
+    {
+     "ref": "5:28",
+     "contiene": [
+      "Y por entre las celosías a voces dice"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las celosías",
+    "Las cortinas",
+    "Las columnas",
+    "Las almenas"
+   ]
+  },
+  {
+   "id": "JUE05-D20",
+   "dif": "dificil",
+   "ref": "Jue 5:29",
+   "pregunta": "Según el cántico, ¿quiénes respondían a la que se asomaba a la ventana?",
+   "explicacion": "También ella se respondía a sí misma.",
+   "verificar": [
+    {
+     "ref": "5:29",
+     "contiene": [
+      "Las más avisadas de sus damas le respondían"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las más avisadas de sus damas",
+    "Las más jóvenes de sus siervas",
+    "Los más ancianos de su casa",
+    "Los más valientes de sus guardas"
+   ]
+  },
+  {
+   "id": "JUE05-D21",
+   "dif": "dificil",
+   "ref": "Jue 5:30",
+   "pregunta": "En la respuesta que recoge el cántico, ¿qué ropa sería para Sísara?",
+   "explicacion": "Formaría parte de lo repartido.",
+   "verificar": [
+    {
+     "ref": "5:30",
+     "contiene": [
+      "Las vestiduras de colores para Sísara"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las vestiduras de colores",
+    "Las vestiduras de lino blanco",
+    "Los mantos de pieles",
+    "Los mantos de púrpura"
+   ]
+  }
+ ]
+}

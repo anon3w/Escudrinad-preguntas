@@ -1,0 +1,924 @@
+{
+ "libro": "Jueces",
+ "nivel": "Jueces 1",
+ "titulo": "Las tribus y los moradores de la tierra",
+ "capitulos": [
+  1
+ ],
+ "preguntas": [
+  {
+   "id": "JUE01-F01",
+   "dif": "facil",
+   "ref": "Jue 1:1",
+   "pregunta": "¿Qué preguntaron los israelitas a Jehová después de la muerte de Josué?",
+   "explicacion": "La respuesta señaló a una tribu.",
+   "verificar": [
+    {
+     "ref": "1:1",
+     "contiene": [
+      "¿Quién de nosotros subirá primero a pelear contra los cananeos?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Quién subiría primero a pelear",
+    "Quién sería su nuevo caudillo",
+    "Cuándo debían repartir la tierra",
+    "Dónde debían levantar el altar"
+   ]
+  },
+  {
+   "id": "JUE01-F02",
+   "dif": "facil",
+   "ref": "Jue 1:2",
+   "pregunta": "¿Qué tribu señaló Jehová cuando lo consultaron los israelitas tras la muerte de Josué?",
+   "explicacion": "Le aseguró que la tierra ya estaba entregada.",
+   "verificar": [
+    {
+     "ref": "1:2",
+     "contiene": [
+      "Y Jehová respondió: Judá subirá"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "juda",
+    "la de juda",
+    "la tribu de juda",
+    "tribu de juda"
+   ],
+   "mostrar": "Judá"
+  },
+  {
+   "id": "JUE01-F03",
+   "dif": "facil",
+   "ref": "Jue 1:3",
+   "pregunta": "¿Qué tribu hermana acompañó a la que Jehová había señalado?",
+   "explicacion": "Las dos se ayudaron a conquistar sus territorios.",
+   "verificar": [
+    {
+     "ref": "1:3",
+     "contiene": [
+      "Y Simeón fue con él"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "simeon",
+    "la de simeon",
+    "la tribu de simeon",
+    "tribu de simeon",
+    "con simeon"
+   ],
+   "mostrar": "Simeón"
+  },
+  {
+   "id": "JUE01-F04",
+   "dif": "facil",
+   "ref": "Jue 1:4",
+   "pregunta": "¿A cuántos hombres del enemigo hirieron los israelitas en Bezec?",
+   "explicacion": "Jehová había entregado a los enemigos en sus manos.",
+   "verificar": [
+    {
+     "ref": "1:4",
+     "contiene": [
+      "hirieron de ellos en Bezec a diez mil hombres"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "diez mil",
+    "10000",
+    "10 mil",
+    "diez mil hombres",
+    "10000 hombres",
+    "a diez mil",
+    "a diez mil hombres"
+   ],
+   "mostrar": "A diez mil"
+  },
+  {
+   "id": "JUE01-F05",
+   "dif": "facil",
+   "ref": "Jue 1:6",
+   "pregunta": "¿Qué hizo Adoni-bezec cuando su gente fue derrotada?",
+   "explicacion": "Lo siguieron y lo prendieron.",
+   "verificar": [
+    {
+     "ref": "1:6",
+     "contiene": [
+      "Mas Adoni-bezec huyó; y le siguieron y le prendieron"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Huyó",
+    "Pidió la paz",
+    "Se escondió en una cueva",
+    "Se rindió a los israelitas"
+   ]
+  },
+  {
+   "id": "JUE01-F06",
+   "dif": "facil",
+   "ref": "Jue 1:6",
+   "pregunta": "¿Qué cortaron a Adoni-bezec los que lo prendieron?",
+   "explicacion": "Él había hecho lo mismo con otros reyes.",
+   "verificar": [
+    {
+     "ref": "1:6",
+     "contiene": [
+      "le cortaron los pulgares de las manos y de los pies"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los pulgares",
+    "Las orejas",
+    "Los cabellos",
+    "La barba"
+   ]
+  },
+  {
+   "id": "JUE01-F07",
+   "dif": "facil",
+   "ref": "Jue 1:7",
+   "pregunta": "¿Cuántos reyes dijo Adoni-bezec que habían estado debajo de su mesa?",
+   "explicacion": "Reconoció que le habían hecho lo que él hizo.",
+   "verificar": [
+    {
+     "ref": "1:7",
+     "contiene": [
+      "Setenta reyes, cortados los pulgares de sus manos y de sus pies"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "setenta",
+    "70",
+    "setenta reyes",
+    "70 reyes"
+   ],
+   "mostrar": "Setenta"
+  },
+  {
+   "id": "JUE01-F08",
+   "dif": "facil",
+   "ref": "Jue 1:7",
+   "pregunta": "¿En qué ciudad murió Adoni-bezec?",
+   "explicacion": "Lo llevaron allí después de prenderlo.",
+   "verificar": [
+    {
+     "ref": "1:7",
+     "contiene": [
+      "le llevaron a Jerusalén, donde murió"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jerusalen",
+    "en jerusalen"
+   ],
+   "mostrar": "En Jerusalén"
+  },
+  {
+   "id": "JUE01-F09",
+   "dif": "facil",
+   "ref": "Jue 1:16",
+   "pregunta": "¿De quién era suegro el ceneo que nombra el capítulo?",
+   "explicacion": "Sus hijos fueron a habitar en el Neguev.",
+   "verificar": [
+    {
+     "ref": "1:16",
+     "contiene": [
+      "los hijos del ceneo, suegro de Moisés"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "moises",
+    "de moises"
+   ],
+   "mostrar": "De Moisés"
+  },
+  {
+   "id": "JUE01-F10",
+   "dif": "facil",
+   "ref": "Jue 1:16",
+   "pregunta": "¿De qué ciudad subieron los hijos del ceneo?",
+   "explicacion": "Subieron junto con israelitas.",
+   "verificar": [
+    {
+     "ref": "1:16",
+     "contiene": [
+      "subieron de la ciudad de las palmeras"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De la ciudad de las palmeras",
+    "De la ciudad de la sal",
+    "De la ciudad de las aguas",
+    "De la ciudad de los sacerdotes"
+   ]
+  },
+  {
+   "id": "JUE01-F11",
+   "dif": "facil",
+   "ref": "Jue 1:22",
+   "pregunta": "¿Contra qué ciudad subió la casa de José?",
+   "explicacion": "Jehová estaba con ellos.",
+   "verificar": [
+    {
+     "ref": "1:22",
+     "contiene": [
+      "la casa de José subió contra Bet-el"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "bet el",
+    "betel",
+    "contra bet el",
+    "contra betel"
+   ],
+   "mostrar": "Bet-el"
+  },
+  {
+   "id": "JUE01-F12",
+   "dif": "facil",
+   "ref": "Jue 1:23",
+   "pregunta": "¿Qué puso la casa de José en la ciudad contra la que subió, antes de tomarla?",
+   "explicacion": "Vigilaron hasta que alguien salió de la ciudad.",
+   "verificar": [
+    {
+     "ref": "1:23",
+     "contiene": [
+      "la casa de José puso espías en Bet-el"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "espias",
+    "unos espias",
+    "los espias"
+   ],
+   "mostrar": "Espías"
+  },
+  {
+   "id": "JUE01-F13",
+   "dif": "facil",
+   "ref": "Jue 1:24",
+   "pregunta": "¿Qué pidieron los de la casa de José al hombre que vieron salir de la ciudad?",
+   "explicacion": "Con su ayuda lograron tomarla.",
+   "verificar": [
+    {
+     "ref": "1:24",
+     "contiene": [
+      "Muéstranos ahora la entrada de la ciudad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que les mostrara la entrada",
+    "Que les vendiera comida",
+    "Que les contara los soldados",
+    "Que les abriera de noche"
+   ]
+  },
+  {
+   "id": "JUE01-F14",
+   "dif": "facil",
+   "ref": "Jue 1:24",
+   "pregunta": "¿Qué prometieron hacer los de la casa de José con el hombre que salía de la ciudad, si les ayudaba?",
+   "explicacion": "Cumplieron lo que le habían dicho.",
+   "verificar": [
+    {
+     "ref": "1:24",
+     "contiene": [
+      "y haremos contigo misericordia"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "misericordia",
+    "hacer misericordia",
+    "hacer con el misericordia",
+    "tener misericordia",
+    "hacerle misericordia"
+   ],
+   "mostrar": "Misericordia"
+  },
+  {
+   "id": "JUE01-F15",
+   "dif": "facil",
+   "ref": "Jue 1:25",
+   "pregunta": "¿Qué hicieron los de la casa de José con el hombre que les ayudó a tomar la ciudad?",
+   "explicacion": "Después él edificó una ciudad en otra tierra.",
+   "verificar": [
+    {
+     "ref": "1:25",
+     "contiene": [
+      "dejaron ir a aquel hombre con toda su familia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo dejaron ir con su familia",
+    "Lo nombraron jefe del lugar",
+    "Lo guardaron como siervo",
+    "Lo llevaron ante los ancianos"
+   ]
+  },
+  {
+   "id": "JUE01-F16",
+   "dif": "facil",
+   "ref": "Jue 1:26",
+   "pregunta": "¿Qué nombre puso a la ciudad que edificó el hombre que había ayudado a la casa de José?",
+   "explicacion": "Era el nombre antiguo de la ciudad de donde salió.",
+   "verificar": [
+    {
+     "ref": "1:26",
+     "contiene": [
+      "edificó una ciudad a la cual llamó Luz"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "luz",
+    "el nombre de luz",
+    "el de luz"
+   ],
+   "mostrar": "Luz"
+  },
+  {
+   "id": "JUE01-F17",
+   "dif": "facil",
+   "ref": "Jue 1:27",
+   "pregunta": "¿Qué tribu no arrojó a los habitantes de Bet-seán ni a los de Meguido?",
+   "explicacion": "El cananeo siguió habitando en aquella tierra.",
+   "verificar": [
+    {
+     "ref": "1:27",
+     "contiene": [
+      "Tampoco Manasés arrojó a los de Bet-seán"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "manases",
+    "la de manases",
+    "la tribu de manases",
+    "tribu de manases"
+   ],
+   "mostrar": "Manasés"
+  },
+  {
+   "id": "JUE01-F18",
+   "dif": "facil",
+   "ref": "Jue 1:30",
+   "pregunta": "¿Qué tribu no arrojó a los que habitaban en Quitrón ni a los de Naalal?",
+   "explicacion": "Aquellos cananeos le fueron tributarios.",
+   "verificar": [
+    {
+     "ref": "1:30",
+     "contiene": [
+      "Tampoco Zabulón arrojó a los que habitaban en Quitrón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Zabulón",
+    "Benjamín",
+    "Efraín",
+    "Simeón"
+   ]
+  },
+  {
+   "id": "JUE01-F19",
+   "dif": "facil",
+   "ref": "Jue 1:31",
+   "pregunta": "¿Qué tribu no arrojó a los que habitaban en Aco ni a los de Sidón?",
+   "explicacion": "Tampoco los echó de Afec ni de Rehob.",
+   "verificar": [
+    {
+     "ref": "1:31",
+     "contiene": [
+      "Tampoco Aser arrojó a los que habitaban en Aco"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Aser",
+    "Judá",
+    "Dan",
+    "Benjamín"
+   ]
+  },
+  {
+   "id": "JUE01-F20",
+   "dif": "facil",
+   "ref": "Jue 1:34",
+   "pregunta": "¿Qué pueblo acosó a los hijos de Dan?",
+   "explicacion": "Les impidieron ocupar parte de su territorio.",
+   "verificar": [
+    {
+     "ref": "1:34",
+     "contiene": [
+      "Los amorreos acosaron a los hijos de Dan"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "amorreos",
+    "los amorreos",
+    "amorreo",
+    "el amorreo"
+   ],
+   "mostrar": "Los amorreos"
+  },
+  {
+   "id": "JUE01-F21",
+   "dif": "facil",
+   "ref": "Jue 1:34",
+   "pregunta": "¿Hasta dónde fueron acosados los hijos de Dan por sus enemigos?",
+   "explicacion": "No los dejaban bajar de allí.",
+   "verificar": [
+    {
+     "ref": "1:34",
+     "contiene": [
+      "acosaron a los hijos de Dan hasta el monte"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hasta el monte",
+    "Hasta el mar",
+    "Hasta el río",
+    "Hasta el desierto"
+   ]
+  },
+  {
+   "id": "JUE01-D01",
+   "dif": "dificil",
+   "ref": "Jue 1:2",
+   "pregunta": "¿Qué dijo Jehová que había entregado en manos de la tribu que señaló?",
+   "explicacion": "Fue su respuesta a la consulta de Israel.",
+   "verificar": [
+    {
+     "ref": "1:2",
+     "contiene": [
+      "yo he entregado la tierra en sus manos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "la tierra",
+    "tierra",
+    "su tierra"
+   ],
+   "mostrar": "La tierra"
+  },
+  {
+   "id": "JUE01-D02",
+   "dif": "dificil",
+   "ref": "Jue 1:3",
+   "pregunta": "¿Qué prometió la tribu que Jehová señaló a la que pidió que la acompañara?",
+   "explicacion": "Las dos lucharían en ambos territorios.",
+   "verificar": [
+    {
+     "ref": "1:3",
+     "contiene": [
+      "y yo también iré contigo al tuyo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ir también a su territorio",
+    "Darle la mitad del botín",
+    "Cederle una de sus ciudades",
+    "Defender a sus familias"
+   ]
+  },
+  {
+   "id": "JUE01-D03",
+   "dif": "dificil",
+   "ref": "Jue 1:4",
+   "pregunta": "Además del cananeo, ¿qué pueblo fue derrotado en Bezec?",
+   "explicacion": "Jehová los entregó a los dos.",
+   "verificar": [
+    {
+     "ref": "1:4",
+     "contiene": [
+      "Jehová entregó en sus manos al cananeo y al ferezeo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ferezeo",
+    "el ferezeo",
+    "al ferezeo",
+    "ferezeos",
+    "los ferezeos",
+    "a los ferezeos"
+   ],
+   "mostrar": "El ferezeo"
+  },
+  {
+   "id": "JUE01-D04",
+   "dif": "dificil",
+   "ref": "Jue 1:7",
+   "pregunta": "¿Qué hacían los reyes que Adoni-bezec tenía debajo de su mesa?",
+   "explicacion": "Lo contó el propio Adoni-bezec al ser prendido.",
+   "verificar": [
+    {
+     "ref": "1:7",
+     "contiene": [
+      "recogían las migajas debajo de mi mesa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Recogían las migajas",
+    "Limpiaban el suelo",
+    "Lavaban los pies",
+    "Pedían misericordia"
+   ]
+  },
+  {
+   "id": "JUE01-D05",
+   "dif": "dificil",
+   "ref": "Jue 1:7",
+   "pregunta": "¿Quién dijo Adoni-bezec que le había pagado conforme a lo que él hizo?",
+   "explicacion": "Había tratado del mismo modo a otros reyes.",
+   "verificar": [
+    {
+     "ref": "1:7",
+     "contiene": [
+      "como yo hice, así me ha pagado Dios"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "dios"
+   ],
+   "mostrar": "Dios"
+  },
+  {
+   "id": "JUE01-D06",
+   "dif": "dificil",
+   "ref": "Jue 1:8",
+   "pregunta": "¿Qué hicieron con la ciudad de Jerusalén los israelitas que la tomaron?",
+   "explicacion": "Antes habían vencido a sus habitantes.",
+   "verificar": [
+    {
+     "ref": "1:8",
+     "contiene": [
+      "la tomaron, y pasaron a sus habitantes a filo de espada y pusieron fuego a la ciudad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Le pusieron fuego",
+    "Le cambiaron el nombre",
+    "Le derribaron el muro",
+    "Le pusieron un gobernador"
+   ]
+  },
+  {
+   "id": "JUE01-D07",
+   "dif": "dificil",
+   "ref": "Jue 1:9",
+   "pregunta": "Después de tomar Jerusalén, ¿contra el cananeo de qué región, además de las montañas y los llanos, fueron a pelear los israelitas?",
+   "explicacion": "Descendieron para combatir en las tres zonas.",
+   "verificar": [
+    {
+     "ref": "1:9",
+     "contiene": [
+      "en las montañas, en el Neguev, y en los llanos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "neguev",
+    "el neguev",
+    "del neguev",
+    "en el neguev",
+    "la del neguev"
+   ],
+   "mostrar": "El Neguev"
+  },
+  {
+   "id": "JUE01-D08",
+   "dif": "dificil",
+   "ref": "Jue 1:16",
+   "pregunta": "¿Cerca de qué lugar estaba el desierto adonde subieron los hijos del ceneo?",
+   "explicacion": "Era una zona del Neguev.",
+   "verificar": [
+    {
+     "ref": "1:16",
+     "contiene": [
+      "que está en el Neguev cerca de Arad"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "arad",
+    "de arad",
+    "cerca de arad"
+   ],
+   "mostrar": "Arad"
+  },
+  {
+   "id": "JUE01-D09",
+   "dif": "dificil",
+   "ref": "Jue 1:16",
+   "pregunta": "¿Con quién habitaron los hijos del ceneo en el desierto adonde subieron?",
+   "explicacion": "Eran parientes de Moisés por parte de su suegro.",
+   "verificar": [
+    {
+     "ref": "1:16",
+     "contiene": [
+      "y fueron y habitaron con el pueblo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con el pueblo",
+    "Con los heteos",
+    "Con los jebuseos",
+    "Con los amorreos"
+   ]
+  },
+  {
+   "id": "JUE01-D10",
+   "dif": "dificil",
+   "ref": "Jue 1:17",
+   "pregunta": "¿Qué nombre pusieron los israelitas a la ciudad de Sefat después de asolarla?",
+   "explicacion": "Allí habían derrotado al cananeo.",
+   "verificar": [
+    {
+     "ref": "1:17",
+     "contiene": [
+      "pusieron por nombre a la ciudad, Horma"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "horma",
+    "el de horma",
+    "el nombre de horma"
+   ],
+   "mostrar": "Horma"
+  },
+  {
+   "id": "JUE01-D11",
+   "dif": "dificil",
+   "ref": "Jue 1:18",
+   "pregunta": "Además de Gaza, ¿qué dos ciudades fueron tomadas, cada una con su territorio?",
+   "explicacion": "Las tomó la misma tribu que conquistó Gaza.",
+   "verificar": [
+    {
+     "ref": "1:18",
+     "contiene": [
+      "Ascalón con su territorio y Ecrón con su territorio"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ascalón y Ecrón",
+    "Asdod y Gat",
+    "Sidón y Aco",
+    "Dor y Meguido"
+   ]
+  },
+  {
+   "id": "JUE01-D12",
+   "dif": "dificil",
+   "ref": "Jue 1:22",
+   "pregunta": "¿Quién estaba con la casa de José cuando subió a pelear?",
+   "explicacion": "La casa de José tomó la ciudad que atacaba.",
+   "verificar": [
+    {
+     "ref": "1:22",
+     "contiene": [
+      "y Jehová estaba con ellos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jehova",
+    "dios",
+    "jehova dios",
+    "el senor"
+   ],
+   "mostrar": "Jehová"
+  },
+  {
+   "id": "JUE01-D13",
+   "dif": "dificil",
+   "ref": "Jue 1:26",
+   "pregunta": "¿A la tierra de qué pueblo se fue el hombre que había ayudado a la casa de José?",
+   "explicacion": "Allí edificó una ciudad.",
+   "verificar": [
+    {
+     "ref": "1:26",
+     "contiene": [
+      "se fue el hombre a la tierra de los heteos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "heteos",
+    "los heteos",
+    "de los heteos",
+    "a la de los heteos",
+    "la de los heteos",
+    "heteo",
+    "del heteo"
+   ],
+   "mostrar": "A la de los heteos"
+  },
+  {
+   "id": "JUE01-D14",
+   "dif": "dificil",
+   "ref": "Jue 1:33",
+   "pregunta": "¿Qué tribu no arrojó a los habitantes de Bet-semes ni a los de Bet-anat?",
+   "explicacion": "Moró entre los cananeos de la tierra.",
+   "verificar": [
+    {
+     "ref": "1:33",
+     "contiene": [
+      "Tampoco Neftalí arrojó a los que habitaban en Bet-semes"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "neftali",
+    "la de neftali",
+    "la tribu de neftali",
+    "tribu de neftali"
+   ],
+   "mostrar": "Neftalí"
+  },
+  {
+   "id": "JUE01-D15",
+   "dif": "dificil",
+   "ref": "Jue 1:33",
+   "pregunta": "¿Qué fueron los moradores de Bet-semes y Bet-anat para la tribu que no los arrojó?",
+   "explicacion": "Siguieron viviendo en sus ciudades.",
+   "verificar": [
+    {
+     "ref": "1:33",
+     "contiene": [
+      "le fueron tributarios los moradores de Bet-semes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tributarios",
+    "Aliados",
+    "Guardas",
+    "Jornaleros"
+   ]
+  },
+  {
+   "id": "JUE01-D16",
+   "dif": "dificil",
+   "ref": "Jue 1:34",
+   "pregunta": "¿Adónde no dejaban descender a los hijos de Dan los que los acosaban?",
+   "explicacion": "Tuvieron que quedarse en la parte alta.",
+   "verificar": [
+    {
+     "ref": "1:34",
+     "contiene": [
+      "no los dejaron descender a los llanos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "llanos",
+    "a los llanos",
+    "los llanos",
+    "al llano",
+    "el llano",
+    "llano"
+   ],
+   "mostrar": "A los llanos"
+  },
+  {
+   "id": "JUE01-D17",
+   "dif": "dificil",
+   "ref": "Jue 1:35",
+   "pregunta": "¿En qué monte persistió en habitar el amorreo, además de en Ajalón y en Saalbim?",
+   "explicacion": "Con el tiempo quedó sometido a tributo.",
+   "verificar": [
+    {
+     "ref": "1:35",
+     "contiene": [
+      "el amorreo persistió en habitar en el monte de Heres"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "heres",
+    "monte de heres",
+    "el monte de heres",
+    "en el monte de heres",
+    "el de heres",
+    "en el de heres",
+    "de heres",
+    "monte heres"
+   ],
+   "mostrar": "El monte de Heres"
+  },
+  {
+   "id": "JUE01-D18",
+   "dif": "dificil",
+   "ref": "Jue 1:35",
+   "pregunta": "¿Qué casa hizo tributario al amorreo cuando cobró fuerzas?",
+   "explicacion": "El amorreo no había dejado Ajalón ni Saalbim.",
+   "verificar": [
+    {
+     "ref": "1:35",
+     "contiene": [
+      "cuando la casa de José cobró fuerzas, lo hizo tributario"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jose",
+    "de jose",
+    "la de jose",
+    "la casa de jose",
+    "casa de jose"
+   ],
+   "mostrar": "La casa de José"
+  },
+  {
+   "id": "JUE01-D19",
+   "dif": "dificil",
+   "ref": "Jue 1:36",
+   "pregunta": "¿Desde qué subida iba el límite del amorreo?",
+   "explicacion": "También se nombra Sela al señalar ese límite.",
+   "verificar": [
+    {
+     "ref": "1:36",
+     "contiene": [
+      "el límite del amorreo fue desde la subida de Acrabim"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "acrabim",
+    "de acrabim",
+    "la de acrabim",
+    "desde la de acrabim",
+    "la subida de acrabim",
+    "subida de acrabim",
+    "desde la subida de acrabim"
+   ],
+   "mostrar": "La de Acrabim"
+  }
+ ]
+}
