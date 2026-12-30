@@ -1,0 +1,439 @@
+{
+ "libro": "Deuteronomio",
+ "nivel": "Deuteronomio 20",
+ "titulo": "Leyes para la guerra",
+ "capitulos": [
+  20
+ ],
+ "preguntas": [
+  {
+   "id": "DT20-F01",
+   "dif": "facil",
+   "ref": "Dt 20:2",
+   "pregunta": "¿Quién se pondría en pie y hablaría al pueblo al acercarse la hora de combatir?",
+   "explicacion": "Empezaba diciendo: «Oye, Israel».",
+   "verificar": [
+    {
+     "ref": "20:2",
+     "contiene": [
+      "se pondrá en pie el sacerdote y hablará al pueblo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "el sacerdote",
+    "sacerdote",
+    "un sacerdote"
+   ],
+   "mostrar": "El sacerdote"
+  },
+  {
+   "id": "DT20-F02",
+   "dif": "facil",
+   "ref": "Dt 20:4",
+   "pregunta": "¿Qué haría Jehová al ir con Israel a la batalla?",
+   "explicacion": "Así se anunciaba al pueblo antes de combatir.",
+   "verificar": [
+    {
+     "ref": "20:4",
+     "contiene": [
+      "Jehová vuestro Dios va con vosotros, para pelear por vosotros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Pelear por ellos",
+    "Cegar a los enemigos",
+    "Mandar granizo",
+    "Detener el sol"
+   ]
+  },
+  {
+   "id": "DT20-F03",
+   "dif": "facil",
+   "ref": "Dt 20:5",
+   "pregunta": "¿Quiénes preguntarían al pueblo si alguien había edificado casa nueva?",
+   "explicacion": "Hacían varias preguntas antes de la batalla.",
+   "verificar": [
+    {
+     "ref": "20:5",
+     "contiene": [
+      "los oficiales hablarán al pueblo, diciendo: ¿Quién ha edificado casa nueva"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los oficiales",
+    "Los levitas",
+    "Los ancianos",
+    "Los jueces"
+   ]
+  },
+  {
+   "id": "DT20-F04",
+   "dif": "facil",
+   "ref": "Dt 20:5",
+   "pregunta": "¿Qué no había hecho aún con su casa nueva el hombre que podía dejar la batalla?",
+   "explicacion": "Se le mandaba volver a ella.",
+   "verificar": [
+    {
+     "ref": "20:5",
+     "contiene": [
+      "¿Quién ha edificado casa nueva, y no la ha estrenado?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Estrenarla",
+    "Pagarla",
+    "Cercarla",
+    "Techarla"
+   ]
+  },
+  {
+   "id": "DT20-F05",
+   "dif": "facil",
+   "ref": "Dt 20:6",
+   "pregunta": "¿Qué había plantado, sin haberlo disfrutado, el hombre que podía dejar la batalla?",
+   "explicacion": "Podía morir y que otro la disfrutase.",
+   "verificar": [
+    {
+     "ref": "20:6",
+     "contiene": [
+      "¿Y quién ha plantado viña, y no ha disfrutado de ella?"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "una vina",
+    "vina",
+    "la vina",
+    "vinas",
+    "un vinedo",
+    "vinedo"
+   ],
+   "mostrar": "Una viña"
+  },
+  {
+   "id": "DT20-F06",
+   "dif": "facil",
+   "ref": "Dt 20:7",
+   "pregunta": "¿Por qué motivo familiar podía un hombre volver a su casa antes de la batalla?",
+   "explicacion": "Podía morir y que otro la tomase.",
+   "verificar": [
+    {
+     "ref": "20:7",
+     "contiene": [
+      "quién se ha desposado con mujer, y no la ha tomado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por no haber tomado aún a su desposada",
+    "Por tener a su cargo a padres ancianos",
+    "Por haberle nacido un hijo aquel año",
+    "Por ser el único hijo de su padre"
+   ]
+  },
+  {
+   "id": "DT20-F07",
+   "dif": "facil",
+   "ref": "Dt 20:8",
+   "pregunta": "¿A quién se mandaba volver a casa por el efecto que tendría en sus hermanos?",
+   "explicacion": "Es el último de los casos que se nombran.",
+   "verificar": [
+    {
+     "ref": "20:8",
+     "contiene": [
+      "¿Quién es hombre medroso y pusilánime? Vaya, y vuélvase a su casa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al medroso",
+    "Al enfermo",
+    "Al extranjero",
+    "Al endeudado"
+   ]
+  },
+  {
+   "id": "DT20-F08",
+   "dif": "facil",
+   "ref": "Dt 20:10",
+   "pregunta": "¿Qué debía hacer Israel al acercarse a una ciudad para combatirla?",
+   "explicacion": "Lo que ocurriera después dependía de la respuesta.",
+   "verificar": [
+    {
+     "ref": "20:10",
+     "contiene": [
+      "Cuando te acerques a una ciudad para combatirla, le intimarás la paz"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Intimarle la paz",
+    "Cortarle el agua",
+    "Enviarle espías",
+    "Derribar sus puertas"
+   ]
+  },
+  {
+   "id": "DT20-F09",
+   "dif": "facil",
+   "ref": "Dt 20:19",
+   "pregunta": "¿Por qué no debía Israel destruir los árboles de la ciudad contra la que peleaba?",
+   "explicacion": "El mandato vale aunque la lucha durase muchos días.",
+   "verificar": [
+    {
+     "ref": "20:19",
+     "contiene": [
+      "no destruirás sus árboles metiendo hacha en ellos, porque de ellos podrás comer"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque podría comer de ellos",
+    "Porque le daban sombra",
+    "Porque eran de los sacerdotes",
+    "Porque le servían de muro"
+   ]
+  },
+  {
+   "id": "DT20-F10",
+   "dif": "facil",
+   "ref": "Dt 20:20",
+   "pregunta": "¿Qué árboles sí podía talar Israel al pelear contra una ciudad?",
+   "explicacion": "Israel debía saber de cuáles se trataba.",
+   "verificar": [
+    {
+     "ref": "20:20",
+     "contiene": [
+      "el árbol que sepas que no lleva fruto, podrás destruirlo y talarlo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los que no llevaban fruto",
+    "Los que tapaban el muro",
+    "Los que eran más viejos",
+    "Los que crecían junto al río"
+   ]
+  },
+  {
+   "id": "DT20-D01",
+   "dif": "dificil",
+   "ref": "Dt 20:1",
+   "pregunta": "¿Qué dos cosas podría ver Israel en sus enemigos, además de un pueblo más grande?",
+   "explicacion": "Aun así, no debía tener temor.",
+   "verificar": [
+    {
+     "ref": "20:1",
+     "contiene": [
+      "si vieres caballos y carros, y un pueblo más grande que tú"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "caballos carros",
+    "caballos y carros",
+    "los caballos y los carros",
+    "caballos y carros de guerra",
+    "sus caballos y sus carros",
+    "sus caballos y carros"
+   ],
+   "mostrar": "Caballos y carros",
+   "conjunto": true
+  },
+  {
+   "id": "DT20-D02",
+   "dif": "dificil",
+   "ref": "Dt 20:3",
+   "pregunta": "Según se decía al pueblo antes de la batalla, ¿qué no debía desmayar en ellos?",
+   "explicacion": "Iban a juntarse en batalla contra sus enemigos.",
+   "verificar": [
+    {
+     "ref": "20:3",
+     "contiene": [
+      "no desmaye vuestro corazón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "el corazon",
+    "corazon",
+    "su corazon",
+    "vuestro corazon"
+   ],
+   "mostrar": "Su corazón"
+  },
+  {
+   "id": "DT20-D03",
+   "dif": "dificil",
+   "ref": "Dt 20:9",
+   "pregunta": "¿Quiénes tomarían el mando a la cabeza del pueblo antes de la batalla?",
+   "explicacion": "Lo hacían cuando ya se había hablado al pueblo.",
+   "verificar": [
+    {
+     "ref": "20:9",
+     "contiene": [
+      "los capitanes del ejército tomarán el mando a la cabeza del pueblo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "los capitanes",
+    "capitanes",
+    "los capitanes del ejercito",
+    "capitanes del ejercito"
+   ],
+   "mostrar": "Los capitanes del ejército"
+  },
+  {
+   "id": "DT20-D04",
+   "dif": "dificil",
+   "ref": "Dt 20:11",
+   "pregunta": "¿Qué sería para Israel el pueblo de una ciudad enemiga que le abriera?",
+   "explicacion": "Además, serviría a Israel.",
+   "verificar": [
+    {
+     "ref": "20:11",
+     "contiene": [
+      "te será tributario, y te servirá"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tributario",
+    "Aliado",
+    "Extranjero",
+    "Heredero"
+   ]
+  },
+  {
+   "id": "DT20-D05",
+   "dif": "dificil",
+   "ref": "Dt 20:12",
+   "pregunta": "¿Qué haría Israel con la ciudad que emprendiera guerra contra él?",
+   "explicacion": "Otra cosa sería si la ciudad le abriera.",
+   "verificar": [
+    {
+     "ref": "20:12",
+     "contiene": [
+      "emprendiere guerra contigo, entonces la sitiarás"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sitiarla",
+    "Incendiarla",
+    "Evitarla",
+    "Maldecirla"
+   ]
+  },
+  {
+   "id": "DT20-D06",
+   "dif": "dificil",
+   "ref": "Dt 20:18",
+   "pregunta": "¿Para quiénes habían hecho sus abominaciones los pueblos de la tierra que Israel heredaría?",
+   "explicacion": "Israel pecaría contra Jehová si las aprendía.",
+   "verificar": [
+    {
+     "ref": "20:18",
+     "contiene": [
+      "todas sus abominaciones que ellos han hecho para sus dioses"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para sus dioses",
+    "Para sus reyes",
+    "Para sus muertos",
+    "Para sus ejércitos"
+   ]
+  },
+  {
+   "id": "DT20-D07",
+   "dif": "dificil",
+   "ref": "Dt 20:19",
+   "pregunta": "¿Qué herramienta no debía meter Israel en los árboles de una ciudad enemiga?",
+   "explicacion": "El mandato protege los árboles del campo.",
+   "verificar": [
+    {
+     "ref": "20:19",
+     "contiene": [
+      "no destruirás sus árboles metiendo hacha en ellos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "el hacha",
+    "hacha",
+    "un hacha",
+    "una hacha",
+    "hachas"
+   ],
+   "mostrar": "El hacha"
+  },
+  {
+   "id": "DT20-D08",
+   "dif": "dificil",
+   "ref": "Dt 20:19",
+   "pregunta": "¿Qué dice Moisés que no es el árbol del campo, para venir contra Israel?",
+   "explicacion": "Es una de las razones para no talarlo.",
+   "verificar": [
+    {
+     "ref": "20:19",
+     "contiene": [
+      "el árbol del campo no es hombre para venir contra ti"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "hombre",
+    "un hombre",
+    "el hombre"
+   ],
+   "mostrar": "Hombre"
+  },
+  {
+   "id": "DT20-D09",
+   "dif": "dificil",
+   "ref": "Dt 20:20",
+   "pregunta": "¿Qué podía construir Israel con los árboles que le era permitido talar?",
+   "explicacion": "Lo usaría contra la ciudad que le hacía la guerra.",
+   "verificar": [
+    {
+     "ref": "20:20",
+     "contiene": [
+      "para construir baluarte contra la ciudad que te hace la guerra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un baluarte",
+    "Un altar",
+    "Un puente",
+    "Un granero"
+   ]
+  }
+ ]
+}

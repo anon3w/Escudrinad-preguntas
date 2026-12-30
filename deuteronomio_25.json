@@ -1,0 +1,464 @@
+{
+ "libro": "Deuteronomio",
+ "nivel": "Deuteronomio 25",
+ "titulo": "Justicia en casa y en los negocios",
+ "capitulos": [
+  25
+ ],
+ "preguntas": [
+  {
+   "id": "DT25-F01",
+   "dif": "facil",
+   "ref": "Dt 25:1",
+   "pregunta": "¿Adónde acudían los que tenían un pleito para que se les juzgara?",
+   "explicacion": "Allí se absolvía a uno y se condenaba al otro.",
+   "verificar": [
+    {
+     "ref": "25:1",
+     "contiene": [
+      "Si hubiere pleito entre algunos, y acudieren al tribunal"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al tribunal",
+    "Al altar",
+    "Al campamento",
+    "Al palacio"
+   ]
+  },
+  {
+   "id": "DT25-F02",
+   "dif": "facil",
+   "ref": "Dt 25:3",
+   "pregunta": "¿Cuántos azotes se podían dar, como máximo, a un delincuente?",
+   "explicacion": "Pasar de ese número estaba prohibido.",
+   "verificar": [
+    {
+     "ref": "25:3",
+     "contiene": [
+      "Se podrá dar cuarenta azotes, no más"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cuarenta",
+    "40",
+    "cuarenta azotes",
+    "40 azotes"
+   ],
+   "mostrar": "Cuarenta"
+  },
+  {
+   "id": "DT25-F03",
+   "dif": "facil",
+   "ref": "Dt 25:4",
+   "pregunta": "¿A qué animal no se le debía poner bozal cuando trillaba?",
+   "explicacion": "Es una norma muy breve, de un solo versículo.",
+   "verificar": [
+    {
+     "ref": "25:4",
+     "contiene": [
+      "No pondrás bozal al buey cuando trillare"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "buey",
+    "al buey",
+    "el buey",
+    "a los bueyes",
+    "los bueyes",
+    "bueyes"
+   ],
+   "mostrar": "Al buey"
+  },
+  {
+   "id": "DT25-F04",
+   "dif": "facil",
+   "ref": "Dt 25:5",
+   "pregunta": "Un cuñado debía tomar por mujer a la viuda de su hermano. ¿Qué no había tenido el muerto?",
+   "explicacion": "La ley habla de hermanos que habitaban juntos.",
+   "verificar": [
+    {
+     "ref": "25:5",
+     "contiene": [
+      "y muriere alguno de ellos, y no tuviere hijo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "hijo",
+    "un hijo",
+    "hijos",
+    "ningun hijo",
+    "ningun hijo varon",
+    "un hijo varon"
+   ],
+   "mostrar": "Un hijo"
+  },
+  {
+   "id": "DT25-F05",
+   "dif": "facil",
+   "ref": "Dt 25:7",
+   "pregunta": "¿A quiénes acudía la mujer cuando su cuñado no quería tomarla?",
+   "explicacion": "Los encontraba en la puerta.",
+   "verificar": [
+    {
+     "ref": "25:7",
+     "contiene": [
+      "irá entonces su cuñada a la puerta, a los ancianos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los ancianos",
+    "A los sacerdotes",
+    "A los levitas",
+    "A los profetas"
+   ]
+  },
+  {
+   "id": "DT25-F06",
+   "dif": "facil",
+   "ref": "Dt 25:10",
+   "pregunta": "¿Qué nombre se daba en Israel al hombre que no quería tomar a su cuñada?",
+   "explicacion": "El nombre recordaba lo que ella le había hecho.",
+   "verificar": [
+    {
+     "ref": "25:10",
+     "contiene": [
+      "Y se le dará este nombre en Israel: La casa del descalzado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La casa del descalzado",
+    "La casa del olvidado",
+    "La casa del despojado",
+    "La casa del solitario"
+   ]
+  },
+  {
+   "id": "DT25-F07",
+   "dif": "facil",
+   "ref": "Dt 25:13",
+   "pregunta": "¿Qué dos pesas no debía llevar un israelita en su bolsa?",
+   "explicacion": "Moisés pide que la pesa sea exacta.",
+   "verificar": [
+    {
+     "ref": "25:13",
+     "contiene": [
+      "No tendrás en tu bolsa pesa grande y pesa chica"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Una grande y otra chica",
+    "Una de plata y otra de cobre",
+    "Una nueva y otra gastada",
+    "Una propia y otra ajena"
+   ]
+  },
+  {
+   "id": "DT25-F08",
+   "dif": "facil",
+   "ref": "Dt 25:15",
+   "pregunta": "¿Qué se promete al que tenga pesas y medidas justas?",
+   "explicacion": "La promesa se cumpliría en la tierra que Jehová daba.",
+   "verificar": [
+    {
+     "ref": "25:15",
+     "contiene": [
+      "para que tus días sean prolongados sobre la tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que sus días serán prolongados",
+    "Que sus graneros estarán llenos",
+    "Que sus hijos serán numerosos",
+    "Que sus ganados serán fuertes"
+   ]
+  },
+  {
+   "id": "DT25-F09",
+   "dif": "facil",
+   "ref": "Dt 25:17",
+   "pregunta": "¿De quién debía recordar Israel lo que le hizo en el camino cuando salía de Egipto?",
+   "explicacion": "Le salió al encuentro sin ningún temor de Dios.",
+   "verificar": [
+    {
+     "ref": "25:17",
+     "contiene": [
+      "Acuérdate de lo que hizo Amalec contigo en el camino"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "amalec",
+    "de amalec",
+    "los amalecitas",
+    "de los amalecitas",
+    "amalecitas"
+   ],
+   "mostrar": "De Amalec"
+  },
+  {
+   "id": "DT25-F10",
+   "dif": "facil",
+   "ref": "Dt 25:19",
+   "pregunta": "¿Qué debía borrar Israel del pueblo que lo atacó cuando salía de Egipto?",
+   "explicacion": "Moisés termina diciendo que no lo olviden.",
+   "verificar": [
+    {
+     "ref": "25:19",
+     "contiene": [
+      "borrarás la memoria de Amalec de debajo del cielo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su memoria",
+    "Sus fronteras",
+    "Sus leyes",
+    "Sus caminos"
+   ]
+  },
+  {
+   "id": "DT25-D01",
+   "dif": "dificil",
+   "ref": "Dt 25:2",
+   "pregunta": "¿En presencia de quién era azotado el delincuente?",
+   "explicacion": "Él mismo mandaba aplicar el castigo.",
+   "verificar": [
+    {
+     "ref": "25:2",
+     "contiene": [
+      "entonces el juez le hará echar en tierra, y le hará azotar en su presencia"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "del juez",
+    "juez",
+    "el juez",
+    "de el juez",
+    "los jueces",
+    "de los jueces"
+   ],
+   "mostrar": "Del juez"
+  },
+  {
+   "id": "DT25-D02",
+   "dif": "dificil",
+   "ref": "Dt 25:2",
+   "pregunta": "¿Según qué se fijaba el número de azotes?",
+   "explicacion": "Aun así, había un límite que no se podía pasar.",
+   "verificar": [
+    {
+     "ref": "25:2",
+     "contiene": [
+      "según su delito será el número de azotes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Según el delito",
+    "Según la edad",
+    "Según las fuerzas",
+    "Según los testigos"
+   ]
+  },
+  {
+   "id": "DT25-D03",
+   "dif": "dificil",
+   "ref": "Dt 25:2",
+   "pregunta": "¿Cómo se ponía al delincuente para azotarlo?",
+   "explicacion": "El castigo se aplicaba solo si lo merecía.",
+   "verificar": [
+    {
+     "ref": "25:2",
+     "contiene": [
+      "le hará echar en tierra, y le hará azotar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Echado en tierra",
+    "Atado a un árbol",
+    "Puesto de rodillas",
+    "De pie ante el pueblo"
+   ]
+  },
+  {
+   "id": "DT25-D04",
+   "dif": "dificil",
+   "ref": "Dt 25:3",
+   "pregunta": "¿Qué se quería evitar al poner un límite a los azotes?",
+   "explicacion": "Aun castigado, se le sigue llamando hermano.",
+   "verificar": [
+    {
+     "ref": "25:3",
+     "contiene": [
+      "se sienta tu hermano envilecido delante de tus ojos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que el hermano se sintiera envilecido",
+    "Que el castigado perdiera la vida",
+    "Que el pueblo se compadeciera de él",
+    "Que el culpable huyera de la ciudad"
+   ]
+  },
+  {
+   "id": "DT25-D05",
+   "dif": "dificil",
+   "ref": "Dt 25:6",
+   "pregunta": "Cuando un hombre tomaba a su cuñada viuda, ¿en el nombre de quién sucedía el primogénito?",
+   "explicacion": "Así ese nombre no sería borrado de Israel.",
+   "verificar": [
+    {
+     "ref": "25:6",
+     "contiene": [
+      "sucederá en el nombre de su hermano muerto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Del hermano muerto",
+    "Del padre de ella",
+    "Del abuelo paterno",
+    "Del anciano mayor"
+   ]
+  },
+  {
+   "id": "DT25-D06",
+   "dif": "dificil",
+   "ref": "Dt 25:9",
+   "pregunta": "¿Qué hacía la mujer en el rostro del cuñado que no quería tomarla?",
+   "explicacion": "Así respondía a su negativa.",
+   "verificar": [
+    {
+     "ref": "25:9",
+     "contiene": [
+      "y le escupirá en el rostro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Le escupía",
+    "Lo golpeaba",
+    "Le echaba polvo",
+    "Le ponía ceniza"
+   ]
+  },
+  {
+   "id": "DT25-D07",
+   "dif": "dificil",
+   "ref": "Dt 25:14-15",
+   "pregunta": "Además de las pesas, ¿qué medida debía ser cabal y justa?",
+   "explicacion": "Era la que un israelita tenía en su casa.",
+   "verificar": [
+    {
+     "ref": "25:14-15",
+     "contiene": [
+      "efa cabal y justo tendrás"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "efa",
+    "el efa",
+    "un efa",
+    "la efa",
+    "una efa"
+   ],
+   "mostrar": "El efa"
+  },
+  {
+   "id": "DT25-D08",
+   "dif": "dificil",
+   "ref": "Dt 25:18",
+   "pregunta": "¿Qué parte de Israel fue desbaratada por los que le salieron al encuentro en el camino?",
+   "explicacion": "Allí iban los débiles.",
+   "verificar": [
+    {
+     "ref": "25:18",
+     "contiene": [
+      "y te desbarató la retaguardia de todos los débiles que iban detrás de ti"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La retaguardia",
+    "La vanguardia",
+    "El ala derecha",
+    "La guardia del arca"
+   ]
+  },
+  {
+   "id": "DT25-D09",
+   "dif": "dificil",
+   "ref": "Dt 25:18",
+   "pregunta": "¿Cómo estaba Israel cuando fue atacado en el camino al salir de Egipto?",
+   "explicacion": "Moisés lo cuenta para que no se olvide aquel ataque.",
+   "verificar": [
+    {
+     "ref": "25:18",
+     "contiene": [
+      "cuando tú estabas cansado y trabajado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cansado y trabajado",
+    "Hambriento y sediento",
+    "Dormido y confiado",
+    "Dividido y rebelde"
+   ]
+  },
+  {
+   "id": "DT25-D10",
+   "dif": "dificil",
+   "ref": "Dt 25:19",
+   "pregunta": "En la tierra de su heredad, ¿qué daría Jehová a Israel de todos sus enemigos alrededor?",
+   "explicacion": "Después de eso, a Israel le quedaba un encargo por cumplir.",
+   "verificar": [
+    {
+     "ref": "25:19",
+     "contiene": [
+      "cuando Jehová tu Dios te dé descanso de todos tus enemigos alrededor"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Descanso",
+    "Tributo",
+    "Despojos",
+    "Siervos"
+   ]
+  }
+ ]
+}

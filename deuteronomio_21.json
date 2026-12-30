@@ -1,0 +1,470 @@
+{
+ "libro": "Deuteronomio",
+ "nivel": "Deuteronomio 21",
+ "titulo": "Leyes sobre la justicia y la familia",
+ "capitulos": [
+  21
+ ],
+ "preguntas": [
+  {
+   "id": "DT21-F01",
+   "dif": "facil",
+   "ref": "Dt 21:2",
+   "pregunta": "Se hallaba a un muerto en el campo y no se sabía quién lo mató. ¿Qué medían los ancianos y los jueces?",
+   "explicacion": "Ancianos y jueces salían a hacerlo.",
+   "verificar": [
+    {
+     "ref": "21:2",
+     "contiene": [
+      "medirán la distancia hasta las ciudades que están alrededor del muerto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La distancia hasta las ciudades de alrededor",
+    "La anchura del campo donde se le halló",
+    "El camino recorrido desde su casa",
+    "La tierra que dejaba a sus herederos"
+   ]
+  },
+  {
+   "id": "DT21-F02",
+   "dif": "facil",
+   "ref": "Dt 21:3",
+   "pregunta": "¿Qué animal tomaban los ancianos cuando había un muerto en el campo y no se sabía quién lo mató?",
+   "explicacion": "La escogían de entre las vacas.",
+   "verificar": [
+    {
+     "ref": "21:3",
+     "contiene": [
+      "tomarán de las vacas una becerra"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "becerra",
+    "una becerra",
+    "la becerra",
+    "ternera",
+    "una ternera",
+    "la ternera"
+   ],
+   "mostrar": "Una becerra"
+  },
+  {
+   "id": "DT21-F03",
+   "dif": "facil",
+   "ref": "Dt 21:4",
+   "pregunta": "¿Adónde llevaban los ancianos el animal que tomaban por un muerto hallado en el campo?",
+   "explicacion": "Se encargaban los ancianos de una sola ciudad.",
+   "verificar": [
+    {
+     "ref": "21:4",
+     "contiene": [
+      "traerán la becerra a un valle escabroso"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A un valle escabroso",
+    "A la plaza de la ciudad",
+    "A la cumbre de un monte",
+    "A la orilla de un río"
+   ]
+  },
+  {
+   "id": "DT21-F04",
+   "dif": "facil",
+   "ref": "Dt 21:6",
+   "pregunta": "Por un muerto hallado en el campo se daba muerte a un animal. ¿Qué hacían los ancianos sobre él?",
+   "explicacion": "Lo hacían todos los ancianos de la ciudad encargada.",
+   "verificar": [
+    {
+     "ref": "21:6",
+     "contiene": [
+      "lavarán sus manos sobre la becerra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lavaban sus manos",
+    "Derramaban aceite",
+    "Echaban ceniza",
+    "Extendían sus mantos"
+   ]
+  },
+  {
+   "id": "DT21-F05",
+   "dif": "facil",
+   "ref": "Dt 21:7",
+   "pregunta": "¿Qué declaraban los ancianos acerca del muerto hallado en el campo?",
+   "explicacion": "Lo decían los de la ciudad encargada del caso.",
+   "verificar": [
+    {
+     "ref": "21:7",
+     "contiene": [
+      "Nuestras manos no han derramado esta sangre, ni nuestros ojos lo han visto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que ni lo mataron ni lo vieron",
+    "Que ya conocían al culpable",
+    "Que pagarían a su familia",
+    "Que lo enterrarían en su ciudad"
+   ]
+  },
+  {
+   "id": "DT21-F06",
+   "dif": "facil",
+   "ref": "Dt 21:16",
+   "pregunta": "Un hombre tenía hijos de dos mujeres, una amada y otra aborrecida. ¿Qué no podía hacer al darles su herencia?",
+   "explicacion": "La ley habla del caso en que el hijo mayor es de la aborrecida.",
+   "verificar": [
+    {
+     "ref": "21:16",
+     "contiene": [
+      "no podrá dar el derecho de primogenitura al hijo de la amada con preferencia al hijo de la aborrecida"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Preferir al hijo de la amada sobre el primogénito",
+    "Repartirla sin la presencia de los ancianos",
+    "Dar alguna parte a los hijos menores",
+    "Entregarla antes de que todos se casaran"
+   ]
+  },
+  {
+   "id": "DT21-F07",
+   "dif": "facil",
+   "ref": "Dt 21:17",
+   "pregunta": "Comparado con cada uno de sus hermanos, ¿cuánto recibía de la herencia el primogénito?",
+   "explicacion": "El padre debía reconocerlo como primogénito.",
+   "verificar": [
+    {
+     "ref": "21:17",
+     "contiene": [
+      "para darle el doble de lo que correspondiere a cada uno de los demás"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "el doble",
+    "doble",
+    "lo doble",
+    "dos veces mas",
+    "dos partes",
+    "2 partes",
+    "doble parte"
+   ],
+   "mostrar": "El doble"
+  },
+  {
+   "id": "DT21-F08",
+   "dif": "facil",
+   "ref": "Dt 21:18",
+   "pregunta": "¿Qué habían hecho ya los padres con el hijo rebelde antes de presentar su caso?",
+   "explicacion": "Aun así, seguía sin obedecerles.",
+   "verificar": [
+    {
+     "ref": "21:18",
+     "contiene": [
+      "y habiéndole castigado, no les obedeciere"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Castigarlo",
+    "Desheredarlo",
+    "Echarlo de casa",
+    "Venderlo como siervo"
+   ]
+  },
+  {
+   "id": "DT21-F09",
+   "dif": "facil",
+   "ref": "Dt 21:19",
+   "pregunta": "¿Ante quiénes llevaban sus padres al hijo rebelde que no les obedecía?",
+   "explicacion": "Lo llevaban el padre y la madre.",
+   "verificar": [
+    {
+     "ref": "21:19",
+     "contiene": [
+      "lo sacarán ante los ancianos de su ciudad"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "los ancianos",
+    "ancianos",
+    "ante los ancianos",
+    "a los ancianos",
+    "los ancianos de su ciudad",
+    "los ancianos de la ciudad",
+    "ante los ancianos de su ciudad"
+   ],
+   "mostrar": "Ante los ancianos"
+  },
+  {
+   "id": "DT21-F10",
+   "dif": "facil",
+   "ref": "Dt 21:23",
+   "pregunta": "¿Cuándo había que enterrar al condenado a muerte cuyo cuerpo se colgaba en un madero?",
+   "explicacion": "La ley manda hacerlo «sin falta».",
+   "verificar": [
+    {
+     "ref": "21:23",
+     "contiene": [
+      "sin falta lo enterrarás el mismo día"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El mismo día",
+    "Al día siguiente",
+    "Al tercer día",
+    "Al séptimo día"
+   ]
+  },
+  {
+   "id": "DT21-D01",
+   "dif": "dificil",
+   "ref": "Dt 21:3",
+   "pregunta": "¿Qué condición debía cumplir el animal que tomaban los ancianos por un muerto hallado en el campo?",
+   "explicacion": "Tampoco debía haber llevado yugo.",
+   "verificar": [
+    {
+     "ref": "21:3",
+     "contiene": [
+      "una becerra que no haya trabajado, que no haya llevado yugo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que no hubiera trabajado",
+    "Que no tuviera manchas",
+    "Que no pasara del año",
+    "Que no fuera comprado"
+   ]
+  },
+  {
+   "id": "DT21-D02",
+   "dif": "dificil",
+   "ref": "Dt 21:4",
+   "pregunta": "Los ancianos llevaban un animal a cierto terreno por un muerto hallado en el campo. ¿Cómo debía ser ese terreno?",
+   "explicacion": "Allí mismo daban muerte al animal.",
+   "verificar": [
+    {
+     "ref": "21:4",
+     "contiene": [
+      "que nunca haya sido arado ni sembrado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Nunca arado ni sembrado",
+    "Cercado y sin dueño",
+    "Recién segado y limpio",
+    "Plantado de árboles viejos"
+   ]
+  },
+  {
+   "id": "DT21-D03",
+   "dif": "dificil",
+   "ref": "Dt 21:4",
+   "pregunta": "¿Qué le quebraban al animal que tomaban los ancianos por un muerto hallado en el campo?",
+   "explicacion": "Así le daban muerte.",
+   "verificar": [
+    {
+     "ref": "21:4",
+     "contiene": [
+      "quebrarán la cerviz de la becerra"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "la cerviz",
+    "cerviz",
+    "el cuello",
+    "cuello",
+    "la nuca",
+    "nuca",
+    "el pescuezo",
+    "pescuezo"
+   ],
+   "mostrar": "La cerviz"
+  },
+  {
+   "id": "DT21-D04",
+   "dif": "dificil",
+   "ref": "Dt 21:5",
+   "pregunta": "¿Qué se decidía por la palabra de los sacerdotes hijos de Leví?",
+   "explicacion": "Jehová los había escogido para que le sirvieran.",
+   "verificar": [
+    {
+     "ref": "21:5",
+     "contiene": [
+      "por la palabra de ellos se decidirá toda disputa y toda ofensa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Toda disputa y toda ofensa",
+    "Toda guerra y toda alianza",
+    "Toda compra y toda venta",
+    "Toda siembra y toda siega"
+   ]
+  },
+  {
+   "id": "DT21-D05",
+   "dif": "dificil",
+   "ref": "Dt 21:8",
+   "pregunta": "¿Qué pedían a Jehová los ancianos por el muerto hallado en el campo?",
+   "explicacion": "En su oración recuerdan que Jehová redimió a su pueblo.",
+   "verificar": [
+    {
+     "ref": "21:8",
+     "contiene": [
+      "Perdona a tu pueblo Israel, al cual redimiste, oh Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que perdonara a Israel",
+    "Que descubriera al culpable",
+    "Que vengara al muerto",
+    "Que consolara a la familia"
+   ]
+  },
+  {
+   "id": "DT21-D06",
+   "dif": "dificil",
+   "ref": "Dt 21:13",
+   "pregunta": "¿Cuánto tiempo lloraba a su padre y a su madre la cautiva de guerra que un israelita quería tomar por mujer?",
+   "explicacion": "Pasaba ese tiempo en la casa del israelita.",
+   "verificar": [
+    {
+     "ref": "21:13",
+     "contiene": [
+      "llorará a su padre y a su madre un mes entero"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un mes entero",
+    "Siete días",
+    "Cuarenta días",
+    "Un año entero"
+   ]
+  },
+  {
+   "id": "DT21-D07",
+   "dif": "dificil",
+   "ref": "Dt 21:17",
+   "pregunta": "¿Qué se dice del primogénito al explicar por qué le toca su derecho?",
+   "explicacion": "Es la razón que da la ley de la herencia.",
+   "verificar": [
+    {
+     "ref": "21:17",
+     "contiene": [
+      "porque él es el principio de su vigor"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que es el principio del vigor de su padre",
+    "Que es el sostén de la casa de su padre",
+    "Que es el consuelo de la vejez de su padre",
+    "Que es el guardador del nombre de su padre"
+   ]
+  },
+  {
+   "id": "DT21-D08",
+   "dif": "dificil",
+   "ref": "Dt 21:19",
+   "pregunta": "¿En qué lugar de la población presentaban los padres el caso del hijo rebelde?",
+   "explicacion": "Era la población donde vivía la familia.",
+   "verificar": [
+    {
+     "ref": "21:19",
+     "contiene": [
+      "y a la puerta del lugar donde viva"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A la puerta",
+    "En la plaza",
+    "Junto al pozo",
+    "Junto al muro"
+   ]
+  },
+  {
+   "id": "DT21-D09",
+   "dif": "dificil",
+   "ref": "Dt 21:20",
+   "pregunta": "Además de contumaz y rebelde, ¿qué dos cosas decían los padres que era su hijo?",
+   "explicacion": "También declaraban que no obedecía a su voz.",
+   "verificar": [
+    {
+     "ref": "21:20",
+     "contiene": [
+      "es glotón y borracho"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "gloton borracho",
+    "gloton y borracho",
+    "un gloton y un borracho",
+    "gloton bebedor",
+    "gloton y bebedor",
+    "comilon y borracho"
+   ],
+   "mostrar": "Glotón y borracho",
+   "conjunto": true
+  },
+  {
+   "id": "DT21-D10",
+   "dif": "dificil",
+   "ref": "Dt 21:23",
+   "pregunta": "¿Qué no debía hacer Israel con su tierra, según la ley sobre el cuerpo colgado en un madero?",
+   "explicacion": "Era la tierra que Jehová le daba por heredad.",
+   "verificar": [
+    {
+     "ref": "21:23",
+     "contiene": [
+      "no contaminarás tu tierra que Jehová tu Dios te da por heredad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Contaminarla",
+    "Abandonarla",
+    "Venderla",
+    "Dividirla"
+   ]
+  }
+ ]
+}

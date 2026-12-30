@@ -1,0 +1,441 @@
+{
+ "libro": "Deuteronomio",
+ "nivel": "Deuteronomio 22",
+ "titulo": "Leyes para la vida diaria",
+ "capitulos": [
+  22
+ ],
+ "preguntas": [
+  {
+   "id": "DT22-F01",
+   "dif": "facil",
+   "ref": "Dt 22:1",
+   "pregunta": "¿Qué debía hacer un israelita al ver extraviado un animal de su hermano?",
+   "explicacion": "No podía negarle su ayuda.",
+   "verificar": [
+    {
+     "ref": "22:1",
+     "contiene": [
+      "lo volverás a tu hermano"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Devolvérselo",
+    "Dejarlo en el campo",
+    "Entregarlo a los jueces",
+    "Cobrarle un rescate"
+   ]
+  },
+  {
+   "id": "DT22-F02",
+   "dif": "facil",
+   "ref": "Dt 22:4",
+   "pregunta": "¿Qué debía hacer un israelita al ver caído en el camino un animal de su hermano?",
+   "explicacion": "La ley le prohíbe apartarse de él.",
+   "verificar": [
+    {
+     "ref": "22:4",
+     "contiene": [
+      "le ayudarás a levantarlo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ayudar a levantarlo",
+    "Correr a avisar al dueño",
+    "Quedarse a vigilarlo",
+    "Darle agua y pasto"
+   ]
+  },
+  {
+   "id": "DT22-F03",
+   "dif": "facil",
+   "ref": "Dt 22:6-7",
+   "pregunta": "Un israelita encontraba un nido de ave con la madre echada. ¿Qué debía hacer con la madre?",
+   "explicacion": "La ley habla de cualquier nido hallado por el camino.",
+   "verificar": [
+    {
+     "ref": "22:6-7",
+     "contiene": [
+      "no tomarás la madre con los hijos",
+      "Dejarás ir a la madre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Dejarla ir",
+    "Ofrecerla en sacrificio",
+    "Tomarla con sus hijos",
+    "Dársela al sacerdote"
+   ]
+  },
+  {
+   "id": "DT22-F04",
+   "dif": "facil",
+   "ref": "Dt 22:8",
+   "pregunta": "¿Qué se debía hacer en el terrado de una casa nueva?",
+   "explicacion": "Lo hacía quien edificaba la casa.",
+   "verificar": [
+    {
+     "ref": "22:8",
+     "contiene": [
+      "harás pretil a tu terrado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un pretil",
+    "Una escalera",
+    "Un aposento",
+    "Un altar"
+   ]
+  },
+  {
+   "id": "DT22-F05",
+   "dif": "facil",
+   "ref": "Dt 22:9",
+   "pregunta": "¿Con qué no se debía sembrar la viña?",
+   "explicacion": "El mandato va seguido de una advertencia.",
+   "verificar": [
+    {
+     "ref": "22:9",
+     "contiene": [
+      "No sembrarás tu viña con semillas diversas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con semillas diversas",
+    "Con semillas compradas",
+    "Con semillas del año anterior",
+    "Con semillas de otra tierra"
+   ]
+  },
+  {
+   "id": "DT22-F06",
+   "dif": "facil",
+   "ref": "Dt 22:10",
+   "pregunta": "¿Qué dos animales no se debían poner juntos a arar?",
+   "explicacion": "Lo prohibido era juntarlos para esa labor.",
+   "verificar": [
+    {
+     "ref": "22:10",
+     "contiene": [
+      "No ararás con buey y con asno juntamente"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "buey asno",
+    "buey y asno",
+    "el buey y el asno",
+    "un buey y un asno",
+    "con buey y con asno",
+    "buey y burro",
+    "buey burro"
+   ],
+   "mostrar": "Buey y asno",
+   "conjunto": true
+  },
+  {
+   "id": "DT22-F07",
+   "dif": "facil",
+   "ref": "Dt 22:11",
+   "pregunta": "¿Qué dos materiales no se debían vestir juntos en la ropa?",
+   "explicacion": "Lo prohibido era la mezcla.",
+   "verificar": [
+    {
+     "ref": "22:11",
+     "contiene": [
+      "No vestirás ropa de lana y lino juntamente"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "lana lino",
+    "lana y lino",
+    "la lana y el lino",
+    "de lana y lino",
+    "de lana y de lino"
+   ],
+   "mostrar": "Lana y lino",
+   "conjunto": true
+  },
+  {
+   "id": "DT22-F08",
+   "dif": "facil",
+   "ref": "Dt 22:12",
+   "pregunta": "¿Qué se debía hacer en las puntas del manto?",
+   "explicacion": "Era el manto con que el israelita se cubría.",
+   "verificar": [
+    {
+     "ref": "22:12",
+     "contiene": [
+      "Te harás flecos en las cuatro puntas de tu manto"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "flecos",
+    "unos flecos",
+    "los flecos",
+    "fleco",
+    "franjas",
+    "borlas"
+   ],
+   "mostrar": "Flecos"
+  },
+  {
+   "id": "DT22-D01",
+   "dif": "dificil",
+   "ref": "Dt 22:1-3",
+   "pregunta": "¿Qué tres animales se nombran en la ley sobre lo que se le pierde a un hermano?",
+   "explicacion": "La ley se extiende a toda cosa perdida.",
+   "verificar": [
+    {
+     "ref": "22:1",
+     "contiene": [
+      "extraviado el buey de tu hermano, o su cordero"
+     ]
+    },
+    {
+     "ref": "22:3",
+     "contiene": [
+      "Así harás con su asno"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "buey cordero asno",
+    "buey cordero y asno",
+    "buey y cordero y asno",
+    "el buey el cordero y el asno",
+    "su buey su cordero y su asno",
+    "buey oveja asno",
+    "buey oveja y asno"
+   ],
+   "mostrar": "Buey, cordero y asno",
+   "conjunto": true
+  },
+  {
+   "id": "DT22-D02",
+   "dif": "dificil",
+   "ref": "Dt 22:2",
+   "pregunta": "¿Dónde debía recoger un israelita el animal extraviado si no conocía a su dueño?",
+   "explicacion": "También valía si el dueño no era vecino suyo.",
+   "verificar": [
+    {
+     "ref": "22:2",
+     "contiene": [
+      "lo recogerás en tu casa"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "en su casa",
+    "su casa",
+    "en casa",
+    "casa",
+    "la casa",
+    "en la casa",
+    "en su propia casa"
+   ],
+   "mostrar": "En su casa"
+  },
+  {
+   "id": "DT22-D03",
+   "dif": "dificil",
+   "ref": "Dt 22:2",
+   "pregunta": "¿Hasta cuándo cuidaba un israelita el animal extraviado de un dueño desconocido?",
+   "explicacion": "Mientras tanto, el animal se quedaba con él.",
+   "verificar": [
+    {
+     "ref": "22:2",
+     "contiene": [
+      "estará contigo hasta que tu hermano lo busque"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hasta que el dueño lo buscara",
+    "Hasta que pasaran siete días",
+    "Hasta que llegara la luna nueva",
+    "Hasta que lo pidieran los jueces"
+   ]
+  },
+  {
+   "id": "DT22-D04",
+   "dif": "dificil",
+   "ref": "Dt 22:3",
+   "pregunta": "Además de los animales, ¿qué objeto se nombra en la ley sobre lo que se le pierde a un hermano?",
+   "explicacion": "Se añade que vale para cualquier cosa que se halle.",
+   "verificar": [
+    {
+     "ref": "22:3",
+     "contiene": [
+      "así harás también con su vestido"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "su vestido",
+    "vestido",
+    "el vestido",
+    "un vestido",
+    "los vestidos",
+    "ropa",
+    "la ropa",
+    "su ropa"
+   ],
+   "mostrar": "El vestido"
+  },
+  {
+   "id": "DT22-D05",
+   "dif": "dificil",
+   "ref": "Dt 22:6",
+   "pregunta": "Además de en un árbol, ¿dónde podía estar el nido de ave del que habla la ley?",
+   "explicacion": "El nido se encontraba yendo de camino.",
+   "verificar": [
+    {
+     "ref": "22:6",
+     "contiene": [
+      "algún nido de ave en cualquier árbol, o sobre la tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sobre la tierra",
+    "Sobre una peña",
+    "Sobre un muro",
+    "Sobre un tejado"
+   ]
+  },
+  {
+   "id": "DT22-D06",
+   "dif": "dificil",
+   "ref": "Dt 22:7",
+   "pregunta": "¿Qué podía tomar para sí quien encontraba un nido de ave con la madre echada?",
+   "explicacion": "La ley se lo permite de forma expresa.",
+   "verificar": [
+    {
+     "ref": "22:7",
+     "contiene": [
+      "tomarás los pollos para ti"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los pollos",
+    "Las plumas",
+    "La madre",
+    "El nido"
+   ]
+  },
+  {
+   "id": "DT22-D07",
+   "dif": "dificil",
+   "ref": "Dt 22:7",
+   "pregunta": "¿Qué se promete a quien cumpla la ley del nido de ave?",
+   "explicacion": "La promesa sigue a lo mandado sobre las aves.",
+   "verificar": [
+    {
+     "ref": "22:7",
+     "contiene": [
+      "para que te vaya bien, y prolongues tus días"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que le irá bien y prolongará sus días",
+    "Que tendrá lluvia y llenará su granero",
+    "Que tendrá hijos y aumentará su ganado",
+    "Que tendrá paz y vencerá a sus enemigos"
+   ]
+  },
+  {
+   "id": "DT22-D08",
+   "dif": "dificil",
+   "ref": "Dt 22:8",
+   "pregunta": "¿Qué desgracia prevé la ley sobre el terrado de una casa nueva?",
+   "explicacion": "Habría entonces culpa de sangre sobre la casa.",
+   "verificar": [
+    {
+     "ref": "22:8",
+     "contiene": [
+      "para que no eches culpa de sangre sobre tu casa, si de él cayere alguno"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que alguien cayera de él",
+    "Que el viento lo derribara",
+    "Que un ladrón entrara por él",
+    "Que el fuego lo quemara"
+   ]
+  },
+  {
+   "id": "DT22-D09",
+   "dif": "dificil",
+   "ref": "Dt 22:9",
+   "pregunta": "¿Qué podía ocurrir si no se cumplía la ley sobre cómo sembrar la viña?",
+   "explicacion": "La ley avisa de que se podía perder todo.",
+   "verificar": [
+    {
+     "ref": "22:9",
+     "contiene": [
+      "no sea que se pierda todo, tanto la semilla que sembraste como el fruto de la viña"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que se perdieran la semilla y el fruto",
+    "Que los vecinos tomaran la cosecha",
+    "Que las langostas comieran las vides",
+    "Que la tierra quedara sin lluvia"
+   ]
+  },
+  {
+   "id": "DT22-D10",
+   "dif": "dificil",
+   "ref": "Dt 22:12",
+   "pregunta": "¿Cuántas puntas tenía el manto con que se cubría el israelita?",
+   "explicacion": "La ley manda poner algo en todas ellas.",
+   "verificar": [
+    {
+     "ref": "22:12",
+     "contiene": [
+      "en las cuatro puntas de tu manto con que te cubras"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cuatro",
+    "4",
+    "cuatro puntas",
+    "4 puntas",
+    "las cuatro",
+    "las cuatro puntas"
+   ],
+   "mostrar": "Cuatro"
+  }
+ ]
+}
