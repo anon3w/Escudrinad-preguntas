@@ -1,0 +1,716 @@
+{
+ "libro": "Números",
+ "nivel": "Números 6",
+ "titulo": "El voto de nazareo y la bendición",
+ "capitulos": [
+  6
+ ],
+ "preguntas": [
+  {
+   "id": "NM06-F01",
+   "dif": "facil",
+   "ref": "Nm 6:2",
+   "pregunta": "¿Para qué se apartaba quien hacía voto de nazareo?",
+   "explicacion": "Mientras duraba el voto debía cumplir varias normas.",
+   "verificar": [
+    {
+     "ref": "6:2",
+     "contiene": [
+      "haciendo voto de nazareo, para dedicarse a Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para dedicarse a Jehová",
+    "Para prepararse a la guerra",
+    "Para guardar luto",
+    "Para ser contado como levita"
+   ]
+  },
+  {
+   "id": "NM06-F02",
+   "dif": "facil",
+   "ref": "Nm 6:2",
+   "pregunta": "¿Quiénes podían hacer voto de nazareo?",
+   "explicacion": "La ley era la misma en ambos casos.",
+   "verificar": [
+    {
+     "ref": "6:2",
+     "contiene": [
+      "El hombre o la mujer que se apartare haciendo voto de nazareo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hombres y mujeres",
+    "Sacerdotes y levitas",
+    "Ancianos y príncipes",
+    "Primogénitos y herederos"
+   ]
+  },
+  {
+   "id": "NM06-F03",
+   "dif": "facil",
+   "ref": "Nm 6:3",
+   "pregunta": "¿De qué debía abstenerse el nazareo?",
+   "explicacion": "Tampoco podía tomar el vinagre de esas bebidas.",
+   "verificar": [
+    {
+     "ref": "6:3",
+     "contiene": [
+      "se abstendrá de vino y de sidra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De vino y de sidra",
+    "De leche y de miel",
+    "De pan y de aceite",
+    "De carne y de pescado"
+   ]
+  },
+  {
+   "id": "NM06-F04",
+   "dif": "facil",
+   "ref": "Nm 6:3",
+   "pregunta": "¿Qué fruta no podía comer el nazareo, ni fresca ni seca?",
+   "explicacion": "La norma valía para todo el tiempo de su voto.",
+   "verificar": [
+    {
+     "ref": "6:3",
+     "contiene": [
+      "ni tampoco comerá uvas frescas ni secas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "uvas",
+    "uva",
+    "las uvas",
+    "la uva"
+   ],
+   "mostrar": "Uvas"
+  },
+  {
+   "id": "NM06-F05",
+   "dif": "facil",
+   "ref": "Nm 6:5",
+   "pregunta": "¿Qué no debía pasar el nazareo sobre su cabeza durante el voto?",
+   "explicacion": "Debía dejar crecer su cabello.",
+   "verificar": [
+    {
+     "ref": "6:5",
+     "contiene": [
+      "no pasará navaja sobre su cabeza"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "navaja",
+    "la navaja",
+    "una navaja"
+   ],
+   "mostrar": "Navaja"
+  },
+  {
+   "id": "NM06-F06",
+   "dif": "facil",
+   "ref": "Nm 6:6",
+   "pregunta": "¿A quién no debía acercarse el nazareo?",
+   "explicacion": "La norma valía incluso para su propia familia.",
+   "verificar": [
+    {
+     "ref": "6:6",
+     "contiene": [
+      "no se acercará a persona muerta"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A una persona muerta",
+    "A un extranjero",
+    "A un recién nacido",
+    "A un hombre de guerra"
+   ]
+  },
+  {
+   "id": "NM06-F07",
+   "dif": "facil",
+   "ref": "Nm 6:8",
+   "pregunta": "¿Qué sería el nazareo para Jehová durante todo su voto?",
+   "explicacion": "Lo era por el tiempo de su nazareato.",
+   "verificar": [
+    {
+     "ref": "6:8",
+     "contiene": [
+      "Todo el tiempo de su nazareato, será santo para Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Santo",
+    "Sacerdote",
+    "Profeta",
+    "Juez"
+   ]
+  },
+  {
+   "id": "NM06-F08",
+   "dif": "facil",
+   "ref": "Nm 6:10",
+   "pregunta": "¿Qué animales llevaba al sacerdote el nazareo que se había contaminado, para la expiación y el holocausto?",
+   "explicacion": "Uno se ofrecía de una forma y el otro de otra.",
+   "verificar": [
+    {
+     "ref": "6:10",
+     "contiene": [
+      "traerá dos tórtolas o dos palominos al sacerdote"
+     ]
+    },
+    {
+     "ref": "6:11",
+     "contiene": [
+      "ofrecerá el uno en expiación, y el otro en holocausto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Dos tórtolas o dos palominos",
+    "Dos cabritos o dos corderos",
+    "Dos becerros o dos carneros",
+    "Dos vacas o dos ovejas"
+   ]
+  },
+  {
+   "id": "NM06-F09",
+   "dif": "facil",
+   "ref": "Nm 6:13",
+   "pregunta": "¿Adónde debía ir el nazareo el día que cumplía el tiempo de su voto?",
+   "explicacion": "Allí presentaba su ofrenda a Jehová.",
+   "verificar": [
+    {
+     "ref": "6:13",
+     "contiene": [
+      "Vendrá a la puerta del tabernáculo de reunión"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A la puerta del tabernáculo",
+    "Al lugar santísimo",
+    "A la tienda de Moisés",
+    "A las afueras del campamento"
+   ]
+  },
+  {
+   "id": "NM06-F10",
+   "dif": "facil",
+   "ref": "Nm 6:14",
+   "pregunta": "Al cumplirse su voto, ¿qué animal ofrecía el nazareo como ofrenda de paz?",
+   "explicacion": "Debía ser un animal sin defecto.",
+   "verificar": [
+    {
+     "ref": "6:14",
+     "contiene": [
+      "un carnero sin defecto por ofrenda de paz"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "carnero",
+    "un carnero",
+    "el carnero",
+    "carnero sin defecto",
+    "un carnero sin defecto"
+   ],
+   "mostrar": "Un carnero"
+  },
+  {
+   "id": "NM06-F11",
+   "dif": "facil",
+   "ref": "Nm 6:18",
+   "pregunta": "Al terminar el voto, ¿dónde ponía el nazareo los cabellos de su cabeza consagrada?",
+   "explicacion": "Los había dejado crecer durante todo su nazareato.",
+   "verificar": [
+    {
+     "ref": "6:18",
+     "contiene": [
+      "los pondrá sobre el fuego que está debajo de la ofrenda de paz"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sobre el fuego de la ofrenda",
+    "En el canastillo de las tortas",
+    "En las manos del sacerdote",
+    "Bajo la tierra del atrio"
+   ]
+  },
+  {
+   "id": "NM06-F12",
+   "dif": "facil",
+   "ref": "Nm 6:20",
+   "pregunta": "¿Qué le estaba permitido al nazareo después de mecida su ofrenda?",
+   "explicacion": "Terminaba así el tiempo de su voto.",
+   "verificar": [
+    {
+     "ref": "6:20",
+     "contiene": [
+      "después el nazareo podrá beber vino"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Beber vino",
+    "Entrar al santuario",
+    "Quemar incienso",
+    "Servir en el altar"
+   ]
+  },
+  {
+   "id": "NM06-F13",
+   "dif": "facil",
+   "ref": "Nm 6:23",
+   "pregunta": "¿Quiénes debían bendecir a los hijos de Israel con las palabras que dio Jehová?",
+   "explicacion": "Moisés les transmitió el encargo.",
+   "verificar": [
+    {
+     "ref": "6:23",
+     "contiene": [
+      "Habla a Aarón y a sus hijos y diles: Así bendeciréis a los hijos de Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Aarón y sus hijos",
+    "Los jefes de las tribus",
+    "Los nazareos",
+    "Los hijos de Merari"
+   ]
+  },
+  {
+   "id": "NM06-F14",
+   "dif": "facil",
+   "ref": "Nm 6:24",
+   "pregunta": "Completa la bendición para los hijos de Israel: «Jehová te bendiga, y te…» (una palabra)",
+   "explicacion": "Son las primeras palabras de la bendición.",
+   "verificar": [
+    {
+     "ref": "6:24",
+     "contiene": [
+      "Jehová te bendiga, y te guarde"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "guarde",
+    "te guarde",
+    "y te guarde"
+   ],
+   "mostrar": "Guarde"
+  },
+  {
+   "id": "NM06-F15",
+   "dif": "facil",
+   "ref": "Nm 6:25",
+   "pregunta": "En la bendición para los hijos de Israel, ¿qué se pide que Jehová haga resplandecer?",
+   "explicacion": "La bendición lo nombra dos veces.",
+   "verificar": [
+    {
+     "ref": "6:25",
+     "contiene": [
+      "Jehová haga resplandecer su rostro sobre ti"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "su rostro",
+    "rostro",
+    "el rostro",
+    "el rostro de jehova",
+    "rostro de jehova"
+   ],
+   "mostrar": "Su rostro"
+  },
+  {
+   "id": "NM06-F16",
+   "dif": "facil",
+   "ref": "Nm 6:26",
+   "pregunta": "¿Qué se pide que Jehová ponga en cada israelita al final de la bendición?",
+   "explicacion": "Con esa petición se cierra la bendición.",
+   "verificar": [
+    {
+     "ref": "6:26",
+     "contiene": [
+      "y ponga en ti paz"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "paz",
+    "la paz",
+    "su paz"
+   ],
+   "mostrar": "Paz"
+  },
+  {
+   "id": "NM06-D01",
+   "dif": "dificil",
+   "ref": "Nm 6:4",
+   "pregunta": "¿De qué planta no podía comer nada el nazareo, desde los granillos hasta el hollejo?",
+   "explicacion": "La norma duraba todo el tiempo de su nazareato.",
+   "verificar": [
+    {
+     "ref": "6:4",
+     "contiene": [
+      "de todo lo que se hace de la vid, desde los granillos hasta el hollejo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "vid",
+    "la vid",
+    "de la vid",
+    "vina",
+    "la vina",
+    "parra",
+    "la parra"
+   ],
+   "mostrar": "La vid"
+  },
+  {
+   "id": "NM06-D02",
+   "dif": "dificil",
+   "ref": "Nm 6:7",
+   "pregunta": "¿Qué tenía el nazareo sobre su cabeza, según dijo Jehová?",
+   "explicacion": "Por eso no podía contaminarse.",
+   "verificar": [
+    {
+     "ref": "6:7",
+     "contiene": [
+      "la consagración de su Dios tiene sobre su cabeza"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La consagración de su Dios",
+    "El aceite de la unción",
+    "La sangre de la ofrenda",
+    "La mano del sacerdote"
+   ]
+  },
+  {
+   "id": "NM06-D03",
+   "dif": "dificil",
+   "ref": "Nm 6:9",
+   "pregunta": "¿Qué día debía raerse la cabeza el nazareo que se había contaminado?",
+   "explicacion": "Era el día de su purificación.",
+   "verificar": [
+    {
+     "ref": "6:9",
+     "contiene": [
+      "el día de su purificación raerá su cabeza; al séptimo día la raerá"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "septimo",
+    "el septimo",
+    "septimo dia",
+    "el septimo dia",
+    "al septimo dia",
+    "al septimo",
+    "dia septimo",
+    "el dia septimo",
+    "7",
+    "el 7",
+    "dia 7",
+    "el dia 7"
+   ],
+   "mostrar": "El séptimo día"
+  },
+  {
+   "id": "NM06-D04",
+   "dif": "dificil",
+   "ref": "Nm 6:10",
+   "pregunta": "¿Qué día debía presentarse ante el sacerdote el nazareo que se había contaminado?",
+   "explicacion": "Llevaba consigo su ofrenda.",
+   "verificar": [
+    {
+     "ref": "6:10",
+     "contiene": [
+      "Y el día octavo traerá dos tórtolas o dos palominos al sacerdote"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El octavo",
+    "El tercero",
+    "El décimo",
+    "El primero"
+   ]
+  },
+  {
+   "id": "NM06-D05",
+   "dif": "dificil",
+   "ref": "Nm 6:12",
+   "pregunta": "¿Qué animal traía en expiación por la culpa el nazareo que se había contaminado?",
+   "explicacion": "Volvía a consagrar los días de su nazareato.",
+   "verificar": [
+    {
+     "ref": "6:12",
+     "contiene": [
+      "traerá un cordero de un año en expiación por la culpa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un cordero de un año",
+    "Una cordera de un año",
+    "Un carnero sin defecto",
+    "Un macho cabrío"
+   ]
+  },
+  {
+   "id": "NM06-D06",
+   "dif": "dificil",
+   "ref": "Nm 6:12",
+   "pregunta": "¿Qué ocurría con los primeros días del voto si el nazareo se contaminaba?",
+   "explicacion": "Tenía que consagrar de nuevo su tiempo.",
+   "verificar": [
+    {
+     "ref": "6:12",
+     "contiene": [
+      "los días primeros serán anulados"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Quedaban anulados",
+    "Contaban el doble",
+    "Contaban la mitad",
+    "Se sumaban a los nuevos"
+   ]
+  },
+  {
+   "id": "NM06-D07",
+   "dif": "dificil",
+   "ref": "Nm 6:14",
+   "pregunta": "Al cumplirse su voto, ¿qué animal ofrecía el nazareo en holocausto?",
+   "explicacion": "Debía ser un animal sin tacha.",
+   "verificar": [
+    {
+     "ref": "6:14",
+     "contiene": [
+      "un cordero de un año sin tacha en holocausto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un cordero de un año",
+    "Una cordera de un año",
+    "Un carnero de dos años",
+    "Un becerro de un año"
+   ]
+  },
+  {
+   "id": "NM06-D08",
+   "dif": "dificil",
+   "ref": "Nm 6:14",
+   "pregunta": "Al cumplirse su voto, ¿qué animal ofrecía el nazareo en expiación?",
+   "explicacion": "Era una de las tres ofrendas de animales de ese día.",
+   "verificar": [
+    {
+     "ref": "6:14",
+     "contiene": [
+      "una cordera de un año sin defecto en expiación"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Una cordera de un año",
+    "Un cordero de un año",
+    "Un carnero de dos años",
+    "Una becerra de un año"
+   ]
+  },
+  {
+   "id": "NM06-D09",
+   "dif": "dificil",
+   "ref": "Nm 6:15",
+   "pregunta": "¿Qué no debían llevar las tortas del canastillo que ofrecía el nazareo?",
+   "explicacion": "Eran de flor de harina.",
+   "verificar": [
+    {
+     "ref": "6:15",
+     "contiene": [
+      "un canastillo de tortas sin levadura"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "levadura",
+    "la levadura"
+   ],
+   "mostrar": "Levadura"
+  },
+  {
+   "id": "NM06-D10",
+   "dif": "dificil",
+   "ref": "Nm 6:15",
+   "pregunta": "¿Con qué se untaban las hojaldres que ofrecía el nazareo?",
+   "explicacion": "Iban en el mismo canastillo que las tortas.",
+   "verificar": [
+    {
+     "ref": "6:15",
+     "contiene": [
+      "hojaldres sin levadura untadas con aceite"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "aceite",
+    "con aceite",
+    "el aceite",
+    "con el aceite"
+   ],
+   "mostrar": "Con aceite"
+  },
+  {
+   "id": "NM06-D11",
+   "dif": "dificil",
+   "ref": "Nm 6:19",
+   "pregunta": "¿Qué parte cocida de la ofrenda de paz ponía el sacerdote sobre las manos del nazareo?",
+   "explicacion": "Ponía con ella una torta y una hojaldre.",
+   "verificar": [
+    {
+     "ref": "6:19",
+     "contiene": [
+      "tomará el sacerdote la espaldilla cocida del carnero"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La espaldilla",
+    "El pecho",
+    "La cabeza",
+    "El hígado"
+   ]
+  },
+  {
+   "id": "NM06-D12",
+   "dif": "dificil",
+   "ref": "Nm 6:20",
+   "pregunta": "¿Para quién era, como cosa santa, la ofrenda mecida del nazareo?",
+   "explicacion": "Se añadía a otras partes que ya le correspondían.",
+   "verificar": [
+    {
+     "ref": "6:20",
+     "contiene": [
+      "lo cual será cosa santa del sacerdote"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para el sacerdote",
+    "Para el nazareo",
+    "Para los pobres",
+    "Para los jefes de Israel"
+   ]
+  },
+  {
+   "id": "NM06-D13",
+   "dif": "dificil",
+   "ref": "Nm 6:21",
+   "pregunta": "¿Qué podía dar el nazareo además de la ofrenda establecida?",
+   "explicacion": "También debía cumplir lo que hubiera prometido en su voto.",
+   "verificar": [
+    {
+     "ref": "6:21",
+     "contiene": [
+      "además de lo que sus recursos le permitieren"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo que sus recursos le permitieran",
+    "Lo que el sacerdote le pidiera",
+    "Lo que su padre prometiera",
+    "Lo que los jefes acordaran"
+   ]
+  },
+  {
+   "id": "NM06-D14",
+   "dif": "dificil",
+   "ref": "Nm 6:25",
+   "pregunta": "En la bendición para los hijos de Israel, ¿qué se pide que Jehová tenga de cada uno?",
+   "explicacion": "Es una de las varias peticiones de la bendición.",
+   "verificar": [
+    {
+     "ref": "6:25",
+     "contiene": [
+      "y tenga de ti misericordia"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "misericordia",
+    "la misericordia",
+    "de misericordia"
+   ],
+   "mostrar": "Misericordia"
+  },
+  {
+   "id": "NM06-D15",
+   "dif": "dificil",
+   "ref": "Nm 6:27",
+   "pregunta": "¿Qué se pondría sobre los hijos de Israel al bendecirlos?",
+   "explicacion": "Jehová prometió bendecirlos.",
+   "verificar": [
+    {
+     "ref": "6:27",
+     "contiene": [
+      "pondrán mi nombre sobre los hijos de Israel, y yo los bendeciré"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El nombre de Jehová",
+    "El aceite de la unción",
+    "El velo del santuario",
+    "El libro de la ley"
+   ]
+  }
+ ]
+}

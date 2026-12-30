@@ -1,0 +1,805 @@
+{
+ "libro": "Números",
+ "nivel": "Números 10",
+ "titulo": "Las trompetas y la partida",
+ "capitulos": [
+  10
+ ],
+ "preguntas": [
+  {
+   "id": "NM10-F01",
+   "dif": "facil",
+   "ref": "Nm 10:2",
+   "pregunta": "¿Cuántas trompetas mandó Jehová hacer a Moisés?",
+   "explicacion": "Servirían para convocar y para mover los campamentos.",
+   "verificar": [
+    {
+     "ref": "10:2",
+     "contiene": [
+      "Hazte dos trompetas de plata"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "dos",
+    "2",
+    "dos trompetas",
+    "2 trompetas"
+   ],
+   "mostrar": "Dos"
+  },
+  {
+   "id": "NM10-F02",
+   "dif": "facil",
+   "ref": "Nm 10:2",
+   "pregunta": "¿De qué metal debían ser las trompetas?",
+   "explicacion": "Moisés debía hacerlas para el servicio del pueblo.",
+   "verificar": [
+    {
+     "ref": "10:2",
+     "contiene": [
+      "Hazte dos trompetas de plata"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "plata",
+    "de plata",
+    "la plata"
+   ],
+   "mostrar": "Plata"
+  },
+  {
+   "id": "NM10-F03",
+   "dif": "facil",
+   "ref": "Nm 10:3",
+   "pregunta": "¿Dónde se reuniría la congregación ante Moisés al sonar las trompetas?",
+   "explicacion": "Acudiría toda la congregación.",
+   "verificar": [
+    {
+     "ref": "10:3",
+     "contiene": [
+      "toda la congregación se reunirá ante ti a la puerta del tabernáculo de reunión"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A la puerta del tabernáculo de reunión",
+    "Al pie del monte",
+    "En el campamento de Judá",
+    "Delante de la tienda de Moisés"
+   ]
+  },
+  {
+   "id": "NM10-F04",
+   "dif": "facil",
+   "ref": "Nm 10:4",
+   "pregunta": "¿Quiénes se congregarían ante Moisés cuando tocaran una sola trompeta?",
+   "explicacion": "Eran los jefes de los millares de Israel.",
+   "verificar": [
+    {
+     "ref": "10:4",
+     "contiene": [
+      "entonces se congregarán ante ti los príncipes, los jefes de los millares de Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los príncipes de Israel",
+    "Los hijos de Aarón",
+    "Los hijos de Merari",
+    "Los primogénitos de Israel"
+   ]
+  },
+  {
+   "id": "NM10-F05",
+   "dif": "facil",
+   "ref": "Nm 10:5",
+   "pregunta": "¿De qué lado eran los campamentos que se moverían al primer toque de alarma?",
+   "explicacion": "Los demás esperaban su turno.",
+   "verificar": [
+    {
+     "ref": "10:5",
+     "contiene": [
+      "moverán los campamentos de los que están acampados al oriente"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "oriente",
+    "el oriente",
+    "al oriente",
+    "del oriente",
+    "de oriente",
+    "este",
+    "el este",
+    "al este",
+    "del este"
+   ],
+   "mostrar": "Del oriente"
+  },
+  {
+   "id": "NM10-F06",
+   "dif": "facil",
+   "ref": "Nm 10:8",
+   "pregunta": "¿Quiénes tocarían las trompetas?",
+   "explicacion": "El encargo pasaría de generación en generación.",
+   "verificar": [
+    {
+     "ref": "10:8",
+     "contiene": [
+      "los hijos de Aarón, los sacerdotes, tocarán las trompetas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sacerdotes",
+    "los sacerdotes",
+    "hijos de aaron",
+    "los hijos de aaron",
+    "los hijos de aaron los sacerdotes",
+    "los sacerdotes hijos de aaron",
+    "sacerdotes hijos de aaron"
+   ],
+   "mostrar": "Los sacerdotes, hijos de Aarón"
+  },
+  {
+   "id": "NM10-F07",
+   "dif": "facil",
+   "ref": "Nm 10:9",
+   "pregunta": "¿Qué ocurriría si Israel tocaba alarma al salir a la guerra en su tierra?",
+   "explicacion": "Se refiere a la guerra contra el enemigo que los molestara.",
+   "verificar": [
+    {
+     "ref": "10:9",
+     "contiene": [
+      "seréis recordados por Jehová vuestro Dios, y seréis salvos de vuestros enemigos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Jehová los recordaría y serían salvos",
+    "La nube cegaría a los enemigos",
+    "Los muros enemigos caerían",
+    "El fuego consumiría al enemigo"
+   ]
+  },
+  {
+   "id": "NM10-F08",
+   "dif": "facil",
+   "ref": "Nm 10:12",
+   "pregunta": "¿En qué desierto se detuvo la nube cuando Israel partió de Sinaí?",
+   "explicacion": "El pueblo partió según el orden de marcha.",
+   "verificar": [
+    {
+     "ref": "10:12",
+     "contiene": [
+      "se detuvo la nube en el desierto de Parán"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "paran",
+    "en paran",
+    "de paran",
+    "el de paran",
+    "en el de paran",
+    "desierto de paran",
+    "el desierto de paran",
+    "en el desierto de paran"
+   ],
+   "mostrar": "Parán"
+  },
+  {
+   "id": "NM10-F09",
+   "dif": "facil",
+   "ref": "Nm 10:14",
+   "pregunta": "¿La bandera de qué campamento comenzó a marchar primero?",
+   "explicacion": "Con él iban Isacar y Zabulón.",
+   "verificar": [
+    {
+     "ref": "10:14",
+     "contiene": [
+      "La bandera del campamento de los hijos de Judá comenzó a marchar primero"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "juda",
+    "de juda",
+    "la de juda",
+    "el de juda",
+    "los hijos de juda",
+    "la de los hijos de juda",
+    "el campamento de juda",
+    "la tribu de juda",
+    "tribu de juda",
+    "campamento de juda"
+   ],
+   "mostrar": "Judá"
+  },
+  {
+   "id": "NM10-F10",
+   "dif": "facil",
+   "ref": "Nm 10:29",
+   "pregunta": "¿Cómo se llamaba el hombre al que Moisés pidió que fuera con Israel?",
+   "explicacion": "Moisés le habló del lugar que Jehová les daría.",
+   "verificar": [
+    {
+     "ref": "10:29",
+     "contiene": [
+      "dijo Moisés a Hobab",
+      "Ven con nosotros, y te haremos bien"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "hobab",
+    "hobab hijo de raguel"
+   ],
+   "mostrar": "Hobab"
+  },
+  {
+   "id": "NM10-F11",
+   "dif": "facil",
+   "ref": "Nm 10:30",
+   "pregunta": "¿Qué respondió el hombre al que Moisés dijo «Ven con nosotros»?",
+   "explicacion": "Moisés insistió después en su ruego.",
+   "verificar": [
+    {
+     "ref": "10:30",
+     "contiene": [
+      "Yo no iré, sino que me marcharé a mi tierra y a mi parentela"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que se marcharía a su tierra y a su parentela",
+    "Que iría solo hasta la frontera de Canaán",
+    "Que antes debía enterrar a su padre",
+    "Que lo seguiría con todos sus ganados"
+   ]
+  },
+  {
+   "id": "NM10-F12",
+   "dif": "facil",
+   "ref": "Nm 10:31",
+   "pregunta": "¿Por qué rogó Moisés a cierto hombre que no los dejara?",
+   "explicacion": "Podía ayudarles en el viaje.",
+   "verificar": [
+    {
+     "ref": "10:31",
+     "contiene": [
+      "tú conoces los lugares donde hemos de acampar en el desierto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque conocía dónde acampar en el desierto",
+    "Porque sabía labrar la plata y el oro",
+    "Porque mandaba un ejército numeroso",
+    "Porque era amigo de los reyes vecinos"
+   ]
+  },
+  {
+   "id": "NM10-F13",
+   "dif": "facil",
+   "ref": "Nm 10:33",
+   "pregunta": "¿Qué fue delante de los hijos de Israel buscándoles lugar de descanso?",
+   "explicacion": "El pueblo iba detrás de ella.",
+   "verificar": [
+    {
+     "ref": "10:33",
+     "contiene": [
+      "el arca del pacto de Jehová fue delante de ellos camino de tres días, buscándoles lugar de descanso"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "arca",
+    "el arca",
+    "arca del pacto",
+    "el arca del pacto",
+    "arca del pacto de jehova",
+    "el arca del pacto de jehova",
+    "arca de jehova",
+    "el arca de jehova",
+    "el arca de dios",
+    "arca de dios"
+   ],
+   "mostrar": "El arca del pacto"
+  },
+  {
+   "id": "NM10-F14",
+   "dif": "facil",
+   "ref": "Nm 10:33",
+   "pregunta": "¿Cuántos días de camino hizo Israel al partir del monte?",
+   "explicacion": "El arca iba delante, buscándoles lugar de descanso.",
+   "verificar": [
+    {
+     "ref": "10:33",
+     "contiene": [
+      "partieron del monte de Jehová camino de tres días"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tres",
+    "3",
+    "tres dias",
+    "3 dias"
+   ],
+   "mostrar": "Tres"
+  },
+  {
+   "id": "NM10-F15",
+   "dif": "facil",
+   "ref": "Nm 10:34",
+   "pregunta": "¿Qué iba de día sobre los hijos de Israel desde que salieron del campamento?",
+   "explicacion": "Los acompañaba en el camino.",
+   "verificar": [
+    {
+     "ref": "10:34",
+     "contiene": [
+      "la nube de Jehová iba sobre ellos de día"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "nube",
+    "la nube",
+    "la nube de jehova",
+    "una nube",
+    "nube de jehova"
+   ],
+   "mostrar": "La nube de Jehová"
+  },
+  {
+   "id": "NM10-F16",
+   "dif": "facil",
+   "ref": "Nm 10:35",
+   "pregunta": "¿Qué decía Moisés a Jehová cuando el arca se movía?",
+   "explicacion": "Después hablaba de los enemigos de Jehová.",
+   "verificar": [
+    {
+     "ref": "10:35",
+     "contiene": [
+      "Cuando el arca se movía, Moisés decía: Levántate, oh Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "«Levántate»",
+    "«Perdónanos»",
+    "«Escúchanos»",
+    "«Aliméntanos»"
+   ]
+  },
+  {
+   "id": "NM10-D01",
+   "dif": "dificil",
+   "ref": "Nm 10:2",
+   "pregunta": "¿De qué obra debían hacerse las trompetas?",
+   "explicacion": "Así lo mandó Jehová a Moisés.",
+   "verificar": [
+    {
+     "ref": "10:2",
+     "contiene": [
+      "de obra de martillo las harás"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De obra de martillo",
+    "De obra de fundición",
+    "De obra de grabador",
+    "De obra de trenza"
+   ]
+  },
+  {
+   "id": "NM10-D02",
+   "dif": "dificil",
+   "ref": "Nm 10:6",
+   "pregunta": "¿De qué lado eran los campamentos que se moverían al segundo toque de alarma?",
+   "explicacion": "Salían después de los que habían oído el primer toque.",
+   "verificar": [
+    {
+     "ref": "10:6",
+     "contiene": [
+      "alarma la segunda vez, entonces moverán los campamentos de los que están acampados al sur"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sur",
+    "el sur",
+    "al sur",
+    "del sur",
+    "de sur"
+   ],
+   "mostrar": "Del sur"
+  },
+  {
+   "id": "NM10-D03",
+   "dif": "dificil",
+   "ref": "Nm 10:7",
+   "pregunta": "¿Cómo debían tocar las trompetas para reunir a la congregación?",
+   "explicacion": "Así se distinguía de la señal de partir.",
+   "verificar": [
+    {
+     "ref": "10:7",
+     "contiene": [
+      "para reunir la congregación tocaréis, mas no con sonido de alarma"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sin sonido de alarma",
+    "Con siete toques seguidos",
+    "Con gritos del pueblo",
+    "Con címbalos y arpas"
+   ]
+  },
+  {
+   "id": "NM10-D04",
+   "dif": "dificil",
+   "ref": "Nm 10:8",
+   "pregunta": "¿Qué clase de estatuto serían las trompetas para Israel?",
+   "explicacion": "Valdría por todas sus generaciones.",
+   "verificar": [
+    {
+     "ref": "10:8",
+     "contiene": [
+      "las tendréis por estatuto perpetuo por vuestras generaciones"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "perpetuo",
+    "estatuto perpetuo",
+    "un estatuto perpetuo",
+    "perpetua",
+    "por estatuto perpetuo"
+   ],
+   "mostrar": "Perpetuo"
+  },
+  {
+   "id": "NM10-D05",
+   "dif": "dificil",
+   "ref": "Nm 10:10",
+   "pregunta": "En las solemnidades, ¿sobre qué se tocarían las trompetas?",
+   "explicacion": "Serían por memoria delante de Dios.",
+   "verificar": [
+    {
+     "ref": "10:10",
+     "contiene": [
+      "tocaréis las trompetas sobre vuestros holocaustos, y sobre los sacrificios de paz"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sobre los holocaustos y sacrificios de paz",
+    "Sobre los campamentos y las banderas",
+    "Sobre las primicias y los diezmos",
+    "Sobre los enfermos y los inmundos"
+   ]
+  },
+  {
+   "id": "NM10-D06",
+   "dif": "dificil",
+   "ref": "Nm 10:10",
+   "pregunta": "Además de los días de alegría y las solemnidades, ¿en qué otra ocasión se tocarían las trompetas?",
+   "explicacion": "Era un mandato de Jehová.",
+   "verificar": [
+    {
+     "ref": "10:10",
+     "contiene": [
+      "en vuestras solemnidades, y en los principios de vuestros meses, tocaréis las trompetas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En los principios de los meses",
+    "En los días de reposo",
+    "En las noches de luna llena",
+    "En los finales de cada año"
+   ]
+  },
+  {
+   "id": "NM10-D07",
+   "dif": "dificil",
+   "ref": "Nm 10:11",
+   "pregunta": "¿Qué día del mes segundo se alzó la nube del tabernáculo del testimonio?",
+   "explicacion": "Era el año segundo.",
+   "verificar": [
+    {
+     "ref": "10:11",
+     "contiene": [
+      "en el mes segundo, a los veinte días del mes, la nube se alzó"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "veinte",
+    "20",
+    "el veinte",
+    "el 20",
+    "dia veinte",
+    "dia 20",
+    "el dia veinte",
+    "el dia 20",
+    "a los veinte dias",
+    "a los 20 dias",
+    "veinte dias",
+    "vigesimo",
+    "el vigesimo",
+    "el vigesimo dia"
+   ],
+   "mostrar": "El veinte"
+  },
+  {
+   "id": "NM10-D08",
+   "dif": "dificil",
+   "ref": "Nm 10:17",
+   "pregunta": "¿Los hijos de quiénes llevaban el tabernáculo desarmado? (dos nombres)",
+   "explicacion": "Se pusieron en marcha cuando ya estaba desarmado.",
+   "verificar": [
+    {
+     "ref": "10:17",
+     "contiene": [
+      "se movieron los hijos de Gersón y los hijos de Merari, que lo llevaban"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "gerson merari",
+    "gerson y merari",
+    "gerson o merari",
+    "de gerson y merari",
+    "de gerson y de merari",
+    "los de gerson y merari",
+    "los de gerson y los de merari",
+    "hijos de gerson y merari",
+    "los hijos de gerson y merari",
+    "los hijos de gerson y de merari",
+    "los hijos de gerson y los hijos de merari",
+    "los hijos de gerson y los de merari",
+    "gersonitas y meraritas",
+    "los gersonitas y los meraritas"
+   ],
+   "mostrar": "Gersón y Merari",
+   "conjunto": true
+  },
+  {
+   "id": "NM10-D09",
+   "dif": "dificil",
+   "ref": "Nm 10:21",
+   "pregunta": "¿Qué llevaban los coatitas en la marcha?",
+   "explicacion": "Marcharon después del campamento de Rubén.",
+   "verificar": [
+    {
+     "ref": "10:21",
+     "contiene": [
+      "comenzaron a marchar los coatitas llevando el santuario"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "santuario",
+    "el santuario",
+    "al santuario"
+   ],
+   "mostrar": "El santuario"
+  },
+  {
+   "id": "NM10-D10",
+   "dif": "dificil",
+   "ref": "Nm 10:21",
+   "pregunta": "En la marcha de Israel, ¿qué hacían los demás mientras llegaban los coatitas?",
+   "explicacion": "Lo hacían antes de que llegara la carga de los coatitas.",
+   "verificar": [
+    {
+     "ref": "10:21",
+     "contiene": [
+      "entretanto que ellos llegaban, los otros acondicionaron el tabernáculo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Acondicionaban el tabernáculo",
+    "Recogían leña y agua",
+    "Tocaban las trompetas",
+    "Montaban guardia armada"
+   ]
+  },
+  {
+   "id": "NM10-D11",
+   "dif": "dificil",
+   "ref": "Nm 10:25",
+   "pregunta": "¿Quién estaba sobre el cuerpo de ejército de Dan?",
+   "explicacion": "Mandaba el ejército de su tribu.",
+   "verificar": [
+    {
+     "ref": "10:25",
+     "contiene": [
+      "los hijos de Dan por sus ejércitos, a retaguardia de todos los campamentos; y Ahiezer hijo de Amisadai estaba sobre su cuerpo de ejército"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ahiezer hijo de Amisadai",
+    "Elisama hijo de Amiud",
+    "Eliasaf hijo de Deuel",
+    "Abidán hijo de Gedeoni"
+   ]
+  },
+  {
+   "id": "NM10-D12",
+   "dif": "dificil",
+   "ref": "Nm 10:29",
+   "pregunta": "¿De quién era hijo Hobab?",
+   "explicacion": "El texto añade que Ragüel era madianita.",
+   "verificar": [
+    {
+     "ref": "10:29",
+     "contiene": [
+      "Hobab, hijo de Ragüel madianita"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "raguel",
+    "de raguel",
+    "raguel madianita",
+    "de raguel madianita",
+    "raguel el madianita",
+    "de raguel el madianita"
+   ],
+   "mostrar": "De Ragüel"
+  },
+  {
+   "id": "NM10-D13",
+   "dif": "dificil",
+   "ref": "Nm 10:31",
+   "pregunta": "¿Como qué parte del cuerpo sería para Israel en el desierto el hombre al que Moisés rogó que no los dejara?",
+   "explicacion": "Moisés quería tenerlo con ellos en el viaje.",
+   "verificar": [
+    {
+     "ref": "10:31",
+     "contiene": [
+      "y nos serás en lugar de ojos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ojos",
+    "de ojos",
+    "los ojos",
+    "sus ojos",
+    "de sus ojos",
+    "en lugar de ojos",
+    "como ojos",
+    "como los ojos",
+    "como sus ojos"
+   ],
+   "mostrar": "Como ojos"
+  },
+  {
+   "id": "NM10-D14",
+   "dif": "dificil",
+   "ref": "Nm 10:32",
+   "pregunta": "¿Qué prometió Moisés al hombre al que rogó que fuera con ellos?",
+   "explicacion": "Se lo dijo para que no los dejara.",
+   "verificar": [
+    {
+     "ref": "10:32",
+     "contiene": [
+      "cuando tengamos el bien que Jehová nos ha de hacer, nosotros te haremos bien"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hacerle bien cuando Jehová se lo hiciera a ellos",
+    "Darle el mando de uno de los campamentos",
+    "Entregarle una parte de la plata y del oro",
+    "Devolverlo a su casa al cabo de un año"
+   ]
+  },
+  {
+   "id": "NM10-D15",
+   "dif": "dificil",
+   "ref": "Nm 10:33",
+   "pregunta": "¿Cómo se llama al monte del que partieron los hijos de Israel?",
+   "explicacion": "Desde allí comenzaron su camino.",
+   "verificar": [
+    {
+     "ref": "10:33",
+     "contiene": [
+      "Así partieron del monte de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Monte de Jehová",
+    "Monte de la ley",
+    "Monte de Aarón",
+    "Monte de Israel"
+   ]
+  },
+  {
+   "id": "NM10-D16",
+   "dif": "dificil",
+   "ref": "Nm 10:35",
+   "pregunta": "¿Qué pedía Moisés para los enemigos de Jehová cuando el arca se movía?",
+   "explicacion": "También pedía que huyeran los que lo aborrecían.",
+   "verificar": [
+    {
+     "ref": "10:35",
+     "contiene": [
+      "sean dispersados tus enemigos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que fueran dispersados",
+    "Que fueran perdonados",
+    "Que fueran hechos siervos",
+    "Que fueran tragados por la tierra"
+   ]
+  },
+  {
+   "id": "NM10-D17",
+   "dif": "dificil",
+   "ref": "Nm 10:36",
+   "pregunta": "¿A quiénes pedía Moisés que volviera Jehová cuando el arca se detenía?",
+   "explicacion": "Lo decía al terminar cada jornada del arca.",
+   "verificar": [
+    {
+     "ref": "10:36",
+     "contiene": [
+      "Vuelve, oh Jehová, a los millares de millares de Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los millares de millares de Israel",
+    "A los sacerdotes hijos de Aarón",
+    "A los príncipes de las doce tribus",
+    "A los padres que salieron de Egipto"
+   ]
+  }
+ ]
+}

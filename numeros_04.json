@@ -1,0 +1,795 @@
+{
+ "libro": "Números",
+ "nivel": "Números 4",
+ "titulo": "Los oficios de las familias de Leví",
+ "capitulos": [
+  4
+ ],
+ "preguntas": [
+  {
+   "id": "NM04-F01",
+   "dif": "facil",
+   "ref": "Nm 4:3",
+   "pregunta": "¿Desde qué edad se contó a los hijos de Coat para el servicio?",
+   "explicacion": "La cuenta tenía también un límite de edad por arriba.",
+   "verificar": [
+    {
+     "ref": "4:3",
+     "contiene": [
+      "de edad de treinta años arriba"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "treinta",
+    "30",
+    "treinta anos",
+    "30 anos",
+    "desde los treinta",
+    "desde los 30",
+    "desde los treinta anos",
+    "desde los 30 anos",
+    "a los treinta anos",
+    "a los 30 anos"
+   ],
+   "mostrar": "Treinta años"
+  },
+  {
+   "id": "NM04-F02",
+   "dif": "facil",
+   "ref": "Nm 4:3",
+   "pregunta": "¿Para qué entraban en compañía los levitas contados por Moisés y Aarón?",
+   "explicacion": "A cada familia se le asignó su propio oficio.",
+   "verificar": [
+    {
+     "ref": "4:3",
+     "contiene": [
+      "todos los que entran en compañía para servir en el tabernáculo de reunión"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para servir en el tabernáculo",
+    "Para salir a la guerra",
+    "Para juzgar los pleitos",
+    "Para reconocer la tierra"
+   ]
+  },
+  {
+   "id": "NM04-F03",
+   "dif": "facil",
+   "ref": "Nm 4:5",
+   "pregunta": "Al mudarse el campamento, ¿con qué debía cubrirse primero el arca del testimonio?",
+   "explicacion": "Encima se ponían después otras dos cubiertas.",
+   "verificar": [
+    {
+     "ref": "4:5",
+     "contiene": [
+      "desarmarán el velo de la tienda, y cubrirán con él el arca del testimonio"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con el velo de la tienda",
+    "Con un paño de púrpura",
+    "Con la cortina del atrio",
+    "Con un paño carmesí"
+   ]
+  },
+  {
+   "id": "NM04-F04",
+   "dif": "facil",
+   "ref": "Nm 4:6",
+   "pregunta": "¿De pieles de qué animal era la cubierta que se ponía sobre el arca en los traslados?",
+   "explicacion": "También se usaba para otros objetos del santuario.",
+   "verificar": [
+    {
+     "ref": "4:6",
+     "contiene": [
+      "pondrán sobre ella la cubierta de pieles de tejones"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tejones",
+    "tejon",
+    "de tejones",
+    "de tejon",
+    "pieles de tejones",
+    "de pieles de tejones"
+   ],
+   "mostrar": "De tejones"
+  },
+  {
+   "id": "NM04-F05",
+   "dif": "facil",
+   "ref": "Nm 4:6",
+   "pregunta": "¿Qué debían ponerle al arca después de cubrirla?",
+   "explicacion": "Era lo último que se hacía con ella al prepararla.",
+   "verificar": [
+    {
+     "ref": "4:6",
+     "contiene": [
+      "extenderán encima un paño todo de azul, y le pondrán sus varas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sus varas",
+    "Sus barras",
+    "Sus estacas",
+    "Sus basas"
+   ]
+  },
+  {
+   "id": "NM04-F06",
+   "dif": "facil",
+   "ref": "Nm 4:13",
+   "pregunta": "¿Qué debían quitar del altar antes de extender un paño sobre él?",
+   "explicacion": "Después se ponían encima todos sus instrumentos.",
+   "verificar": [
+    {
+     "ref": "4:13",
+     "contiene": [
+      "Quitarán la ceniza del altar"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ceniza",
+    "la ceniza",
+    "las cenizas",
+    "cenizas"
+   ],
+   "mostrar": "La ceniza"
+  },
+  {
+   "id": "NM04-F07",
+   "dif": "facil",
+   "ref": "Nm 4:13-14",
+   "pregunta": "¿De qué color era el paño que se extendía sobre el altar de las paletas, los garfios y los braseros?",
+   "explicacion": "Sobre el paño se colocaban los utensilios de ese altar.",
+   "verificar": [
+    {
+     "ref": "4:13-14",
+     "contiene": [
+      "extenderán sobre él un paño de púrpura",
+      "las paletas, los garfios, los braseros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Púrpura",
+    "Azul",
+    "Carmesí",
+    "Blanco"
+   ]
+  },
+  {
+   "id": "NM04-F08",
+   "dif": "facil",
+   "ref": "Nm 4:15",
+   "pregunta": "¿Quiénes debían cubrir los utensilios del santuario antes de mudarse el campamento?",
+   "explicacion": "Otros los llevaban cuando ya estaban cubiertos.",
+   "verificar": [
+    {
+     "ref": "4:15",
+     "contiene": [
+      "cuando acaben Aarón y sus hijos de cubrir el santuario"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Aarón y sus hijos",
+    "Moisés y los jefes",
+    "Los hijos de Merari",
+    "Los hijos de Gersón"
+   ]
+  },
+  {
+   "id": "NM04-F09",
+   "dif": "facil",
+   "ref": "Nm 4:15",
+   "pregunta": "¿Quiénes venían a llevar los utensilios del santuario una vez cubiertos?",
+   "explicacion": "No debían tocar las cosas santas, para no morir.",
+   "verificar": [
+    {
+     "ref": "4:15",
+     "contiene": [
+      "vendrán después de ello los hijos de Coat para llevarlos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los hijos de Coat",
+    "Los hijos de Gersón",
+    "Los hijos de Merari",
+    "Los hijos de Itamar"
+   ]
+  },
+  {
+   "id": "NM04-F10",
+   "dif": "facil",
+   "ref": "Nm 4:15",
+   "pregunta": "¿Qué tenían prohibido hacer con las cosas santas quienes venían a llevarlas?",
+   "explicacion": "Si lo hacían, morirían.",
+   "verificar": [
+    {
+     "ref": "4:15",
+     "contiene": [
+      "pero no tocarán cosa santa, no sea que mueran"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tocarlas",
+    "Nombrarlas",
+    "Pesarlas",
+    "Contarlas"
+   ]
+  },
+  {
+   "id": "NM04-F11",
+   "dif": "facil",
+   "ref": "Nm 4:16",
+   "pregunta": "¿Qué hijo de Aarón tenía a su cargo el incienso aromático y la ofrenda continua?",
+   "explicacion": "Respondía además de todo el tabernáculo.",
+   "verificar": [
+    {
+     "ref": "4:16",
+     "contiene": [
+      "a cargo de Eleazar hijo del sacerdote Aarón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "eleazar"
+   ],
+   "mostrar": "Eleazar"
+  },
+  {
+   "id": "NM04-F12",
+   "dif": "facil",
+   "ref": "Nm 4:24-25",
+   "pregunta": "¿Qué hijos de Leví debían llevar las cortinas del tabernáculo?",
+   "explicacion": "Llevaban también las cortinas del atrio y sus cuerdas.",
+   "verificar": [
+    {
+     "ref": "4:24-25",
+     "contiene": [
+      "Este será el oficio de las familias de Gersón",
+      "Llevarán las cortinas del tabernáculo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los de Gersón",
+    "Los de Coat",
+    "Los de Merari",
+    "Los de Aarón"
+   ]
+  },
+  {
+   "id": "NM04-F13",
+   "dif": "facil",
+   "ref": "Nm 4:28",
+   "pregunta": "¿Qué hijo de Aarón dirigía el servicio de las familias de Gersón?",
+   "explicacion": "Dirigía también a otra de las familias de levitas.",
+   "verificar": [
+    {
+     "ref": "4:28",
+     "contiene": [
+      "estará bajo la dirección de Itamar hijo del sacerdote Aarón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "itamar"
+   ],
+   "mostrar": "Itamar"
+  },
+  {
+   "id": "NM04-F14",
+   "dif": "facil",
+   "ref": "Nm 4:31",
+   "pregunta": "¿Qué debían transportar los hijos de Merari?",
+   "explicacion": "Les correspondía la parte más firme de la estructura.",
+   "verificar": [
+    {
+     "ref": "4:31",
+     "contiene": [
+      "las tablas del tabernáculo, sus barras, sus columnas y sus basas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las tablas y las barras del tabernáculo",
+    "El candelero y el altar de oro",
+    "Las cortinas del atrio y de la puerta",
+    "El arca y la mesa de la proposición"
+   ]
+  },
+  {
+   "id": "NM04-F15",
+   "dif": "facil",
+   "ref": "Nm 4:34",
+   "pregunta": "¿Quiénes contaron a los hijos de Coat junto con Moisés y Aarón?",
+   "explicacion": "Hicieron la cuenta por familias.",
+   "verificar": [
+    {
+     "ref": "4:34",
+     "contiene": [
+      "Moisés, pues, y Aarón, y los jefes de la congregación, contaron"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los jefes de la congregación",
+    "Los jueces de las ciudades",
+    "Los varones de guerra",
+    "Los hijos de Merari"
+   ]
+  },
+  {
+   "id": "NM04-F16",
+   "dif": "facil",
+   "ref": "Nm 4:44",
+   "pregunta": "¿Qué familias de levitas sumaron más hombres contados para el servicio?",
+   "explicacion": "Fueron las únicas que pasaron de tres mil.",
+   "verificar": [
+    {
+     "ref": "4:44",
+     "contiene": [
+      "los contados de ellos, por sus familias, fueron tres mil doscientos"
+     ]
+    },
+    {
+     "ref": "4:36",
+     "contiene": [
+      "dos mil setecientos cincuenta"
+     ]
+    },
+    {
+     "ref": "4:40",
+     "contiene": [
+      "dos mil seiscientos treinta"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las de Merari",
+    "Las de Coat",
+    "Las de Gersón",
+    "Las de Aarón"
+   ]
+  },
+  {
+   "id": "NM04-D01",
+   "dif": "dificil",
+   "ref": "Nm 4:6",
+   "pregunta": "¿De qué color era el paño que se extendía encima de todo lo que cubría el arca?",
+   "explicacion": "Era todo del mismo color.",
+   "verificar": [
+    {
+     "ref": "4:6",
+     "contiene": [
+      "extenderán encima un paño todo de azul"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "azul",
+    "de azul",
+    "todo de azul",
+    "el azul"
+   ],
+   "mostrar": "Azul"
+  },
+  {
+   "id": "NM04-D02",
+   "dif": "dificil",
+   "ref": "Nm 4:7",
+   "pregunta": "¿Qué debía quedar sobre la mesa de la proposición, junto a sus utensilios, al prepararla para el traslado?",
+   "explicacion": "Todo ello se cubría después con otro paño.",
+   "verificar": [
+    {
+     "ref": "4:7",
+     "contiene": [
+      "el pan continuo estará sobre ella"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El pan continuo",
+    "El incienso aromático",
+    "El aceite de la unción",
+    "El libro de la ley"
+   ]
+  },
+  {
+   "id": "NM04-D03",
+   "dif": "dificil",
+   "ref": "Nm 4:7",
+   "pregunta": "¿Para qué eran los tazones que se ponían sobre la mesa de la proposición?",
+   "explicacion": "Iban junto a las escudillas, las cucharas y las copas.",
+   "verificar": [
+    {
+     "ref": "4:7",
+     "contiene": [
+      "las cucharas, las copas y los tazones para libar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para libar",
+    "Para la ceniza",
+    "Para el incienso",
+    "Para lavarse"
+   ]
+  },
+  {
+   "id": "NM04-D04",
+   "dif": "dificil",
+   "ref": "Nm 4:7-8",
+   "pregunta": "¿Qué se cubría con dos paños de distinto color, uno azul y otro carmesí?",
+   "explicacion": "Entre un paño y otro iban sus utensilios.",
+   "verificar": [
+    {
+     "ref": "4:7-8",
+     "contiene": [
+      "Sobre la mesa de la proposición extenderán un paño azul",
+      "extenderán sobre ella un paño carmesí"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La mesa de la proposición",
+    "El candelero del alumbrado",
+    "El arca del testimonio",
+    "El altar de oro"
+   ]
+  },
+  {
+   "id": "NM04-D05",
+   "dif": "dificil",
+   "ref": "Nm 4:9",
+   "pregunta": "¿Junto a qué objeto se cubrían las despabiladeras y los platillos?",
+   "explicacion": "Iban con todos los utensilios del aceite.",
+   "verificar": [
+    {
+     "ref": "4:9",
+     "contiene": [
+      "cubrirán el candelero del alumbrado, sus lamparillas, sus despabiladeras, sus platillos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El candelero",
+    "El arca",
+    "La mesa",
+    "El altar de oro"
+   ]
+  },
+  {
+   "id": "NM04-D06",
+   "dif": "dificil",
+   "ref": "Nm 4:10",
+   "pregunta": "¿Sobre qué colocaban el candelero ya cubierto?",
+   "explicacion": "Llevaba consigo todos sus utensilios.",
+   "verificar": [
+    {
+     "ref": "4:10",
+     "contiene": [
+      "lo colocarán sobre unas parihuelas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sobre unas parihuelas",
+    "Sobre un carro nuevo",
+    "Sobre la mesa",
+    "Sobre un asno"
+   ]
+  },
+  {
+   "id": "NM04-D07",
+   "dif": "dificil",
+   "ref": "Nm 4:11",
+   "pregunta": "¿De qué color era el paño que se extendía sobre el altar de oro?",
+   "explicacion": "Encima se ponía una cubierta de pieles.",
+   "verificar": [
+    {
+     "ref": "4:11",
+     "contiene": [
+      "Sobre el altar de oro extenderán un paño azul"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Azul",
+    "Carmesí",
+    "Púrpura",
+    "Blanco"
+   ]
+  },
+  {
+   "id": "NM04-D08",
+   "dif": "dificil",
+   "ref": "Nm 4:16",
+   "pregunta": "¿Para qué eran los dos aceites que tenía a su cargo un hijo de Aarón?",
+   "explicacion": "El mismo hombre cuidaba de todo el santuario.",
+   "verificar": [
+    {
+     "ref": "4:16",
+     "contiene": [
+      "el aceite del alumbrado",
+      "el aceite de la unción"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "alumbrado uncion",
+    "alumbrado y uncion",
+    "alumbrado o uncion",
+    "el alumbrado y la uncion",
+    "el alumbrado o la uncion",
+    "para el alumbrado y la uncion",
+    "para el alumbrado y para la uncion",
+    "para alumbrado y uncion"
+   ],
+   "mostrar": "El alumbrado y la unción",
+   "conjunto": true
+  },
+  {
+   "id": "NM04-D09",
+   "dif": "dificil",
+   "ref": "Nm 4:19",
+   "pregunta": "¿Quiénes debían poner a cada hijo de Coat en su oficio y en su cargo?",
+   "explicacion": "Así vivirían al acercarse al lugar santísimo.",
+   "verificar": [
+    {
+     "ref": "4:19",
+     "contiene": [
+      "Aarón y sus hijos vendrán y los pondrán a cada uno en su oficio"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Aarón y sus hijos",
+    "Moisés y Josué",
+    "Los jefes de Israel",
+    "Los ancianos de Leví"
+   ]
+  },
+  {
+   "id": "NM04-D10",
+   "dif": "dificil",
+   "ref": "Nm 4:20",
+   "pregunta": "¿En qué momento no debían entrar a mirar los hijos de Coat?",
+   "explicacion": "Les iba la vida en ello.",
+   "verificar": [
+    {
+     "ref": "4:20",
+     "contiene": [
+      "No entrarán para ver cuando cubran las cosas santas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al cubrirse las cosas santas",
+    "Al encenderse las lamparillas",
+    "Al contarse a los levitas",
+    "Al ofrecerse el incienso"
+   ]
+  },
+  {
+   "id": "NM04-D11",
+   "dif": "dificil",
+   "ref": "Nm 4:30",
+   "pregunta": "¿Hasta qué edad se contó a los hijos de Merari para el servicio?",
+   "explicacion": "El mismo límite valía para las otras familias de levitas.",
+   "verificar": [
+    {
+     "ref": "4:30",
+     "contiene": [
+      "hasta el de cincuenta años los contarás"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cincuenta",
+    "50",
+    "cincuenta anos",
+    "50 anos",
+    "hasta los cincuenta",
+    "hasta los 50",
+    "hasta los cincuenta anos",
+    "hasta los 50 anos",
+    "a los cincuenta anos",
+    "a los 50 anos"
+   ],
+   "mostrar": "Cincuenta años"
+  },
+  {
+   "id": "NM04-D12",
+   "dif": "dificil",
+   "ref": "Nm 4:32",
+   "pregunta": "¿Qué parte del atrio correspondía transportar a los hijos de Merari?",
+   "explicacion": "También las estacas y las cuerdas que iban con ellas.",
+   "verificar": [
+    {
+     "ref": "4:32",
+     "contiene": [
+      "las columnas del atrio alrededor y sus basas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las columnas",
+    "Las cortinas",
+    "La cortina de la puerta",
+    "El altar"
+   ]
+  },
+  {
+   "id": "NM04-D13",
+   "dif": "dificil",
+   "ref": "Nm 4:32",
+   "pregunta": "¿Cómo debían consignarse los utensilios que transportaban los hijos de Merari?",
+   "explicacion": "Así se sabía qué llevaba cada uno.",
+   "verificar": [
+    {
+     "ref": "4:32",
+     "contiene": [
+      "consignarás por sus nombres todos los utensilios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por sus nombres",
+    "Por su peso",
+    "Por su precio",
+    "Por su tamaño"
+   ]
+  },
+  {
+   "id": "NM04-D14",
+   "dif": "dificil",
+   "ref": "Nm 4:36",
+   "pregunta": "¿Cuántos fueron los contados de las familias de Coat para el servicio?",
+   "explicacion": "Los contaron por sus familias.",
+   "verificar": [
+    {
+     "ref": "4:36",
+     "contiene": [
+      "dos mil setecientos cincuenta"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "2.750",
+    "2.570",
+    "2.630",
+    "3.200"
+   ]
+  },
+  {
+   "id": "NM04-D15",
+   "dif": "dificil",
+   "ref": "Nm 4:40",
+   "pregunta": "¿Cuántos fueron los contados de los hijos de Gersón para el servicio?",
+   "explicacion": "Fue la cifra más baja de las tres.",
+   "verificar": [
+    {
+     "ref": "4:40",
+     "contiene": [
+      "fueron dos mil seiscientos treinta"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "2.630",
+    "2.360",
+    "2.750",
+    "3.200"
+   ]
+  },
+  {
+   "id": "NM04-D16",
+   "dif": "dificil",
+   "ref": "Nm 4:44",
+   "pregunta": "¿Cuántos fueron los contados de los hijos de Merari para el servicio?",
+   "explicacion": "Los contaron Moisés y Aarón.",
+   "verificar": [
+    {
+     "ref": "4:44",
+     "contiene": [
+      "fueron tres mil doscientos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "3.200",
+    "3.020",
+    "2.750",
+    "2.630"
+   ]
+  },
+  {
+   "id": "NM04-D17",
+   "dif": "dificil",
+   "ref": "Nm 4:48",
+   "pregunta": "¿Cuál fue el total de levitas contados entre las familias de Coat, Gersón y Merari?",
+   "explicacion": "Es la suma de las tres familias.",
+   "verificar": [
+    {
+     "ref": "4:48",
+     "contiene": [
+      "los contados de ellos fueron ocho mil quinientos ochenta"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "8.580",
+    "8.850",
+    "7.580",
+    "9.580"
+   ]
+  },
+  {
+   "id": "NM04-D18",
+   "dif": "dificil",
+   "ref": "Nm 4:49",
+   "pregunta": "¿Según qué fue contado cada uno de los levitas para el servicio?",
+   "explicacion": "Se hizo como Jehová había mandado.",
+   "verificar": [
+    {
+     "ref": "4:49",
+     "contiene": [
+      "cada uno según su oficio y según su cargo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su oficio y su cargo",
+    "Su fuerza y su estatura",
+    "Su campamento y su bandera",
+    "Su riqueza y su ganado"
+   ]
+  }
+ ]
+}

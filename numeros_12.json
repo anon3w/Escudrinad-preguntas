@@ -1,0 +1,607 @@
+{
+ "libro": "Números",
+ "nivel": "Números 12",
+ "titulo": "Quejas contra Moisés",
+ "capitulos": [
+  12
+ ],
+ "preguntas": [
+  {
+   "id": "NM12-F01",
+   "dif": "facil",
+   "ref": "Nm 12:1",
+   "pregunta": "¿A causa de quién hablaron María y Aarón contra Moisés?",
+   "explicacion": "El relato menciona dos veces de dónde era ella.",
+   "verificar": [
+    {
+     "ref": "12:1",
+     "contiene": [
+      "a causa de la mujer cusita que había tomado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De la mujer cusita que él había tomado",
+    "De la mujer egipcia que él había tomado",
+    "De la mujer moabita que él había tomado",
+    "De la mujer amorrea que él había tomado"
+   ]
+  },
+  {
+   "id": "NM12-F02",
+   "dif": "facil",
+   "ref": "Nm 12:2",
+   "pregunta": "¿Qué preguntaron María y Aarón acerca de Jehová?",
+   "explicacion": "Se comparaban con Moisés.",
+   "verificar": [
+    {
+     "ref": "12:2",
+     "contiene": [
+      "¿No ha hablado también por nosotros?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Si no había hablado también por ellos",
+    "Si no había escogido a otro pueblo",
+    "Si no había olvidado su promesa",
+    "Si no había mandado volver a Egipto"
+   ]
+  },
+  {
+   "id": "NM12-F03",
+   "dif": "facil",
+   "ref": "Nm 12:2",
+   "pregunta": "¿Quién oyó lo que decían María y Aarón contra Moisés?",
+   "explicacion": "Enseguida mandó salir a los tres.",
+   "verificar": [
+    {
+     "ref": "12:2",
+     "contiene": [
+      "¿No ha hablado también por nosotros? Y lo oyó Jehová"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jehova",
+    "dios",
+    "jehova dios",
+    "el senor"
+   ],
+   "mostrar": "Jehová"
+  },
+  {
+   "id": "NM12-F04",
+   "dif": "facil",
+   "ref": "Nm 12:3",
+   "pregunta": "¿Qué cualidad tenía Moisés más que todos los hombres de la tierra?",
+   "explicacion": "El relato lo dice en medio de la queja contra él.",
+   "verificar": [
+    {
+     "ref": "12:3",
+     "contiene": [
+      "aquel varón Moisés era muy manso, más que todos los hombres"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Era muy manso",
+    "Era muy valiente",
+    "Era muy sabio",
+    "Era muy elocuente"
+   ]
+  },
+  {
+   "id": "NM12-F05",
+   "dif": "facil",
+   "ref": "Nm 12:4",
+   "pregunta": "¿A dónde mandó Jehová salir a Moisés, Aarón y María?",
+   "explicacion": "Los tres obedecieron.",
+   "verificar": [
+    {
+     "ref": "12:4",
+     "contiene": [
+      "Salid vosotros tres al tabernáculo de reunión"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al tabernáculo de reunión",
+    "Al monte Sinaí",
+    "A la orilla del mar",
+    "A la tienda de los ancianos"
+   ]
+  },
+  {
+   "id": "NM12-F06",
+   "dif": "facil",
+   "ref": "Nm 12:6",
+   "pregunta": "¿Cómo dijo Jehová que se comunicaría con un profeta suyo?",
+   "explicacion": "Con Moisés sería diferente.",
+   "verificar": [
+    {
+     "ref": "12:6",
+     "contiene": [
+      "le apareceré en visión, en sueños hablaré con él"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En visión y en sueños",
+    "Con fuego y con truenos",
+    "Por suertes y por señales",
+    "Por ángeles y por reyes"
+   ]
+  },
+  {
+   "id": "NM12-F07",
+   "dif": "facil",
+   "ref": "Nm 12:7",
+   "pregunta": "¿Cómo era Moisés en toda la casa de Jehová?",
+   "explicacion": "Lo afirmó Jehová ante Aarón y María.",
+   "verificar": [
+    {
+     "ref": "12:7",
+     "contiene": [
+      "que es fiel en toda mi casa"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "fiel",
+    "era fiel",
+    "es fiel"
+   ],
+   "mostrar": "Fiel"
+  },
+  {
+   "id": "NM12-F08",
+   "dif": "facil",
+   "ref": "Nm 12:8",
+   "pregunta": "¿Cómo dijo Jehová que hablaría con Moisés?",
+   "explicacion": "Lo distinguió así de otros profetas.",
+   "verificar": [
+    {
+     "ref": "12:8",
+     "contiene": [
+      "Cara a cara hablaré con él, y claramente"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cara a cara",
+    "claramente",
+    "cara a cara y claramente"
+   ],
+   "mostrar": "Cara a cara"
+  },
+  {
+   "id": "NM12-F09",
+   "dif": "facil",
+   "ref": "Nm 12:10",
+   "pregunta": "¿Qué enfermedad apareció en María después de hablar contra Moisés?",
+   "explicacion": "Aarón lo vio al mirarla.",
+   "verificar": [
+    {
+     "ref": "12:10",
+     "contiene": [
+      "he aquí que María estaba leprosa"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "lepra",
+    "la lepra",
+    "leprosa"
+   ],
+   "mostrar": "Lepra"
+  },
+  {
+   "id": "NM12-F10",
+   "dif": "facil",
+   "ref": "Nm 12:11",
+   "pregunta": "¿Cómo llamó Aarón a Moisés al rogarle por el pecado cometido?",
+   "explicacion": "Aarón se incluyó entre los que habían pecado.",
+   "verificar": [
+    {
+     "ref": "12:11",
+     "contiene": [
+      "¡Ah! señor mío, no pongas ahora sobre nosotros este pecado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Señor mío",
+    "Hermano mío",
+    "Padre mío",
+    "Hijo mío"
+   ]
+  },
+  {
+   "id": "NM12-F11",
+   "dif": "facil",
+   "ref": "Nm 12:13",
+   "pregunta": "¿Qué rogó Moisés a Dios para María?",
+   "explicacion": "Moisés clamó por quien había hablado contra él.",
+   "verificar": [
+    {
+     "ref": "12:13",
+     "contiene": [
+      "Te ruego, oh Dios, que la sanes ahora"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que la sanara",
+    "Que la castigara",
+    "Que la hiciera profetisa",
+    "Que la enviara a su casa"
+   ]
+  },
+  {
+   "id": "NM12-F12",
+   "dif": "facil",
+   "ref": "Nm 12:14",
+   "pregunta": "¿Dónde debía permanecer María hasta que pudiera volver a la congregación?",
+   "explicacion": "Así lo respondió Jehová a Moisés.",
+   "verificar": [
+    {
+     "ref": "12:14",
+     "contiene": [
+      "Sea echada fuera del campamento"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Fuera del campamento",
+    "En la tienda de Aarón",
+    "A la puerta del tabernáculo",
+    "En la tienda de Moisés"
+   ]
+  },
+  {
+   "id": "NM12-F13",
+   "dif": "facil",
+   "ref": "Nm 12:15",
+   "pregunta": "¿Cuántos días pasaron hasta que María volvió a reunirse con el pueblo?",
+   "explicacion": "Jehová había fijado ese plazo.",
+   "verificar": [
+    {
+     "ref": "12:15",
+     "contiene": [
+      "María fue echada del campamento siete días"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "siete",
+    "7",
+    "siete dias",
+    "7 dias"
+   ],
+   "mostrar": "Siete días"
+  },
+  {
+   "id": "NM12-F14",
+   "dif": "facil",
+   "ref": "Nm 12:15",
+   "pregunta": "¿Qué hizo el pueblo hasta que María se reunió con ellos?",
+   "explicacion": "Reanudaron la marcha cuando ella volvió.",
+   "verificar": [
+    {
+     "ref": "12:15",
+     "contiene": [
+      "el pueblo no pasó adelante hasta que se reunió María con ellos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No pasó adelante",
+    "Volvió hacia Egipto",
+    "Ayunó en sus tiendas",
+    "Se dispersó por el desierto"
+   ]
+  },
+  {
+   "id": "NM12-D01",
+   "dif": "dificil",
+   "ref": "Nm 12:5",
+   "pregunta": "¿En qué descendió Jehová para llamar a Aarón y a María?",
+   "explicacion": "Ellos dos salieron al ser llamados.",
+   "verificar": [
+    {
+     "ref": "12:5",
+     "contiene": [
+      "Jehová descendió en la columna de la nube"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En la columna de la nube",
+    "En un torbellino",
+    "En una llama de fuego",
+    "En un carro de fuego"
+   ]
+  },
+  {
+   "id": "NM12-D02",
+   "dif": "dificil",
+   "ref": "Nm 12:5",
+   "pregunta": "¿Dónde se puso Jehová antes de llamar a Aarón y a María?",
+   "explicacion": "Después habló con los dos.",
+   "verificar": [
+    {
+     "ref": "12:5",
+     "contiene": [
+      "se puso a la puerta del tabernáculo, y llamó a Aarón y a María"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A la puerta del tabernáculo",
+    "Sobre el arca del testimonio",
+    "En la cumbre del monte",
+    "En medio del campamento"
+   ]
+  },
+  {
+   "id": "NM12-D03",
+   "dif": "dificil",
+   "ref": "Nm 12:7",
+   "pregunta": "¿Con qué palabras se refirió Jehová a Moisés ante Aarón y María?",
+   "explicacion": "Usó dos veces esa expresión.",
+   "verificar": [
+    {
+     "ref": "12:7",
+     "contiene": [
+      "No así a mi siervo Moisés"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Mi siervo",
+    "Mi escogido",
+    "Mi amigo",
+    "Mi ungido"
+   ]
+  },
+  {
+   "id": "NM12-D04",
+   "dif": "dificil",
+   "ref": "Nm 12:8",
+   "pregunta": "¿Qué vería Moisés, según dijo Jehová a Aarón y a María?",
+   "explicacion": "Era una diferencia con los otros profetas.",
+   "verificar": [
+    {
+     "ref": "12:8",
+     "contiene": [
+      "y verá la apariencia de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La apariencia de Jehová",
+    "La tierra de sus padres",
+    "La caída de sus enemigos",
+    "La gloria de Aarón"
+   ]
+  },
+  {
+   "id": "NM12-D05",
+   "dif": "dificil",
+   "ref": "Nm 12:8",
+   "pregunta": "¿Por medio de qué dijo Jehová que no hablaría con Moisés?",
+   "explicacion": "Con él hablaría de manera clara.",
+   "verificar": [
+    {
+     "ref": "12:8",
+     "contiene": [
+      "y claramente, y no por figuras"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por figuras",
+    "Por ancianos",
+    "Por señales",
+    "Por sacerdotes"
+   ]
+  },
+  {
+   "id": "NM12-D06",
+   "dif": "dificil",
+   "ref": "Nm 12:8",
+   "pregunta": "¿Qué no tuvieron Aarón y María al hablar contra Moisés, según les reprochó Jehová?",
+   "explicacion": "Se lo reprochó con una pregunta.",
+   "verificar": [
+    {
+     "ref": "12:8",
+     "contiene": [
+      "¿Por qué, pues, no tuvisteis temor de hablar contra mi siervo Moisés?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Temor",
+    "Paciencia",
+    "Compasión",
+    "Memoria"
+   ]
+  },
+  {
+   "id": "NM12-D07",
+   "dif": "dificil",
+   "ref": "Nm 12:9",
+   "pregunta": "¿Qué hizo Jehová después de encenderse su ira contra Aarón y María?",
+   "explicacion": "Aarón descubrió enseguida lo que le pasaba a María.",
+   "verificar": [
+    {
+     "ref": "12:9",
+     "contiene": [
+      "la ira de Jehová se encendió contra ellos; y se fue"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se fue",
+    "Envió una plaga al pueblo",
+    "Llamó a los ancianos",
+    "Volvió a hablarles"
+   ]
+  },
+  {
+   "id": "NM12-D08",
+   "dif": "dificil",
+   "ref": "Nm 12:10",
+   "pregunta": "¿Con qué compara el relato el aspecto que tenía María cuando Aarón la miró?",
+   "explicacion": "El cambio se vio al apartarse la nube.",
+   "verificar": [
+    {
+     "ref": "12:10",
+     "contiene": [
+      "María estaba leprosa como la nieve"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con la nieve",
+    "Con la ceniza",
+    "Con la lana",
+    "Con la sal"
+   ]
+  },
+  {
+   "id": "NM12-D09",
+   "dif": "dificil",
+   "ref": "Nm 12:11",
+   "pregunta": "¿Cómo reconoció Aarón ante Moisés que habían actuado él y María?",
+   "explicacion": "Admitió también que habían pecado.",
+   "verificar": [
+    {
+     "ref": "12:11",
+     "contiene": [
+      "porque locamente hemos actuado, y hemos pecado"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "locamente",
+    "con locura"
+   ],
+   "mostrar": "Locamente"
+  },
+  {
+   "id": "NM12-D10",
+   "dif": "dificil",
+   "ref": "Nm 12:12",
+   "pregunta": "¿Como quién pidió Aarón a Moisés que no quedara María?",
+   "explicacion": "Hablaba de una carne medio consumida.",
+   "verificar": [
+    {
+     "ref": "12:12",
+     "contiene": [
+      "No quede ella ahora como el que nace muerto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como el que nace muerto",
+    "Como el que cae en la batalla",
+    "Como el que anda errante",
+    "Como el que pierde la vista"
+   ]
+  },
+  {
+   "id": "NM12-D11",
+   "dif": "dificil",
+   "ref": "Nm 12:14",
+   "pregunta": "¿Qué ejemplo puso Jehová de algo que avergonzaría a María?",
+   "explicacion": "Jehová respondía al ruego de Moisés.",
+   "verificar": [
+    {
+     "ref": "12:14",
+     "contiene": [
+      "si su padre hubiera escupido en su rostro, ¿no se avergonzaría"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que su padre le escupiera en el rostro",
+    "Que su padre la echara de su casa",
+    "Que su padre le rasgara el vestido",
+    "Que su padre la vendiera como sierva"
+   ]
+  },
+  {
+   "id": "NM12-D12",
+   "dif": "dificil",
+   "ref": "Nm 12:16",
+   "pregunta": "¿De qué lugar partió el pueblo cuando María volvió a reunirse con ellos?",
+   "explicacion": "Habían esperado a que ella regresara.",
+   "verificar": [
+    {
+     "ref": "12:16",
+     "contiene": [
+      "Después el pueblo partió de Hazerot"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "hazerot",
+    "de hazerot"
+   ],
+   "mostrar": "Hazerot"
+  },
+  {
+   "id": "NM12-D13",
+   "dif": "dificil",
+   "ref": "Nm 12:16",
+   "pregunta": "¿En qué desierto acampó el pueblo en su primera parada tras el regreso de María?",
+   "explicacion": "Llegaron allí después de esperarla.",
+   "verificar": [
+    {
+     "ref": "12:16",
+     "contiene": [
+      "acamparon en el desierto de Parán"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "paran",
+    "en paran",
+    "desierto de paran",
+    "el desierto de paran",
+    "en el desierto de paran",
+    "en el de paran"
+   ],
+   "mostrar": "Parán"
+  }
+ ]
+}

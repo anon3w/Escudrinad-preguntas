@@ -1,0 +1,605 @@
+{
+ "libro": "Números",
+ "nivel": "Números 9",
+ "titulo": "La pascua y la nube",
+ "capitulos": [
+  9
+ ],
+ "preguntas": [
+  {
+   "id": "NM09-F01",
+   "dif": "facil",
+   "ref": "Nm 9:1",
+   "pregunta": "¿En qué desierto estaba Moisés cuando Jehová le habló de celebrar la pascua?",
+   "explicacion": "Allí mismo la celebró el pueblo.",
+   "verificar": [
+    {
+     "ref": "9:1",
+     "contiene": [
+      "Habló Jehová a Moisés en el desierto de Sinaí"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sinai",
+    "el sinai",
+    "en sinai",
+    "en el sinai",
+    "de sinai",
+    "el de sinai",
+    "desierto de sinai",
+    "el desierto de sinai",
+    "en el desierto de sinai",
+    "desierto del sinai",
+    "el desierto del sinai",
+    "en el desierto del sinai"
+   ],
+   "mostrar": "Sinaí"
+  },
+  {
+   "id": "NM09-F02",
+   "dif": "facil",
+   "ref": "Nm 9:1",
+   "pregunta": "¿En qué año desde la salida de Egipto mandó Jehová a Moisés que Israel celebrase la pascua?",
+   "explicacion": "Era el mes primero de aquel año.",
+   "verificar": [
+    {
+     "ref": "9:1",
+     "contiene": [
+      "en el segundo año de su salida de la tierra de Egipto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el segundo",
+    "En el tercero",
+    "En el séptimo",
+    "En el décimo"
+   ]
+  },
+  {
+   "id": "NM09-F03",
+   "dif": "facil",
+   "ref": "Nm 9:5",
+   "pregunta": "¿Qué día del mes primero celebró Israel la pascua?",
+   "explicacion": "Lo hicieron como Jehová había mandado.",
+   "verificar": [
+    {
+     "ref": "9:5",
+     "contiene": [
+      "Celebraron la pascua en el mes primero, a los catorce días del mes"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "catorce",
+    "14",
+    "el catorce",
+    "el 14",
+    "dia catorce",
+    "dia 14",
+    "el dia catorce",
+    "el dia 14",
+    "decimocuarto",
+    "el decimocuarto",
+    "decimocuarto dia",
+    "el decimocuarto dia",
+    "a los catorce dias",
+    "a los 14 dias",
+    "catorce dias"
+   ],
+   "mostrar": "El catorce"
+  },
+  {
+   "id": "NM09-F04",
+   "dif": "facil",
+   "ref": "Nm 9:6",
+   "pregunta": "¿Por causa de qué estaban inmundos los hombres que no pudieron celebrar la pascua?",
+   "explicacion": "Aquel mismo día fueron a exponer su caso.",
+   "verificar": [
+    {
+     "ref": "9:6",
+     "contiene": [
+      "estaban inmundos a causa de muerto, y no pudieron celebrar la pascua"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por causa de muerto",
+    "Por causa de lepra",
+    "Por causa de sangre",
+    "Por causa de comida"
+   ]
+  },
+  {
+   "id": "NM09-F05",
+   "dif": "facil",
+   "ref": "Nm 9:6",
+   "pregunta": "¿Delante de quiénes vinieron los hombres que no pudieron celebrar la pascua? (dos nombres)",
+   "explicacion": "Querían saber por qué quedaban fuera.",
+   "verificar": [
+    {
+     "ref": "9:6",
+     "contiene": [
+      "vinieron delante de Moisés y delante de Aarón aquel día"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "moises aaron",
+    "moises y aaron",
+    "moises o aaron",
+    "de moises y aaron",
+    "de moises y de aaron",
+    "delante de moises y aaron",
+    "delante de moises y de aaron",
+    "delante de moises y delante de aaron"
+   ],
+   "mostrar": "Moisés y Aarón",
+   "conjunto": true
+  },
+  {
+   "id": "NM09-F06",
+   "dif": "facil",
+   "ref": "Nm 9:8",
+   "pregunta": "¿Qué se les respondió primero a los hombres que no pudieron celebrar la pascua?",
+   "explicacion": "Después Jehová habló a Moisés sobre el asunto.",
+   "verificar": [
+    {
+     "ref": "9:8",
+     "contiene": [
+      "Esperad, y oiré lo que ordena Jehová acerca de vosotros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que esperasen a oír lo que ordenaba Jehová",
+    "Que la celebrasen aquel mismo día",
+    "Que saliesen fuera del campamento",
+    "Que ofreciesen un cordero cada uno"
+   ]
+  },
+  {
+   "id": "NM09-F07",
+   "dif": "facil",
+   "ref": "Nm 9:11",
+   "pregunta": "¿En qué mes celebrarían la pascua los que no pudieran hacerlo en el primero?",
+   "explicacion": "Sería también el día catorce.",
+   "verificar": [
+    {
+     "ref": "9:11",
+     "contiene": [
+      "En el mes segundo, a los catorce días del mes, entre las dos tardes, la celebrarán"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "segundo",
+    "el segundo",
+    "en el segundo",
+    "2",
+    "mes segundo",
+    "el mes segundo",
+    "en el mes segundo",
+    "segundo mes",
+    "el segundo mes",
+    "en el segundo mes"
+   ],
+   "mostrar": "En el mes segundo"
+  },
+  {
+   "id": "NM09-F08",
+   "dif": "facil",
+   "ref": "Nm 9:11",
+   "pregunta": "¿Con qué comerían la pascua los que la celebraran más tarde?",
+   "explicacion": "Debían guardar todos los ritos de la pascua.",
+   "verificar": [
+    {
+     "ref": "9:11",
+     "contiene": [
+      "con panes sin levadura y hierbas amargas la comerán"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con panes sin levadura y hierbas amargas",
+    "Con flor de harina y aceite",
+    "Con espigas tostadas y miel",
+    "Con tortas de higos y leche"
+   ]
+  },
+  {
+   "id": "NM09-F09",
+   "dif": "facil",
+   "ref": "Nm 9:13",
+   "pregunta": "¿Qué le pasaría al que, pudiendo celebrar la pascua, dejara de hacerlo?",
+   "explicacion": "No habría ofrecido a su tiempo la ofrenda de Jehová.",
+   "verificar": [
+    {
+     "ref": "9:13",
+     "contiene": [
+      "la tal persona será cortada de entre su pueblo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sería cortado de entre su pueblo",
+    "Quedaría inmundo hasta la tarde",
+    "Pagaría una ofrenda por el pecado",
+    "Serviría a los sacerdotes un año"
+   ]
+  },
+  {
+   "id": "NM09-F10",
+   "dif": "facil",
+   "ref": "Nm 9:14",
+   "pregunta": "Además del natural de la tierra, ¿quién celebraría la pascua con el mismo rito?",
+   "explicacion": "Se refiere al que morase entre los hijos de Israel.",
+   "verificar": [
+    {
+     "ref": "9:14",
+     "contiene": [
+      "un mismo rito tendréis, tanto el extranjero como el natural de la tierra"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "extranjero",
+    "el extranjero",
+    "extranjeros",
+    "los extranjeros",
+    "un extranjero",
+    "el extranjero que morare con ellos"
+   ],
+   "mostrar": "El extranjero"
+  },
+  {
+   "id": "NM09-F11",
+   "dif": "facil",
+   "ref": "Nm 9:16",
+   "pregunta": "¿Qué apariencia tenía de noche lo que cubría el tabernáculo?",
+   "explicacion": "Se veía desde la tarde hasta la mañana.",
+   "verificar": [
+    {
+     "ref": "9:16",
+     "contiene": [
+      "la nube lo cubría de día, y de noche la apariencia de fuego"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "fuego",
+    "de fuego",
+    "apariencia de fuego",
+    "la apariencia de fuego",
+    "el fuego",
+    "como de fuego",
+    "como fuego"
+   ],
+   "mostrar": "De fuego"
+  },
+  {
+   "id": "NM09-F12",
+   "dif": "facil",
+   "ref": "Nm 9:17",
+   "pregunta": "¿Qué hacían los hijos de Israel cuando la nube se alzaba del tabernáculo?",
+   "explicacion": "Se guiaban por ella en su camino.",
+   "verificar": [
+    {
+     "ref": "9:17",
+     "contiene": [
+      "Cuando se alzaba la nube del tabernáculo, los hijos de Israel partían"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Partían",
+    "Ayunaban",
+    "Ofrecían holocausto",
+    "Se lavaban"
+   ]
+  },
+  {
+   "id": "NM09-F13",
+   "dif": "facil",
+   "ref": "Nm 9:17",
+   "pregunta": "¿En qué lugar acampaban los hijos de Israel?",
+   "explicacion": "Así ocurría en cada jornada.",
+   "verificar": [
+    {
+     "ref": "9:17",
+     "contiene": [
+      "en el lugar donde la nube paraba, allí acampaban los hijos de Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Donde la nube paraba",
+    "Donde había un pozo",
+    "Donde Aarón señalaba",
+    "Donde había pastos"
+   ]
+  },
+  {
+   "id": "NM09-D01",
+   "dif": "dificil",
+   "ref": "Nm 9:3",
+   "pregunta": "¿En qué momento del día debía celebrarse la pascua?",
+   "explicacion": "El mandato vale para el mes primero y para el segundo.",
+   "verificar": [
+    {
+     "ref": "9:3",
+     "contiene": [
+      "entre las dos tardes, la celebraréis a su tiempo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Entre las dos tardes",
+    "Al salir el sol",
+    "A la hora del mediodía",
+    "A la medianoche"
+   ]
+  },
+  {
+   "id": "NM09-D02",
+   "dif": "dificil",
+   "ref": "Nm 9:3",
+   "pregunta": "¿Conforme a qué debían celebrar los hijos de Israel la pascua? (dos cosas)",
+   "explicacion": "Debían cumplirlos todos.",
+   "verificar": [
+    {
+     "ref": "9:3",
+     "contiene": [
+      "conforme a todos sus ritos y conforme a todas sus leyes la celebraréis"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ritos leyes",
+    "ritos y leyes",
+    "ritos o leyes",
+    "sus ritos y leyes",
+    "sus ritos y sus leyes",
+    "los ritos y leyes",
+    "los ritos y las leyes",
+    "a sus ritos y leyes",
+    "a sus ritos y a sus leyes",
+    "todos sus ritos y leyes",
+    "todos sus ritos y todas sus leyes",
+    "a todos sus ritos y a todas sus leyes",
+    "conforme a sus ritos y leyes",
+    "conforme a todos sus ritos y conforme a todas sus leyes",
+    "rito y leyes"
+   ],
+   "mostrar": "Sus ritos y sus leyes",
+   "conjunto": true
+  },
+  {
+   "id": "NM09-D03",
+   "dif": "dificil",
+   "ref": "Nm 9:7",
+   "pregunta": "¿Qué querían hacer a su tiempo los hombres que no pudieron celebrar la pascua?",
+   "explicacion": "Preguntaron por qué se les impedía.",
+   "verificar": [
+    {
+     "ref": "9:7",
+     "contiene": [
+      "por qué seremos impedidos de ofrecer ofrenda a Jehová a su tiempo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ofrecer ofrenda a Jehová",
+    "Entrar en el campamento",
+    "Hablar con los sacerdotes",
+    "Tomar parte en la guerra"
+   ]
+  },
+  {
+   "id": "NM09-D04",
+   "dif": "dificil",
+   "ref": "Nm 9:10",
+   "pregunta": "Además del inmundo, ¿quién podría celebrar la pascua en otra fecha?",
+   "explicacion": "Tendría una nueva ocasión de celebrarla.",
+   "verificar": [
+    {
+     "ref": "9:10",
+     "contiene": [
+      "que estuviere inmundo por causa de muerto o estuviere de viaje lejos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El que estuviera de viaje lejos",
+    "El que estuviera enfermo en cama",
+    "El que estuviera recién casado",
+    "El que estuviera en la guerra"
+   ]
+  },
+  {
+   "id": "NM09-D05",
+   "dif": "dificil",
+   "ref": "Nm 9:10",
+   "pregunta": "La norma sobre la pascua del inmundo valía para los hijos de Israel de entonces, ¿y para quiénes más?",
+   "explicacion": "Jehová lo dijo al hablar con Moisés.",
+   "verificar": [
+    {
+     "ref": "9:10",
+     "contiene": [
+      "Cualquiera de vosotros o de vuestros descendientes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para sus descendientes",
+    "Para los egipcios",
+    "Para los cananeos",
+    "Para sus enemigos"
+   ]
+  },
+  {
+   "id": "NM09-D06",
+   "dif": "dificil",
+   "ref": "Nm 9:12",
+   "pregunta": "¿Qué no debían quebrar del animal sacrificado en la pascua?",
+   "explicacion": "Era una de las normas para comerlo.",
+   "verificar": [
+    {
+     "ref": "9:12",
+     "contiene": [
+      "ni quebrarán hueso de él"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "hueso",
+    "ningun hueso",
+    "huesos",
+    "los huesos",
+    "sus huesos",
+    "un hueso",
+    "el hueso",
+    "ninguno de sus huesos",
+    "hueso de el"
+   ],
+   "mostrar": "Ningún hueso"
+  },
+  {
+   "id": "NM09-D07",
+   "dif": "dificil",
+   "ref": "Nm 9:12",
+   "pregunta": "¿Para cuándo no debía quedar nada del animal sacrificado en la pascua?",
+   "explicacion": "Era una de las normas de la pascua.",
+   "verificar": [
+    {
+     "ref": "9:12",
+     "contiene": [
+      "No dejarán del animal sacrificado para la mañana"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "manana",
+    "la manana",
+    "para la manana",
+    "por la manana",
+    "a la manana",
+    "hasta la manana",
+    "la manana siguiente",
+    "a la manana siguiente",
+    "para la manana siguiente",
+    "hasta la manana siguiente"
+   ],
+   "mostrar": "Para la mañana"
+  },
+  {
+   "id": "NM09-D08",
+   "dif": "dificil",
+   "ref": "Nm 9:13",
+   "pregunta": "¿Qué llevará el hombre que, pudiendo, deje de celebrar la pascua?",
+   "explicacion": "Se refiere al que estaba limpio y no estaba de viaje.",
+   "verificar": [
+    {
+     "ref": "9:13",
+     "contiene": [
+      "el tal hombre llevará su pecado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su pecado",
+    "Su deuda",
+    "Su tristeza",
+    "Su enfermedad"
+   ]
+  },
+  {
+   "id": "NM09-D09",
+   "dif": "dificil",
+   "ref": "Nm 9:15",
+   "pregunta": "¿Qué día cubrió la nube el tabernáculo?",
+   "explicacion": "Desde entonces fue así continuamente.",
+   "verificar": [
+    {
+     "ref": "9:15",
+     "contiene": [
+      "El día que el tabernáculo fue erigido, la nube cubrió el tabernáculo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El día que fue erigido",
+    "El día de la pascua",
+    "El día que Aarón fue ungido",
+    "El día de reposo"
+   ]
+  },
+  {
+   "id": "NM09-D10",
+   "dif": "dificil",
+   "ref": "Nm 9:15",
+   "pregunta": "¿Cómo se llama a la tienda del tabernáculo que la nube cubrió?",
+   "explicacion": "La nube estaba sobre ella de día.",
+   "verificar": [
+    {
+     "ref": "9:15",
+     "contiene": [
+      "la nube cubrió el tabernáculo sobre la tienda del testimonio"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La tienda del testimonio",
+    "La tienda del sacrificio",
+    "La tienda de la promesa",
+    "La tienda de la alabanza"
+   ]
+  },
+  {
+   "id": "NM09-D11",
+   "dif": "dificil",
+   "ref": "Nm 9:22",
+   "pregunta": "Además de dos días o un mes, ¿qué otro tiempo se menciona en que la nube podía detenerse?",
+   "explicacion": "Mientras ella no se alzara, el pueblo no se movía.",
+   "verificar": [
+    {
+     "ref": "9:22",
+     "contiene": [
+      "O si dos días, o un mes, o un año, mientras la nube se detenía"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un año",
+    "Una semana",
+    "Tres meses",
+    "Cuarenta días"
+   ]
+  }
+ ]
+}
