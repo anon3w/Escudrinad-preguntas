@@ -1,0 +1,650 @@
+{
+ "libro": "Levítico",
+ "nivel": "Levítico 27",
+ "titulo": "Cosas dedicadas a Jehová",
+ "capitulos": [
+  27
+ ],
+ "preguntas": [
+  {
+   "id": "LV27-F01",
+   "dif": "facil",
+   "ref": "Lv 27:2",
+   "pregunta": "¿Qué hacía alguien a Jehová cuando había que estimar en siclos a las personas que se iban a redimir?",
+   "explicacion": "La cantidad cambiaba según la edad y el sexo.",
+   "verificar": [
+    {
+     "ref": "27:2",
+     "contiene": [
+      "Cuando alguno hiciere especial voto a Jehová, según la estimación de las personas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un especial voto",
+    "Un ayuno solemne",
+    "Un viaje al santuario",
+    "Un censo de su familia"
+   ]
+  },
+  {
+   "id": "LV27-F02",
+   "dif": "facil",
+   "ref": "Lv 27:3",
+   "pregunta": "¿En cuántos siclos se estimaba a un varón de veinte años hasta sesenta?",
+   "explicacion": "Es la estimación más alta para una persona.",
+   "verificar": [
+    {
+     "ref": "27:3",
+     "contiene": [
+      "varón de veinte años hasta sesenta, lo estimarás en cincuenta siclos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cincuenta",
+    "50",
+    "cincuenta siclos",
+    "50 siclos",
+    "en cincuenta",
+    "en cincuenta siclos",
+    "cincuenta siclos de plata"
+   ],
+   "mostrar": "Cincuenta siclos"
+  },
+  {
+   "id": "LV27-F03",
+   "dif": "facil",
+   "ref": "Lv 27:3",
+   "pregunta": "¿De qué metal eran los siclos con que se hacía la estimación de las personas?",
+   "explicacion": "Había una cantidad fijada para cada edad.",
+   "verificar": [
+    {
+     "ref": "27:3",
+     "contiene": [
+      "lo estimarás en cincuenta siclos de plata"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "plata",
+    "de plata",
+    "la plata"
+   ],
+   "mostrar": "De plata"
+  },
+  {
+   "id": "LV27-F04",
+   "dif": "facil",
+   "ref": "Lv 27:4",
+   "pregunta": "¿En cuántos siclos se estimaba a una mujer de veinte años hasta sesenta?",
+   "explicacion": "El varón de esa edad tenía otra estimación.",
+   "verificar": [
+    {
+     "ref": "27:4",
+     "contiene": [
+      "si fuere mujer, la estimarás en treinta siclos"
+     ]
+    },
+    {
+     "ref": "27:3",
+     "contiene": [
+      "de veinte años hasta sesenta"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "treinta",
+    "30",
+    "treinta siclos",
+    "30 siclos",
+    "en treinta",
+    "en treinta siclos",
+    "treinta siclos de plata"
+   ],
+   "mostrar": "Treinta siclos"
+  },
+  {
+   "id": "LV27-F05",
+   "dif": "facil",
+   "ref": "Lv 27:8",
+   "pregunta": "¿Quién fijaba el precio al que era muy pobre para pagar la estimación?",
+   "explicacion": "El pobre era llevado ante él.",
+   "verificar": [
+    {
+     "ref": "27:8",
+     "contiene": [
+      "será llevado ante el sacerdote, quien fijará el precio"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sacerdote",
+    "el sacerdote",
+    "un sacerdote"
+   ],
+   "mostrar": "El sacerdote"
+  },
+  {
+   "id": "LV27-F06",
+   "dif": "facil",
+   "ref": "Lv 27:10",
+   "pregunta": "¿Qué pasaba si alguien permutaba por otro un animal ofrecido a Jehová?",
+   "explicacion": "La ley mandaba no cambiarlo ni trocarlo.",
+   "verificar": [
+    {
+     "ref": "27:10",
+     "contiene": [
+      "él y el dado en cambio de él serán sagrados"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los dos eran sagrados",
+    "Solo el primero era sagrado",
+    "Solo el segundo era sagrado",
+    "Ninguno era sagrado"
+   ]
+  },
+  {
+   "id": "LV27-F07",
+   "dif": "facil",
+   "ref": "Lv 27:15",
+   "pregunta": "¿Qué parte del valor debía añadir quien rescataba la casa que había dedicado a Jehová?",
+   "explicacion": "Con ese pago la casa volvía a ser suya.",
+   "verificar": [
+    {
+     "ref": "27:15",
+     "contiene": [
+      "añadirá a tu valuación la quinta parte del valor de ella"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "quinta",
+    "la quinta",
+    "quinta parte",
+    "la quinta parte",
+    "una quinta parte",
+    "un quinto"
+   ],
+   "mostrar": "La quinta parte"
+  },
+  {
+   "id": "LV27-F08",
+   "dif": "facil",
+   "ref": "Lv 27:16",
+   "pregunta": "¿De qué grano era el homer que servía para valorar la tierra dedicada a Jehová?",
+   "explicacion": "Cada homer tenía un valor fijo en siclos.",
+   "verificar": [
+    {
+     "ref": "27:16",
+     "contiene": [
+      "un homer de siembra de cebada se valorará en cincuenta siclos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cebada",
+    "de cebada",
+    "la cebada"
+   ],
+   "mostrar": "De cebada"
+  },
+  {
+   "id": "LV27-F09",
+   "dif": "facil",
+   "ref": "Lv 27:24",
+   "pregunta": "En el jubileo, ¿a quién volvía la tierra que alguien había comprado y dedicado a Jehová?",
+   "explicacion": "La tierra era herencia suya.",
+   "verificar": [
+    {
+     "ref": "27:24",
+     "contiene": [
+      "volverá la tierra a aquél de quien él la compró"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al que se la había vendido",
+    "Al que la había dedicado",
+    "Al juez de la ciudad",
+    "Al jefe de la tribu"
+   ]
+  },
+  {
+   "id": "LV27-F10",
+   "dif": "facil",
+   "ref": "Lv 27:25",
+   "pregunta": "¿Conforme a qué siclo debía valorarse todo?",
+   "explicacion": "Había una misma medida para todas las valoraciones.",
+   "verificar": [
+    {
+     "ref": "27:25",
+     "contiene": [
+      "todo lo que valorares será conforme al siclo del santuario"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "el del santuario",
+    "del santuario",
+    "santuario",
+    "siclo del santuario",
+    "el siclo del santuario",
+    "al siclo del santuario",
+    "al del santuario"
+   ],
+   "mostrar": "El siclo del santuario"
+  },
+  {
+   "id": "LV27-F11",
+   "dif": "facil",
+   "ref": "Lv 27:26",
+   "pregunta": "¿Qué animales no podía dedicar nadie, porque ya eran de Jehová?",
+   "explicacion": "La norma valía tanto para el buey como para la oveja.",
+   "verificar": [
+    {
+     "ref": "27:26",
+     "contiene": [
+      "el primogénito de los animales, que por la primogenitura es de Jehová, nadie lo dedicará"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los primogénitos",
+    "Los mellizos",
+    "Los de un año",
+    "Los sin defecto"
+   ]
+  },
+  {
+   "id": "LV27-F12",
+   "dif": "facil",
+   "ref": "Lv 27:28",
+   "pregunta": "¿Qué será para Jehová todo lo consagrado?",
+   "explicacion": "Podía tratarse de hombres, animales o tierras.",
+   "verificar": [
+    {
+     "ref": "27:28",
+     "contiene": [
+      "todo lo consagrado será cosa santísima para Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cosa santísima",
+    "Cosa prestada",
+    "Cosa común",
+    "Cosa pasajera"
+   ]
+  },
+  {
+   "id": "LV27-F13",
+   "dif": "facil",
+   "ref": "Lv 27:30",
+   "pregunta": "¿Qué parte de la simiente de la tierra y del fruto de los árboles es de Jehová?",
+   "explicacion": "Es cosa dedicada a Jehová.",
+   "verificar": [
+    {
+     "ref": "27:30",
+     "contiene": [
+      "el diezmo de la tierra, así de la simiente de la tierra como del fruto de los árboles, de Jehová es"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "diezmo",
+    "el diezmo",
+    "la decima parte",
+    "decima parte",
+    "una decima parte",
+    "la decima",
+    "un decimo"
+   ],
+   "mostrar": "El diezmo"
+  },
+  {
+   "id": "LV27-F14",
+   "dif": "facil",
+   "ref": "Lv 27:34",
+   "pregunta": "¿En qué monte ordenó Jehová a Moisés los mandamientos sobre las cosas dedicadas?",
+   "explicacion": "Eran para los hijos de Israel.",
+   "verificar": [
+    {
+     "ref": "27:34",
+     "contiene": [
+      "ordenó Jehová a Moisés para los hijos de Israel, en el monte de Sinaí"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sinai",
+    "en sinai",
+    "el sinai",
+    "en el sinai",
+    "monte sinai",
+    "monte de sinai",
+    "el monte sinai",
+    "el monte de sinai",
+    "en el monte sinai",
+    "en el monte de sinai"
+   ],
+   "mostrar": "Sinaí"
+  },
+  {
+   "id": "LV27-D01",
+   "dif": "dificil",
+   "ref": "Lv 27:5",
+   "pregunta": "¿En cuántos siclos se estimaba a un varón de cinco años hasta veinte?",
+   "explicacion": "Para la mujer de esa edad era la mitad.",
+   "verificar": [
+    {
+     "ref": "27:5",
+     "contiene": [
+      "de cinco años hasta veinte, al varón lo estimarás en veinte siclos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "veinte",
+    "20",
+    "veinte siclos",
+    "20 siclos",
+    "en veinte",
+    "en veinte siclos"
+   ],
+   "mostrar": "Veinte siclos"
+  },
+  {
+   "id": "LV27-D02",
+   "dif": "dificil",
+   "ref": "Lv 27:6",
+   "pregunta": "¿En cuántos siclos se estimaba a una mujer de un mes hasta cinco años?",
+   "explicacion": "Es la estimación más baja para una persona.",
+   "verificar": [
+    {
+     "ref": "27:6",
+     "contiene": [
+      "de un mes hasta cinco años",
+      "a la mujer en tres siclos de plata"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tres",
+    "3",
+    "tres siclos",
+    "3 siclos",
+    "en tres",
+    "en tres siclos",
+    "tres siclos de plata"
+   ],
+   "mostrar": "Tres siclos"
+  },
+  {
+   "id": "LV27-D03",
+   "dif": "dificil",
+   "ref": "Lv 27:7",
+   "pregunta": "¿En cuántos siclos se estimaba a un varón de sesenta años o más?",
+   "explicacion": "Es menos de lo fijado para un varón más joven, de veinte años en adelante.",
+   "verificar": [
+    {
+     "ref": "27:7",
+     "contiene": [
+      "de sesenta años o más, al varón lo estimarás en quince siclos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "quince",
+    "15",
+    "quince siclos",
+    "15 siclos",
+    "en quince",
+    "en quince siclos"
+   ],
+   "mostrar": "Quince siclos"
+  },
+  {
+   "id": "LV27-D04",
+   "dif": "dificil",
+   "ref": "Lv 27:8",
+   "pregunta": "¿Conforme a qué se fijaba el precio al que era muy pobre para pagar la estimación?",
+   "explicacion": "Así podía cumplir lo que había prometido.",
+   "verificar": [
+    {
+     "ref": "27:8",
+     "contiene": [
+      "conforme a la posibilidad del que hizo el voto, le fijará precio"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A su posibilidad",
+    "A su edad",
+    "A su tribu",
+    "A su oficio"
+   ]
+  },
+  {
+   "id": "LV27-D05",
+   "dif": "dificil",
+   "ref": "Lv 27:16",
+   "pregunta": "¿Conforme a qué se estimaba la tierra que alguien dedicaba de su posesión?",
+   "explicacion": "Se tomaba el homer como medida.",
+   "verificar": [
+    {
+     "ref": "27:16",
+     "contiene": [
+      "tu estimación será conforme a su siembra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A su siembra",
+    "A sus pozos",
+    "A su distancia del santuario",
+    "A su número de árboles"
+   ]
+  },
+  {
+   "id": "LV27-D06",
+   "dif": "dificil",
+   "ref": "Lv 27:18",
+   "pregunta": "¿Qué años se contaban para rebajar la estimación de una tierra dedicada después del jubileo?",
+   "explicacion": "Cuantos menos años, menor era la estimación.",
+   "verificar": [
+    {
+     "ref": "27:18",
+     "contiene": [
+      "conforme a los años que quedaren hasta el año del jubileo, y se rebajará"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los que quedaban hasta el jubileo",
+    "Los que había vivido su dueño",
+    "Los que llevaba sin sembrarse",
+    "Los que tardó en comprarse"
+   ]
+  },
+  {
+   "id": "LV27-D07",
+   "dif": "dificil",
+   "ref": "Lv 27:21",
+   "pregunta": "Si una tierra dedicada no se rescataba y se vendía a otro, ¿de quién era al salir en el jubileo?",
+   "explicacion": "Quedaba como tierra consagrada.",
+   "verificar": [
+    {
+     "ref": "27:21",
+     "contiene": [
+      "como tierra consagrada; la posesión de ella será del sacerdote"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Del sacerdote",
+    "Del comprador",
+    "Del primer dueño",
+    "Del pariente más próximo"
+   ]
+  },
+  {
+   "id": "LV27-D08",
+   "dif": "dificil",
+   "ref": "Lv 27:23",
+   "pregunta": "¿Cuándo daba el precio señalado quien dedicaba a Jehová una tierra comprada?",
+   "explicacion": "Antes se calculaba con él la suma.",
+   "verificar": [
+    {
+     "ref": "27:23",
+     "contiene": [
+      "aquel día dará tu precio señalado, cosa consagrada a Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Aquel mismo día",
+    "Al llegar el jubileo",
+    "Al recoger la cosecha",
+    "Al cumplirse un año"
+   ]
+  },
+  {
+   "id": "LV27-D09",
+   "dif": "dificil",
+   "ref": "Lv 27:25",
+   "pregunta": "¿Cuántas geras tiene el siclo?",
+   "explicacion": "La gera era una parte pequeña del siclo.",
+   "verificar": [
+    {
+     "ref": "27:25",
+     "contiene": [
+      "el siclo tiene veinte geras"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "veinte",
+    "20",
+    "veinte geras",
+    "20 geras"
+   ],
+   "mostrar": "Veinte"
+  },
+  {
+   "id": "LV27-D10",
+   "dif": "dificil",
+   "ref": "Lv 27:27",
+   "pregunta": "¿Qué se hacía con el animal inmundo dedicado que no se rescataba?",
+   "explicacion": "Se tenía en cuenta la estimación hecha.",
+   "verificar": [
+    {
+     "ref": "27:27",
+     "contiene": [
+      "si no lo rescataren, se venderá conforme a tu estimación"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se vendía",
+    "Se soltaba",
+    "Se enterraba",
+    "Se sacrificaba"
+   ]
+  },
+  {
+   "id": "LV27-D11",
+   "dif": "dificil",
+   "ref": "Lv 27:28",
+   "pregunta": "¿Qué no se podía hacer con una cosa consagrada a Jehová?",
+   "explicacion": "La norma incluía las tierras de la propia posesión.",
+   "verificar": [
+    {
+     "ref": "27:28",
+     "contiene": [
+      "no se venderá ni se rescatará ninguna cosa consagrada"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Venderla ni rescatarla",
+    "Mirarla ni tocarla",
+    "Contarla ni pesarla",
+    "Nombrarla ni mostrarla"
+   ]
+  },
+  {
+   "id": "LV27-D12",
+   "dif": "dificil",
+   "ref": "Lv 27:32",
+   "pregunta": "¿Bajo qué pasaban las vacas y ovejas al apartar la parte que era de Jehová?",
+   "explicacion": "Lo apartado quedaba consagrado.",
+   "verificar": [
+    {
+     "ref": "27:32",
+     "contiene": [
+      "de todo lo que pasa bajo la vara"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "vara",
+    "la vara",
+    "una vara",
+    "bajo la vara",
+    "bajo una vara"
+   ],
+   "mostrar": "Bajo la vara"
+  },
+  {
+   "id": "LV27-D13",
+   "dif": "dificil",
+   "ref": "Lv 27:33",
+   "pregunta": "¿Qué no debía mirar el dueño en el animal de su rebaño que correspondía a Jehová?",
+   "explicacion": "Tampoco debía cambiarlo por otro.",
+   "verificar": [
+    {
+     "ref": "27:33",
+     "contiene": [
+      "No mirará si es bueno o malo, ni lo cambiará"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Si era bueno o malo",
+    "Si era macho o hembra",
+    "Si era blanco o negro",
+    "Si era joven o viejo"
+   ]
+  }
+ ]
+}

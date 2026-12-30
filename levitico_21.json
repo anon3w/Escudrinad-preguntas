@@ -1,0 +1,677 @@
+{
+ "libro": "Levítico",
+ "nivel": "Levítico 21",
+ "titulo": "Normas para los sacerdotes",
+ "capitulos": [
+  21
+ ],
+ "preguntas": [
+  {
+   "id": "LV21-F01",
+   "dif": "facil",
+   "ref": "Lv 21:1",
+   "pregunta": "¿De quién eran hijos los sacerdotes a los que Moisés debía hablar?",
+   "explicacion": "Jehová les da normas propias de su oficio.",
+   "verificar": [
+    {
+     "ref": "21:1",
+     "contiene": [
+      "Habla a los sacerdotes hijos de Aarón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "aaron",
+    "de aaron"
+   ],
+   "mostrar": "Aarón"
+  },
+  {
+   "id": "LV21-F02",
+   "dif": "facil",
+   "ref": "Lv 21:2",
+   "pregunta": "Si moría, ¿por cuál de estas personas podía contaminarse un sacerdote que no fuera el sumo sacerdote?",
+   "explicacion": "Solo se le permitía por su pariente cercano.",
+   "verificar": [
+    {
+     "ref": "21:2",
+     "contiene": [
+      "o por su hijo o por su hermano"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por su hermano",
+    "Por su vecino",
+    "Por su jornalero",
+    "Por su huésped"
+   ]
+  },
+  {
+   "id": "LV21-F03",
+   "dif": "facil",
+   "ref": "Lv 21:5",
+   "pregunta": "¿Qué no debían hacerse en la cabeza los sacerdotes?",
+   "explicacion": "La norma habla también de la barba y de la carne.",
+   "verificar": [
+    {
+     "ref": "21:5",
+     "contiene": [
+      "No harán tonsura en su cabeza"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tonsura",
+    "Trenzas",
+    "Nudos",
+    "Señales"
+   ]
+  },
+  {
+   "id": "LV21-F04",
+   "dif": "facil",
+   "ref": "Lv 21:6",
+   "pregunta": "¿Qué ofrecen los sacerdotes, además de las ofrendas encendidas para Jehová?",
+   "explicacion": "Por ese servicio debían ser santos.",
+   "verificar": [
+    {
+     "ref": "21:6",
+     "contiene": [
+      "las ofrendas encendidas para Jehová y el pan de su Dios ofrecen"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El pan de su Dios",
+    "El oro del pueblo",
+    "La lana del rebaño",
+    "La miel de la tierra"
+   ]
+  },
+  {
+   "id": "LV21-F05",
+   "dif": "facil",
+   "ref": "Lv 21:6",
+   "pregunta": "¿El nombre de quién no debían profanar los sacerdotes?",
+   "explicacion": "Debían vivir apartados para él.",
+   "verificar": [
+    {
+     "ref": "21:6",
+     "contiene": [
+      "no profanarán el nombre de su Dios"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "de su dios",
+    "su dios",
+    "dios",
+    "el de su dios",
+    "de dios",
+    "el de dios",
+    "jehova",
+    "de jehova",
+    "el de jehova"
+   ],
+   "mostrar": "De su Dios"
+  },
+  {
+   "id": "LV21-F06",
+   "dif": "facil",
+   "ref": "Lv 21:8",
+   "pregunta": "¿Qué dice Jehová de sí mismo en las normas de los sacerdotes?",
+   "explicacion": "El sacerdote debía serlo también.",
+   "verificar": [
+    {
+     "ref": "21:8",
+     "contiene": [
+      "porque santo soy yo Jehová que os santifico"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que es santo",
+    "Que es celoso",
+    "Que es fuerte",
+    "Que es eterno"
+   ]
+  },
+  {
+   "id": "LV21-F07",
+   "dif": "facil",
+   "ref": "Lv 21:10",
+   "pregunta": "¿Qué fue derramado sobre el sumo sacerdote?",
+   "explicacion": "Eso lo distinguía entre sus hermanos.",
+   "verificar": [
+    {
+     "ref": "21:10",
+     "contiene": [
+      "sobre cuya cabeza fue derramado el aceite de la unción"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El aceite de la unción",
+    "La sangre del becerro",
+    "El agua de la fuente",
+    "El vino de la libación"
+   ]
+  },
+  {
+   "id": "LV21-F08",
+   "dif": "facil",
+   "ref": "Lv 21:10",
+   "pregunta": "¿Qué no debía rasgar el sumo sacerdote?",
+   "explicacion": "La norma es propia de su cargo entre sus hermanos.",
+   "verificar": [
+    {
+     "ref": "21:10",
+     "contiene": [
+      "ni rasgará sus vestidos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sus vestidos",
+    "vestidos",
+    "los vestidos",
+    "su vestido",
+    "vestido",
+    "sus vestiduras",
+    "vestiduras",
+    "las vestiduras",
+    "su ropa",
+    "ropa",
+    "la ropa"
+   ],
+   "mostrar": "Sus vestidos"
+  },
+  {
+   "id": "LV21-F09",
+   "dif": "facil",
+   "ref": "Lv 21:11",
+   "pregunta": "¿Dónde no debía entrar el sumo sacerdote?",
+   "explicacion": "Su regla era más estricta que la de los demás sacerdotes.",
+   "verificar": [
+    {
+     "ref": "21:11",
+     "contiene": [
+      "ni entrará donde haya alguna persona muerta"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Donde hubiera una persona muerta",
+    "Donde hubiera un extranjero",
+    "Donde hubiera un recién nacido",
+    "Donde hubiera un hombre pobre"
+   ]
+  },
+  {
+   "id": "LV21-F10",
+   "dif": "facil",
+   "ref": "Lv 21:12",
+   "pregunta": "¿De qué lugar no debía salir el sumo sacerdote?",
+   "explicacion": "Tampoco debía profanarlo.",
+   "verificar": [
+    {
+     "ref": "21:12",
+     "contiene": [
+      "Ni saldrá del santuario"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "del santuario",
+    "santuario",
+    "el santuario"
+   ],
+   "mostrar": "Del santuario"
+  },
+  {
+   "id": "LV21-F11",
+   "dif": "facil",
+   "ref": "Lv 21:13",
+   "pregunta": "¿Qué clase de mujer debía tomar por esposa el sumo sacerdote?",
+   "explicacion": "Su norma para casarse era distinta de la de los demás sacerdotes.",
+   "verificar": [
+    {
+     "ref": "21:13",
+     "contiene": [
+      "Tomará por esposa a una mujer virgen"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Una virgen",
+    "Una viuda",
+    "Una extranjera",
+    "Una repudiada"
+   ]
+  },
+  {
+   "id": "LV21-F12",
+   "dif": "facil",
+   "ref": "Lv 21:15",
+   "pregunta": "¿Qué declara Jehová que hace él con los sacerdotes?",
+   "explicacion": "Lo repite varias veces al dar estas normas.",
+   "verificar": [
+    {
+     "ref": "21:15",
+     "contiene": [
+      "yo Jehová soy el que los santifico"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los santifica",
+    "Los envía",
+    "Los enriquece",
+    "Los pone a prueba"
+   ]
+  },
+  {
+   "id": "LV21-F13",
+   "dif": "facil",
+   "ref": "Lv 21:17",
+   "pregunta": "¿Qué no debía hacer un varón de familia sacerdotal que tuviera algún defecto?",
+   "explicacion": "La norma valía para todas sus generaciones.",
+   "verificar": [
+    {
+     "ref": "21:17",
+     "contiene": [
+      "que tenga algún defecto, se acercará para ofrecer"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Acercarse para ofrecer",
+    "Vivir en el campamento",
+    "Tomar esposa",
+    "Hablar con Moisés"
+   ]
+  },
+  {
+   "id": "LV21-F14",
+   "dif": "facil",
+   "ref": "Lv 21:22",
+   "pregunta": "¿Qué podía hacer con lo muy santo el varón de familia sacerdotal que tenía un defecto?",
+   "explicacion": "Conservaba ese derecho de su familia.",
+   "verificar": [
+    {
+     "ref": "21:22",
+     "contiene": [
+      "de lo muy santo y de las cosas santificadas, podrá comer"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Comer de ello",
+    "Venderlo al pueblo",
+    "Llevarlo al altar",
+    "Guardarlo en su tienda"
+   ]
+  },
+  {
+   "id": "LV21-F15",
+   "dif": "facil",
+   "ref": "Lv 21:24",
+   "pregunta": "¿A quiénes, fuera de la familia sacerdotal, comunicó Moisés las normas de los sacerdotes?",
+   "explicacion": "Todo el pueblo quedó enterado.",
+   "verificar": [
+    {
+     "ref": "21:24",
+     "contiene": [
+      "a Aarón, y a sus hijos, y a todos los hijos de Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A todos los hijos de Israel",
+    "Solo a los ancianos",
+    "Solo a los levitas",
+    "A los reyes vecinos"
+   ]
+  },
+  {
+   "id": "LV21-D01",
+   "dif": "dificil",
+   "ref": "Lv 21:3",
+   "pregunta": "¿Cómo debía ser la hermana por la que un sacerdote podía contaminarse al morir ella?",
+   "explicacion": "Además debía ser cercana a él.",
+   "verificar": [
+    {
+     "ref": "21:3",
+     "contiene": [
+      "o por su hermana virgen, a él cercana, la cual no haya tenido marido"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Virgen y sin haber tenido marido",
+    "Viuda y sin haber tenido hijos",
+    "Mayor que él y casada",
+    "Menor que él y con hijos"
+   ]
+  },
+  {
+   "id": "LV21-D02",
+   "dif": "dificil",
+   "ref": "Lv 21:4",
+   "pregunta": "¿Como quién no debía contaminarse el sacerdote?",
+   "explicacion": "Haciéndolo quedaría inmundo.",
+   "verificar": [
+    {
+     "ref": "21:4",
+     "contiene": [
+      "No se contaminará como cualquier hombre de su pueblo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como cualquier hombre de su pueblo",
+    "Como los hijos de los egipcios",
+    "Como los que guardan ganado",
+    "Como los reyes de Canaán"
+   ]
+  },
+  {
+   "id": "LV21-D03",
+   "dif": "dificil",
+   "ref": "Lv 21:5",
+   "pregunta": "¿La punta de qué no debían raer los sacerdotes?",
+   "explicacion": "La misma norma protege también la cabeza y la carne.",
+   "verificar": [
+    {
+     "ref": "21:5",
+     "contiene": [
+      "ni raerán la punta de su barba"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "de la barba",
+    "barba",
+    "la barba",
+    "su barba",
+    "de su barba"
+   ],
+   "mostrar": "De la barba"
+  },
+  {
+   "id": "LV21-D04",
+   "dif": "dificil",
+   "ref": "Lv 21:5",
+   "pregunta": "¿Qué no debían hacerse los sacerdotes en la carne?",
+   "explicacion": "Es una de las señales que tenían prohibidas.",
+   "verificar": [
+    {
+     "ref": "21:5",
+     "contiene": [
+      "ni en su carne harán rasguños"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "rasgunos",
+    "rasguno",
+    "un rasguno"
+   ],
+   "mostrar": "Rasguños"
+  },
+  {
+   "id": "LV21-D05",
+   "dif": "dificil",
+   "ref": "Lv 21:7",
+   "pregunta": "¿Con cuál de estas mujeres se prohíbe casarse a todos los sacerdotes?",
+   "explicacion": "El motivo es que el sacerdote es santo a su Dios.",
+   "verificar": [
+    {
+     "ref": "21:7",
+     "contiene": [
+      "ni con mujer repudiada de su marido"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con la repudiada de su marido",
+    "Con la hija de otro sacerdote",
+    "Con la que no tiene hermanos",
+    "Con la de familia pobre"
+   ]
+  },
+  {
+   "id": "LV21-D06",
+   "dif": "dificil",
+   "ref": "Lv 21:10",
+   "pregunta": "¿Qué parte del cuerpo no debía descubrir el sumo sacerdote?",
+   "explicacion": "Había sido consagrado con el aceite de la unción.",
+   "verificar": [
+    {
+     "ref": "21:10",
+     "contiene": [
+      "no descubrirá su cabeza"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "la cabeza",
+    "cabeza",
+    "su cabeza"
+   ],
+   "mostrar": "La cabeza"
+  },
+  {
+   "id": "LV21-D07",
+   "dif": "dificil",
+   "ref": "Lv 21:10",
+   "pregunta": "¿Para llevar qué cosa fue consagrado el sumo sacerdote?",
+   "explicacion": "Eran propias de su cargo.",
+   "verificar": [
+    {
+     "ref": "21:10",
+     "contiene": [
+      "que fue consagrado para llevar las vestiduras"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las vestiduras",
+    "El arca",
+    "El incensario",
+    "Las tablas"
+   ]
+  },
+  {
+   "id": "LV21-D08",
+   "dif": "dificil",
+   "ref": "Lv 21:11",
+   "pregunta": "¿Por qué dos familiares se dice expresamente que no se contaminará el sumo sacerdote?",
+   "explicacion": "A los demás sacerdotes sí se les permitía.",
+   "verificar": [
+    {
+     "ref": "21:11",
+     "contiene": [
+      "ni por su padre ni por su madre se contaminará"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "padre madre",
+    "padre y madre",
+    "su padre su madre",
+    "su padre y su madre",
+    "por su padre ni por su madre"
+   ],
+   "mostrar": "Su padre y su madre",
+   "conjunto": true
+  },
+  {
+   "id": "LV21-D09",
+   "dif": "dificil",
+   "ref": "Lv 21:14",
+   "pregunta": "¿Qué mujer se prohíbe al sumo sacerdote pero no se nombra entre las prohibidas a los demás sacerdotes?",
+   "explicacion": "Las otras tres aparecen en las dos listas.",
+   "verificar": [
+    {
+     "ref": "21:14",
+     "contiene": [
+      "No tomará viuda, ni repudiada, ni infame ni ramera"
+     ]
+    },
+    {
+     "ref": "21:7",
+     "contiene": [
+      "Con mujer ramera o infame no se casarán, ni con mujer repudiada"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "viuda",
+    "la viuda",
+    "una viuda",
+    "las viudas"
+   ],
+   "mostrar": "La viuda"
+  },
+  {
+   "id": "LV21-D10",
+   "dif": "dificil",
+   "ref": "Lv 21:14",
+   "pregunta": "¿De dónde debía ser la esposa del sumo sacerdote?",
+   "explicacion": "No podía buscarla fuera.",
+   "verificar": [
+    {
+     "ref": "21:14",
+     "contiene": [
+      "sino tomará de su pueblo una virgen por mujer"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De su pueblo",
+    "De la casa de Moisés",
+    "De la tierra de Egipto",
+    "De la tribu de Judá"
+   ]
+  },
+  {
+   "id": "LV21-D11",
+   "dif": "dificil",
+   "ref": "Lv 21:15",
+   "pregunta": "¿Qué no debía profanar el sumo sacerdote al casarse?",
+   "explicacion": "Por eso se le indica con quién casarse.",
+   "verificar": [
+    {
+     "ref": "21:15",
+     "contiene": [
+      "para que no profane su descendencia en sus pueblos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su descendencia",
+    "Su herencia",
+    "Su corona",
+    "Su mesa"
+   ]
+  },
+  {
+   "id": "LV21-D12",
+   "dif": "dificil",
+   "ref": "Lv 21:19",
+   "pregunta": "¿Qué defecto se menciona junto a la quebradura de pie?",
+   "explicacion": "Ambos impedían acercarse para ofrecer.",
+   "verificar": [
+    {
+     "ref": "21:19",
+     "contiene": [
+      "que tenga quebradura de pie o rotura de mano"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Rotura de mano",
+    "Rotura de costilla",
+    "Rotura de hombro",
+    "Rotura de diente"
+   ]
+  },
+  {
+   "id": "LV21-D13",
+   "dif": "dificil",
+   "ref": "Lv 21:20",
+   "pregunta": "¿Cuál de estas condiciones está en la lista de defectos de los descendientes de Aarón?",
+   "explicacion": "La lista reúne varios defectos del cuerpo.",
+   "verificar": [
+    {
+     "ref": "21:20",
+     "contiene": [
+      "o que tenga nube en el ojo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tener una nube en el ojo",
+    "Ser sordo de un oído",
+    "Ser tardo en el habla",
+    "Tener el cabello cano"
+   ]
+  },
+  {
+   "id": "LV21-D14",
+   "dif": "dificil",
+   "ref": "Lv 21:23",
+   "pregunta": "¿Tras qué no debía acercarse el varón de familia sacerdotal que tenía un defecto?",
+   "explicacion": "Así no se profanaría el santuario.",
+   "verificar": [
+    {
+     "ref": "21:23",
+     "contiene": [
+      "Pero no se acercará tras el velo, ni se acercará al altar"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tras el velo",
+    "velo",
+    "el velo",
+    "al velo",
+    "detras del velo",
+    "detras el velo",
+    "a tras el velo"
+   ],
+   "mostrar": "Tras el velo"
+  }
+ ]
+}

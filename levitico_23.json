@@ -1,0 +1,970 @@
+{
+ "libro": "Levítico",
+ "nivel": "Levítico 23",
+ "titulo": "Las fiestas solemnes",
+ "capitulos": [
+  23
+ ],
+ "preguntas": [
+  {
+   "id": "LV23-F01",
+   "dif": "facil",
+   "ref": "Lv 23:3",
+   "pregunta": "¿Cuántos días de la semana se trabajará?",
+   "explicacion": "La norma de la semana va antes que las fiestas anuales.",
+   "verificar": [
+    {
+     "ref": "23:3",
+     "contiene": [
+      "Seis días se trabajará"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "seis",
+    "6",
+    "seis dias",
+    "6 dias"
+   ],
+   "mostrar": "Seis"
+  },
+  {
+   "id": "LV23-F02",
+   "dif": "facil",
+   "ref": "Lv 23:3",
+   "pregunta": "¿Qué clase de día es el séptimo de la semana?",
+   "explicacion": "Se guarda en cualquier lugar donde habiten.",
+   "verificar": [
+    {
+     "ref": "23:3",
+     "contiene": [
+      "mas el séptimo día será de reposo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De reposo",
+    "De ayuno",
+    "De mercado",
+    "De siega"
+   ]
+  },
+  {
+   "id": "LV23-F03",
+   "dif": "facil",
+   "ref": "Lv 23:5",
+   "pregunta": "¿Qué se celebra a los catorce días del mes primero?",
+   "explicacion": "Abre las fiestas del año.",
+   "verificar": [
+    {
+     "ref": "23:5",
+     "contiene": [
+      "a los catorce del mes, entre las dos tardes, pascua es de Jehová"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "la pascua",
+    "pascua",
+    "la pascua de jehova",
+    "pascua de jehova"
+   ],
+   "mostrar": "La pascua"
+  },
+  {
+   "id": "LV23-F04",
+   "dif": "facil",
+   "ref": "Lv 23:6",
+   "pregunta": "¿Cuántos días se comían panes sin levadura en la fiesta de ese nombre?",
+   "explicacion": "La fiesta empieza en el mes primero.",
+   "verificar": [
+    {
+     "ref": "23:6",
+     "contiene": [
+      "siete días comeréis panes sin levadura"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "siete",
+    "7",
+    "siete dias",
+    "7 dias"
+   ],
+   "mostrar": "Siete"
+  },
+  {
+   "id": "LV23-F05",
+   "dif": "facil",
+   "ref": "Lv 23:10",
+   "pregunta": "¿A quién se debía llevar la gavilla de los primeros frutos de la siega?",
+   "explicacion": "Era la primicia de la mies.",
+   "verificar": [
+    {
+     "ref": "23:10",
+     "contiene": [
+      "traeréis al sacerdote una gavilla por primicia"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "al sacerdote",
+    "sacerdote",
+    "el sacerdote",
+    "a un sacerdote"
+   ],
+   "mostrar": "Al sacerdote"
+  },
+  {
+   "id": "LV23-F06",
+   "dif": "facil",
+   "ref": "Lv 23:11",
+   "pregunta": "¿Qué se hacía con la gavilla de las primicias delante de Jehová?",
+   "explicacion": "Así el pueblo sería acepto.",
+   "verificar": [
+    {
+     "ref": "23:11",
+     "contiene": [
+      "el sacerdote mecerá la gavilla delante de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Mecerla",
+    "Quemarla",
+    "Enterrarla",
+    "Desgranarla"
+   ]
+  },
+  {
+   "id": "LV23-F07",
+   "dif": "facil",
+   "ref": "Lv 23:16",
+   "pregunta": "¿Cuántos días se contaban desde la ofrenda de la gavilla hasta la del nuevo grano?",
+   "explicacion": "Es el plazo que separa las dos ofrendas de la cosecha.",
+   "verificar": [
+    {
+     "ref": "23:16",
+     "contiene": [
+      "contaréis cincuenta días; entonces ofreceréis el nuevo grano a Jehová"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cincuenta",
+    "50",
+    "cincuenta dias",
+    "50 dias"
+   ],
+   "mostrar": "Cincuenta"
+  },
+  {
+   "id": "LV23-F08",
+   "dif": "facil",
+   "ref": "Lv 23:17",
+   "pregunta": "¿Cuántos panes se traían de las habitaciones al ofrecer el nuevo grano?",
+   "explicacion": "Eran primicias para Jehová.",
+   "verificar": [
+    {
+     "ref": "23:17",
+     "contiene": [
+      "De vuestras habitaciones traeréis dos panes"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "dos",
+    "2",
+    "dos panes",
+    "2 panes"
+   ],
+   "mostrar": "Dos"
+  },
+  {
+   "id": "LV23-F09",
+   "dif": "facil",
+   "ref": "Lv 23:21",
+   "pregunta": "¿Qué no se debía hacer el día en que se ofrecía el nuevo grano?",
+   "explicacion": "Es un estatuto perpetuo.",
+   "verificar": [
+    {
+     "ref": "23:21",
+     "contiene": [
+      "convocaréis en este mismo día santa convocación; ningún trabajo de siervos haréis"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Trabajo de siervos",
+    "Holocausto de corderos",
+    "Ofrenda de panes",
+    "Reunión del pueblo"
+   ]
+  },
+  {
+   "id": "LV23-F10",
+   "dif": "facil",
+   "ref": "Lv 23:22",
+   "pregunta": "¿Para quiénes se debía dejar lo que no se segaba ni se espigaba?",
+   "explicacion": "La cosecha debía alcanzar también a otros.",
+   "verificar": [
+    {
+     "ref": "23:22",
+     "contiene": [
+      "para el pobre y para el extranjero la dejarás"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "pobre extranjero",
+    "pobre y extranjero",
+    "el pobre el extranjero",
+    "el pobre y el extranjero",
+    "para el pobre y para el extranjero",
+    "pobres extranjeros",
+    "pobres y extranjeros",
+    "los pobres los extranjeros",
+    "los pobres y los extranjeros"
+   ],
+   "mostrar": "Para el pobre y el extranjero",
+   "conjunto": true
+  },
+  {
+   "id": "LV23-F11",
+   "dif": "facil",
+   "ref": "Lv 23:24",
+   "pregunta": "¿Al son de qué se hace la conmemoración del primer día del mes séptimo?",
+   "explicacion": "Es también día de reposo.",
+   "verificar": [
+    {
+     "ref": "23:24",
+     "contiene": [
+      "una conmemoración al son de trompetas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "de trompetas",
+    "trompetas",
+    "trompeta",
+    "las trompetas",
+    "de las trompetas",
+    "de trompeta"
+   ],
+   "mostrar": "De trompetas"
+  },
+  {
+   "id": "LV23-F12",
+   "dif": "facil",
+   "ref": "Lv 23:27",
+   "pregunta": "¿A cuántos días del mes séptimo es el día de expiación?",
+   "explicacion": "Cae entre otras dos fiestas del mismo mes.",
+   "verificar": [
+    {
+     "ref": "23:27",
+     "contiene": [
+      "A los diez días de este mes séptimo será el día de expiación"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "diez",
+    "10",
+    "a los diez",
+    "a los diez dias",
+    "diez dias",
+    "el diez",
+    "el dia diez",
+    "10 dias",
+    "decimo",
+    "el decimo dia"
+   ],
+   "mostrar": "A los diez"
+  },
+  {
+   "id": "LV23-F13",
+   "dif": "facil",
+   "ref": "Lv 23:27",
+   "pregunta": "¿Qué debían hacer con sus almas los hijos de Israel en el día de expiación?",
+   "explicacion": "Quien no lo hiciera sería cortado de su pueblo.",
+   "verificar": [
+    {
+     "ref": "23:27",
+     "contiene": [
+      "tendréis santa convocación, y afligiréis vuestras almas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Afligirlas",
+    "Alegrarlas",
+    "Aconsejarlas",
+    "Contarlas"
+   ]
+  },
+  {
+   "id": "LV23-F14",
+   "dif": "facil",
+   "ref": "Lv 23:28",
+   "pregunta": "¿Para qué es el día de expiación?",
+   "explicacion": "Por eso se deja todo trabajo.",
+   "verificar": [
+    {
+     "ref": "23:28",
+     "contiene": [
+      "es día de expiación, para reconciliaros delante de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para reconciliarse delante de Jehová",
+    "Para bendecir la siega",
+    "Para recordar la creación",
+    "Para elegir a los sacerdotes"
+   ]
+  },
+  {
+   "id": "LV23-F15",
+   "dif": "facil",
+   "ref": "Lv 23:34",
+   "pregunta": "¿Cómo se llama la fiesta que comienza a los quince días del mes séptimo?",
+   "explicacion": "Es la última fiesta de la lista.",
+   "verificar": [
+    {
+     "ref": "23:34",
+     "contiene": [
+      "será la fiesta solemne de los tabernáculos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tabernaculos",
+    "los tabernaculos",
+    "de los tabernaculos",
+    "fiesta de los tabernaculos",
+    "la fiesta de los tabernaculos",
+    "fiesta solemne de los tabernaculos",
+    "la fiesta solemne de los tabernaculos",
+    "fiesta de tabernaculos"
+   ],
+   "mostrar": "De los tabernáculos"
+  },
+  {
+   "id": "LV23-F16",
+   "dif": "facil",
+   "ref": "Lv 23:39",
+   "pregunta": "¿Qué se había recogido ya al celebrar la fiesta de los tabernáculos?",
+   "explicacion": "Era tiempo de alegrarse.",
+   "verificar": [
+    {
+     "ref": "23:39",
+     "contiene": [
+      "cuando hayáis recogido el fruto de la tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El fruto de la tierra",
+    "El maná del desierto",
+    "El tributo del templo",
+    "El botín de la guerra"
+   ]
+  },
+  {
+   "id": "LV23-F17",
+   "dif": "facil",
+   "ref": "Lv 23:40",
+   "pregunta": "¿Qué harían delante de Jehová en la fiesta de los tabernáculos?",
+   "explicacion": "La alegría duraba toda la fiesta.",
+   "verificar": [
+    {
+     "ref": "23:40",
+     "contiene": [
+      "os regocijaréis delante de Jehová vuestro Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Regocijarse",
+    "Raparse",
+    "Ayunar",
+    "Hacer luto"
+   ]
+  },
+  {
+   "id": "LV23-F18",
+   "dif": "facil",
+   "ref": "Lv 23:40",
+   "pregunta": "Además de los árboles frondosos, ¿de qué árboles se nombran ramas para la fiesta de los tabernáculos?",
+   "explicacion": "Se tomaban el primer día.",
+   "verificar": [
+    {
+     "ref": "23:40",
+     "contiene": [
+      "ramas de palmeras, ramas de árboles frondosos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De palmeras",
+    "De cedros",
+    "De higueras",
+    "De encinas"
+   ]
+  },
+  {
+   "id": "LV23-F19",
+   "dif": "facil",
+   "ref": "Lv 23:41",
+   "pregunta": "¿Cada cuánto se debía celebrar la fiesta de los tabernáculos?",
+   "explicacion": "Es estatuto perpetuo.",
+   "verificar": [
+    {
+     "ref": "23:41",
+     "contiene": [
+      "le haréis fiesta a Jehová por siete días cada año"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cada año",
+    "Cada mes",
+    "Cada tres años",
+    "Cada diez años"
+   ]
+  },
+  {
+   "id": "LV23-F20",
+   "dif": "facil",
+   "ref": "Lv 23:43",
+   "pregunta": "¿Cuándo hizo Jehová habitar en tabernáculos a los hijos de Israel?",
+   "explicacion": "La fiesta de los tabernáculos lo recuerda.",
+   "verificar": [
+    {
+     "ref": "23:43",
+     "contiene": [
+      "cuando los saqué de la tierra de Egipto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cuando los sacó de Egipto",
+    "Cuando los llevó a Egipto",
+    "Cuando los libró del diluvio",
+    "Cuando los contó en Canaán"
+   ]
+  },
+  {
+   "id": "LV23-F21",
+   "dif": "facil",
+   "ref": "Lv 23:44",
+   "pregunta": "¿Quién habló a los hijos de Israel sobre las fiestas solemnes de Jehová?",
+   "explicacion": "Había recibido de Jehová todas las instrucciones.",
+   "verificar": [
+    {
+     "ref": "23:44",
+     "contiene": [
+      "Así habló Moisés a los hijos de Israel"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "moises"
+   ],
+   "mostrar": "Moisés"
+  },
+  {
+   "id": "LV23-D01",
+   "dif": "dificil",
+   "ref": "Lv 23:5",
+   "pregunta": "¿En qué momento del día es la pascua de Jehová?",
+   "explicacion": "El texto señala también el mes y el día.",
+   "verificar": [
+    {
+     "ref": "23:5",
+     "contiene": [
+      "entre las dos tardes, pascua es de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Entre las dos tardes",
+    "Al salir el sol",
+    "A la hora sexta",
+    "Al canto del gallo"
+   ]
+  },
+  {
+   "id": "LV23-D02",
+   "dif": "dificil",
+   "ref": "Lv 23:6",
+   "pregunta": "¿A cuántos días del mes primero es la fiesta de los panes sin levadura?",
+   "explicacion": "Sigue muy de cerca a la pascua.",
+   "verificar": [
+    {
+     "ref": "23:6",
+     "contiene": [
+      "a los quince días de este mes es la fiesta solemne de los panes sin levadura"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "quince",
+    "15",
+    "a los quince",
+    "a los quince dias",
+    "quince dias",
+    "el quince",
+    "el dia quince",
+    "15 dias"
+   ],
+   "mostrar": "A los quince"
+  },
+  {
+   "id": "LV23-D03",
+   "dif": "dificil",
+   "ref": "Lv 23:7-8",
+   "pregunta": "¿Qué días de la fiesta de los panes sin levadura son de santa convocación?",
+   "explicacion": "En ellos no se hace trabajo de siervos.",
+   "verificar": [
+    {
+     "ref": "23:7-8",
+     "contiene": [
+      "El primer día tendréis santa convocación",
+      "el séptimo día será santa convocación"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El primero y el séptimo",
+    "El primero y el octavo",
+    "El segundo y el sexto",
+    "El tercero y el quinto"
+   ]
+  },
+  {
+   "id": "LV23-D04",
+   "dif": "dificil",
+   "ref": "Lv 23:10",
+   "pregunta": "¿Cuándo debían comenzar los israelitas a traer la gavilla de primicias?",
+   "explicacion": "La orden miraba al futuro.",
+   "verificar": [
+    {
+     "ref": "23:10",
+     "contiene": [
+      "Cuando hayáis entrado en la tierra que yo os doy, y seguéis su mies"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al entrar en la tierra y segar su mies",
+    "Al cruzar el mar y levantar un altar",
+    "Al salir de Egipto y contar el pueblo",
+    "Al llegar al Sinaí y recibir la ley"
+   ]
+  },
+  {
+   "id": "LV23-D05",
+   "dif": "dificil",
+   "ref": "Lv 23:11",
+   "pregunta": "¿Qué día se presentaba delante de Jehová la gavilla de primicias?",
+   "explicacion": "Desde ese día empezaba una cuenta.",
+   "verificar": [
+    {
+     "ref": "23:11",
+     "contiene": [
+      "el día siguiente del día de reposo la mecerá"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El siguiente al día de reposo",
+    "El anterior al día de reposo",
+    "El primero del mes séptimo",
+    "El décimo del mes primero"
+   ]
+  },
+  {
+   "id": "LV23-D06",
+   "dif": "dificil",
+   "ref": "Lv 23:12",
+   "pregunta": "¿Qué animal se ofrecía en holocausto el día de la gavilla de primicias?",
+   "explicacion": "Debía estar sin defecto.",
+   "verificar": [
+    {
+     "ref": "23:12",
+     "contiene": [
+      "el día que ofrezcáis la gavilla, ofreceréis un cordero de un año"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un cordero de un año",
+    "Un becerro de la vacada",
+    "Un carnero de dos años",
+    "Un macho cabrío"
+   ]
+  },
+  {
+   "id": "LV23-D07",
+   "dif": "dificil",
+   "ref": "Lv 23:13",
+   "pregunta": "¿Con qué se amasaba la flor de harina ofrecida el día de la gavilla?",
+   "explicacion": "Acompañaba al holocausto.",
+   "verificar": [
+    {
+     "ref": "23:13",
+     "contiene": [
+      "flor de harina amasada con aceite"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "con aceite",
+    "aceite"
+   ],
+   "mostrar": "Con aceite"
+  },
+  {
+   "id": "LV23-D08",
+   "dif": "dificil",
+   "ref": "Lv 23:13",
+   "pregunta": "¿De qué era la libación ofrecida el día de la gavilla?",
+   "explicacion": "La medida era la cuarta parte de un hin.",
+   "verificar": [
+    {
+     "ref": "23:13",
+     "contiene": [
+      "su libación será de vino"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "de vino",
+    "vino"
+   ],
+   "mostrar": "De vino"
+  },
+  {
+   "id": "LV23-D09",
+   "dif": "dificil",
+   "ref": "Lv 23:14",
+   "pregunta": "Además del grano tostado y la espiga fresca, ¿qué no podían comer hasta el día de la ofrenda de la gavilla?",
+   "explicacion": "Primero se daba a Jehová lo suyo.",
+   "verificar": [
+    {
+     "ref": "23:14",
+     "contiene": [
+      "No comeréis pan, ni grano tostado, ni espiga fresca"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "pan",
+    "el pan"
+   ],
+   "mostrar": "Pan"
+  },
+  {
+   "id": "LV23-D10",
+   "dif": "dificil",
+   "ref": "Lv 23:17",
+   "pregunta": "¿Cómo se cocían los panes que se traían al ofrecer el nuevo grano?",
+   "explicacion": "Se hacían de flor de harina.",
+   "verificar": [
+    {
+     "ref": "23:17",
+     "contiene": [
+      "cocidos con levadura, como primicias para Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con levadura",
+    "Sin levadura",
+    "Con miel",
+    "Con aceite"
+   ]
+  },
+  {
+   "id": "LV23-D11",
+   "dif": "dificil",
+   "ref": "Lv 23:18",
+   "pregunta": "Al ofrecer el nuevo grano, ¿qué animales se daban en holocausto además de siete corderos y un becerro?",
+   "explicacion": "Iban con su ofrenda y sus libaciones.",
+   "verificar": [
+    {
+     "ref": "23:18",
+     "contiene": [
+      "un becerro de la vacada, y dos carneros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Dos carneros",
+    "Dos vacas",
+    "Dos tórtolas",
+    "Dos cabras"
+   ]
+  },
+  {
+   "id": "LV23-D12",
+   "dif": "dificil",
+   "ref": "Lv 23:19",
+   "pregunta": "Al ofrecer el nuevo grano, ¿qué animal se daba por expiación?",
+   "explicacion": "Era aparte del holocausto.",
+   "verificar": [
+    {
+     "ref": "23:19",
+     "contiene": [
+      "Ofreceréis además un macho cabrío por expiación"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un macho cabrío",
+    "Una vaca",
+    "Una oveja",
+    "Un palomino"
+   ]
+  },
+  {
+   "id": "LV23-D13",
+   "dif": "dificil",
+   "ref": "Lv 23:20",
+   "pregunta": "¿Para quién eran cosa sagrada el pan de las primicias y los dos corderos de paz?",
+   "explicacion": "Antes se presentaban delante de Jehová.",
+   "verificar": [
+    {
+     "ref": "23:20",
+     "contiene": [
+      "serán cosa sagrada a Jehová para el sacerdote"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para el sacerdote",
+    "Para el jefe de la tribu",
+    "Para el que los traía",
+    "Para el hijo mayor"
+   ]
+  },
+  {
+   "id": "LV23-D14",
+   "dif": "dificil",
+   "ref": "Lv 23:22",
+   "pregunta": "¿Hasta dónde no debían segar la mies de su tierra?",
+   "explicacion": "Tampoco debían espigar lo que quedara.",
+   "verificar": [
+    {
+     "ref": "23:22",
+     "contiene": [
+      "no segaréis hasta el último rincón de ella"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hasta el último rincón",
+    "Hasta el monte cercano",
+    "Hasta el primer surco",
+    "Hasta el pozo del campo"
+   ]
+  },
+  {
+   "id": "LV23-D15",
+   "dif": "dificil",
+   "ref": "Lv 23:30",
+   "pregunta": "¿Qué haría Jehová con la persona que trabajara en el día de expiación?",
+   "explicacion": "Ese día era de reposo total.",
+   "verificar": [
+    {
+     "ref": "23:30",
+     "contiene": [
+      "yo destruiré a la tal persona de entre su pueblo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Destruirla de entre su pueblo",
+    "Entregarla a los extranjeros",
+    "Quitarle su ganado",
+    "Herirla con lepra"
+   ]
+  },
+  {
+   "id": "LV23-D16",
+   "dif": "dificil",
+   "ref": "Lv 23:32",
+   "pregunta": "¿A cuántos días del mes comienza a guardarse el reposo del día de expiación?",
+   "explicacion": "Se empieza la víspera.",
+   "verificar": [
+    {
+     "ref": "23:32",
+     "contiene": [
+      "comenzando a los nueve días del mes en la tarde"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "nueve",
+    "9",
+    "a los nueve",
+    "a los nueve dias",
+    "nueve dias",
+    "el nueve",
+    "el dia nueve",
+    "9 dias"
+   ],
+   "mostrar": "A los nueve"
+  },
+  {
+   "id": "LV23-D17",
+   "dif": "dificil",
+   "ref": "Lv 23:32",
+   "pregunta": "¿Entre qué momentos se guarda el reposo del día de expiación?",
+   "explicacion": "Queda fijado el principio y el final.",
+   "verificar": [
+    {
+     "ref": "23:32",
+     "contiene": [
+      "de tarde a tarde guardaréis vuestro reposo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De tarde a tarde",
+    "De mañana a mañana",
+    "De mañana a tarde",
+    "De medianoche a medianoche"
+   ]
+  },
+  {
+   "id": "LV23-D18",
+   "dif": "dificil",
+   "ref": "Lv 23:35-36",
+   "pregunta": "¿Qué días de la fiesta de los tabernáculos son de santa convocación?",
+   "explicacion": "En ambos se deja el trabajo de siervos.",
+   "verificar": [
+    {
+     "ref": "23:35-36",
+     "contiene": [
+      "El primer día habrá santa convocación",
+      "el octavo día tendréis santa convocación"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El primero y el octavo",
+    "El primero y el séptimo",
+    "El segundo y el noveno",
+    "El cuarto y el sexto"
+   ]
+  },
+  {
+   "id": "LV23-D19",
+   "dif": "dificil",
+   "ref": "Lv 23:40",
+   "pregunta": "¿Qué árboles de los arroyos se tomaban para la fiesta de los tabernáculos?",
+   "explicacion": "Se unían a las ramas de otros árboles.",
+   "verificar": [
+    {
+     "ref": "23:40",
+     "contiene": [
+      "sauces de los arroyos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sauces",
+    "los sauces",
+    "sauce",
+    "el sauce"
+   ],
+   "mostrar": "Sauces"
+  },
+  {
+   "id": "LV23-D20",
+   "dif": "dificil",
+   "ref": "Lv 23:42",
+   "pregunta": "¿Quién debía habitar en tabernáculos durante la fiesta de ese nombre?",
+   "explicacion": "Lo harían mientras durase la fiesta.",
+   "verificar": [
+    {
+     "ref": "23:42",
+     "contiene": [
+      "todo natural de Israel habitará en tabernáculos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Todo natural de Israel",
+    "Solo los sacerdotes",
+    "Solo los primogénitos",
+    "Todo extranjero de paso"
+   ]
+  },
+  {
+   "id": "LV23-D21",
+   "dif": "dificil",
+   "ref": "Lv 23:43",
+   "pregunta": "¿Quiénes debían aprender algo de la costumbre de habitar en tabernáculos?",
+   "explicacion": "La fiesta mantenía vivo un recuerdo.",
+   "verificar": [
+    {
+     "ref": "23:43",
+     "contiene": [
+      "para que sepan vuestros descendientes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los descendientes de Israel",
+    "Los reyes de Canaán",
+    "Los sabios de Egipto",
+    "Los ancianos de Moab"
+   ]
+  }
+ ]
+}

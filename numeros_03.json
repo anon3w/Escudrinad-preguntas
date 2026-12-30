@@ -1,0 +1,639 @@
+{
+ "libro": "Números",
+ "nivel": "Números 3",
+ "titulo": "Los hijos de Aarón y el servicio del santuario",
+ "capitulos": [
+  3
+ ],
+ "preguntas": [
+  {
+   "id": "NM03-F01",
+   "dif": "facil",
+   "ref": "Nm 3:2",
+   "pregunta": "¿Cómo se llamaba el primogénito de Aarón?",
+   "explicacion": "Tuvo tres hermanos.",
+   "verificar": [
+    {
+     "ref": "3:2",
+     "contiene": [
+      "Nadab el primogénito"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "nadab"
+   ],
+   "mostrar": "Nadab"
+  },
+  {
+   "id": "NM03-F02",
+   "dif": "facil",
+   "ref": "Nm 3:4",
+   "pregunta": "¿Qué ofrecieron delante de Jehová los dos hijos de Aarón que murieron en Sinaí?",
+   "explicacion": "El hecho ocurrió en el desierto.",
+   "verificar": [
+    {
+     "ref": "3:4",
+     "contiene": [
+      "murieron delante de Jehová cuando ofrecieron fuego extraño"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Fuego extraño",
+    "Pan leudado",
+    "Un cordero con defecto",
+    "Incienso robado"
+   ]
+  },
+  {
+   "id": "NM03-F03",
+   "dif": "facil",
+   "ref": "Nm 3:4",
+   "pregunta": "¿Qué dos hijos de Aarón ejercieron el sacerdocio delante de su padre?",
+   "explicacion": "Sus otros dos hermanos habían muerto.",
+   "verificar": [
+    {
+     "ref": "3:4",
+     "contiene": [
+      "Eleazar e Itamar ejercieron el sacerdocio delante de Aarón su padre"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "eleazar itamar",
+    "eleazar e itamar",
+    "eleazar y itamar"
+   ],
+   "mostrar": "Eleazar e Itamar",
+   "conjunto": true
+  },
+  {
+   "id": "NM03-F04",
+   "dif": "facil",
+   "ref": "Nm 3:6",
+   "pregunta": "¿Qué tribu debía servir al sacerdote Aarón?",
+   "explicacion": "También ministraría en el tabernáculo.",
+   "verificar": [
+    {
+     "ref": "3:6",
+     "contiene": [
+      "Haz que se acerque la tribu de Leví, y hazla estar delante del sacerdote Aarón, para que le sirvan"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "levi",
+    "la de levi",
+    "tribu de levi",
+    "la tribu de levi",
+    "los levitas",
+    "levitas"
+   ],
+   "mostrar": "Leví"
+  },
+  {
+   "id": "NM03-F05",
+   "dif": "facil",
+   "ref": "Nm 3:12",
+   "pregunta": "¿En lugar de quiénes tomó Jehová a los levitas?",
+   "explicacion": "Declaró que los levitas serían suyos.",
+   "verificar": [
+    {
+     "ref": "3:12",
+     "contiene": [
+      "he tomado a los levitas de entre los hijos de Israel en lugar de todos los primogénitos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De los primogénitos de Israel",
+    "De los ancianos de Israel",
+    "De los príncipes de las tribus",
+    "De los hombres de guerra"
+   ]
+  },
+  {
+   "id": "NM03-F06",
+   "dif": "facil",
+   "ref": "Nm 3:13",
+   "pregunta": "¿En qué tierra hizo morir Jehová a todos los primogénitos?",
+   "explicacion": "Desde aquel día santificó para sí a los de Israel.",
+   "verificar": [
+    {
+     "ref": "3:13",
+     "contiene": [
+      "hice morir a todos los primogénitos en la tierra de Egipto"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "egipto",
+    "en egipto",
+    "la de egipto",
+    "tierra de egipto",
+    "la tierra de egipto",
+    "en la tierra de egipto"
+   ],
+   "mostrar": "Egipto"
+  },
+  {
+   "id": "NM03-F07",
+   "dif": "facil",
+   "ref": "Nm 3:15",
+   "pregunta": "¿Desde qué edad mandó Jehová contar a los varones de los hijos de Leví?",
+   "explicacion": "Moisés los contó como le fue mandado.",
+   "verificar": [
+    {
+     "ref": "3:15",
+     "contiene": [
+      "contarás todos los varones de un mes arriba"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Desde un mes",
+    "Desde los ocho días",
+    "Desde los cinco años",
+    "Desde los veinte años"
+   ]
+  },
+  {
+   "id": "NM03-F08",
+   "dif": "facil",
+   "ref": "Nm 3:23",
+   "pregunta": "¿A qué lado del tabernáculo acampaban las familias de Gersón?",
+   "explicacion": "Estaban a espaldas del tabernáculo.",
+   "verificar": [
+    {
+     "ref": "3:23",
+     "contiene": [
+      "acamparán a espaldas del tabernáculo, al occidente"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al occidente",
+    "Al oriente",
+    "Al norte",
+    "Al sur"
+   ]
+  },
+  {
+   "id": "NM03-F09",
+   "dif": "facil",
+   "ref": "Nm 3:25-26",
+   "pregunta": "¿Qué estaba a cargo de los hijos de Gersón?",
+   "explicacion": "También cuidaban de la cubierta.",
+   "verificar": [
+    {
+     "ref": "3:25-26",
+     "contiene": [
+      "el tabernáculo, la tienda y su cubierta",
+      "las cortinas del atrio"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La tienda y las cortinas",
+    "El candelero y los altares",
+    "Las tablas y las barras",
+    "Las columnas y las basas"
+   ]
+  },
+  {
+   "id": "NM03-F10",
+   "dif": "facil",
+   "ref": "Nm 3:31",
+   "pregunta": "¿A cargo de quiénes estaban el arca y la mesa?",
+   "explicacion": "También cuidaban de otros utensilios del santuario.",
+   "verificar": [
+    {
+     "ref": "3:31",
+     "contiene": [
+      "A cargo de ellos estarán el arca, la mesa"
+     ]
+    },
+    {
+     "ref": "3:29",
+     "contiene": [
+      "Las familias de los hijos de Coat"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De los hijos de Coat",
+    "De los hijos de Gersón",
+    "De los hijos de Merari",
+    "De los hijos de Judá"
+   ]
+  },
+  {
+   "id": "NM03-F11",
+   "dif": "facil",
+   "ref": "Nm 3:36",
+   "pregunta": "¿Quiénes custodiaban las tablas del tabernáculo y sus barras?",
+   "explicacion": "Cuidaban también de todos sus enseres.",
+   "verificar": [
+    {
+     "ref": "3:36",
+     "contiene": [
+      "A cargo de los hijos de Merari estará la custodia de las tablas del tabernáculo, sus barras"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los hijos de Merari",
+    "Los hijos de Coat",
+    "Los hijos de Gersón",
+    "Los hijos de Rubén"
+   ]
+  },
+  {
+   "id": "NM03-F12",
+   "dif": "facil",
+   "ref": "Nm 3:38",
+   "pregunta": "¿Quiénes acampaban al oriente, delante del tabernáculo?",
+   "explicacion": "Tenían la guarda del santuario en lugar de los hijos de Israel.",
+   "verificar": [
+    {
+     "ref": "3:38",
+     "contiene": [
+      "delante del tabernáculo de reunión al este, serán Moisés y Aarón y sus hijos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Moisés, Aarón y sus hijos",
+    "Las familias de Gersón",
+    "Las familias de Coat",
+    "Las familias de Merari"
+   ]
+  },
+  {
+   "id": "NM03-F13",
+   "dif": "facil",
+   "ref": "Nm 3:39",
+   "pregunta": "¿Cuántos fueron en total los levitas contados?",
+   "explicacion": "La cuenta incluía a los niños pequeños.",
+   "verificar": [
+    {
+     "ref": "3:39",
+     "contiene": [
+      "todos los varones de un mes arriba, fueron veintidós mil"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "22.000",
+    "12.000",
+    "32.000",
+    "40.000"
+   ]
+  },
+  {
+   "id": "NM03-F14",
+   "dif": "facil",
+   "ref": "Nm 3:47",
+   "pregunta": "¿Cuántos siclos por cabeza se tomaron por los primogénitos que excedían a los levitas?",
+   "explicacion": "Se usó como medida el siclo del santuario.",
+   "verificar": [
+    {
+     "ref": "3:47",
+     "contiene": [
+      "tomarás cinco siclos por cabeza"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cinco",
+    "5",
+    "cinco siclos",
+    "5 siclos"
+   ],
+   "mostrar": "Cinco"
+  },
+  {
+   "id": "NM03-F15",
+   "dif": "facil",
+   "ref": "Nm 3:51",
+   "pregunta": "¿A quiénes dio Moisés el dinero de los rescates?",
+   "explicacion": "Así lo había mandado Jehová.",
+   "verificar": [
+    {
+     "ref": "3:51",
+     "contiene": [
+      "Moisés dio el dinero de los rescates a Aarón y a sus hijos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A Aarón y a sus hijos",
+    "A los jefes de las tribus",
+    "A los hijos de Merari",
+    "A las viudas y los huérfanos"
+   ]
+  },
+  {
+   "id": "NM03-D01",
+   "dif": "dificil",
+   "ref": "Nm 3:4",
+   "pregunta": "¿Qué se dice de los dos hijos de Aarón que murieron delante de Jehová?",
+   "explicacion": "Sus otros dos hermanos siguieron en el sacerdocio.",
+   "verificar": [
+    {
+     "ref": "3:4",
+     "contiene": [
+      "y no tuvieron hijos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que no tuvieron hijos",
+    "Que eran los menores",
+    "Que no habían sido ungidos",
+    "Que servían a otros dioses"
+   ]
+  },
+  {
+   "id": "NM03-D02",
+   "dif": "dificil",
+   "ref": "Nm 3:18",
+   "pregunta": "¿Qué hijo de Leví tuvo por hijos a Libni y Simei?",
+   "explicacion": "De cada uno de los dos salió una familia.",
+   "verificar": [
+    {
+     "ref": "3:18",
+     "contiene": [
+      "los nombres de los hijos de Gersón por sus familias son estos: Libni y Simei"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "gerson"
+   ],
+   "mostrar": "Gersón"
+  },
+  {
+   "id": "NM03-D03",
+   "dif": "dificil",
+   "ref": "Nm 3:19",
+   "pregunta": "¿Quién de estos era hijo de Coat?",
+   "explicacion": "Coat tuvo cuatro hijos.",
+   "verificar": [
+    {
+     "ref": "3:19",
+     "contiene": [
+      "Los hijos de Coat por sus familias son: Amram, Izhar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Izhar",
+    "Libni",
+    "Musi",
+    "Itamar"
+   ]
+  },
+  {
+   "id": "NM03-D04",
+   "dif": "dificil",
+   "ref": "Nm 3:20",
+   "pregunta": "¿Qué hijo de Leví tuvo por hijos a Mahli y Musi?",
+   "explicacion": "De cada uno de los dos salió una familia.",
+   "verificar": [
+    {
+     "ref": "3:20",
+     "contiene": [
+      "los hijos de Merari por sus familias: Mahli y Musi"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "merari"
+   ],
+   "mostrar": "Merari"
+  },
+  {
+   "id": "NM03-D05",
+   "dif": "dificil",
+   "ref": "Nm 3:24",
+   "pregunta": "¿De qué linaje era jefe Eliasaf hijo de Lael?",
+   "explicacion": "Cada linaje de los levitas tenía su propio jefe.",
+   "verificar": [
+    {
+     "ref": "3:24",
+     "contiene": [
+      "el jefe del linaje de los gersonitas, Eliasaf hijo de Lael"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Del de Gersón",
+    "Del de Coat",
+    "Del de Merari",
+    "Del de Aarón"
+   ]
+  },
+  {
+   "id": "NM03-D06",
+   "dif": "dificil",
+   "ref": "Nm 3:28",
+   "pregunta": "¿Cuántos eran los varones de las familias de Coat contados por Moisés?",
+   "explicacion": "Tenían la guarda del santuario.",
+   "verificar": [
+    {
+     "ref": "3:28",
+     "contiene": [
+      "El número de todos los varones de un mes arriba era ocho mil seiscientos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "8.600",
+    "7.500",
+    "6.200",
+    "9.400"
+   ]
+  },
+  {
+   "id": "NM03-D07",
+   "dif": "dificil",
+   "ref": "Nm 3:29",
+   "pregunta": "¿A qué lado del tabernáculo acampaban las familias de Coat?",
+   "explicacion": "Cada familia de levitas tenía su sitio.",
+   "verificar": [
+    {
+     "ref": "3:29",
+     "contiene": [
+      "Las familias de los hijos de Coat acamparán al lado del tabernáculo, al sur"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sur",
+    "al sur",
+    "el sur",
+    "lado sur",
+    "al lado sur"
+   ],
+   "mostrar": "Al sur"
+  },
+  {
+   "id": "NM03-D08",
+   "dif": "dificil",
+   "ref": "Nm 3:30",
+   "pregunta": "¿Quién era el jefe del linaje de las familias de Coat?",
+   "explicacion": "Cada linaje de los levitas tenía su propio jefe.",
+   "verificar": [
+    {
+     "ref": "3:30",
+     "contiene": [
+      "el jefe del linaje de las familias de Coat, Elizafán hijo de Uziel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Elizafán hijo de Uziel",
+    "Zuriel hijo de Abihail",
+    "Elisur hijo de Sedeur",
+    "Ahira hijo de Enán"
+   ]
+  },
+  {
+   "id": "NM03-D09",
+   "dif": "dificil",
+   "ref": "Nm 3:32",
+   "pregunta": "¿Quién sería el principal de los jefes de los levitas?",
+   "explicacion": "Era hijo del sacerdote Aarón.",
+   "verificar": [
+    {
+     "ref": "3:32",
+     "contiene": [
+      "el principal de los jefes de los levitas será Eleazar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Eleazar",
+    "Itamar",
+    "Zuriel",
+    "Elizafán"
+   ]
+  },
+  {
+   "id": "NM03-D10",
+   "dif": "dificil",
+   "ref": "Nm 3:35",
+   "pregunta": "¿A qué lado del tabernáculo acampaban las familias de Merari?",
+   "explicacion": "Su jefe era Zuriel hijo de Abihail.",
+   "verificar": [
+    {
+     "ref": "3:35",
+     "contiene": [
+      "acamparán al lado del tabernáculo, al norte"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "norte",
+    "al norte",
+    "el norte",
+    "lado norte",
+    "al lado norte"
+   ],
+   "mostrar": "Al norte"
+  },
+  {
+   "id": "NM03-D11",
+   "dif": "dificil",
+   "ref": "Nm 3:43",
+   "pregunta": "¿Cuántos fueron los primogénitos varones de Israel contados por Moisés?",
+   "explicacion": "Eran más que los levitas contados.",
+   "verificar": [
+    {
+     "ref": "3:43",
+     "contiene": [
+      "fueron veintidós mil doscientos setenta y tres"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "22.273",
+    "22.173",
+    "22.373",
+    "22.723"
+   ]
+  },
+  {
+   "id": "NM03-D12",
+   "dif": "dificil",
+   "ref": "Nm 3:13",
+   "pregunta": "Además de los de los hombres, ¿qué primogénitos de Israel santificó Jehová para sí?",
+   "explicacion": "Declaró que serían suyos.",
+   "verificar": [
+    {
+     "ref": "3:13",
+     "contiene": [
+      "así de hombres como de animales; míos serán"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los de los animales",
+    "Los de los siervos",
+    "Los de los extranjeros",
+    "Los de los egipcios"
+   ]
+  },
+  {
+   "id": "NM03-D13",
+   "dif": "dificil",
+   "ref": "Nm 3:50",
+   "pregunta": "¿Cuántos siclos recibió Moisés en total por el rescate de los primogénitos que excedían a los levitas?",
+   "explicacion": "Se contó conforme al siclo del santuario.",
+   "verificar": [
+    {
+     "ref": "3:50",
+     "contiene": [
+      "en dinero, mil trescientos sesenta y cinco siclos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "1.365",
+    "1.273",
+    "1.465",
+    "1.500"
+   ]
+  }
+ ]
+}

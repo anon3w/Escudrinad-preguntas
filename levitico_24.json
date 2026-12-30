@@ -1,0 +1,823 @@
+{
+ "libro": "Levítico",
+ "nivel": "Levítico 24",
+ "titulo": "Las lámparas, el pan y el blasfemo",
+ "capitulos": [
+  24
+ ],
+ "preguntas": [
+  {
+   "id": "LV24-F01",
+   "dif": "facil",
+   "ref": "Lv 24:2",
+   "pregunta": "¿Qué debían traer los hijos de Israel para el alumbrado?",
+   "explicacion": "Serviría para hacer arder las lámparas.",
+   "verificar": [
+    {
+     "ref": "24:2",
+     "contiene": [
+      "para el alumbrado aceite puro de olivas machacadas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Aceite puro de olivas",
+    "Cera blanca de abejas",
+    "Grasa de carneros",
+    "Leña seca de acacia"
+   ]
+  },
+  {
+   "id": "LV24-F02",
+   "dif": "facil",
+   "ref": "Lv 24:3",
+   "pregunta": "¿Quién dispondría las lámparas delante de Jehová?",
+   "explicacion": "Lo haría en el tabernáculo de reunión.",
+   "verificar": [
+    {
+     "ref": "24:3",
+     "contiene": [
+      "las dispondrá Aarón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "aaron"
+   ],
+   "mostrar": "Aarón"
+  },
+  {
+   "id": "LV24-F03",
+   "dif": "facil",
+   "ref": "Lv 24:4",
+   "pregunta": "¿Sobre qué objeto se ponían en orden las lámparas?",
+   "explicacion": "Tenía que estar limpio.",
+   "verificar": [
+    {
+     "ref": "24:4",
+     "contiene": [
+      "Sobre el candelero limpio pondrá siempre en orden las lámparas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "el candelero",
+    "candelero",
+    "sobre el candelero",
+    "el candelero limpio",
+    "candelero limpio",
+    "sobre el candelero limpio",
+    "un candelero"
+   ],
+   "mostrar": "El candelero"
+  },
+  {
+   "id": "LV24-F04",
+   "dif": "facil",
+   "ref": "Lv 24:5",
+   "pregunta": "¿Cuántas tortas se cocían para ponerlas delante de Jehová?",
+   "explicacion": "Se repartían por igual sobre la mesa.",
+   "verificar": [
+    {
+     "ref": "24:5",
+     "contiene": [
+      "cocerás de ella doce tortas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "doce",
+    "12",
+    "doce tortas",
+    "12 tortas"
+   ],
+   "mostrar": "Doce"
+  },
+  {
+   "id": "LV24-F05",
+   "dif": "facil",
+   "ref": "Lv 24:5",
+   "pregunta": "¿De qué se cocían las tortas que se ponían delante de Jehová?",
+   "explicacion": "Se medía la cantidad de cada una.",
+   "verificar": [
+    {
+     "ref": "24:5",
+     "contiene": [
+      "tomarás flor de harina, y cocerás de ella"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De flor de harina",
+    "De harina de cebada",
+    "De grano tostado",
+    "De higos secos"
+   ]
+  },
+  {
+   "id": "LV24-F06",
+   "dif": "facil",
+   "ref": "Lv 24:6",
+   "pregunta": "¿Dónde se colocaban las tortas, delante de Jehová?",
+   "explicacion": "Se ponían ordenadas en hileras.",
+   "verificar": [
+    {
+     "ref": "24:6",
+     "contiene": [
+      "sobre la mesa limpia delante de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sobre la mesa limpia",
+    "Sobre el arca del pacto",
+    "Sobre el altar de bronce",
+    "Sobre un paño azul"
+   ]
+  },
+  {
+   "id": "LV24-F07",
+   "dif": "facil",
+   "ref": "Lv 24:7",
+   "pregunta": "¿Qué se ponía sobre cada hilera de tortas?",
+   "explicacion": "Era ofrenda encendida a Jehová.",
+   "verificar": [
+    {
+     "ref": "24:7",
+     "contiene": [
+      "Pondrás también sobre cada hilera incienso puro"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "incienso",
+    "incienso puro",
+    "el incienso",
+    "el incienso puro"
+   ],
+   "mostrar": "Incienso puro"
+  },
+  {
+   "id": "LV24-F08",
+   "dif": "facil",
+   "ref": "Lv 24:8",
+   "pregunta": "¿Cuándo se ponía en orden el pan delante de Jehová?",
+   "explicacion": "Se hacía de manera continua.",
+   "verificar": [
+    {
+     "ref": "24:8",
+     "contiene": [
+      "Cada día de reposo lo pondrá continuamente en orden"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cada día de reposo",
+    "Cada luna nueva",
+    "Cada mañana",
+    "Cada año"
+   ]
+  },
+  {
+   "id": "LV24-F09",
+   "dif": "facil",
+   "ref": "Lv 24:9",
+   "pregunta": "¿De quiénes sería el pan que se ponía delante de Jehová?",
+   "explicacion": "Les correspondía por derecho perpetuo.",
+   "verificar": [
+    {
+     "ref": "24:9",
+     "contiene": [
+      "Y será de Aarón y de sus hijos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Aarón y de sus hijos",
+    "De los pobres del pueblo",
+    "De Moisés y de su casa",
+    "De los jefes de las tribus"
+   ]
+  },
+  {
+   "id": "LV24-F10",
+   "dif": "facil",
+   "ref": "Lv 24:10",
+   "pregunta": "¿De qué pueblo era el padre del hombre que blasfemó?",
+   "explicacion": "La madre, en cambio, era israelita.",
+   "verificar": [
+    {
+     "ref": "24:10",
+     "contiene": [
+      "el cual era hijo de un egipcio"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "egipcio",
+    "egipto",
+    "de egipto",
+    "egipcios",
+    "los egipcios",
+    "de los egipcios",
+    "del pueblo egipcio",
+    "era egipcio",
+    "un egipcio"
+   ],
+   "mostrar": "Egipcio"
+  },
+  {
+   "id": "LV24-F11",
+   "dif": "facil",
+   "ref": "Lv 24:11",
+   "pregunta": "¿A quién llevaron al hombre que blasfemó?",
+   "explicacion": "Antes de actuar buscaron su guía.",
+   "verificar": [
+    {
+     "ref": "24:11",
+     "contiene": [
+      "entonces lo llevaron a Moisés"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "a moises",
+    "moises",
+    "ante moises"
+   ],
+   "mostrar": "A Moisés"
+  },
+  {
+   "id": "LV24-F12",
+   "dif": "facil",
+   "ref": "Lv 24:11",
+   "pregunta": "¿Qué blasfemó el hijo de la mujer israelita?",
+   "explicacion": "Además de blasfemar, maldijo.",
+   "verificar": [
+    {
+     "ref": "24:11",
+     "contiene": [
+      "blasfemó el Nombre, y maldijo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El Nombre",
+    "El altar",
+    "El arca",
+    "El reposo"
+   ]
+  },
+  {
+   "id": "LV24-F13",
+   "dif": "facil",
+   "ref": "Lv 24:12",
+   "pregunta": "¿Dónde pusieron al blasfemo mientras no se decidía su caso?",
+   "explicacion": "Quedó allí hasta recibir respuesta.",
+   "verificar": [
+    {
+     "ref": "24:12",
+     "contiene": [
+      "Y lo pusieron en la cárcel"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "en la carcel",
+    "carcel",
+    "la carcel"
+   ],
+   "mostrar": "En la cárcel"
+  },
+  {
+   "id": "LV24-F14",
+   "dif": "facil",
+   "ref": "Lv 24:14",
+   "pregunta": "¿Adónde mandó Jehová sacar al blasfemo?",
+   "explicacion": "La sentencia se cumpliría allí.",
+   "verificar": [
+    {
+     "ref": "24:14",
+     "contiene": [
+      "Saca al blasfemo fuera del campamento"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Fuera del campamento",
+    "A la tierra de Egipto",
+    "A la cumbre del monte",
+    "A la puerta del tabernáculo"
+   ]
+  },
+  {
+   "id": "LV24-F15",
+   "dif": "facil",
+   "ref": "Lv 24:14",
+   "pregunta": "¿Cómo debía morir el blasfemo?",
+   "explicacion": "Participaría toda la congregación.",
+   "verificar": [
+    {
+     "ref": "24:14",
+     "contiene": [
+      "apedréelo toda la congregación"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Apedreado",
+    "Quemado",
+    "Ahogado",
+    "Colgado"
+   ]
+  },
+  {
+   "id": "LV24-F16",
+   "dif": "facil",
+   "ref": "Lv 24:16",
+   "pregunta": "¿A quién se aplicaba la ley sobre la blasfemia, igual que al natural de la tierra?",
+   "explicacion": "No había una ley distinta para cada uno.",
+   "verificar": [
+    {
+     "ref": "24:16",
+     "contiene": [
+      "así el extranjero como el natural"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "al extranjero",
+    "extranjero",
+    "el extranjero",
+    "los extranjeros",
+    "extranjeros",
+    "a los extranjeros"
+   ],
+   "mostrar": "Al extranjero"
+  },
+  {
+   "id": "LV24-F17",
+   "dif": "facil",
+   "ref": "Lv 24:17",
+   "pregunta": "¿Qué debía sufrir el hombre que hiriera de muerte a otra persona?",
+   "explicacion": "Con los animales, la ley era otra.",
+   "verificar": [
+    {
+     "ref": "24:17",
+     "contiene": [
+      "que hiere de muerte a cualquiera persona, que sufra la muerte"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La muerte",
+    "La cárcel",
+    "El destierro",
+    "Los azotes"
+   ]
+  },
+  {
+   "id": "LV24-F18",
+   "dif": "facil",
+   "ref": "Lv 24:18",
+   "pregunta": "¿Qué debía hacer quien hiriera a un animal?",
+   "explicacion": "Se compensaba la pérdida causada.",
+   "verificar": [
+    {
+     "ref": "24:18",
+     "contiene": [
+      "El que hiere a algún animal ha de restituirlo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Restituirlo",
+    "Sepultarlo",
+    "Sacrificarlo",
+    "Curarlo"
+   ]
+  },
+  {
+   "id": "LV24-F19",
+   "dif": "facil",
+   "ref": "Lv 24:19",
+   "pregunta": "¿Qué se haría con quien causara lesión a su prójimo?",
+   "explicacion": "La pena guardaba la medida del daño.",
+   "verificar": [
+    {
+     "ref": "24:19",
+     "contiene": [
+      "según hizo, así le sea hecho"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo mismo que él hizo",
+    "El doble de lo que hizo",
+    "La mitad de lo que hizo",
+    "Siete veces lo que hizo"
+   ]
+  },
+  {
+   "id": "LV24-D01",
+   "dif": "dificil",
+   "ref": "Lv 24:3",
+   "pregunta": "¿Durante qué tiempo se disponían las lámparas delante de Jehová?",
+   "explicacion": "Es estatuto perpetuo.",
+   "verificar": [
+    {
+     "ref": "24:3",
+     "contiene": [
+      "desde la tarde hasta la mañana delante de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Desde la tarde hasta la mañana",
+    "Desde la mañana hasta la tarde",
+    "Desde el mediodía hasta la noche",
+    "Desde la noche hasta el mediodía"
+   ]
+  },
+  {
+   "id": "LV24-D02",
+   "dif": "dificil",
+   "ref": "Lv 24:3",
+   "pregunta": "¿Fuera de qué se disponían las lámparas, en el tabernáculo de reunión?",
+   "explicacion": "El lugar quedaba bien señalado.",
+   "verificar": [
+    {
+     "ref": "24:3",
+     "contiene": [
+      "Fuera del velo del testimonio, en el tabernáculo de reunión"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "del velo",
+    "velo",
+    "el velo",
+    "del velo del testimonio",
+    "velo del testimonio",
+    "el velo del testimonio"
+   ],
+   "mostrar": "Del velo del testimonio"
+  },
+  {
+   "id": "LV24-D03",
+   "dif": "dificil",
+   "ref": "Lv 24:5",
+   "pregunta": "¿De cuánto debía ser cada torta que se ponía delante de Jehová?",
+   "explicacion": "Todas tenían la misma medida.",
+   "verificar": [
+    {
+     "ref": "24:5",
+     "contiene": [
+      "cada torta será de dos décimas de efa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De dos décimas de efa",
+    "De una décima de efa",
+    "De tres décimas de efa",
+    "De la mitad de un efa"
+   ]
+  },
+  {
+   "id": "LV24-D04",
+   "dif": "dificil",
+   "ref": "Lv 24:6",
+   "pregunta": "¿En cuántas hileras se colocaban las tortas?",
+   "explicacion": "Tenían el mismo número de tortas.",
+   "verificar": [
+    {
+     "ref": "24:6",
+     "contiene": [
+      "las pondrás en dos hileras"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "dos",
+    "2",
+    "en dos",
+    "dos hileras",
+    "en dos hileras",
+    "2 hileras"
+   ],
+   "mostrar": "En dos"
+  },
+  {
+   "id": "LV24-D05",
+   "dif": "dificil",
+   "ref": "Lv 24:7",
+   "pregunta": "¿Como qué servía para el pan lo que se ponía encima de cada hilera?",
+   "explicacion": "Era parte de la ofrenda encendida.",
+   "verificar": [
+    {
+     "ref": "24:7",
+     "contiene": [
+      "será para el pan como perfume"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como perfume",
+    "Como sello",
+    "Como alimento",
+    "Como adorno"
+   ]
+  },
+  {
+   "id": "LV24-D06",
+   "dif": "dificil",
+   "ref": "Lv 24:8",
+   "pregunta": "¿En nombre de quiénes se ponía en orden el pan delante de Jehová?",
+   "explicacion": "Representaba a todo el pueblo.",
+   "verificar": [
+    {
+     "ref": "24:8",
+     "contiene": [
+      "en nombre de los hijos de Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De los hijos de Israel",
+    "De los hijos de Leví",
+    "De los ancianos",
+    "De los primogénitos"
+   ]
+  },
+  {
+   "id": "LV24-D07",
+   "dif": "dificil",
+   "ref": "Lv 24:8",
+   "pregunta": "¿Como qué debía ponerse siempre en orden el pan delante de Jehová?",
+   "explicacion": "No era algo pasajero.",
+   "verificar": [
+    {
+     "ref": "24:8",
+     "contiene": [
+      "en nombre de los hijos de Israel, como pacto perpetuo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como pacto perpetuo",
+    "Como voto voluntario",
+    "Como señal de victoria",
+    "Como ofrenda de duelo"
+   ]
+  },
+  {
+   "id": "LV24-D08",
+   "dif": "dificil",
+   "ref": "Lv 24:9",
+   "pregunta": "¿Dónde se debía comer el pan que se ponía delante de Jehová?",
+   "explicacion": "Era cosa muy santa.",
+   "verificar": [
+    {
+     "ref": "24:9",
+     "contiene": [
+      "los cuales lo comerán en lugar santo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En lugar santo",
+    "En sus tiendas",
+    "En el monte",
+    "En el campo"
+   ]
+  },
+  {
+   "id": "LV24-D09",
+   "dif": "dificil",
+   "ref": "Lv 24:10",
+   "pregunta": "¿Con quién riñó el hombre que luego blasfemó?",
+   "explicacion": "Después de la riña vino la blasfemia.",
+   "verificar": [
+    {
+     "ref": "24:10",
+     "contiene": [
+      "el hijo de la israelita y un hombre de Israel riñeron"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con un hombre de Israel",
+    "Con un hijo de Aarón",
+    "Con un hombre de Egipto",
+    "Con un siervo de Moisés"
+   ]
+  },
+  {
+   "id": "LV24-D10",
+   "dif": "dificil",
+   "ref": "Lv 24:10",
+   "pregunta": "¿Dónde tuvo lugar la riña del hombre que blasfemó?",
+   "explicacion": "Fue una pelea entre dos hombres.",
+   "verificar": [
+    {
+     "ref": "24:10",
+     "contiene": [
+      "riñeron en el campamento"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el campamento",
+    "Junto al pozo",
+    "En el camino",
+    "Al pie del monte"
+   ]
+  },
+  {
+   "id": "LV24-D11",
+   "dif": "dificil",
+   "ref": "Lv 24:11",
+   "pregunta": "¿Cómo se llamaba la madre del hombre que blasfemó?",
+   "explicacion": "El nombre de su hijo no se menciona.",
+   "verificar": [
+    {
+     "ref": "24:11",
+     "contiene": [
+      "su madre se llamaba Selomit"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "selomit"
+   ],
+   "mostrar": "Selomit"
+  },
+  {
+   "id": "LV24-D12",
+   "dif": "dificil",
+   "ref": "Lv 24:11",
+   "pregunta": "¿De quién era hija la madre del hombre que blasfemó?",
+   "explicacion": "El texto da también el nombre de ella.",
+   "verificar": [
+    {
+     "ref": "24:11",
+     "contiene": [
+      "Selomit, hija de Dibri"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "dibri",
+    "de dibri"
+   ],
+   "mostrar": "De Dibri"
+  },
+  {
+   "id": "LV24-D13",
+   "dif": "dificil",
+   "ref": "Lv 24:11",
+   "pregunta": "¿De qué tribu era la madre del hombre que blasfemó?",
+   "explicacion": "El texto da también el nombre del padre de ella.",
+   "verificar": [
+    {
+     "ref": "24:11",
+     "contiene": [
+      "de la tribu de Dan"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "de dan",
+    "dan",
+    "la tribu de dan",
+    "tribu de dan",
+    "de la tribu de dan"
+   ],
+   "mostrar": "De Dan"
+  },
+  {
+   "id": "LV24-D14",
+   "dif": "dificil",
+   "ref": "Lv 24:12",
+   "pregunta": "¿A qué esperaron antes de decidir sobre el blasfemo?",
+   "explicacion": "No quisieron decidir por su cuenta.",
+   "verificar": [
+    {
+     "ref": "24:12",
+     "contiene": [
+      "hasta que les fuese declarado por palabra de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A que Jehová declarase qué hacer",
+    "A que su padre viniera a buscarlo",
+    "A que terminara la fiesta",
+    "A que los ancianos votaran"
+   ]
+  },
+  {
+   "id": "LV24-D15",
+   "dif": "dificil",
+   "ref": "Lv 24:14",
+   "pregunta": "¿Qué debían poner sobre la cabeza del blasfemo los que le oyeron?",
+   "explicacion": "Lo hacían antes de cumplirse la sentencia.",
+   "verificar": [
+    {
+     "ref": "24:14",
+     "contiene": [
+      "todos los que le oyeron pongan sus manos sobre la cabeza de él"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "las manos",
+    "manos",
+    "sus manos",
+    "la mano",
+    "su mano",
+    "mano"
+   ],
+   "mostrar": "Las manos"
+  },
+  {
+   "id": "LV24-D16",
+   "dif": "dificil",
+   "ref": "Lv 24:15",
+   "pregunta": "¿Qué llevará cualquiera que maldiga a su Dios?",
+   "explicacion": "Cada uno responde de lo que dice.",
+   "verificar": [
+    {
+     "ref": "24:15",
+     "contiene": [
+      "Cualquiera que maldijere a su Dios, llevará su iniquidad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su iniquidad",
+    "Su pobreza",
+    "Su enfermedad",
+    "Su destierro"
+   ]
+  },
+  {
+   "id": "LV24-D17",
+   "dif": "dificil",
+   "ref": "Lv 24:20",
+   "pregunta": "En la ley sobre las lesiones, ¿qué se nombra además del ojo y el diente?",
+   "explicacion": "Se aplicaba según el daño causado.",
+   "verificar": [
+    {
+     "ref": "24:20",
+     "contiene": [
+      "rotura por rotura, ojo por ojo, diente por diente"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La rotura",
+    "La quemadura",
+    "El golpe",
+    "La herida"
+   ]
+  }
+ ]
+}

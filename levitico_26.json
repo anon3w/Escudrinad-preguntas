@@ -1,0 +1,942 @@
+{
+ "libro": "Levítico",
+ "nivel": "Levítico 26",
+ "titulo": "Bendiciones y castigos",
+ "capitulos": [
+  26
+ ],
+ "preguntas": [
+  {
+   "id": "LV26-F01",
+   "dif": "facil",
+   "ref": "Lv 26:1",
+   "pregunta": "¿Qué prohíbe Jehová que los israelitas hagan para sí?",
+   "explicacion": "La prohibición alcanza también a esculturas y estatuas.",
+   "verificar": [
+    {
+     "ref": "26:1",
+     "contiene": [
+      "No haréis para vosotros ídolos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ídolos",
+    "Lámparas",
+    "Trompetas",
+    "Vestiduras"
+   ]
+  },
+  {
+   "id": "LV26-F02",
+   "dif": "facil",
+   "ref": "Lv 26:2",
+   "pregunta": "¿Qué debían tener en reverencia los israelitas?",
+   "explicacion": "Lo manda Jehová después de prohibir los ídolos.",
+   "verificar": [
+    {
+     "ref": "26:2",
+     "contiene": [
+      "tened en reverencia mi santuario"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El santuario de Jehová",
+    "El monte de Sinaí",
+    "La tierra de Egipto",
+    "El sepulcro de sus padres"
+   ]
+  },
+  {
+   "id": "LV26-F03",
+   "dif": "facil",
+   "ref": "Lv 26:4",
+   "pregunta": "¿Qué daría Jehová en su tiempo si los israelitas guardaban sus mandamientos?",
+   "explicacion": "La tierra rendiría entonces sus productos.",
+   "verificar": [
+    {
+     "ref": "26:4",
+     "contiene": [
+      "yo daré vuestra lluvia en su tiempo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "lluvia",
+    "la lluvia",
+    "su lluvia",
+    "lluvias",
+    "las lluvias"
+   ],
+   "mostrar": "La lluvia"
+  },
+  {
+   "id": "LV26-F04",
+   "dif": "facil",
+   "ref": "Lv 26:6",
+   "pregunta": "¿Qué daría Jehová en la tierra para que durmieran sin que nadie los espantara?",
+   "explicacion": "Es una de las promesas a los que obedecieran.",
+   "verificar": [
+    {
+     "ref": "26:6",
+     "contiene": [
+      "yo daré paz en la tierra, y dormiréis"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "paz",
+    "la paz"
+   ],
+   "mostrar": "Paz"
+  },
+  {
+   "id": "LV26-F05",
+   "dif": "facil",
+   "ref": "Lv 26:6",
+   "pregunta": "¿Qué quitaría Jehová de la tierra si los israelitas le obedecían?",
+   "explicacion": "Tampoco pasaría la espada por el país.",
+   "verificar": [
+    {
+     "ref": "26:6",
+     "contiene": [
+      "haré quitar de vuestra tierra las malas bestias"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las malas bestias",
+    "Las piedras grandes",
+    "Los árboles secos",
+    "Las aguas amargas"
+   ]
+  },
+  {
+   "id": "LV26-F06",
+   "dif": "facil",
+   "ref": "Lv 26:7",
+   "pregunta": "¿Cómo caerían los enemigos delante de los israelitas obedientes?",
+   "explicacion": "Israel los perseguiría.",
+   "verificar": [
+    {
+     "ref": "26:7",
+     "contiene": [
+      "perseguiréis a vuestros enemigos, y caerán a espada"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A espada",
+    "Por fuego",
+    "De hambre",
+    "Bajo piedras"
+   ]
+  },
+  {
+   "id": "LV26-F07",
+   "dif": "facil",
+   "ref": "Lv 26:8",
+   "pregunta": "¿Cuántos israelitas obedientes bastarían para perseguir a ciento?",
+   "explicacion": "Un grupo pequeño vencería a uno mucho mayor.",
+   "verificar": [
+    {
+     "ref": "26:8",
+     "contiene": [
+      "Cinco de vosotros perseguirán a ciento"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cinco",
+    "5",
+    "cinco israelitas",
+    "cinco de ellos"
+   ],
+   "mostrar": "Cinco"
+  },
+  {
+   "id": "LV26-F08",
+   "dif": "facil",
+   "ref": "Lv 26:9",
+   "pregunta": "¿Qué afirmaría Jehová con los israelitas si guardaban sus mandamientos?",
+   "explicacion": "También los haría crecer y multiplicarse.",
+   "verificar": [
+    {
+     "ref": "26:9",
+     "contiene": [
+      "afirmaré mi pacto con vosotros"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "su pacto",
+    "pacto",
+    "el pacto",
+    "un pacto",
+    "mi pacto"
+   ],
+   "mostrar": "Su pacto"
+  },
+  {
+   "id": "LV26-F09",
+   "dif": "facil",
+   "ref": "Lv 26:11",
+   "pregunta": "¿Qué pondría Jehová en medio de los israelitas obedientes?",
+   "explicacion": "Prometió además andar entre ellos.",
+   "verificar": [
+    {
+     "ref": "26:11",
+     "contiene": [
+      "pondré mi morada en medio de vosotros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su morada",
+    "Su trono",
+    "Su altar",
+    "Su lámpara"
+   ]
+  },
+  {
+   "id": "LV26-F10",
+   "dif": "facil",
+   "ref": "Lv 26:12",
+   "pregunta": "Si obedecían, Jehová sería su Dios. ¿Qué serían ellos para él?",
+   "explicacion": "Él andaría entre ellos.",
+   "verificar": [
+    {
+     "ref": "26:12",
+     "contiene": [
+      "yo seré vuestro Dios, y vosotros seréis mi pueblo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "su pueblo",
+    "pueblo",
+    "el pueblo",
+    "un pueblo",
+    "mi pueblo",
+    "pueblo suyo",
+    "el pueblo de dios",
+    "el pueblo de jehova",
+    "pueblo de dios",
+    "pueblo de jehova"
+   ],
+   "mostrar": "Su pueblo"
+  },
+  {
+   "id": "LV26-F11",
+   "dif": "facil",
+   "ref": "Lv 26:16",
+   "pregunta": "¿Quiénes comerían lo que sembraran en vano los israelitas desobedientes?",
+   "explicacion": "El trabajo del campo no les aprovecharía.",
+   "verificar": [
+    {
+     "ref": "26:16",
+     "contiene": [
+      "sembraréis en vano vuestra semilla, porque vuestros enemigos la comerán"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sus enemigos",
+    "Las langostas",
+    "Sus sacerdotes",
+    "Las aves del cielo"
+   ]
+  },
+  {
+   "id": "LV26-F12",
+   "dif": "facil",
+   "ref": "Lv 26:17",
+   "pregunta": "¿Qué harían los israelitas desobedientes aunque nadie los persiguiera?",
+   "explicacion": "Los que los aborrecían se enseñorearían de ellos.",
+   "verificar": [
+    {
+     "ref": "26:17",
+     "contiene": [
+      "huiréis sin que haya quien os persiga"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Huir",
+    "Rendirse",
+    "Volver a Egipto",
+    "Esconder sus ídolos"
+   ]
+  },
+  {
+   "id": "LV26-F13",
+   "dif": "facil",
+   "ref": "Lv 26:18",
+   "pregunta": "¿Cuántas veces más castigaría Jehová a los israelitas si seguían sin oírle?",
+   "explicacion": "El castigo sería por sus pecados.",
+   "verificar": [
+    {
+     "ref": "26:18",
+     "contiene": [
+      "yo volveré a castigaros siete veces más por vuestros pecados"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "siete",
+    "7",
+    "siete veces",
+    "7 veces",
+    "siete veces mas",
+    "7 veces mas"
+   ],
+   "mostrar": "Siete veces"
+  },
+  {
+   "id": "LV26-F14",
+   "dif": "facil",
+   "ref": "Lv 26:19",
+   "pregunta": "¿Como qué metal haría Jehová el cielo de los israelitas desobedientes?",
+   "explicacion": "La tierra tampoco daría su producto.",
+   "verificar": [
+    {
+     "ref": "26:19",
+     "contiene": [
+      "haré vuestro cielo como hierro"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "hierro",
+    "como hierro",
+    "el hierro",
+    "como el hierro",
+    "de hierro"
+   ],
+   "mostrar": "Como hierro"
+  },
+  {
+   "id": "LV26-F15",
+   "dif": "facil",
+   "ref": "Lv 26:33",
+   "pregunta": "¿Entre quiénes esparciría Jehová a los israelitas desobedientes?",
+   "explicacion": "Su tierra quedaría asolada.",
+   "verificar": [
+    {
+     "ref": "26:33",
+     "contiene": [
+      "a vosotros os esparciré entre las naciones"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Entre las naciones",
+    "Entre los levitas",
+    "Entre los sacerdotes",
+    "Entre las aldeas"
+   ]
+  },
+  {
+   "id": "LV26-F16",
+   "dif": "facil",
+   "ref": "Lv 26:34",
+   "pregunta": "¿Qué gozaría la tierra asolada mientras los israelitas estuvieran en la de sus enemigos?",
+   "explicacion": "No los había tenido mientras ellos la habitaban.",
+   "verificar": [
+    {
+     "ref": "26:34",
+     "contiene": [
+      "Entonces la tierra gozará sus días de reposo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sus días de reposo",
+    "Sus lluvias tempranas",
+    "Sus fiestas solemnes",
+    "Sus mejores cosechas"
+   ]
+  },
+  {
+   "id": "LV26-F17",
+   "dif": "facil",
+   "ref": "Lv 26:36",
+   "pregunta": "¿Qué sonido perseguiría a los israelitas que quedaran en la tierra de sus enemigos?",
+   "explicacion": "Tan grande sería su cobardía.",
+   "verificar": [
+    {
+     "ref": "26:36",
+     "contiene": [
+      "el sonido de una hoja que se mueva los perseguirá"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El de una hoja que se mueve",
+    "El de una trompeta que suena",
+    "El de un león que ruge",
+    "El de un carro que corre"
+   ]
+  },
+  {
+   "id": "LV26-F18",
+   "dif": "facil",
+   "ref": "Lv 26:42",
+   "pregunta": "¿A qué tres patriarcas nombra Jehová cuando promete acordarse?",
+   "explicacion": "Con cada uno de ellos había hecho pacto.",
+   "verificar": [
+    {
+     "ref": "26:42",
+     "contiene": [
+      "mi pacto con Jacob, y asimismo de mi pacto con Isaac, y también de mi pacto con Abraham"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jacob isaac abraham",
+    "jacob isaac y abraham",
+    "abraham isaac y jacob"
+   ],
+   "mostrar": "Jacob, Isaac y Abraham",
+   "conjunto": true
+  },
+  {
+   "id": "LV26-F19",
+   "dif": "facil",
+   "ref": "Lv 26:44",
+   "pregunta": "¿Qué no haría Jehová con los israelitas aun cuando estuvieran en tierra de sus enemigos?",
+   "explicacion": "Seguía siendo su Dios.",
+   "verificar": [
+    {
+     "ref": "26:44",
+     "contiene": [
+      "estando ellos en tierra de sus enemigos, yo no los desecharé"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Desecharlos",
+    "Corregirlos",
+    "Recordarlos",
+    "Humillarlos"
+   ]
+  },
+  {
+   "id": "LV26-F20",
+   "dif": "facil",
+   "ref": "Lv 26:46",
+   "pregunta": "¿Por mano de quién estableció Jehová estos estatutos con los hijos de Israel?",
+   "explicacion": "Fue en el monte de Sinaí.",
+   "verificar": [
+    {
+     "ref": "26:46",
+     "contiene": [
+      "en el monte de Sinaí por mano de Moisés"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "moises",
+    "de moises",
+    "por moises",
+    "por mano de moises"
+   ],
+   "mostrar": "Moisés"
+  },
+  {
+   "id": "LV26-D01",
+   "dif": "dificil",
+   "ref": "Lv 26:1",
+   "pregunta": "¿Qué clase de piedra no debían poner en su tierra para inclinarse a ella?",
+   "explicacion": "La ley prohíbe también levantar estatuas.",
+   "verificar": [
+    {
+     "ref": "26:1",
+     "contiene": [
+      "ni pondréis en vuestra tierra piedra pintada para inclinaros a ella"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Pintada",
+    "Labrada",
+    "Quemada",
+    "Horadada"
+   ]
+  },
+  {
+   "id": "LV26-D02",
+   "dif": "dificil",
+   "ref": "Lv 26:5",
+   "pregunta": "Si los israelitas obedecían, ¿a qué alcanzaría la vendimia?",
+   "explicacion": "Habría pan hasta saciarse.",
+   "verificar": [
+    {
+     "ref": "26:5",
+     "contiene": [
+      "la vendimia alcanzará a la sementera"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A la sementera",
+    "A la trilla",
+    "Al esquileo",
+    "A la siega"
+   ]
+  },
+  {
+   "id": "LV26-D03",
+   "dif": "dificil",
+   "ref": "Lv 26:8",
+   "pregunta": "¿A cuántos enemigos perseguirían ciento de los israelitas obedientes?",
+   "explicacion": "Los enemigos caerían a filo de espada.",
+   "verificar": [
+    {
+     "ref": "26:8",
+     "contiene": [
+      "ciento de vosotros perseguirán a diez mil"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "diez mil",
+    "10000",
+    "10 mil",
+    "a diez mil",
+    "a 10000"
+   ],
+   "mostrar": "A diez mil"
+  },
+  {
+   "id": "LV26-D04",
+   "dif": "dificil",
+   "ref": "Lv 26:10",
+   "pregunta": "¿Qué pondrían fuera los israelitas para guardar lo nuevo?",
+   "explicacion": "Habría tanta abundancia que les duraría mucho tiempo.",
+   "verificar": [
+    {
+     "ref": "26:10",
+     "contiene": [
+      "pondréis fuera lo añejo para guardar lo nuevo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "lo anejo",
+    "anejo",
+    "el fruto anejo",
+    "lo viejo"
+   ],
+   "mostrar": "Lo añejo"
+  },
+  {
+   "id": "LV26-D05",
+   "dif": "dificil",
+   "ref": "Lv 26:13",
+   "pregunta": "¿Qué dice Jehová que rompió al sacar de Egipto a los israelitas?",
+   "explicacion": "Lo hizo para que dejaran de ser siervos.",
+   "verificar": [
+    {
+     "ref": "26:13",
+     "contiene": [
+      "rompí las coyundas de vuestro yugo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las coyundas de su yugo",
+    "Las puertas de su cárcel",
+    "Las cadenas de sus pies",
+    "Las ruedas de sus carros"
+   ]
+  },
+  {
+   "id": "LV26-D06",
+   "dif": "dificil",
+   "ref": "Lv 26:13",
+   "pregunta": "¿Cómo hizo Jehová andar a los israelitas al librarlos de Egipto?",
+   "explicacion": "Ya no eran siervos de los egipcios.",
+   "verificar": [
+    {
+     "ref": "26:13",
+     "contiene": [
+      "os he hecho andar con el rostro erguido"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con el rostro erguido",
+    "Con los pies descalzos",
+    "Con las manos en alto",
+    "Con la cabeza cubierta"
+   ]
+  },
+  {
+   "id": "LV26-D07",
+   "dif": "dificil",
+   "ref": "Lv 26:16",
+   "pregunta": "Además de terror y extenuación, ¿qué enviaría Jehová sobre los que invalidaran su pacto?",
+   "explicacion": "Consumiría los ojos y atormentaría el alma.",
+   "verificar": [
+    {
+     "ref": "26:16",
+     "contiene": [
+      "enviaré sobre vosotros terror, extenuación y calentura"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Calentura",
+    "Lepra",
+    "Sarna",
+    "Ceguera"
+   ]
+  },
+  {
+   "id": "LV26-D08",
+   "dif": "dificil",
+   "ref": "Lv 26:19",
+   "pregunta": "¿Qué quebrantaría Jehová en los israelitas que siguieran sin oírle?",
+   "explicacion": "También cambiarían el cielo y la tierra.",
+   "verificar": [
+    {
+     "ref": "26:19",
+     "contiene": [
+      "quebrantaré la soberbia de vuestro orgullo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La soberbia de su orgullo",
+    "La vara de sus pastores",
+    "El arco de sus guerreros",
+    "La puerta de sus ciudades"
+   ]
+  },
+  {
+   "id": "LV26-D09",
+   "dif": "dificil",
+   "ref": "Lv 26:19",
+   "pregunta": "¿Como qué metal haría Jehová la tierra de los israelitas desobedientes?",
+   "explicacion": "El cielo se compara con otro metal.",
+   "verificar": [
+    {
+     "ref": "26:19",
+     "contiene": [
+      "y vuestra tierra como bronce"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "bronce",
+    "como bronce",
+    "el bronce",
+    "como el bronce",
+    "de bronce"
+   ],
+   "mostrar": "Como bronce"
+  },
+  {
+   "id": "LV26-D10",
+   "dif": "dificil",
+   "ref": "Lv 26:22",
+   "pregunta": "¿Cómo quedarían los caminos de los israelitas desobedientes?",
+   "explicacion": "El pueblo quedaría reducido en número.",
+   "verificar": [
+    {
+     "ref": "26:22",
+     "contiene": [
+      "vuestros caminos sean desiertos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Desiertos",
+    "Inundados",
+    "Llenos de piedras",
+    "Cubiertos de espinos"
+   ]
+  },
+  {
+   "id": "LV26-D11",
+   "dif": "dificil",
+   "ref": "Lv 26:25",
+   "pregunta": "¿Qué enviaría Jehová entre los desobedientes que buscaran refugio en sus ciudades?",
+   "explicacion": "Serían entregados en mano del enemigo.",
+   "verificar": [
+    {
+     "ref": "26:25",
+     "contiene": [
+      "si buscareis refugio en vuestras ciudades, yo enviaré pestilencia"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "pestilencia",
+    "la pestilencia",
+    "una pestilencia",
+    "peste",
+    "la peste",
+    "una peste"
+   ],
+   "mostrar": "Pestilencia"
+  },
+  {
+   "id": "LV26-D12",
+   "dif": "dificil",
+   "ref": "Lv 26:26",
+   "pregunta": "¿Cuántas mujeres cocerían el pan en un solo horno?",
+   "explicacion": "Sucedería al faltar el sustento del pan.",
+   "verificar": [
+    {
+     "ref": "26:26",
+     "contiene": [
+      "cocerán diez mujeres vuestro pan en un horno"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "diez",
+    "10",
+    "diez mujeres",
+    "10 mujeres"
+   ],
+   "mostrar": "Diez"
+  },
+  {
+   "id": "LV26-D13",
+   "dif": "dificil",
+   "ref": "Lv 26:26",
+   "pregunta": "¿Cómo devolverían el pan las mujeres que lo cocieran para los desobedientes?",
+   "explicacion": "Comerían de él, pero no se saciarían.",
+   "verificar": [
+    {
+     "ref": "26:26",
+     "contiene": [
+      "os devolverán vuestro pan por peso"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por peso",
+    "Sin levadura",
+    "A cambio de plata",
+    "Sin cocer"
+   ]
+  },
+  {
+   "id": "LV26-D14",
+   "dif": "dificil",
+   "ref": "Lv 26:30",
+   "pregunta": "¿Qué destruiría Jehová cuando derribara las imágenes de los desobedientes?",
+   "explicacion": "Su alma los abominaría.",
+   "verificar": [
+    {
+     "ref": "26:30",
+     "contiene": [
+      "Destruiré vuestros lugares altos, y derribaré vuestras imágenes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sus lugares altos",
+    "Sus carros de guerra",
+    "Sus casas de campo",
+    "Sus pozos de agua"
+   ]
+  },
+  {
+   "id": "LV26-D15",
+   "dif": "dificil",
+   "ref": "Lv 26:31",
+   "pregunta": "¿Qué dejaría de oler Jehová a causa de la desobediencia de los israelitas?",
+   "explicacion": "Además asolaría sus santuarios.",
+   "verificar": [
+    {
+     "ref": "26:31",
+     "contiene": [
+      "no oleré la fragancia de vuestro suave perfume"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su suave perfume",
+    "El humo de sus hornos",
+    "El fruto de sus viñas",
+    "El aceite de sus lámparas"
+   ]
+  },
+  {
+   "id": "LV26-D16",
+   "dif": "dificil",
+   "ref": "Lv 26:32",
+   "pregunta": "¿Qué les pasaría a los enemigos que moraran en la tierra asolada de Israel?",
+   "explicacion": "La causa sería ver cómo había quedado la tierra.",
+   "verificar": [
+    {
+     "ref": "26:32",
+     "contiene": [
+      "se pasmarán por ello vuestros enemigos que en ella moren"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se pasmarían",
+    "Se enriquecerían",
+    "Se multiplicarían",
+    "Se enfermarían"
+   ]
+  },
+  {
+   "id": "LV26-D17",
+   "dif": "dificil",
+   "ref": "Lv 26:36",
+   "pregunta": "¿Qué infundiría Jehová en el corazón de los que quedaran en tierra enemiga?",
+   "explicacion": "Cualquier ruido leve los asustaría.",
+   "verificar": [
+    {
+     "ref": "26:36",
+     "contiene": [
+      "infundiré en sus corazones tal cobardía"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cobardía",
+    "Envidia",
+    "Avaricia",
+    "Codicia"
+   ]
+  },
+  {
+   "id": "LV26-D18",
+   "dif": "dificil",
+   "ref": "Lv 26:40",
+   "pregunta": "Además de la suya, ¿la iniquidad de quiénes confesarían los israelitas?",
+   "explicacion": "Reconocerían haber prevaricado contra Jehová.",
+   "verificar": [
+    {
+     "ref": "26:40",
+     "contiene": [
+      "confesarán su iniquidad, y la iniquidad de sus padres"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sus padres",
+    "padres",
+    "de sus padres",
+    "la de sus padres",
+    "los padres",
+    "de los padres"
+   ],
+   "mostrar": "La de sus padres"
+  },
+  {
+   "id": "LV26-D19",
+   "dif": "dificil",
+   "ref": "Lv 26:41",
+   "pregunta": "¿Qué se les humillaría a los israelitas en la tierra de sus enemigos?",
+   "explicacion": "Reconocerían entonces su pecado.",
+   "verificar": [
+    {
+     "ref": "26:41",
+     "contiene": [
+      "se humillará su corazón incircunciso, y reconocerán su pecado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su corazón incircunciso",
+    "Su lengua engañosa",
+    "Su mirada altiva",
+    "Su espíritu contencioso"
+   ]
+  },
+  {
+   "id": "LV26-D20",
+   "dif": "dificil",
+   "ref": "Lv 26:42",
+   "pregunta": "¿De qué haría memoria Jehová, además de los patriarcas?",
+   "explicacion": "Lo promete para cuando su pueblo se humille.",
+   "verificar": [
+    {
+     "ref": "26:42",
+     "contiene": [
+      "me acordaré, y haré memoria de la tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De la tierra",
+    "Del desierto",
+    "Del mar",
+    "Del arca"
+   ]
+  },
+  {
+   "id": "LV26-D21",
+   "dif": "dificil",
+   "ref": "Lv 26:43",
+   "pregunta": "¿De qué tuvo fastidio el alma de los israelitas?",
+   "explicacion": "También menospreciaron sus ordenanzas.",
+   "verificar": [
+    {
+     "ref": "26:43",
+     "contiene": [
+      "su alma tuvo fastidio de mis estatutos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De los estatutos de Jehová",
+    "De la tierra de sus padres",
+    "Del trabajo de sus campos",
+    "Del pan de sus hornos"
+   ]
+  }
+ ]
+}

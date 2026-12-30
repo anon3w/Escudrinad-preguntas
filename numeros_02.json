@@ -1,0 +1,635 @@
+{
+ "libro": "Números",
+ "nivel": "Números 2",
+ "titulo": "Los campamentos y la marcha",
+ "capitulos": [
+  2
+ ],
+ "preguntas": [
+  {
+   "id": "NM02-F01",
+   "dif": "facil",
+   "ref": "Nm 2:1",
+   "pregunta": "¿A qué dos hombres habló Jehová para ordenar cómo acamparía Israel?",
+   "explicacion": "Recibieron juntos las instrucciones.",
+   "verificar": [
+    {
+     "ref": "2:1",
+     "contiene": [
+      "Habló Jehová a Moisés y a Aarón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "moises aaron",
+    "moises y aaron",
+    "a moises y a aaron",
+    "a moises y aaron"
+   ],
+   "mostrar": "Moisés y Aarón",
+   "conjunto": true
+  },
+  {
+   "id": "NM02-F02",
+   "dif": "facil",
+   "ref": "Nm 2:2",
+   "pregunta": "¿Alrededor de qué acampaban las tribus de Israel?",
+   "explicacion": "Cada tribu tenía su lugar señalado.",
+   "verificar": [
+    {
+     "ref": "2:2",
+     "contiene": [
+      "alrededor del tabernáculo de reunión acamparán"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tabernaculo",
+    "el tabernaculo",
+    "del tabernaculo",
+    "alrededor del tabernaculo",
+    "tabernaculo de reunion",
+    "el tabernaculo de reunion",
+    "del tabernaculo de reunion"
+   ],
+   "mostrar": "El tabernáculo de reunión"
+  },
+  {
+   "id": "NM02-F03",
+   "dif": "facil",
+   "ref": "Nm 2:3",
+   "pregunta": "¿Qué tribu encabezaba el campamento del oriente?",
+   "explicacion": "Otras dos tribus acampaban con ella.",
+   "verificar": [
+    {
+     "ref": "2:3",
+     "contiene": [
+      "Estos acamparán al oriente, al este: la bandera del campamento de Judá"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "juda",
+    "la de juda",
+    "tribu de juda",
+    "la tribu de juda"
+   ],
+   "mostrar": "Judá"
+  },
+  {
+   "id": "NM02-F04",
+   "dif": "facil",
+   "ref": "Nm 2:5-7",
+   "pregunta": "¿Qué dos tribus acampaban con la de Judá?",
+   "explicacion": "Las tres formaban un solo campamento.",
+   "verificar": [
+    {
+     "ref": "2:5-7",
+     "contiene": [
+      "Junto a él acamparán los de la tribu de Isacar",
+      "Y la tribu de Zabulón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "isacar zabulon",
+    "isacar y zabulon"
+   ],
+   "mostrar": "Isacar y Zabulón",
+   "conjunto": true
+  },
+  {
+   "id": "NM02-F05",
+   "dif": "facil",
+   "ref": "Nm 2:9",
+   "pregunta": "¿En qué lugar marchaba el campamento de Judá?",
+   "explicacion": "Abría la marcha de Israel.",
+   "verificar": [
+    {
+     "ref": "2:9",
+     "contiene": [
+      "en el campamento de Judá, ciento ochenta y seis mil cuatrocientos, por sus ejércitos, marcharán delante"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Delante de los demás",
+    "En segundo lugar",
+    "En tercer lugar",
+    "Detrás de los demás"
+   ]
+  },
+  {
+   "id": "NM02-F06",
+   "dif": "facil",
+   "ref": "Nm 2:10",
+   "pregunta": "¿A qué lado estaba el campamento de Rubén?",
+   "explicacion": "Lo formaban tres tribus.",
+   "verificar": [
+    {
+     "ref": "2:10",
+     "contiene": [
+      "La bandera del campamento de Rubén estará al sur"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sur",
+    "al sur",
+    "el sur",
+    "lado sur",
+    "al lado sur"
+   ],
+   "mostrar": "Al sur"
+  },
+  {
+   "id": "NM02-F07",
+   "dif": "facil",
+   "ref": "Nm 2:12",
+   "pregunta": "¿Qué tribu acampaba junto a la de Rubén?",
+   "explicacion": "Pertenecía a su mismo campamento.",
+   "verificar": [
+    {
+     "ref": "2:12",
+     "contiene": [
+      "Acamparán junto a él los de la tribu de Simeón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Simeón",
+    "Aser",
+    "Manasés",
+    "Zabulón"
+   ]
+  },
+  {
+   "id": "NM02-F08",
+   "dif": "facil",
+   "ref": "Nm 2:17",
+   "pregunta": "¿Quiénes marchaban en medio de los campamentos de Israel?",
+   "explicacion": "Iban con el tabernáculo de reunión.",
+   "verificar": [
+    {
+     "ref": "2:17",
+     "contiene": [
+      "con el campamento de los levitas, en medio de los campamentos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los levitas",
+    "Los de Judá",
+    "Los de Dan",
+    "Los de Efraín"
+   ]
+  },
+  {
+   "id": "NM02-F09",
+   "dif": "facil",
+   "ref": "Nm 2:18",
+   "pregunta": "¿A qué lado estaba el campamento de Efraín?",
+   "explicacion": "Lo formaban tres tribus.",
+   "verificar": [
+    {
+     "ref": "2:18",
+     "contiene": [
+      "La bandera del campamento de Efraín por sus ejércitos, al occidente"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "occidente",
+    "al occidente",
+    "el occidente",
+    "oeste",
+    "al oeste",
+    "el oeste"
+   ],
+   "mostrar": "Al occidente"
+  },
+  {
+   "id": "NM02-F10",
+   "dif": "facil",
+   "ref": "Nm 2:20",
+   "pregunta": "Además de Benjamín, ¿qué tribu acampaba con la de Efraín?",
+   "explicacion": "Estaba junto a ella en el mismo campamento.",
+   "verificar": [
+    {
+     "ref": "2:20",
+     "contiene": [
+      "Junto a él estará la tribu de Manasés"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "manases",
+    "la de manases",
+    "tribu de manases",
+    "la tribu de manases"
+   ],
+   "mostrar": "Manasés"
+  },
+  {
+   "id": "NM02-F11",
+   "dif": "facil",
+   "ref": "Nm 2:25",
+   "pregunta": "¿Qué tribu encabezaba el campamento del norte?",
+   "explicacion": "Otras dos tribus acampaban con ella.",
+   "verificar": [
+    {
+     "ref": "2:25",
+     "contiene": [
+      "La bandera del campamento de Dan estará al norte"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Dan",
+    "Gad",
+    "Simeón",
+    "Isacar"
+   ]
+  },
+  {
+   "id": "NM02-F12",
+   "dif": "facil",
+   "ref": "Nm 2:27",
+   "pregunta": "¿Con qué tribu acampaba la de Aser?",
+   "explicacion": "Las dos eran del mismo campamento.",
+   "verificar": [
+    {
+     "ref": "2:27",
+     "contiene": [
+      "Junto a él acamparán los de la tribu de Aser"
+     ]
+    },
+    {
+     "ref": "2:25",
+     "contiene": [
+      "La bandera del campamento de Dan"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con la de Dan",
+    "Con la de Judá",
+    "Con la de Rubén",
+    "Con la de Efraín"
+   ]
+  },
+  {
+   "id": "NM02-F13",
+   "dif": "facil",
+   "ref": "Nm 2:31",
+   "pregunta": "¿Qué campamento iba el último en la marcha de Israel?",
+   "explicacion": "Cerraba la marcha tras sus banderas.",
+   "verificar": [
+    {
+     "ref": "2:31",
+     "contiene": [
+      "Todos los contados en el campamento de Dan, ciento cincuenta y siete mil seiscientos, irán los últimos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El de Dan",
+    "El de Rubén",
+    "El de Efraín",
+    "El de Judá"
+   ]
+  },
+  {
+   "id": "NM02-F14",
+   "dif": "facil",
+   "ref": "Nm 2:34",
+   "pregunta": "¿Cómo respondieron los israelitas a las órdenes de Jehová sobre los campamentos?",
+   "explicacion": "Así acamparon y así marcharon.",
+   "verificar": [
+    {
+     "ref": "2:34",
+     "contiene": [
+      "hicieron los hijos de Israel conforme a todas las cosas que Jehová mandó a Moisés"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las cumplieron todas",
+    "Pidieron cambiar de lugar",
+    "Cumplieron solo una parte",
+    "Pidieron más tiempo"
+   ]
+  },
+  {
+   "id": "NM02-D01",
+   "dif": "dificil",
+   "ref": "Nm 2:2",
+   "pregunta": "¿De quiénes eran las enseñas bajo las que acampaban los hijos de Israel?",
+   "explicacion": "Cada uno acampaba con los suyos.",
+   "verificar": [
+    {
+     "ref": "2:2",
+     "contiene": [
+      "bajo las enseñas de las casas de sus padres"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De las casas de sus padres",
+    "De los hijos de Aarón",
+    "De los jueces del pueblo",
+    "De los ancianos de Israel"
+   ]
+  },
+  {
+   "id": "NM02-D02",
+   "dif": "dificil",
+   "ref": "Nm 2:7",
+   "pregunta": "¿A qué lado acampaba la tribu de Zabulón?",
+   "explicacion": "Su lugar era el mismo que el de la tribu que encabezaba su campamento.",
+   "verificar": [
+    {
+     "ref": "2:7",
+     "contiene": [
+      "Y la tribu de Zabulón"
+     ]
+    },
+    {
+     "ref": "2:3",
+     "contiene": [
+      "Estos acamparán al oriente"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al oriente",
+    "Al occidente",
+    "Al norte",
+    "Al sur"
+   ]
+  },
+  {
+   "id": "NM02-D03",
+   "dif": "dificil",
+   "ref": "Nm 2:9",
+   "pregunta": "¿Qué campamento reunía más varones contados?",
+   "explicacion": "Pasaba de ciento ochenta mil.",
+   "verificar": [
+    {
+     "ref": "2:9",
+     "contiene": [
+      "Todos los contados en el campamento de Judá, ciento ochenta y seis mil cuatrocientos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El de Judá",
+    "El de Dan",
+    "El de Rubén",
+    "El de Efraín"
+   ]
+  },
+  {
+   "id": "NM02-D04",
+   "dif": "dificil",
+   "ref": "Nm 2:14",
+   "pregunta": "¿A qué campamento pertenecía la tribu de Gad?",
+   "explicacion": "Es la última tribu que se nombra en él.",
+   "verificar": [
+    {
+     "ref": "2:14",
+     "contiene": [
+      "Y la tribu de Gad"
+     ]
+    },
+    {
+     "ref": "2:16",
+     "contiene": [
+      "Todos los contados en el campamento de Rubén"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ruben",
+    "el de ruben",
+    "de ruben",
+    "al de ruben",
+    "campamento de ruben",
+    "el campamento de ruben",
+    "al campamento de ruben"
+   ],
+   "mostrar": "Al de Rubén"
+  },
+  {
+   "id": "NM02-D05",
+   "dif": "dificil",
+   "ref": "Nm 2:16",
+   "pregunta": "¿Qué campamento marchaba en segundo lugar?",
+   "explicacion": "Sumaba más de ciento cincuenta mil contados.",
+   "verificar": [
+    {
+     "ref": "2:16",
+     "contiene": [
+      "Todos los contados en el campamento de Rubén, ciento cincuenta y un mil cuatrocientos cincuenta, por sus ejércitos, marcharán los segundos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El de Rubén",
+    "El de Dan",
+    "El de Efraín",
+    "El de Judá"
+   ]
+  },
+  {
+   "id": "NM02-D06",
+   "dif": "dificil",
+   "ref": "Nm 2:17",
+   "pregunta": "¿Qué orden seguían los campamentos al marchar?",
+   "explicacion": "Cada uno iba junto a su bandera.",
+   "verificar": [
+    {
+     "ref": "2:17",
+     "contiene": [
+      "en el orden en que acampan; así marchará cada uno"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El mismo en que acampaban",
+    "El de la edad de sus jefes",
+    "El que salía por suertes",
+    "El del número de sus hombres"
+   ]
+  },
+  {
+   "id": "NM02-D07",
+   "dif": "dificil",
+   "ref": "Nm 2:22",
+   "pregunta": "¿A qué lado acampaba la tribu de Benjamín?",
+   "explicacion": "Compartía campamento con otras dos tribus.",
+   "verificar": [
+    {
+     "ref": "2:22",
+     "contiene": [
+      "Y la tribu de Benjamín"
+     ]
+    },
+    {
+     "ref": "2:18",
+     "contiene": [
+      "La bandera del campamento de Efraín por sus ejércitos, al occidente"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al occidente",
+    "Al oriente",
+    "Al norte",
+    "Al sur"
+   ]
+  },
+  {
+   "id": "NM02-D08",
+   "dif": "dificil",
+   "ref": "Nm 2:24",
+   "pregunta": "¿En qué lugar marchaba el campamento de Efraín?",
+   "explicacion": "Iba detrás de los levitas.",
+   "verificar": [
+    {
+     "ref": "2:24",
+     "contiene": [
+      "en el campamento de Efraín, ciento ocho mil cien, por sus ejércitos, irán los terceros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El tercero",
+    "El primero",
+    "El segundo",
+    "El último"
+   ]
+  },
+  {
+   "id": "NM02-D09",
+   "dif": "dificil",
+   "ref": "Nm 2:24",
+   "pregunta": "¿Qué campamento reunía menos varones contados?",
+   "explicacion": "Apenas pasaba de los cien mil.",
+   "verificar": [
+    {
+     "ref": "2:24",
+     "contiene": [
+      "Todos los contados en el campamento de Efraín, ciento ocho mil cien"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El de Efraín",
+    "El de Rubén",
+    "El de Judá",
+    "El de Dan"
+   ]
+  },
+  {
+   "id": "NM02-D10",
+   "dif": "dificil",
+   "ref": "Nm 2:25-29",
+   "pregunta": "¿Cuántas tribus formaban el campamento de Dan, incluida la de Dan?",
+   "explicacion": "Eran Dan, Aser y Neftalí.",
+   "verificar": [
+    {
+     "ref": "2:25-29",
+     "contiene": [
+      "La bandera del campamento de Dan",
+      "Junto a él acamparán los de la tribu de Aser",
+      "Y la tribu de Neftalí"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tres",
+    "3",
+    "tres tribus",
+    "3 tribus"
+   ],
+   "mostrar": "Tres"
+  },
+  {
+   "id": "NM02-D11",
+   "dif": "dificil",
+   "ref": "Nm 2:29",
+   "pregunta": "¿A qué lado acampaba la tribu de Neftalí?",
+   "explicacion": "Es la última tribu que se nombra.",
+   "verificar": [
+    {
+     "ref": "2:29",
+     "contiene": [
+      "Y la tribu de Neftalí"
+     ]
+    },
+    {
+     "ref": "2:25",
+     "contiene": [
+      "La bandera del campamento de Dan estará al norte"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "norte",
+    "al norte",
+    "el norte",
+    "lado norte",
+    "al lado norte"
+   ],
+   "mostrar": "Al norte"
+  },
+  {
+   "id": "NM02-D12",
+   "dif": "dificil",
+   "ref": "Nm 2:31",
+   "pregunta": "¿Cuántos sumaban los contados en el campamento de Dan?",
+   "explicacion": "Es la suma de las tribus que acampaban juntas.",
+   "verificar": [
+    {
+     "ref": "2:31",
+     "contiene": [
+      "en el campamento de Dan, ciento cincuenta y siete mil seiscientos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "157.600",
+    "186.400",
+    "151.450",
+    "108.100"
+   ]
+  }
+ ]
+}

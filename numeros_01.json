@@ -1,0 +1,677 @@
+{
+ "libro": "Números",
+ "nivel": "Números 1",
+ "titulo": "El censo de Israel",
+ "capitulos": [
+  1
+ ],
+ "preguntas": [
+  {
+   "id": "NM01-F01",
+   "dif": "facil",
+   "ref": "Nm 1:1",
+   "pregunta": "¿En qué desierto estaba Moisés cuando Jehová le mandó tomar el censo de Israel?",
+   "explicacion": "Israel ya había salido de Egipto.",
+   "verificar": [
+    {
+     "ref": "1:1",
+     "contiene": [
+      "Habló Jehová a Moisés en el desierto de Sinaí"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sinai",
+    "el sinai",
+    "en sinai",
+    "en el sinai",
+    "desierto de sinai",
+    "el desierto de sinai",
+    "en el desierto de sinai"
+   ],
+   "mostrar": "Sinaí"
+  },
+  {
+   "id": "NM01-F02",
+   "dif": "facil",
+   "ref": "Nm 1:3",
+   "pregunta": "¿Desde qué edad se contó a los varones de Israel en el censo de las tribus?",
+   "explicacion": "Los menores de esa edad no entraban en la cuenta.",
+   "verificar": [
+    {
+     "ref": "1:3",
+     "contiene": [
+      "De veinte años arriba"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Desde los veinte años",
+    "Desde los doce años",
+    "Desde los treinta años",
+    "Desde los cuarenta años"
+   ]
+  },
+  {
+   "id": "NM01-F03",
+   "dif": "facil",
+   "ref": "Nm 1:3",
+   "pregunta": "¿Quién debía contar a los israelitas junto con Moisés?",
+   "explicacion": "También los ayudó un jefe de cada tribu.",
+   "verificar": [
+    {
+     "ref": "1:3",
+     "contiene": [
+      "los contaréis tú y Aarón por sus ejércitos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "aaron",
+    "su hermano aaron",
+    "aaron su hermano"
+   ],
+   "mostrar": "Aarón"
+  },
+  {
+   "id": "NM01-F04",
+   "dif": "facil",
+   "ref": "Nm 1:3",
+   "pregunta": "Además de tener la edad mandada, ¿qué condición cumplían los varones contados en el censo?",
+   "explicacion": "Se los contó por sus ejércitos.",
+   "verificar": [
+    {
+     "ref": "1:3",
+     "contiene": [
+      "todos los que pueden salir a la guerra en Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Podían salir a la guerra",
+    "Podían servir en el altar",
+    "Tenían mujer e hijos",
+    "Tenían ganado propio"
+   ]
+  },
+  {
+   "id": "NM01-F05",
+   "dif": "facil",
+   "ref": "Nm 1:7",
+   "pregunta": "¿De qué tribu era jefe Naasón hijo de Aminadab?",
+   "explicacion": "Fue uno de los varones designados por su nombre.",
+   "verificar": [
+    {
+     "ref": "1:7",
+     "contiene": [
+      "De Judá, Naasón hijo de Aminadab"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "juda",
+    "de juda",
+    "la de juda",
+    "tribu de juda",
+    "la tribu de juda",
+    "de la tribu de juda"
+   ],
+   "mostrar": "Judá"
+  },
+  {
+   "id": "NM01-F06",
+   "dif": "facil",
+   "ref": "Nm 1:10",
+   "pregunta": "¿Qué dos tribus venían de los hijos de José?",
+   "explicacion": "Cada una tuvo su propio jefe y su propia cuenta.",
+   "verificar": [
+    {
+     "ref": "1:10",
+     "contiene": [
+      "De los hijos de José: de Efraín, Elisama hijo de Amiud; de Manasés, Gamaliel"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "efrain manases",
+    "efrain y manases"
+   ],
+   "mostrar": "Efraín y Manasés",
+   "conjunto": true
+  },
+  {
+   "id": "NM01-F07",
+   "dif": "facil",
+   "ref": "Nm 1:20",
+   "pregunta": "¿Quién era el primogénito de Israel, según el censo?",
+   "explicacion": "Su tribu es la primera en la lista de los contados.",
+   "verificar": [
+    {
+     "ref": "1:20",
+     "contiene": [
+      "De los hijos de Rubén, primogénito de Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Rubén",
+    "Simeón",
+    "Judá",
+    "Dan"
+   ]
+  },
+  {
+   "id": "NM01-F08",
+   "dif": "facil",
+   "ref": "Nm 1:27",
+   "pregunta": "¿Qué tribu tuvo más varones contados en el censo?",
+   "explicacion": "Pasó de setenta mil hombres.",
+   "verificar": [
+    {
+     "ref": "1:27",
+     "contiene": [
+      "los contados de la tribu de Judá fueron setenta y cuatro mil seiscientos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Judá",
+    "Dan",
+    "Simeón",
+    "Efraín"
+   ]
+  },
+  {
+   "id": "NM01-F09",
+   "dif": "facil",
+   "ref": "Nm 1:35",
+   "pregunta": "¿Qué tribu tuvo menos varones contados en el censo?",
+   "explicacion": "No llegó a treinta y tres mil hombres.",
+   "verificar": [
+    {
+     "ref": "1:35",
+     "contiene": [
+      "los contados de la tribu de Manasés fueron treinta y dos mil doscientos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Manasés",
+    "Benjamín",
+    "Efraín",
+    "Aser"
+   ]
+  },
+  {
+   "id": "NM01-F10",
+   "dif": "facil",
+   "ref": "Nm 1:44",
+   "pregunta": "¿Cuántos príncipes de Israel ayudaron a hacer el censo?",
+   "explicacion": "Había uno por cada casa de sus padres.",
+   "verificar": [
+    {
+     "ref": "1:44",
+     "contiene": [
+      "con los príncipes de Israel, doce varones"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "doce",
+    "12",
+    "doce principes",
+    "12 principes",
+    "doce varones",
+    "12 varones"
+   ],
+   "mostrar": "Doce"
+  },
+  {
+   "id": "NM01-F11",
+   "dif": "facil",
+   "ref": "Nm 1:46",
+   "pregunta": "¿Cuántos fueron en total los contados de los hijos de Israel?",
+   "explicacion": "Es la suma de todas las tribus que entraron en la cuenta.",
+   "verificar": [
+    {
+     "ref": "1:46",
+     "contiene": [
+      "fueron todos los contados seiscientos tres mil quinientos cincuenta"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "603.550",
+    "601.730",
+    "600.000",
+    "580.500"
+   ]
+  },
+  {
+   "id": "NM01-F12",
+   "dif": "facil",
+   "ref": "Nm 1:49",
+   "pregunta": "¿Qué tribu mandó Jehová a Moisés que no contara entre los hijos de Israel?",
+   "explicacion": "Jehová le dio otro encargo.",
+   "verificar": [
+    {
+     "ref": "1:49",
+     "contiene": [
+      "Solamente no contarás la tribu de Leví"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "levi",
+    "la de levi",
+    "de levi",
+    "tribu de levi",
+    "la tribu de levi",
+    "los levitas",
+    "levitas"
+   ],
+   "mostrar": "Leví"
+  },
+  {
+   "id": "NM01-F13",
+   "dif": "facil",
+   "ref": "Nm 1:51",
+   "pregunta": "¿Quiénes debían desarmar el tabernáculo cuando hubiera que trasladarlo?",
+   "explicacion": "También lo armaban al detenerse.",
+   "verificar": [
+    {
+     "ref": "1:51",
+     "contiene": [
+      "cuando el tabernáculo haya de trasladarse, los levitas lo desarmarán"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los levitas",
+    "Los hijos de Judá",
+    "Los jefes de las tribus",
+    "Los primogénitos"
+   ]
+  },
+  {
+   "id": "NM01-F14",
+   "dif": "facil",
+   "ref": "Nm 1:51",
+   "pregunta": "¿Qué le ocurriría al extraño que se acercara al tabernáculo?",
+   "explicacion": "La orden se da al hablar de su traslado.",
+   "verificar": [
+    {
+     "ref": "1:51",
+     "contiene": [
+      "el extraño que se acercare morirá"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Moriría",
+    "Pagaría un rescate",
+    "Sería expulsado del campamento",
+    "Quedaría como siervo"
+   ]
+  },
+  {
+   "id": "NM01-F15",
+   "dif": "facil",
+   "ref": "Nm 1:52",
+   "pregunta": "¿Junto a qué debía acampar cada uno de los hijos de Israel?",
+   "explicacion": "Lo harían por sus ejércitos.",
+   "verificar": [
+    {
+     "ref": "1:52",
+     "contiene": [
+      "cada uno junto a su bandera, por sus ejércitos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Junto a su bandera",
+    "Junto a su ganado",
+    "Junto a un pozo",
+    "Junto a un altar"
+   ]
+  },
+  {
+   "id": "NM01-F16",
+   "dif": "facil",
+   "ref": "Nm 1:53",
+   "pregunta": "¿Alrededor de qué debían acampar los levitas?",
+   "explicacion": "Además, tenían su guarda.",
+   "verificar": [
+    {
+     "ref": "1:53",
+     "contiene": [
+      "los levitas acamparán alrededor del tabernáculo del testimonio"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tabernaculo",
+    "el tabernaculo",
+    "del tabernaculo",
+    "alrededor del tabernaculo",
+    "tabernaculo del testimonio",
+    "el tabernaculo del testimonio",
+    "del tabernaculo del testimonio"
+   ],
+   "mostrar": "El tabernáculo"
+  },
+  {
+   "id": "NM01-D01",
+   "dif": "dificil",
+   "ref": "Nm 1:1",
+   "pregunta": "¿Qué día habló Jehová a Moisés para mandarle tomar el censo?",
+   "explicacion": "Ese mismo día se reunió a la congregación.",
+   "verificar": [
+    {
+     "ref": "1:1",
+     "contiene": [
+      "en el día primero del mes segundo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El primero del mes segundo",
+    "El primero del mes primero",
+    "El catorce del mes primero",
+    "El diez del mes séptimo"
+   ]
+  },
+  {
+   "id": "NM01-D02",
+   "dif": "dificil",
+   "ref": "Nm 1:1",
+   "pregunta": "¿En qué año desde la salida de Egipto mandó Jehová tomar el censo?",
+   "explicacion": "El pueblo seguía en el desierto.",
+   "verificar": [
+    {
+     "ref": "1:1",
+     "contiene": [
+      "en el segundo año de su salida de la tierra de Egipto"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "segundo",
+    "el segundo",
+    "en el segundo",
+    "2",
+    "segundo ano",
+    "el segundo ano",
+    "en el segundo ano",
+    "ano segundo",
+    "ano 2",
+    "el ano 2",
+    "el 2"
+   ],
+   "mostrar": "El segundo"
+  },
+  {
+   "id": "NM01-D03",
+   "dif": "dificil",
+   "ref": "Nm 1:1",
+   "pregunta": "¿En qué lugar habló Jehová a Moisés el día que mandó tomar el censo?",
+   "explicacion": "El texto da también la fecha exacta.",
+   "verificar": [
+    {
+     "ref": "1:1",
+     "contiene": [
+      "en el tabernáculo de reunión, en el día primero"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el tabernáculo de reunión",
+    "En la cumbre del monte",
+    "A la orilla del mar",
+    "A la entrada del campamento"
+   ]
+  },
+  {
+   "id": "NM01-D04",
+   "dif": "dificil",
+   "ref": "Nm 1:2",
+   "pregunta": "Además de por familias, ¿cómo debía tomarse el censo de la congregación?",
+   "explicacion": "Se llevaba la cuenta de los nombres.",
+   "verificar": [
+    {
+     "ref": "1:2",
+     "contiene": [
+      "por sus familias, por las casas de sus padres"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por las casas de sus padres",
+    "Por los oficios de cada uno",
+    "Por las ciudades de origen",
+    "Por los bienes de cada uno"
+   ]
+  },
+  {
+   "id": "NM01-D05",
+   "dif": "dificil",
+   "ref": "Nm 1:5",
+   "pregunta": "¿Quién fue el jefe nombrado de la tribu de Rubén para el censo?",
+   "explicacion": "Es el primero de la lista de jefes.",
+   "verificar": [
+    {
+     "ref": "1:5",
+     "contiene": [
+      "De la tribu de Rubén, Elisur hijo de Sedeur"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Elisur hijo de Sedeur",
+    "Selumiel hijo de Zurisadai",
+    "Natanael hijo de Zuar",
+    "Pagiel hijo de Ocrán"
+   ]
+  },
+  {
+   "id": "NM01-D06",
+   "dif": "dificil",
+   "ref": "Nm 1:11",
+   "pregunta": "¿De quién era hijo Abidán, el jefe de la tribu de Benjamín?",
+   "explicacion": "De cada jefe se da también el nombre del padre.",
+   "verificar": [
+    {
+     "ref": "1:11",
+     "contiene": [
+      "De Benjamín, Abidán hijo de Gedeoni"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Gedeoni",
+    "De Ocrán",
+    "De Enán",
+    "De Helón"
+   ]
+  },
+  {
+   "id": "NM01-D07",
+   "dif": "dificil",
+   "ref": "Nm 1:12",
+   "pregunta": "¿De qué tribu era jefe Ahiezer hijo de Amisadai?",
+   "explicacion": "Estuvo con Moisés al hacer la cuenta.",
+   "verificar": [
+    {
+     "ref": "1:12",
+     "contiene": [
+      "De Dan, Ahiezer hijo de Amisadai"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "dan",
+    "de dan",
+    "la de dan",
+    "tribu de dan",
+    "la tribu de dan",
+    "de la tribu de dan"
+   ],
+   "mostrar": "Dan"
+  },
+  {
+   "id": "NM01-D08",
+   "dif": "dificil",
+   "ref": "Nm 1:14",
+   "pregunta": "¿De qué tribu era jefe Eliasaf hijo de Deuel?",
+   "explicacion": "Fue designado por su nombre, como los demás jefes.",
+   "verificar": [
+    {
+     "ref": "1:14",
+     "contiene": [
+      "De Gad, Eliasaf hijo de Deuel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Gad",
+    "Aser",
+    "Neftalí",
+    "Isacar"
+   ]
+  },
+  {
+   "id": "NM01-D09",
+   "dif": "dificil",
+   "ref": "Nm 1:16",
+   "pregunta": "¿De qué eran capitanes los príncipes nombrados para el censo?",
+   "explicacion": "Eran príncipes de las tribus de sus padres.",
+   "verificar": [
+    {
+     "ref": "1:16",
+     "contiene": [
+      "capitanes de los millares de Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De los millares de Israel",
+    "De los carros de guerra",
+    "De la guardia del altar",
+    "De los arqueros de Israel"
+   ]
+  },
+  {
+   "id": "NM01-D10",
+   "dif": "dificil",
+   "ref": "Nm 1:21",
+   "pregunta": "¿Cuántos fueron los contados de la tribu de Rubén?",
+   "explicacion": "Son los varones que tenían la edad señalada.",
+   "verificar": [
+    {
+     "ref": "1:21",
+     "contiene": [
+      "los contados de la tribu de Rubén fueron cuarenta y seis mil quinientos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "46.500",
+    "59.300",
+    "45.650",
+    "41.500"
+   ]
+  },
+  {
+   "id": "NM01-D11",
+   "dif": "dificil",
+   "ref": "Nm 1:33",
+   "pregunta": "¿Cuántos fueron los contados de la tribu de Efraín?",
+   "explicacion": "Se la contó entre los hijos de José.",
+   "verificar": [
+    {
+     "ref": "1:33",
+     "contiene": [
+      "los contados de la tribu de Efraín fueron cuarenta mil quinientos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "40.500",
+    "32.200",
+    "35.400",
+    "53.400"
+   ]
+  },
+  {
+   "id": "NM01-D12",
+   "dif": "dificil",
+   "ref": "Nm 1:39",
+   "pregunta": "¿Qué tribu fue la segunda con más varones contados en el censo?",
+   "explicacion": "Superó los sesenta mil hombres.",
+   "verificar": [
+    {
+     "ref": "1:39",
+     "contiene": [
+      "los contados de la tribu de Dan fueron sesenta y dos mil setecientos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Dan",
+    "Simeón",
+    "Zabulón",
+    "Isacar"
+   ]
+  },
+  {
+   "id": "NM01-D13",
+   "dif": "dificil",
+   "ref": "Nm 1:53",
+   "pregunta": "¿Qué se evitaba sobre la congregación si los levitas acampaban donde Jehová mandó?",
+   "explicacion": "A ellos les tocaba guardar el lugar.",
+   "verificar": [
+    {
+     "ref": "1:53",
+     "contiene": [
+      "para que no haya ira sobre la congregación"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La ira",
+    "El hambre",
+    "La sequía",
+    "La lepra"
+   ]
+  }
+ ]
+}
