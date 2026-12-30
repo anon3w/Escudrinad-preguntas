@@ -1,0 +1,652 @@
+{
+ "libro": "Números",
+ "nivel": "Números 31",
+ "titulo": "La guerra contra Madián",
+ "capitulos": [
+  31
+ ],
+ "preguntas": [
+  {
+   "id": "NM31-F01",
+   "dif": "facil",
+   "ref": "Nm 31:2",
+   "pregunta": "¿Qué le pasaría a Moisés después de la venganza contra Madián?",
+   "explicacion": "Jehová se lo dijo al darle la orden.",
+   "verificar": [
+    {
+     "ref": "31:2",
+     "contiene": [
+      "después serás recogido a tu pueblo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sería recogido a su pueblo",
+    "Subiría al monte de Hor",
+    "Pasaría el Jordán con Israel",
+    "Repartiría la tierra de Canaán"
+   ]
+  },
+  {
+   "id": "NM31-F02",
+   "dif": "facil",
+   "ref": "Nm 31:4",
+   "pregunta": "¿Cuántos hombres de cada tribu fueron enviados a la guerra contra Madián? (escribe el número)",
+   "explicacion": "Participaron todas las tribus de Israel.",
+   "verificar": [
+    {
+     "ref": "31:4",
+     "contiene": [
+      "Mil de cada tribu de todas las tribus de los hijos de Israel"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "mil",
+    "1000",
+    "1 000",
+    "mil hombres",
+    "1000 hombres"
+   ],
+   "mostrar": "Mil"
+  },
+  {
+   "id": "NM31-F03",
+   "dif": "facil",
+   "ref": "Nm 31:6",
+   "pregunta": "¿Qué hijo del sacerdote Eleazar fue a la guerra contra Madián?",
+   "explicacion": "Lo envió Moisés con los hombres de las tribus.",
+   "verificar": [
+    {
+     "ref": "31:6",
+     "contiene": [
+      "Finees hijo del sacerdote Eleazar fue a la guerra"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "finees"
+   ],
+   "mostrar": "Finees"
+  },
+  {
+   "id": "NM31-F04",
+   "dif": "facil",
+   "ref": "Nm 31:8",
+   "pregunta": "¿Cuántos reyes de Madián murieron en la guerra? (escribe el número)",
+   "explicacion": "El texto da el nombre de cada uno.",
+   "verificar": [
+    {
+     "ref": "31:8",
+     "contiene": [
+      "cinco reyes de Madián"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cinco",
+    "5",
+    "cinco reyes",
+    "5 reyes"
+   ],
+   "mostrar": "Cinco"
+  },
+  {
+   "id": "NM31-F05",
+   "dif": "facil",
+   "ref": "Nm 31:8",
+   "pregunta": "¿Qué hijo de Beor murió a espada en la guerra contra Madián?",
+   "explicacion": "Murió además de los reyes madianitas.",
+   "verificar": [
+    {
+     "ref": "31:8",
+     "contiene": [
+      "también a Balaam hijo de Beor mataron a espada"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "balaam"
+   ],
+   "mostrar": "Balaam"
+  },
+  {
+   "id": "NM31-F06",
+   "dif": "facil",
+   "ref": "Nm 31:10",
+   "pregunta": "¿Qué hicieron los israelitas con las ciudades de los madianitas?",
+   "explicacion": "Lo mismo hicieron con las aldeas y habitaciones.",
+   "verificar": [
+    {
+     "ref": "31:10",
+     "contiene": [
+      "e incendiaron todas sus ciudades, aldeas y habitaciones"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las incendiaron",
+    "Las habitaron",
+    "Las fortificaron",
+    "Las vendieron"
+   ]
+  },
+  {
+   "id": "NM31-F07",
+   "dif": "facil",
+   "ref": "Nm 31:14",
+   "pregunta": "¿Contra quiénes se enojó Moisés cuando el ejército volvió de Madián?",
+   "explicacion": "Venían de la guerra.",
+   "verificar": [
+    {
+     "ref": "31:14",
+     "contiene": [
+      "se enojó Moisés contra los capitanes del ejército"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Contra los capitanes del ejército",
+    "Contra los príncipes de las tribus",
+    "Contra los ancianos del pueblo",
+    "Contra los levitas del campamento"
+   ]
+  },
+  {
+   "id": "NM31-F08",
+   "dif": "facil",
+   "ref": "Nm 31:19",
+   "pregunta": "¿Cuántos días debía permanecer fuera del campamento quien hubiera tocado muerto en la guerra? (escribe el número)",
+   "explicacion": "También quien hubiera dado muerte a alguien.",
+   "verificar": [
+    {
+     "ref": "31:19",
+     "contiene": [
+      "permaneced fuera del campamento siete días"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "siete",
+    "7",
+    "siete dias",
+    "7 dias"
+   ],
+   "mostrar": "Siete"
+  },
+  {
+   "id": "NM31-F09",
+   "dif": "facil",
+   "ref": "Nm 31:23",
+   "pregunta": "¿Por dónde había que hacer pasar las cosas del botín que no resisten el fuego?",
+   "explicacion": "Así lo mandaba la ordenanza de la ley.",
+   "verificar": [
+    {
+     "ref": "31:23",
+     "contiene": [
+      "haréis pasar por agua todo lo que no resiste el fuego"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "por agua",
+    "agua",
+    "por el agua",
+    "el agua"
+   ],
+   "mostrar": "Por agua"
+  },
+  {
+   "id": "NM31-F10",
+   "dif": "facil",
+   "ref": "Nm 31:27",
+   "pregunta": "¿Cómo se partió el botín entre los que pelearon y toda la congregación?",
+   "explicacion": "Así lo mandó Jehová a Moisés.",
+   "verificar": [
+    {
+     "ref": "31:27",
+     "contiene": [
+      "partirás por mitades el botín entre los que pelearon"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por mitades",
+    "Por sorteo",
+    "Por edades",
+    "Por familias"
+   ]
+  },
+  {
+   "id": "NM31-F11",
+   "dif": "facil",
+   "ref": "Nm 31:32",
+   "pregunta": "¿Qué animales eran los más numerosos en el botín tomado a Madián?",
+   "explicacion": "Pasaban de seiscientas mil.",
+   "verificar": [
+    {
+     "ref": "31:32",
+     "contiene": [
+      "seiscientas setenta y cinco mil ovejas"
+     ]
+    },
+    {
+     "ref": "31:33",
+     "contiene": [
+      "setenta y dos mil bueyes"
+     ]
+    },
+    {
+     "ref": "31:34",
+     "contiene": [
+      "sesenta y un mil asnos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ovejas",
+    "Bueyes",
+    "Asnos",
+    "Camellos"
+   ]
+  },
+  {
+   "id": "NM31-F12",
+   "dif": "facil",
+   "ref": "Nm 31:47",
+   "pregunta": "¿Qué tenían a su cargo los levitas que recibieron parte del botín?",
+   "explicacion": "Moisés les dio lo que Jehová había mandado.",
+   "verificar": [
+    {
+     "ref": "31:47",
+     "contiene": [
+      "los levitas, que tenían la guarda del tabernáculo de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La guarda del tabernáculo",
+    "La cuenta de los ganados",
+    "El mando de los ejércitos",
+    "El cuidado de los cautivos"
+   ]
+  },
+  {
+   "id": "NM31-F13",
+   "dif": "facil",
+   "ref": "Nm 31:49",
+   "pregunta": "Al tomar razón de los hombres de guerra que volvieron de Madián, ¿cuántos faltaban?",
+   "explicacion": "Se lo comunicaron a Moisés.",
+   "verificar": [
+    {
+     "ref": "31:49",
+     "contiene": [
+      "ninguno ha faltado de nosotros"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ninguno",
+    "0",
+    "cero",
+    "nadie",
+    "ningun hombre",
+    "ninguno falto"
+   ],
+   "mostrar": "Ninguno"
+  },
+  {
+   "id": "NM31-F14",
+   "dif": "facil",
+   "ref": "Nm 31:50",
+   "pregunta": "¿De qué metal eran las alhajas ofrecidas a Jehová después de la guerra contra Madián?",
+   "explicacion": "Cada uno ofreció de lo que había hallado.",
+   "verificar": [
+    {
+     "ref": "31:50",
+     "contiene": [
+      "alhajas de oro, brazaletes, manillas, anillos, zarcillos y cadenas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "oro",
+    "de oro",
+    "el oro"
+   ],
+   "mostrar": "Oro"
+  },
+  {
+   "id": "NM31-D01",
+   "dif": "dificil",
+   "ref": "Nm 31:6",
+   "pregunta": "Además de los vasos del santuario, ¿qué se llevó a la guerra contra Madián para tocar?",
+   "explicacion": "Las llevaba en su mano el hijo del sacerdote.",
+   "verificar": [
+    {
+     "ref": "31:6",
+     "contiene": [
+      "con las trompetas en su mano para tocar"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "trompetas",
+    "las trompetas",
+    "con las trompetas"
+   ],
+   "mostrar": "Trompetas"
+  },
+  {
+   "id": "NM31-D02",
+   "dif": "dificil",
+   "ref": "Nm 31:8",
+   "pregunta": "¿Cuál de estos era rey de Madián?",
+   "explicacion": "Mataron a todos los reyes madianitas.",
+   "verificar": [
+    {
+     "ref": "31:8",
+     "contiene": [
+      "los reyes de Madián, Evi, Requem, Zur, Hur y Reba"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Requem",
+    "Sehón",
+    "Balac",
+    "Og"
+   ]
+  },
+  {
+   "id": "NM31-D03",
+   "dif": "dificil",
+   "ref": "Nm 31:16",
+   "pregunta": "Según Moisés, ¿en lo tocante a qué habían prevaricado los hijos de Israel contra Jehová?",
+   "explicacion": "Por aquello hubo mortandad en la congregación.",
+   "verificar": [
+    {
+     "ref": "31:16",
+     "contiene": [
+      "prevaricasen contra Jehová en lo tocante a Baal-peor"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "baal peor",
+    "baalpeor",
+    "a baal peor",
+    "en lo tocante a baal peor"
+   ],
+   "mostrar": "Baal-peor"
+  },
+  {
+   "id": "NM31-D04",
+   "dif": "dificil",
+   "ref": "Nm 31:19",
+   "pregunta": "¿Qué dos días debían purificarse los que hubieran tocado muerto en la guerra contra Madián?",
+   "explicacion": "También debían hacerlo sus cautivos.",
+   "verificar": [
+    {
+     "ref": "31:19",
+     "contiene": [
+      "os purificaréis al tercer día y al séptimo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El tercero y el séptimo",
+    "El primero y el quinto",
+    "El segundo y el sexto",
+    "El cuarto y el octavo"
+   ]
+  },
+  {
+   "id": "NM31-D05",
+   "dif": "dificil",
+   "ref": "Nm 31:20",
+   "pregunta": "¿De qué animal era el pelo de las obras que había que purificar tras la guerra?",
+   "explicacion": "También había que purificar los utensilios de madera.",
+   "verificar": [
+    {
+     "ref": "31:20",
+     "contiene": [
+      "toda obra de pelo de cabra"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cabra",
+    "de cabra",
+    "la cabra",
+    "cabras",
+    "de cabras"
+   ],
+   "mostrar": "Cabra"
+  },
+  {
+   "id": "NM31-D06",
+   "dif": "dificil",
+   "ref": "Nm 31:21",
+   "pregunta": "¿Quién explicó a los hombres que venían de la guerra la ordenanza de la ley?",
+   "explicacion": "Dijo que Jehová la había mandado a Moisés.",
+   "verificar": [
+    {
+     "ref": "31:21",
+     "contiene": [
+      "el sacerdote Eleazar dijo a los hombres de guerra que venían de la guerra"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "eleazar",
+    "el sacerdote eleazar",
+    "eleazar el sacerdote"
+   ],
+   "mostrar": "Eleazar"
+  },
+  {
+   "id": "NM31-D07",
+   "dif": "dificil",
+   "ref": "Nm 31:24",
+   "pregunta": "¿Qué debían lavar los hombres de guerra antes de entrar en el campamento?",
+   "explicacion": "Después de hacerlo quedarían limpios.",
+   "verificar": [
+    {
+     "ref": "31:24",
+     "contiene": [
+      "lavaréis vuestros vestidos el séptimo día"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sus vestidos",
+    "vestidos",
+    "los vestidos",
+    "su vestido"
+   ],
+   "mostrar": "Sus vestidos"
+  },
+  {
+   "id": "NM31-D08",
+   "dif": "dificil",
+   "ref": "Nm 31:28",
+   "pregunta": "Del botín de los hombres de guerra, ¿qué tributo se apartó para Jehová?",
+   "explicacion": "Se tomaba de las personas y de los animales.",
+   "verificar": [
+    {
+     "ref": "31:28",
+     "contiene": [
+      "de quinientos, uno, así de las personas como de los bueyes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Uno de cada quinientos",
+    "Uno de cada cien",
+    "Uno de cada diez",
+    "Uno de cada mil"
+   ]
+  },
+  {
+   "id": "NM31-D09",
+   "dif": "dificil",
+   "ref": "Nm 31:30",
+   "pregunta": "Del botín de la congregación, ¿qué parte tomó Moisés para los levitas?",
+   "explicacion": "Se tomaba de las personas y de todo animal.",
+   "verificar": [
+    {
+     "ref": "31:30",
+     "contiene": [
+      "tomarás uno de cada cincuenta"
+     ]
+    },
+    {
+     "ref": "31:47",
+     "contiene": [
+      "tomó Moisés uno de cada cincuenta"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Uno de cada cincuenta",
+    "Uno de cada veinte",
+    "Uno de cada setenta",
+    "Uno de cada cuarenta"
+   ]
+  },
+  {
+   "id": "NM31-D10",
+   "dif": "dificil",
+   "ref": "Nm 31:33",
+   "pregunta": "¿Cuántos bueyes había en todo el botín tomado a Madián?",
+   "explicacion": "Había más bueyes que asnos.",
+   "verificar": [
+    {
+     "ref": "31:33",
+     "contiene": [
+      "setenta y dos mil bueyes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Setenta y dos mil",
+    "Sesenta y un mil",
+    "Treinta y seis mil",
+    "Cuarenta y cinco mil"
+   ]
+  },
+  {
+   "id": "NM31-D11",
+   "dif": "dificil",
+   "ref": "Nm 31:41",
+   "pregunta": "¿A quién dio Moisés el tributo del botín de los hombres de guerra?",
+   "explicacion": "Era una ofrenda elevada a Jehová.",
+   "verificar": [
+    {
+     "ref": "31:41",
+     "contiene": [
+      "dio Moisés el tributo, para ofrenda elevada a Jehová, al sacerdote Eleazar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al sacerdote Eleazar",
+    "A Josué hijo de Nun",
+    "A Caleb hijo de Jefone",
+    "A los ancianos de Israel"
+   ]
+  },
+  {
+   "id": "NM31-D12",
+   "dif": "dificil",
+   "ref": "Nm 31:50",
+   "pregunta": "¿Para qué se ofrecieron alhajas a Jehová después de la guerra contra Madián?",
+   "explicacion": "Había brazaletes, anillos y cadenas, entre otras.",
+   "verificar": [
+    {
+     "ref": "31:50",
+     "contiene": [
+      "para hacer expiación por nuestras almas delante de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para hacer expiación por sus almas",
+    "Para adornar el arca del testimonio",
+    "Para pagar el rescate de los cautivos",
+    "Para fundir vasos para el santuario"
+   ]
+  },
+  {
+   "id": "NM31-D13",
+   "dif": "dificil",
+   "ref": "Nm 31:52",
+   "pregunta": "¿Quiénes ofrecieron alhajas a Jehová después de la guerra contra Madián?",
+   "explicacion": "La ofrenda pasó de dieciséis mil siclos.",
+   "verificar": [
+    {
+     "ref": "31:52",
+     "contiene": [
+      "que ofrecieron a Jehová los jefes de millares y de centenas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los jefes de millares y de centenas",
+    "Los príncipes de las doce tribus",
+    "Los ancianos de la congregación",
+    "Los hijos del sacerdote Aarón"
+   ]
+  },
+  {
+   "id": "NM31-D14",
+   "dif": "dificil",
+   "ref": "Nm 31:54",
+   "pregunta": "¿Adónde se llevaron las alhajas ofrecidas después de la guerra contra Madián?",
+   "explicacion": "Quedaron allí por memoria de los hijos de Israel.",
+   "verificar": [
+    {
+     "ref": "31:54",
+     "contiene": [
+      "lo trajeron al tabernáculo de reunión, por memoria de los hijos de Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al tabernáculo de reunión",
+    "Al monte de Abarim",
+    "A la tienda de Moisés",
+    "A las ciudades de los levitas"
+   ]
+  }
+ ]
+}

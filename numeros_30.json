@@ -1,0 +1,354 @@
+{
+ "libro": "Números",
+ "nivel": "Números 30",
+ "titulo": "La ley de los votos",
+ "capitulos": [
+  30
+ ],
+ "preguntas": [
+  {
+   "id": "NM30-F01",
+   "dif": "facil",
+   "ref": "Nm 30:1",
+   "pregunta": "¿A quiénes habló Moisés para darles la ley de los votos?",
+   "explicacion": "Eran de los hijos de Israel.",
+   "verificar": [
+    {
+     "ref": "30:1",
+     "contiene": [
+      "Habló Moisés a los príncipes de las tribus"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los príncipes de las tribus",
+    "A los hijos de Aarón",
+    "A los setenta ancianos",
+    "A los jueces de las ciudades"
+   ]
+  },
+  {
+   "id": "NM30-F02",
+   "dif": "facil",
+   "ref": "Nm 30:2",
+   "pregunta": "¿Qué no quebrantará quien haga voto a Jehová?",
+   "explicacion": "Lo mismo vale para el juramento.",
+   "verificar": [
+    {
+     "ref": "30:2",
+     "contiene": [
+      "no quebrantará su palabra"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "su palabra",
+    "palabra",
+    "la palabra"
+   ],
+   "mostrar": "Su palabra"
+  },
+  {
+   "id": "NM30-F03",
+   "dif": "facil",
+   "ref": "Nm 30:2",
+   "pregunta": "¿Qué ligaba con obligación quien hacía juramento?",
+   "explicacion": "Debía cumplir lo que había dicho.",
+   "verificar": [
+    {
+     "ref": "30:2",
+     "contiene": [
+      "hiciere juramento ligando su alma con obligación"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su alma",
+    "Su casa",
+    "Su mano",
+    "Su tierra"
+   ]
+  },
+  {
+   "id": "NM30-F04",
+   "dif": "facil",
+   "ref": "Nm 30:5",
+   "pregunta": "¿Qué hará Jehová con la hija a quien su padre le vedó el voto?",
+   "explicacion": "El texto da como razón lo que hizo su padre.",
+   "verificar": [
+    {
+     "ref": "30:5",
+     "contiene": [
+      "Jehová la perdonará, por cuanto su padre se lo vedó"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La perdonará",
+    "La castigará",
+    "La apartará",
+    "La probará"
+   ]
+  },
+  {
+   "id": "NM30-F05",
+   "dif": "facil",
+   "ref": "Nm 30:7",
+   "pregunta": "¿Qué hacía el marido al oír los votos de su mujer, para que quedaran firmes?",
+   "explicacion": "También quedaba firme la obligación de ella.",
+   "verificar": [
+    {
+     "ref": "30:7",
+     "contiene": [
+      "cuando lo oyere callare a ello, los votos de ella serán firmes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Callar",
+    "Jurar",
+    "Ofrecer sacrificio",
+    "Avisar al sacerdote"
+   ]
+  },
+  {
+   "id": "NM30-F06",
+   "dif": "facil",
+   "ref": "Nm 30:8",
+   "pregunta": "Si el marido vedaba el voto de su mujer cuando lo oía, ¿cómo quedaba el voto?",
+   "explicacion": "Lo mismo pasaba con lo que ella había pronunciado.",
+   "verificar": [
+    {
+     "ref": "30:8",
+     "contiene": [
+      "le vedó, entonces el voto que ella hizo, y lo que pronunció de sus labios con que ligó su alma, será nulo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Nulo",
+    "Firme",
+    "Aplazado",
+    "Doblado"
+   ]
+  },
+  {
+   "id": "NM30-F07",
+   "dif": "facil",
+   "ref": "Nm 30:16",
+   "pregunta": "¿Entre quiénes regulan los votos las normas que recibió Moisés?",
+   "explicacion": "Así se resume la ley al terminar.",
+   "verificar": [
+    {
+     "ref": "30:16",
+     "contiene": [
+      "entre el varón y su mujer, y entre el padre y su hija"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Entre marido y mujer, y entre padre e hija",
+    "Entre amo y siervo, y entre rey y pueblo",
+    "Entre hermano y hermano, y entre suegra y nuera",
+    "Entre sacerdote y levita, y entre juez y testigo"
+   ]
+  },
+  {
+   "id": "NM30-D01",
+   "dif": "dificil",
+   "ref": "Nm 30:2",
+   "pregunta": "¿Conforme a qué debía actuar quien hacía voto a Jehová?",
+   "explicacion": "El texto habla de cumplir lo dicho.",
+   "verificar": [
+    {
+     "ref": "30:2",
+     "contiene": [
+      "hará conforme a todo lo que salió de su boca"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A todo lo que salió de su boca",
+    "A todo lo que mandara el juez",
+    "A todo lo que pudiera pagar",
+    "A todo lo que pidiera su familia"
+   ]
+  },
+  {
+   "id": "NM30-D02",
+   "dif": "dificil",
+   "ref": "Nm 30:3",
+   "pregunta": "¿En qué etapa de su vida está la mujer que hace voto en casa de su padre?",
+   "explicacion": "En ese caso el padre podía intervenir.",
+   "verificar": [
+    {
+     "ref": "30:3",
+     "contiene": [
+      "en casa de su padre, en su juventud"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "juventud",
+    "en su juventud",
+    "la juventud",
+    "en la juventud",
+    "su juventud"
+   ],
+   "mostrar": "En su juventud"
+  },
+  {
+   "id": "NM30-D03",
+   "dif": "dificil",
+   "ref": "Nm 30:5",
+   "pregunta": "¿Qué día podía el padre vedar los votos de su hija?",
+   "explicacion": "El caso es el de la hija en casa de su padre.",
+   "verificar": [
+    {
+     "ref": "30:5",
+     "contiene": [
+      "si su padre le vedare el día que oyere todos sus votos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El día que los oyera",
+    "El día que ella se casara",
+    "El día de reposo",
+    "El primer día del mes"
+   ]
+  },
+  {
+   "id": "NM30-D04",
+   "dif": "dificil",
+   "ref": "Nm 30:6",
+   "pregunta": "¿De dónde salía aquello con que se obligaba la mujer casada?",
+   "explicacion": "El texto lo menciona junto a los votos.",
+   "verificar": [
+    {
+     "ref": "30:6",
+     "contiene": [
+      "pronunciare de sus labios cosa con que obligue su alma"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De sus labios",
+    "De su corazón",
+    "De sus manos",
+    "De sus sueños"
+   ]
+  },
+  {
+   "id": "NM30-D05",
+   "dif": "dificil",
+   "ref": "Nm 30:9",
+   "pregunta": "¿De qué dos clases de mujer se dice que todo voto suyo será firme?",
+   "explicacion": "No se menciona a nadie que pueda vedarlo.",
+   "verificar": [
+    {
+     "ref": "30:9",
+     "contiene": [
+      "todo voto de viuda o repudiada, con que ligare su alma, será firme"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "viuda repudiada",
+    "viuda y repudiada",
+    "viuda o repudiada",
+    "viuda u repudiada",
+    "viuda e repudiada",
+    "la viuda y la repudiada",
+    "la viuda o la repudiada",
+    "viudas repudiadas",
+    "viudas y repudiadas",
+    "viudas o repudiadas",
+    "las viudas y las repudiadas",
+    "las viudas o las repudiadas",
+    "de viuda o repudiada",
+    "de viuda y repudiada"
+   ],
+   "mostrar": "Viuda y repudiada",
+   "conjunto": true
+  },
+  {
+   "id": "NM30-D06",
+   "dif": "dificil",
+   "ref": "Nm 30:13",
+   "pregunta": "¿A qué podía obligarse con juramento la mujer casada?",
+   "explicacion": "Su marido podía intervenir en ese caso.",
+   "verificar": [
+    {
+     "ref": "30:13",
+     "contiene": [
+      "todo juramento obligándose a afligir el alma"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A afligir el alma",
+    "A servir en el santuario",
+    "A dejar su casa",
+    "A entregar sus joyas"
+   ]
+  },
+  {
+   "id": "NM30-D07",
+   "dif": "dificil",
+   "ref": "Nm 30:15",
+   "pregunta": "¿Qué llevará el marido que actúe contra los votos de su mujer después de haberlos oído?",
+   "explicacion": "La responsabilidad recae sobre él.",
+   "verificar": [
+    {
+     "ref": "30:15",
+     "contiene": [
+      "entonces él llevará el pecado de ella"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El pecado de ella",
+    "La mitad del voto",
+    "Una ofrenda al sacerdote",
+    "Una señal en la mano"
+   ]
+  },
+  {
+   "id": "NM30-D08",
+   "dif": "dificil",
+   "ref": "Nm 30:16",
+   "pregunta": "¿Qué nombre reciben al final las normas sobre los votos?",
+   "explicacion": "Moisés las recibió de Jehová.",
+   "verificar": [
+    {
+     "ref": "30:16",
+     "contiene": [
+      "Estas son las ordenanzas que Jehová mandó a Moisés"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ordenanzas",
+    "Testimonios",
+    "Proverbios",
+    "Bendiciones"
+   ]
+  }
+ ]
+}

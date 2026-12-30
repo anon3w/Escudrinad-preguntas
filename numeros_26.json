@@ -1,0 +1,662 @@
+{
+ "libro": "Números",
+ "nivel": "Números 26",
+ "titulo": "El censo de los campos de Moab",
+ "capitulos": [
+  26
+ ],
+ "preguntas": [
+  {
+   "id": "NM26-F01",
+   "dif": "facil",
+   "ref": "Nm 26:1-2",
+   "pregunta": "¿Después de qué mandó Jehová tomar el censo de los campos de Moab?",
+   "explicacion": "La orden abarcaba a toda la congregación.",
+   "verificar": [
+    {
+     "ref": "26:1",
+     "contiene": [
+      "Aconteció después de la mortandad"
+     ]
+    },
+    {
+     "ref": "26:2",
+     "contiene": [
+      "Tomad el censo de toda la congregación"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De la mortandad",
+    "De la Pascua",
+    "De una victoria",
+    "Del día de reposo"
+   ]
+  },
+  {
+   "id": "NM26-F02",
+   "dif": "facil",
+   "ref": "Nm 26:3",
+   "pregunta": "¿Frente a qué ciudad se tomó el censo de los campos de Moab?",
+   "explicacion": "El pueblo estaba junto al Jordán.",
+   "verificar": [
+    {
+     "ref": "26:3",
+     "contiene": [
+      "en los campos de Moab, junto al Jordán frente a Jericó"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jerico",
+    "frente a jerico",
+    "a jerico"
+   ],
+   "mostrar": "Jericó"
+  },
+  {
+   "id": "NM26-F03",
+   "dif": "facil",
+   "ref": "Nm 26:22",
+   "pregunta": "¿Qué tribu tuvo más contados en el censo de los campos de Moab?",
+   "explicacion": "Pasó de setenta y seis mil.",
+   "verificar": [
+    {
+     "ref": "26:22",
+     "contiene": [
+      "Estas son las familias de Judá, y fueron contados de ellas setenta y seis mil quinientos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "juda",
+    "la de juda",
+    "la tribu de juda",
+    "tribu de juda"
+   ],
+   "mostrar": "Judá"
+  },
+  {
+   "id": "NM26-F04",
+   "dif": "facil",
+   "ref": "Nm 26:28",
+   "pregunta": "En el censo de los campos de Moab, ¿qué dos hijos de José dan nombre a sus familias?",
+   "explicacion": "Cada uno se cuenta con su propia cifra.",
+   "verificar": [
+    {
+     "ref": "26:28",
+     "contiene": [
+      "Los hijos de José por sus familias: Manasés y Efraín"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "manases efrain",
+    "manases y efrain",
+    "manases e efrain",
+    "manases o efrain",
+    "efrain y manases",
+    "efrain o manases"
+   ],
+   "mostrar": "Manasés y Efraín",
+   "conjunto": true
+  },
+  {
+   "id": "NM26-F05",
+   "dif": "facil",
+   "ref": "Nm 26:33",
+   "pregunta": "¿Cuántas hijas tuvo Zelofehad?",
+   "explicacion": "El censo da el nombre de todas ellas.",
+   "verificar": [
+    {
+     "ref": "26:33",
+     "contiene": [
+      "los nombres de las hijas de Zelofehad fueron Maala, Noa, Hogla, Milca y Tirsa"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cinco",
+    "5",
+    "cinco hijas",
+    "5 hijas"
+   ],
+   "mostrar": "Cinco"
+  },
+  {
+   "id": "NM26-F06",
+   "dif": "facil",
+   "ref": "Nm 26:51",
+   "pregunta": "¿Cuántos fueron en total los hijos de Israel en el censo de los campos de Moab?",
+   "explicacion": "Los levitas se contaron aparte.",
+   "verificar": [
+    {
+     "ref": "26:51",
+     "contiene": [
+      "los contados de los hijos de Israel, seiscientos un mil setecientos treinta"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "601.730",
+    "598.340",
+    "612.450",
+    "625.110"
+   ]
+  },
+  {
+   "id": "NM26-F07",
+   "dif": "facil",
+   "ref": "Nm 26:56",
+   "pregunta": "Tras el censo de los campos de Moab, ¿conforme a qué se repartiría la heredad entre el grande y el pequeño?",
+   "explicacion": "Las tribus heredarían por los nombres de sus padres.",
+   "verificar": [
+    {
+     "ref": "26:56",
+     "contiene": [
+      "Conforme a la suerte será repartida su heredad entre el grande y el pequeño"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "la suerte",
+    "por suerte",
+    "suerte",
+    "por suertes",
+    "a suerte",
+    "a suertes",
+    "por la suerte",
+    "conforme a la suerte",
+    "echando suertes",
+    "a la suerte"
+   ],
+   "mostrar": "La suerte"
+  },
+  {
+   "id": "NM26-F08",
+   "dif": "facil",
+   "ref": "Nm 26:59",
+   "pregunta": "¿Cómo se llamaba la madre de Moisés y Aarón?",
+   "explicacion": "Nació en Egipto.",
+   "verificar": [
+    {
+     "ref": "26:59",
+     "contiene": [
+      "La mujer de Amram se llamó Jocabed"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jocabed"
+   ],
+   "mostrar": "Jocabed"
+  },
+  {
+   "id": "NM26-F09",
+   "dif": "facil",
+   "ref": "Nm 26:59",
+   "pregunta": "¿Cómo se llamaba la hermana de Aarón y Moisés?",
+   "explicacion": "Se la nombra después de sus hermanos.",
+   "verificar": [
+    {
+     "ref": "26:59",
+     "contiene": [
+      "a Aarón y a Moisés, y a María su hermana"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "maria"
+   ],
+   "mostrar": "María"
+  },
+  {
+   "id": "NM26-F10",
+   "dif": "facil",
+   "ref": "Nm 26:62",
+   "pregunta": "En el censo de los campos de Moab, ¿desde qué edad fueron contados los levitas varones?",
+   "explicacion": "Se contaron aparte de los demás.",
+   "verificar": [
+    {
+     "ref": "26:62",
+     "contiene": [
+      "todos varones de un mes arriba"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Desde un mes",
+    "Desde ocho días",
+    "Desde cinco años",
+    "Desde treinta años"
+   ]
+  },
+  {
+   "id": "NM26-F11",
+   "dif": "facil",
+   "ref": "Nm 26:62",
+   "pregunta": "¿Qué no se daría a los levitas entre los hijos de Israel?",
+   "explicacion": "Por eso no se contaron con los demás.",
+   "verificar": [
+    {
+     "ref": "26:62",
+     "contiene": [
+      "por cuanto no les había de ser dada heredad entre los hijos de Israel"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "heredad",
+    "una heredad",
+    "la heredad",
+    "heredad propia",
+    "tierra",
+    "tierras",
+    "tierra en heredad"
+   ],
+   "mostrar": "Heredad"
+  },
+  {
+   "id": "NM26-F12",
+   "dif": "facil",
+   "ref": "Nm 26:63",
+   "pregunta": "¿Qué sacerdote contó a Israel junto con Moisés en los campos de Moab?",
+   "explicacion": "Era hijo de Aarón.",
+   "verificar": [
+    {
+     "ref": "26:63",
+     "contiene": [
+      "los contados por Moisés y el sacerdote Eleazar"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "eleazar",
+    "el sacerdote eleazar"
+   ],
+   "mostrar": "Eleazar"
+  },
+  {
+   "id": "NM26-F13",
+   "dif": "facil",
+   "ref": "Nm 26:64",
+   "pregunta": "¿Dónde habían contado Moisés y Aarón a los hijos de Israel?",
+   "explicacion": "El de los campos de Moab fue un censo posterior.",
+   "verificar": [
+    {
+     "ref": "26:64",
+     "contiene": [
+      "contaron a los hijos de Israel en el desierto de Sinaí"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sinai",
+    "el de sinai",
+    "de sinai",
+    "en el de sinai",
+    "desierto de sinai",
+    "el desierto de sinai",
+    "en el desierto de sinai",
+    "el del sinai",
+    "del sinai",
+    "el sinai",
+    "en sinai",
+    "en el sinai"
+   ],
+   "mostrar": "En el desierto de Sinaí"
+  },
+  {
+   "id": "NM26-F14",
+   "dif": "facil",
+   "ref": "Nm 26:65",
+   "pregunta": "De los contados por Moisés y Aarón, ¿qué dos varones quedaban en el censo de los campos de Moab?",
+   "explicacion": "Todos los demás habían muerto.",
+   "verificar": [
+    {
+     "ref": "26:65",
+     "contiene": [
+      "no quedó varón de ellos, sino Caleb hijo de Jefone y Josué hijo de Nun"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "caleb josue",
+    "caleb y josue",
+    "caleb o josue",
+    "josue y caleb",
+    "josue o caleb",
+    "caleb hijo de jefone y josue hijo de nun",
+    "josue hijo de nun y caleb hijo de jefone"
+   ],
+   "mostrar": "Caleb y Josué",
+   "conjunto": true
+  },
+  {
+   "id": "NM26-D01",
+   "dif": "dificil",
+   "ref": "Nm 26:8-9",
+   "pregunta": "¿Cómo se llamaba el padre de Datán y Abiram?",
+   "explicacion": "Era de la familia de Falú, de Rubén.",
+   "verificar": [
+    {
+     "ref": "26:8-9",
+     "contiene": [
+      "Y los hijos de Eliab: Nemuel, Datán y Abiram"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "eliab"
+   ],
+   "mostrar": "Eliab"
+  },
+  {
+   "id": "NM26-D02",
+   "dif": "dificil",
+   "ref": "Nm 26:11",
+   "pregunta": "¿Qué fue de los hijos de Coré cuando pereció el grupo de su padre?",
+   "explicacion": "Su suerte fue distinta de la de su padre.",
+   "verificar": [
+    {
+     "ref": "26:11",
+     "contiene": [
+      "Mas los hijos de Coré no murieron"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No murieron",
+    "Los consumió el fuego",
+    "Huyeron a Egipto",
+    "Quedaron leprosos"
+   ]
+  },
+  {
+   "id": "NM26-D03",
+   "dif": "dificil",
+   "ref": "Nm 26:14",
+   "pregunta": "¿Qué tribu tuvo menos contados en el censo de los campos de Moab, sin incluir a los levitas?",
+   "explicacion": "Apenas pasó de veintidós mil.",
+   "verificar": [
+    {
+     "ref": "26:14",
+     "contiene": [
+      "Estas son las familias de los simeonitas, veintidós mil doscientos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "simeon",
+    "la de simeon",
+    "la tribu de simeon",
+    "tribu de simeon"
+   ],
+   "mostrar": "Simeón"
+  },
+  {
+   "id": "NM26-D04",
+   "dif": "dificil",
+   "ref": "Nm 26:19",
+   "pregunta": "¿En qué tierra murieron Er y Onán, hijos de Judá?",
+   "explicacion": "Las familias de Judá vienen de otros hijos.",
+   "verificar": [
+    {
+     "ref": "26:19",
+     "contiene": [
+      "Er y Onán murieron en la tierra de Canaán"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "canaan",
+    "en canaan",
+    "la de canaan",
+    "en la de canaan",
+    "tierra de canaan",
+    "la tierra de canaan",
+    "en la tierra de canaan"
+   ],
+   "mostrar": "En Canaán"
+  },
+  {
+   "id": "NM26-D05",
+   "dif": "dificil",
+   "ref": "Nm 26:33",
+   "pregunta": "¿Cuál de estas mujeres era hija de Zelofehad?",
+   "explicacion": "Zelofehad no tuvo hijos varones.",
+   "verificar": [
+    {
+     "ref": "26:33",
+     "contiene": [
+      "los nombres de las hijas de Zelofehad fueron Maala, Noa, Hogla, Milca y Tirsa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tirsa",
+    "Dina",
+    "Séfora",
+    "Rahab"
+   ]
+  },
+  {
+   "id": "NM26-D06",
+   "dif": "dificil",
+   "ref": "Nm 26:33",
+   "pregunta": "¿Cómo se llamaba el padre de Zelofehad?",
+   "explicacion": "Pertenecía a las familias de Manasés.",
+   "verificar": [
+    {
+     "ref": "26:33",
+     "contiene": [
+      "Y Zelofehad hijo de Hefer"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hefer",
+    "Maquir",
+    "Sutela",
+    "Galaad"
+   ]
+  },
+  {
+   "id": "NM26-D07",
+   "dif": "dificil",
+   "ref": "Nm 26:46",
+   "pregunta": "¿Cómo se llamaba la hija de Aser que nombra el censo de los campos de Moab?",
+   "explicacion": "Se la nombra tras las familias de sus hermanos.",
+   "verificar": [
+    {
+     "ref": "26:46",
+     "contiene": [
+      "el nombre de la hija de Aser fue Sera"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sera"
+   ],
+   "mostrar": "Sera"
+  },
+  {
+   "id": "NM26-D08",
+   "dif": "dificil",
+   "ref": "Nm 26:54",
+   "pregunta": "Tras el censo de los campos de Moab, ¿conforme a qué se daría más o menos tierra a cada uno?",
+   "explicacion": "A los más les correspondía más.",
+   "verificar": [
+    {
+     "ref": "26:54",
+     "contiene": [
+      "a cada uno se le dará su heredad conforme a sus contados"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Conforme a sus contados",
+    "Conforme a sus ganados",
+    "Conforme a sus ofrendas",
+    "Conforme a sus victorias"
+   ]
+  },
+  {
+   "id": "NM26-D09",
+   "dif": "dificil",
+   "ref": "Nm 26:57",
+   "pregunta": "En el censo de los campos de Moab, ¿qué tres varones encabezan las primeras familias de los levitas?",
+   "explicacion": "De cada uno toma nombre una familia.",
+   "verificar": [
+    {
+     "ref": "26:57",
+     "contiene": [
+      "de Gersón, la familia de los gersonitas",
+      "de Coat, la familia de los coatitas",
+      "de Merari, la familia de los meraritas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "gerson coat merari",
+    "gerson coat y merari",
+    "gerson coat o merari",
+    "gerson y coat y merari"
+   ],
+   "mostrar": "Gersón, Coat y Merari",
+   "conjunto": true
+  },
+  {
+   "id": "NM26-D10",
+   "dif": "dificil",
+   "ref": "Nm 26:58",
+   "pregunta": "¿Quién engendró a Amram?",
+   "explicacion": "Era de la tribu de Leví.",
+   "verificar": [
+    {
+     "ref": "26:58",
+     "contiene": [
+      "Y Coat engendró a Amram"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "coat"
+   ],
+   "mostrar": "Coat"
+  },
+  {
+   "id": "NM26-D11",
+   "dif": "dificil",
+   "ref": "Nm 26:59",
+   "pregunta": "¿De quién era hija la madre de Moisés?",
+   "explicacion": "Le nació en Egipto.",
+   "verificar": [
+    {
+     "ref": "26:59",
+     "contiene": [
+      "hija de Leví, que le nació a Leví en Egipto"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "levi",
+    "de levi"
+   ],
+   "mostrar": "De Leví"
+  },
+  {
+   "id": "NM26-D12",
+   "dif": "dificil",
+   "ref": "Nm 26:59",
+   "pregunta": "¿Cómo se llamaba el padre de Moisés y Aarón?",
+   "explicacion": "También fue padre de una hija.",
+   "verificar": [
+    {
+     "ref": "26:59",
+     "contiene": [
+      "ésta dio a luz de Amram a Aarón y a Moisés"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Amram",
+    "Itamar",
+    "Eliab",
+    "Jefone"
+   ]
+  },
+  {
+   "id": "NM26-D13",
+   "dif": "dificil",
+   "ref": "Nm 26:62",
+   "pregunta": "¿Cuántos levitas fueron contados en el censo de los campos de Moab?",
+   "explicacion": "Solo se contaron los varones.",
+   "verificar": [
+    {
+     "ref": "26:62",
+     "contiene": [
+      "De los levitas fueron contados veintitrés mil"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "23000",
+    "23 000",
+    "23 mil",
+    "veintitres mil",
+    "veinte y tres mil"
+   ],
+   "mostrar": "23.000"
+  },
+  {
+   "id": "NM26-D14",
+   "dif": "dificil",
+   "ref": "Nm 26:65",
+   "pregunta": "¿Qué había dicho Jehová de los contados por Moisés y Aarón?",
+   "explicacion": "El censo de los campos de Moab mostró que se había cumplido.",
+   "verificar": [
+    {
+     "ref": "26:65",
+     "contiene": [
+      "Porque Jehová había dicho de ellos: Morirán en el desierto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Morirán en el desierto",
+    "Volverán a Egipto",
+    "Heredarán la tierra",
+    "Servirán a Moab"
+   ]
+  }
+ ]
+}

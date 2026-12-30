@@ -1,0 +1,640 @@
+{
+ "libro": "Números",
+ "nivel": "Números 33",
+ "titulo": "Las jornadas de Israel",
+ "capitulos": [
+  33
+ ],
+ "preguntas": [
+  {
+   "id": "NM33-F01",
+   "dif": "facil",
+   "ref": "Nm 33:1",
+   "pregunta": "¿Bajo el mando de quiénes salieron de Egipto los hijos de Israel?",
+   "explicacion": "El pueblo salió por sus ejércitos.",
+   "verificar": [
+    {
+     "ref": "33:1",
+     "contiene": [
+      "bajo el mando de Moisés y Aarón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "moises aaron",
+    "moises y aaron",
+    "moises o aaron",
+    "de moises y aaron",
+    "de moises y de aaron"
+   ],
+   "mostrar": "Moisés y Aarón",
+   "conjunto": true
+  },
+  {
+   "id": "NM33-F02",
+   "dif": "facil",
+   "ref": "Nm 33:2",
+   "pregunta": "¿Quién escribió las salidas de los hijos de Israel conforme a sus jornadas?",
+   "explicacion": "Lo hizo por mandato de Jehová.",
+   "verificar": [
+    {
+     "ref": "33:2",
+     "contiene": [
+      "Moisés escribió sus salidas conforme a sus jornadas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "moises"
+   ],
+   "mostrar": "Moisés"
+  },
+  {
+   "id": "NM33-F03",
+   "dif": "facil",
+   "ref": "Nm 33:3",
+   "pregunta": "¿De qué lugar de Egipto partieron los hijos de Israel?",
+   "explicacion": "Fueron de allí a Sucot.",
+   "verificar": [
+    {
+     "ref": "33:3",
+     "contiene": [
+      "De Ramesés salieron en el mes primero"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "rameses",
+    "de rameses"
+   ],
+   "mostrar": "Ramesés"
+  },
+  {
+   "id": "NM33-F04",
+   "dif": "facil",
+   "ref": "Nm 33:4",
+   "pregunta": "¿Qué hacían los egipcios mientras los hijos de Israel salían?",
+   "explicacion": "Jehová los había herido de muerte.",
+   "verificar": [
+    {
+     "ref": "33:4",
+     "contiene": [
+      "mientras enterraban los egipcios a los que Jehová había herido de muerte de entre ellos, a todo primogénito"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Enterraban a sus primogénitos",
+    "Preparaban sus carros",
+    "Clamaban ante Faraón",
+    "Recogían sus cosechas"
+   ]
+  },
+  {
+   "id": "NM33-F05",
+   "dif": "facil",
+   "ref": "Nm 33:8",
+   "pregunta": "Al salir de Pi-hahirot, ¿por dónde pasaron los hijos de Israel para llegar al desierto?",
+   "explicacion": "Después acamparon en Mara.",
+   "verificar": [
+    {
+     "ref": "33:8",
+     "contiene": [
+      "pasaron por en medio del mar al desierto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por en medio del mar",
+    "Por el camino real",
+    "Por la tierra de Edom",
+    "Por el monte de Sefer"
+   ]
+  },
+  {
+   "id": "NM33-F06",
+   "dif": "facil",
+   "ref": "Nm 33:9",
+   "pregunta": "¿Cuántas palmeras había en Elim? (escribe el número)",
+   "explicacion": "Israel acampó allí después de Mara.",
+   "verificar": [
+    {
+     "ref": "33:9",
+     "contiene": [
+      "y setenta palmeras; y acamparon allí"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "setenta",
+    "70",
+    "setenta palmeras",
+    "70 palmeras"
+   ],
+   "mostrar": "Setenta"
+  },
+  {
+   "id": "NM33-F07",
+   "dif": "facil",
+   "ref": "Nm 33:14",
+   "pregunta": "¿Qué no tuvo el pueblo en Refidim?",
+   "explicacion": "Había llegado allí desde Alús.",
+   "verificar": [
+    {
+     "ref": "33:14",
+     "contiene": [
+      "Refidim, donde el pueblo no tuvo aguas para beber"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Aguas para beber",
+    "Pan para comer",
+    "Leña para el fuego",
+    "Pasto para el ganado"
+   ]
+  },
+  {
+   "id": "NM33-F08",
+   "dif": "facil",
+   "ref": "Nm 33:39",
+   "pregunta": "¿Cuántos años tenía Aarón cuando murió?",
+   "explicacion": "Murió en el monte de Hor.",
+   "verificar": [
+    {
+     "ref": "33:39",
+     "contiene": [
+      "Era Aarón de edad de ciento veintitrés años"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ciento veintitrés",
+    "Ciento veinte",
+    "Ciento treinta y siete",
+    "Ciento diez"
+   ]
+  },
+  {
+   "id": "NM33-F09",
+   "dif": "facil",
+   "ref": "Nm 33:48-49",
+   "pregunta": "¿Junto a qué río acamparon finalmente los hijos de Israel, en los campos de Moab?",
+   "explicacion": "Venían de los montes de Abarim.",
+   "verificar": [
+    {
+     "ref": "33:48-49",
+     "contiene": [
+      "Finalmente acamparon junto al Jordán"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jordan",
+    "el jordan",
+    "rio jordan",
+    "el rio jordan",
+    "junto al jordan"
+   ],
+   "mostrar": "El Jordán"
+  },
+  {
+   "id": "NM33-F10",
+   "dif": "facil",
+   "ref": "Nm 33:52",
+   "pregunta": "¿Qué mandó Jehová hacer con las imágenes de fundición y los lugares altos de Canaán?",
+   "explicacion": "Jehová dio la orden en los campos de Moab.",
+   "verificar": [
+    {
+     "ref": "33:52",
+     "contiene": [
+      "todas sus imágenes de fundición, y destruiréis todos sus lugares altos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Destruirlos",
+    "Venderlos",
+    "Guardarlos",
+    "Enterrarlos"
+   ]
+  },
+  {
+   "id": "NM33-F11",
+   "dif": "facil",
+   "ref": "Nm 33:53",
+   "pregunta": "¿Para qué dijo Jehová que daba a Israel la tierra de Canaán?",
+   "explicacion": "Israel habitaría en ella.",
+   "verificar": [
+    {
+     "ref": "33:53",
+     "contiene": [
+      "yo os la he dado para que sea vuestra propiedad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para que fuera su propiedad",
+    "Para que pagara tributo por ella",
+    "Para que la diera a los levitas",
+    "Para que la compartiera con Edom"
+   ]
+  },
+  {
+   "id": "NM33-F12",
+   "dif": "facil",
+   "ref": "Nm 33:54",
+   "pregunta": "¿Cómo se heredaría la tierra de Canaán?",
+   "explicacion": "Cada uno tendría su parte donde le tocara.",
+   "verificar": [
+    {
+     "ref": "33:54",
+     "contiene": [
+      "heredaréis la tierra por sorteo por vuestras familias"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por sorteo",
+    "Por compra",
+    "Por edad",
+    "Por méritos"
+   ]
+  },
+  {
+   "id": "NM33-F13",
+   "dif": "facil",
+   "ref": "Nm 33:55",
+   "pregunta": "Si Israel no echaba a los moradores de Canaán, ¿qué serían ellos en sus costados?",
+   "explicacion": "Los afligirían sobre la tierra.",
+   "verificar": [
+    {
+     "ref": "33:55",
+     "contiene": [
+      "por espinas en vuestros costados"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "espinas",
+    "por espinas",
+    "como espinas",
+    "unas espinas"
+   ],
+   "mostrar": "Espinas"
+  },
+  {
+   "id": "NM33-D01",
+   "dif": "dificil",
+   "ref": "Nm 33:3",
+   "pregunta": "¿Qué día del mes primero salieron de Egipto los hijos de Israel? (escribe el número)",
+   "explicacion": "Partieron a vista de todos los egipcios.",
+   "verificar": [
+    {
+     "ref": "33:3",
+     "contiene": [
+      "a los quince días del mes primero"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "quince",
+    "15",
+    "el quince",
+    "el 15",
+    "dia quince",
+    "dia 15",
+    "el dia quince",
+    "el dia 15",
+    "a los quince dias"
+   ],
+   "mostrar": "Quince"
+  },
+  {
+   "id": "NM33-D02",
+   "dif": "dificil",
+   "ref": "Nm 33:3",
+   "pregunta": "¿Qué día de la pascua salieron de Egipto los hijos de Israel?",
+   "explicacion": "Era el mes primero.",
+   "verificar": [
+    {
+     "ref": "33:3",
+     "contiene": [
+      "el segundo día de la pascua salieron los hijos de Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El segundo",
+    "El primero",
+    "El tercero",
+    "El séptimo"
+   ]
+  },
+  {
+   "id": "NM33-D03",
+   "dif": "dificil",
+   "ref": "Nm 33:3",
+   "pregunta": "¿Cómo salieron de Egipto los hijos de Israel?",
+   "explicacion": "Todos los egipcios los vieron.",
+   "verificar": [
+    {
+     "ref": "33:3",
+     "contiene": [
+      "salieron los hijos de Israel con mano poderosa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con mano poderosa",
+    "Con lágrimas y ayuno",
+    "Con cánticos y panderos",
+    "Con temor y temblor"
+   ]
+  },
+  {
+   "id": "NM33-D04",
+   "dif": "dificil",
+   "ref": "Nm 33:4",
+   "pregunta": "Además de contra los egipcios, ¿contra quiénes hizo juicios Jehová en Egipto?",
+   "explicacion": "El texto lo cuenta junto a la salida de Israel.",
+   "verificar": [
+    {
+     "ref": "33:4",
+     "contiene": [
+      "también había hecho Jehová juicios contra sus dioses"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Contra sus dioses",
+    "Contra sus jueces",
+    "Contra sus magos",
+    "Contra sus reyes"
+   ]
+  },
+  {
+   "id": "NM33-D05",
+   "dif": "dificil",
+   "ref": "Nm 33:6",
+   "pregunta": "¿Qué lugar estaba al confín del desierto?",
+   "explicacion": "Fue una de las primeras paradas de Israel.",
+   "verificar": [
+    {
+     "ref": "33:6",
+     "contiene": [
+      "acamparon en Etam, que está al confín del desierto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Etam",
+    "Sucot",
+    "Dofca",
+    "Alús"
+   ]
+  },
+  {
+   "id": "NM33-D06",
+   "dif": "dificil",
+   "ref": "Nm 33:8",
+   "pregunta": "¿Cuántos días anduvo Israel por el desierto antes de acampar en Mara? (escribe el número)",
+   "explicacion": "Venía de Pi-hahirot.",
+   "verificar": [
+    {
+     "ref": "33:8",
+     "contiene": [
+      "anduvieron tres días de camino por el desierto de Etam, y acamparon en Mara"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tres",
+    "3",
+    "tres dias",
+    "3 dias"
+   ],
+   "mostrar": "Tres"
+  },
+  {
+   "id": "NM33-D07",
+   "dif": "dificil",
+   "ref": "Nm 33:9",
+   "pregunta": "¿Cuántas fuentes de aguas había en Elim? (escribe el número)",
+   "explicacion": "Desde Elim fueron a acampar junto al Mar Rojo.",
+   "verificar": [
+    {
+     "ref": "33:9",
+     "contiene": [
+      "Elim, donde había doce fuentes de aguas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "doce",
+    "12",
+    "doce fuentes",
+    "12 fuentes"
+   ],
+   "mostrar": "Doce"
+  },
+  {
+   "id": "NM33-D08",
+   "dif": "dificil",
+   "ref": "Nm 33:36",
+   "pregunta": "En la lista de las jornadas de Israel, ¿qué otro nombre se da al desierto de Zin?",
+   "explicacion": "Israel llegó allí desde Ezión-geber.",
+   "verificar": [
+    {
+     "ref": "33:36",
+     "contiene": [
+      "acamparon en el desierto de Zin, que es Cades"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cades"
+   ],
+   "mostrar": "Cades"
+  },
+  {
+   "id": "NM33-D09",
+   "dif": "dificil",
+   "ref": "Nm 33:37",
+   "pregunta": "¿En la extremidad de qué país estaba el monte de Hor?",
+   "explicacion": "Israel acampó en ese monte.",
+   "verificar": [
+    {
+     "ref": "33:37",
+     "contiene": [
+      "en el monte de Hor, en la extremidad del país de Edom"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "edom",
+    "de edom",
+    "el de edom",
+    "pais de edom",
+    "del pais de edom"
+   ],
+   "mostrar": "Edom"
+  },
+  {
+   "id": "NM33-D10",
+   "dif": "dificil",
+   "ref": "Nm 33:38",
+   "pregunta": "¿Cuántos años habían pasado desde la salida de Egipto cuando murió Aarón? (escribe el número)",
+   "explicacion": "Fue el primer día del mes quinto.",
+   "verificar": [
+    {
+     "ref": "33:38",
+     "contiene": [
+      "a los cuarenta años de la salida de los hijos de Israel"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cuarenta",
+    "40",
+    "cuarenta anos",
+    "40 anos"
+   ],
+   "mostrar": "Cuarenta"
+  },
+  {
+   "id": "NM33-D11",
+   "dif": "dificil",
+   "ref": "Nm 33:40",
+   "pregunta": "¿Qué oyó el cananeo, rey de Arad?",
+   "explicacion": "Reinaba en la tierra de Canaán.",
+   "verificar": [
+    {
+     "ref": "33:40",
+     "contiene": [
+      "oyó que habían venido los hijos de Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que había venido Israel",
+    "Que había muerto Moisés",
+    "Que venían los egipcios",
+    "Que se acercaba Moab"
+   ]
+  },
+  {
+   "id": "NM33-D12",
+   "dif": "dificil",
+   "ref": "Nm 33:52",
+   "pregunta": "Según las palabras de Jehová a Moisés, ¿de qué eran los ídolos de los moradores de Canaán?",
+   "explicacion": "Tenían también imágenes de fundición.",
+   "verificar": [
+    {
+     "ref": "33:52",
+     "contiene": [
+      "todos sus ídolos de piedra"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "piedra",
+    "de piedra",
+    "la piedra"
+   ],
+   "mostrar": "De piedra"
+  },
+  {
+   "id": "NM33-D13",
+   "dif": "dificil",
+   "ref": "Nm 33:54",
+   "pregunta": "Al heredar la tierra de Canaán, ¿a quiénes se daría mucho por herencia?",
+   "explicacion": "Cada tribu recibiría su parte.",
+   "verificar": [
+    {
+     "ref": "33:54",
+     "contiene": [
+      "a los muchos daréis mucho por herencia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los que fueran muchos",
+    "A los que fueran ancianos",
+    "A los que fueran príncipes",
+    "A los que fueran valientes"
+   ]
+  },
+  {
+   "id": "NM33-D14",
+   "dif": "dificil",
+   "ref": "Nm 33:55",
+   "pregunta": "Si Israel no echaba a los moradores de Canaán, ¿qué serían ellos en sus ojos?",
+   "explicacion": "Los afligirían en la tierra donde habitaran.",
+   "verificar": [
+    {
+     "ref": "33:55",
+     "contiene": [
+      "serán por aguijones en vuestros ojos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "aguijones",
+    "por aguijones",
+    "como aguijones",
+    "unos aguijones"
+   ],
+   "mostrar": "Aguijones"
+  },
+  {
+   "id": "NM33-D15",
+   "dif": "dificil",
+   "ref": "Nm 33:56",
+   "pregunta": "¿Qué haría Jehová a Israel si no echaba a los moradores de Canaán?",
+   "explicacion": "Moisés debía decírselo a los hijos de Israel.",
+   "verificar": [
+    {
+     "ref": "33:56",
+     "contiene": [
+      "haré a vosotros como yo pensé hacerles a ellos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo que pensó hacerles a ellos",
+    "Lo que hizo con los egipcios",
+    "Lo que hizo al rey de Basán",
+    "Lo que pensó hacer a Edom"
+   ]
+  }
+ ]
+}

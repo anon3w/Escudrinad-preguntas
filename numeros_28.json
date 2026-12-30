@@ -1,0 +1,581 @@
+{
+ "libro": "Números",
+ "nivel": "Números 28",
+ "titulo": "Las ofrendas a su tiempo",
+ "capitulos": [
+  28
+ ],
+ "preguntas": [
+  {
+   "id": "NM28-F01",
+   "dif": "facil",
+   "ref": "Nm 28:2",
+   "pregunta": "¿Qué olor tenían para Jehová las ofrendas encendidas?",
+   "explicacion": "Se repite al hablar de varios holocaustos.",
+   "verificar": [
+    {
+     "ref": "28:2",
+     "contiene": [
+      "mis ofrendas encendidas en olor grato a mí"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Grato",
+    "Amargo",
+    "Extraño",
+    "Pasajero"
+   ]
+  },
+  {
+   "id": "NM28-F02",
+   "dif": "facil",
+   "ref": "Nm 28:3",
+   "pregunta": "¿Cómo debían ser los corderos del holocausto continuo?",
+   "explicacion": "Era la ofrenda de cada día.",
+   "verificar": [
+    {
+     "ref": "28:3",
+     "contiene": [
+      "dos corderos sin tacha de un año, cada día"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sin tacha",
+    "Sin lana",
+    "Sin destetar",
+    "Sin marcar"
+   ]
+  },
+  {
+   "id": "NM28-F03",
+   "dif": "facil",
+   "ref": "Nm 28:4",
+   "pregunta": "¿En qué momentos se ofrecían los corderos del holocausto continuo?",
+   "explicacion": "El holocausto se repetía todos los días.",
+   "verificar": [
+    {
+     "ref": "28:4",
+     "contiene": [
+      "Un cordero ofrecerás por la mañana, y el otro cordero ofrecerás a la caída de la tarde"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por la mañana y a la caída de la tarde",
+    "Al mediodía y a la medianoche",
+    "A la medianoche y por la mañana",
+    "Al mediodía y a la caída de la tarde"
+   ]
+  },
+  {
+   "id": "NM28-F04",
+   "dif": "facil",
+   "ref": "Nm 28:6",
+   "pregunta": "¿En qué monte fue ordenado el holocausto continuo?",
+   "explicacion": "Se recuerda como ofrenda de olor grato.",
+   "verificar": [
+    {
+     "ref": "28:6",
+     "contiene": [
+      "fue ordenado en el monte Sinaí"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sinai",
+    "en sinai",
+    "el sinai",
+    "en el sinai",
+    "monte sinai",
+    "el monte sinai",
+    "en el monte sinai"
+   ],
+   "mostrar": "Sinaí"
+  },
+  {
+   "id": "NM28-F05",
+   "dif": "facil",
+   "ref": "Nm 28:7",
+   "pregunta": "¿Dónde se derramaba la libación del holocausto continuo?",
+   "explicacion": "Se derramaba ante Jehová.",
+   "verificar": [
+    {
+     "ref": "28:7",
+     "contiene": [
+      "derramarás libación de vino superior ante Jehová en el santuario"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el santuario",
+    "En el campo",
+    "En el río",
+    "En el monte"
+   ]
+  },
+  {
+   "id": "NM28-F06",
+   "dif": "facil",
+   "ref": "Nm 28:11",
+   "pregunta": "¿Cuántos corderos se ofrecían en holocausto al comienzo de cada mes?",
+   "explicacion": "Se ofrecían junto con becerros y un carnero.",
+   "verificar": [
+    {
+     "ref": "28:11",
+     "contiene": [
+      "un carnero, y siete corderos de un año sin defecto"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "siete",
+    "7",
+    "siete corderos"
+   ],
+   "mostrar": "Siete"
+  },
+  {
+   "id": "NM28-F07",
+   "dif": "facil",
+   "ref": "Nm 28:15",
+   "pregunta": "¿Qué animal se ofrecía en expiación al comienzo de cada mes?",
+   "explicacion": "No sustituía al holocausto continuo.",
+   "verificar": [
+    {
+     "ref": "28:15",
+     "contiene": [
+      "Y un macho cabrío en expiación se ofrecerá a Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un macho cabrío",
+    "Una novilla",
+    "Una tórtola",
+    "Un palomino"
+   ]
+  },
+  {
+   "id": "NM28-F08",
+   "dif": "facil",
+   "ref": "Nm 28:16",
+   "pregunta": "¿Qué se celebraba a los catorce días del mes primero?",
+   "explicacion": "El texto dice que es de Jehová.",
+   "verificar": [
+    {
+     "ref": "28:16",
+     "contiene": [
+      "a los catorce días del mes, será la pascua de Jehová"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "pascua",
+    "la pascua",
+    "la pascua de jehova",
+    "pascua de jehova"
+   ],
+   "mostrar": "La pascua"
+  },
+  {
+   "id": "NM28-F09",
+   "dif": "facil",
+   "ref": "Nm 28:17",
+   "pregunta": "¿Qué se comía durante la fiesta solemne del mes primero?",
+   "explicacion": "Se comían todos los días de la fiesta.",
+   "verificar": [
+    {
+     "ref": "28:17",
+     "contiene": [
+      "por siete días se comerán panes sin levadura"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Panes sin levadura",
+    "Espigas tostadas",
+    "Tortas con miel",
+    "Uvas secas"
+   ]
+  },
+  {
+   "id": "NM28-F10",
+   "dif": "facil",
+   "ref": "Nm 28:17",
+   "pregunta": "¿Cuántos días duraba la fiesta solemne del mes primero?",
+   "explicacion": "Cada día se presentaba ofrenda encendida.",
+   "verificar": [
+    {
+     "ref": "28:17",
+     "contiene": [
+      "la fiesta solemne; por siete días"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "siete",
+    "7",
+    "siete dias"
+   ],
+   "mostrar": "Siete"
+  },
+  {
+   "id": "NM28-F11",
+   "dif": "facil",
+   "ref": "Nm 28:18",
+   "pregunta": "¿Qué se prohibía hacer el primer día de la fiesta solemne del mes primero?",
+   "explicacion": "Era un día de santa convocación.",
+   "verificar": [
+    {
+     "ref": "28:18",
+     "contiene": [
+      "El primer día será santa convocación; ninguna obra de siervos haréis"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Obra de siervos",
+    "Viajes largos",
+    "Fuego en casa",
+    "Duelo por muertos"
+   ]
+  },
+  {
+   "id": "NM28-F12",
+   "dif": "facil",
+   "ref": "Nm 28:26",
+   "pregunta": "¿Qué tendría Israel el día de las primicias?",
+   "explicacion": "También presentaría ofrenda a Jehová.",
+   "verificar": [
+    {
+     "ref": "28:26",
+     "contiene": [
+      "el día de las primicias, cuando presentéis ofrenda nueva a Jehová en vuestras semanas, tendréis santa convocación"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Santa convocación",
+    "Ayuno riguroso",
+    "Censo de las tribus",
+    "Lectura de la ley"
+   ]
+  },
+  {
+   "id": "NM28-D01",
+   "dif": "dificil",
+   "ref": "Nm 28:2",
+   "pregunta": "¿Cuándo debía ofrecer Israel la ofrenda de Jehová?",
+   "explicacion": "Los hijos de Israel debían guardarlo.",
+   "verificar": [
+    {
+     "ref": "28:2",
+     "contiene": [
+      "guardaréis, ofreciéndomelo a su tiempo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A su tiempo",
+    "Tras cada victoria",
+    "En años de abundancia",
+    "Al entrar en Canaán"
+   ]
+  },
+  {
+   "id": "NM28-D02",
+   "dif": "dificil",
+   "ref": "Nm 28:2",
+   "pregunta": "¿De qué otro modo llama Jehová a su ofrenda, al mandar que la guarden?",
+   "explicacion": "Lo dice al empezar las instrucciones.",
+   "verificar": [
+    {
+     "ref": "28:2",
+     "contiene": [
+      "Mi ofrenda, mi pan con mis ofrendas encendidas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Mi pan",
+    "Mi sal",
+    "Mi copa",
+    "Mi fruto"
+   ]
+  },
+  {
+   "id": "NM28-D03",
+   "dif": "dificil",
+   "ref": "Nm 28:3",
+   "pregunta": "¿Qué edad tenían los corderos del holocausto continuo?",
+   "explicacion": "Era la ofrenda encendida de todos los días.",
+   "verificar": [
+    {
+     "ref": "28:3",
+     "contiene": [
+      "dos corderos sin tacha de un año, cada día"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un año",
+    "Dos años",
+    "Tres años",
+    "Ocho días"
+   ]
+  },
+  {
+   "id": "NM28-D04",
+   "dif": "dificil",
+   "ref": "Nm 28:5",
+   "pregunta": "¿Qué parte de un efa de flor de harina llevaba la ofrenda del holocausto continuo?",
+   "explicacion": "Se amasaba antes de ofrecerla.",
+   "verificar": [
+    {
+     "ref": "28:5",
+     "contiene": [
+      "la décima parte de un efa de flor de harina"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "la decima parte",
+    "decima parte",
+    "decima",
+    "la decima",
+    "una decima",
+    "una decima parte",
+    "un decimo",
+    "1 10"
+   ],
+   "mostrar": "La décima parte"
+  },
+  {
+   "id": "NM28-D05",
+   "dif": "dificil",
+   "ref": "Nm 28:5",
+   "pregunta": "¿De qué era el aceite con que se amasaba la harina del holocausto continuo?",
+   "explicacion": "Se usaba un cuarto de un hin.",
+   "verificar": [
+    {
+     "ref": "28:5",
+     "contiene": [
+      "un cuarto de un hin de aceite de olivas machacadas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De olivas machacadas",
+    "De almendras molidas",
+    "De nardo puro",
+    "De semilla de lino"
+   ]
+  },
+  {
+   "id": "NM28-D06",
+   "dif": "dificil",
+   "ref": "Nm 28:7",
+   "pregunta": "¿Qué clase de vino se usaba para la libación del holocausto continuo?",
+   "explicacion": "Se derramaba ante Jehová.",
+   "verificar": [
+    {
+     "ref": "28:7",
+     "contiene": [
+      "derramarás libación de vino superior ante Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Vino superior",
+    "Vino mezclado",
+    "Vino nuevo",
+    "Vino especiado"
+   ]
+  },
+  {
+   "id": "NM28-D07",
+   "dif": "dificil",
+   "ref": "Nm 28:9",
+   "pregunta": "¿Cuántos corderos se ofrecían el día de reposo, aparte del holocausto continuo?",
+   "explicacion": "Iban con su ofrenda de harina y su libación.",
+   "verificar": [
+    {
+     "ref": "28:9",
+     "contiene": [
+      "el día de reposo, dos corderos de un año sin defecto"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "dos",
+    "2",
+    "dos corderos"
+   ],
+   "mostrar": "Dos"
+  },
+  {
+   "id": "NM28-D08",
+   "dif": "dificil",
+   "ref": "Nm 28:11",
+   "pregunta": "¿Cuántos becerros se ofrecían en holocausto al comienzo de cada mes?",
+   "explicacion": "Eran becerros de la vacada.",
+   "verificar": [
+    {
+     "ref": "28:11",
+     "contiene": [
+      "dos becerros de la vacada, un carnero"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "dos",
+    "2",
+    "dos becerros"
+   ],
+   "mostrar": "Dos"
+  },
+  {
+   "id": "NM28-D09",
+   "dif": "dificil",
+   "ref": "Nm 28:12",
+   "pregunta": "Al comienzo de cada mes, ¿con qué animal se ofrecían tres décimas de flor de harina?",
+   "explicacion": "La cantidad de harina cambiaba según el animal.",
+   "verificar": [
+    {
+     "ref": "28:12",
+     "contiene": [
+      "tres décimas de flor de harina amasada con aceite, como ofrenda con cada becerro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con cada becerro",
+    "Con cada carnero",
+    "Con cada cordero",
+    "Con cada macho cabrío"
+   ]
+  },
+  {
+   "id": "NM28-D10",
+   "dif": "dificil",
+   "ref": "Nm 28:14",
+   "pregunta": "¿Cuánto vino se ofrecía con cada becerro al comienzo de cada mes?",
+   "explicacion": "La medida de la libación variaba según el animal.",
+   "verificar": [
+    {
+     "ref": "28:14",
+     "contiene": [
+      "sus libaciones de vino, medio hin con cada becerro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Medio hin",
+    "Un hin entero",
+    "La tercera parte de un hin",
+    "La cuarta parte de un hin"
+   ]
+  },
+  {
+   "id": "NM28-D11",
+   "dif": "dificil",
+   "ref": "Nm 28:17",
+   "pregunta": "¿A cuántos días del mes primero era la fiesta solemne?",
+   "explicacion": "Ese día era de santa convocación.",
+   "verificar": [
+    {
+     "ref": "28:17",
+     "contiene": [
+      "a los quince días de este mes, la fiesta solemne"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "quince",
+    "15",
+    "a los quince",
+    "a los quince dias",
+    "quince dias",
+    "el quince",
+    "el dia quince"
+   ],
+   "mostrar": "A los quince días"
+  },
+  {
+   "id": "NM28-D12",
+   "dif": "dificil",
+   "ref": "Nm 28:19",
+   "pregunta": "¿Cuántos carneros se ofrecían en holocausto cada día de la fiesta solemne del mes primero?",
+   "explicacion": "Debía ser sin defecto.",
+   "verificar": [
+    {
+     "ref": "28:19",
+     "contiene": [
+      "dos becerros de la vacada, y un carnero"
+     ]
+    },
+    {
+     "ref": "28:24",
+     "contiene": [
+      "Conforme a esto ofreceréis cada uno de los siete días"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "uno",
+    "1",
+    "un carnero",
+    "un"
+   ],
+   "mostrar": "Uno"
+  },
+  {
+   "id": "NM28-D13",
+   "dif": "dificil",
+   "ref": "Nm 28:26",
+   "pregunta": "¿Qué clase de ofrenda se presentaba el día de las primicias?",
+   "explicacion": "El texto relaciona ese día con las semanas.",
+   "verificar": [
+    {
+     "ref": "28:26",
+     "contiene": [
+      "cuando presentéis ofrenda nueva a Jehová en vuestras semanas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Una ofrenda nueva",
+    "Una ofrenda de celos",
+    "Una ofrenda secreta",
+    "Una ofrenda de rescate"
+   ]
+  }
+ ]
+}

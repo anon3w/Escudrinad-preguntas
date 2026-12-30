@@ -1,0 +1,542 @@
+{
+ "libro": "Números",
+ "nivel": "Números 32",
+ "titulo": "Una petición a Moisés",
+ "capitulos": [
+  32
+ ],
+ "preguntas": [
+  {
+   "id": "NM32-F01",
+   "dif": "facil",
+   "ref": "Nm 32:1",
+   "pregunta": "¿Qué tenían en muy grande cantidad los hijos de Rubén y los hijos de Gad?",
+   "explicacion": "Por eso les gustó la tierra de Jazer y de Galaad.",
+   "verificar": [
+    {
+     "ref": "32:1",
+     "contiene": [
+      "tenían una muy inmensa muchedumbre de ganado"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ganado",
+    "ganados",
+    "el ganado",
+    "mucho ganado"
+   ],
+   "mostrar": "Ganado"
+  },
+  {
+   "id": "NM32-F02",
+   "dif": "facil",
+   "ref": "Nm 32:5",
+   "pregunta": "¿Qué río pidieron no pasar los hijos de Gad y los hijos de Rubén?",
+   "explicacion": "Pedían en heredad la tierra que habían visto.",
+   "verificar": [
+    {
+     "ref": "32:5",
+     "contiene": [
+      "no nos hagas pasar el Jordán"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jordan",
+    "el jordan",
+    "rio jordan",
+    "el rio jordan"
+   ],
+   "mostrar": "El Jordán"
+  },
+  {
+   "id": "NM32-F03",
+   "dif": "facil",
+   "ref": "Nm 32:7",
+   "pregunta": "Según Moisés, ¿qué hacían Gad y Rubén a los hijos de Israel con su petición?",
+   "explicacion": "Les recordó que sus padres hicieron lo mismo.",
+   "verificar": [
+    {
+     "ref": "32:7",
+     "contiene": [
+      "¿Y por qué desanimáis a los hijos de Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los desanimaban",
+    "Los empobrecían",
+    "Los engañaban",
+    "Los dispersaban"
+   ]
+  },
+  {
+   "id": "NM32-F04",
+   "dif": "facil",
+   "ref": "Nm 32:8",
+   "pregunta": "Según recordó Moisés a Gad y a Rubén, ¿desde dónde envió a sus padres para que viesen la tierra?",
+   "explicacion": "Lo que ellos hicieron entonces encendió la ira de Jehová.",
+   "verificar": [
+    {
+     "ref": "32:8",
+     "contiene": [
+      "cuando los envié desde Cades-barnea para que viesen la tierra"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cades barnea",
+    "cades",
+    "desde cades barnea",
+    "desde cades",
+    "cadesbarnea"
+   ],
+   "mostrar": "Cades-barnea"
+  },
+  {
+   "id": "NM32-F05",
+   "dif": "facil",
+   "ref": "Nm 32:11",
+   "pregunta": "¿A quiénes había prometido Jehová la tierra con juramento?",
+   "explicacion": "Moisés recordó aquí las palabras de Jehová.",
+   "verificar": [
+    {
+     "ref": "32:11",
+     "contiene": [
+      "la tierra que prometí con juramento a Abraham, Isaac y Jacob"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "abraham isaac jacob",
+    "abraham isaac y jacob",
+    "abraham isaac o jacob",
+    "a abraham isaac y jacob",
+    "a abraham a isaac y a jacob"
+   ],
+   "mostrar": "Abraham, Isaac y Jacob",
+   "conjunto": true
+  },
+  {
+   "id": "NM32-F06",
+   "dif": "facil",
+   "ref": "Nm 32:18",
+   "pregunta": "¿Hasta cuándo dijeron Gad y Rubén que no volverían a sus casas?",
+   "explicacion": "Cada uno de los hijos de Israel debía tener la suya.",
+   "verificar": [
+    {
+     "ref": "32:18",
+     "contiene": [
+      "hasta que los hijos de Israel posean cada uno su heredad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hasta que Israel poseyera su heredad",
+    "Hasta que muriera el rey de Basán",
+    "Hasta que Moisés los llamara",
+    "Hasta que pasaran cinco años"
+   ]
+  },
+  {
+   "id": "NM32-F07",
+   "dif": "facil",
+   "ref": "Nm 32:20-22",
+   "pregunta": "¿Qué debían hacer Gad y Rubén para que Moisés les diera la tierra que pedían?",
+   "explicacion": "Irían delante de Jehová hasta que el país fuera sojuzgado.",
+   "verificar": [
+    {
+     "ref": "32:20-22",
+     "contiene": [
+      "si os disponéis para ir delante de Jehová a la guerra",
+      "y todos vosotros pasáis armados"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ir armados a la guerra",
+    "Dar tributo a los levitas",
+    "Jurar ante el tabernáculo",
+    "Poblar el desierto de Zin"
+   ]
+  },
+  {
+   "id": "NM32-F08",
+   "dif": "facil",
+   "ref": "Nm 32:23",
+   "pregunta": "¿Qué alcanzaría a Gad y a Rubén si no cumplían con lo dicho?",
+   "explicacion": "Moisés les advirtió de que pecarían ante Jehová.",
+   "verificar": [
+    {
+     "ref": "32:23",
+     "contiene": [
+      "sabed que vuestro pecado os alcanzará"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "su pecado",
+    "pecado",
+    "el pecado",
+    "vuestro pecado",
+    "sus pecados"
+   ],
+   "mostrar": "Su pecado"
+  },
+  {
+   "id": "NM32-F09",
+   "dif": "facil",
+   "ref": "Nm 32:25",
+   "pregunta": "¿Qué respondieron Gad y Rubén a la condición que les puso Moisés?",
+   "explicacion": "Se llamaron a sí mismos sus siervos.",
+   "verificar": [
+    {
+     "ref": "32:25",
+     "contiene": [
+      "Tus siervos harán como mi señor ha mandado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que harían lo que él mandaba",
+    "Que preferían otra tierra",
+    "Que lo hablarían con sus padres",
+    "Que enviarían antes espías"
+   ]
+  },
+  {
+   "id": "NM32-F10",
+   "dif": "facil",
+   "ref": "Nm 32:33",
+   "pregunta": "Además de Gad y Rubén, ¿la media tribu de quién recibió tierra de parte de Moisés?",
+   "explicacion": "Llevaba el nombre de un hijo de José.",
+   "verificar": [
+    {
+     "ref": "32:33",
+     "contiene": [
+      "a la media tribu de Manasés hijo de José"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "manases",
+    "de manases",
+    "la de manases",
+    "media tribu de manases",
+    "la media tribu de manases"
+   ],
+   "mostrar": "Manasés"
+  },
+  {
+   "id": "NM32-F11",
+   "dif": "facil",
+   "ref": "Nm 32:33",
+   "pregunta": "¿De qué dos reyes eran los reinos que Moisés dio a Gad, a Rubén y a una media tribu?",
+   "explicacion": "Uno era amorreo y el otro, de Basán.",
+   "verificar": [
+    {
+     "ref": "32:33",
+     "contiene": [
+      "el reino de Sehón rey amorreo y el reino de Og rey de Basán"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sehon og",
+    "sehon y og",
+    "sehon u og",
+    "sehon o og",
+    "og o sehon",
+    "de sehon y og",
+    "de sehon y de og"
+   ],
+   "mostrar": "Sehón y Og",
+   "conjunto": true
+  },
+  {
+   "id": "NM32-D01",
+   "dif": "dificil",
+   "ref": "Nm 32:9",
+   "pregunta": "¿Hasta qué torrente subieron los que Moisés envió a ver la tierra?",
+   "explicacion": "Después desalentaron a los hijos de Israel.",
+   "verificar": [
+    {
+     "ref": "32:9",
+     "contiene": [
+      "Subieron hasta el torrente de Escol"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "escol",
+    "torrente de escol",
+    "el torrente de escol",
+    "el de escol",
+    "hasta el torrente de escol"
+   ],
+   "mostrar": "Escol"
+  },
+  {
+   "id": "NM32-D02",
+   "dif": "dificil",
+   "ref": "Nm 32:14",
+   "pregunta": "¿Cómo llamó Moisés a los hijos de Gad y a los hijos de Rubén cuando le hicieron su petición?",
+   "explicacion": "Dijo que habían sucedido en lugar de sus padres.",
+   "verificar": [
+    {
+     "ref": "32:14",
+     "contiene": [
+      "prole de hombres pecadores"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Prole de hombres pecadores",
+    "Pueblo de dura cerviz",
+    "Generación de poca fe",
+    "Hijos de gente extraña"
+   ]
+  },
+  {
+   "id": "NM32-D03",
+   "dif": "dificil",
+   "ref": "Nm 32:15",
+   "pregunta": "¿Dónde volvería Jehová a dejar al pueblo si Gad y Rubén dejaban de ir en pos de él?",
+   "explicacion": "Moisés les dijo que así destruirían a todo el pueblo.",
+   "verificar": [
+    {
+     "ref": "32:15",
+     "contiene": [
+      "él volverá otra vez a dejaros en el desierto"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "en el desierto",
+    "desierto",
+    "el desierto"
+   ],
+   "mostrar": "En el desierto"
+  },
+  {
+   "id": "NM32-D04",
+   "dif": "dificil",
+   "ref": "Nm 32:17",
+   "pregunta": "¿Por qué querían Gad y Rubén ciudades fortificadas para sus niños?",
+   "explicacion": "Moisés les permitió edificarlas.",
+   "verificar": [
+    {
+     "ref": "32:17",
+     "contiene": [
+      "nuestros niños quedarán en ciudades fortificadas a causa de los moradores del país"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A causa de los moradores del país",
+    "A causa de las fieras del campo",
+    "A causa de los reyes de Egipto",
+    "A causa de las crecidas del río"
+   ]
+  },
+  {
+   "id": "NM32-D05",
+   "dif": "dificil",
+   "ref": "Nm 32:22",
+   "pregunta": "Si cumplían lo dicho, ¿cómo quedarían Gad y Rubén para con Jehová y para con Israel?",
+   "explicacion": "Entonces la tierra sería suya en heredad.",
+   "verificar": [
+    {
+     "ref": "32:22",
+     "contiene": [
+      "seréis libres de culpa para con Jehová, y para con Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Libres de culpa",
+    "Libres de tributo",
+    "Llenos de honra",
+    "Llenos de riquezas"
+   ]
+  },
+  {
+   "id": "NM32-D06",
+   "dif": "dificil",
+   "ref": "Nm 32:28",
+   "pregunta": "Además de Eleazar y los príncipes, ¿a quién encomendó Moisés el asunto de Gad y Rubén?",
+   "explicacion": "Moisés les explicó en qué caso debían entregar la tierra.",
+   "verificar": [
+    {
+     "ref": "32:28",
+     "contiene": [
+      "les encomendó Moisés al sacerdote Eleazar, y a Josué hijo de Nun"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "josue",
+    "a josue",
+    "josue hijo de nun",
+    "a josue hijo de nun"
+   ],
+   "mostrar": "Josué"
+  },
+  {
+   "id": "NM32-D07",
+   "dif": "dificil",
+   "ref": "Nm 32:30",
+   "pregunta": "Si Gad y Rubén no cumplían lo acordado, ¿en qué tierra tendrían posesión?",
+   "explicacion": "La tendrían entre los demás hijos de Israel.",
+   "verificar": [
+    {
+     "ref": "32:30",
+     "contiene": [
+      "entonces tendrán posesión entre vosotros, en la tierra de Canaán"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En la de Canaán",
+    "En la de Edom",
+    "En la de Madián",
+    "En la de Gosén"
+   ]
+  },
+  {
+   "id": "NM32-D08",
+   "dif": "dificil",
+   "ref": "Nm 32:34",
+   "pregunta": "¿Cuál de estas ciudades edificaron los hijos de Gad?",
+   "explicacion": "Las otras tres las edificaron los hijos de Rubén.",
+   "verificar": [
+    {
+     "ref": "32:34",
+     "contiene": [
+      "los hijos de Gad edificaron Dibón, Atarot, Aroer"
+     ]
+    },
+    {
+     "ref": "32:37",
+     "contiene": [
+      "los hijos de Rubén edificaron Hesbón, Eleale, Quiriataim"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Aroer",
+    "Hesbón",
+    "Nebo",
+    "Quiriataim"
+   ]
+  },
+  {
+   "id": "NM32-D09",
+   "dif": "dificil",
+   "ref": "Nm 32:37",
+   "pregunta": "¿Cuál de estas ciudades edificaron los hijos de Rubén?",
+   "explicacion": "Las otras tres las edificaron los hijos de Gad.",
+   "verificar": [
+    {
+     "ref": "32:37",
+     "contiene": [
+      "los hijos de Rubén edificaron Hesbón, Eleale, Quiriataim"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Eleale",
+    "Dibón",
+    "Atarot",
+    "Jogbeha"
+   ]
+  },
+  {
+   "id": "NM32-D10",
+   "dif": "dificil",
+   "ref": "Nm 32:38",
+   "pregunta": "¿Qué hicieron los hijos de Rubén con las ciudades que edificaron?",
+   "explicacion": "Una de ellas fue Sibma.",
+   "verificar": [
+    {
+     "ref": "32:38",
+     "contiene": [
+      "pusieron nombres a las ciudades que edificaron"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Les pusieron nombres",
+    "Las dieron a los levitas",
+    "Las repartieron por suertes",
+    "Las dejaron sin muros"
+   ]
+  },
+  {
+   "id": "NM32-D11",
+   "dif": "dificil",
+   "ref": "Nm 32:40",
+   "pregunta": "¿A quién dio Moisés Galaad para que habitara en ella?",
+   "explicacion": "Sus hijos habían echado de allí al amorreo.",
+   "verificar": [
+    {
+     "ref": "32:40",
+     "contiene": [
+      "Moisés dio Galaad a Maquir hijo de Manasés, el cual habitó en ella"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A Maquir",
+    "A Noba",
+    "A Jefone",
+    "A Finees"
+   ]
+  },
+  {
+   "id": "NM32-D12",
+   "dif": "dificil",
+   "ref": "Nm 32:42",
+   "pregunta": "¿Qué nombre puso Noba a Kenat después de tomarla?",
+   "explicacion": "Tomó también sus aldeas.",
+   "verificar": [
+    {
+     "ref": "32:42",
+     "contiene": [
+      "lo llamó Noba, conforme a su nombre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El suyo propio",
+    "El de su padre",
+    "El de su tribu",
+    "El de Moisés"
+   ]
+  }
+ ]
+}
