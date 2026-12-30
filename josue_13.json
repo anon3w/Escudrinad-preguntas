@@ -1,0 +1,710 @@
+{
+ "libro": "Josué",
+ "nivel": "Josué 13",
+ "titulo": "La tierra que quedaba",
+ "capitulos": [
+  13
+ ],
+ "preguntas": [
+  {
+   "id": "JOS13-F01",
+   "dif": "facil",
+   "ref": "Jos 13:1",
+   "pregunta": "¿Cómo estaba Josué cuando Jehová le mandó repartir el país?",
+   "explicacion": "El propio Jehová se lo dijo.",
+   "verificar": [
+    {
+     "ref": "13:1",
+     "contiene": [
+      "Siendo Josué ya viejo, entrado en años"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Viejo y entrado en años",
+    "Enfermo y sin fuerzas",
+    "Herido por la guerra",
+    "Afligido y de luto"
+   ]
+  },
+  {
+   "id": "JOS13-F02",
+   "dif": "facil",
+   "ref": "Jos 13:1",
+   "pregunta": "¿Cuánta tierra quedaba por poseer, según dijo Jehová a Josué?",
+   "explicacion": "A continuación se detallan sus territorios.",
+   "verificar": [
+    {
+     "ref": "13:1",
+     "contiene": [
+      "queda aún mucha tierra por poseer"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Mucha",
+    "Muy poca",
+    "La mitad",
+    "La décima parte"
+   ]
+  },
+  {
+   "id": "JOS13-F03",
+   "dif": "facil",
+   "ref": "Jos 13:3",
+   "pregunta": "¿Cuántos príncipes tenían los filisteos?",
+   "explicacion": "A cada uno se le nombra por su ciudad.",
+   "verificar": [
+    {
+     "ref": "13:3",
+     "contiene": [
+      "de los cinco príncipes de los filisteos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cinco",
+    "5",
+    "cinco principes",
+    "5 principes"
+   ],
+   "mostrar": "Cinco"
+  },
+  {
+   "id": "JOS13-F04",
+   "dif": "facil",
+   "ref": "Jos 13:6",
+   "pregunta": "¿Cómo debía Josué repartir el país a los israelitas?",
+   "explicacion": "Lo recibirían por heredad.",
+   "verificar": [
+    {
+     "ref": "13:6",
+     "contiene": [
+      "solamente repartirás tú por suerte el país a los israelitas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por suerte",
+    "Por edades",
+    "Por méritos",
+    "Por precio"
+   ]
+  },
+  {
+   "id": "JOS13-F05",
+   "dif": "facil",
+   "ref": "Jos 13:7",
+   "pregunta": "¿Entre cuántas tribus, además de la media tribu de Manasés, debía Josué repartir la tierra?",
+   "explicacion": "La otra mitad de Manasés ya había recibido la suya.",
+   "verificar": [
+    {
+     "ref": "13:7",
+     "contiene": [
+      "en heredad a las nueve tribus, y a la media tribu de Manasés"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "nueve",
+    "9",
+    "nueve tribus",
+    "9 tribus",
+    "las nueve",
+    "entre nueve",
+    "entre nueve tribus"
+   ],
+   "mostrar": "Nueve"
+  },
+  {
+   "id": "JOS13-F06",
+   "dif": "facil",
+   "ref": "Jos 13:8",
+   "pregunta": "¿Quién había dado ya su heredad a los rubenitas y a los gaditas?",
+   "explicacion": "Esa heredad estaba al otro lado del Jordán.",
+   "verificar": [
+    {
+     "ref": "13:8",
+     "contiene": [
+      "la cual les dio Moisés al otro lado del Jordán"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "moises",
+    "moises siervo de jehova",
+    "moises el siervo de jehova"
+   ],
+   "mostrar": "Moisés"
+  },
+  {
+   "id": "JOS13-F07",
+   "dif": "facil",
+   "ref": "Jos 13:13",
+   "pregunta": "¿Qué pasó con los gesureos y los maacateos?",
+   "explicacion": "Los hijos de Israel no los echaron.",
+   "verificar": [
+    {
+     "ref": "13:13",
+     "contiene": [
+      "Gesur y Maaca habitaron entre los israelitas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Habitaron entre los israelitas",
+    "Huyeron a la tierra de Egipto",
+    "Fueron echados al desierto",
+    "Se unieron a los filisteos"
+   ]
+  },
+  {
+   "id": "JOS13-F08",
+   "dif": "facil",
+   "ref": "Jos 13:14",
+   "pregunta": "¿A qué tribu no se le dio heredad?",
+   "explicacion": "El hecho se menciona dos veces.",
+   "verificar": [
+    {
+     "ref": "13:14",
+     "contiene": [
+      "a la tribu de Leví no dio heredad"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "levi",
+    "de levi",
+    "la de levi",
+    "a la de levi",
+    "a levi",
+    "tribu de levi",
+    "la tribu de levi",
+    "a la tribu de levi",
+    "los levitas"
+   ],
+   "mostrar": "Leví"
+  },
+  {
+   "id": "JOS13-F09",
+   "dif": "facil",
+   "ref": "Jos 13:16-17",
+   "pregunta": "¿A qué tribu se dio Dibón y toda la llanura hasta Medeba?",
+   "explicacion": "Se repartió conforme a sus familias.",
+   "verificar": [
+    {
+     "ref": "13:15",
+     "contiene": [
+      "a la tribu de los hijos de Rubén"
+     ]
+    },
+    {
+     "ref": "13:16",
+     "contiene": [
+      "toda la llanura hasta Medeba"
+     ]
+    },
+    {
+     "ref": "13:17",
+     "contiene": [
+      "Dibón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ruben",
+    "a ruben",
+    "de ruben",
+    "la de ruben",
+    "a la de ruben",
+    "tribu de ruben",
+    "la tribu de ruben",
+    "a la tribu de ruben",
+    "rubenitas",
+    "los rubenitas"
+   ],
+   "mostrar": "Rubén"
+  },
+  {
+   "id": "JOS13-F10",
+   "dif": "facil",
+   "ref": "Jos 13:22",
+   "pregunta": "¿A qué adivino mataron a espada los hijos de Israel?",
+   "explicacion": "Murió entre los demás que mataron.",
+   "verificar": [
+    {
+     "ref": "13:22",
+     "contiene": [
+      "a Balaam el adivino, hijo de Beor"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "balaam",
+    "a balaam",
+    "balaam hijo de beor",
+    "a balaam hijo de beor",
+    "balaam el adivino"
+   ],
+   "mostrar": "Balaam"
+  },
+  {
+   "id": "JOS13-F11",
+   "dif": "facil",
+   "ref": "Jos 13:23",
+   "pregunta": "¿Qué río fue el límite del territorio de la tribu de Rubén?",
+   "explicacion": "Dentro de ese límite tenían ciudades con sus aldeas.",
+   "verificar": [
+    {
+     "ref": "13:23",
+     "contiene": [
+      "el Jordán fue el límite del territorio de los hijos de Rubén"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jordan",
+    "el jordan",
+    "rio jordan",
+    "el rio jordan"
+   ],
+   "mostrar": "El Jordán"
+  },
+  {
+   "id": "JOS13-F12",
+   "dif": "facil",
+   "ref": "Jos 13:25",
+   "pregunta": "¿Qué tribu tuvo por territorio Jazer y las ciudades de Galaad?",
+   "explicacion": "Lo recibió conforme a sus familias.",
+   "verificar": [
+    {
+     "ref": "13:24",
+     "contiene": [
+      "a la tribu de Gad"
+     ]
+    },
+    {
+     "ref": "13:25",
+     "contiene": [
+      "El territorio de ellos fue Jazer, y todas las ciudades de Galaad"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "gad",
+    "de gad",
+    "la de gad",
+    "tribu de gad",
+    "la tribu de gad",
+    "los gaditas",
+    "gaditas",
+    "los hijos de gad"
+   ],
+   "mostrar": "Gad"
+  },
+  {
+   "id": "JOS13-F13",
+   "dif": "facil",
+   "ref": "Jos 13:30",
+   "pregunta": "¿El reino de qué rey de Basán se dio a la media tribu de Manasés?",
+   "explicacion": "Con él recibieron todo Basán.",
+   "verificar": [
+    {
+     "ref": "13:30",
+     "contiene": [
+      "todo el reino de Og rey de Basán"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "og",
+    "de og",
+    "el de og",
+    "rey og",
+    "el rey og",
+    "og rey de basan"
+   ],
+   "mostrar": "Og"
+  },
+  {
+   "id": "JOS13-F14",
+   "dif": "facil",
+   "ref": "Jos 13:32",
+   "pregunta": "¿En los llanos de qué tierra se repartieron las heredades del oriente del Jordán?",
+   "explicacion": "El lugar quedaba al otro lado del Jordán de Jericó.",
+   "verificar": [
+    {
+     "ref": "13:32",
+     "contiene": [
+      "repartió en heredad en los llanos de Moab"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "moab",
+    "de moab",
+    "los de moab",
+    "en los de moab",
+    "tierra de moab",
+    "la tierra de moab"
+   ],
+   "mostrar": "Moab"
+  },
+  {
+   "id": "JOS13-D01",
+   "dif": "dificil",
+   "ref": "Jos 13:3",
+   "pregunta": "¿Al oriente de qué país está Sihor?",
+   "explicacion": "Desde Sihor se describe parte de la tierra por poseer.",
+   "verificar": [
+    {
+     "ref": "13:3",
+     "contiene": [
+      "desde Sihor, que está al oriente de Egipto"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "egipto",
+    "de egipto"
+   ],
+   "mostrar": "Egipto"
+  },
+  {
+   "id": "JOS13-D02",
+   "dif": "dificil",
+   "ref": "Jos 13:3",
+   "pregunta": "¿Hasta el límite de qué ciudad, al norte, llegaba la tierra que se consideraba de los cananeos?",
+   "explicacion": "Era parte de la tierra que quedaba.",
+   "verificar": [
+    {
+     "ref": "13:3",
+     "contiene": [
+      "hasta el límite de Ecrón al norte, que se considera de los cananeos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ecron",
+    "de ecron",
+    "hasta ecron",
+    "la ciudad de ecron"
+   ],
+   "mostrar": "Ecrón"
+  },
+  {
+   "id": "JOS13-D03",
+   "dif": "dificil",
+   "ref": "Jos 13:3",
+   "pregunta": "¿Cuál de estos era uno de los príncipes de los filisteos?",
+   "explicacion": "Sus territorios aún no habían sido poseídos.",
+   "verificar": [
+    {
+     "ref": "13:3",
+     "contiene": [
+      "el asdodeo, el ascaloneo, el geteo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El ascaloneo",
+    "El gabaonita",
+    "El jebuseo",
+    "El maacateo"
+   ]
+  },
+  {
+   "id": "JOS13-D04",
+   "dif": "dificil",
+   "ref": "Jos 13:5",
+   "pregunta": "¿La tierra de qué pueblo quedaba por poseer, junto con todo el Líbano hacia donde sale el sol?",
+   "explicacion": "Se incluye en la descripción que oyó Josué.",
+   "verificar": [
+    {
+     "ref": "13:5",
+     "contiene": [
+      "la tierra de los giblitas, y todo el Líbano"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La de los giblitas",
+    "La de los madianitas",
+    "La de los moabitas",
+    "La de los edomitas"
+   ]
+  },
+  {
+   "id": "JOS13-D05",
+   "dif": "dificil",
+   "ref": "Jos 13:5",
+   "pregunta": "¿Hasta la entrada de qué lugar se extendía, desde Baal-gad, la tierra por poseer?",
+   "explicacion": "Baal-gad estaba al pie del monte Hermón.",
+   "verificar": [
+    {
+     "ref": "13:5",
+     "contiene": [
+      "hasta la entrada de Hamat"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "hamat",
+    "de hamat",
+    "la de hamat",
+    "hasta hamat",
+    "la entrada de hamat",
+    "hasta la entrada de hamat"
+   ],
+   "mostrar": "Hamat"
+  },
+  {
+   "id": "JOS13-D06",
+   "dif": "dificil",
+   "ref": "Jos 13:6",
+   "pregunta": "¿A qué habitantes de las montañas, desde el Líbano hasta Misrefotmaim, exterminaría Jehová?",
+   "explicacion": "Lo haría delante de los hijos de Israel.",
+   "verificar": [
+    {
+     "ref": "13:6",
+     "contiene": [
+      "todos los sidonios; yo los exterminaré delante de los hijos de Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los sidonios",
+    "A los amorreos",
+    "A los gesureos",
+    "A los maacateos"
+   ]
+  },
+  {
+   "id": "JOS13-D07",
+   "dif": "dificil",
+   "ref": "Jos 13:14",
+   "pregunta": "¿Cuál de estas cosas era la heredad de la tribu que no recibió territorio?",
+   "explicacion": "Así se lo había dicho Dios.",
+   "verificar": [
+    {
+     "ref": "13:14",
+     "contiene": [
+      "los sacrificios de Jehová Dios de Israel son su heredad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los sacrificios de Jehová",
+    "Los despojos de la guerra",
+    "Los vasos del santuario",
+    "Las vestiduras sagradas"
+   ]
+  },
+  {
+   "id": "JOS13-D08",
+   "dif": "dificil",
+   "ref": "Jos 13:19",
+   "pregunta": "¿Dónde estaba Zaret-sahar, ciudad de la tribu de Rubén?",
+   "explicacion": "Se nombra junto a Quiriataim y Sibma.",
+   "verificar": [
+    {
+     "ref": "13:19",
+     "contiene": [
+      "Zaret-sahar en el monte del valle"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el monte del valle",
+    "En la orilla del mar",
+    "En la entrada del desierto",
+    "En la frontera de Egipto"
+   ]
+  },
+  {
+   "id": "JOS13-D09",
+   "dif": "dificil",
+   "ref": "Jos 13:21",
+   "pregunta": "¿De qué pueblo eran príncipes Evi, Requem, Zur, Hur y Reba?",
+   "explicacion": "Habitaban en la tierra de Sehón.",
+   "verificar": [
+    {
+     "ref": "13:21",
+     "contiene": [
+      "a los príncipes de Madián, Evi, Requem, Zur, Hur y Reba"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "madian",
+    "de madian",
+    "madianitas",
+    "los madianitas",
+    "de los madianitas"
+   ],
+   "mostrar": "De Madián"
+  },
+  {
+   "id": "JOS13-D10",
+   "dif": "dificil",
+   "ref": "Jos 13:25",
+   "pregunta": "¿La mitad de la tierra de qué pueblo se dio a la tribu de Gad?",
+   "explicacion": "Llegaba hasta Aroer.",
+   "verificar": [
+    {
+     "ref": "13:25",
+     "contiene": [
+      "la mitad de la tierra de los hijos de Amón hasta Aroer"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La de los hijos de Amón",
+    "La de los hijos de Moab",
+    "La de los hijos de Esaú",
+    "La de los hijos de Madián"
+   ]
+  },
+  {
+   "id": "JOS13-D11",
+   "dif": "dificil",
+   "ref": "Jos 13:25",
+   "pregunta": "¿Enfrente de qué ciudad está la Aroer que limitaba el territorio de la tribu de Gad?",
+   "explicacion": "Otra Aroer está a la orilla del arroyo de Arnón.",
+   "verificar": [
+    {
+     "ref": "13:25",
+     "contiene": [
+      "hasta Aroer, que está enfrente de Rabá"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "raba",
+    "de raba",
+    "la ciudad de raba"
+   ],
+   "mostrar": "Rabá"
+  },
+  {
+   "id": "JOS13-D12",
+   "dif": "dificil",
+   "ref": "Jos 13:27",
+   "pregunta": "¿Hasta el extremo de qué mar llegaba el territorio de la tribu de Gad?",
+   "explicacion": "Ese límite quedaba al oriente.",
+   "verificar": [
+    {
+     "ref": "13:27",
+     "contiene": [
+      "hasta el extremo del mar de Cineret"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cineret",
+    "de cineret",
+    "mar de cineret",
+    "el mar de cineret",
+    "del mar de cineret",
+    "el de cineret"
+   ],
+   "mostrar": "Cineret"
+  },
+  {
+   "id": "JOS13-D13",
+   "dif": "dificil",
+   "ref": "Jos 13:30",
+   "pregunta": "¿Desde qué lugar se extendía el territorio de la media tribu de Manasés?",
+   "explicacion": "También se nombra al describir la tierra de Gad.",
+   "verificar": [
+    {
+     "ref": "13:30",
+     "contiene": [
+      "El territorio de ellos fue desde Mahanaim"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "mahanaim",
+    "desde mahanaim",
+    "de mahanaim"
+   ],
+   "mostrar": "Mahanaim"
+  },
+  {
+   "id": "JOS13-D14",
+   "dif": "dificil",
+   "ref": "Jos 13:30",
+   "pregunta": "¿Cuántas poblaciones sumaban las aldeas de Jair?",
+   "explicacion": "Todas estaban en la misma región.",
+   "verificar": [
+    {
+     "ref": "13:30",
+     "contiene": [
+      "todas las aldeas de Jair que están en Basán, sesenta poblaciones"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sesenta",
+    "60",
+    "sesenta poblaciones",
+    "60 poblaciones"
+   ],
+   "mostrar": "Sesenta"
+  },
+  {
+   "id": "JOS13-D15",
+   "dif": "dificil",
+   "ref": "Jos 13:31",
+   "pregunta": "¿Para los hijos de qué hombre, hijo de Manasés, fue la mitad de Galaad?",
+   "explicacion": "Recibieron además Astarot y Edrei.",
+   "verificar": [
+    {
+     "ref": "13:31",
+     "contiene": [
+      "para los hijos de Maquir hijo de Manasés"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "maquir",
+    "de maquir",
+    "los de maquir",
+    "para los de maquir",
+    "los hijos de maquir",
+    "para los hijos de maquir"
+   ],
+   "mostrar": "Maquir"
+  }
+ ]
+}

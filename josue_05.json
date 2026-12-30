@@ -1,0 +1,603 @@
+{
+ "libro": "Josué",
+ "nivel": "Josué 5",
+ "titulo": "Israel en la nueva tierra",
+ "capitulos": [
+  5
+ ],
+ "preguntas": [
+  {
+   "id": "JOS05-F01",
+   "dif": "facil",
+   "ref": "Jos 5:1",
+   "pregunta": "¿Qué noticia desanimó a los reyes amorreos y cananeos?",
+   "explicacion": "Desde entonces perdieron el ánimo ante Israel.",
+   "verificar": [
+    {
+     "ref": "5:1",
+     "contiene": [
+      "oyeron cómo Jehová había secado las aguas del Jordán"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que Jehová había secado el Jordán",
+    "Que Israel había tomado Jericó",
+    "Que Josué había hecho pacto con Hai",
+    "Que Egipto ayudaba a Israel"
+   ]
+  },
+  {
+   "id": "JOS05-F02",
+   "dif": "facil",
+   "ref": "Jos 5:6",
+   "pregunta": "¿Cuántos años anduvo Israel por el desierto?",
+   "explicacion": "Fue después de salir de Egipto.",
+   "verificar": [
+    {
+     "ref": "5:6",
+     "contiene": [
+      "anduvieron por el desierto cuarenta años"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cuarenta",
+    "40",
+    "cuarenta anos",
+    "40 anos"
+   ],
+   "mostrar": "Cuarenta"
+  },
+  {
+   "id": "JOS05-F03",
+   "dif": "facil",
+   "ref": "Jos 5:6",
+   "pregunta": "¿Qué dos cosas fluyen en la tierra que Jehová juró dar a Israel?",
+   "explicacion": "Es la tierra jurada a los padres de Israel.",
+   "verificar": [
+    {
+     "ref": "5:6",
+     "contiene": [
+      "tierra que fluye leche y miel"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "leche miel",
+    "leche y miel",
+    "miel y leche",
+    "la leche y la miel"
+   ],
+   "mostrar": "Leche y miel",
+   "conjunto": true
+  },
+  {
+   "id": "JOS05-F04",
+   "dif": "facil",
+   "ref": "Jos 5:9",
+   "pregunta": "¿Qué nombre recibió «hasta hoy» el lugar donde acampaba Israel tras cruzar el Jordán?",
+   "explicacion": "El nombre se une a unas palabras que Jehová dijo a Josué.",
+   "verificar": [
+    {
+     "ref": "5:9",
+     "contiene": [
+      "el nombre de aquel lugar fue llamado Gilgal"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "gilgal"
+   ],
+   "mostrar": "Gilgal"
+  },
+  {
+   "id": "JOS05-F05",
+   "dif": "facil",
+   "ref": "Jos 5:10",
+   "pregunta": "¿Qué día del mes celebraron los israelitas la pascua?",
+   "explicacion": "La celebraron estando acampados.",
+   "verificar": [
+    {
+     "ref": "5:10",
+     "contiene": [
+      "celebraron la pascua a los catorce días del mes"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "catorce",
+    "14",
+    "el catorce",
+    "el 14",
+    "dia catorce",
+    "el dia catorce",
+    "el dia 14",
+    "a los catorce dias"
+   ],
+   "mostrar": "El día catorce"
+  },
+  {
+   "id": "JOS05-F06",
+   "dif": "facil",
+   "ref": "Jos 5:11",
+   "pregunta": "¿Qué comieron los israelitas al otro día de la pascua, además de espigas nuevas?",
+   "explicacion": "Procedían del fruto de la tierra.",
+   "verificar": [
+    {
+     "ref": "5:11",
+     "contiene": [
+      "comieron del fruto de la tierra, los panes sin levadura"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Panes sin levadura",
+    "Codornices del campo",
+    "Tortas con miel",
+    "Racimos de uvas"
+   ]
+  },
+  {
+   "id": "JOS05-F07",
+   "dif": "facil",
+   "ref": "Jos 5:12",
+   "pregunta": "¿Qué dejó de tener Israel desde que comenzó a comer del fruto de la tierra?",
+   "explicacion": "Nunca más volvieron a recibirlo.",
+   "verificar": [
+    {
+     "ref": "5:12",
+     "contiene": [
+      "el maná cesó el día siguiente"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "mana",
+    "el mana"
+   ],
+   "mostrar": "El maná"
+  },
+  {
+   "id": "JOS05-F08",
+   "dif": "facil",
+   "ref": "Jos 5:13",
+   "pregunta": "¿Qué tenía en la mano el varón que Josué vio delante de él?",
+   "explicacion": "Josué lo vio al alzar los ojos.",
+   "verificar": [
+    {
+     "ref": "5:13",
+     "contiene": [
+      "el cual tenía una espada desenvainada en su mano"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Una espada desenvainada",
+    "Una vara de almendro",
+    "Una bocina de plata",
+    "Una antorcha encendida"
+   ]
+  },
+  {
+   "id": "JOS05-F09",
+   "dif": "facil",
+   "ref": "Jos 5:13",
+   "pregunta": "¿Qué preguntó Josué al varón que vio delante de él?",
+   "explicacion": "Josué se acercó a él para preguntárselo.",
+   "verificar": [
+    {
+     "ref": "5:13",
+     "contiene": [
+      "¿Eres de los nuestros, o de nuestros enemigos?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Si era de los suyos o del enemigo",
+    "Si venía de cerca o de lejos",
+    "Si traía la paz o la guerra",
+    "Si buscaba pan o posada"
+   ]
+  },
+  {
+   "id": "JOS05-F10",
+   "dif": "facil",
+   "ref": "Jos 5:14",
+   "pregunta": "¿Como quién dijo haber venido el varón que se presentó ante Josué?",
+   "explicacion": "Así respondió a lo que Josué le había preguntado.",
+   "verificar": [
+    {
+     "ref": "5:14",
+     "contiene": [
+      "como Príncipe del ejército de Jehová he venido ahora"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Príncipe del ejército de Jehová",
+    "Mensajero del rey de Jericó",
+    "Enviado de los reyes amorreos",
+    "Capitán de los hombres de Judá"
+   ]
+  },
+  {
+   "id": "JOS05-F11",
+   "dif": "facil",
+   "ref": "Jos 5:14",
+   "pregunta": "¿Qué hizo Josué al oír quién era el varón que tenía delante?",
+   "explicacion": "Después quiso saber qué tenía que decirle.",
+   "verificar": [
+    {
+     "ref": "5:14",
+     "contiene": [
+      "Josué, postrándose sobre su rostro en tierra, le adoró"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se postró en tierra",
+    "Llamó a los ancianos",
+    "Volvió al campamento",
+    "Tocó la bocina"
+   ]
+  },
+  {
+   "id": "JOS05-F12",
+   "dif": "facil",
+   "ref": "Jos 5:15",
+   "pregunta": "¿Qué mandó quitarse a Josué el varón que se le presentó?",
+   "explicacion": "Josué obedeció.",
+   "verificar": [
+    {
+     "ref": "5:15",
+     "contiene": [
+      "Quita el calzado de tus pies"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "calzado",
+    "el calzado",
+    "el calzado de sus pies",
+    "su calzado",
+    "los zapatos",
+    "zapatos",
+    "las sandalias",
+    "sandalias"
+   ],
+   "mostrar": "El calzado"
+  },
+  {
+   "id": "JOS05-D01",
+   "dif": "dificil",
+   "ref": "Jos 5:1",
+   "pregunta": "¿Qué desfalleció a los reyes amorreos y cananeos por las noticias sobre Israel?",
+   "explicacion": "Quedaron sin aliento ante los israelitas.",
+   "verificar": [
+    {
+     "ref": "5:1",
+     "contiene": [
+      "desfalleció su corazón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "corazon",
+    "el corazon",
+    "su corazon"
+   ],
+   "mostrar": "El corazón"
+  },
+  {
+   "id": "JOS05-D02",
+   "dif": "dificil",
+   "ref": "Jos 5:1",
+   "pregunta": "¿Dónde estaban los reyes de los cananeos que oyeron las noticias sobre Israel?",
+   "explicacion": "Se nombran al lado de los reyes amorreos.",
+   "verificar": [
+    {
+     "ref": "5:1",
+     "contiene": [
+      "los reyes de los cananeos que estaban cerca del mar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cerca del mar",
+    "En los montes del norte",
+    "En el desierto del sur",
+    "Junto a Jericó"
+   ]
+  },
+  {
+   "id": "JOS05-D03",
+   "dif": "dificil",
+   "ref": "Jos 5:1",
+   "pregunta": "¿A qué lado del Jordán estaban los reyes amorreos que oyeron las noticias sobre Israel?",
+   "explicacion": "Se nombran al lado de los reyes cananeos.",
+   "verificar": [
+    {
+     "ref": "5:1",
+     "contiene": [
+      "los amorreos que estaban al otro lado del Jordán al occidente"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al occidente",
+    "Al oriente",
+    "Al norte",
+    "Al sur"
+   ]
+  },
+  {
+   "id": "JOS05-D04",
+   "dif": "dificil",
+   "ref": "Jos 5:3",
+   "pregunta": "¿En qué collado circuncidó Josué a los hijos de Israel?",
+   "explicacion": "Lo hizo por mandato de Jehová.",
+   "verificar": [
+    {
+     "ref": "5:3",
+     "contiene": [
+      "en el collado de Aralot"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "aralot",
+    "en aralot",
+    "de aralot",
+    "el de aralot",
+    "en el de aralot",
+    "collado de aralot",
+    "el collado de aralot",
+    "en el collado de aralot"
+   ],
+   "mostrar": "En el collado de Aralot"
+  },
+  {
+   "id": "JOS05-D05",
+   "dif": "dificil",
+   "ref": "Jos 5:5",
+   "pregunta": "¿Por qué hacía falta que Josué circuncidara al pueblo?",
+   "explicacion": "Los de la generación anterior sí estaban circuncidados.",
+   "verificar": [
+    {
+     "ref": "5:5",
+     "contiene": [
+      "que había nacido en el desierto, por el camino",
+      "no estaba circuncidado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No lo estaban los nacidos por el camino",
+    "No lo estaban los salidos de Egipto",
+    "Lo habían pedido los ancianos",
+    "Lo exigían los pueblos vecinos"
+   ]
+  },
+  {
+   "id": "JOS05-D06",
+   "dif": "dificil",
+   "ref": "Jos 5:6",
+   "pregunta": "¿Qué hombres salidos de Egipto fueron consumidos durante los años del desierto?",
+   "explicacion": "Sus hijos ocuparon su lugar.",
+   "verificar": [
+    {
+     "ref": "5:6",
+     "contiene": [
+      "todos los hombres de guerra que habían salido de Egipto fueron consumidos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los de guerra",
+    "Los de Leví",
+    "Los ancianos",
+    "Los siervos"
+   ]
+  },
+  {
+   "id": "JOS05-D07",
+   "dif": "dificil",
+   "ref": "Jos 5:6",
+   "pregunta": "¿Por qué juró Jehová a los que salieron de Egipto que no verían la tierra?",
+   "explicacion": "La tierra fue para sus hijos.",
+   "verificar": [
+    {
+     "ref": "5:6",
+     "contiene": [
+      "por cuanto no obedecieron a la voz de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No obedecieron a su voz",
+    "No guardaron la pascua",
+    "Hicieron pacto con los amorreos",
+    "Quisieron nombrar un rey"
+   ]
+  },
+  {
+   "id": "JOS05-D08",
+   "dif": "dificil",
+   "ref": "Jos 5:9",
+   "pregunta": "¿Qué dijo Jehová a Josué que había quitado aquel día de los israelitas?",
+   "explicacion": "Esas palabras explican el nombre que se dio al lugar.",
+   "verificar": [
+    {
+     "ref": "5:9",
+     "contiene": [
+      "Hoy he quitado de vosotros el oprobio de Egipto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El oprobio de Egipto",
+    "La culpa de sus padres",
+    "El temor a los amorreos",
+    "El cansancio del camino"
+   ]
+  },
+  {
+   "id": "JOS05-D09",
+   "dif": "dificil",
+   "ref": "Jos 5:10",
+   "pregunta": "¿En qué momento del día celebró Israel la pascua en su nuevo campamento?",
+   "explicacion": "El relato precisa el día y el momento.",
+   "verificar": [
+    {
+     "ref": "5:10",
+     "contiene": [
+      "celebraron la pascua a los catorce días del mes, por la tarde"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por la tarde",
+    "Al amanecer",
+    "A mediodía",
+    "A medianoche"
+   ]
+  },
+  {
+   "id": "JOS05-D10",
+   "dif": "dificil",
+   "ref": "Jos 5:10",
+   "pregunta": "¿En los llanos de qué ciudad celebró Israel la pascua?",
+   "explicacion": "Allí tenía el pueblo su campamento.",
+   "verificar": [
+    {
+     "ref": "5:10",
+     "contiene": [
+      "en los llanos de Jericó"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jerico",
+    "de jerico",
+    "en jerico",
+    "en los de jerico",
+    "los llanos de jerico",
+    "en los llanos de jerico"
+   ],
+   "mostrar": "De Jericó"
+  },
+  {
+   "id": "JOS05-D11",
+   "dif": "dificil",
+   "ref": "Jos 5:11",
+   "pregunta": "¿Cómo estaban preparadas las espigas nuevas que comió Israel?",
+   "explicacion": "Las comieron al otro día de la pascua.",
+   "verificar": [
+    {
+     "ref": "5:11",
+     "contiene": [
+      "en el mismo día espigas nuevas tostadas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tostadas",
+    "estaban tostadas"
+   ],
+   "mostrar": "Tostadas"
+  },
+  {
+   "id": "JOS05-D12",
+   "dif": "dificil",
+   "ref": "Jos 5:12",
+   "pregunta": "¿De los frutos de qué tierra comió Israel el año en que cruzó el Jordán?",
+   "explicacion": "Empezó a comerlos después de la pascua.",
+   "verificar": [
+    {
+     "ref": "5:12",
+     "contiene": [
+      "comieron de los frutos de la tierra de Canaán aquel año"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "canaan",
+    "de canaan",
+    "tierra de canaan",
+    "la tierra de canaan",
+    "de la tierra de canaan"
+   ],
+   "mostrar": "De Canaán"
+  },
+  {
+   "id": "JOS05-D13",
+   "dif": "dificil",
+   "ref": "Jos 5:14",
+   "pregunta": "¿Con qué palabra se refirió Josué a sí mismo al hablar con el varón que se le presentó?",
+   "explicacion": "Quería saber qué tenía que decirle.",
+   "verificar": [
+    {
+     "ref": "5:14",
+     "contiene": [
+      "¿Qué dice mi Señor a su siervo?"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "siervo",
+    "su siervo",
+    "tu siervo"
+   ],
+   "mostrar": "Siervo"
+  },
+  {
+   "id": "JOS05-D14",
+   "dif": "dificil",
+   "ref": "Jos 5:15",
+   "pregunta": "¿Cómo era el lugar donde estaba Josué, según le dijo el varón que se le presentó?",
+   "explicacion": "Por eso le dio una orden, que Josué cumplió.",
+   "verificar": [
+    {
+     "ref": "5:15",
+     "contiene": [
+      "el lugar donde estás es santo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "santo",
+    "era santo",
+    "un lugar santo",
+    "lugar santo"
+   ],
+   "mostrar": "Santo"
+  }
+ ]
+}

@@ -1,0 +1,767 @@
+{
+ "libro": "Josué",
+ "nivel": "Josué 8",
+ "titulo": "Josué contra Hai",
+ "capitulos": [
+  8
+ ],
+ "preguntas": [
+  {
+   "id": "JOS08-F01",
+   "dif": "facil",
+   "ref": "Jos 8:1",
+   "pregunta": "¿A quiénes debía tomar consigo Josué para subir a Hai, según le dijo Jehová?",
+   "explicacion": "Jehová le dijo también que no temiera.",
+   "verificar": [
+    {
+     "ref": "8:1",
+     "contiene": [
+      "toma contigo toda la gente de guerra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A toda la gente de guerra",
+    "A tres mil hombres escogidos",
+    "A los sacerdotes con el arca",
+    "A un varón de cada tribu"
+   ]
+  },
+  {
+   "id": "JOS08-F02",
+   "dif": "facil",
+   "ref": "Jos 8:2",
+   "pregunta": "¿A qué ciudad debía parecerse lo que Josué hiciera con Hai, según le dijo Jehová?",
+   "explicacion": "Lo mismo dijo acerca de sus reyes.",
+   "verificar": [
+    {
+     "ref": "8:2",
+     "contiene": [
+      "harás a Hai y a su rey como hiciste a Jericó"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jerico",
+    "a jerico",
+    "la ciudad de jerico",
+    "como a jerico"
+   ],
+   "mostrar": "A Jericó"
+  },
+  {
+   "id": "JOS08-F03",
+   "dif": "facil",
+   "ref": "Jos 8:2",
+   "pregunta": "¿Qué dos cosas de Hai dijo Jehová que Israel podía tomar para sí?",
+   "explicacion": "Así lo hicieron después los israelitas.",
+   "verificar": [
+    {
+     "ref": "8:2",
+     "contiene": [
+      "sólo que sus despojos y sus bestias tomaréis para vosotros"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "despojos bestias",
+    "despojos y bestias",
+    "los despojos y las bestias",
+    "sus despojos y sus bestias",
+    "el despojo y las bestias",
+    "botin y bestias",
+    "despojos y ganado",
+    "despojos y animales"
+   ],
+   "mostrar": "Los despojos y las bestias",
+   "conjunto": true
+  },
+  {
+   "id": "JOS08-F04",
+   "dif": "facil",
+   "ref": "Jos 8:2",
+   "pregunta": "¿Dónde mandó Jehová a Josué poner emboscadas contra Hai?",
+   "explicacion": "Los hombres debían estar todos dispuestos.",
+   "verificar": [
+    {
+     "ref": "8:2",
+     "contiene": [
+      "Pondrás, pues, emboscadas a la ciudad detrás de ella"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Detrás de la ciudad",
+    "Delante de la puerta",
+    "Dentro de la ciudad",
+    "Junto al Jordán"
+   ]
+  },
+  {
+   "id": "JOS08-F05",
+   "dif": "facil",
+   "ref": "Jos 8:3",
+   "pregunta": "Antes de subir contra Hai, ¿cuántos hombres fuertes escogió Josué y envió de noche?",
+   "explicacion": "Josué les explicó lo que tenían que hacer.",
+   "verificar": [
+    {
+     "ref": "8:3",
+     "contiene": [
+      "escogió Josué treinta mil hombres fuertes, los cuales envió de noche"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "treinta mil",
+    "30000",
+    "30 mil",
+    "treinta mil hombres",
+    "30000 hombres"
+   ],
+   "mostrar": "Treinta mil"
+  },
+  {
+   "id": "JOS08-F06",
+   "dif": "facil",
+   "ref": "Jos 8:10",
+   "pregunta": "¿Con quiénes subió Josué delante del pueblo contra Hai?",
+   "explicacion": "Josué iba al frente del pueblo.",
+   "verificar": [
+    {
+     "ref": "8:10",
+     "contiene": [
+      "subió él, con los ancianos de Israel, delante del pueblo contra Hai"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con los ancianos de Israel",
+    "Con los sacerdotes levitas",
+    "Con los hijos de Aarón",
+    "Con los espías de Jericó"
+   ]
+  },
+  {
+   "id": "JOS08-F07",
+   "dif": "facil",
+   "ref": "Jos 8:15",
+   "pregunta": "¿Qué hicieron Josué y todo Israel cuando los hombres de Hai salieron a combatir?",
+   "explicacion": "Era parte de lo que Josué había planeado.",
+   "verificar": [
+    {
+     "ref": "8:15",
+     "contiene": [
+      "Josué y todo Israel se fingieron vencidos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se fingieron vencidos",
+    "Rodearon la ciudad",
+    "Tocaron las bocinas",
+    "Pidieron la paz"
+   ]
+  },
+  {
+   "id": "JOS08-F08",
+   "dif": "facil",
+   "ref": "Jos 8:17",
+   "pregunta": "¿Cómo quedó la ciudad de Hai cuando salieron sus hombres?",
+   "explicacion": "No quedó en ella hombre que no saliera.",
+   "verificar": [
+    {
+     "ref": "8:17",
+     "contiene": [
+      "dejaron la ciudad abierta"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Abierta",
+    "Cercada",
+    "Incendiada",
+    "Bien guardada"
+   ]
+  },
+  {
+   "id": "JOS08-F09",
+   "dif": "facil",
+   "ref": "Jos 8:18",
+   "pregunta": "¿Qué arma tenía Josué en la mano durante el combate de Hai?",
+   "explicacion": "Jehová le dijo qué hacer con ella.",
+   "verificar": [
+    {
+     "ref": "8:18",
+     "contiene": [
+      "Extiende la lanza que tienes en tu mano hacia Hai"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "lanza",
+    "la lanza",
+    "una lanza",
+    "su lanza"
+   ],
+   "mostrar": "Una lanza"
+  },
+  {
+   "id": "JOS08-F10",
+   "dif": "facil",
+   "ref": "Jos 8:20",
+   "pregunta": "¿Qué vieron subir al cielo los hombres de Hai al volver el rostro?",
+   "explicacion": "Entonces no pudieron escapar a ninguna parte.",
+   "verificar": [
+    {
+     "ref": "8:20",
+     "contiene": [
+      "he aquí que el humo de la ciudad subía al cielo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "humo",
+    "el humo",
+    "el humo de la ciudad",
+    "humo de la ciudad"
+   ],
+   "mostrar": "El humo de la ciudad"
+  },
+  {
+   "id": "JOS08-F11",
+   "dif": "facil",
+   "ref": "Jos 8:23",
+   "pregunta": "¿Qué hicieron los israelitas con el rey de Hai en la batalla?",
+   "explicacion": "El rey había salido a combatir con su pueblo.",
+   "verificar": [
+    {
+     "ref": "8:23",
+     "contiene": [
+      "tomaron vivo al rey de Hai, y lo trajeron a Josué"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo llevaron vivo a Josué",
+    "Lo dejaron ir a su tierra",
+    "Lo encerraron en Jericó",
+    "Lo buscaron sin hallarlo"
+   ]
+  },
+  {
+   "id": "JOS08-F12",
+   "dif": "facil",
+   "ref": "Jos 8:28",
+   "pregunta": "¿A qué redujo Josué la ciudad de Hai?",
+   "explicacion": "Quedó asolada para siempre.",
+   "verificar": [
+    {
+     "ref": "8:28",
+     "contiene": [
+      "la redujo a un montón de escombros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A un montón de escombros",
+    "A una aldea sin muros",
+    "A un campo de labranza",
+    "A un lugar de pastos"
+   ]
+  },
+  {
+   "id": "JOS08-F13",
+   "dif": "facil",
+   "ref": "Jos 8:30",
+   "pregunta": "¿En qué monte edificó Josué un altar después del combate de Hai?",
+   "explicacion": "Lo edificó a Jehová Dios de Israel.",
+   "verificar": [
+    {
+     "ref": "8:30",
+     "contiene": [
+      "Josué edificó un altar a Jehová Dios de Israel en el monte Ebal"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ebal",
+    "monte ebal",
+    "el monte ebal",
+    "en el monte ebal",
+    "en ebal"
+   ],
+   "mostrar": "En el monte Ebal"
+  },
+  {
+   "id": "JOS08-F14",
+   "dif": "facil",
+   "ref": "Jos 8:31",
+   "pregunta": "¿De qué clase de piedras era el altar que edificó Josué?",
+   "explicacion": "Moisés lo había mandado así.",
+   "verificar": [
+    {
+     "ref": "8:31",
+     "contiene": [
+      "un altar de piedras enteras"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De piedras enteras",
+    "De piedras labradas",
+    "De piedras pulidas",
+    "De piedras quemadas"
+   ]
+  },
+  {
+   "id": "JOS08-F15",
+   "dif": "facil",
+   "ref": "Jos 8:32",
+   "pregunta": "¿Qué escribió Josué sobre las piedras, delante de los hijos de Israel?",
+   "explicacion": "Todo el pueblo estaba presente.",
+   "verificar": [
+    {
+     "ref": "8:32",
+     "contiene": [
+      "escribió allí sobre las piedras una copia de la ley de Moisés"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Una copia de la ley de Moisés",
+    "Los nombres de las doce tribus",
+    "El relato de la toma de Jericó",
+    "Los límites de cada heredad"
+   ]
+  },
+  {
+   "id": "JOS08-F16",
+   "dif": "facil",
+   "ref": "Jos 8:33",
+   "pregunta": "Cuando Josué hubo edificado el altar, ¿a uno y otro lado de qué estaba de pie todo Israel?",
+   "explicacion": "Los sacerdotes levitas estaban también allí.",
+   "verificar": [
+    {
+     "ref": "8:33",
+     "contiene": [
+      "estaba de pie a uno y otro lado del arca"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "arca",
+    "el arca",
+    "del arca",
+    "arca del pacto",
+    "el arca del pacto",
+    "del arca del pacto",
+    "del arca del pacto de jehova"
+   ],
+   "mostrar": "Del arca del pacto"
+  },
+  {
+   "id": "JOS08-F17",
+   "dif": "facil",
+   "ref": "Jos 8:35",
+   "pregunta": "Además de las mujeres y los niños, ¿qué personas que moraban entre Israel oyeron leer la ley?",
+   "explicacion": "La lectura fue para toda la congregación.",
+   "verificar": [
+    {
+     "ref": "8:35",
+     "contiene": [
+      "de los extranjeros que moraban entre ellos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "extranjeros",
+    "los extranjeros",
+    "los extranjeros que moraban entre ellos"
+   ],
+   "mostrar": "Los extranjeros"
+  },
+  {
+   "id": "JOS08-D01",
+   "dif": "dificil",
+   "ref": "Jos 8:4",
+   "pregunta": "¿Qué dijo Josué a los de la emboscada sobre la distancia hasta Hai?",
+   "explicacion": "También debían estar todos dispuestos.",
+   "verificar": [
+    {
+     "ref": "8:4",
+     "contiene": [
+      "no os alejaréis mucho de la ciudad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que no se alejaran mucho",
+    "Que llegaran junto al muro",
+    "Que fueran a un día de camino",
+    "Que guardaran dos mil codos"
+   ]
+  },
+  {
+   "id": "JOS08-D02",
+   "dif": "dificil",
+   "ref": "Jos 8:9",
+   "pregunta": "¿Entre Hai y qué otra ciudad se puso la emboscada?",
+   "explicacion": "Josué había mandado ponerla.",
+   "verificar": [
+    {
+     "ref": "8:9",
+     "contiene": [
+      "se pusieron entre Bet-el y Hai"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "bet el",
+    "bet el",
+    "betel",
+    "entre bet el y hai"
+   ],
+   "mostrar": "Bet-el"
+  },
+  {
+   "id": "JOS08-D03",
+   "dif": "dificil",
+   "ref": "Jos 8:9",
+   "pregunta": "¿A qué lado de Hai estaba la emboscada? (punto cardinal)",
+   "explicacion": "El campamento quedaba en otro lado.",
+   "verificar": [
+    {
+     "ref": "8:9",
+     "contiene": [
+      "al occidente de Hai"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "occidente",
+    "al occidente",
+    "el occidente",
+    "oeste",
+    "al oeste",
+    "poniente",
+    "al poniente"
+   ],
+   "mostrar": "Al occidente"
+  },
+  {
+   "id": "JOS08-D04",
+   "dif": "dificil",
+   "ref": "Jos 8:9",
+   "pregunta": "¿Dónde se quedó Josué la noche en que envió a los hombres a la emboscada?",
+   "explicacion": "Al día siguiente subió contra Hai.",
+   "verificar": [
+    {
+     "ref": "8:9",
+     "contiene": [
+      "Josué se quedó aquella noche en medio del pueblo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En medio del pueblo",
+    "En la tienda del arca",
+    "En la cumbre de un monte",
+    "En la ciudad de Jericó"
+   ]
+  },
+  {
+   "id": "JOS08-D05",
+   "dif": "dificil",
+   "ref": "Jos 8:10",
+   "pregunta": "¿Qué hizo Josué muy de mañana, antes de subir contra Hai?",
+   "explicacion": "Después encabezó la subida.",
+   "verificar": [
+    {
+     "ref": "8:10",
+     "contiene": [
+      "Levantándose Josué muy de mañana, pasó revista al pueblo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Pasó revista al pueblo",
+    "Ofreció holocaustos",
+    "Envió espías a la ciudad",
+    "Repartió los despojos"
+   ]
+  },
+  {
+   "id": "JOS08-D06",
+   "dif": "dificil",
+   "ref": "Jos 8:11",
+   "pregunta": "¿A qué lado de Hai acampó Israel? (punto cardinal)",
+   "explicacion": "Antes habían llegado delante de la ciudad.",
+   "verificar": [
+    {
+     "ref": "8:11",
+     "contiene": [
+      "acamparon al norte de Hai"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "norte",
+    "al norte",
+    "el norte",
+    "al norte de hai"
+   ],
+   "mostrar": "Al norte"
+  },
+  {
+   "id": "JOS08-D07",
+   "dif": "dificil",
+   "ref": "Jos 8:11",
+   "pregunta": "¿Qué había entre el campamento de Israel y Hai?",
+   "explicacion": "Israel acampó sin llegar a la ciudad.",
+   "verificar": [
+    {
+     "ref": "8:11",
+     "contiene": [
+      "el valle estaba entre él y Hai"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "valle",
+    "un valle",
+    "el valle"
+   ],
+   "mostrar": "Un valle"
+  },
+  {
+   "id": "JOS08-D08",
+   "dif": "dificil",
+   "ref": "Jos 8:12",
+   "pregunta": "Después de acampar Israel cerca de Hai, ¿como cuántos hombres tomó Josué y puso en emboscada?",
+   "explicacion": "No se da la cifra como exacta.",
+   "verificar": [
+    {
+     "ref": "8:12",
+     "contiene": [
+      "tomó como cinco mil hombres, y los puso en emboscada"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cinco mil",
+    "5000",
+    "5 mil",
+    "cinco mil hombres",
+    "como cinco mil",
+    "5000 hombres",
+    "como cinco mil hombres"
+   ],
+   "mostrar": "Cinco mil"
+  },
+  {
+   "id": "JOS08-D09",
+   "dif": "dificil",
+   "ref": "Jos 8:14",
+   "pregunta": "¿Qué hicieron el rey de Hai y su pueblo al ver a Israel acampado?",
+   "explicacion": "Querían encontrarse con Israel al tiempo señalado.",
+   "verificar": [
+    {
+     "ref": "8:14",
+     "contiene": [
+      "él y su pueblo se apresuraron y madrugaron"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se apresuraron y madrugaron",
+    "Cerraron las puertas y velaron",
+    "Se vistieron de cilicio y ayunaron",
+    "Enviaron mensajeros y esperaron"
+   ]
+  },
+  {
+   "id": "JOS08-D10",
+   "dif": "dificil",
+   "ref": "Jos 8:14",
+   "pregunta": "¿Frente a qué lugar salieron a combatir los hombres de Hai?",
+   "explicacion": "No sabían lo que Josué tenía dispuesto.",
+   "verificar": [
+    {
+     "ref": "8:14",
+     "contiene": [
+      "para combatir, frente al Arabá"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "araba",
+    "el araba",
+    "al araba",
+    "frente al araba"
+   ],
+   "mostrar": "Frente al Arabá"
+  },
+  {
+   "id": "JOS08-D11",
+   "dif": "dificil",
+   "ref": "Jos 8:19",
+   "pregunta": "¿Cuándo corrieron desde su lugar los que estaban en la emboscada?",
+   "explicacion": "Se levantaron prontamente.",
+   "verificar": [
+    {
+     "ref": "8:19",
+     "contiene": [
+      "corrieron luego que él alzó su mano"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cuando Josué alzó su mano",
+    "Cuando sonó la bocina",
+    "Cuando se puso el sol",
+    "Cuando gritó el pueblo"
+   ]
+  },
+  {
+   "id": "JOS08-D12",
+   "dif": "dificil",
+   "ref": "Jos 8:22",
+   "pregunta": "¿Cómo se vieron los hombres de Hai al final del combate?",
+   "explicacion": "Tenían a unos por un lado y a otros por el otro.",
+   "verificar": [
+    {
+     "ref": "8:22",
+     "contiene": [
+      "así fueron encerrados en medio de Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Encerrados en medio de Israel",
+    "Cercados dentro de su ciudad",
+    "Perdidos en los montes",
+    "Detenidos junto al Jordán"
+   ]
+  },
+  {
+   "id": "JOS08-D13",
+   "dif": "dificil",
+   "ref": "Jos 8:29",
+   "pregunta": "¿Qué levantaron a la puerta de Hai sobre el cuerpo del rey?",
+   "explicacion": "El texto dice que permanece hasta hoy.",
+   "verificar": [
+    {
+     "ref": "8:29",
+     "contiene": [
+      "levantaron sobre él un gran montón de piedras"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un gran montón de piedras",
+    "Una torre de ladrillos",
+    "Una columna de madera",
+    "Un muro de tierra"
+   ]
+  },
+  {
+   "id": "JOS08-D14",
+   "dif": "dificil",
+   "ref": "Jos 8:33",
+   "pregunta": "¿Qué tres grupos de autoridades estaban con todo Israel cerca del altar que edificó Josué?",
+   "explicacion": "Todos estaban de pie.",
+   "verificar": [
+    {
+     "ref": "8:33",
+     "contiene": [
+      "todo Israel, con sus ancianos, oficiales y jueces"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ancianos, oficiales y jueces",
+    "Reyes, príncipes y capitanes",
+    "Profetas, escribas y jueces",
+    "Capitanes, espías y ancianos"
+   ]
+  },
+  {
+   "id": "JOS08-D15",
+   "dif": "dificil",
+   "ref": "Jos 8:34",
+   "pregunta": "¿Qué dos partes de la ley se nombran al contar que Josué la leyó?",
+   "explicacion": "Leyó conforme al libro de la ley.",
+   "verificar": [
+    {
+     "ref": "8:34",
+     "contiene": [
+      "leyó todas las palabras de la ley, las bendiciones y las maldiciones"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "bendiciones maldiciones",
+    "bendiciones y maldiciones",
+    "las bendiciones y las maldiciones",
+    "la bendicion y la maldicion",
+    "bendicion y maldicion"
+   ],
+   "mostrar": "Las bendiciones y las maldiciones",
+   "conjunto": true
+  },
+  {
+   "id": "JOS08-D16",
+   "dif": "dificil",
+   "ref": "Jos 8:35",
+   "pregunta": "¿Cuánto de lo que mandó Moisés hizo leer Josué ante la congregación?",
+   "explicacion": "La congregación entera estaba escuchando.",
+   "verificar": [
+    {
+     "ref": "8:35",
+     "contiene": [
+      "No hubo palabra alguna de todo cuanto mandó Moisés, que Josué no hiciese leer"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Todo, sin faltar palabra",
+    "Las diez palabras del pacto",
+    "Lo tocante a los sacrificios",
+    "Lo escrito sobre las guerras"
+   ]
+  }
+ ]
+}

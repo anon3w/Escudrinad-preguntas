@@ -1,0 +1,782 @@
+{
+ "libro": "Josué",
+ "nivel": "Josué 9",
+ "titulo": "La alianza con Gabaón",
+ "capitulos": [
+  9
+ ],
+ "preguntas": [
+  {
+   "id": "JOS09-F01",
+   "dif": "facil",
+   "ref": "Jos 9:2",
+   "pregunta": "¿Para qué se concertaron los reyes que estaban a este lado del Jordán?",
+   "explicacion": "Eran reyes de las montañas, los llanos y la costa.",
+   "verificar": [
+    {
+     "ref": "9:2",
+     "contiene": [
+      "se concertaron para pelear contra Josué e Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para pelear contra Israel",
+    "Para pedir paz a Josué",
+    "Para reedificar Jericó",
+    "Para huir a Egipto"
+   ]
+  },
+  {
+   "id": "JOS09-F02",
+   "dif": "facil",
+   "ref": "Jos 9:3",
+   "pregunta": "¿De qué dos ciudades habían oído los moradores de Gabaón lo que hizo Josué?",
+   "explicacion": "Al oírlo decidieron actuar.",
+   "verificar": [
+    {
+     "ref": "9:3",
+     "contiene": [
+      "cuando oyeron lo que Josué había hecho a Jericó y a Hai"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jerico hai",
+    "jerico y hai",
+    "hai y jerico",
+    "a jerico y a hai",
+    "a hai y a jerico",
+    "de jerico y de hai"
+   ],
+   "mostrar": "Jericó y Hai",
+   "conjunto": true
+  },
+  {
+   "id": "JOS09-F03",
+   "dif": "facil",
+   "ref": "Jos 9:4",
+   "pregunta": "¿Qué se fingieron los moradores de Gabaón para presentarse ante Israel?",
+   "explicacion": "El texto dice que usaron de astucia.",
+   "verificar": [
+    {
+     "ref": "9:4",
+     "contiene": [
+      "fueron y se fingieron embajadores"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Embajadores",
+    "Mercaderes",
+    "Pastores",
+    "Sacerdotes"
+   ]
+  },
+  {
+   "id": "JOS09-F04",
+   "dif": "facil",
+   "ref": "Jos 9:4",
+   "pregunta": "¿Sobre qué animales llevaban sacos viejos los moradores de Gabaón?",
+   "explicacion": "Los sacos formaban parte de su astucia.",
+   "verificar": [
+    {
+     "ref": "9:4",
+     "contiene": [
+      "tomaron sacos viejos sobre sus asnos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "asnos",
+    "sus asnos",
+    "sobre asnos",
+    "sobre sus asnos",
+    "los asnos",
+    "burros"
+   ],
+   "mostrar": "Asnos"
+  },
+  {
+   "id": "JOS09-F05",
+   "dif": "facil",
+   "ref": "Jos 9:5",
+   "pregunta": "¿Cómo era todo el pan que traían los de Gabaón al llegar ante Josué?",
+   "explicacion": "Se lo mostraron a los israelitas.",
+   "verificar": [
+    {
+     "ref": "9:5",
+     "contiene": [
+      "todo el pan que traían para el camino era seco y mohoso"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Seco y mohoso",
+    "Tierno y blanco",
+    "Ázimo y delgado",
+    "Dulce y con miel"
+   ]
+  },
+  {
+   "id": "JOS09-F06",
+   "dif": "facil",
+   "ref": "Jos 9:6",
+   "pregunta": "¿En qué lugar estaba el campamento al que llegaron los de Gabaón para ver a Josué?",
+   "explicacion": "Allí hablaron con Josué y con los de Israel.",
+   "verificar": [
+    {
+     "ref": "9:6",
+     "contiene": [
+      "vinieron a Josué al campamento en Gilgal"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "gilgal",
+    "en gilgal",
+    "el campamento en gilgal"
+   ],
+   "mostrar": "En Gilgal"
+  },
+  {
+   "id": "JOS09-F07",
+   "dif": "facil",
+   "ref": "Jos 9:6",
+   "pregunta": "¿De dónde dijeron los de Gabaón a Josué que venían?",
+   "explicacion": "Lo dijeron más de una vez.",
+   "verificar": [
+    {
+     "ref": "9:6",
+     "contiene": [
+      "Nosotros venimos de tierra muy lejana"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De tierra muy lejana",
+    "De la tierra de Edom",
+    "De las islas del mar",
+    "De los montes del Líbano"
+   ]
+  },
+  {
+   "id": "JOS09-F08",
+   "dif": "facil",
+   "ref": "Jos 9:8",
+   "pregunta": "¿Qué dijeron los de Gabaón a Josué que eran ellos para él?",
+   "explicacion": "Josué les hizo entonces una pregunta.",
+   "verificar": [
+    {
+     "ref": "9:8",
+     "contiene": [
+      "Nosotros somos tus siervos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sus siervos",
+    "Sus hermanos",
+    "Sus huéspedes",
+    "Sus maestros"
+   ]
+  },
+  {
+   "id": "JOS09-F09",
+   "dif": "facil",
+   "ref": "Jos 9:9",
+   "pregunta": "¿En qué país había hecho Jehová obras de las que los de Gabaón dijeron haber oído?",
+   "explicacion": "Dijeron conocer la fama de Jehová.",
+   "verificar": [
+    {
+     "ref": "9:9",
+     "contiene": [
+      "hemos oído su fama, y todo lo que hizo en Egipto"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "egipto",
+    "en egipto",
+    "el pais de egipto"
+   ],
+   "mostrar": "En Egipto"
+  },
+  {
+   "id": "JOS09-F10",
+   "dif": "facil",
+   "ref": "Jos 9:14",
+   "pregunta": "¿Qué dice el texto que no hicieron los hombres de Israel al tratar con los de Gabaón?",
+   "explicacion": "La alianza se hizo a continuación.",
+   "verificar": [
+    {
+     "ref": "9:14",
+     "contiene": [
+      "no consultaron a Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Consultar a Jehová",
+    "Avisar a los ancianos",
+    "Mirar sus vestidos",
+    "Llamar a los levitas"
+   ]
+  },
+  {
+   "id": "JOS09-F11",
+   "dif": "facil",
+   "ref": "Jos 9:15",
+   "pregunta": "¿Quiénes juraron también la alianza que Josué hizo con los de Gabaón?",
+   "explicacion": "Israel quedó obligado por ese juramento.",
+   "verificar": [
+    {
+     "ref": "9:15",
+     "contiene": [
+      "también lo juraron los príncipes de la congregación"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los príncipes de la congregación",
+    "Los sacerdotes levitas",
+    "Los ancianos de Gilgal",
+    "Los capitanes de millares"
+   ]
+  },
+  {
+   "id": "JOS09-F12",
+   "dif": "facil",
+   "ref": "Jos 9:16",
+   "pregunta": "¿Cuántos días después de hacer la alianza supo Israel la verdad sobre los de Gabaón?",
+   "explicacion": "La noticia llegó con la alianza ya hecha.",
+   "verificar": [
+    {
+     "ref": "9:16",
+     "contiene": [
+      "Pasados tres días después que hicieron alianza con ellos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tres",
+    "3",
+    "tres dias",
+    "3 dias",
+    "a los tres dias",
+    "tres dias despues"
+   ],
+   "mostrar": "Tres"
+  },
+  {
+   "id": "JOS09-F13",
+   "dif": "facil",
+   "ref": "Jos 9:16",
+   "pregunta": "¿Qué oyeron los israelitas acerca de los de Gabaón después de hacer alianza con ellos?",
+   "explicacion": "Entonces salieron hacia sus ciudades.",
+   "verificar": [
+    {
+     "ref": "9:16",
+     "contiene": [
+      "oyeron que eran sus vecinos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que eran sus vecinos",
+    "Que eran egipcios",
+    "Que eran hijos de Esaú",
+    "Que eran amigos de Og"
+   ]
+  },
+  {
+   "id": "JOS09-F14",
+   "dif": "facil",
+   "ref": "Jos 9:18",
+   "pregunta": "¿Qué hizo toda la congregación al ver que no se tocaba a los de Gabaón?",
+   "explicacion": "Tuvieron que darles explicaciones.",
+   "verificar": [
+    {
+     "ref": "9:18",
+     "contiene": [
+      "toda la congregación murmuraba"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Murmuró",
+    "Ayunó",
+    "Se alegró",
+    "Echó suertes"
+   ]
+  },
+  {
+   "id": "JOS09-F15",
+   "dif": "facil",
+   "ref": "Jos 9:21",
+   "pregunta": "¿Qué dos oficios se dieron a los de Gabaón?",
+   "explicacion": "Lo que hacían era para toda la congregación.",
+   "verificar": [
+    {
+     "ref": "9:21",
+     "contiene": [
+      "fueron constituidos leñadores y aguadores"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "lenadores aguadores",
+    "lenadores y aguadores",
+    "aguadores y lenadores",
+    "lenador y aguador",
+    "cortar lena y sacar agua",
+    "cortadores de lena y aguadores"
+   ],
+   "mostrar": "Leñadores y aguadores",
+   "conjunto": true
+  },
+  {
+   "id": "JOS09-F16",
+   "dif": "facil",
+   "ref": "Jos 9:23",
+   "pregunta": "¿Qué dijo Josué a los de Gabaón que eran, después de reprocharles su engaño?",
+   "explicacion": "Josué los había llamado para hablarles.",
+   "verificar": [
+    {
+     "ref": "9:23",
+     "contiene": [
+      "Ahora, pues, malditos sois"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Malditos",
+    "Extranjeros",
+    "Desterrados",
+    "Insensatos"
+   ]
+  },
+  {
+   "id": "JOS09-F17",
+   "dif": "facil",
+   "ref": "Jos 9:24",
+   "pregunta": "¿Por qué dijeron los de Gabaón que habían engañado a Israel?",
+   "explicacion": "Sabían lo que Jehová había mandado.",
+   "verificar": [
+    {
+     "ref": "9:24",
+     "contiene": [
+      "temimos en gran manera por nuestras vidas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque temieron por sus vidas",
+    "Porque codiciaban su ganado",
+    "Porque pasaban hambre",
+    "Porque sus reyes los obligaron"
+   ]
+  },
+  {
+   "id": "JOS09-D01",
+   "dif": "dificil",
+   "ref": "Jos 9:1",
+   "pregunta": "¿Delante de qué lugar estaba la costa del Mar Grande donde había reyes que se concertaron?",
+   "explicacion": "Otros reyes estaban en las montañas y en los llanos.",
+   "verificar": [
+    {
+     "ref": "9:1",
+     "contiene": [
+      "en toda la costa del Mar Grande delante del Líbano"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "libano",
+    "el libano",
+    "del libano",
+    "delante del libano",
+    "monte libano"
+   ],
+   "mostrar": "Del Líbano"
+  },
+  {
+   "id": "JOS09-D02",
+   "dif": "dificil",
+   "ref": "Jos 9:1",
+   "pregunta": "Entre los reyes que se concertaron a este lado del Jordán, ¿cuántos pueblos se nombran, de los heteos a los jebuseos?",
+   "explicacion": "Los cananeos y los ferezeos están entre ellos.",
+   "verificar": [
+    {
+     "ref": "9:1",
+     "contiene": [
+      "los heteos, amorreos, cananeos, ferezeos, heveos y jebuseos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "seis",
+    "6",
+    "seis pueblos",
+    "6 pueblos"
+   ],
+   "mostrar": "Seis"
+  },
+  {
+   "id": "JOS09-D03",
+   "dif": "dificil",
+   "ref": "Jos 9:4",
+   "pregunta": "¿Cómo estaban los cueros viejos de vino que llevaban los de Gabaón?",
+   "explicacion": "Los mostraron como prueba.",
+   "verificar": [
+    {
+     "ref": "9:4",
+     "contiene": [
+      "cueros viejos de vino, rotos y remendados"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Rotos y remendados",
+    "Vacíos y sin atar",
+    "Hinchados y negros",
+    "Duros y quemados"
+   ]
+  },
+  {
+   "id": "JOS09-D04",
+   "dif": "dificil",
+   "ref": "Jos 9:5",
+   "pregunta": "Además de viejos, ¿cómo estaban los zapatos que llevaban los de Gabaón?",
+   "explicacion": "También sus vestidos eran viejos.",
+   "verificar": [
+    {
+     "ref": "9:5",
+     "contiene": [
+      "zapatos viejos y recosidos en sus pies"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Recosidos",
+    "Manchados",
+    "Descoloridos",
+    "Mojados"
+   ]
+  },
+  {
+   "id": "JOS09-D05",
+   "dif": "dificil",
+   "ref": "Jos 9:7",
+   "pregunta": "¿Con qué nombre de pueblo se llama a los de Gabaón cuando les responden los de Israel?",
+   "explicacion": "Israel dudó antes de hacer alianza.",
+   "verificar": [
+    {
+     "ref": "9:7",
+     "contiene": [
+      "los de Israel respondieron a los heveos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "heveos",
+    "los heveos",
+    "a los heveos",
+    "heveo"
+   ],
+   "mostrar": "Heveos"
+  },
+  {
+   "id": "JOS09-D06",
+   "dif": "dificil",
+   "ref": "Jos 9:8",
+   "pregunta": "¿Qué preguntó Josué a los de Gabaón cuando hablaron con él en el campamento?",
+   "explicacion": "Ellos respondieron con un relato largo.",
+   "verificar": [
+    {
+     "ref": "9:8",
+     "contiene": [
+      "¿Quiénes sois vosotros, y de dónde venís?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Quiénes eran y de dónde venían",
+    "Cuántos eran y adónde iban",
+    "Qué vendían y a qué precio",
+    "Qué dioses tenían y qué ley"
+   ]
+  },
+  {
+   "id": "JOS09-D07",
+   "dif": "dificil",
+   "ref": "Jos 9:10",
+   "pregunta": "¿Rey de qué lugar llamaron los de Gabaón a Sehón?",
+   "explicacion": "Era uno de los dos reyes amorreos que nombraron.",
+   "verificar": [
+    {
+     "ref": "9:10",
+     "contiene": [
+      "a Sehón rey de Hesbón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "hesbon",
+    "de hesbon",
+    "rey de hesbon"
+   ],
+   "mostrar": "De Hesbón"
+  },
+  {
+   "id": "JOS09-D08",
+   "dif": "dificil",
+   "ref": "Jos 9:10",
+   "pregunta": "¿En qué lugar estaba Og rey de Basán, según dijeron los de Gabaón?",
+   "explicacion": "Lo situaron al otro lado del Jordán.",
+   "verificar": [
+    {
+     "ref": "9:10",
+     "contiene": [
+      "a Og rey de Basán, que estaba en Astarot"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "astarot",
+    "en astarot"
+   ],
+   "mostrar": "En Astarot"
+  },
+  {
+   "id": "JOS09-D09",
+   "dif": "dificil",
+   "ref": "Jos 9:11",
+   "pregunta": "¿Quiénes habían enviado a los de Gabaón al encuentro de Israel, según contaron ellos?",
+   "explicacion": "Les encargaron pedir una alianza.",
+   "verificar": [
+    {
+     "ref": "9:11",
+     "contiene": [
+      "nuestros ancianos y todos los moradores de nuestra tierra nos dijeron"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sus ancianos y los moradores de su tierra",
+    "Sus reyes y los capitanes de su ejército",
+    "Sus sacerdotes y los adivinos de su pueblo",
+    "Sus padres y los jueces de su ciudad"
+   ]
+  },
+  {
+   "id": "JOS09-D10",
+   "dif": "dificil",
+   "ref": "Jos 9:12",
+   "pregunta": "¿Cómo estaba el pan de los de Gabaón cuando lo tomaron de sus casas, según dijeron?",
+   "explicacion": "Lo compararon con el que traían.",
+   "verificar": [
+    {
+     "ref": "9:12",
+     "contiene": [
+      "Este nuestro pan lo tomamos caliente de nuestras casas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "caliente",
+    "estaba caliente",
+    "muy caliente"
+   ],
+   "mostrar": "Caliente"
+  },
+  {
+   "id": "JOS09-D11",
+   "dif": "dificil",
+   "ref": "Jos 9:14",
+   "pregunta": "¿Qué tomaron los hombres de Israel de lo que traían los de Gabaón?",
+   "explicacion": "Después se hizo la paz con ellos.",
+   "verificar": [
+    {
+     "ref": "9:14",
+     "contiene": [
+      "los hombres de Israel tomaron de las provisiones de ellos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De sus provisiones",
+    "De sus asnos",
+    "De sus vestidos",
+    "De sus sacos"
+   ]
+  },
+  {
+   "id": "JOS09-D12",
+   "dif": "dificil",
+   "ref": "Jos 9:17",
+   "pregunta": "Además de Gabaón, ¿qué ciudades eran de los que engañaron a Israel?",
+   "explicacion": "Israel llegó a ellas al tercer día.",
+   "verificar": [
+    {
+     "ref": "9:17",
+     "contiene": [
+      "sus ciudades eran Gabaón, Cafira, Beerot y Quiriat-jearim"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cafira, Beerot y Quiriat-jearim",
+    "Hebrón, Laquis y Jarmut",
+    "Azeca, Libna y Gezer",
+    "Siquem, Silo y Bet-el"
+   ]
+  },
+  {
+   "id": "JOS09-D13",
+   "dif": "dificil",
+   "ref": "Jos 9:20",
+   "pregunta": "¿Qué temían que viniera sobre ellos los que habían jurado a los de Gabaón, si no cumplían?",
+   "explicacion": "El juramento se había hecho por Jehová.",
+   "verificar": [
+    {
+     "ref": "9:20",
+     "contiene": [
+      "para que no venga ira sobre nosotros por causa del juramento"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ira",
+    "la ira",
+    "que viniera ira",
+    "la ira de dios",
+    "la ira de jehova"
+   ],
+   "mostrar": "Ira"
+  },
+  {
+   "id": "JOS09-D14",
+   "dif": "dificil",
+   "ref": "Jos 9:24",
+   "pregunta": "Según los de Gabaón, ¿a qué siervo suyo había mandado Jehová dar a Israel toda la tierra?",
+   "explicacion": "Dijeron que se les había dado a entender.",
+   "verificar": [
+    {
+     "ref": "9:24",
+     "contiene": [
+      "Jehová tu Dios había mandado a Moisés su siervo que os había de dar toda la tierra"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "moises",
+    "a moises"
+   ],
+   "mostrar": "A Moisés"
+  },
+  {
+   "id": "JOS09-D15",
+   "dif": "dificil",
+   "ref": "Jos 9:25",
+   "pregunta": "¿Qué dijeron los de Gabaón a Josué que hiciera con ellos, al reconocer su engaño?",
+   "explicacion": "Se pusieron en su mano.",
+   "verificar": [
+    {
+     "ref": "9:25",
+     "contiene": [
+      "lo que te pareciere bueno y recto hacer de nosotros, hazlo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo que le pareciera bueno y recto",
+    "Lo que decidiera la congregación",
+    "Lo que había hecho con otros reyes",
+    "Lo que aconsejaran los sacerdotes"
+   ]
+  },
+  {
+   "id": "JOS09-D16",
+   "dif": "dificil",
+   "ref": "Jos 9:26",
+   "pregunta": "¿De la mano de quiénes libró Josué a los de Gabaón?",
+   "explicacion": "Así no los mataron.",
+   "verificar": [
+    {
+     "ref": "9:26",
+     "contiene": [
+      "los libró de la mano de los hijos de Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De los hijos de Israel",
+    "De los reyes amorreos",
+    "De los jebuseos",
+    "De los hombres de Hai"
+   ]
+  },
+  {
+   "id": "JOS09-D17",
+   "dif": "dificil",
+   "ref": "Jos 9:27",
+   "pregunta": "Además de servir a la congregación, ¿para qué lugar de culto dispuso Josué que trabajaran los de Gabaón?",
+   "explicacion": "Estaría en el lugar que Jehová eligiese.",
+   "verificar": [
+    {
+     "ref": "9:27",
+     "contiene": [
+      "para la congregación, y para el altar de Jehová"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "altar",
+    "el altar",
+    "para el altar",
+    "altar de jehova",
+    "el altar de jehova",
+    "para el altar de jehova",
+    "casa de dios",
+    "la casa de dios",
+    "la casa de mi dios"
+   ],
+   "mostrar": "Para el altar de Jehová"
+  }
+ ]
+}

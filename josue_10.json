@@ -1,0 +1,845 @@
+{
+ "libro": "Josué",
+ "nivel": "Josué 10",
+ "titulo": "El día que se detuvo el sol",
+ "capitulos": [
+  10
+ ],
+ "preguntas": [
+  {
+   "id": "JOS10-F01",
+   "dif": "facil",
+   "ref": "Jos 10:1",
+   "pregunta": "¿Cómo se llamaba el rey de Jerusalén que buscó aliados contra Gabaón?",
+   "explicacion": "Envió mensaje a otros reyes.",
+   "verificar": [
+    {
+     "ref": "10:1",
+     "contiene": [
+      "Cuando Adonisedec rey de Jerusalén oyó"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Adonisedec",
+    "Melquisedec",
+    "Adonías",
+    "Abimelec"
+   ]
+  },
+  {
+   "id": "JOS10-F02",
+   "dif": "facil",
+   "ref": "Jos 10:2",
+   "pregunta": "¿Qué tuvo el rey de Jerusalén al oír lo que Josué había hecho?",
+   "explicacion": "Mandó llamar a otros reyes.",
+   "verificar": [
+    {
+     "ref": "10:2",
+     "contiene": [
+      "tuvo gran temor"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Gran temor",
+    "Gran ira",
+    "Gran gozo",
+    "Gran tristeza"
+   ]
+  },
+  {
+   "id": "JOS10-F03",
+   "dif": "facil",
+   "ref": "Jos 10:4",
+   "pregunta": "¿Por qué quiso el rey de Jerusalén combatir a Gabaón?",
+   "explicacion": "Pidió a otros reyes que subieran a ayudarle.",
+   "verificar": [
+    {
+     "ref": "10:4",
+     "contiene": [
+      "combatamos a Gabaón; porque ha hecho paz con Josué y con los hijos de Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque había hecho paz con Israel",
+    "Porque le había negado el tributo",
+    "Porque había robado su ganado",
+    "Porque había matado a su hijo"
+   ]
+  },
+  {
+   "id": "JOS10-F04",
+   "dif": "facil",
+   "ref": "Jos 10:5",
+   "pregunta": "¿Cuántos reyes de los amorreos se juntaron para pelear contra Gabaón?",
+   "explicacion": "Subieron con todos sus ejércitos.",
+   "verificar": [
+    {
+     "ref": "10:5",
+     "contiene": [
+      "cinco reyes de los amorreos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cinco",
+    "5",
+    "cinco reyes",
+    "5 reyes"
+   ],
+   "mostrar": "Cinco"
+  },
+  {
+   "id": "JOS10-F05",
+   "dif": "facil",
+   "ref": "Jos 10:6",
+   "pregunta": "¿Qué mandaron pedir a Josué los moradores de Gabaón cuando los amorreos acamparon junto a su ciudad?",
+   "explicacion": "Le rogaron que lo hiciera prontamente.",
+   "verificar": [
+    {
+     "ref": "10:6",
+     "contiene": [
+      "sube prontamente a nosotros para defendernos y ayudarnos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que subiera a defenderlos",
+    "Que los recibiera en su campamento",
+    "Que hiciera paz con los amorreos",
+    "Que les enviara pan y agua"
+   ]
+  },
+  {
+   "id": "JOS10-F06",
+   "dif": "facil",
+   "ref": "Jos 10:8",
+   "pregunta": "¿Qué dijo Jehová a Josué sobre los reyes que combatían a Gabaón?",
+   "explicacion": "Le dijo también que no tuviera temor.",
+   "verificar": [
+    {
+     "ref": "10:8",
+     "contiene": [
+      "yo los he entregado en tu mano"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que los había entregado en su mano",
+    "Que hiciera alianza con ellos",
+    "Que esperase siete días",
+    "Que no saliera contra ellos"
+   ]
+  },
+  {
+   "id": "JOS10-F07",
+   "dif": "facil",
+   "ref": "Jos 10:9",
+   "pregunta": "¿Cuánto tiempo estuvo subiendo Josué para llegar a los que combatían a Gabaón?",
+   "explicacion": "El pueblo de guerra iba con él.",
+   "verificar": [
+    {
+     "ref": "10:9",
+     "contiene": [
+      "habiendo subido toda la noche desde Gilgal"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Toda la noche",
+    "Tres días",
+    "Siete días",
+    "Medio día"
+   ]
+  },
+  {
+   "id": "JOS10-F08",
+   "dif": "facil",
+   "ref": "Jos 10:11",
+   "pregunta": "¿Qué arrojó Jehová desde el cielo sobre los amorreos?",
+   "explicacion": "Ocurrió mientras iban huyendo de Israel.",
+   "verificar": [
+    {
+     "ref": "10:11",
+     "contiene": [
+      "Jehová arrojó desde el cielo grandes piedras sobre ellos",
+      "las piedras del granizo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "piedras",
+    "grandes piedras",
+    "granizo",
+    "piedras de granizo",
+    "piedras del granizo",
+    "grandes piedras de granizo",
+    "las piedras del granizo"
+   ],
+   "mostrar": "Grandes piedras de granizo"
+  },
+  {
+   "id": "JOS10-F09",
+   "dif": "facil",
+   "ref": "Jos 10:12",
+   "pregunta": "¿En qué lugar dijo Josué al sol que se detuviera?",
+   "explicacion": "Lo dijo en presencia de los israelitas.",
+   "verificar": [
+    {
+     "ref": "10:12",
+     "contiene": [
+      "Sol, detente en Gabaón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "gabaon",
+    "en gabaon"
+   ],
+   "mostrar": "En Gabaón"
+  },
+  {
+   "id": "JOS10-F10",
+   "dif": "facil",
+   "ref": "Jos 10:13",
+   "pregunta": "¿Cuánto tiempo no se apresuró el sol a ponerse?",
+   "explicacion": "Se paró en medio del cielo.",
+   "verificar": [
+    {
+     "ref": "10:13",
+     "contiene": [
+      "no se apresuró a ponerse casi un día entero"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Casi un día entero",
+    "Casi tres días",
+    "Cerca de una hora",
+    "Una semana entera"
+   ]
+  },
+  {
+   "id": "JOS10-F11",
+   "dif": "facil",
+   "ref": "Jos 10:16",
+   "pregunta": "¿En qué lugar estaba la cueva donde se escondieron los reyes amorreos?",
+   "explicacion": "Alguien los halló y avisó a Josué.",
+   "verificar": [
+    {
+     "ref": "10:16",
+     "contiene": [
+      "se escondieron en una cueva en Maceda"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "maceda",
+    "en maceda"
+   ],
+   "mostrar": "En Maceda"
+  },
+  {
+   "id": "JOS10-F12",
+   "dif": "facil",
+   "ref": "Jos 10:18",
+   "pregunta": "¿Qué mandó Josué rodar a la entrada de la cueva donde estaban los reyes?",
+   "explicacion": "Puso también hombres para guardarla.",
+   "verificar": [
+    {
+     "ref": "10:18",
+     "contiene": [
+      "Rodad grandes piedras a la entrada de la cueva"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "piedras",
+    "grandes piedras",
+    "las piedras",
+    "piedras grandes",
+    "unas grandes piedras"
+   ],
+   "mostrar": "Grandes piedras"
+  },
+  {
+   "id": "JOS10-F13",
+   "dif": "facil",
+   "ref": "Jos 10:21",
+   "pregunta": "¿Cómo volvió todo el pueblo a Josué después de perseguir a los amorreos?",
+   "explicacion": "Josué estaba en el campamento.",
+   "verificar": [
+    {
+     "ref": "10:21",
+     "contiene": [
+      "Todo el pueblo volvió sano y salvo a Josué"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sano y salvo",
+    "Cansado y herido",
+    "Triste y callado",
+    "Disperso y sin armas"
+   ]
+  },
+  {
+   "id": "JOS10-F14",
+   "dif": "facil",
+   "ref": "Jos 10:24",
+   "pregunta": "¿Qué pusieron los principales de la gente de guerra sobre los cuellos de los reyes?",
+   "explicacion": "Josué les había mandado acercarse.",
+   "verificar": [
+    {
+     "ref": "10:24",
+     "contiene": [
+      "pusieron sus pies sobre los cuellos de ellos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "pies",
+    "los pies",
+    "sus pies",
+    "el pie",
+    "su pie"
+   ],
+   "mostrar": "Los pies"
+  },
+  {
+   "id": "JOS10-F15",
+   "dif": "facil",
+   "ref": "Jos 10:25",
+   "pregunta": "¿Qué dos cosas dijo Josué a su gente de guerra que fuesen, delante de los reyes vencidos?",
+   "explicacion": "Les dijo también que no temieran.",
+   "verificar": [
+    {
+     "ref": "10:25",
+     "contiene": [
+      "sed fuertes y valientes"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "fuertes valientes",
+    "fuertes y valientes",
+    "valientes y fuertes",
+    "sed fuertes y valientes"
+   ],
+   "mostrar": "Fuertes y valientes",
+   "conjunto": true
+  },
+  {
+   "id": "JOS10-F16",
+   "dif": "facil",
+   "ref": "Jos 10:29",
+   "pregunta": "¿A qué ciudad pasó Josué desde Maceda para combatirla?",
+   "explicacion": "Todo Israel iba con él.",
+   "verificar": [
+    {
+     "ref": "10:29",
+     "contiene": [
+      "de Maceda pasó Josué, y todo Israel con él, a Libna"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "libna",
+    "a libna",
+    "la ciudad de libna"
+   ],
+   "mostrar": "A Libna"
+  },
+  {
+   "id": "JOS10-F17",
+   "dif": "facil",
+   "ref": "Jos 10:42",
+   "pregunta": "¿Cómo tomó Josué a todos los reyes de aquella campaña, con sus tierras?",
+   "explicacion": "El texto dice que Jehová peleaba por Israel.",
+   "verificar": [
+    {
+     "ref": "10:42",
+     "contiene": [
+      "Todos estos reyes y sus tierras los tomó Josué de una vez"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De una vez",
+    "Año tras año",
+    "Por sorteo",
+    "Por compra"
+   ]
+  },
+  {
+   "id": "JOS10-D01",
+   "dif": "dificil",
+   "ref": "Jos 10:2",
+   "pregunta": "¿De qué ciudad se dice que era menor que Gabaón?",
+   "explicacion": "Gabaón era como una de las ciudades reales.",
+   "verificar": [
+    {
+     "ref": "10:2",
+     "contiene": [
+      "y mayor que Hai"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "hai",
+    "de hai",
+    "la ciudad de hai"
+   ],
+   "mostrar": "Hai"
+  },
+  {
+   "id": "JOS10-D02",
+   "dif": "dificil",
+   "ref": "Jos 10:2",
+   "pregunta": "¿Cómo eran todos los hombres de Gabaón, según lo que alarmó al rey de Jerusalén?",
+   "explicacion": "Gabaón era además una gran ciudad.",
+   "verificar": [
+    {
+     "ref": "10:2",
+     "contiene": [
+      "todos sus hombres eran fuertes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Fuertes",
+    "Altos",
+    "Ricos",
+    "Sabios"
+   ]
+  },
+  {
+   "id": "JOS10-D03",
+   "dif": "dificil",
+   "ref": "Jos 10:3",
+   "pregunta": "¿Cómo se llamaba el rey de Hebrón al que pidió ayuda el rey de Jerusalén?",
+   "explicacion": "Acudió con su ejército.",
+   "verificar": [
+    {
+     "ref": "10:3",
+     "contiene": [
+      "envió a Hoham rey de Hebrón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hoham",
+    "Piream",
+    "Jafía",
+    "Horam"
+   ]
+  },
+  {
+   "id": "JOS10-D04",
+   "dif": "dificil",
+   "ref": "Jos 10:3",
+   "pregunta": "¿De qué ciudad era rey Jafía, uno de los reyes amorreos?",
+   "explicacion": "El rey de Jerusalén le pidió ayuda.",
+   "verificar": [
+    {
+     "ref": "10:3",
+     "contiene": [
+      "a Jafía rey de Laquis"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "laquis",
+    "de laquis",
+    "rey de laquis"
+   ],
+   "mostrar": "De Laquis"
+  },
+  {
+   "id": "JOS10-D05",
+   "dif": "dificil",
+   "ref": "Jos 10:3",
+   "pregunta": "¿De qué ciudad era rey Debir, uno de los reyes amorreos?",
+   "explicacion": "También hay una ciudad que se llama Debir.",
+   "verificar": [
+    {
+     "ref": "10:3",
+     "contiene": [
+      "a Debir rey de Eglón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "eglon",
+    "de eglon",
+    "rey de eglon"
+   ],
+   "mostrar": "De Eglón"
+  },
+  {
+   "id": "JOS10-D06",
+   "dif": "dificil",
+   "ref": "Jos 10:9",
+   "pregunta": "¿Cómo vino Josué sobre los que combatían a Gabaón?",
+   "explicacion": "Jehová le había hablado antes.",
+   "verificar": [
+    {
+     "ref": "10:9",
+     "contiene": [
+      "Josué vino a ellos de repente"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De repente",
+    "Con trompetas",
+    "Por el mar",
+    "En tres escuadrones"
+   ]
+  },
+  {
+   "id": "JOS10-D07",
+   "dif": "dificil",
+   "ref": "Jos 10:10",
+   "pregunta": "¿De qué llenó Jehová a los amorreos delante de Israel?",
+   "explicacion": "Después huyeron de los israelitas.",
+   "verificar": [
+    {
+     "ref": "10:10",
+     "contiene": [
+      "Jehová los llenó de consternación delante de Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De consternación",
+    "De soberbia",
+    "De sueño",
+    "De tristeza"
+   ]
+  },
+  {
+   "id": "JOS10-D08",
+   "dif": "dificil",
+   "ref": "Jos 10:10",
+   "pregunta": "¿A qué lugar subía el camino por el que fueron seguidos los amorreos desde Gabaón?",
+   "explicacion": "La persecución siguió más allá.",
+   "verificar": [
+    {
+     "ref": "10:10",
+     "contiene": [
+      "los siguió por el camino que sube a Bet-horón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "bet horon",
+    "bet horon",
+    "bethoron",
+    "a bet horon",
+    "a bet horon"
+   ],
+   "mostrar": "A Bet-horón"
+  },
+  {
+   "id": "JOS10-D09",
+   "dif": "dificil",
+   "ref": "Jos 10:12",
+   "pregunta": "¿En qué valle dijo Josué a la luna que se detuviera?",
+   "explicacion": "Habló a Jehová ante todo Israel.",
+   "verificar": [
+    {
+     "ref": "10:12",
+     "contiene": [
+      "Y tú, luna, en el valle de Ajalón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ajalon",
+    "en ajalon",
+    "valle de ajalon",
+    "el valle de ajalon",
+    "en el valle de ajalon"
+   ],
+   "mostrar": "En el valle de Ajalón"
+  },
+  {
+   "id": "JOS10-D10",
+   "dif": "dificil",
+   "ref": "Jos 10:13",
+   "pregunta": "¿En qué libro se dice que estaba escrito lo del sol y la luna?",
+   "explicacion": "El texto lo menciona con una pregunta.",
+   "verificar": [
+    {
+     "ref": "10:13",
+     "contiene": [
+      "¿No está escrito esto en el libro de Jaser?"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jaser",
+    "de jaser",
+    "libro de jaser",
+    "el libro de jaser",
+    "en el libro de jaser"
+   ],
+   "mostrar": "En el libro de Jaser"
+  },
+  {
+   "id": "JOS10-D11",
+   "dif": "dificil",
+   "ref": "Jos 10:13",
+   "pregunta": "¿Hasta cuándo se detuvo el sol y se paró la luna?",
+   "explicacion": "Josué lo había pedido ante los israelitas.",
+   "verificar": [
+    {
+     "ref": "10:13",
+     "contiene": [
+      "Hasta que la gente se hubo vengado de sus enemigos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hasta que la gente se vengó de sus enemigos",
+    "Hasta que los sacerdotes tocaron las bocinas",
+    "Hasta que Josué edificó un altar a Jehová",
+    "Hasta que el pueblo hubo pasado el Jordán"
+   ]
+  },
+  {
+   "id": "JOS10-D12",
+   "dif": "dificil",
+   "ref": "Jos 10:14",
+   "pregunta": "¿Por qué no hubo otro día como aquel en que se detuvo el sol?",
+   "explicacion": "El texto añade que Jehová peleaba por Israel.",
+   "verificar": [
+    {
+     "ref": "10:14",
+     "contiene": [
+      "habiendo atendido Jehová a la voz de un hombre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque Jehová atendió a la voz de un hombre",
+    "Porque Israel venció sin tomar las armas",
+    "Porque los reyes se rindieron a Josué",
+    "Porque el pueblo entero juró el pacto"
+   ]
+  },
+  {
+   "id": "JOS10-D13",
+   "dif": "dificil",
+   "ref": "Jos 10:19",
+   "pregunta": "¿Qué parte del ejército enemigo mandó Josué herir en la persecución?",
+   "explicacion": "Les dijo que no se detuvieran.",
+   "verificar": [
+    {
+     "ref": "10:19",
+     "contiene": [
+      "heridles la retaguardia"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "retaguardia",
+    "la retaguardia"
+   ],
+   "mostrar": "La retaguardia"
+  },
+  {
+   "id": "JOS10-D14",
+   "dif": "dificil",
+   "ref": "Jos 10:20",
+   "pregunta": "¿Dónde se metieron los amorreos que quedaron de la persecución?",
+   "explicacion": "Josué había querido impedirlo.",
+   "verificar": [
+    {
+     "ref": "10:20",
+     "contiene": [
+      "los que quedaron de ellos se metieron en las ciudades fortificadas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En las ciudades fortificadas",
+    "En los bosques del Líbano",
+    "En las naves de la costa",
+    "En los valles del Jordán"
+   ]
+  },
+  {
+   "id": "JOS10-D15",
+   "dif": "dificil",
+   "ref": "Jos 10:21",
+   "pregunta": "¿Qué no movió nadie contra los hijos de Israel cuando el pueblo volvió de la persecución?",
+   "explicacion": "El pueblo regresó al campamento.",
+   "verificar": [
+    {
+     "ref": "10:21",
+     "contiene": [
+      "no hubo quien moviese su lengua contra ninguno de los hijos de Israel"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "lengua",
+    "la lengua",
+    "su lengua"
+   ],
+   "mostrar": "La lengua"
+  },
+  {
+   "id": "JOS10-D16",
+   "dif": "dificil",
+   "ref": "Jos 10:32",
+   "pregunta": "¿Cuándo tomó Israel la ciudad de Laquis?",
+   "explicacion": "Israel había acampado cerca de ella.",
+   "verificar": [
+    {
+     "ref": "10:32",
+     "contiene": [
+      "la tomó al día siguiente"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al día siguiente",
+    "A los siete días",
+    "Al cabo de un mes",
+    "Al tercer día"
+   ]
+  },
+  {
+   "id": "JOS10-D17",
+   "dif": "dificil",
+   "ref": "Jos 10:33",
+   "pregunta": "¿Cómo se llamaba el rey de Gezer que subió en ayuda de Laquis?",
+   "explicacion": "Acudió con su pueblo.",
+   "verificar": [
+    {
+     "ref": "10:33",
+     "contiene": [
+      "Horam rey de Gezer subió en ayuda de Laquis"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "horam",
+    "rey horam",
+    "el rey horam"
+   ],
+   "mostrar": "Horam"
+  },
+  {
+   "id": "JOS10-D18",
+   "dif": "dificil",
+   "ref": "Jos 10:40",
+   "pregunta": "Además de las montañas y el Neguev, ¿qué dos regiones hirió Josué?",
+   "explicacion": "Actuó como Jehová le había mandado.",
+   "verificar": [
+    {
+     "ref": "10:40",
+     "contiene": [
+      "de las montañas, del Neguev, de los llanos y de las laderas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "llanos laderas",
+    "llanos y laderas",
+    "los llanos y las laderas",
+    "de los llanos y de las laderas",
+    "las laderas y los llanos"
+   ],
+   "mostrar": "Los llanos y las laderas",
+   "conjunto": true
+  },
+  {
+   "id": "JOS10-D19",
+   "dif": "dificil",
+   "ref": "Jos 10:41",
+   "pregunta": "¿Desde qué lugar hasta Gaza hirió Josué a sus enemigos?",
+   "explicacion": "El texto resume así su campaña.",
+   "verificar": [
+    {
+     "ref": "10:41",
+     "contiene": [
+      "los hirió Josué desde Cades-barnea hasta Gaza"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cades barnea",
+    "cades barnea",
+    "desde cades barnea",
+    "desde cades barnea",
+    "cades"
+   ],
+   "mostrar": "Desde Cades-barnea"
+  },
+  {
+   "id": "JOS10-D20",
+   "dif": "dificil",
+   "ref": "Jos 10:41",
+   "pregunta": "¿Qué tierra hirió Josué entera hasta Gabaón?",
+   "explicacion": "Se nombra al resumir lo conquistado.",
+   "verificar": [
+    {
+     "ref": "10:41",
+     "contiene": [
+      "toda la tierra de Gosén hasta Gabaón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "gosen",
+    "la tierra de gosen",
+    "tierra de gosen",
+    "de gosen"
+   ],
+   "mostrar": "La tierra de Gosén"
+  }
+ ]
+}

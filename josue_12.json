@@ -1,0 +1,482 @@
+{
+ "libro": "Josué",
+ "nivel": "Josué 12",
+ "titulo": "La lista de los reyes",
+ "capitulos": [
+  12
+ ],
+ "preguntas": [
+  {
+   "id": "JOS12-F01",
+   "dif": "facil",
+   "ref": "Jos 12:2-4",
+   "pregunta": "¿Qué dos reyes fueron derrotados al otro lado del Jordán, hacia donde nace el sol?",
+   "explicacion": "Los hijos de Israel poseyeron su tierra.",
+   "verificar": [
+    {
+     "ref": "12:2",
+     "contiene": [
+      "Sehón rey de los amorreos"
+     ]
+    },
+    {
+     "ref": "12:4",
+     "contiene": [
+      "Og rey de Basán"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sehon og",
+    "sehon y og",
+    "sehon y a og",
+    "a sehon y a og",
+    "el rey sehon y el rey og",
+    "sehon rey de los amorreos y og rey de basan"
+   ],
+   "mostrar": "Sehón y Og",
+   "conjunto": true
+  },
+  {
+   "id": "JOS12-F02",
+   "dif": "facil",
+   "ref": "Jos 12:6",
+   "pregunta": "¿Quién derrotó, con los hijos de Israel, a los reyes que estaban al oriente del Jordán?",
+   "explicacion": "También dio en posesión aquella tierra.",
+   "verificar": [
+    {
+     "ref": "12:6",
+     "contiene": [
+      "A éstos derrotaron Moisés siervo de Jehová y los hijos de Israel"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "moises",
+    "moises siervo de jehova",
+    "moises el siervo de jehova"
+   ],
+   "mostrar": "Moisés"
+  },
+  {
+   "id": "JOS12-F03",
+   "dif": "facil",
+   "ref": "Jos 12:6",
+   "pregunta": "¿A qué tribus se dio la tierra de los reyes derrotados al oriente del Jordán?",
+   "explicacion": "La recibieron en posesión.",
+   "verificar": [
+    {
+     "ref": "12:6",
+     "contiene": [
+      "a los rubenitas, a los gaditas y a la media tribu de Manasés"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A Rubén, Gad y media de Manasés",
+    "A Judá, Simeón y media de Dan",
+    "A Aser, Neftalí y media de Efraín",
+    "A Isacar, Zabulón y media de Benjamín"
+   ]
+  },
+  {
+   "id": "JOS12-F04",
+   "dif": "facil",
+   "ref": "Jos 12:7",
+   "pregunta": "¿Hacia qué lado del Jordán estaban los reyes que derrotaron Josué y los hijos de Israel?",
+   "explicacion": "Su tierra iba desde Baal-gad hasta el monte de Halac.",
+   "verificar": [
+    {
+     "ref": "12:7",
+     "contiene": [
+      "a este lado del Jordán hacia el occidente"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al occidente",
+    "Al oriente",
+    "Al norte",
+    "Al sur"
+   ]
+  },
+  {
+   "id": "JOS12-F05",
+   "dif": "facil",
+   "ref": "Jos 12:7",
+   "pregunta": "¿Qué hizo Josué con la tierra de los reyes que derrotó?",
+   "explicacion": "Lo hizo conforme a la distribución de cada una.",
+   "verificar": [
+    {
+     "ref": "12:7",
+     "contiene": [
+      "Josué dio la tierra en posesión a las tribus de Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La dio a las tribus de Israel",
+    "La dejó a sus moradores",
+    "La guardó para los sacerdotes",
+    "La repartió entre sus capitanes"
+   ]
+  },
+  {
+   "id": "JOS12-F06",
+   "dif": "facil",
+   "ref": "Jos 12:8",
+   "pregunta": "¿Cuál de estos pueblos vivía en las tierras de los reyes que derrotó Josué?",
+   "explicacion": "Se nombran seis pueblos en total.",
+   "verificar": [
+    {
+     "ref": "12:8",
+     "contiene": [
+      "el cananeo, el ferezeo, el heveo y el jebuseo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El ferezeo",
+    "El edomita",
+    "El moabita",
+    "El madianita"
+   ]
+  },
+  {
+   "id": "JOS12-F07",
+   "dif": "facil",
+   "ref": "Jos 12:9",
+   "pregunta": "¿De qué ciudad era el primer rey nombrado en la lista de los que derrotó Josué?",
+   "explicacion": "Tras él se nombra a los demás, uno por uno.",
+   "verificar": [
+    {
+     "ref": "12:9",
+     "contiene": [
+      "El rey de Jericó, uno"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jerico",
+    "de jerico"
+   ],
+   "mostrar": "Jericó"
+  },
+  {
+   "id": "JOS12-F08",
+   "dif": "facil",
+   "ref": "Jos 12:10",
+   "pregunta": "¿Cuál de estos reyes está en la lista de los que derrotó Josué?",
+   "explicacion": "Se cuenta junto con el rey de Hebrón.",
+   "verificar": [
+    {
+     "ref": "12:10",
+     "contiene": [
+      "el rey de Jerusalén, otro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El rey de Jerusalén",
+    "El rey de Damasco",
+    "El rey de Tiro",
+    "El rey de Nínive"
+   ]
+  },
+  {
+   "id": "JOS12-F09",
+   "dif": "facil",
+   "ref": "Jos 12:24",
+   "pregunta": "¿Cuántos reyes suma la lista de los que derrotaron Josué y los hijos de Israel?",
+   "explicacion": "Es el total que cierra la lista.",
+   "verificar": [
+    {
+     "ref": "12:24",
+     "contiene": [
+      "treinta y un reyes por todos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "treinta y uno",
+    "31",
+    "treinta y un",
+    "treinta y un reyes",
+    "31 reyes"
+   ],
+   "mostrar": "Treinta y uno"
+  },
+  {
+   "id": "JOS12-D01",
+   "dif": "dificil",
+   "ref": "Jos 12:1",
+   "pregunta": "¿Hasta qué monte llegaba, desde el arroyo de Arnón, la tierra poseída al oriente del Jordán?",
+   "explicacion": "Incluía además todo el Arabá al oriente.",
+   "verificar": [
+    {
+     "ref": "12:1",
+     "contiene": [
+      "desde el arroyo de Arnón hasta el monte Hermón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "hermon",
+    "el hermon",
+    "monte hermon",
+    "el monte hermon",
+    "hasta el monte hermon",
+    "monte de hermon"
+   ],
+   "mostrar": "Hermón"
+  },
+  {
+   "id": "JOS12-D02",
+   "dif": "dificil",
+   "ref": "Jos 12:2",
+   "pregunta": "¿Hasta qué arroyo señoreaba el rey que habitaba en Hesbón?",
+   "explicacion": "Allí empezaba la tierra de los hijos de Amón.",
+   "verificar": [
+    {
+     "ref": "12:2",
+     "contiene": [
+      "hasta el arroyo de Jaboc"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jaboc",
+    "el jaboc",
+    "arroyo de jaboc",
+    "el arroyo de jaboc",
+    "hasta el arroyo de jaboc",
+    "arroyo jaboc"
+   ],
+   "mostrar": "Jaboc"
+  },
+  {
+   "id": "JOS12-D03",
+   "dif": "dificil",
+   "ref": "Jos 12:3",
+   "pregunta": "¿Al pie de las laderas de qué monte llegaba el territorio del rey de Hesbón?",
+   "explicacion": "Ese límite se describe por el lado del sur.",
+   "verificar": [
+    {
+     "ref": "12:3",
+     "contiene": [
+      "al pie de las laderas del Pisga"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "pisga",
+    "el pisga",
+    "del pisga",
+    "de pisga",
+    "monte pisga",
+    "el monte pisga",
+    "del monte pisga"
+   ],
+   "mostrar": "Pisga"
+  },
+  {
+   "id": "JOS12-D04",
+   "dif": "dificil",
+   "ref": "Jos 12:4",
+   "pregunta": "¿De qué pueblo había quedado el rey de Basán?",
+   "explicacion": "Israel poseyó después su tierra.",
+   "verificar": [
+    {
+     "ref": "12:4",
+     "contiene": [
+      "Og rey de Basán, que había quedado de los refaítas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De los refaítas",
+    "De los gesureos",
+    "De los hijos de Amón",
+    "De los heveos"
+   ]
+  },
+  {
+   "id": "JOS12-D05",
+   "dif": "dificil",
+   "ref": "Jos 12:4",
+   "pregunta": "¿En qué dos ciudades habitaba el rey de Basán?",
+   "explicacion": "Su territorio fue conquistado por Israel.",
+   "verificar": [
+    {
+     "ref": "12:4",
+     "contiene": [
+      "habitaba en Astarot y en Edrei"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "astarot edrei",
+    "astarot y edrei",
+    "astarot y en edrei",
+    "en astarot y en edrei",
+    "astarot e edrei",
+    "edrei e astarot"
+   ],
+   "mostrar": "Astarot y Edrei",
+   "conjunto": true
+  },
+  {
+   "id": "JOS12-D06",
+   "dif": "dificil",
+   "ref": "Jos 12:5",
+   "pregunta": "¿Hasta los límites de qué dos lugares dominaba el rey de Basán?",
+   "explicacion": "También era suya la tierra de Salca.",
+   "verificar": [
+    {
+     "ref": "12:5",
+     "contiene": [
+      "hasta los límites de Gesur y de Maaca"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Gesur y de Maaca",
+    "De Tiro y de Sidón",
+    "De Gaza y de Gat",
+    "De Moab y de Edom"
+   ]
+  },
+  {
+   "id": "JOS12-D07",
+   "dif": "dificil",
+   "ref": "Jos 12:2-5",
+   "pregunta": "¿De qué región tenían una mitad el rey de Hesbón y la otra el rey de Basán?",
+   "explicacion": "Los dos territorios se tocaban allí.",
+   "verificar": [
+    {
+     "ref": "12:2",
+     "contiene": [
+      "y la mitad de Galaad"
+     ]
+    },
+    {
+     "ref": "12:5",
+     "contiene": [
+      "y la mitad de Galaad, territorio de Sehón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "galaad",
+    "de galaad",
+    "la de galaad",
+    "tierra de galaad",
+    "la tierra de galaad"
+   ],
+   "mostrar": "Galaad"
+  },
+  {
+   "id": "JOS12-D08",
+   "dif": "dificil",
+   "ref": "Jos 12:21",
+   "pregunta": "¿Cuál de estos reyes figura en la lista de los que derrotó Josué?",
+   "explicacion": "Se nombra junto al rey de Taanac.",
+   "verificar": [
+    {
+     "ref": "12:21",
+     "contiene": [
+      "el rey de Meguido, otro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El rey de Meguido",
+    "El rey de Gerar",
+    "El rey de Hamat",
+    "El rey de Siquem"
+   ]
+  },
+  {
+   "id": "JOS12-D09",
+   "dif": "dificil",
+   "ref": "Jos 12:22",
+   "pregunta": "¿De qué lugar se dice que era Jocneam, cuyo rey fue derrotado por Josué?",
+   "explicacion": "Su rey se nombra junto al de Cedes.",
+   "verificar": [
+    {
+     "ref": "12:22",
+     "contiene": [
+      "el rey de Jocneam del Carmelo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Del Carmelo",
+    "Del Neguev",
+    "Del Líbano",
+    "Del Tabor"
+   ]
+  },
+  {
+   "id": "JOS12-D10",
+   "dif": "dificil",
+   "ref": "Jos 12:23",
+   "pregunta": "¿En qué lugar estaba Goim, cuyo rey fue derrotado por Josué?",
+   "explicacion": "Su rey se nombra junto al de Dor.",
+   "verificar": [
+    {
+     "ref": "12:23",
+     "contiene": [
+      "el rey de Goim en Gilgal"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "gilgal",
+    "en gilgal"
+   ],
+   "mostrar": "En Gilgal"
+  },
+  {
+   "id": "JOS12-D11",
+   "dif": "dificil",
+   "ref": "Jos 12:24",
+   "pregunta": "¿De qué ciudad era el último rey nombrado en la lista de los que derrotó Josué?",
+   "explicacion": "Con él se completa la cuenta.",
+   "verificar": [
+    {
+     "ref": "12:24",
+     "contiene": [
+      "el rey de Tirsa, otro; treinta y un reyes por todos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tirsa",
+    "Laquis",
+    "Gezer",
+    "Libna"
+   ]
+  }
+ ]
+}

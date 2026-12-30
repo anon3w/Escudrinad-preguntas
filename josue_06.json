@@ -1,0 +1,681 @@
+{
+ "libro": "Josué",
+ "nivel": "Josué 6",
+ "titulo": "La toma de Jericó",
+ "capitulos": [
+  6
+ ],
+ "preguntas": [
+  {
+   "id": "JOS06-F01",
+   "dif": "facil",
+   "ref": "Jos 6:1",
+   "pregunta": "¿Cómo estaba Jericó a causa de los hijos de Israel?",
+   "explicacion": "Nadie entraba ni salía.",
+   "verificar": [
+    {
+     "ref": "6:1",
+     "contiene": [
+      "Jericó estaba cerrada, bien cerrada"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Bien cerrada",
+    "Casi vacía",
+    "Sin agua",
+    "Mal guardada"
+   ]
+  },
+  {
+   "id": "JOS06-F02",
+   "dif": "facil",
+   "ref": "Jos 6:3",
+   "pregunta": "¿Durante cuántos días debía Israel dar una sola vuelta diaria a Jericó?",
+   "explicacion": "Así se lo indicó Jehová a Josué.",
+   "verificar": [
+    {
+     "ref": "6:3",
+     "contiene": [
+      "esto haréis durante seis días"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "seis",
+    "6",
+    "seis dias",
+    "6 dias",
+    "durante seis dias"
+   ],
+   "mostrar": "Seis"
+  },
+  {
+   "id": "JOS06-F03",
+   "dif": "facil",
+   "ref": "Jos 6:4",
+   "pregunta": "¿Cuántos sacerdotes debían llevar bocinas delante del arca?",
+   "explicacion": "Cada uno tenía su bocina.",
+   "verificar": [
+    {
+     "ref": "6:4",
+     "contiene": [
+      "siete sacerdotes llevarán siete bocinas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "siete",
+    "7",
+    "siete sacerdotes",
+    "7 sacerdotes"
+   ],
+   "mostrar": "Siete"
+  },
+  {
+   "id": "JOS06-F04",
+   "dif": "facil",
+   "ref": "Jos 6:4",
+   "pregunta": "¿De qué eran las bocinas que llevaron los sacerdotes alrededor de Jericó?",
+   "explicacion": "Se tocaban durante la marcha.",
+   "verificar": [
+    {
+     "ref": "6:4",
+     "contiene": [
+      "bocinas de cuernos de carnero delante del arca"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De cuernos de carnero",
+    "De cuernos de buey",
+    "De plata labrada",
+    "De bronce bruñido"
+   ]
+  },
+  {
+   "id": "JOS06-F05",
+   "dif": "facil",
+   "ref": "Jos 6:4",
+   "pregunta": "¿Cuántas vueltas debía dar Israel a Jericó el último día?",
+   "explicacion": "Ese día fue distinto de los anteriores.",
+   "verificar": [
+    {
+     "ref": "6:4",
+     "contiene": [
+      "al séptimo día daréis siete vueltas a la ciudad"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "siete",
+    "7",
+    "siete vueltas",
+    "7 vueltas"
+   ],
+   "mostrar": "Siete"
+  },
+  {
+   "id": "JOS06-F06",
+   "dif": "facil",
+   "ref": "Jos 6:5",
+   "pregunta": "¿Qué anunció Jehová que pasaría con el muro de Jericó?",
+   "explicacion": "Ocurrió tal como lo dijo.",
+   "verificar": [
+    {
+     "ref": "6:5",
+     "contiene": [
+      "el muro de la ciudad caerá"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que caería",
+    "Que quedaría en pie",
+    "Que se abriría en dos",
+    "Que lo escalaría Israel"
+   ]
+  },
+  {
+   "id": "JOS06-F07",
+   "dif": "facil",
+   "ref": "Jos 6:5",
+   "pregunta": "¿Qué haría todo el pueblo al oír el toque prolongado del cuerno, según Jehová?",
+   "explicacion": "Después subiría a la ciudad.",
+   "verificar": [
+    {
+     "ref": "6:5",
+     "contiene": [
+      "así que oigáis el sonido de la bocina, todo el pueblo gritará a gran voz"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Gritar a gran voz",
+    "Postrarse en tierra",
+    "Rodear el arca",
+    "Encender antorchas"
+   ]
+  },
+  {
+   "id": "JOS06-F08",
+   "dif": "facil",
+   "ref": "Jos 6:10",
+   "pregunta": "¿Qué mandó Josué al pueblo que no hiciera hasta que él le avisara?",
+   "explicacion": "Las bocinas, en cambio, sí se oían.",
+   "verificar": [
+    {
+     "ref": "6:10",
+     "contiene": [
+      "ni se oirá vuestra voz, ni saldrá palabra de vuestra boca"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hablar",
+    "Comer",
+    "Descansar",
+    "Mirar atrás"
+   ]
+  },
+  {
+   "id": "JOS06-F09",
+   "dif": "facil",
+   "ref": "Jos 6:11",
+   "pregunta": "¿Adónde volvieron los israelitas tras rodear Jericó el primer día?",
+   "explicacion": "Allí pasaron la noche.",
+   "verificar": [
+    {
+     "ref": "6:11",
+     "contiene": [
+      "volvieron luego al campamento, y allí pasaron la noche"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "campamento",
+    "al campamento",
+    "el campamento",
+    "a su campamento",
+    "su campamento"
+   ],
+   "mostrar": "Al campamento"
+  },
+  {
+   "id": "JOS06-F10",
+   "dif": "facil",
+   "ref": "Jos 6:17",
+   "pregunta": "¿Qué había hecho Rahab para que Josué mandara dejarla con vida?",
+   "explicacion": "También se salvarían los que estuvieran en su casa.",
+   "verificar": [
+    {
+     "ref": "6:17",
+     "contiene": [
+      "por cuanto escondió a los mensajeros que enviamos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Esconder a los mensajeros",
+    "Abrir la puerta de la ciudad",
+    "Dar pan a los israelitas",
+    "Entregar al rey de Jericó"
+   ]
+  },
+  {
+   "id": "JOS06-F11",
+   "dif": "facil",
+   "ref": "Jos 6:19",
+   "pregunta": "¿Adónde debían ir la plata y el oro de Jericó?",
+   "explicacion": "Eran cosas consagradas.",
+   "verificar": [
+    {
+     "ref": "6:19",
+     "contiene": [
+      "sean consagrados a Jehová, y entren en el tesoro de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al tesoro de Jehová",
+    "A la tienda de Josué",
+    "A los hombres de guerra",
+    "A las doce tribus"
+   ]
+  },
+  {
+   "id": "JOS06-F12",
+   "dif": "facil",
+   "ref": "Jos 6:22",
+   "pregunta": "¿A quiénes mandó Josué entrar en casa de Rahab para sacarla de Jericó?",
+   "explicacion": "Ya la conocían de antes.",
+   "verificar": [
+    {
+     "ref": "6:22",
+     "contiene": [
+      "Josué dijo a los dos hombres que habían reconocido la tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los que reconocieron la tierra",
+    "A los que tocaron las bocinas",
+    "A los ancianos de Judá",
+    "A los hermanos de ella"
+   ]
+  },
+  {
+   "id": "JOS06-F13",
+   "dif": "facil",
+   "ref": "Jos 6:24",
+   "pregunta": "¿Con qué consumieron los israelitas la ciudad de Jericó?",
+   "explicacion": "Los metales consagrados tuvieron otro destino.",
+   "verificar": [
+    {
+     "ref": "6:24",
+     "contiene": [
+      "consumieron con fuego la ciudad"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "fuego",
+    "con fuego",
+    "el fuego",
+    "con el fuego"
+   ],
+   "mostrar": "Con fuego"
+  },
+  {
+   "id": "JOS06-F14",
+   "dif": "facil",
+   "ref": "Jos 6:25",
+   "pregunta": "¿Entre quiénes habitó Rahab después de la toma de Jericó?",
+   "explicacion": "El relato dice que fue así «hasta hoy».",
+   "verificar": [
+    {
+     "ref": "6:25",
+     "contiene": [
+      "habitó ella entre los israelitas hasta hoy"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Entre los israelitas",
+    "Entre los amorreos",
+    "Entre los de Hai",
+    "Entre los moabitas"
+   ]
+  },
+  {
+   "id": "JOS06-F15",
+   "dif": "facil",
+   "ref": "Jos 6:26",
+   "pregunta": "¿Contra quién pronunció Josué una maldición después de tomar Jericó?",
+   "explicacion": "Lo hizo mediante un juramento.",
+   "verificar": [
+    {
+     "ref": "6:26",
+     "contiene": [
+      "Maldito delante de Jehová el hombre que se levantare y reedificare esta ciudad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El que reedificara la ciudad",
+    "El que cruzara sus ruinas",
+    "El que llorara por su rey",
+    "El que comprara sus campos"
+   ]
+  },
+  {
+   "id": "JOS06-F16",
+   "dif": "facil",
+   "ref": "Jos 6:27",
+   "pregunta": "¿Qué se divulgó de Josué por toda la tierra?",
+   "explicacion": "Jehová estaba con él.",
+   "verificar": [
+    {
+     "ref": "6:27",
+     "contiene": [
+      "Jehová con Josué, y su nombre se divulgó por toda la tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su nombre",
+    "Su linaje",
+    "Su cántico",
+    "Su edad"
+   ]
+  },
+  {
+   "id": "JOS06-D01",
+   "dif": "dificil",
+   "ref": "Jos 6:2",
+   "pregunta": "¿A quién entregó Jehová en mano de Josué, junto con Jericó y sus varones de guerra?",
+   "explicacion": "Jehová lo dijo antes de que comenzara la marcha.",
+   "verificar": [
+    {
+     "ref": "6:2",
+     "contiene": [
+      "yo he entregado en tu mano a Jericó y a su rey"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "rey",
+    "al rey",
+    "el rey",
+    "su rey",
+    "a su rey",
+    "al rey de jerico",
+    "el rey de jerico"
+   ],
+   "mostrar": "A su rey"
+  },
+  {
+   "id": "JOS06-D02",
+   "dif": "dificil",
+   "ref": "Jos 6:3",
+   "pregunta": "¿Quiénes debían rodear Jericó, según dijo Jehová a Josué?",
+   "explicacion": "Irían alrededor de la ciudad.",
+   "verificar": [
+    {
+     "ref": "6:3",
+     "contiene": [
+      "Rodearéis, pues, la ciudad todos los hombres de guerra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Todos los hombres de guerra",
+    "Todos los hijos de Leví",
+    "Todos los jefes de tribu",
+    "Todos los menores de veinte años"
+   ]
+  },
+  {
+   "id": "JOS06-D03",
+   "dif": "dificil",
+   "ref": "Jos 6:6",
+   "pregunta": "¿De quién era hijo Josué?",
+   "explicacion": "El relato lo dice cuando Josué llama a los sacerdotes.",
+   "verificar": [
+    {
+     "ref": "6:6",
+     "contiene": [
+      "Josué hijo de Nun"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "nun",
+    "de nun"
+   ],
+   "mostrar": "De Nun"
+  },
+  {
+   "id": "JOS06-D04",
+   "dif": "dificil",
+   "ref": "Jos 6:9",
+   "pregunta": "¿Quiénes iban delante de los sacerdotes en la marcha alrededor de Jericó?",
+   "explicacion": "Los sacerdotes iban tocando las bocinas.",
+   "verificar": [
+    {
+     "ref": "6:9",
+     "contiene": [
+      "los hombres armados iban delante de los sacerdotes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los hombres armados",
+    "Los ancianos de Israel",
+    "Los jefes de las tribus",
+    "Los hijos de Rubén"
+   ]
+  },
+  {
+   "id": "JOS06-D05",
+   "dif": "dificil",
+   "ref": "Jos 6:9",
+   "pregunta": "¿Qué grupo iba tras el arca en la marcha alrededor de Jericó?",
+   "explicacion": "Se menciona dos veces en el relato.",
+   "verificar": [
+    {
+     "ref": "6:9",
+     "contiene": [
+      "la retaguardia iba tras el arca"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "retaguardia",
+    "la retaguardia"
+   ],
+   "mostrar": "La retaguardia"
+  },
+  {
+   "id": "JOS06-D06",
+   "dif": "dificil",
+   "ref": "Jos 6:9",
+   "pregunta": "¿Cada cuánto sonaban las bocinas durante la marcha alrededor de Jericó?",
+   "explicacion": "Las tocaban los sacerdotes mientras andaban.",
+   "verificar": [
+    {
+     "ref": "6:9",
+     "contiene": [
+      "mientras las bocinas sonaban continuamente"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Continuamente",
+    "Al empezar cada vuelta",
+    "Al acabar cada vuelta",
+    "Al pasar ante la puerta"
+   ]
+  },
+  {
+   "id": "JOS06-D07",
+   "dif": "dificil",
+   "ref": "Jos 6:12",
+   "pregunta": "¿Quiénes tomaron el arca cuando Josué se levantó de mañana para volver a rodear Jericó?",
+   "explicacion": "Empezaba la segunda jornada.",
+   "verificar": [
+    {
+     "ref": "6:12",
+     "contiene": [
+      "Josué se levantó de mañana, y los sacerdotes tomaron el arca"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sacerdotes",
+    "los sacerdotes"
+   ],
+   "mostrar": "Los sacerdotes"
+  },
+  {
+   "id": "JOS06-D08",
+   "dif": "dificil",
+   "ref": "Jos 6:15",
+   "pregunta": "¿En qué momento se levantó Israel el último día que rodeó Jericó?",
+   "explicacion": "Les esperaba una jornada más larga que las otras.",
+   "verificar": [
+    {
+     "ref": "6:15",
+     "contiene": [
+      "Al séptimo día se levantaron al despuntar el alba"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al despuntar el alba",
+    "A medianoche",
+    "A mediodía",
+    "Al caer la tarde"
+   ]
+  },
+  {
+   "id": "JOS06-D09",
+   "dif": "dificil",
+   "ref": "Jos 6:17",
+   "pregunta": "¿Qué sería a Jehová la ciudad de Jericó con todo lo que había en ella, según Josué? (una palabra)",
+   "explicacion": "Josué advirtió al pueblo que no tomara nada de ello.",
+   "verificar": [
+    {
+     "ref": "6:17",
+     "contiene": [
+      "será la ciudad anatema a Jehová"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "anatema"
+   ],
+   "mostrar": "Anatema"
+  },
+  {
+   "id": "JOS06-D10",
+   "dif": "dificil",
+   "ref": "Jos 6:18",
+   "pregunta": "¿Qué harían los israelitas a su campamento si tomaban algo prohibido de Jericó, según Josué?",
+   "explicacion": "Por eso debían guardarse de tocarlo.",
+   "verificar": [
+    {
+     "ref": "6:18",
+     "contiene": [
+      "hagáis anatema el campamento de Israel, y lo turbéis"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Turbarlo",
+    "Dividirlo",
+    "Empobrecerlo",
+    "Quemarlo"
+   ]
+  },
+  {
+   "id": "JOS06-D11",
+   "dif": "dificil",
+   "ref": "Jos 6:19",
+   "pregunta": "¿De qué dos metales eran los utensilios de Jericó que se consagraron a Jehová?",
+   "explicacion": "Se guardaron junto con la plata y el oro.",
+   "verificar": [
+    {
+     "ref": "6:19",
+     "contiene": [
+      "los utensilios de bronce y de hierro, sean consagrados a Jehová"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "bronce hierro",
+    "bronce y hierro",
+    "hierro y bronce",
+    "de bronce y de hierro",
+    "de hierro y de bronce"
+   ],
+   "mostrar": "De bronce y de hierro",
+   "conjunto": true
+  },
+  {
+   "id": "JOS06-D12",
+   "dif": "dificil",
+   "ref": "Jos 6:20",
+   "pregunta": "¿Cómo subió el pueblo a Jericó en el momento de tomarla?",
+   "explicacion": "Jehová ya había dicho que lo harían así.",
+   "verificar": [
+    {
+     "ref": "6:20",
+     "contiene": [
+      "El pueblo subió luego a la ciudad, cada uno derecho hacia adelante"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cada uno derecho hacia adelante",
+    "Cada tribu por una puerta",
+    "Cada familia tras su jefe",
+    "Cada grupo por un lado"
+   ]
+  },
+  {
+   "id": "JOS06-D13",
+   "dif": "dificil",
+   "ref": "Jos 6:23",
+   "pregunta": "¿Dónde pusieron a Rahab y a su parentela al sacarlos de Jericó?",
+   "explicacion": "Los llevaron allí a todos juntos.",
+   "verificar": [
+    {
+     "ref": "6:23",
+     "contiene": [
+      "los pusieron fuera del campamento de Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Fuera del campamento de Israel",
+    "Junto a la tienda de Josué",
+    "En medio de la tribu de Judá",
+    "Al otro lado del Jordán"
+   ]
+  },
+  {
+   "id": "JOS06-D14",
+   "dif": "dificil",
+   "ref": "Jos 6:26",
+   "pregunta": "En el juramento de Josué sobre Jericó, ¿qué asentaría el hombre maldito sobre su hijo menor?",
+   "explicacion": "El juramento nombra también al hijo primogénito.",
+   "verificar": [
+    {
+     "ref": "6:26",
+     "contiene": [
+      "sobre su hijo menor asiente sus puertas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "puertas",
+    "las puertas",
+    "sus puertas",
+    "las puertas de la ciudad",
+    "las puertas de jerico"
+   ],
+   "mostrar": "Las puertas de la ciudad"
+  }
+ ]
+}

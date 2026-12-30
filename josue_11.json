@@ -1,0 +1,602 @@
+{
+ "libro": "Josué",
+ "nivel": "Josué 11",
+ "titulo": "La campaña del norte",
+ "capitulos": [
+  11
+ ],
+ "preguntas": [
+  {
+   "id": "JOS11-F01",
+   "dif": "facil",
+   "ref": "Jos 11:1",
+   "pregunta": "¿Cómo se llamaba el rey de Hazor que envió mensaje a otros reyes?",
+   "explicacion": "Lo hizo al oír lo que había sucedido.",
+   "verificar": [
+    {
+     "ref": "11:1",
+     "contiene": [
+      "oyó esto Jabín rey de Hazor, envió mensaje"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jabin",
+    "rey jabin",
+    "el rey jabin"
+   ],
+   "mostrar": "Jabín"
+  },
+  {
+   "id": "JOS11-F02",
+   "dif": "facil",
+   "ref": "Jos 11:4",
+   "pregunta": "¿Con qué se compara la multitud de los ejércitos que salieron contra Israel?",
+   "explicacion": "Los reyes salieron con todas sus tropas.",
+   "verificar": [
+    {
+     "ref": "11:4",
+     "contiene": [
+      "mucha gente, como la arena que está a la orilla del mar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con la arena de la orilla del mar",
+    "Con las estrellas del cielo",
+    "Con las langostas del campo",
+    "Con el polvo de la tierra"
+   ]
+  },
+  {
+   "id": "JOS11-F03",
+   "dif": "facil",
+   "ref": "Jos 11:5",
+   "pregunta": "¿Junto a qué aguas acamparon los reyes que se unieron contra Israel?",
+   "explicacion": "Allí fue también Josué a su encuentro.",
+   "verificar": [
+    {
+     "ref": "11:5",
+     "contiene": [
+      "acamparon unidos junto a las aguas de Merom"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "merom",
+    "de merom",
+    "las de merom",
+    "aguas de merom",
+    "las aguas de merom",
+    "junto a las aguas de merom"
+   ],
+   "mostrar": "Merom"
+  },
+  {
+   "id": "JOS11-F04",
+   "dif": "facil",
+   "ref": "Jos 11:6",
+   "pregunta": "¿Cuándo entregaría Jehová a los reyes enemigos, según dijo a Josué?",
+   "explicacion": "El plazo anunciado era muy corto.",
+   "verificar": [
+    {
+     "ref": "11:6",
+     "contiene": [
+      "mañana a esta hora yo entregaré a todos ellos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al día siguiente a la misma hora",
+    "Aquel mismo día al ponerse el sol",
+    "Al tercer día por la mañana",
+    "Al cabo de siete días"
+   ]
+  },
+  {
+   "id": "JOS11-F05",
+   "dif": "facil",
+   "ref": "Jos 11:6",
+   "pregunta": "¿Qué mandó Jehová a Josué hacer con los carros de los reyes enemigos?",
+   "explicacion": "Josué cumplió después esta orden.",
+   "verificar": [
+    {
+     "ref": "11:6",
+     "contiene": [
+      "y sus carros quemarás a fuego"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Quemarlos a fuego",
+    "Repartirlos entre las tribus",
+    "Llevarlos al campamento",
+    "Hundirlos en las aguas"
+   ]
+  },
+  {
+   "id": "JOS11-F06",
+   "dif": "facil",
+   "ref": "Jos 11:7",
+   "pregunta": "¿Cómo vino Josué con su gente de guerra contra los reyes acampados?",
+   "explicacion": "Iba con él toda la gente de guerra.",
+   "verificar": [
+    {
+     "ref": "11:7",
+     "contiene": [
+      "vino de repente contra ellos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De repente",
+    "En tres escuadrones",
+    "Al son de bocinas",
+    "Con antorchas encendidas"
+   ]
+  },
+  {
+   "id": "JOS11-F07",
+   "dif": "facil",
+   "ref": "Jos 11:8",
+   "pregunta": "¿Hasta qué ciudad, llamada «la grande», siguió Israel a sus enemigos?",
+   "explicacion": "La persecución llegó también a otros lugares.",
+   "verificar": [
+    {
+     "ref": "11:8",
+     "contiene": [
+      "los siguieron hasta Sidón la grande"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sidon",
+    "hasta sidon",
+    "sidon la grande",
+    "hasta sidon la grande"
+   ],
+   "mostrar": "Sidón"
+  },
+  {
+   "id": "JOS11-F08",
+   "dif": "facil",
+   "ref": "Jos 11:13",
+   "pregunta": "Entre las ciudades de los reyes unidos contra Israel, ¿cuál fue la única que quemó Josué?",
+   "explicacion": "Las demás ciudades fueron tomadas, pero no quemadas.",
+   "verificar": [
+    {
+     "ref": "11:13",
+     "contiene": [
+      "únicamente a Hazor quemó Josué"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "hazor",
+    "a hazor",
+    "la ciudad de hazor"
+   ],
+   "mostrar": "Hazor"
+  },
+  {
+   "id": "JOS11-F09",
+   "dif": "facil",
+   "ref": "Jos 11:14",
+   "pregunta": "¿Qué hicieron los hijos de Israel con el botín y las bestias de las ciudades que tomaron?",
+   "explicacion": "Se quedaron con todo ello.",
+   "verificar": [
+    {
+     "ref": "11:14",
+     "contiene": [
+      "tomaron para sí todo el botín y las bestias"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los tomaron para sí",
+    "Los quemaron a fuego",
+    "Los entregaron a los sacerdotes",
+    "Los dejaron en las ciudades"
+   ]
+  },
+  {
+   "id": "JOS11-F10",
+   "dif": "facil",
+   "ref": "Jos 11:18",
+   "pregunta": "¿Durante cuánto tiempo tuvo guerra Josué con los reyes de la tierra?",
+   "explicacion": "El texto no da una cifra exacta.",
+   "verificar": [
+    {
+     "ref": "11:18",
+     "contiene": [
+      "Por mucho tiempo tuvo guerra Josué con estos reyes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por mucho tiempo",
+    "Por pocos días",
+    "Por una semana",
+    "Por un solo mes"
+   ]
+  },
+  {
+   "id": "JOS11-F11",
+   "dif": "facil",
+   "ref": "Jos 11:19",
+   "pregunta": "¿En qué ciudad moraban los únicos que hicieron paz con los hijos de Israel?",
+   "explicacion": "Todo lo demás fue tomado en guerra.",
+   "verificar": [
+    {
+     "ref": "11:19",
+     "contiene": [
+      "salvo los heveos que moraban en Gabaón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "gabaon",
+    "en gabaon",
+    "la ciudad de gabaon"
+   ],
+   "mostrar": "Gabaón"
+  },
+  {
+   "id": "JOS11-F12",
+   "dif": "facil",
+   "ref": "Jos 11:20",
+   "pregunta": "¿Qué endurecía Jehová en los enemigos de Israel para que resistiesen?",
+   "explicacion": "Por eso salieron a la guerra.",
+   "verificar": [
+    {
+     "ref": "11:20",
+     "contiene": [
+      "endurecía el corazón de ellos para que resistiesen con guerra"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "corazon",
+    "el corazon",
+    "su corazon",
+    "el corazon de ellos",
+    "corazones",
+    "los corazones",
+    "sus corazones"
+   ],
+   "mostrar": "El corazón"
+  },
+  {
+   "id": "JOS11-F13",
+   "dif": "facil",
+   "ref": "Jos 11:23",
+   "pregunta": "¿Conforme a qué distribuyó Josué la tierra entre los israelitas?",
+   "explicacion": "La recibieron por herencia.",
+   "verificar": [
+    {
+     "ref": "11:23",
+     "contiene": [
+      "conforme a su distribución según sus tribus"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A sus tribus",
+    "A sus edades",
+    "A sus oficios",
+    "A sus rebaños"
+   ]
+  },
+  {
+   "id": "JOS11-F14",
+   "dif": "facil",
+   "ref": "Jos 11:23",
+   "pregunta": "¿De qué descansó la tierra después de que Josué la entregó a los israelitas?",
+   "explicacion": "Así termina el relato de estas conquistas.",
+   "verificar": [
+    {
+     "ref": "11:23",
+     "contiene": [
+      "la tierra descansó de la guerra"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "guerra",
+    "la guerra",
+    "de la guerra",
+    "de guerra"
+   ],
+   "mostrar": "De la guerra"
+  },
+  {
+   "id": "JOS11-D01",
+   "dif": "dificil",
+   "ref": "Jos 11:1",
+   "pregunta": "¿De qué ciudad era rey Jobab?",
+   "explicacion": "Fue uno de los que recibieron el mensaje para unirse contra Israel.",
+   "verificar": [
+    {
+     "ref": "11:1",
+     "contiene": [
+      "Jobab rey de Madón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "madon",
+    "de madon"
+   ],
+   "mostrar": "Madón"
+  },
+  {
+   "id": "JOS11-D02",
+   "dif": "dificil",
+   "ref": "Jos 11:2",
+   "pregunta": "¿Al sur de qué lugar estaba el Arabá donde había reyes avisados para pelear contra Israel?",
+   "explicacion": "El mensaje llegó a muchos reyes.",
+   "verificar": [
+    {
+     "ref": "11:2",
+     "contiene": [
+      "en el Arabá al sur de Cineret"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cineret",
+    "de cineret",
+    "mar de cineret",
+    "del mar de cineret"
+   ],
+   "mostrar": "Cineret"
+  },
+  {
+   "id": "JOS11-D03",
+   "dif": "dificil",
+   "ref": "Jos 11:3",
+   "pregunta": "¿Qué pueblo de los avisados para pelear contra Israel estaba tanto al oriente como al occidente?",
+   "explicacion": "Es el primero de los pueblos que se nombran.",
+   "verificar": [
+    {
+     "ref": "11:3",
+     "contiene": [
+      "al cananeo que estaba al oriente y al occidente"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El cananeo",
+    "El heteo",
+    "El ferezeo",
+    "El amorreo"
+   ]
+  },
+  {
+   "id": "JOS11-D04",
+   "dif": "dificil",
+   "ref": "Jos 11:3",
+   "pregunta": "¿Dónde estaba el jebuseo cuando los reyes se unieron contra Israel?",
+   "explicacion": "Fue uno de los pueblos avisados.",
+   "verificar": [
+    {
+     "ref": "11:3",
+     "contiene": [
+      "al jebuseo en las montañas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En las montañas",
+    "En los llanos",
+    "En la orilla del mar",
+    "En el desierto"
+   ]
+  },
+  {
+   "id": "JOS11-D05",
+   "dif": "dificil",
+   "ref": "Jos 11:3",
+   "pregunta": "¿Al pie de qué monte estaba la tierra de Mizpa?",
+   "explicacion": "De allí también salió gente contra Israel.",
+   "verificar": [
+    {
+     "ref": "11:3",
+     "contiene": [
+      "al pie de Hermón en tierra de Mizpa"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "hermon",
+    "de hermon",
+    "el hermon",
+    "del hermon",
+    "monte hermon",
+    "el monte hermon",
+    "del monte hermon"
+   ],
+   "mostrar": "Hermón"
+  },
+  {
+   "id": "JOS11-D06",
+   "dif": "dificil",
+   "ref": "Jos 11:8",
+   "pregunta": "¿A cuál de estos lugares llegó Israel persiguiendo a los reyes que derrotó?",
+   "explicacion": "Los persiguieron en varias direcciones.",
+   "verificar": [
+    {
+     "ref": "11:8",
+     "contiene": [
+      "hasta Misrefotmaim"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Misrefotmaim",
+    "Bet-semes",
+    "Ezión-geber",
+    "Quiriat-jearim"
+   ]
+  },
+  {
+   "id": "JOS11-D07",
+   "dif": "dificil",
+   "ref": "Jos 11:9",
+   "pregunta": "¿Qué hizo Josué con los caballos de los reyes que derrotó?",
+   "explicacion": "Hizo lo que Jehová le había mandado.",
+   "verificar": [
+    {
+     "ref": "11:9",
+     "contiene": [
+      "desjarretó sus caballos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los desjarretó",
+    "Los repartió",
+    "Los vendió",
+    "Los soltó"
+   ]
+  },
+  {
+   "id": "JOS11-D08",
+   "dif": "dificil",
+   "ref": "Jos 11:10",
+   "pregunta": "¿Qué había sido antes Hazor para los reinos que se unieron contra Israel?",
+   "explicacion": "Josué la tomó al volver de la persecución.",
+   "verificar": [
+    {
+     "ref": "11:10",
+     "contiene": [
+      "Hazor había sido antes cabeza de todos estos reinos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cabeza de todos ellos",
+    "Tributaria de todos ellos",
+    "Enemiga de todos ellos",
+    "Granero de todos ellos"
+   ]
+  },
+  {
+   "id": "JOS11-D09",
+   "dif": "dificil",
+   "ref": "Jos 11:13",
+   "pregunta": "¿Dónde estaban las ciudades que Israel no quemó?",
+   "explicacion": "Se tomaron sin prenderles fuego.",
+   "verificar": [
+    {
+     "ref": "11:13",
+     "contiene": [
+      "las ciudades que estaban sobre colinas, no las quemó Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sobre colinas",
+    "Junto a ríos",
+    "En los valles",
+    "En la costa"
+   ]
+  },
+  {
+   "id": "JOS11-D10",
+   "dif": "dificil",
+   "ref": "Jos 11:17",
+   "pregunta": "¿Hacia dónde sube el monte Halac?",
+   "explicacion": "Desde ese monte se describe la tierra tomada por Josué.",
+   "verificar": [
+    {
+     "ref": "11:17",
+     "contiene": [
+      "el monte Halac, que sube hacia Seir"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "seir",
+    "hacia seir",
+    "a seir",
+    "monte seir",
+    "monte de seir"
+   ],
+   "mostrar": "Hacia Seir"
+  },
+  {
+   "id": "JOS11-D11",
+   "dif": "dificil",
+   "ref": "Jos 11:17",
+   "pregunta": "¿En la llanura de qué lugar está Baal-gad?",
+   "explicacion": "Hasta allí llegó la tierra que tomó Josué.",
+   "verificar": [
+    {
+     "ref": "11:17",
+     "contiene": [
+      "Baal-gad en la llanura del Líbano"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "libano",
+    "el libano",
+    "del libano",
+    "en el libano"
+   ],
+   "mostrar": "Del Líbano"
+  },
+  {
+   "id": "JOS11-D12",
+   "dif": "dificil",
+   "ref": "Jos 11:22",
+   "pregunta": "¿En qué tres ciudades quedaron anaceos?",
+   "explicacion": "No quedó ninguno en la tierra de los hijos de Israel.",
+   "verificar": [
+    {
+     "ref": "11:22",
+     "contiene": [
+      "solamente quedaron en Gaza, en Gat y en Asdod"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "gaza gat asdod",
+    "gaza gat y asdod",
+    "gaza y gat y asdod",
+    "en gaza en gat y en asdod",
+    "gaza en gat y en asdod",
+    "gaza gat o asdod"
+   ],
+   "mostrar": "Gaza, Gat y Asdod",
+   "conjunto": true
+  }
+ ]
+}
