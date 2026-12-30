@@ -1,0 +1,946 @@
+{
+ "libro": "Deuteronomio",
+ "nivel": "Deuteronomio 28",
+ "titulo": "Bendiciones y maldiciones",
+ "capitulos": [
+  28
+ ],
+ "preguntas": [
+  {
+   "id": "DT28-F01",
+   "dif": "facil",
+   "ref": "Dt 28:3",
+   "pregunta": "¿En qué dos lugares sería bendito Israel si obedecía, según el comienzo de las bendiciones?",
+   "explicacion": "Son los dos primeros lugares que se nombran.",
+   "verificar": [
+    {
+     "ref": "28:3",
+     "contiene": [
+      "Bendito serás tú en la ciudad, y bendito tú en el campo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ciudad campo",
+    "ciudad y campo",
+    "la ciudad y el campo",
+    "en la ciudad y en el campo",
+    "en la ciudad y el campo",
+    "en ciudad y campo"
+   ],
+   "mostrar": "En la ciudad y en el campo",
+   "conjunto": true
+  },
+  {
+   "id": "DT28-F02",
+   "dif": "facil",
+   "ref": "Dt 28:6",
+   "pregunta": "Si Israel obedecía, ¿en qué dos acciones sería bendito?",
+   "explicacion": "Es una de las bendiciones más breves.",
+   "verificar": [
+    {
+     "ref": "28:6",
+     "contiene": [
+      "Bendito serás en tu entrar, y bendito en tu salir"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En su entrar y en su salir",
+    "En su comer y en su beber",
+    "En su hablar y en su callar",
+    "En su dormir y en su despertar"
+   ]
+  },
+  {
+   "id": "DT28-F03",
+   "dif": "facil",
+   "ref": "Dt 28:7",
+   "pregunta": "Si Israel obedecía, ¿por cuántos caminos huirían de él sus enemigos?",
+   "explicacion": "Jehová los derrotaría.",
+   "verificar": [
+    {
+     "ref": "28:7",
+     "contiene": [
+      "por siete caminos huirán de delante de ti"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "siete",
+    "7",
+    "por siete",
+    "por siete caminos",
+    "siete caminos",
+    "por 7 caminos"
+   ],
+   "mostrar": "Por siete caminos"
+  },
+  {
+   "id": "DT28-F04",
+   "dif": "facil",
+   "ref": "Dt 28:8",
+   "pregunta": "Si Israel obedecía, ¿sobre qué enviaría Jehová su bendición, además de sobre todo aquello en que pusiera su mano?",
+   "explicacion": "También lo bendeciría en la tierra que le daba.",
+   "verificar": [
+    {
+     "ref": "28:8",
+     "contiene": [
+      "Jehová te enviará su bendición sobre tus graneros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sobre sus graneros",
+    "Sobre sus murallas",
+    "Sobre sus pozos",
+    "Sobre sus barcos"
+   ]
+  },
+  {
+   "id": "DT28-F05",
+   "dif": "facil",
+   "ref": "Dt 28:10",
+   "pregunta": "Si Israel obedecía, ¿qué harían los pueblos al ver que el nombre de Jehová era invocado sobre él?",
+   "explicacion": "Se habla de todos los pueblos de la tierra.",
+   "verificar": [
+    {
+     "ref": "28:10",
+     "contiene": [
+      "el nombre de Jehová es invocado sobre ti, y te temerán"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo temerían",
+    "Lo alabarían",
+    "Lo visitarían",
+    "Lo imitarían"
+   ]
+  },
+  {
+   "id": "DT28-F06",
+   "dif": "facil",
+   "ref": "Dt 28:13",
+   "pregunta": "Completa la promesa para Israel si obedecía: Jehová lo pondría «por… y no por cola».",
+   "explicacion": "Israel estaría encima y no debajo.",
+   "verificar": [
+    {
+     "ref": "28:13",
+     "contiene": [
+      "Te pondrá Jehová por cabeza, y no por cola"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "por la cabeza",
+    "cabeza",
+    "por cabeza",
+    "la cabeza"
+   ],
+   "mostrar": "Por cabeza"
+  },
+  {
+   "id": "DT28-F07",
+   "dif": "facil",
+   "ref": "Dt 28:23",
+   "pregunta": "Si Israel no obedecía, ¿de qué metal serían los cielos?",
+   "explicacion": "Se anuncia junto con lo que pasaría en la tierra.",
+   "verificar": [
+    {
+     "ref": "28:23",
+     "contiene": [
+      "los cielos que están sobre tu cabeza serán de bronce"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "bronce",
+    "de bronce",
+    "el bronce"
+   ],
+   "mostrar": "De bronce"
+  },
+  {
+   "id": "DT28-F08",
+   "dif": "facil",
+   "ref": "Dt 28:24",
+   "pregunta": "Si Israel no obedecía, ¿qué dos cosas daría Jehová a su tierra en lugar de lluvia?",
+   "explicacion": "Descenderían de los cielos.",
+   "verificar": [
+    {
+     "ref": "28:24",
+     "contiene": [
+      "Dará Jehová por lluvia a tu tierra polvo y ceniza"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "polvo ceniza",
+    "polvo y ceniza",
+    "el polvo y la ceniza",
+    "ceniza y polvo",
+    "polvo y cenizas",
+    "polvo cenizas"
+   ],
+   "mostrar": "Polvo y ceniza",
+   "conjunto": true
+  },
+  {
+   "id": "DT28-F09",
+   "dif": "facil",
+   "ref": "Dt 28:29",
+   "pregunta": "Si Israel no obedecía, ¿como quién palparía a mediodía?",
+   "explicacion": "Tampoco prosperaría en sus caminos.",
+   "verificar": [
+    {
+     "ref": "28:29",
+     "contiene": [
+      "palparás a mediodía como palpa el ciego en la oscuridad"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ciego",
+    "el ciego",
+    "un ciego",
+    "como el ciego",
+    "como un ciego",
+    "como ciego"
+   ],
+   "mostrar": "Como el ciego"
+  },
+  {
+   "id": "DT28-F10",
+   "dif": "facil",
+   "ref": "Dt 28:30",
+   "pregunta": "Si Israel no obedecía, ¿qué pasaría con la casa que edificara?",
+   "explicacion": "Tampoco disfrutaría de lo que plantara.",
+   "verificar": [
+    {
+     "ref": "28:30",
+     "contiene": [
+      "edificarás casa, y no habitarás en ella"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No habitaría en ella",
+    "La derribaría el viento",
+    "La consumiría el fuego",
+    "No llegaría a techarla"
+   ]
+  },
+  {
+   "id": "DT28-F11",
+   "dif": "facil",
+   "ref": "Dt 28:38",
+   "pregunta": "Si Israel no obedecía, ¿qué animal consumiría lo sembrado y le haría recoger poco?",
+   "explicacion": "Sacaría mucha semilla al campo.",
+   "verificar": [
+    {
+     "ref": "28:38",
+     "contiene": [
+      "recogerás poco, porque la langosta lo consumirá"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "langosta",
+    "la langosta",
+    "langostas",
+    "las langostas"
+   ],
+   "mostrar": "La langosta"
+  },
+  {
+   "id": "DT28-F12",
+   "dif": "facil",
+   "ref": "Dt 28:39",
+   "pregunta": "Si Israel no obedecía, ¿qué animal se comería las uvas de sus viñas?",
+   "explicacion": "Israel plantaría y labraría, pero no bebería vino.",
+   "verificar": [
+    {
+     "ref": "28:39",
+     "contiene": [
+      "ni recogerás uvas, porque el gusano se las comerá"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "gusano",
+    "el gusano",
+    "gusanos",
+    "los gusanos"
+   ],
+   "mostrar": "El gusano"
+  },
+  {
+   "id": "DT28-F13",
+   "dif": "facil",
+   "ref": "Dt 28:40",
+   "pregunta": "Si Israel no obedecía, ¿por qué no se ungiría con aceite aunque tuviera olivos?",
+   "explicacion": "Tendría olivos en todo su territorio.",
+   "verificar": [
+    {
+     "ref": "28:40",
+     "contiene": [
+      "no te ungirás con el aceite, porque tu aceituna se caerá"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque la aceituna se caería",
+    "Porque el aceite se pudriría",
+    "Porque los olivos se helarían",
+    "Porque el lagar se rompería"
+   ]
+  },
+  {
+   "id": "DT28-F14",
+   "dif": "facil",
+   "ref": "Dt 28:43",
+   "pregunta": "Si Israel no obedecía, ¿quién se elevaría muy alto sobre él?",
+   "explicacion": "Israel, en cambio, descendería muy abajo.",
+   "verificar": [
+    {
+     "ref": "28:43",
+     "contiene": [
+      "El extranjero que estará en medio de ti se elevará sobre ti muy alto"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "extranjero",
+    "el extranjero",
+    "un extranjero",
+    "extranjeros",
+    "los extranjeros"
+   ],
+   "mostrar": "El extranjero"
+  },
+  {
+   "id": "DT28-F15",
+   "dif": "facil",
+   "ref": "Dt 28:47",
+   "pregunta": "Según Moisés, Israel serviría a sus enemigos por no haber servido a Jehová de cierta manera. ¿Cuál?",
+   "explicacion": "Habría tenido abundancia de todas las cosas.",
+   "verificar": [
+    {
+     "ref": "28:47",
+     "contiene": [
+      "no serviste a Jehová tu Dios con alegría y con gozo de corazón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con alegría y gozo de corazón",
+    "Con ayunos y cilicio",
+    "Con holocaustos y ofrendas",
+    "Con cánticos y trompetas"
+   ]
+  },
+  {
+   "id": "DT28-F16",
+   "dif": "facil",
+   "ref": "Dt 28:49",
+   "pregunta": "Si Israel no obedecía, vendría contra él una nación de lejos. ¿Como qué ave volaría?",
+   "explicacion": "Jehová la traería del extremo de la tierra.",
+   "verificar": [
+    {
+     "ref": "28:49",
+     "contiene": [
+      "que vuele como águila"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "aguila",
+    "el aguila",
+    "un aguila",
+    "como aguila",
+    "como el aguila",
+    "como un aguila"
+   ],
+   "mostrar": "Como águila"
+  },
+  {
+   "id": "DT28-F17",
+   "dif": "facil",
+   "ref": "Dt 28:49",
+   "pregunta": "Si Israel no obedecía, vendría contra él una nación de lejos. ¿Qué no entendería Israel de ella?",
+   "explicacion": "Era una nación del extremo de la tierra.",
+   "verificar": [
+    {
+     "ref": "28:49",
+     "contiene": [
+      "nación cuya lengua no entiendas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su lengua",
+    "Sus leyes",
+    "Sus costumbres",
+    "Sus señales"
+   ]
+  },
+  {
+   "id": "DT28-F18",
+   "dif": "facil",
+   "ref": "Dt 28:52",
+   "pregunta": "Si Israel no obedecía, sus ciudades serían sitiadas. ¿Qué caería, aunque él confiara en ello?",
+   "explicacion": "Eran altos y fortificados.",
+   "verificar": [
+    {
+     "ref": "28:52",
+     "contiene": [
+      "hasta que caigan tus muros altos y fortificados en que tú confías"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los muros",
+    "Las torres",
+    "Las puertas",
+    "Los puentes"
+   ]
+  },
+  {
+   "id": "DT28-F19",
+   "dif": "facil",
+   "ref": "Dt 28:67",
+   "pregunta": "Esparcido entre las naciones por no obedecer, ¿qué desearía Israel por la mañana?",
+   "explicacion": "Lo diría por lo que verían sus ojos.",
+   "verificar": [
+    {
+     "ref": "28:67",
+     "contiene": [
+      "Por la mañana dirás: ¡Quién diera que fuese la tarde!"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que fuese la tarde",
+    "Que fuese el mediodía",
+    "Que fuese la medianoche",
+    "Que fuese el día siguiente"
+   ]
+  },
+  {
+   "id": "DT28-F20",
+   "dif": "facil",
+   "ref": "Dt 28:68",
+   "pregunta": "Si Israel no obedecía, ¿a qué tierra lo haría volver Jehová en naves?",
+   "explicacion": "Jehová le había dicho que nunca más volvería por ese camino.",
+   "verificar": [
+    {
+     "ref": "28:68",
+     "contiene": [
+      "Jehová te hará volver a Egipto en naves"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "egipto",
+    "a egipto",
+    "a la tierra de egipto",
+    "tierra de egipto",
+    "la tierra de egipto"
+   ],
+   "mostrar": "A Egipto"
+  },
+  {
+   "id": "DT28-D01",
+   "dif": "dificil",
+   "ref": "Dt 28:5",
+   "pregunta": "Si Israel obedecía, ¿qué dos objetos suyos serían benditos?",
+   "explicacion": "Tienen que ver con la comida.",
+   "verificar": [
+    {
+     "ref": "28:5",
+     "contiene": [
+      "Benditas serán tu canasta y tu artesa de amasar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su canasta y su artesa de amasar",
+    "Su lámpara y su mesa de madera",
+    "Su cántaro y su piedra de moler",
+    "Su arado y su yugo de labranza"
+   ]
+  },
+  {
+   "id": "DT28-D02",
+   "dif": "dificil",
+   "ref": "Dt 28:12",
+   "pregunta": "Si Israel obedecía, Jehová le abriría «su buen tesoro». ¿Qué era ese tesoro?",
+   "explicacion": "Así bendeciría Jehová la obra de sus manos.",
+   "verificar": [
+    {
+     "ref": "28:12",
+     "contiene": [
+      "Te abrirá Jehová su buen tesoro, el cielo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cielo",
+    "el cielo",
+    "los cielos",
+    "cielos"
+   ],
+   "mostrar": "El cielo"
+  },
+  {
+   "id": "DT28-D03",
+   "dif": "dificil",
+   "ref": "Dt 28:20",
+   "pregunta": "Si Israel no obedecía, ¿qué enviaría Jehová contra él, además de la maldición?",
+   "explicacion": "Afectaría a todo lo que Israel hiciera.",
+   "verificar": [
+    {
+     "ref": "28:20",
+     "contiene": [
+      "Jehová enviará contra ti la maldición, quebranto y asombro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Quebranto y asombro",
+    "Tinieblas y granizo",
+    "Leones y serpientes",
+    "Terremoto y fuego"
+   ]
+  },
+  {
+   "id": "DT28-D04",
+   "dif": "dificil",
+   "ref": "Dt 28:22",
+   "pregunta": "Si Israel no obedecía, ¿con cuál de estas enfermedades lo heriría Jehová?",
+   "explicacion": "También se nombran la fiebre y la inflamación.",
+   "verificar": [
+    {
+     "ref": "28:22",
+     "contiene": [
+      "Jehová te herirá de tisis, de fiebre, de inflamación"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tisis",
+    "Gota",
+    "Parálisis",
+    "Hidropesía"
+   ]
+  },
+  {
+   "id": "DT28-D05",
+   "dif": "dificil",
+   "ref": "Dt 28:23",
+   "pregunta": "Si Israel no obedecía, ¿de qué metal sería la tierra que estaba debajo de él?",
+   "explicacion": "Se anuncia junto con lo que pasaría en los cielos.",
+   "verificar": [
+    {
+     "ref": "28:23",
+     "contiene": [
+      "la tierra que está debajo de ti, de hierro"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "hierro",
+    "de hierro",
+    "el hierro"
+   ],
+   "mostrar": "De hierro"
+  },
+  {
+   "id": "DT28-D06",
+   "dif": "dificil",
+   "ref": "Dt 28:25",
+   "pregunta": "Si Israel no obedecía, ¿por quiénes sería vejado?",
+   "explicacion": "Antes caería derrotado delante de sus enemigos.",
+   "verificar": [
+    {
+     "ref": "28:25",
+     "contiene": [
+      "serás vejado por todos los reinos de la tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por todos los reinos de la tierra",
+    "Por los hijos de sus siervos",
+    "Por los ancianos de sus ciudades",
+    "Por las tribus del otro lado del Jordán"
+   ]
+  },
+  {
+   "id": "DT28-D07",
+   "dif": "dificil",
+   "ref": "Dt 28:27",
+   "pregunta": "Si Israel no obedecía, ¿cuál de estos males sufriría junto con los tumores y la comezón?",
+   "explicacion": "No podría ser curado.",
+   "verificar": [
+    {
+     "ref": "28:27",
+     "contiene": [
+      "con tumores, con sarna, y con comezón de que no puedas ser curado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sarna",
+    "Lepra",
+    "Sordera",
+    "Cojera"
+   ]
+  },
+  {
+   "id": "DT28-D08",
+   "dif": "dificil",
+   "ref": "Dt 28:31",
+   "pregunta": "Si Israel no obedecía, ¿qué animal suyo le sería arrebatado y no se le devolvería?",
+   "explicacion": "También perdería otros animales.",
+   "verificar": [
+    {
+     "ref": "28:31",
+     "contiene": [
+      "tu asno será arrebatado de delante de ti, y no te será devuelto"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "asno",
+    "el asno",
+    "su asno",
+    "un asno",
+    "burro",
+    "el burro",
+    "su burro"
+   ],
+   "mostrar": "Su asno"
+  },
+  {
+   "id": "DT28-D09",
+   "dif": "dificil",
+   "ref": "Dt 28:34",
+   "pregunta": "Si Israel no obedecía, ¿a causa de qué enloquecería?",
+   "explicacion": "Lo tendría ante sus propios ojos.",
+   "verificar": [
+    {
+     "ref": "28:34",
+     "contiene": [
+      "enloquecerás a causa de lo que verás con tus ojos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De lo que vería",
+    "De lo que oiría",
+    "De lo que comería",
+    "De lo que soñaría"
+   ]
+  },
+  {
+   "id": "DT28-D10",
+   "dif": "dificil",
+   "ref": "Dt 28:35",
+   "pregunta": "Si Israel no obedecía, ¿hasta dónde le llegaría la maligna pústula, desde la planta del pie?",
+   "explicacion": "No habría cura para ella.",
+   "verificar": [
+    {
+     "ref": "28:35",
+     "contiene": [
+      "desde la planta de tu pie hasta tu coronilla"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hasta la coronilla",
+    "Hasta la cintura",
+    "Hasta los hombros",
+    "Hasta las rodillas"
+   ]
+  },
+  {
+   "id": "DT28-D11",
+   "dif": "dificil",
+   "ref": "Dt 28:36",
+   "pregunta": "Si Israel no obedecía, ¿a quién llevaría Jehová junto con el pueblo a una nación desconocida?",
+   "explicacion": "Era una nación que tampoco conocieron sus padres.",
+   "verificar": [
+    {
+     "ref": "28:36",
+     "contiene": [
+      "Jehová te llevará a ti, y al rey que hubieres puesto sobre ti"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "rey",
+    "el rey",
+    "al rey",
+    "su rey",
+    "a su rey",
+    "rey de israel",
+    "al rey de israel"
+   ],
+   "mostrar": "A su rey"
+  },
+  {
+   "id": "DT28-D12",
+   "dif": "dificil",
+   "ref": "Dt 28:37",
+   "pregunta": "Si Israel no obedecía, sería motivo de horror para los pueblos. ¿De qué dos cosas les serviría?",
+   "explicacion": "Ocurriría allí adonde Jehová lo llevara.",
+   "verificar": [
+    {
+     "ref": "28:37",
+     "contiene": [
+      "servirás de refrán y de burla a todos los pueblos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De refrán y de burla",
+    "De lamento y de luto",
+    "De botín y de presa",
+    "De ejemplo y de aviso"
+   ]
+  },
+  {
+   "id": "DT28-D13",
+   "dif": "dificil",
+   "ref": "Dt 28:41",
+   "pregunta": "Si Israel no obedecía, ¿por qué no serían para él sus hijos e hijas?",
+   "explicacion": "Israel los engendraría, pero no los tendría consigo.",
+   "verificar": [
+    {
+     "ref": "28:41",
+     "contiene": [
+      "no serán para ti, porque irán en cautiverio"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque irían en cautiverio",
+    "Porque huirían al desierto",
+    "Porque morirían de sed",
+    "Porque se unirían a otro rey"
+   ]
+  },
+  {
+   "id": "DT28-D14",
+   "dif": "dificil",
+   "ref": "Dt 28:46",
+   "pregunta": "Si Israel no obedecía, ¿qué serían para siempre las maldiciones en él y en su descendencia?",
+   "explicacion": "Vendrían por no atender a la voz de Jehová.",
+   "verificar": [
+    {
+     "ref": "28:46",
+     "contiene": [
+      "serán en ti por señal y por maravilla"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Señal y maravilla",
+    "Ley y costumbre",
+    "Deuda y carga",
+    "Llanto y ceniza"
+   ]
+  },
+  {
+   "id": "DT28-D15",
+   "dif": "dificil",
+   "ref": "Dt 28:48",
+   "pregunta": "Al servir a sus enemigos por no obedecer, ¿qué padecería Israel, además de hambre, sed y falta de todas las cosas?",
+   "explicacion": "Jehová enviaría a esos enemigos.",
+   "verificar": [
+    {
+     "ref": "28:48",
+     "contiene": [
+      "con hambre y con sed y con desnudez"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "desnudez",
+    "la desnudez",
+    "con desnudez"
+   ],
+   "mostrar": "Desnudez"
+  },
+  {
+   "id": "DT28-D16",
+   "dif": "dificil",
+   "ref": "Dt 28:48",
+   "pregunta": "Si Israel no obedecía y servía a sus enemigos, ¿qué se le pondría sobre el cuello?",
+   "explicacion": "Lo llevaría hasta ser destruido.",
+   "verificar": [
+    {
+     "ref": "28:48",
+     "contiene": [
+      "él pondrá yugo de hierro sobre tu cuello"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un yugo",
+    "Una cuerda",
+    "Una espada",
+    "Una piedra"
+   ]
+  },
+  {
+   "id": "DT28-D17",
+   "dif": "dificil",
+   "ref": "Dt 28:50",
+   "pregunta": "Si Israel no obedecía, vendría contra él gente fiera de rostro. ¿A quién no tendría respeto?",
+   "explicacion": "Tampoco perdonaría al niño.",
+   "verificar": [
+    {
+     "ref": "28:50",
+     "contiene": [
+      "gente fiera de rostro, que no tendrá respeto al anciano"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al anciano",
+    "Al sacerdote",
+    "Al levita",
+    "Al extranjero pobre"
+   ]
+  },
+  {
+   "id": "DT28-D18",
+   "dif": "dificil",
+   "ref": "Dt 28:58",
+   "pregunta": "¿Con qué dos palabras describe Moisés el nombre «Jehová tu Dios»?",
+   "explicacion": "Lo dice al hablar de las palabras escritas en el libro.",
+   "verificar": [
+    {
+     "ref": "28:58",
+     "contiene": [
+      "temiendo este nombre glorioso y temible"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "glorioso temible",
+    "glorioso y temible",
+    "temible y glorioso"
+   ],
+   "mostrar": "Glorioso y temible",
+   "conjunto": true
+  },
+  {
+   "id": "DT28-D19",
+   "dif": "dificil",
+   "ref": "Dt 28:59",
+   "pregunta": "Si Israel no obedecía, ¿cómo serían las plagas que aumentaría Jehová, además de grandes?",
+   "explicacion": "Alcanzarían también a la descendencia de Israel.",
+   "verificar": [
+    {
+     "ref": "28:59",
+     "contiene": [
+      "plagas grandes y permanentes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Permanentes",
+    "Secretas",
+    "Invisibles",
+    "Contagiosas"
+   ]
+  },
+  {
+   "id": "DT28-D20",
+   "dif": "dificil",
+   "ref": "Dt 28:66",
+   "pregunta": "Esparcido entre las naciones por no obedecer, ¿cómo tendría Israel su vida?",
+   "explicacion": "No tendría seguridad de ella.",
+   "verificar": [
+    {
+     "ref": "28:66",
+     "contiene": [
+      "tendrás tu vida como algo que pende delante de ti"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como algo que pende delante de él",
+    "Como hoja que arrastra el viento",
+    "Como agua derramada en el suelo",
+    "Como sombra que pasa al atardecer"
+   ]
+  },
+  {
+   "id": "DT28-D21",
+   "dif": "dificil",
+   "ref": "Dt 28:68",
+   "pregunta": "Los israelitas desobedientes serían puestos en venta como esclavos ante sus enemigos. ¿Qué ocurriría?",
+   "explicacion": "Se habla de esclavos y de esclavas.",
+   "verificar": [
+    {
+     "ref": "28:68",
+     "contiene": [
+      "no habrá quien os compre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No habría quien los comprara",
+    "Los rescatarían sus hermanos",
+    "Los cambiarían por trigo",
+    "Los repartirían por suertes"
+   ]
+  }
+ ]
+}

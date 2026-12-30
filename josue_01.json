@@ -1,0 +1,670 @@
+{
+ "libro": "Josué",
+ "nivel": "Josué 1",
+ "titulo": "El encargo a Josué",
+ "capitulos": [
+  1
+ ],
+ "preguntas": [
+  {
+   "id": "JOS01-F01",
+   "dif": "facil",
+   "ref": "Jos 1:1",
+   "pregunta": "¿Después de qué suceso habló Jehová a Josué para encargarle entrar en la tierra?",
+   "explicacion": "Josué quedaba a cargo del pueblo.",
+   "verificar": [
+    {
+     "ref": "1:1",
+     "contiene": [
+      "después de la muerte de Moisés siervo de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De la muerte de Moisés",
+    "De la toma de Jericó",
+    "Del regreso de los espías",
+    "De la muerte de Eleazar"
+   ]
+  },
+  {
+   "id": "JOS01-F02",
+   "dif": "facil",
+   "ref": "Jos 1:2",
+   "pregunta": "¿Qué río mandó Jehová pasar a Josué con todo el pueblo?",
+   "explicacion": "Al otro lado estaba la tierra que les daba.",
+   "verificar": [
+    {
+     "ref": "1:2",
+     "contiene": [
+      "levántate y pasa este Jordán, tú y todo este pueblo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jordan",
+    "el jordan",
+    "rio jordan",
+    "el rio jordan"
+   ],
+   "mostrar": "El Jordán"
+  },
+  {
+   "id": "JOS01-F03",
+   "dif": "facil",
+   "ref": "Jos 1:3",
+   "pregunta": "¿Qué lugares había entregado Jehová al pueblo, según dijo a Josué?",
+   "explicacion": "Lo había dicho ya a Moisés.",
+   "verificar": [
+    {
+     "ref": "1:3",
+     "contiene": [
+      "todo lugar que pisare la planta de vuestro pie"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los que pisaran con sus pies",
+    "Los que rodearan en siete días",
+    "Los que compraran con plata",
+    "Los que alcanzaran a ver"
+   ]
+  },
+  {
+   "id": "JOS01-F04",
+   "dif": "facil",
+   "ref": "Jos 1:5",
+   "pregunta": "¿Qué no podría nadie contra Josué en todos los días de su vida?",
+   "explicacion": "Fue promesa de Jehová al darle su encargo.",
+   "verificar": [
+    {
+     "ref": "1:5",
+     "contiene": [
+      "Nadie te podrá hacer frente en todos los días de tu vida"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hacerle frente",
+    "Contarle mentiras",
+    "Pedirle cuentas",
+    "Quitarle el sueño"
+   ]
+  },
+  {
+   "id": "JOS01-F05",
+   "dif": "facil",
+   "ref": "Jos 1:5",
+   "pregunta": "¿Como con quién prometió Jehová estar con Josué?",
+   "explicacion": "Le habló así antes de entrar en la tierra.",
+   "verificar": [
+    {
+     "ref": "1:5",
+     "contiene": [
+      "como estuve con Moisés, estaré contigo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como con Moisés",
+    "Como con Abraham",
+    "Como con Jacob",
+    "Como con José"
+   ]
+  },
+  {
+   "id": "JOS01-F06",
+   "dif": "facil",
+   "ref": "Jos 1:6",
+   "pregunta": "¿Qué haría Josué con la tierra, según le dijo Jehová?",
+   "explicacion": "Fue el motivo que le dio para animarlo.",
+   "verificar": [
+    {
+     "ref": "1:6",
+     "contiene": [
+      "tú repartirás a este pueblo por heredad la tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Repartirla por heredad al pueblo",
+    "Medirla de un extremo a otro",
+    "Entregarla a los sacerdotes",
+    "Dejarla sin sembrar siete años"
+   ]
+  },
+  {
+   "id": "JOS01-F07",
+   "dif": "facil",
+   "ref": "Jos 1:6-7",
+   "pregunta": "¿Cómo mandó Jehová a Josué que fuera, repitiéndoselo varias veces?",
+   "explicacion": "Lo necesitaría para cumplir lo que se le encargaba.",
+   "verificar": [
+    {
+     "ref": "1:6-7",
+     "contiene": [
+      "Esfuérzate y sé valiente",
+      "esfuérzate y sé muy valiente"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Esforzado y valiente",
+    "Manso y paciente",
+    "Justo y generoso",
+    "Prudente y callado"
+   ]
+  },
+  {
+   "id": "JOS01-F08",
+   "dif": "facil",
+   "ref": "Jos 1:8",
+   "pregunta": "¿Qué no debía apartarse nunca de la boca de Josué?",
+   "explicacion": "Tenía que hacer conforme a lo escrito en él.",
+   "verificar": [
+    {
+     "ref": "1:8",
+     "contiene": [
+      "Nunca se apartará de tu boca este libro de la ley"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El libro de la ley",
+    "El cántico de Moisés",
+    "El nombre de sus padres",
+    "La bendición de las tribus"
+   ]
+  },
+  {
+   "id": "JOS01-F09",
+   "dif": "facil",
+   "ref": "Jos 1:8",
+   "pregunta": "¿Cuándo debía meditar Josué en lo que estaba escrito?",
+   "explicacion": "El fin era guardarlo y hacerlo.",
+   "verificar": [
+    {
+     "ref": "1:8",
+     "contiene": [
+      "de día y de noche meditarás en él"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De día y de noche",
+    "Cada día de reposo",
+    "Al comenzar cada mes",
+    "Antes de cada batalla"
+   ]
+  },
+  {
+   "id": "JOS01-F10",
+   "dif": "facil",
+   "ref": "Jos 1:10",
+   "pregunta": "¿A quiénes mandó Josué que llevaran su aviso al pueblo?",
+   "explicacion": "Tenían que anunciar la próxima partida.",
+   "verificar": [
+    {
+     "ref": "1:10",
+     "contiene": [
+      "Josué mandó a los oficiales del pueblo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los oficiales",
+    "A los sacerdotes",
+    "A los espías",
+    "A los ancianos"
+   ]
+  },
+  {
+   "id": "JOS01-F11",
+   "dif": "facil",
+   "ref": "Jos 1:11",
+   "pregunta": "¿Qué debía preparar el pueblo antes de entrar a poseer la tierra?",
+   "explicacion": "Fue un aviso que Josué hizo llegar a todos.",
+   "verificar": [
+    {
+     "ref": "1:11",
+     "contiene": [
+      "Preparaos comida"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "comida",
+    "la comida",
+    "su comida",
+    "alimentos",
+    "alimento",
+    "provisiones"
+   ],
+   "mostrar": "Comida"
+  },
+  {
+   "id": "JOS01-F12",
+   "dif": "facil",
+   "ref": "Jos 1:11",
+   "pregunta": "Según el aviso de Josué, ¿dentro de cuántos días entraría el pueblo a poseer la tierra?",
+   "explicacion": "Había poco tiempo para prepararse.",
+   "verificar": [
+    {
+     "ref": "1:11",
+     "contiene": [
+      "dentro de tres días pasaréis el Jordán"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tres",
+    "3",
+    "tres dias",
+    "3 dias",
+    "dentro de tres dias",
+    "dentro de 3 dias"
+   ],
+   "mostrar": "Tres"
+  },
+  {
+   "id": "JOS01-F13",
+   "dif": "facil",
+   "ref": "Jos 1:12",
+   "pregunta": "¿A la media tribu de quién habló Josué junto con los rubenitas y los gaditas?",
+   "explicacion": "Les recordó lo que Moisés les había mandado.",
+   "verificar": [
+    {
+     "ref": "1:12",
+     "contiene": [
+      "a los rubenitas y gaditas y a la media tribu de Manasés"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "manases",
+    "de manases",
+    "la de manases",
+    "a la de manases"
+   ],
+   "mostrar": "Manasés"
+  },
+  {
+   "id": "JOS01-F14",
+   "dif": "facil",
+   "ref": "Jos 1:16",
+   "pregunta": "¿Adónde prometieron ir los rubenitas, los gaditas y la media tribu?",
+   "explicacion": "También harían todo lo que les había mandado.",
+   "verificar": [
+    {
+     "ref": "1:16",
+     "contiene": [
+      "iremos adondequiera que nos mandes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Adondequiera que Josué los mandase",
+    "Hasta donde llegaran sus ganados",
+    "Hasta el límite de su propia tierra",
+    "Adonde fueran primero las otras tribus"
+   ]
+  },
+  {
+   "id": "JOS01-F15",
+   "dif": "facil",
+   "ref": "Jos 1:18",
+   "pregunta": "¿Qué pena anunciaron a Josué los que le respondieron para quien fuera rebelde a su mandamiento?",
+   "explicacion": "Hablaban de quien no obedeciera sus palabras.",
+   "verificar": [
+    {
+     "ref": "1:18",
+     "contiene": [
+      "Cualquiera que fuere rebelde a tu mandamiento",
+      "que muera"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La muerte",
+    "El destierro",
+    "Los azotes",
+    "La pérdida de su heredad"
+   ]
+  },
+  {
+   "id": "JOS01-D01",
+   "dif": "dificil",
+   "ref": "Jos 1:1",
+   "pregunta": "¿Qué había sido Josué para Moisés, según el comienzo del libro de Josué?",
+   "explicacion": "Se dice al presentarlo como hijo de Nun.",
+   "verificar": [
+    {
+     "ref": "1:1",
+     "contiene": [
+      "Josué hijo de Nun, servidor de Moisés"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su servidor",
+    "Su yerno",
+    "Su sobrino",
+    "Su escriba"
+   ]
+  },
+  {
+   "id": "JOS01-D02",
+   "dif": "dificil",
+   "ref": "Jos 1:2",
+   "pregunta": "¿Cómo llamó Jehová a Moisés al hablar de él con Josué?",
+   "explicacion": "Lo nombró así más de una vez.",
+   "verificar": [
+    {
+     "ref": "1:2",
+     "contiene": [
+      "Mi siervo Moisés ha muerto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Mi siervo",
+    "Mi ungido",
+    "Mi escogido",
+    "Mi amigo"
+   ]
+  },
+  {
+   "id": "JOS01-D03",
+   "dif": "dificil",
+   "ref": "Jos 1:4",
+   "pregunta": "¿De qué pueblo era la tierra que Jehová incluyó en el territorio prometido a Israel?",
+   "explicacion": "Jehová dijo que sería suya toda ella.",
+   "verificar": [
+    {
+     "ref": "1:4",
+     "contiene": [
+      "toda la tierra de los heteos hasta el gran mar"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "heteos",
+    "los heteos",
+    "de los heteos",
+    "heteo",
+    "el heteo",
+    "del heteo"
+   ],
+   "mostrar": "De los heteos"
+  },
+  {
+   "id": "JOS01-D04",
+   "dif": "dificil",
+   "ref": "Jos 1:4",
+   "pregunta": "¿Cómo se indica dónde está el gran mar que limitaría el territorio de Israel?",
+   "explicacion": "Era uno de los extremos del territorio.",
+   "verificar": [
+    {
+     "ref": "1:4",
+     "contiene": [
+      "hasta el gran mar donde se pone el sol"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Donde se pone el sol",
+    "Donde nace el sol",
+    "Donde acaba el desierto",
+    "Donde sopla el viento del norte"
+   ]
+  },
+  {
+   "id": "JOS01-D05",
+   "dif": "dificil",
+   "ref": "Jos 1:5",
+   "pregunta": "Además de no dejarlo, ¿qué prometió Jehová no hacer con Josué?",
+   "explicacion": "Las dos cosas se dicen en la misma promesa.",
+   "verificar": [
+    {
+     "ref": "1:5",
+     "contiene": [
+      "no te dejaré, ni te desampararé"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "desampararlo",
+    "desampararle",
+    "desamparar",
+    "desamparar a josue",
+    "no desampararlo",
+    "abandonarlo"
+   ],
+   "mostrar": "Desampararlo"
+  },
+  {
+   "id": "JOS01-D06",
+   "dif": "dificil",
+   "ref": "Jos 1:6",
+   "pregunta": "¿A quiénes había jurado Jehová dar la tierra, según dijo a Josué?",
+   "explicacion": "Aquel juramento iba a cumplirse.",
+   "verificar": [
+    {
+     "ref": "1:6",
+     "contiene": [
+      "la tierra de la cual juré a sus padres que la daría a ellos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los padres del pueblo",
+    "A los oficiales del pueblo",
+    "A los sacerdotes del pueblo",
+    "A los jueces del pueblo"
+   ]
+  },
+  {
+   "id": "JOS01-D07",
+   "dif": "dificil",
+   "ref": "Jos 1:7",
+   "pregunta": "¿En qué sería prosperado Josué si hacía lo que Moisés le había mandado?",
+   "explicacion": "Fue parte de lo que Jehová le dijo al encargarle la tarea.",
+   "verificar": [
+    {
+     "ref": "1:7",
+     "contiene": [
+      "para que seas prosperado en todas las cosas que emprendas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En todo lo que emprendiera",
+    "En sus ganados y cosechas",
+    "En sus hijos y nietos",
+    "En el oro que tomara"
+   ]
+  },
+  {
+   "id": "JOS01-D08",
+   "dif": "dificil",
+   "ref": "Jos 1:9",
+   "pregunta": "¿Qué dos cosas dijo Jehová a Josué que no hiciera, al asegurarle su compañía dondequiera que fuese?",
+   "explicacion": "Jehová cierra con ello sus palabras a Josué.",
+   "verificar": [
+    {
+     "ref": "1:9",
+     "contiene": [
+      "no temas ni desmayes, porque Jehová tu Dios estará contigo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "temer desmayar",
+    "temer y desmayar",
+    "temer ni desmayar",
+    "temer o desmayar",
+    "no temer ni desmayar",
+    "no temer y no desmayar"
+   ],
+   "mostrar": "Temer ni desmayar",
+   "conjunto": true
+  },
+  {
+   "id": "JOS01-D09",
+   "dif": "dificil",
+   "ref": "Jos 1:11",
+   "pregunta": "¿Por dónde mandó Josué que pasaran los encargados de avisar al pueblo?",
+   "explicacion": "Así el aviso llegaría a todos.",
+   "verificar": [
+    {
+     "ref": "1:11",
+     "contiene": [
+      "Pasad por en medio del campamento"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por en medio del campamento",
+    "Por las ciudades vecinas",
+    "Por la orilla del río",
+    "Por los límites del desierto"
+   ]
+  },
+  {
+   "id": "JOS01-D10",
+   "dif": "dificil",
+   "ref": "Jos 1:13",
+   "pregunta": "¿Qué pidió Josué a los rubenitas, los gaditas y la media tribu sobre la palabra de Moisés?",
+   "explicacion": "Era algo que Moisés les había mandado.",
+   "verificar": [
+    {
+     "ref": "1:13",
+     "contiene": [
+      "Acordaos de la palabra que Moisés, siervo de Jehová, os mandó"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que se acordaran de ella",
+    "Que la escribieran",
+    "Que la leyeran en voz alta",
+    "Que la explicaran a sus hermanos"
+   ]
+  },
+  {
+   "id": "JOS01-D11",
+   "dif": "dificil",
+   "ref": "Jos 1:13",
+   "pregunta": "¿Qué había dado Jehová a los rubenitas, los gaditas y la media tribu, además de su tierra?",
+   "explicacion": "Josué se lo dijo repitiendo palabras de Moisés.",
+   "verificar": [
+    {
+     "ref": "1:13",
+     "contiene": [
+      "Jehová vuestro Dios os ha dado reposo, y os ha dado esta tierra"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "reposo",
+    "el reposo",
+    "descanso"
+   ],
+   "mostrar": "Reposo"
+  },
+  {
+   "id": "JOS01-D12",
+   "dif": "dificil",
+   "ref": "Jos 1:14",
+   "pregunta": "¿Con qué dos palabras describió Josué a los rubenitas, gaditas y de la media tribu que irían armados?",
+   "explicacion": "Irían delante de sus hermanos.",
+   "verificar": [
+    {
+     "ref": "1:14",
+     "contiene": [
+      "todos los valientes y fuertes, pasaréis armados"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "valientes fuertes",
+    "valientes y fuertes",
+    "los valientes y fuertes",
+    "los valientes y los fuertes"
+   ],
+   "mostrar": "Valientes y fuertes",
+   "conjunto": true
+  },
+  {
+   "id": "JOS01-D13",
+   "dif": "dificil",
+   "ref": "Jos 1:15",
+   "pregunta": "¿Hacia dónde estaba la tierra de los rubenitas, los gaditas y la media tribu?",
+   "explicacion": "Volverían a ella después de ayudar a sus hermanos.",
+   "verificar": [
+    {
+     "ref": "1:15",
+     "contiene": [
+      "a este lado del Jordán hacia donde nace el sol"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hacia donde nace el sol",
+    "Hacia donde se pone el sol",
+    "Hacia el gran mar",
+    "Hacia el Neguev"
+   ]
+  },
+  {
+   "id": "JOS01-D14",
+   "dif": "dificil",
+   "ref": "Jos 1:17",
+   "pregunta": "¿En qué dijeron a Josué los rubenitas, los gaditas y la media tribu que habían obedecido a Moisés?",
+   "explicacion": "Prometieron portarse igual con Josué.",
+   "verificar": [
+    {
+     "ref": "1:17",
+     "contiene": [
+      "obedecimos a Moisés en todas las cosas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En todas las cosas",
+    "En las batallas",
+    "En las ofrendas",
+    "En el reparto de tierras"
+   ]
+  }
+ ]
+}

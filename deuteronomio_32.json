@@ -1,0 +1,838 @@
+{
+ "libro": "Deuteronomio",
+ "nivel": "Deuteronomio 32",
+ "titulo": "El cántico de Moisés",
+ "capitulos": [
+  32
+ ],
+ "preguntas": [
+  {
+   "id": "DT32-F01",
+   "dif": "facil",
+   "ref": "Dt 32:1",
+   "pregunta": "En el cántico de Moisés, ¿a quiénes se pide que escuchen, además de a la tierra?",
+   "explicacion": "Es lo primero que se dice en el cántico.",
+   "verificar": [
+    {
+     "ref": "32:1",
+     "contiene": [
+      "Escuchad, cielos, y hablaré"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cielos",
+    "los cielos",
+    "a los cielos",
+    "cielo",
+    "el cielo",
+    "al cielo"
+   ],
+   "mostrar": "A los cielos"
+  },
+  {
+   "id": "DT32-F02",
+   "dif": "facil",
+   "ref": "Dt 32:2",
+   "pregunta": "En el cántico de Moisés, ¿como qué goteará la enseñanza?",
+   "explicacion": "El cántico lo dice nada más empezar.",
+   "verificar": [
+    {
+     "ref": "32:2",
+     "contiene": [
+      "Goteará como la lluvia mi enseñanza"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como la lluvia",
+    "Como la resina",
+    "Como la miel",
+    "Como la cera"
+   ]
+  },
+  {
+   "id": "DT32-F03",
+   "dif": "facil",
+   "ref": "Dt 32:4",
+   "pregunta": "En el cántico de Moisés, ¿cómo es la obra de la Roca?",
+   "explicacion": "Después se la llama Dios de verdad.",
+   "verificar": [
+    {
+     "ref": "32:4",
+     "contiene": [
+      "El es la Roca, cuya obra es perfecta"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "perfecta",
+    "es perfecta",
+    "obra perfecta"
+   ],
+   "mostrar": "Perfecta"
+  },
+  {
+   "id": "DT32-F04",
+   "dif": "facil",
+   "ref": "Dt 32:7",
+   "pregunta": "En el cántico de Moisés, ¿a quiénes hay que preguntar por los tiempos antiguos? (dos respuestas)",
+   "explicacion": "Ellos podrían declararlo.",
+   "verificar": [
+    {
+     "ref": "32:7",
+     "contiene": [
+      "Pregunta a tu padre, y él te declarará",
+      "A tus ancianos, y ellos te dirán"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "padre ancianos",
+    "padre y ancianos",
+    "tu padre y tus ancianos",
+    "a tu padre y a tus ancianos",
+    "al padre y a los ancianos",
+    "el padre y los ancianos",
+    "su padre y sus ancianos",
+    "a su padre y a sus ancianos"
+   ],
+   "mostrar": "Al padre y a los ancianos",
+   "conjunto": true
+  },
+  {
+   "id": "DT32-F05",
+   "dif": "facil",
+   "ref": "Dt 32:10",
+   "pregunta": "En el cántico de Moisés, ¿en qué clase de tierra halló Jehová a su pueblo?",
+   "explicacion": "Allí lo instruyó.",
+   "verificar": [
+    {
+     "ref": "32:10",
+     "contiene": [
+      "Le halló en tierra de desierto"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "desierto",
+    "de desierto",
+    "desertica",
+    "en el desierto",
+    "en un desierto",
+    "tierra de desierto",
+    "en tierra de desierto",
+    "yermo",
+    "en un yermo"
+   ],
+   "mostrar": "En tierra de desierto"
+  },
+  {
+   "id": "DT32-F06",
+   "dif": "facil",
+   "ref": "Dt 32:10",
+   "pregunta": "En el cántico de Moisés, ¿cómo guardó Jehová a su pueblo?",
+   "explicacion": "También lo trajo alrededor.",
+   "verificar": [
+    {
+     "ref": "32:10",
+     "contiene": [
+      "Lo guardó como a la niña de su ojo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como a la niña de su ojo",
+    "Como al anillo de su dedo",
+    "Como al hijo de su vejez",
+    "Como al oro de su tesoro"
+   ]
+  },
+  {
+   "id": "DT32-F07",
+   "dif": "facil",
+   "ref": "Dt 32:11",
+   "pregunta": "En el cántico de Moisés, ¿qué ave revolotea sobre sus pollos?",
+   "explicacion": "También excita su nidada.",
+   "verificar": [
+    {
+     "ref": "32:11",
+     "contiene": [
+      "Como el águila que excita su nidada, Revolotea sobre sus pollos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "aguila",
+    "el aguila",
+    "un aguila",
+    "la aguila",
+    "una aguila"
+   ],
+   "mostrar": "El águila"
+  },
+  {
+   "id": "DT32-F08",
+   "dif": "facil",
+   "ref": "Dt 32:13",
+   "pregunta": "En el cántico de Moisés, ¿de dónde chupó miel el pueblo?",
+   "explicacion": "También comió los frutos del campo.",
+   "verificar": [
+    {
+     "ref": "32:13",
+     "contiene": [
+      "E hizo que chupase miel de la peña"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "pena",
+    "la pena",
+    "de la pena",
+    "de una pena",
+    "roca",
+    "la roca",
+    "de la roca",
+    "de una roca"
+   ],
+   "mostrar": "De la peña"
+  },
+  {
+   "id": "DT32-F09",
+   "dif": "facil",
+   "ref": "Dt 32:15",
+   "pregunta": "En el cántico de Moisés, ¿quién engordó y tiró coces?",
+   "explicacion": "Después abandonó al Dios que lo hizo.",
+   "verificar": [
+    {
+     "ref": "32:15",
+     "contiene": [
+      "Pero engordó Jesurún, y tiró coces"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jesurun"
+   ],
+   "mostrar": "Jesurún"
+  },
+  {
+   "id": "DT32-F10",
+   "dif": "facil",
+   "ref": "Dt 32:17",
+   "pregunta": "En el cántico de Moisés, ¿a quiénes sacrificó el pueblo en lugar de a Dios?",
+   "explicacion": "El cántico lo dice como un reproche.",
+   "verificar": [
+    {
+     "ref": "32:17",
+     "contiene": [
+      "Sacrificaron a los demonios, y no a Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los demonios",
+    "A los ángeles",
+    "A los muertos",
+    "A los reyes"
+   ]
+  },
+  {
+   "id": "DT32-F11",
+   "dif": "facil",
+   "ref": "Dt 32:22",
+   "pregunta": "En el cántico de Moisés, ¿hasta dónde arderá el fuego encendido en la ira de Jehová?",
+   "explicacion": "Ese fuego también devorará la tierra y sus frutos.",
+   "verificar": [
+    {
+     "ref": "32:22",
+     "contiene": [
+      "arderá hasta las profundidades del Seol"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hasta las profundidades del Seol",
+    "Hasta las orillas del mar",
+    "Hasta las puertas de las ciudades",
+    "Hasta las alturas del cielo"
+   ]
+  },
+  {
+   "id": "DT32-F12",
+   "dif": "facil",
+   "ref": "Dt 32:30",
+   "pregunta": "El cántico de Moisés pregunta cómo podría perseguir uno a mil. ¿A cuántos harían huir dos?",
+   "explicacion": "Solo sería posible si Jehová los hubiera entregado.",
+   "verificar": [
+    {
+     "ref": "32:30",
+     "contiene": [
+      "Y dos hacer huir a diez mil"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "diez mil",
+    "10000",
+    "10 mil",
+    "a diez mil",
+    "a 10000",
+    "a 10 mil"
+   ],
+   "mostrar": "A diez mil"
+  },
+  {
+   "id": "DT32-F13",
+   "dif": "facil",
+   "ref": "Dt 32:32",
+   "pregunta": "En el cántico de Moisés, ¿de qué ciudad es la vid que da uvas ponzoñosas?",
+   "explicacion": "Sus racimos son muy amargos.",
+   "verificar": [
+    {
+     "ref": "32:32",
+     "contiene": [
+      "de la vid de Sodoma es la vid de ellos",
+      "Las uvas de ellos son uvas ponzoñosas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Sodoma",
+    "De Jericó",
+    "De Hebrón",
+    "De Damasco"
+   ]
+  },
+  {
+   "id": "DT32-F14",
+   "dif": "facil",
+   "ref": "Dt 32:43",
+   "pregunta": "Al final del cántico de Moisés, ¿a quiénes se manda alabar al pueblo de Jehová?",
+   "explicacion": "Jehová vengará la sangre de sus siervos.",
+   "verificar": [
+    {
+     "ref": "32:43",
+     "contiene": [
+      "Alabad, naciones, a su pueblo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "naciones",
+    "las naciones",
+    "a las naciones"
+   ],
+   "mostrar": "A las naciones"
+  },
+  {
+   "id": "DT32-F15",
+   "dif": "facil",
+   "ref": "Dt 32:44",
+   "pregunta": "¿Con quién recitó Moisés el cántico a oídos del pueblo?",
+   "explicacion": "Recitaron todas las palabras.",
+   "verificar": [
+    {
+     "ref": "32:44",
+     "contiene": [
+      "a oídos del pueblo, él y Josué hijo de Nun"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "josue",
+    "con josue",
+    "josue hijo de nun",
+    "con josue hijo de nun"
+   ],
+   "mostrar": "Con Josué"
+  },
+  {
+   "id": "DT32-F16",
+   "dif": "facil",
+   "ref": "Dt 32:47",
+   "pregunta": "¿Qué dijo Moisés que era la ley para el pueblo, después de recitar el cántico?",
+   "explicacion": "Les dijo que no era cosa vana.",
+   "verificar": [
+    {
+     "ref": "32:47",
+     "contiene": [
+      "Porque no os es cosa vana; es vuestra vida"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su vida",
+    "Su escudo",
+    "Su lámpara",
+    "Su corona"
+   ]
+  },
+  {
+   "id": "DT32-F17",
+   "dif": "facil",
+   "ref": "Dt 32:49",
+   "pregunta": "¿A qué monte mandó Jehová subir a Moisés para que mirara la tierra de Canaán?",
+   "explicacion": "Se lo mandó el mismo día en que recitó el cántico.",
+   "verificar": [
+    {
+     "ref": "32:49",
+     "contiene": [
+      "Sube a este monte de Abarim, al monte Nebo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al Nebo",
+    "Al Carmelo",
+    "Al Gerizim",
+    "Al Tabor"
+   ]
+  },
+  {
+   "id": "DT32-D01",
+   "dif": "dificil",
+   "ref": "Dt 32:2",
+   "pregunta": "En el cántico de Moisés, ¿qué se compara con el rocío?",
+   "explicacion": "Lo dice de sus propias palabras quien habla.",
+   "verificar": [
+    {
+     "ref": "32:2",
+     "contiene": [
+      "Destilará como el rocío mi razonamiento"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El razonamiento",
+    "El perdón",
+    "El canto",
+    "El descanso"
+   ]
+  },
+  {
+   "id": "DT32-D02",
+   "dif": "dificil",
+   "ref": "Dt 32:4",
+   "pregunta": "En el cántico de Moisés, ¿qué son todos los caminos de Dios?",
+   "explicacion": "También se dice que no hay iniquidad en él.",
+   "verificar": [
+    {
+     "ref": "32:4",
+     "contiene": [
+      "todos sus caminos son rectitud"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Rectitud",
+    "Misericordia",
+    "Sabiduría",
+    "Fortaleza"
+   ]
+  },
+  {
+   "id": "DT32-D03",
+   "dif": "dificil",
+   "ref": "Dt 32:5",
+   "pregunta": "En el cántico de Moisés, ¿con qué dos palabras se describe a la generación en la que está la mancha?",
+   "explicacion": "El cántico aclara que la corrupción no es de Dios.",
+   "verificar": [
+    {
+     "ref": "32:5",
+     "contiene": [
+      "Generación torcida y perversa"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "torcida perversa",
+    "torcida y perversa",
+    "torcidos y perversos"
+   ],
+   "mostrar": "Torcida y perversa",
+   "conjunto": true
+  },
+  {
+   "id": "DT32-D04",
+   "dif": "dificil",
+   "ref": "Dt 32:6",
+   "pregunta": "En el cántico de Moisés, ¿cómo se llama al pueblo al reprocharle el modo en que paga a Jehová?",
+   "explicacion": "Se le recuerda que Jehová lo creó.",
+   "verificar": [
+    {
+     "ref": "32:6",
+     "contiene": [
+      "Pueblo loco e ignorante"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Loco e ignorante",
+    "Pobre y afligido",
+    "Fuerte y orgulloso",
+    "Cobarde y perezoso"
+   ]
+  },
+  {
+   "id": "DT32-D05",
+   "dif": "dificil",
+   "ref": "Dt 32:8",
+   "pregunta": "En el cántico de Moisés, ¿según qué número estableció el Altísimo los límites de los pueblos?",
+   "explicacion": "Lo hizo al dar su heredad a las naciones.",
+   "verificar": [
+    {
+     "ref": "32:8",
+     "contiene": [
+      "Según el número de los hijos de Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El de los hijos de Israel",
+    "El de las estrellas del cielo",
+    "El de los reyes de la tierra",
+    "El de los montes de Canaán"
+   ]
+  },
+  {
+   "id": "DT32-D06",
+   "dif": "dificil",
+   "ref": "Dt 32:9",
+   "pregunta": "En el cántico de Moisés, ¿quién es la heredad que le tocó a Jehová?",
+   "explicacion": "Se dice al hablar de la porción de Jehová.",
+   "verificar": [
+    {
+     "ref": "32:9",
+     "contiene": [
+      "Jacob la heredad que le tocó"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jacob"
+   ],
+   "mostrar": "Jacob"
+  },
+  {
+   "id": "DT32-D07",
+   "dif": "dificil",
+   "ref": "Dt 32:11",
+   "pregunta": "En el cántico de Moisés, ¿sobre qué lleva el ave a sus pollos?",
+   "explicacion": "Antes los toma.",
+   "verificar": [
+    {
+     "ref": "32:11",
+     "contiene": [
+      "Los lleva sobre sus plumas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sobre sus plumas",
+    "Sobre su cabeza",
+    "Sobre su cola",
+    "Sobre sus garras"
+   ]
+  },
+  {
+   "id": "DT32-D08",
+   "dif": "dificil",
+   "ref": "Dt 32:13",
+   "pregunta": "En el cántico de Moisés, ¿qué chupó el pueblo del duro pedernal?",
+   "explicacion": "Jehová lo hizo subir sobre las alturas de la tierra.",
+   "verificar": [
+    {
+     "ref": "32:13",
+     "contiene": [
+      "Y aceite del duro pedernal"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "aceite",
+    "el aceite"
+   ],
+   "mostrar": "Aceite"
+  },
+  {
+   "id": "DT32-D09",
+   "dif": "dificil",
+   "ref": "Dt 32:14",
+   "pregunta": "En el cántico de Moisés, ¿de dónde eran los carneros que se nombran entre los alimentos del pueblo?",
+   "explicacion": "En la misma lista están los corderos y los machos cabríos.",
+   "verificar": [
+    {
+     "ref": "32:14",
+     "contiene": [
+      "Y carneros de Basán"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "basan",
+    "de basan"
+   ],
+   "mostrar": "De Basán"
+  },
+  {
+   "id": "DT32-D10",
+   "dif": "dificil",
+   "ref": "Dt 32:17",
+   "pregunta": "En el cántico de Moisés, ¿de dónde habían venido los nuevos dioses?",
+   "explicacion": "Los padres del pueblo no los habían temido.",
+   "verificar": [
+    {
+     "ref": "32:17",
+     "contiene": [
+      "A nuevos dioses venidos de cerca"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De cerca",
+    "De lejos",
+    "De Egipto",
+    "Del mar"
+   ]
+  },
+  {
+   "id": "DT32-D11",
+   "dif": "dificil",
+   "ref": "Dt 32:21",
+   "pregunta": "En el cántico de Moisés, ¿con qué dice Jehová que moverá a celos a los que lo provocaron?",
+   "explicacion": "Ellos lo habían provocado a ira con sus ídolos.",
+   "verificar": [
+    {
+     "ref": "32:21",
+     "contiene": [
+      "Yo también los moveré a celos con un pueblo que no es pueblo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con un pueblo que no es pueblo",
+    "Con un rey que no es rey",
+    "Con un altar que no es altar",
+    "Con un profeta que no es profeta"
+   ]
+  },
+  {
+   "id": "DT32-D12",
+   "dif": "dificil",
+   "ref": "Dt 32:23",
+   "pregunta": "En el cántico de Moisés, ¿qué dice Jehová que empleará además de amontonar males?",
+   "explicacion": "Lo dice de la generación que lo provocó.",
+   "verificar": [
+    {
+     "ref": "32:23",
+     "contiene": [
+      "Emplearé en ellos mis saetas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "saetas",
+    "sus saetas",
+    "las saetas",
+    "flechas",
+    "sus flechas",
+    "las flechas"
+   ],
+   "mostrar": "Sus saetas"
+  },
+  {
+   "id": "DT32-D13",
+   "dif": "dificil",
+   "ref": "Dt 32:27",
+   "pregunta": "En el cántico de Moisés, ¿qué podrían decir los adversarios si se envanecieran?",
+   "explicacion": "Negarían así que lo hubiera hecho Jehová.",
+   "verificar": [
+    {
+     "ref": "32:27",
+     "contiene": [
+      "Nuestra mano poderosa Ha hecho todo esto, y no Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que lo hizo todo su mano poderosa",
+    "Que lo hicieron todo sus dioses",
+    "Que Israel era un pueblo pequeño",
+    "Que la tierra ya era de ellos"
+   ]
+  },
+  {
+   "id": "DT32-D14",
+   "dif": "dificil",
+   "ref": "Dt 32:35",
+   "pregunta": "En el cántico de Moisés, ¿qué dice Jehová que es suyo, además de la venganza?",
+   "explicacion": "Dice que el día de la aflicción está cercano.",
+   "verificar": [
+    {
+     "ref": "32:35",
+     "contiene": [
+      "Mía es la venganza y la retribución"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "retribucion",
+    "la retribucion"
+   ],
+   "mostrar": "La retribución"
+  },
+  {
+   "id": "DT32-D15",
+   "dif": "dificil",
+   "ref": "Dt 32:35",
+   "pregunta": "En el cántico de Moisés, ¿qué parte del cuerpo resbalará a su tiempo?",
+   "explicacion": "Lo que les está preparado se apresura.",
+   "verificar": [
+    {
+     "ref": "32:35",
+     "contiene": [
+      "A su tiempo su pie resbalará"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "pie",
+    "el pie",
+    "su pie",
+    "los pies",
+    "sus pies"
+   ],
+   "mostrar": "El pie"
+  },
+  {
+   "id": "DT32-D16",
+   "dif": "dificil",
+   "ref": "Dt 32:40",
+   "pregunta": "En el cántico de Moisés, ¿qué alzará Jehová al decir que vive para siempre?",
+   "explicacion": "La alzará a los cielos.",
+   "verificar": [
+    {
+     "ref": "32:40",
+     "contiene": [
+      "yo alzaré a los cielos mi mano"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su mano",
+    "Su voz",
+    "Su trono",
+    "Su vara"
+   ]
+  },
+  {
+   "id": "DT32-D17",
+   "dif": "dificil",
+   "ref": "Dt 32:49",
+   "pregunta": "Jehová mandó a Moisés subir a un monte de la tierra de Moab. ¿Frente a qué ciudad estaba?",
+   "explicacion": "Desde allí debía mirar la tierra de Canaán.",
+   "verificar": [
+    {
+     "ref": "32:49",
+     "contiene": [
+      "situado en la tierra de Moab que está frente a Jericó"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jerico",
+    "a jerico",
+    "frente a jerico",
+    "la ciudad de jerico"
+   ],
+   "mostrar": "Jericó"
+  },
+  {
+   "id": "DT32-D18",
+   "dif": "dificil",
+   "ref": "Dt 32:50",
+   "pregunta": "¿En qué monte había muerto Aarón, según dijo Jehová a Moisés al anunciarle su muerte?",
+   "explicacion": "Jehová dijo que Aarón fue unido a su pueblo.",
+   "verificar": [
+    {
+     "ref": "32:50",
+     "contiene": [
+      "así como murió Aarón tu hermano en el monte Hor"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "hor",
+    "el hor",
+    "monte hor",
+    "el monte hor",
+    "en el monte hor",
+    "en hor",
+    "en el hor"
+   ],
+   "mostrar": "En el monte Hor"
+  },
+  {
+   "id": "DT32-D19",
+   "dif": "dificil",
+   "ref": "Dt 32:51",
+   "pregunta": "¿En qué desierto estaban las aguas de Meriba de Cades?",
+   "explicacion": "Jehová las nombró al hablar con Moisés.",
+   "verificar": [
+    {
+     "ref": "32:51",
+     "contiene": [
+      "en las aguas de Meriba de Cades, en el desierto de Zin"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "zin",
+    "de zin",
+    "el de zin",
+    "en el de zin",
+    "desierto de zin",
+    "el desierto de zin",
+    "en el desierto de zin"
+   ],
+   "mostrar": "En el de Zin"
+  }
+ ]
+}
