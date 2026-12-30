@@ -1,0 +1,586 @@
+{
+ "libro": "Josué",
+ "nivel": "Josué 14",
+ "titulo": "Caleb pide su heredad",
+ "capitulos": [
+  14
+ ],
+ "preguntas": [
+  {
+   "id": "JOS14-F01",
+   "dif": "facil",
+   "ref": "Jos 14:1",
+   "pregunta": "¿Qué sacerdote repartió la tierra de Canaán junto con Josué?",
+   "explicacion": "Se le nombra antes que a Josué.",
+   "verificar": [
+    {
+     "ref": "14:1",
+     "contiene": [
+      "lo cual les repartieron el sacerdote Eleazar, Josué hijo de Nun"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "eleazar",
+    "el sacerdote eleazar",
+    "sacerdote eleazar"
+   ],
+   "mostrar": "Eleazar"
+  },
+  {
+   "id": "JOS14-F02",
+   "dif": "facil",
+   "ref": "Jos 14:4",
+   "pregunta": "¿Qué dos tribus formaron los hijos de José?",
+   "explicacion": "Cada una se contó aparte.",
+   "verificar": [
+    {
+     "ref": "14:4",
+     "contiene": [
+      "los hijos de José fueron dos tribus, Manasés y Efraín"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "manases efrain",
+    "manases y efrain"
+   ],
+   "mostrar": "Manasés y Efraín",
+   "conjunto": true
+  },
+  {
+   "id": "JOS14-F03",
+   "dif": "facil",
+   "ref": "Jos 14:4",
+   "pregunta": "¿Qué se dio a los levitas en la tierra, en vez de una parte como a las demás tribus?",
+   "explicacion": "Allí tendrían dónde vivir.",
+   "verificar": [
+    {
+     "ref": "14:4",
+     "contiene": [
+      "no dieron parte a los levitas en la tierra sino ciudades en que morasen"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ciudades en que morasen",
+    "Campos que sembrasen",
+    "Viñas que labrasen",
+    "Montes que desmontasen"
+   ]
+  },
+  {
+   "id": "JOS14-F04",
+   "dif": "facil",
+   "ref": "Jos 14:6",
+   "pregunta": "¿En qué lugar estaba Josué cuando Caleb vino a hablarle?",
+   "explicacion": "Caleb no llegó solo.",
+   "verificar": [
+    {
+     "ref": "14:6",
+     "contiene": [
+      "vinieron a Josué en Gilgal"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "gilgal",
+    "en gilgal"
+   ],
+   "mostrar": "Gilgal"
+  },
+  {
+   "id": "JOS14-F05",
+   "dif": "facil",
+   "ref": "Jos 14:6",
+   "pregunta": "¿Los hijos de qué tribu vinieron a Josué cuando Caleb le habló?",
+   "explicacion": "Caleb tomó la palabra.",
+   "verificar": [
+    {
+     "ref": "14:6",
+     "contiene": [
+      "los hijos de Judá vinieron a Josué en Gilgal"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "juda",
+    "de juda",
+    "la de juda",
+    "la tribu de juda",
+    "tribu de juda"
+   ],
+   "mostrar": "Judá"
+  },
+  {
+   "id": "JOS14-F06",
+   "dif": "facil",
+   "ref": "Jos 14:6",
+   "pregunta": "¿Quién era el padre de Caleb?",
+   "explicacion": "A Caleb se le nombra varias veces como hijo suyo.",
+   "verificar": [
+    {
+     "ref": "14:6",
+     "contiene": [
+      "Caleb, hijo de Jefone cenezeo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jefone"
+   ],
+   "mostrar": "Jefone"
+  },
+  {
+   "id": "JOS14-F07",
+   "dif": "facil",
+   "ref": "Jos 14:7",
+   "pregunta": "¿Qué edad tenía Caleb cuando Moisés lo envió a reconocer la tierra?",
+   "explicacion": "Él mismo lo recordó ante Josué.",
+   "verificar": [
+    {
+     "ref": "14:7",
+     "contiene": [
+      "Yo era de edad de cuarenta años cuando Moisés siervo de Jehová me envió"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cuarenta",
+    "cuarenta anos",
+    "40",
+    "40 anos"
+   ],
+   "mostrar": "Cuarenta años"
+  },
+  {
+   "id": "JOS14-F08",
+   "dif": "facil",
+   "ref": "Jos 14:10",
+   "pregunta": "¿Qué edad tenía Caleb cuando pidió su heredad a Josué?",
+   "explicacion": "Dijo que Jehová lo había hecho vivir.",
+   "verificar": [
+    {
+     "ref": "14:10",
+     "contiene": [
+      "hoy soy de edad de ochenta y cinco años"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ochenta y cinco",
+    "ochenta y cinco anos",
+    "85",
+    "85 anos"
+   ],
+   "mostrar": "Ochenta y cinco años"
+  },
+  {
+   "id": "JOS14-F09",
+   "dif": "facil",
+   "ref": "Jos 14:11",
+   "pregunta": "¿Qué dijo Caleb a Josué acerca de su fuerza para la guerra?",
+   "explicacion": "También valía para salir y para entrar.",
+   "verificar": [
+    {
+     "ref": "14:11",
+     "contiene": [
+      "cual era mi fuerza entonces, tal es ahora mi fuerza para la guerra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que era igual que cuando Moisés lo envió",
+    "Que había menguado con el paso de los años",
+    "Que era mayor que la de sus hermanos",
+    "Que la recobraría al recibir su heredad"
+   ]
+  },
+  {
+   "id": "JOS14-F10",
+   "dif": "facil",
+   "ref": "Jos 14:12",
+   "pregunta": "¿Qué pidió Caleb a Josué que le diera?",
+   "explicacion": "Le recordó que Jehová había hablado de aquel lugar.",
+   "verificar": [
+    {
+     "ref": "14:12",
+     "contiene": [
+      "Dame, pues, ahora este monte, del cual habló Jehová aquel día"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un monte",
+    "Un valle",
+    "Un bosque",
+    "Una llanura"
+   ]
+  },
+  {
+   "id": "JOS14-F11",
+   "dif": "facil",
+   "ref": "Jos 14:12",
+   "pregunta": "¿Qué pueblo estaba en el lugar que Caleb pidió a Josué?",
+   "explicacion": "Josué ya había oído que estaban allí.",
+   "verificar": [
+    {
+     "ref": "14:12",
+     "contiene": [
+      "tú oíste en aquel día que los anaceos están allí"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los anaceos",
+    "Los filisteos",
+    "Los gabaonitas",
+    "Los amalecitas"
+   ]
+  },
+  {
+   "id": "JOS14-F12",
+   "dif": "facil",
+   "ref": "Jos 14:12",
+   "pregunta": "¿Qué esperaba hacer Caleb con los que vivían en el lugar que pidió?",
+   "explicacion": "Contaba con que Jehová estuviera con él.",
+   "verificar": [
+    {
+     "ref": "14:12",
+     "contiene": [
+      "Quizá Jehová estará conmigo, y los echaré"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Echarlos de allí",
+    "Cobrarles tributo",
+    "Hacer paz con ellos",
+    "Tomarlos por siervos"
+   ]
+  },
+  {
+   "id": "JOS14-F13",
+   "dif": "facil",
+   "ref": "Jos 14:13",
+   "pregunta": "¿Qué hizo Josué con Caleb al darle su heredad?",
+   "explicacion": "Atendió la petición de Caleb.",
+   "verificar": [
+    {
+     "ref": "14:13",
+     "contiene": [
+      "Josué entonces le bendijo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo bendijo",
+    "Lo ungió",
+    "Le tomó juramento",
+    "Le dio su espada"
+   ]
+  },
+  {
+   "id": "JOS14-F14",
+   "dif": "facil",
+   "ref": "Jos 14:13",
+   "pregunta": "¿Qué lugar dio Josué a Caleb por heredad?",
+   "explicacion": "Siguió siendo suyo «hasta hoy».",
+   "verificar": [
+    {
+     "ref": "14:13",
+     "contiene": [
+      "dio a Caleb hijo de Jefone a Hebrón por heredad"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "hebron",
+    "a hebron",
+    "la ciudad de hebron"
+   ],
+   "mostrar": "Hebrón"
+  },
+  {
+   "id": "JOS14-D01",
+   "dif": "dificil",
+   "ref": "Jos 14:1",
+   "pregunta": "¿Quiénes repartieron la tierra de Canaán junto con Josué y el sacerdote?",
+   "explicacion": "Representaban a los hijos de Israel.",
+   "verificar": [
+    {
+     "ref": "14:1",
+     "contiene": [
+      "los cabezas de los padres de las tribus de los hijos de Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los cabezas de los padres de las tribus",
+    "Los capitanes de la gente de guerra",
+    "Los oficiales que mandaban al pueblo",
+    "Los ancianos de las ciudades tomadas"
+   ]
+  },
+  {
+   "id": "JOS14-D02",
+   "dif": "dificil",
+   "ref": "Jos 14:4",
+   "pregunta": "¿Para qué eran los ejidos que se dieron a los levitas?",
+   "explicacion": "Los levitas no recibieron una parte de la tierra.",
+   "verificar": [
+    {
+     "ref": "14:4",
+     "contiene": [
+      "con los ejidos de ellas para sus ganados y rebaños"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para sus ganados y rebaños",
+    "Para sus viñas y olivares",
+    "Para sus tiendas y carros",
+    "Para sus altares y ofrendas"
+   ]
+  },
+  {
+   "id": "JOS14-D03",
+   "dif": "dificil",
+   "ref": "Jos 14:6",
+   "pregunta": "¿En qué lugar habló Jehová a Moisés acerca de Caleb y de Josué?",
+   "explicacion": "Caleb se lo recordó a Josué.",
+   "verificar": [
+    {
+     "ref": "14:6",
+     "contiene": [
+      "lo que Jehová dijo a Moisés, varón de Dios, en Cades-barnea"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cades barnea",
+    "en cades barnea",
+    "cades",
+    "en cades"
+   ],
+   "mostrar": "Cades-barnea"
+  },
+  {
+   "id": "JOS14-D04",
+   "dif": "dificil",
+   "ref": "Jos 14:6",
+   "pregunta": "¿Cómo llamó Caleb a Moisés, además de «siervo de Jehová»?",
+   "explicacion": "Lo dijo al hablar con Josué.",
+   "verificar": [
+    {
+     "ref": "14:6",
+     "contiene": [
+      "lo que Jehová dijo a Moisés, varón de Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Varón de Dios",
+    "Príncipe de Israel",
+    "Pastor del pueblo",
+    "Profeta de Jehová"
+   ]
+  },
+  {
+   "id": "JOS14-D05",
+   "dif": "dificil",
+   "ref": "Jos 14:6",
+   "pregunta": "¿Con cuál de estos gentilicios se nombra a Caleb?",
+   "explicacion": "Se repite al contar que Caleb recibió su heredad.",
+   "verificar": [
+    {
+     "ref": "14:6",
+     "contiene": [
+      "Caleb, hijo de Jefone cenezeo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cenezeo",
+    "Gesureo",
+    "Maacateo",
+    "Arquita"
+   ]
+  },
+  {
+   "id": "JOS14-D06",
+   "dif": "dificil",
+   "ref": "Jos 14:7",
+   "pregunta": "¿Cómo dijo Caleb que trajo a Moisés las noticias de la tierra?",
+   "explicacion": "Lo contó a Josué muchos años después.",
+   "verificar": [
+    {
+     "ref": "14:7",
+     "contiene": [
+      "yo le traje noticias como lo sentía en mi corazón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como lo sentía en su corazón",
+    "Como lo oyó de los moradores",
+    "Como lo acordó con los demás",
+    "Como lo vio en un sueño"
+   ]
+  },
+  {
+   "id": "JOS14-D07",
+   "dif": "dificil",
+   "ref": "Jos 14:8",
+   "pregunta": "¿Qué hicieron con el pueblo los hermanos que subieron con Caleb a reconocer la tierra?",
+   "explicacion": "Caleb contó que él no actuó como ellos.",
+   "verificar": [
+    {
+     "ref": "14:8",
+     "contiene": [
+      "hicieron desfallecer el corazón del pueblo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo hicieron desfallecer",
+    "Lo animaron a pelear",
+    "Lo dividieron en bandos",
+    "Lo llevaron a otro camino"
+   ]
+  },
+  {
+   "id": "JOS14-D08",
+   "dif": "dificil",
+   "ref": "Jos 14:9",
+   "pregunta": "¿Qué tierra juró Moisés que sería para Caleb?",
+   "explicacion": "Caleb repitió ante Josué aquel juramento.",
+   "verificar": [
+    {
+     "ref": "14:9",
+     "contiene": [
+      "Ciertamente la tierra que holló tu pie será para ti"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La que holló su pie",
+    "La que ganara su espada",
+    "La que vieron sus ojos",
+    "La que le tocara en suerte"
+   ]
+  },
+  {
+   "id": "JOS14-D09",
+   "dif": "dificil",
+   "ref": "Jos 14:9",
+   "pregunta": "¿Para quiénes sería también en herencia perpetua la tierra que Moisés prometió a Caleb?",
+   "explicacion": "Moisés lo afirmó con juramento.",
+   "verificar": [
+    {
+     "ref": "14:9",
+     "contiene": [
+      "será para ti, y para tus hijos en herencia perpetua"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sus hijos",
+    "para sus hijos",
+    "los hijos de caleb",
+    "para los hijos de caleb",
+    "hijos",
+    "los hijos"
+   ],
+   "mostrar": "Para sus hijos"
+  },
+  {
+   "id": "JOS14-D10",
+   "dif": "dificil",
+   "ref": "Jos 14:10",
+   "pregunta": "¿Cuántos años habían pasado, según Caleb, desde que Jehová habló de él a Moisés?",
+   "explicacion": "En aquel tiempo Israel andaba por el desierto.",
+   "verificar": [
+    {
+     "ref": "14:10",
+     "contiene": [
+      "Jehová me ha hecho vivir, como él dijo, estos cuarenta y cinco años"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cuarenta y cinco",
+    "cuarenta y cinco anos",
+    "45",
+    "45 anos"
+   ],
+   "mostrar": "Cuarenta y cinco años"
+  },
+  {
+   "id": "JOS14-D11",
+   "dif": "dificil",
+   "ref": "Jos 14:12",
+   "pregunta": "¿Cómo eran las ciudades del lugar que Caleb pidió a Josué?",
+   "explicacion": "Caleb lo sabía al hacer su petición.",
+   "verificar": [
+    {
+     "ref": "14:12",
+     "contiene": [
+      "que hay ciudades grandes y fortificadas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Grandes y fortificadas",
+    "Pequeñas y apartadas",
+    "Antiguas y asoladas",
+    "Ricas y sin muros"
+   ]
+  },
+  {
+   "id": "JOS14-D12",
+   "dif": "dificil",
+   "ref": "Jos 14:15",
+   "pregunta": "¿Qué nombre tenía antes la ciudad que Caleb recibió por heredad?",
+   "explicacion": "El nombre recordaba a un hombre grande de aquel lugar.",
+   "verificar": [
+    {
+     "ref": "14:15",
+     "contiene": [
+      "el nombre de Hebrón fue antes Quiriat-arba"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "quiriat arba"
+   ],
+   "mostrar": "Quiriat-arba"
+  }
+ ]
+}

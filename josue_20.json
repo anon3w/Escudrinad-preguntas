@@ -1,0 +1,381 @@
+{
+ "libro": "Josué",
+ "nivel": "Josué 20",
+ "titulo": "Ciudades de refugio",
+ "capitulos": [
+  20
+ ],
+ "preguntas": [
+  {
+   "id": "JOS20-F01",
+   "dif": "facil",
+   "ref": "Jos 20:3",
+   "pregunta": "¿Quién podía acogerse a las ciudades de refugio?",
+   "explicacion": "No debía haberlo hecho a sabiendas.",
+   "verificar": [
+    {
+     "ref": "20:3",
+     "contiene": [
+      "se acoja allí el homicida que matare a alguno por accidente"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El que matara a alguien por accidente",
+    "El que no pudiera pagar una deuda",
+    "El siervo que huyera de su señor",
+    "El que hubiera hurtado un buey"
+   ]
+  },
+  {
+   "id": "JOS20-F02",
+   "dif": "facil",
+   "ref": "Jos 20:3",
+   "pregunta": "¿Contra quién servían de refugio las ciudades señaladas?",
+   "explicacion": "Podía ir siguiendo al que huía.",
+   "verificar": [
+    {
+     "ref": "20:3",
+     "contiene": [
+      "os servirán de refugio contra el vengador de la sangre"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "vengador de la sangre",
+    "el vengador de la sangre",
+    "contra el vengador de la sangre",
+    "vengador",
+    "el vengador",
+    "contra el vengador"
+   ],
+   "mostrar": "El vengador de la sangre"
+  },
+  {
+   "id": "JOS20-F03",
+   "dif": "facil",
+   "ref": "Jos 20:4",
+   "pregunta": "¿En qué parte de la ciudad de refugio debía presentarse el que se acogía a ella?",
+   "explicacion": "Era lo primero que hacía al llegar.",
+   "verificar": [
+    {
+     "ref": "20:4",
+     "contiene": [
+      "se presentará a la puerta de la ciudad"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "puerta",
+    "la puerta",
+    "a la puerta",
+    "en la puerta",
+    "puerta de la ciudad",
+    "la puerta de la ciudad",
+    "a la puerta de la ciudad",
+    "en la puerta de la ciudad"
+   ],
+   "mostrar": "A la puerta"
+  },
+  {
+   "id": "JOS20-F04",
+   "dif": "facil",
+   "ref": "Jos 20:4",
+   "pregunta": "¿Quiénes debían oír las razones del que llegaba a una ciudad de refugio?",
+   "explicacion": "Ellos lo recibirían consigo.",
+   "verificar": [
+    {
+     "ref": "20:4",
+     "contiene": [
+      "expondrá sus razones en oídos de los ancianos de aquella ciudad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los ancianos",
+    "Los levitas",
+    "Los porteros",
+    "Los capitanes"
+   ]
+  },
+  {
+   "id": "JOS20-F05",
+   "dif": "facil",
+   "ref": "Jos 20:6",
+   "pregunta": "¿Hasta la muerte de quién quedaría en la ciudad de refugio el que se acogía a ella?",
+   "explicacion": "Se refiere al que lo fuera en aquel tiempo.",
+   "verificar": [
+    {
+     "ref": "20:6",
+     "contiene": [
+      "hasta la muerte del que fuere sumo sacerdote en aquel tiempo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sumo sacerdote",
+    "el sumo sacerdote",
+    "del sumo sacerdote",
+    "la del sumo sacerdote"
+   ],
+   "mostrar": "El sumo sacerdote"
+  },
+  {
+   "id": "JOS20-F06",
+   "dif": "facil",
+   "ref": "Jos 20:7",
+   "pregunta": "¿Qué ciudad de refugio se señaló en el monte de Judá?",
+   "explicacion": "El texto da los dos nombres de la ciudad.",
+   "verificar": [
+    {
+     "ref": "20:7",
+     "contiene": [
+      "Quiriat-arba (que es Hebrón) en el monte de Judá"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "hebron",
+    "quiriat arba",
+    "quiriat arba",
+    "quiriat arba que es hebron",
+    "quiriat arba que es hebron",
+    "quiriat arba hebron",
+    "quiriat arba hebron"
+   ],
+   "mostrar": "Quiriat-arba (Hebrón)"
+  },
+  {
+   "id": "JOS20-F07",
+   "dif": "facil",
+   "ref": "Jos 20:9",
+   "pregunta": "¿Para quién eran las ciudades de refugio, además de para los hijos de Israel?",
+   "explicacion": "Se trata del que morase entre ellos.",
+   "verificar": [
+    {
+     "ref": "20:9",
+     "contiene": [
+      "para el extranjero que morase entre ellos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "extranjero",
+    "el extranjero",
+    "para el extranjero",
+    "extranjeros",
+    "los extranjeros",
+    "para los extranjeros"
+   ],
+   "mostrar": "El extranjero"
+  },
+  {
+   "id": "JOS20-D01",
+   "dif": "dificil",
+   "ref": "Jos 20:4",
+   "pregunta": "¿Qué recibía dentro de la ciudad de refugio el que se acogía a ella?",
+   "explicacion": "Se quedaba a vivir con los de allí.",
+   "verificar": [
+    {
+     "ref": "20:4",
+     "contiene": [
+      "le darán lugar para que habite con ellos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lugar para habitar",
+    "Tierra para sembrar",
+    "Vestidos para mudarse",
+    "Dinero para el camino"
+   ]
+  },
+  {
+   "id": "JOS20-D02",
+   "dif": "dificil",
+   "ref": "Jos 20:5",
+   "pregunta": "¿Qué no había tenido antes con su prójimo el que era protegido en la ciudad de refugio?",
+   "explicacion": "Era una razón para no entregarlo.",
+   "verificar": [
+    {
+     "ref": "20:5",
+     "contiene": [
+      "no tuvo con él ninguna enemistad antes"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "enemistad",
+    "ninguna enemistad",
+    "una enemistad"
+   ],
+   "mostrar": "Enemistad"
+  },
+  {
+   "id": "JOS20-D03",
+   "dif": "dificil",
+   "ref": "Jos 20:6",
+   "pregunta": "¿Delante de quién debía comparecer en juicio el acogido a una ciudad de refugio?",
+   "explicacion": "Mientras tanto se quedaba en la ciudad.",
+   "verificar": [
+    {
+     "ref": "20:6",
+     "contiene": [
+      "hasta que comparezca en juicio delante de la congregación"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La congregación",
+    "Los levitas del santuario",
+    "El rey de la ciudad",
+    "El príncipe de su tribu"
+   ]
+  },
+  {
+   "id": "JOS20-D04",
+   "dif": "dificil",
+   "ref": "Jos 20:6",
+   "pregunta": "¿Adónde podía ir el acogido cuando se cumplía su tiempo en la ciudad de refugio?",
+   "explicacion": "Terminaba así su estancia obligada.",
+   "verificar": [
+    {
+     "ref": "20:6",
+     "contiene": [
+      "podrá volver a su ciudad y a su casa y a la ciudad de donde huyó"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A su casa y a la ciudad de donde huyó",
+    "A una ciudad de los levitas",
+    "Al otro lado del Jordán",
+    "A otra de las ciudades de refugio"
+   ]
+  },
+  {
+   "id": "JOS20-D05",
+   "dif": "dificil",
+   "ref": "Jos 20:7",
+   "pregunta": "¿Qué ciudad de refugio se señaló en el monte de Neftalí?",
+   "explicacion": "Estaba en Galilea.",
+   "verificar": [
+    {
+     "ref": "20:7",
+     "contiene": [
+      "señalaron a Cedes en Galilea, en el monte de Neftalí"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cedes",
+    "cedes en galilea",
+    "cedes de galilea"
+   ],
+   "mostrar": "Cedes"
+  },
+  {
+   "id": "JOS20-D06",
+   "dif": "dificil",
+   "ref": "Jos 20:7",
+   "pregunta": "¿En qué monte estaba Siquem, una de las ciudades de refugio?",
+   "explicacion": "Era una de las que no estaban al otro lado del Jordán.",
+   "verificar": [
+    {
+     "ref": "20:7",
+     "contiene": [
+      "Siquem en el monte de Efraín"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El monte de Efraín",
+    "El monte de Galaad",
+    "El monte de Seir",
+    "El monte Carmelo"
+   ]
+  },
+  {
+   "id": "JOS20-D07",
+   "dif": "dificil",
+   "ref": "Jos 20:8",
+   "pregunta": "¿Qué ciudad de refugio se señaló en el desierto, en la llanura de la tribu de Rubén?",
+   "explicacion": "Estaba al oriente de Jericó.",
+   "verificar": [
+    {
+     "ref": "20:8",
+     "contiene": [
+      "señalaron a Beser en el desierto, en la llanura de la tribu de Rubén"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Beser",
+    "Hesbón",
+    "Dibón",
+    "Medeba"
+   ]
+  },
+  {
+   "id": "JOS20-D08",
+   "dif": "dificil",
+   "ref": "Jos 20:8",
+   "pregunta": "¿De qué tribu era Ramot en Galaad, señalada como ciudad de refugio?",
+   "explicacion": "Estaba al otro lado del Jordán.",
+   "verificar": [
+    {
+     "ref": "20:8",
+     "contiene": [
+      "Ramot en Galaad de la tribu de Gad"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "gad",
+    "de gad",
+    "la de gad",
+    "la tribu de gad",
+    "de la tribu de gad",
+    "tribu de gad"
+   ],
+   "mostrar": "De la tribu de Gad"
+  },
+  {
+   "id": "JOS20-D09",
+   "dif": "dificil",
+   "ref": "Jos 20:8",
+   "pregunta": "¿En qué región estaba Golán, ciudad de refugio de la tribu de Manasés?",
+   "explicacion": "Estaba al otro lado del Jordán.",
+   "verificar": [
+    {
+     "ref": "20:8",
+     "contiene": [
+      "Golán en Basán de la tribu de Manasés"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "basan",
+    "en basan",
+    "la region de basan"
+   ],
+   "mostrar": "En Basán"
+  }
+ ]
+}

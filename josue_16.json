@@ -1,0 +1,325 @@
+{
+ "libro": "Josué",
+ "nivel": "Josué 16",
+ "titulo": "El territorio de Efraín",
+ "capitulos": [
+  16
+ ],
+ "preguntas": [
+  {
+   "id": "JOS16-F01",
+   "dif": "facil",
+   "ref": "Jos 16:1",
+   "pregunta": "¿Desde el Jordán de qué ciudad comenzaba la tierra que tocó a los hijos de José?",
+   "explicacion": "La tierra les tocó en suerte.",
+   "verificar": [
+    {
+     "ref": "16:1",
+     "contiene": [
+      "a los hijos de José desde el Jordán de Jericó"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jerico",
+    "de jerico"
+   ],
+   "mostrar": "Jericó"
+  },
+  {
+   "id": "JOS16-F02",
+   "dif": "facil",
+   "ref": "Jos 16:1",
+   "pregunta": "¿Por las montañas de qué lugar subía el desierto que limitaba con los hijos de José?",
+   "explicacion": "De allí continuaba el límite.",
+   "verificar": [
+    {
+     "ref": "16:1",
+     "contiene": [
+      "hacia el desierto que sube de Jericó por las montañas de Bet-el"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "bet el",
+    "de bet el",
+    "betel",
+    "de betel"
+   ],
+   "mostrar": "Bet-el"
+  },
+  {
+   "id": "JOS16-F03",
+   "dif": "facil",
+   "ref": "Jos 16:3",
+   "pregunta": "¿Adónde salía por el occidente el límite de los hijos de José?",
+   "explicacion": "Era el final de aquel lado.",
+   "verificar": [
+    {
+     "ref": "16:3",
+     "contiene": [
+      "hacia el occidente al territorio de los jafletitas, hasta el límite de Bet-horón la de abajo, y hasta Gezer; y sale al mar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al mar",
+    "Al Jordán",
+    "Al desierto",
+    "Al Neguev"
+   ]
+  },
+  {
+   "id": "JOS16-F04",
+   "dif": "facil",
+   "ref": "Jos 16:9",
+   "pregunta": "¿En medio de la heredad de qué tribu tuvo Efraín ciudades apartadas?",
+   "explicacion": "Eran ciudades con sus aldeas.",
+   "verificar": [
+    {
+     "ref": "16:9",
+     "contiene": [
+      "para los hijos de Efraín en medio de la heredad de los hijos de Manasés"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "manases",
+    "de manases",
+    "la de manases",
+    "la tribu de manases"
+   ],
+   "mostrar": "Manasés"
+  },
+  {
+   "id": "JOS16-F05",
+   "dif": "facil",
+   "ref": "Jos 16:10",
+   "pregunta": "¿A qué pueblo no arrojaron de su territorio los hijos de Efraín?",
+   "explicacion": "Siguió viviendo entre ellos.",
+   "verificar": [
+    {
+     "ref": "16:10",
+     "contiene": [
+      "Pero no arrojaron al cananeo que habitaba en Gezer"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cananeo",
+    "al cananeo",
+    "el cananeo",
+    "cananeos",
+    "los cananeos",
+    "a los cananeos"
+   ],
+   "mostrar": "Al cananeo"
+  },
+  {
+   "id": "JOS16-F06",
+   "dif": "facil",
+   "ref": "Jos 16:10",
+   "pregunta": "¿De qué ciudad no arrojaron los hijos de Efraín a sus habitantes?",
+   "explicacion": "Aquella gente permaneció allí «hasta hoy».",
+   "verificar": [
+    {
+     "ref": "16:10",
+     "contiene": [
+      "no arrojaron al cananeo que habitaba en Gezer"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Gezer",
+    "Jericó",
+    "Luz",
+    "Tapúa"
+   ]
+  },
+  {
+   "id": "JOS16-F07",
+   "dif": "facil",
+   "ref": "Jos 16:10",
+   "pregunta": "¿Qué fue de la gente que los hijos de Efraín no arrojaron de su territorio?",
+   "explicacion": "Vivió en medio de Efraín.",
+   "verificar": [
+    {
+     "ref": "16:10",
+     "contiene": [
+      "quedó el cananeo en medio de Efraín, hasta hoy, y fue tributario"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Quedó y fue tributaria",
+    "Huyó y se fue a Egipto",
+    "Quedó y tomó las armas",
+    "Salió y fundó otra ciudad"
+   ]
+  },
+  {
+   "id": "JOS16-D01",
+   "dif": "dificil",
+   "ref": "Jos 16:2",
+   "pregunta": "¿A lo largo del territorio de qué gente pasaba el límite de los hijos de José después de salir a Luz?",
+   "explicacion": "El límite continuaba después hacia el occidente.",
+   "verificar": [
+    {
+     "ref": "16:2",
+     "contiene": [
+      "sale a Luz, y pasa a lo largo del territorio de los arquitas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los arquitas",
+    "Los jafletitas",
+    "Los gesureos",
+    "Los giblitas"
+   ]
+  },
+  {
+   "id": "JOS16-D02",
+   "dif": "dificil",
+   "ref": "Jos 16:3",
+   "pregunta": "¿Al territorio de qué gente bajaba hacia el occidente el límite de los hijos de José?",
+   "explicacion": "Seguía luego hasta Bet-horón la de abajo.",
+   "verificar": [
+    {
+     "ref": "16:3",
+     "contiene": [
+      "baja hacia el occidente al territorio de los jafletitas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los jafletitas",
+    "Los arquitas",
+    "Los maacateos",
+    "Los cenezeos"
+   ]
+  },
+  {
+   "id": "JOS16-D03",
+   "dif": "dificil",
+   "ref": "Jos 16:5",
+   "pregunta": "¿Desde qué lugar iba el límite oriental de Efraín hasta Bet-horón la de arriba?",
+   "explicacion": "Era el lado del oriente de su heredad.",
+   "verificar": [
+    {
+     "ref": "16:5",
+     "contiene": [
+      "fue desde Atarot-adar hasta Bet-horón la de arriba"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Atarot-adar",
+    "Micmetat",
+    "Gezer",
+    "Tapúa"
+   ]
+  },
+  {
+   "id": "JOS16-D04",
+   "dif": "dificil",
+   "ref": "Jos 16:6",
+   "pregunta": "¿Hasta qué lugar llegaba por el norte el límite de Efraín?",
+   "explicacion": "Desde allí daba vuelta hacia el oriente.",
+   "verificar": [
+    {
+     "ref": "16:6",
+     "contiene": [
+      "y hasta Micmetat al norte"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Micmetat",
+    "Gezer",
+    "Naarat",
+    "Bet-el"
+   ]
+  },
+  {
+   "id": "JOS16-D05",
+   "dif": "dificil",
+   "ref": "Jos 16:6",
+   "pregunta": "¿Hasta dónde daba vuelta hacia el oriente el límite de Efraín, antes de pasar a Janoa?",
+   "explicacion": "Janoa era el punto siguiente.",
+   "verificar": [
+    {
+     "ref": "16:6",
+     "contiene": [
+      "da vuelta hacia el oriente hasta Taanat-silo, y de aquí pasa a Janoa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Taanat-silo",
+    "Atarot-adar",
+    "Bet-horón",
+    "Tapúa"
+   ]
+  },
+  {
+   "id": "JOS16-D06",
+   "dif": "dificil",
+   "ref": "Jos 16:7",
+   "pregunta": "¿A qué dos lugares descendía desde Janoa el límite de Efraín?",
+   "explicacion": "Después el límite salía al Jordán.",
+   "verificar": [
+    {
+     "ref": "16:7",
+     "contiene": [
+      "De Janoa desciende a Atarot y a Naarat"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Atarot y Naarat",
+    "Gezer y Luz",
+    "Tapúa y Micmetat",
+    "Bet-el y Bet-horón"
+   ]
+  },
+  {
+   "id": "JOS16-D07",
+   "dif": "dificil",
+   "ref": "Jos 16:8",
+   "pregunta": "¿A qué arroyo iba desde Tapúa el límite de Efraín?",
+   "explicacion": "El límite se volvía hacia el mar.",
+   "verificar": [
+    {
+     "ref": "16:8",
+     "contiene": [
+      "Y de Tapúa se vuelve hacia el mar, al arroyo de Caná"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cana",
+    "al de cana",
+    "de cana",
+    "arroyo de cana",
+    "al arroyo de cana",
+    "el arroyo de cana"
+   ],
+   "mostrar": "Al arroyo de Caná"
+  }
+ ]
+}

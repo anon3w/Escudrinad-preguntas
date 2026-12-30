@@ -1,0 +1,465 @@
+{
+ "libro": "Josué",
+ "nivel": "Josué 19",
+ "titulo": "Las heredades de las demás tribus",
+ "capitulos": [
+  19
+ ],
+ "preguntas": [
+  {
+   "id": "JOS19-F01",
+   "dif": "facil",
+   "ref": "Jos 19:1",
+   "pregunta": "¿A qué tribu tocó la segunda suerte?",
+   "explicacion": "Se dio conforme a sus familias.",
+   "verificar": [
+    {
+     "ref": "19:1",
+     "contiene": [
+      "La segunda suerte tocó a Simeón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Simeón",
+    "Neftalí",
+    "Isacar",
+    "Aser"
+   ]
+  },
+  {
+   "id": "JOS19-F02",
+   "dif": "facil",
+   "ref": "Jos 19:1",
+   "pregunta": "¿En medio de la heredad de qué tribu tuvieron la suya los hijos de Simeón?",
+   "explicacion": "De la suerte de esa tribu se sacó la de Simeón.",
+   "verificar": [
+    {
+     "ref": "19:1",
+     "contiene": [
+      "su heredad fue en medio de la heredad de los hijos de Judá"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "juda",
+    "la de juda",
+    "la tribu de juda",
+    "tribu de juda",
+    "de juda"
+   ],
+   "mostrar": "Judá"
+  },
+  {
+   "id": "JOS19-F03",
+   "dif": "facil",
+   "ref": "Jos 19:2",
+   "pregunta": "¿Cuál de estas ciudades tuvo Simeón en su heredad?",
+   "explicacion": "Encabeza la lista de sus ciudades.",
+   "verificar": [
+    {
+     "ref": "19:2",
+     "contiene": [
+      "tuvieron en su heredad a Beerseba"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Beerseba",
+    "Jericó",
+    "Siquem",
+    "Gabaón"
+   ]
+  },
+  {
+   "id": "JOS19-F04",
+   "dif": "facil",
+   "ref": "Jos 19:9",
+   "pregunta": "¿Por qué recibió Simeón su heredad dentro de la de otra tribu?",
+   "explicacion": "A la otra tribu le sobraba territorio.",
+   "verificar": [
+    {
+     "ref": "19:9",
+     "contiene": [
+      "la parte de los hijos de Judá era excesiva para ellos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque la parte de la otra era excesiva",
+    "Porque Simeón llegó tarde al reparto",
+    "Porque las dos tribus hicieron un pacto",
+    "Porque Simeón se lo pidió a Josué"
+   ]
+  },
+  {
+   "id": "JOS19-F05",
+   "dif": "facil",
+   "ref": "Jos 19:40",
+   "pregunta": "¿Qué número de suerte correspondió a la tribu de Dan?",
+   "explicacion": "Se dio conforme a sus familias.",
+   "verificar": [
+    {
+     "ref": "19:40",
+     "contiene": [
+      "La séptima suerte correspondió a la tribu de los hijos de Dan"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "septima",
+    "la septima",
+    "7",
+    "la 7",
+    "siete",
+    "el siete",
+    "septima suerte",
+    "la septima suerte"
+   ],
+   "mostrar": "La séptima"
+  },
+  {
+   "id": "JOS19-F06",
+   "dif": "facil",
+   "ref": "Jos 19:47",
+   "pregunta": "¿Qué les pasó a los hijos de Dan con su heredad?",
+   "explicacion": "Por eso subieron a combatir.",
+   "verificar": [
+    {
+     "ref": "19:47",
+     "contiene": [
+      "Y les faltó territorio a los hijos de Dan"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Les faltó territorio",
+    "Se la disputó Judá",
+    "Les faltó agua",
+    "Se la quitó Moab"
+   ]
+  },
+  {
+   "id": "JOS19-F07",
+   "dif": "facil",
+   "ref": "Jos 19:47",
+   "pregunta": "¿Qué ciudad combatieron y tomaron los hijos de Dan?",
+   "explicacion": "Después habitaron en ella.",
+   "verificar": [
+    {
+     "ref": "19:47",
+     "contiene": [
+      "subieron los hijos de Dan y combatieron a Lesem"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "lesem",
+    "a lesem",
+    "la ciudad de lesem"
+   ],
+   "mostrar": "Lesem"
+  },
+  {
+   "id": "JOS19-F08",
+   "dif": "facil",
+   "ref": "Jos 19:49",
+   "pregunta": "¿Cuándo dieron su heredad a Josué?",
+   "explicacion": "Las tribus recibieron antes la suya.",
+   "verificar": [
+    {
+     "ref": "19:49",
+     "contiene": [
+      "después que acabaron de repartir la tierra en heredad",
+      "dieron los hijos de Israel heredad a Josué"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al acabar de repartir la tierra",
+    "Antes de la primera suerte",
+    "Al tomar la ciudad de Hazor",
+    "El día que pasaron el Jordán"
+   ]
+  },
+  {
+   "id": "JOS19-F09",
+   "dif": "facil",
+   "ref": "Jos 19:50",
+   "pregunta": "¿Qué ciudad pidió Josué para sí?",
+   "explicacion": "Se la dieron según la palabra de Jehová.",
+   "verificar": [
+    {
+     "ref": "19:50",
+     "contiene": [
+      "le dieron la ciudad que él pidió, Timnat-sera"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "timnat sera",
+    "timnat sera",
+    "timnatsera"
+   ],
+   "mostrar": "Timnat-sera"
+  },
+  {
+   "id": "JOS19-F10",
+   "dif": "facil",
+   "ref": "Jos 19:50",
+   "pregunta": "¿Qué hizo Josué con la ciudad que le dieron?",
+   "explicacion": "Era la que él había pedido.",
+   "verificar": [
+    {
+     "ref": "19:50",
+     "contiene": [
+      "él reedificó la ciudad y habitó en ella"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La reedificó y habitó en ella",
+    "La cedió a los levitas",
+    "La cambió por la de Hebrón",
+    "La repartió entre sus hijos"
+   ]
+  },
+  {
+   "id": "JOS19-D01",
+   "dif": "dificil",
+   "ref": "Jos 19:8",
+   "pregunta": "¿Qué otro nombre tenía Baalat-beer, hasta donde llegaban las aldeas de Simeón?",
+   "explicacion": "Las aldeas estaban alrededor de sus ciudades.",
+   "verificar": [
+    {
+     "ref": "19:8",
+     "contiene": [
+      "Baalat-beer, que es Ramat del Neguev"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ramat del Neguev",
+    "Hazor la nueva",
+    "Bet-horón la de abajo",
+    "Quiriat-sefer"
+   ]
+  },
+  {
+   "id": "JOS19-D02",
+   "dif": "dificil",
+   "ref": "Jos 19:10",
+   "pregunta": "¿A qué tribu tocó la tercera suerte?",
+   "explicacion": "Su territorio fue hasta Sarid.",
+   "verificar": [
+    {
+     "ref": "19:10",
+     "contiene": [
+      "La tercera suerte tocó a los hijos de Zabulón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "zabulon",
+    "a zabulon",
+    "la de zabulon",
+    "la tribu de zabulon",
+    "tribu de zabulon"
+   ],
+   "mostrar": "Zabulón"
+  },
+  {
+   "id": "JOS19-D03",
+   "dif": "dificil",
+   "ref": "Jos 19:24",
+   "pregunta": "¿Qué suerte correspondió a la tribu de Aser?",
+   "explicacion": "Se dio conforme a sus familias.",
+   "verificar": [
+    {
+     "ref": "19:24",
+     "contiene": [
+      "La quinta suerte correspondió a la tribu de los hijos de Aser"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La quinta",
+    "La cuarta",
+    "La sexta",
+    "La primera"
+   ]
+  },
+  {
+   "id": "JOS19-D04",
+   "dif": "dificil",
+   "ref": "Jos 19:29",
+   "pregunta": "¿Qué ciudad fortificada se nombra en el límite de la tribu de Aser?",
+   "explicacion": "Después el límite giraba hacia Hosa.",
+   "verificar": [
+    {
+     "ref": "19:29",
+     "contiene": [
+      "hasta la ciudad fortificada de Tiro"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tiro",
+    "la ciudad de tiro"
+   ],
+   "mostrar": "Tiro"
+  },
+  {
+   "id": "JOS19-D05",
+   "dif": "dificil",
+   "ref": "Jos 19:34",
+   "pregunta": "¿Con qué tribu confinaba Neftalí al occidente?",
+   "explicacion": "Al sur llegaba hasta Zabulón.",
+   "verificar": [
+    {
+     "ref": "19:34",
+     "contiene": [
+      "al occidente confinaba con Aser"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "aser",
+    "con aser",
+    "la de aser",
+    "la tribu de aser",
+    "con la tribu de aser",
+    "tribu de aser"
+   ],
+   "mostrar": "Aser"
+  },
+  {
+   "id": "JOS19-D06",
+   "dif": "dificil",
+   "ref": "Jos 19:47",
+   "pregunta": "¿Cómo hirieron los hijos de Dan a la ciudad que tomaron?",
+   "explicacion": "Luego tomaron posesión de ella.",
+   "verificar": [
+    {
+     "ref": "19:47",
+     "contiene": [
+      "tomándola la hirieron a filo de espada"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A filo de espada",
+    "Con piedras de honda",
+    "Con fuego",
+    "Con saetas"
+   ]
+  },
+  {
+   "id": "JOS19-D07",
+   "dif": "dificil",
+   "ref": "Jos 19:47",
+   "pregunta": "¿De quién era el nombre que los hijos de Dan pusieron a la ciudad que tomaron?",
+   "explicacion": "Le cambiaron el nombre que tenía.",
+   "verificar": [
+    {
+     "ref": "19:47",
+     "contiene": [
+      "llamaron a Lesem, Dan, del nombre de Dan su padre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De su padre",
+    "De su capitán",
+    "De su madre",
+    "De su hermano"
+   ]
+  },
+  {
+   "id": "JOS19-D08",
+   "dif": "dificil",
+   "ref": "Jos 19:49",
+   "pregunta": "¿Quiénes dieron a Josué su heredad?",
+   "explicacion": "La tuvo en medio de ellos.",
+   "verificar": [
+    {
+     "ref": "19:49",
+     "contiene": [
+      "dieron los hijos de Israel heredad a Josué hijo de Nun"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los hijos de Israel",
+    "Los hijos de Leví",
+    "Los ancianos de Judá",
+    "Los reyes de Canaán"
+   ]
+  },
+  {
+   "id": "JOS19-D09",
+   "dif": "dificil",
+   "ref": "Jos 19:50",
+   "pregunta": "¿En qué monte estaba la ciudad que pidió Josué?",
+   "explicacion": "Allí se quedó a vivir.",
+   "verificar": [
+    {
+     "ref": "19:50",
+     "contiene": [
+      "Timnat-sera, en el monte de Efraín"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "efrain",
+    "el monte de efrain",
+    "en el monte de efrain",
+    "monte de efrain",
+    "monte efrain",
+    "el monte efrain"
+   ],
+   "mostrar": "En el monte de Efraín"
+  },
+  {
+   "id": "JOS19-D10",
+   "dif": "dificil",
+   "ref": "Jos 19:51",
+   "pregunta": "¿A la entrada de qué se entregaron por suerte las heredades de las tribus?",
+   "explicacion": "Se hizo delante de Jehová.",
+   "verificar": [
+    {
+     "ref": "19:51",
+     "contiene": [
+      "a la entrada del tabernáculo de reunión"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Del tabernáculo de reunión",
+    "De la cueva de Maceda",
+    "De la ciudad de Jericó",
+    "De la tienda de Josué"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,436 @@
+{
+ "libro": "Josué",
+ "nivel": "Josué 21",
+ "titulo": "Las ciudades de los levitas",
+ "capitulos": [
+  21
+ ],
+ "preguntas": [
+  {
+   "id": "JOS21-F01",
+   "dif": "facil",
+   "ref": "Jos 21:2",
+   "pregunta": "¿En qué lugar de Canaán pidieron los levitas ciudades donde habitar?",
+   "explicacion": "Allí hablaron con los cabezas de las tribus.",
+   "verificar": [
+    {
+     "ref": "21:2",
+     "contiene": [
+      "y les hablaron en Silo en la tierra de Canaán"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "silo",
+    "en silo"
+   ],
+   "mostrar": "Silo"
+  },
+  {
+   "id": "JOS21-F02",
+   "dif": "facil",
+   "ref": "Jos 21:3",
+   "pregunta": "¿De dónde salieron las ciudades que los hijos de Israel dieron a los levitas?",
+   "explicacion": "Lo hicieron conforme al mandato de Jehová.",
+   "verificar": [
+    {
+     "ref": "21:3",
+     "contiene": [
+      "dieron de su propia herencia a los levitas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De su propia herencia",
+    "De tierras compradas",
+    "De tierras aún sin conquistar",
+    "De la parte de Josué"
+   ]
+  },
+  {
+   "id": "JOS21-F03",
+   "dif": "facil",
+   "ref": "Jos 21:4",
+   "pregunta": "¿Cuántas ciudades recibieron los hijos de Aarón?",
+   "explicacion": "Procedían de tres tribus.",
+   "verificar": [
+    {
+     "ref": "21:4",
+     "contiene": [
+      "obtuvieron por suerte de la tribu de Judá, de la tribu de Simeón y de la tribu de Benjamín, trece ciudades"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "trece",
+    "13",
+    "trece ciudades",
+    "13 ciudades"
+   ],
+   "mostrar": "Trece"
+  },
+  {
+   "id": "JOS21-F04",
+   "dif": "facil",
+   "ref": "Jos 21:8",
+   "pregunta": "¿De qué forma se decidió qué ciudades correspondían a cada grupo de levitas?",
+   "explicacion": "Así se cumplió lo mandado por Jehová.",
+   "verificar": [
+    {
+     "ref": "21:8",
+     "contiene": [
+      "estas ciudades con sus ejidos, por suertes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por suertes",
+    "Por orden de edad",
+    "Por elección de los levitas",
+    "Por número de ganados"
+   ]
+  },
+  {
+   "id": "JOS21-F05",
+   "dif": "facil",
+   "ref": "Jos 21:12",
+   "pregunta": "La ciudad de Quiriat-arba fue para los hijos de Aarón, pero ¿a quién se dieron su campo y sus aldeas?",
+   "explicacion": "Los recibió como posesión suya.",
+   "verificar": [
+    {
+     "ref": "21:12",
+     "contiene": [
+      "Mas el campo de la ciudad y sus aldeas dieron a Caleb hijo de Jefone"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "caleb",
+    "a caleb",
+    "caleb hijo de jefone",
+    "a caleb hijo de jefone"
+   ],
+   "mostrar": "A Caleb"
+  },
+  {
+   "id": "JOS21-F06",
+   "dif": "facil",
+   "ref": "Jos 21:41",
+   "pregunta": "¿Cuántas ciudades tuvieron en total los levitas?",
+   "explicacion": "Estaban en medio de la posesión de los hijos de Israel.",
+   "verificar": [
+    {
+     "ref": "21:41",
+     "contiene": [
+      "fueron cuarenta y ocho ciudades con sus ejidos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cuarenta y ocho",
+    "48",
+    "cuarenta y ocho ciudades",
+    "48 ciudades"
+   ],
+   "mostrar": "Cuarenta y ocho"
+  },
+  {
+   "id": "JOS21-F07",
+   "dif": "facil",
+   "ref": "Jos 21:44",
+   "pregunta": "¿Qué dio Jehová a los israelitas alrededor, después de que habitaran en la tierra?",
+   "explicacion": "Lo había jurado a sus padres.",
+   "verificar": [
+    {
+     "ref": "21:44",
+     "contiene": [
+      "Y Jehová les dio reposo alrededor"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "reposo",
+    "descanso",
+    "el reposo",
+    "el descanso"
+   ],
+   "mostrar": "Reposo"
+  },
+  {
+   "id": "JOS21-F08",
+   "dif": "facil",
+   "ref": "Jos 21:42",
+   "pregunta": "¿Cómo estaban situadas las ciudades de los levitas?",
+   "explicacion": "Cada una tenía sus ejidos alrededor.",
+   "verificar": [
+    {
+     "ref": "21:42",
+     "contiene": [
+      "estas ciudades estaban apartadas la una de la otra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Apartadas unas de otras",
+    "Juntas en un mismo valle",
+    "Todas en lo alto de montes",
+    "En fila a lo largo del Jordán"
+   ]
+  },
+  {
+   "id": "JOS21-D01",
+   "dif": "dificil",
+   "ref": "Jos 21:1",
+   "pregunta": "¿Quiénes fueron a pedir las ciudades para los levitas?",
+   "explicacion": "Hablaron ante las autoridades de Israel.",
+   "verificar": [
+    {
+     "ref": "21:1",
+     "contiene": [
+      "Los jefes de los padres de los levitas vinieron"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los jefes de sus padres",
+    "Los jueces de sus ciudades",
+    "Los que llevaban el arca",
+    "Los más jóvenes de cada familia"
+   ]
+  },
+  {
+   "id": "JOS21-D02",
+   "dif": "dificil",
+   "ref": "Jos 21:5",
+   "pregunta": "Aparte de los hijos de Aarón, ¿cuántas ciudades recibieron los otros hijos de Coat?",
+   "explicacion": "Salieron de Efraín, de Dan y de la media tribu de Manasés.",
+   "verificar": [
+    {
+     "ref": "21:5",
+     "contiene": [
+      "Y los otros hijos de Coat obtuvieron por suerte diez ciudades"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "diez",
+    "10",
+    "diez ciudades",
+    "10 ciudades"
+   ],
+   "mostrar": "Diez"
+  },
+  {
+   "id": "JOS21-D03",
+   "dif": "dificil",
+   "ref": "Jos 21:6",
+   "pregunta": "¿Cuántas ciudades recibieron los hijos de Gersón?",
+   "explicacion": "Algunas estaban en Basán.",
+   "verificar": [
+    {
+     "ref": "21:6",
+     "contiene": [
+      "de la media tribu de Manasés en Basán, trece ciudades"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "trece",
+    "13",
+    "trece ciudades",
+    "13 ciudades"
+   ],
+   "mostrar": "Trece"
+  },
+  {
+   "id": "JOS21-D04",
+   "dif": "dificil",
+   "ref": "Jos 21:7",
+   "pregunta": "¿Cuántas ciudades recibieron los hijos de Merari?",
+   "explicacion": "Salieron de Rubén, de Gad y de Zabulón.",
+   "verificar": [
+    {
+     "ref": "21:7",
+     "contiene": [
+      "de la tribu de Gad y de la tribu de Zabulón, doce ciudades"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "doce",
+    "12",
+    "doce ciudades",
+    "12 ciudades"
+   ],
+   "mostrar": "Doce"
+  },
+  {
+   "id": "JOS21-D05",
+   "dif": "dificil",
+   "ref": "Jos 21:10",
+   "pregunta": "¿Qué levitas fueron los primeros en recibir ciudades?",
+   "explicacion": "Después les tocó a las demás familias.",
+   "verificar": [
+    {
+     "ref": "21:10",
+     "contiene": [
+      "las cuales obtuvieron los hijos de Aarón de las familias de Coat, de los hijos de Leví; porque para ellos fue la suerte en primer lugar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los hijos de Aarón",
+    "Los hijos de Gersón",
+    "Los hijos de Merari",
+    "Los otros hijos de Coat"
+   ]
+  },
+  {
+   "id": "JOS21-D06",
+   "dif": "dificil",
+   "ref": "Jos 21:11",
+   "pregunta": "¿Del padre de quién era Quiriat-arba, ciudad dada a los hijos de Aarón?",
+   "explicacion": "El dato acompaña al nombre de la ciudad.",
+   "verificar": [
+    {
+     "ref": "21:11",
+     "contiene": [
+      "Les dieron Quiriat-arba del padre de Anac"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "anac",
+    "de anac"
+   ],
+   "mostrar": "De Anac"
+  },
+  {
+   "id": "JOS21-D07",
+   "dif": "dificil",
+   "ref": "Jos 21:16",
+   "pregunta": "¿Cuántas ciudades sumaron las que dieron Judá y Simeón a los hijos de Aarón?",
+   "explicacion": "Libna y Debir eran dos de ellas.",
+   "verificar": [
+    {
+     "ref": "21:16",
+     "contiene": [
+      "nueve ciudades de estas dos tribus"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "nueve",
+    "9",
+    "nueve ciudades",
+    "9 ciudades"
+   ],
+   "mostrar": "Nueve"
+  },
+  {
+   "id": "JOS21-D08",
+   "dif": "dificil",
+   "ref": "Jos 21:17-18",
+   "pregunta": "¿Qué tribu dio la ciudad de Anatot a los hijos de Aarón?",
+   "explicacion": "La misma tribu dio también Gabaón, Geba y Almón.",
+   "verificar": [
+    {
+     "ref": "21:17-18",
+     "contiene": [
+      "y de la tribu de Benjamín, Gabaón",
+      "Anatot con sus ejidos, Almón con sus ejidos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Benjamín",
+    "Efraín",
+    "Isacar",
+    "Zabulón"
+   ]
+  },
+  {
+   "id": "JOS21-D09",
+   "dif": "dificil",
+   "ref": "Jos 21:38-40",
+   "pregunta": "¿A qué levitas se dio Ramot de Galaad?",
+   "explicacion": "Era de la tribu de Gad.",
+   "verificar": [
+    {
+     "ref": "21:38-40",
+     "contiene": [
+      "De la tribu de Gad, Ramot de Galaad",
+      "Todas las ciudades de los hijos de Merari por sus familias"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los hijos de Merari",
+    "A los hijos de Gersón",
+    "A los hijos de Aarón",
+    "A los otros hijos de Coat"
+   ]
+  },
+  {
+   "id": "JOS21-D10",
+   "dif": "dificil",
+   "ref": "Jos 21:44",
+   "pregunta": "¿Qué hizo Jehová con todos los enemigos de los israelitas?",
+   "explicacion": "Ninguno pudo hacerles frente.",
+   "verificar": [
+    {
+     "ref": "21:44",
+     "contiene": [
+      "Jehová entregó en sus manos a todos sus enemigos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los entregó en sus manos",
+    "Los echó con granizo",
+    "Los esparció por el desierto",
+    "Los volvió sus aliados"
+   ]
+  },
+  {
+   "id": "JOS21-D11",
+   "dif": "dificil",
+   "ref": "Jos 21:45",
+   "pregunta": "¿A qué casa había hecho Jehová las buenas promesas que se cumplieron?",
+   "explicacion": "No faltó palabra de ninguna de ellas.",
+   "verificar": [
+    {
+     "ref": "21:45",
+     "contiene": [
+      "las buenas promesas que Jehová había hecho a la casa de Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A la casa de Israel",
+    "A la casa de Leví",
+    "A la casa de José",
+    "A la casa de Aarón"
+   ]
+  }
+ ]
+}

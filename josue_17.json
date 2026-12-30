@@ -1,0 +1,475 @@
+{
+ "libro": "Josué",
+ "nivel": "Josué 17",
+ "titulo": "El territorio de Manasés",
+ "capitulos": [
+  17
+ ],
+ "preguntas": [
+  {
+   "id": "JOS17-F01",
+   "dif": "facil",
+   "ref": "Jos 17:1",
+   "pregunta": "¿Cómo se llamaba el primogénito de Manasés?",
+   "explicacion": "Fue padre de Galaad.",
+   "verificar": [
+    {
+     "ref": "17:1",
+     "contiene": [
+      "Maquir, primogénito de Manasés y padre de Galaad"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "maquir"
+   ],
+   "mostrar": "Maquir"
+  },
+  {
+   "id": "JOS17-F02",
+   "dif": "facil",
+   "ref": "Jos 17:4",
+   "pregunta": "¿Qué pidieron las hijas de Zelofehad cuando vinieron delante de Josué?",
+   "explicacion": "Recordaron lo que Jehová mandó a Moisés.",
+   "verificar": [
+    {
+     "ref": "17:4",
+     "contiene": [
+      "Jehová mandó a Moisés que nos diese heredad entre nuestros hermanos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Heredad entre sus hermanos",
+    "Maridos de su misma tribu",
+    "Permiso para volver a Galaad",
+    "Ayuda para reunir ganado"
+   ]
+  },
+  {
+   "id": "JOS17-F03",
+   "dif": "facil",
+   "ref": "Jos 17:5",
+   "pregunta": "¿Cuántas partes le tocaron a Manasés, además de Galaad y Basán?",
+   "explicacion": "Galaad y Basán están al otro lado del Jordán.",
+   "verificar": [
+    {
+     "ref": "17:5",
+     "contiene": [
+      "le tocaron a Manasés diez partes además de la tierra de Galaad y de Basán"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "diez",
+    "10",
+    "diez partes",
+    "10 partes"
+   ],
+   "mostrar": "Diez"
+  },
+  {
+   "id": "JOS17-F04",
+   "dif": "facil",
+   "ref": "Jos 17:10",
+   "pregunta": "¿Qué tribu tenía su territorio al sur del de Manasés?",
+   "explicacion": "El mar era también límite de Manasés.",
+   "verificar": [
+    {
+     "ref": "17:10",
+     "contiene": [
+      "Efraín al sur, y Manasés al norte"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Efraín",
+    "Aser",
+    "Isacar",
+    "Rubén"
+   ]
+  },
+  {
+   "id": "JOS17-F05",
+   "dif": "facil",
+   "ref": "Jos 17:13",
+   "pregunta": "¿Qué hizo Israel con el cananeo cuando fue lo suficientemente fuerte?",
+   "explicacion": "El cananeo siguió habitando allí.",
+   "verificar": [
+    {
+     "ref": "17:13",
+     "contiene": [
+      "hicieron tributario al cananeo, mas no lo arrojaron"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo hizo tributario",
+    "Lo arrojó al desierto",
+    "Lo destruyó a espada",
+    "Lo vendió por esclavo"
+   ]
+  },
+  {
+   "id": "JOS17-F06",
+   "dif": "facil",
+   "ref": "Jos 17:14",
+   "pregunta": "¿Qué reclamaron a Josué los hijos de José acerca de su heredad?",
+   "explicacion": "Preguntaron a Josué el porqué.",
+   "verificar": [
+    {
+     "ref": "17:14",
+     "contiene": [
+      "¿Por qué nos has dado por heredad una sola suerte y una sola parte"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que era una sola parte",
+    "Que era tierra sin agua",
+    "Que estaba junto al desierto",
+    "Que la había elegido otra tribu"
+   ]
+  },
+  {
+   "id": "JOS17-F07",
+   "dif": "facil",
+   "ref": "Jos 17:15",
+   "pregunta": "¿Adónde mandó Josué subir a los hijos de José para tener más tierra?",
+   "explicacion": "Fue su respuesta a la queja de ellos.",
+   "verificar": [
+    {
+     "ref": "17:15",
+     "contiene": [
+      "Si sois pueblo tan grande, subid al bosque"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al bosque",
+    "Al desierto",
+    "A la costa",
+    "A la llanura"
+   ]
+  },
+  {
+   "id": "JOS17-F08",
+   "dif": "facil",
+   "ref": "Jos 17:15",
+   "pregunta": "¿Qué debían hacer los hijos de José en la tierra adonde Josué los mandó subir?",
+   "explicacion": "Así tendrían más sitio.",
+   "verificar": [
+    {
+     "ref": "17:15",
+     "contiene": [
+      "haceos desmontes allí en la tierra de los ferezeos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Desmontes",
+    "Pozos",
+    "Murallas",
+    "Altares"
+   ]
+  },
+  {
+   "id": "JOS17-F09",
+   "dif": "facil",
+   "ref": "Jos 17:15",
+   "pregunta": "¿Qué monte era estrecho para los hijos de José, según Josué?",
+   "explicacion": "Por eso los mandó a otra tierra.",
+   "verificar": [
+    {
+     "ref": "17:15",
+     "contiene": [
+      "ya que el monte de Efraín es estrecho para vosotros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Efraín",
+    "Seir",
+    "Hermón",
+    "Carmelo"
+   ]
+  },
+  {
+   "id": "JOS17-F10",
+   "dif": "facil",
+   "ref": "Jos 17:16",
+   "pregunta": "¿Qué tenían los cananeos de la llanura, según los hijos de José?",
+   "explicacion": "Josué respondió que aun así serían arrojados.",
+   "verificar": [
+    {
+     "ref": "17:16",
+     "contiene": [
+      "todos los cananeos que habitan la tierra de la llanura, tienen carros herrados"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Carros herrados",
+    "Arcos de bronce",
+    "Muros muy altos",
+    "Muchos camellos"
+   ]
+  },
+  {
+   "id": "JOS17-D01",
+   "dif": "dificil",
+   "ref": "Jos 17:1",
+   "pregunta": "¿Qué fue el primogénito de Manasés, que tuvo Galaad y Basán?",
+   "explicacion": "Se menciona al hablar de la tierra que tuvo.",
+   "verificar": [
+    {
+     "ref": "17:1",
+     "contiene": [
+      "el cual fue hombre de guerra, tuvo Galaad y Basán"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hombre de guerra",
+    "Pastor de ovejas",
+    "Juez del pueblo",
+    "Labrador de la tierra"
+   ]
+  },
+  {
+   "id": "JOS17-D02",
+   "dif": "dificil",
+   "ref": "Jos 17:2",
+   "pregunta": "¿Cuál de estos era uno de los hijos de Manasés para los que se echaron suertes?",
+   "explicacion": "Sus familias recibieron tierra.",
+   "verificar": [
+    {
+     "ref": "17:2",
+     "contiene": [
+      "los otros hijos de Manasés conforme a sus familias: los hijos de Abiezer"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Abiezer",
+    "Carmi",
+    "Zera",
+    "Hanoc"
+   ]
+  },
+  {
+   "id": "JOS17-D03",
+   "dif": "dificil",
+   "ref": "Jos 17:7",
+   "pregunta": "¿Enfrente de qué lugar está Micmetat, en el límite de Manasés?",
+   "explicacion": "Desde allí el límite iba al sur.",
+   "verificar": [
+    {
+     "ref": "17:7",
+     "contiene": [
+      "hasta Micmetat, que está enfrente de Siquem"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "siquem",
+    "de siquem"
+   ],
+   "mostrar": "Siquem"
+  },
+  {
+   "id": "JOS17-D04",
+   "dif": "dificil",
+   "ref": "Jos 17:8",
+   "pregunta": "¿La tierra de qué lugar fue de Manasés, aunque el lugar mismo era de otra tribu?",
+   "explicacion": "Está junto al límite de Manasés.",
+   "verificar": [
+    {
+     "ref": "17:8",
+     "contiene": [
+      "La tierra de Tapúa fue de Manasés"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tapúa",
+    "Endor",
+    "Dor",
+    "Taanac"
+   ]
+  },
+  {
+   "id": "JOS17-D05",
+   "dif": "dificil",
+   "ref": "Jos 17:10",
+   "pregunta": "¿Con qué tribu se encontraba el territorio de Manasés al oriente?",
+   "explicacion": "Por otro lado tenía el mar.",
+   "verificar": [
+    {
+     "ref": "17:10",
+     "contiene": [
+      "y con Isacar al oriente"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "isacar",
+    "con isacar",
+    "la de isacar",
+    "la tribu de isacar"
+   ],
+   "mostrar": "Isacar"
+  },
+  {
+   "id": "JOS17-D06",
+   "dif": "dificil",
+   "ref": "Jos 17:11",
+   "pregunta": "¿Cuál de estas ciudades tuvo Manasés dentro del territorio de otras tribus?",
+   "explicacion": "También le correspondieron sus aldeas.",
+   "verificar": [
+    {
+     "ref": "17:11",
+     "contiene": [
+      "a los moradores de Meguido y sus aldeas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Meguido",
+    "Hebrón",
+    "Gezer",
+    "Jericó"
+   ]
+  },
+  {
+   "id": "JOS17-D07",
+   "dif": "dificil",
+   "ref": "Jos 17:11",
+   "pregunta": "¿Cuántas provincias tuvo Manasés dentro del territorio de otras tribus?",
+   "explicacion": "Comprendían varias ciudades con sus aldeas.",
+   "verificar": [
+    {
+     "ref": "17:11",
+     "contiene": [
+      "y a los moradores de Meguido y sus aldeas; tres provincias"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tres",
+    "3",
+    "tres provincias",
+    "3 provincias"
+   ],
+   "mostrar": "Tres"
+  },
+  {
+   "id": "JOS17-D08",
+   "dif": "dificil",
+   "ref": "Jos 17:14",
+   "pregunta": "¿Cómo se describieron los hijos de José al quejarse ante Josué?",
+   "explicacion": "Dijeron que Jehová los había bendecido.",
+   "verificar": [
+    {
+     "ref": "17:14",
+     "contiene": [
+      "siendo nosotros un pueblo tan grande"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como un pueblo muy grande",
+    "Como un pueblo sin ganado",
+    "Como un pueblo cansado",
+    "Como un pueblo de pastores"
+   ]
+  },
+  {
+   "id": "JOS17-D09",
+   "dif": "dificil",
+   "ref": "Jos 17:15",
+   "pregunta": "¿A la tierra de qué dos pueblos mandó Josué subir a los hijos de José?",
+   "explicacion": "Allí podrían ensanchar su territorio.",
+   "verificar": [
+    {
+     "ref": "17:15",
+     "contiene": [
+      "allí en la tierra de los ferezeos y de los refaítas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los ferezeos y los refaítas",
+    "Los amorreos y los heteos",
+    "Los filisteos y los gesureos",
+    "Los heveos y los jebuseos"
+   ]
+  },
+  {
+   "id": "JOS17-D10",
+   "dif": "dificil",
+   "ref": "Jos 17:16",
+   "pregunta": "¿En qué valle vivían cananeos, según dijeron los hijos de José a Josué?",
+   "explicacion": "También los había en Bet-seán y en sus aldeas.",
+   "verificar": [
+    {
+     "ref": "17:16",
+     "contiene": [
+      "los que están en el valle de Jezreel"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jezreel",
+    "el de jezreel",
+    "en el de jezreel",
+    "valle de jezreel",
+    "el valle de jezreel",
+    "en el valle de jezreel"
+   ],
+   "mostrar": "En el valle de Jezreel"
+  },
+  {
+   "id": "JOS17-D11",
+   "dif": "dificil",
+   "ref": "Jos 17:17",
+   "pregunta": "¿Qué dijo Josué a la casa de José que tenía?",
+   "explicacion": "Se lo dijo a Efraín y a Manasés.",
+   "verificar": [
+    {
+     "ref": "17:17",
+     "contiene": [
+      "y tienes grande poder"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Grande poder",
+    "Mucho ganado",
+    "Pocos guerreros",
+    "Muchos enemigos"
+   ]
+  }
+ ]
+}

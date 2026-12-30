@@ -1,0 +1,521 @@
+{
+ "libro": "Josué",
+ "nivel": "Josué 15",
+ "titulo": "El territorio de Judá",
+ "capitulos": [
+  15
+ ],
+ "preguntas": [
+  {
+   "id": "JOS15-F01",
+   "dif": "facil",
+   "ref": "Jos 15:1",
+   "pregunta": "¿Hasta la frontera de qué país llegaba la parte de la tribu de Judá?",
+   "explicacion": "Estaba hacia el sur.",
+   "verificar": [
+    {
+     "ref": "15:1",
+     "contiene": [
+      "llegaba hasta la frontera de Edom"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "edom",
+    "de edom",
+    "hasta edom"
+   ],
+   "mostrar": "Edom"
+  },
+  {
+   "id": "JOS15-F02",
+   "dif": "facil",
+   "ref": "Jos 15:4",
+   "pregunta": "¿A qué arroyo salía el límite sur de Judá antes de terminar en el mar?",
+   "explicacion": "Venía de pasar por Asmón.",
+   "verificar": [
+    {
+     "ref": "15:4",
+     "contiene": [
+      "salía al arroyo de Egipto, y terminaba en el mar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al de Egipto",
+    "Al de Arnón",
+    "Al de Jaboc",
+    "Al de Querit"
+   ]
+  },
+  {
+   "id": "JOS15-F03",
+   "dif": "facil",
+   "ref": "Jos 15:5",
+   "pregunta": "¿Qué mar era el límite oriental de Judá?",
+   "explicacion": "También empezaba allí el límite del sur.",
+   "verificar": [
+    {
+     "ref": "15:5",
+     "contiene": [
+      "El límite oriental es el Mar Salado"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "mar salado",
+    "el mar salado",
+    "salado",
+    "el salado"
+   ],
+   "mostrar": "El Mar Salado"
+  },
+  {
+   "id": "JOS15-F04",
+   "dif": "facil",
+   "ref": "Jos 15:5",
+   "pregunta": "¿En la desembocadura de qué río comenzaba el límite norte de Judá?",
+   "explicacion": "Allí había una bahía.",
+   "verificar": [
+    {
+     "ref": "15:5",
+     "contiene": [
+      "desde la bahía del mar en la desembocadura del Jordán"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jordan",
+    "el jordan",
+    "del jordan",
+    "rio jordan",
+    "el rio jordan"
+   ],
+   "mostrar": "El Jordán"
+  },
+  {
+   "id": "JOS15-F05",
+   "dif": "facil",
+   "ref": "Jos 15:12",
+   "pregunta": "¿Qué mar era el límite occidental de Judá?",
+   "explicacion": "Con él se cierra la descripción del contorno.",
+   "verificar": [
+    {
+     "ref": "15:12",
+     "contiene": [
+      "El límite del occidente es el Mar Grande"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El Mar Grande",
+    "El Mar Rojo",
+    "El mar de Cineret",
+    "El mar del Arabá"
+   ]
+  },
+  {
+   "id": "JOS15-F06",
+   "dif": "facil",
+   "ref": "Jos 15:14",
+   "pregunta": "¿A cuántos hijos de Anac echó Caleb de su heredad?",
+   "explicacion": "El texto da el nombre de cada uno.",
+   "verificar": [
+    {
+     "ref": "15:14",
+     "contiene": [
+      "Caleb echó de allí a los tres hijos de Anac"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tres",
+    "a tres",
+    "3",
+    "los tres",
+    "a los tres"
+   ],
+   "mostrar": "Tres"
+  },
+  {
+   "id": "JOS15-F07",
+   "dif": "facil",
+   "ref": "Jos 15:16",
+   "pregunta": "¿Cómo se llamaba la hija que Caleb ofreció por mujer al que tomara una ciudad?",
+   "explicacion": "Caleb cumplió su palabra.",
+   "verificar": [
+    {
+     "ref": "15:16",
+     "contiene": [
+      "yo le daré mi hija Acsa por mujer"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "acsa"
+   ],
+   "mostrar": "Acsa"
+  },
+  {
+   "id": "JOS15-F08",
+   "dif": "facil",
+   "ref": "Jos 15:17",
+   "pregunta": "¿Quién tomó la ciudad por la que Caleb ofrecía a su hija?",
+   "explicacion": "Recibió lo prometido.",
+   "verificar": [
+    {
+     "ref": "15:17",
+     "contiene": [
+      "Y la tomó Otoniel, hijo de Cenaz"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "otoniel",
+    "otoniel hijo de cenaz"
+   ],
+   "mostrar": "Otoniel"
+  },
+  {
+   "id": "JOS15-F09",
+   "dif": "facil",
+   "ref": "Jos 15:18",
+   "pregunta": "¿De qué animal se bajó la hija de Caleb al ir a pedirle algo a su padre?",
+   "explicacion": "Su padre le habló en cuanto ella se bajó.",
+   "verificar": [
+    {
+     "ref": "15:18",
+     "contiene": [
+      "Ella entonces se bajó del asno"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "asno",
+    "de un asno",
+    "del asno",
+    "un asno",
+    "el asno"
+   ],
+   "mostrar": "De un asno"
+  },
+  {
+   "id": "JOS15-F10",
+   "dif": "facil",
+   "ref": "Jos 15:19",
+   "pregunta": "¿Qué pidió la hija de Caleb a su padre, además de la tierra que ya le había dado?",
+   "explicacion": "Lo pidió como un don.",
+   "verificar": [
+    {
+     "ref": "15:19",
+     "contiene": [
+      "dame también fuentes de aguas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Fuentes de aguas",
+    "Ganado y siervos",
+    "Una casa en la ciudad",
+    "Viñas y olivares"
+   ]
+  },
+  {
+   "id": "JOS15-F11",
+   "dif": "facil",
+   "ref": "Jos 15:63",
+   "pregunta": "¿Qué habitantes de Jerusalén no pudieron ser arrojados por los hijos de Judá?",
+   "explicacion": "Quedaron viviendo junto a los de Judá.",
+   "verificar": [
+    {
+     "ref": "15:63",
+     "contiene": [
+      "Mas a los jebuseos que habitaban en Jerusalén"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jebuseos",
+    "los jebuseos",
+    "el jebuseo",
+    "jebuseo"
+   ],
+   "mostrar": "Los jebuseos"
+  },
+  {
+   "id": "JOS15-D01",
+   "dif": "dificil",
+   "ref": "Jos 15:1",
+   "pregunta": "¿Qué desierto quedaba en el extremo sur de la parte de Judá?",
+   "explicacion": "Es el extremo meridional.",
+   "verificar": [
+    {
+     "ref": "15:1",
+     "contiene": [
+      "teniendo el desierto de Zin al sur como extremo meridional"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "zin",
+    "el de zin",
+    "de zin",
+    "desierto de zin",
+    "el desierto de zin"
+   ],
+   "mostrar": "El desierto de Zin"
+  },
+  {
+   "id": "JOS15-D02",
+   "dif": "dificil",
+   "ref": "Jos 15:6",
+   "pregunta": "¿Qué hijo de Rubén daba nombre a una piedra del límite de Judá?",
+   "explicacion": "El límite subía hasta ella por el lado del norte.",
+   "verificar": [
+    {
+     "ref": "15:6",
+     "contiene": [
+      "sube a la piedra de Bohán hijo de Rubén"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "bohan"
+   ],
+   "mostrar": "Bohán"
+  },
+  {
+   "id": "JOS15-D03",
+   "dif": "dificil",
+   "ref": "Jos 15:7",
+   "pregunta": "¿Enfrente de qué subida está el Gilgal que se nombra en el límite de Judá?",
+   "explicacion": "Esa subida queda al sur del arroyo.",
+   "verificar": [
+    {
+     "ref": "15:7",
+     "contiene": [
+      "Gilgal, que está enfrente de la subida de Adumín"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La de Adumín",
+    "La de Acrabim",
+    "La de Bet-horón",
+    "La de los Olivos"
+   ]
+  },
+  {
+   "id": "JOS15-D04",
+   "dif": "dificil",
+   "ref": "Jos 15:8",
+   "pregunta": "¿Por qué valle subía el límite de Judá al lado sur de Jerusalén?",
+   "explicacion": "Después subía a la cumbre de un monte.",
+   "verificar": [
+    {
+     "ref": "15:8",
+     "contiene": [
+      "sube este límite por el valle del hijo de Hinom al lado sur del jebuseo, que es Jerusalén"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El del hijo de Hinom",
+    "El de Ajalón",
+    "El de Jezreel",
+    "El de Escol"
+   ]
+  },
+  {
+   "id": "JOS15-D05",
+   "dif": "dificil",
+   "ref": "Jos 15:9",
+   "pregunta": "¿Con qué otro nombre se conoce la Baala que rodeaba el límite de Judá?",
+   "explicacion": "El límite llegaba allí desde el monte de Efrón.",
+   "verificar": [
+    {
+     "ref": "15:9",
+     "contiene": [
+      "rodeando luego a Baala, que es Quiriat-jearim"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Quiriat-jearim",
+    "Quiriat-sana",
+    "Quiriat-arba",
+    "Quiriat-huzot"
+   ]
+  },
+  {
+   "id": "JOS15-D06",
+   "dif": "dificil",
+   "ref": "Jos 15:14",
+   "pregunta": "¿Cuál de estos era uno de los hijos de Anac que Caleb echó?",
+   "explicacion": "Vivían en la ciudad que recibió Caleb.",
+   "verificar": [
+    {
+     "ref": "15:14",
+     "contiene": [
+      "a Sesai, Ahimán y Talmai, hijos de Anac"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Talmai",
+    "Hoham",
+    "Jabín",
+    "Horam"
+   ]
+  },
+  {
+   "id": "JOS15-D07",
+   "dif": "dificil",
+   "ref": "Jos 15:15",
+   "pregunta": "¿Qué nombre tenía antes la ciudad de Debir?",
+   "explicacion": "Caleb subió contra sus moradores.",
+   "verificar": [
+    {
+     "ref": "15:15",
+     "contiene": [
+      "el nombre de Debir era antes Quiriat-sefer"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Quiriat-sefer",
+    "Quiriat-jearim",
+    "Quiriat-arba",
+    "Quiriat-baal"
+   ]
+  },
+  {
+   "id": "JOS15-D08",
+   "dif": "dificil",
+   "ref": "Jos 15:17",
+   "pregunta": "¿De quién era hijo el hombre que se casó con la hija de Caleb?",
+   "explicacion": "Era de la familia de Caleb.",
+   "verificar": [
+    {
+     "ref": "15:17",
+     "contiene": [
+      "Otoniel, hijo de Cenaz hermano de Caleb"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cenaz",
+    "de cenaz"
+   ],
+   "mostrar": "De Cenaz"
+  },
+  {
+   "id": "JOS15-D09",
+   "dif": "dificil",
+   "ref": "Jos 15:18",
+   "pregunta": "A la hija de Caleb la persuadieron a pedir tierras a su padre. ¿Para qué serían?",
+   "explicacion": "La idea fue de su marido.",
+   "verificar": [
+    {
+     "ref": "15:18",
+     "contiene": [
+      "que pidiese a su padre tierras para labrar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para labrar",
+    "Para apacentar ovejas",
+    "Para edificar una ciudad",
+    "Para sepultura"
+   ]
+  },
+  {
+   "id": "JOS15-D10",
+   "dif": "dificil",
+   "ref": "Jos 15:18",
+   "pregunta": "¿Qué preguntó Caleb a su hija cuando ella fue a pedirle un don?",
+   "explicacion": "Ella respondió con su petición.",
+   "verificar": [
+    {
+     "ref": "15:18",
+     "contiene": [
+      "Y Caleb le dijo: ¿Qué tienes?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "«¿Qué tienes?»",
+    "«¿De dónde vienes?»",
+    "«¿Quién te envió?»",
+    "«¿Por qué lloras?»"
+   ]
+  },
+  {
+   "id": "JOS15-D11",
+   "dif": "dificil",
+   "ref": "Jos 15:19",
+   "pregunta": "¿De qué región era la tierra que Caleb ya había dado a su hija?",
+   "explicacion": "Ella lo mencionó al pedirle algo más.",
+   "verificar": [
+    {
+     "ref": "15:19",
+     "contiene": [
+      "puesto que me has dado tierra del Neguev"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "neguev",
+    "del neguev",
+    "el neguev"
+   ],
+   "mostrar": "Del Neguev"
+  },
+  {
+   "id": "JOS15-D12",
+   "dif": "dificil",
+   "ref": "Jos 15:62",
+   "pregunta": "Completa el nombre de una ciudad de Judá que estaba en el desierto: «la Ciudad de…»",
+   "explicacion": "Está en un grupo de seis ciudades.",
+   "verificar": [
+    {
+     "ref": "15:62",
+     "contiene": [
+      "Nibsán, la Ciudad de la Sal y En-gadi"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "la sal",
+    "sal",
+    "de la sal",
+    "de sal"
+   ],
+   "mostrar": "De la Sal"
+  }
+ ]
+}
