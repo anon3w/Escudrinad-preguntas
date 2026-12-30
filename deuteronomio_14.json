@@ -1,0 +1,594 @@
+{
+ "libro": "Deuteronomio",
+ "nivel": "Deuteronomio 14",
+ "titulo": "Lo que se come y lo que se aparta",
+ "capitulos": [
+  14
+ ],
+ "preguntas": [
+  {
+   "id": "DT14-F01",
+   "dif": "facil",
+   "ref": "Dt 14:1",
+   "pregunta": "¿Qué dos cosas no debía hacerse Israel a causa de un muerto?",
+   "explicacion": "Moisés les recuerda que son hijos de Jehová.",
+   "verificar": [
+    {
+     "ref": "14:1",
+     "contiene": [
+      "no os sajaréis, ni os raparéis a causa de muerto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sajarse y raparse",
+    "Ayunar y llorar",
+    "Vestirse de cilicio y callar",
+    "Rasgar su ropa y gemir"
+   ]
+  },
+  {
+   "id": "DT14-F02",
+   "dif": "facil",
+   "ref": "Dt 14:7",
+   "pregunta": "¿Cuál de estos animales no podía comer Israel?",
+   "explicacion": "Era inmunda para Israel.",
+   "verificar": [
+    {
+     "ref": "14:7",
+     "contiene": [
+      "estos no comeréis, entre los que rumian o entre los que tienen pezuña hendida: camello, liebre y conejo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La liebre",
+    "El ciervo",
+    "La gacela",
+    "El corzo"
+   ]
+  },
+  {
+   "id": "DT14-F03",
+   "dif": "facil",
+   "ref": "Dt 14:8",
+   "pregunta": "El cerdo tiene pezuña hendida, pero ¿qué no hace, por lo que es inmundo para Israel?",
+   "explicacion": "Tampoco se debía comer su carne.",
+   "verificar": [
+    {
+     "ref": "14:8",
+     "contiene": [
+      "ni cerdo, porque tiene pezuña hendida, mas no rumia"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "rumiar",
+    "rumia",
+    "no rumia",
+    "el rumiar",
+    "no rumiar"
+   ],
+   "mostrar": "Rumiar"
+  },
+  {
+   "id": "DT14-F04",
+   "dif": "facil",
+   "ref": "Dt 14:9",
+   "pregunta": "¿Qué dos cosas debía tener un animal del agua para que Israel pudiera comerlo?",
+   "explicacion": "Si le faltaban, era inmundo.",
+   "verificar": [
+    {
+     "ref": "14:9",
+     "contiene": [
+      "todo lo que tiene aleta y escama"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "aleta escama",
+    "aleta y escama",
+    "aletas escamas",
+    "aletas y escamas",
+    "aleta y escamas",
+    "aletas y escama",
+    "una aleta y una escama"
+   ],
+   "mostrar": "Aleta y escama",
+   "conjunto": true
+  },
+  {
+   "id": "DT14-F05",
+   "dif": "facil",
+   "ref": "Dt 14:11",
+   "pregunta": "¿Cómo debía ser un ave para que Israel pudiera comerla?",
+   "explicacion": "Hay también una lista de aves que no se comían.",
+   "verificar": [
+    {
+     "ref": "14:11",
+     "contiene": [
+      "Toda ave limpia podréis comer"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "limpia",
+    "ave limpia",
+    "ser limpia",
+    "debia ser limpia"
+   ],
+   "mostrar": "Limpia"
+  },
+  {
+   "id": "DT14-F06",
+   "dif": "facil",
+   "ref": "Dt 14:21",
+   "pregunta": "Israel no debía comer ninguna cosa mortecina. ¿A quién se la podía dar?",
+   "explicacion": "A él se le permitía comerla.",
+   "verificar": [
+    {
+     "ref": "14:21",
+     "contiene": [
+      "al extranjero que está en tus poblaciones la darás, y él podrá comerla"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al extranjero",
+    "Al levita",
+    "Al huérfano",
+    "A la viuda"
+   ]
+  },
+  {
+   "id": "DT14-F07",
+   "dif": "facil",
+   "ref": "Dt 14:21",
+   "pregunta": "¿En qué no debía cocer Israel el cabrito?",
+   "explicacion": "Es una de las normas sobre la comida.",
+   "verificar": [
+    {
+     "ref": "14:21",
+     "contiene": [
+      "No cocerás el cabrito en la leche de su madre"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "en la leche de su madre",
+    "la leche de su madre",
+    "leche de su madre",
+    "en leche de su madre",
+    "en leche",
+    "leche",
+    "en la leche",
+    "la leche"
+   ],
+   "mostrar": "En la leche de su madre"
+  },
+  {
+   "id": "DT14-F08",
+   "dif": "facil",
+   "ref": "Dt 14:22",
+   "pregunta": "¿Cada cuánto debía diezmar Israel el producto del grano de su campo?",
+   "explicacion": "Debía hacerlo indefectiblemente.",
+   "verificar": [
+    {
+     "ref": "14:22",
+     "contiene": [
+      "diezmarás todo el producto del grano que rindiere tu campo cada año"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cada año",
+    "Cada mes",
+    "Cada siete años",
+    "Cada cincuenta años"
+   ]
+  },
+  {
+   "id": "DT14-F09",
+   "dif": "facil",
+   "ref": "Dt 14:23",
+   "pregunta": "¿Qué pondría Jehová en el lugar escogido para comer el diezmo?",
+   "explicacion": "Allí comería Israel delante de él.",
+   "verificar": [
+    {
+     "ref": "14:23",
+     "contiene": [
+      "en el lugar que él escogiere para poner allí su nombre"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "su nombre",
+    "nombre",
+    "el nombre",
+    "su propio nombre",
+    "el nombre de jehova"
+   ],
+   "mostrar": "Su nombre"
+  },
+  {
+   "id": "DT14-F10",
+   "dif": "facil",
+   "ref": "Dt 14:23",
+   "pregunta": "¿Qué aprendería Israel al comer el diezmo delante de Jehová?",
+   "explicacion": "Debía temerlo todos los días.",
+   "verificar": [
+    {
+     "ref": "14:23",
+     "contiene": [
+      "para que aprendas a temer a Jehová tu Dios todos los días"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A temer a Jehová",
+    "A amar al extranjero",
+    "A honrar a sus padres",
+    "A recordar su pacto"
+   ]
+  },
+  {
+   "id": "DT14-F11",
+   "dif": "facil",
+   "ref": "Dt 14:24",
+   "pregunta": "¿Por qué motivo podía un israelita vender su diezmo en vez de llevarlo?",
+   "explicacion": "Así no tenía que cargar con él.",
+   "verificar": [
+    {
+     "ref": "14:24",
+     "contiene": [
+      "si el camino fuere tan largo que no puedas llevarlo, por estar lejos de ti el lugar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque el lugar escogido estaba lejos",
+    "Porque la cosecha era escasa",
+    "Porque tenía deudas que pagar",
+    "Porque había guerra en su tierra"
+   ]
+  },
+  {
+   "id": "DT14-F12",
+   "dif": "facil",
+   "ref": "Dt 14:26",
+   "pregunta": "¿Con quién se alegraría el israelita al comer lo comprado con el dinero de su diezmo?",
+   "explicacion": "Comían delante de Jehová.",
+   "verificar": [
+    {
+     "ref": "14:26",
+     "contiene": [
+      "y te alegrarás tú y tu familia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con su familia",
+    "Con los ancianos",
+    "Con los jueces",
+    "Con sus vecinos"
+   ]
+  },
+  {
+   "id": "DT14-D01",
+   "dif": "dificil",
+   "ref": "Dt 14:5",
+   "pregunta": "¿Cuál de estos animales está en la lista de los que Israel podía comer?",
+   "explicacion": "La lista reúne animales domésticos y salvajes.",
+   "verificar": [
+    {
+     "ref": "14:5",
+     "contiene": [
+      "la cabra montés, el íbice, el antílope"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El íbice",
+    "El asno",
+    "El mulo",
+    "El caballo"
+   ]
+  },
+  {
+   "id": "DT14-D02",
+   "dif": "dificil",
+   "ref": "Dt 14:7",
+   "pregunta": "¿Por qué eran inmundos para Israel el camello y el conejo?",
+   "explicacion": "Cumplen solo una de las condiciones.",
+   "verificar": [
+    {
+     "ref": "14:7",
+     "contiene": [
+      "porque rumian, mas no tienen pezuña hendida, serán inmundos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque no tienen pezuña hendida",
+    "Porque no rumian",
+    "Porque comen carne",
+    "Porque andan sobre su pecho"
+   ]
+  },
+  {
+   "id": "DT14-D03",
+   "dif": "dificil",
+   "ref": "Dt 14:8",
+   "pregunta": "Además de no comer la carne de los animales inmundos, ¿qué no debía hacer Israel?",
+   "explicacion": "La norma se da tras nombrar al cerdo.",
+   "verificar": [
+    {
+     "ref": "14:8",
+     "contiene": [
+      "De la carne de éstos no comeréis, ni tocaréis sus cuerpos muertos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tocar sus cuerpos muertos",
+    "Vender sus pieles",
+    "Criarlos en sus campos",
+    "Cazarlos en el desierto"
+   ]
+  },
+  {
+   "id": "DT14-D04",
+   "dif": "dificil",
+   "ref": "Dt 14:17",
+   "pregunta": "¿Cuál de estas aves está en la lista de las que Israel no podía comer?",
+   "explicacion": "Se nombra junto al buitre y al somormujo.",
+   "verificar": [
+    {
+     "ref": "14:17",
+     "contiene": [
+      "el pelícano, el buitre, el somormujo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El pelícano",
+    "La paloma",
+    "La codorniz",
+    "La tórtola"
+   ]
+  },
+  {
+   "id": "DT14-D05",
+   "dif": "dificil",
+   "ref": "Dt 14:19",
+   "pregunta": "¿Qué animales alados se declaran inmundos sin nombrar ninguna especie?",
+   "explicacion": "Ninguno se debía comer.",
+   "verificar": [
+    {
+     "ref": "14:19",
+     "contiene": [
+      "Todo insecto alado será inmundo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "los insectos",
+    "insectos",
+    "insecto",
+    "los insectos alados",
+    "insectos alados",
+    "insecto alado",
+    "todo insecto alado",
+    "el insecto alado"
+   ],
+   "mostrar": "Los insectos alados"
+  },
+  {
+   "id": "DT14-D06",
+   "dif": "dificil",
+   "ref": "Dt 14:21",
+   "pregunta": "¿Qué clase de pueblo era Israel para Jehová, razón para no comer cosa mortecina?",
+   "explicacion": "También se dice al comienzo del capítulo.",
+   "verificar": [
+    {
+     "ref": "14:21",
+     "contiene": [
+      "porque tú eres pueblo santo a Jehová tu Dios"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "santo",
+    "pueblo santo",
+    "un pueblo santo"
+   ],
+   "mostrar": "Pueblo santo"
+  },
+  {
+   "id": "DT14-D07",
+   "dif": "dificil",
+   "ref": "Dt 14:23",
+   "pregunta": "Además del grano, ¿de qué dos productos comería Israel el diezmo delante de Jehová?",
+   "explicacion": "Se comían en el lugar que él escogiera.",
+   "verificar": [
+    {
+     "ref": "14:23",
+     "contiene": [
+      "el diezmo de tu grano, de tu vino y de tu aceite"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "vino aceite",
+    "vino y aceite",
+    "el vino y el aceite",
+    "del vino y del aceite",
+    "de vino y de aceite",
+    "de su vino y de su aceite"
+   ],
+   "mostrar": "Vino y aceite",
+   "conjunto": true
+  },
+  {
+   "id": "DT14-D08",
+   "dif": "dificil",
+   "ref": "Dt 14:23",
+   "pregunta": "¿Las primicias de qué comería Israel junto con el diezmo?",
+   "explicacion": "Todo se comía delante de Jehová.",
+   "verificar": [
+    {
+     "ref": "14:23",
+     "contiene": [
+      "las primicias de tus manadas y de tus ganados"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De sus manadas y ganados",
+    "De sus viñas y olivares",
+    "De sus higueras y granados",
+    "De sus panales y colmenas"
+   ]
+  },
+  {
+   "id": "DT14-D09",
+   "dif": "dificil",
+   "ref": "Dt 14:25",
+   "pregunta": "¿Dónde guardaría el israelita el dinero de su diezmo vendido?",
+   "explicacion": "Con él iría al lugar escogido.",
+   "verificar": [
+    {
+     "ref": "14:25",
+     "contiene": [
+      "lo venderás y guardarás el dinero en tu mano"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En su mano",
+    "En su casa",
+    "En un arca",
+    "En una vasija"
+   ]
+  },
+  {
+   "id": "DT14-D10",
+   "dif": "dificil",
+   "ref": "Dt 14:26",
+   "pregunta": "¿Qué dos bebidas podía comprar Israel con el dinero de su diezmo?",
+   "explicacion": "Podía comprar además cualquier otra cosa que deseara.",
+   "verificar": [
+    {
+     "ref": "14:26",
+     "contiene": [
+      "por vacas, por ovejas, por vino, por sidra"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "vino sidra",
+    "vino y sidra",
+    "el vino y la sidra",
+    "por vino y por sidra",
+    "vino o sidra"
+   ],
+   "mostrar": "Vino y sidra",
+   "conjunto": true
+  },
+  {
+   "id": "DT14-D11",
+   "dif": "dificil",
+   "ref": "Dt 14:28",
+   "pregunta": "¿Al fin de cada cuántos años se sacaba el diezmo que se guardaba en las ciudades?",
+   "explicacion": "Era todo el diezmo de los productos de aquel año.",
+   "verificar": [
+    {
+     "ref": "14:28",
+     "contiene": [
+      "Al fin de cada tres años sacarás todo el diezmo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tres",
+    "3",
+    "tres anos",
+    "3 anos",
+    "cada tres anos",
+    "cada 3 anos"
+   ],
+   "mostrar": "Tres"
+  },
+  {
+   "id": "DT14-D12",
+   "dif": "dificil",
+   "ref": "Dt 14:29",
+   "pregunta": "Además del levita, ¿qué tres personas comerían del diezmo guardado en las ciudades?",
+   "explicacion": "Comerían hasta quedar saciados.",
+   "verificar": [
+    {
+     "ref": "14:29",
+     "contiene": [
+      "el extranjero, el huérfano y la viuda que hubiere en tus poblaciones"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "extranjero huerfano viuda",
+    "extranjero huerfano y viuda",
+    "el extranjero el huerfano y la viuda",
+    "extranjeros huerfanos viudas",
+    "extranjeros huerfanos y viudas",
+    "los extranjeros los huerfanos y las viudas"
+   ],
+   "mostrar": "Extranjero, huérfano y viuda",
+   "conjunto": true
+  },
+  {
+   "id": "DT14-D13",
+   "dif": "dificil",
+   "ref": "Dt 14:29",
+   "pregunta": "¿En qué bendeciría Jehová al que repartiera el diezmo guardado en su ciudad?",
+   "explicacion": "Es la razón que se da para ese reparto.",
+   "verificar": [
+    {
+     "ref": "14:29",
+     "contiene": [
+      "para que Jehová tu Dios te bendiga en toda obra que tus manos hicieren"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En toda obra de sus manos",
+    "En el número de sus hijos",
+    "En las batallas de su pueblo",
+    "En los años de su vida"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,560 @@
+{
+ "libro": "Deuteronomio",
+ "nivel": "Deuteronomio 16",
+ "titulo": "Fiestas solemnes y justo juicio",
+ "capitulos": [
+  16
+ ],
+ "preguntas": [
+  {
+   "id": "DT16-F01",
+   "dif": "facil",
+   "ref": "Dt 16:1",
+   "pregunta": "¿Qué mes debía guardar Israel, haciendo en él la pascua?",
+   "explicacion": "En ese mes salió Israel de Egipto.",
+   "verificar": [
+    {
+     "ref": "16:1",
+     "contiene": [
+      "Guardarás el mes de Abib, y harás pascua a Jehová"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "abib",
+    "el mes de abib",
+    "mes de abib",
+    "el de abib",
+    "en abib"
+   ],
+   "mostrar": "Abib"
+  },
+  {
+   "id": "DT16-F02",
+   "dif": "facil",
+   "ref": "Dt 16:4",
+   "pregunta": "¿Qué no se debía ver en todo el territorio de Israel durante los días de la pascua?",
+   "explicacion": "La norma duraba siete días.",
+   "verificar": [
+    {
+     "ref": "16:4",
+     "contiene": [
+      "no se verá levadura contigo en todo tu territorio"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "levadura",
+    "la levadura"
+   ],
+   "mostrar": "Levadura"
+  },
+  {
+   "id": "DT16-F03",
+   "dif": "facil",
+   "ref": "Dt 16:5-6",
+   "pregunta": "¿Dónde debía sacrificar Israel la pascua?",
+   "explicacion": "Allí haría habitar Jehová su nombre.",
+   "verificar": [
+    {
+     "ref": "16:5-6",
+     "contiene": [
+      "No podrás sacrificar la pascua en cualquiera de las ciudades",
+      "en el lugar que Jehová tu Dios escogiere"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el lugar que Jehová escogiera",
+    "En cualquiera de sus ciudades",
+    "En la puerta de cada casa",
+    "En la cumbre de un monte"
+   ]
+  },
+  {
+   "id": "DT16-F04",
+   "dif": "facil",
+   "ref": "Dt 16:6",
+   "pregunta": "¿A qué hora del día se debía sacrificar la pascua?",
+   "explicacion": "Se comía allí donde se sacrificaba.",
+   "verificar": [
+    {
+     "ref": "16:6",
+     "contiene": [
+      "sacrificarás la pascua por la tarde a la puesta del sol"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A la puesta del sol",
+    "Al rayar el alba",
+    "Al mediodía",
+    "A media mañana"
+   ]
+  },
+  {
+   "id": "DT16-F05",
+   "dif": "facil",
+   "ref": "Dt 16:7",
+   "pregunta": "¿Cómo se debía preparar la carne de la pascua para comerla?",
+   "explicacion": "Después cada uno volvía a su habitación.",
+   "verificar": [
+    {
+     "ref": "16:7",
+     "contiene": [
+      "la asarás y comerás en el lugar"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "asada",
+    "asandola",
+    "asarla",
+    "asar",
+    "asado",
+    "se asaba"
+   ],
+   "mostrar": "Asada"
+  },
+  {
+   "id": "DT16-F06",
+   "dif": "facil",
+   "ref": "Dt 16:8",
+   "pregunta": "¿Qué no debía hacer Israel en el séptimo día de la pascua?",
+   "explicacion": "Ese día era fiesta solemne.",
+   "verificar": [
+    {
+     "ref": "16:8",
+     "contiene": [
+      "el séptimo día será fiesta solemne a Jehová tu Dios; no trabajarás en él"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "trabajar",
+    "trabajo",
+    "trabajos",
+    "ningun trabajo"
+   ],
+   "mostrar": "Trabajar"
+  },
+  {
+   "id": "DT16-F07",
+   "dif": "facil",
+   "ref": "Dt 16:9",
+   "pregunta": "¿Cuántas semanas contaba Israel antes de la fiesta solemne de las semanas?",
+   "explicacion": "De esa cuenta toma nombre la fiesta.",
+   "verificar": [
+    {
+     "ref": "16:9",
+     "contiene": [
+      "Siete semanas contarás"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "siete",
+    "7",
+    "siete semanas",
+    "7 semanas"
+   ],
+   "mostrar": "Siete"
+  },
+  {
+   "id": "DT16-F08",
+   "dif": "facil",
+   "ref": "Dt 16:11",
+   "pregunta": "Además de la familia, los siervos, el extranjero, el huérfano y la viuda, ¿quién se alegraría en la fiesta de las semanas?",
+   "explicacion": "Habitaba en las ciudades de Israel.",
+   "verificar": [
+    {
+     "ref": "16:11",
+     "contiene": [
+      "tu siervo, tu sierva, el levita que habitare en tus ciudades"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "el levita",
+    "levita",
+    "los levitas",
+    "levitas"
+   ],
+   "mostrar": "El levita"
+  },
+  {
+   "id": "DT16-F09",
+   "dif": "facil",
+   "ref": "Dt 16:13",
+   "pregunta": "¿Cuándo celebraba Israel la fiesta solemne de los tabernáculos?",
+   "explicacion": "Jehová habría bendecido todos sus frutos.",
+   "verificar": [
+    {
+     "ref": "16:13",
+     "contiene": [
+      "cuando hayas hecho la cosecha de tu era y de tu lagar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tras la cosecha de la era y del lagar",
+    "Antes de sembrar los campos",
+    "Al nacer las primeras crías",
+    "Al llegar las primeras lluvias"
+   ]
+  },
+  {
+   "id": "DT16-F10",
+   "dif": "facil",
+   "ref": "Dt 16:16",
+   "pregunta": "¿Cuántas veces al año debía aparecer todo varón de Israel delante de Jehová?",
+   "explicacion": "Una por cada fiesta solemne que se nombra.",
+   "verificar": [
+    {
+     "ref": "16:16",
+     "contiene": [
+      "Tres veces cada año aparecerá todo varón tuyo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tres",
+    "3",
+    "tres veces",
+    "3 veces",
+    "tres veces al ano",
+    "3 veces al ano"
+   ],
+   "mostrar": "Tres"
+  },
+  {
+   "id": "DT16-F11",
+   "dif": "facil",
+   "ref": "Dt 16:18",
+   "pregunta": "¿A quiénes debía poner Israel en todas sus ciudades?",
+   "explicacion": "Los habría en cada tribu.",
+   "verificar": [
+    {
+     "ref": "16:18",
+     "contiene": [
+      "Jueces y oficiales pondrás en todas tus ciudades"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jueces oficiales",
+    "jueces y oficiales",
+    "los jueces y los oficiales",
+    "a jueces y oficiales",
+    "a jueces y a oficiales",
+    "a los jueces y a los oficiales"
+   ],
+   "mostrar": "Jueces y oficiales",
+   "conjunto": true
+  },
+  {
+   "id": "DT16-F12",
+   "dif": "facil",
+   "ref": "Dt 16:19",
+   "pregunta": "¿Qué ciega los ojos de los sabios, según Moisés?",
+   "explicacion": "También pervierte las palabras de los justos.",
+   "verificar": [
+    {
+     "ref": "16:19",
+     "contiene": [
+      "el soborno ciega los ojos de los sabios"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "el soborno",
+    "soborno",
+    "los sobornos",
+    "sobornos",
+    "un soborno"
+   ],
+   "mostrar": "El soborno"
+  },
+  {
+   "id": "DT16-F13",
+   "dif": "facil",
+   "ref": "Dt 16:20",
+   "pregunta": "¿Qué manda seguir Moisés, repitiendo la palabra, para vivir y heredar la tierra?",
+   "explicacion": "La nombra dos veces seguidas.",
+   "verificar": [
+    {
+     "ref": "16:20",
+     "contiene": [
+      "La justicia, la justicia seguirás, para que vivas y heredes la tierra"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "la justicia",
+    "justicia"
+   ],
+   "mostrar": "La justicia"
+  },
+  {
+   "id": "DT16-F14",
+   "dif": "facil",
+   "ref": "Dt 16:21",
+   "pregunta": "¿Para quién no se debía plantar ningún árbol cerca del altar de Jehová?",
+   "explicacion": "La norma habla del altar que Israel se habría hecho.",
+   "verificar": [
+    {
+     "ref": "16:21",
+     "contiene": [
+      "No plantarás ningún árbol para Asera cerca del altar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para Asera",
+    "Para Baal-peor",
+    "Para Moloc",
+    "Para Dagón"
+   ]
+  },
+  {
+   "id": "DT16-D01",
+   "dif": "dificil",
+   "ref": "Dt 16:1",
+   "pregunta": "Según las normas de la pascua, ¿en qué momento sacó Jehová a Israel de Egipto?",
+   "explicacion": "Por eso se guardaba aquel mes.",
+   "verificar": [
+    {
+     "ref": "16:1",
+     "contiene": [
+      "te sacó Jehová tu Dios de Egipto, de noche"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De noche",
+    "A mediodía",
+    "A media mañana",
+    "A media tarde"
+   ]
+  },
+  {
+   "id": "DT16-D02",
+   "dif": "dificil",
+   "ref": "Dt 16:2",
+   "pregunta": "¿De qué dos clases de animales se sacrificaba la pascua?",
+   "explicacion": "Se sacrificaba a Jehová.",
+   "verificar": [
+    {
+     "ref": "16:2",
+     "contiene": [
+      "sacrificarás la pascua a Jehová tu Dios, de las ovejas y de las vacas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ovejas vacas",
+    "ovejas y vacas",
+    "las ovejas y las vacas",
+    "de las ovejas y de las vacas",
+    "de ovejas y vacas",
+    "de ovejas y de vacas",
+    "oveja y vaca"
+   ],
+   "mostrar": "Ovejas y vacas",
+   "conjunto": true
+  },
+  {
+   "id": "DT16-D03",
+   "dif": "dificil",
+   "ref": "Dt 16:3",
+   "pregunta": "¿Qué nombre se da al pan que se comía con la pascua?",
+   "explicacion": "Hacía recordar el día de la salida de Egipto.",
+   "verificar": [
+    {
+     "ref": "16:3",
+     "contiene": [
+      "pan de aflicción, porque aprisa saliste de tierra de Egipto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Pan de aflicción",
+    "Pan de la proposición",
+    "Pan de lágrimas",
+    "Pan de bendición"
+   ]
+  },
+  {
+   "id": "DT16-D04",
+   "dif": "dificil",
+   "ref": "Dt 16:3",
+   "pregunta": "Según las normas de la pascua, ¿de qué manera salió Israel de Egipto?",
+   "explicacion": "Debía acordarse de aquel día toda su vida.",
+   "verificar": [
+    {
+     "ref": "16:3",
+     "contiene": [
+      "porque aprisa saliste de tierra de Egipto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Aprisa",
+    "En silencio",
+    "Cantando",
+    "Poco a poco"
+   ]
+  },
+  {
+   "id": "DT16-D05",
+   "dif": "dificil",
+   "ref": "Dt 16:4",
+   "pregunta": "¿Hasta cuándo no debía quedar nada de la carne matada el primer día de la pascua?",
+   "explicacion": "Se había matado en la tarde.",
+   "verificar": [
+    {
+     "ref": "16:4",
+     "contiene": [
+      "de la carne que matares en la tarde del primer día, no quedará hasta la mañana"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hasta la mañana",
+    "Hasta el tercer día",
+    "Hasta el día de reposo",
+    "Hasta el fin de la fiesta"
+   ]
+  },
+  {
+   "id": "DT16-D06",
+   "dif": "dificil",
+   "ref": "Dt 16:9",
+   "pregunta": "¿Desde cuándo se empezaban a contar las semanas para la fiesta de las semanas?",
+   "explicacion": "La cuenta llevaba hasta la fiesta solemne.",
+   "verificar": [
+    {
+     "ref": "16:9",
+     "contiene": [
+      "desde que comenzare a meterse la hoz en las mieses"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Desde que se metía la hoz en las mieses",
+    "Desde que se podaban las viñas",
+    "Desde que se araban los campos",
+    "Desde que se pisaban las uvas"
+   ]
+  },
+  {
+   "id": "DT16-D07",
+   "dif": "dificil",
+   "ref": "Dt 16:10",
+   "pregunta": "¿De qué saldría lo que Israel diera en la fiesta de las semanas?",
+   "explicacion": "Sería según lo hubiera bendecido Jehová.",
+   "verificar": [
+    {
+     "ref": "16:10",
+     "contiene": [
+      "de la abundancia voluntaria de tu mano será lo que dieres"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De la abundancia voluntaria de su mano",
+    "Del diezmo guardado en su ciudad",
+    "Del rescate de sus primogénitos",
+    "Del botín tomado en la guerra"
+   ]
+  },
+  {
+   "id": "DT16-D08",
+   "dif": "dificil",
+   "ref": "Dt 16:16",
+   "pregunta": "¿Cómo no debía presentarse nadie delante de Jehová en las fiestas solemnes?",
+   "explicacion": "Cada uno llevaría la ofrenda de su mano.",
+   "verificar": [
+    {
+     "ref": "16:16",
+     "contiene": [
+      "ninguno se presentará delante de Jehová con las manos vacías"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con las manos vacías",
+    "Con la cabeza cubierta",
+    "Con los pies descalzos",
+    "Con ropas de luto"
+   ]
+  },
+  {
+   "id": "DT16-D09",
+   "dif": "dificil",
+   "ref": "Dt 16:19",
+   "pregunta": "¿Qué dice Moisés que Israel no debía torcer?",
+   "explicacion": "Es una de las normas sobre cómo juzgar.",
+   "verificar": [
+    {
+     "ref": "16:19",
+     "contiene": [
+      "No tuerzas el derecho"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "el derecho",
+    "derecho"
+   ],
+   "mostrar": "El derecho"
+  },
+  {
+   "id": "DT16-D10",
+   "dif": "dificil",
+   "ref": "Dt 16:22",
+   "pregunta": "¿Qué objeto no debía levantar Israel para sí, porque Jehová lo aborrece?",
+   "explicacion": "La prohibición cierra el capítulo.",
+   "verificar": [
+    {
+     "ref": "16:22",
+     "contiene": [
+      "ni te levantarás estatua, lo cual aborrece Jehová tu Dios"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "estatua",
+    "una estatua",
+    "estatuas",
+    "ninguna estatua",
+    "la estatua"
+   ],
+   "mostrar": "Estatua"
+  }
+ ]
+}

@@ -1,0 +1,602 @@
+{
+ "libro": "Deuteronomio",
+ "nivel": "Deuteronomio 8",
+ "titulo": "Acuérdate del camino",
+ "capitulos": [
+  8
+ ],
+ "preguntas": [
+  {
+   "id": "DT08-F01",
+   "dif": "facil",
+   "ref": "Dt 8:2",
+   "pregunta": "¿Qué quería saber Jehová al probar a Israel en el desierto?",
+   "explicacion": "Se vería si guardaba o no sus mandamientos.",
+   "verificar": [
+    {
+     "ref": "8:2",
+     "contiene": [
+      "para saber lo que había en tu corazón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo que había en su corazón",
+    "Lo que recordaba de Egipto",
+    "Lo que enseñaba a sus hijos",
+    "Lo que pensaba de Moisés"
+   ]
+  },
+  {
+   "id": "DT08-F02",
+   "dif": "facil",
+   "ref": "Dt 8:3",
+   "pregunta": "¿Con qué comida sustentó Jehová a Israel en el desierto?",
+   "explicacion": "Israel no conocía esa comida.",
+   "verificar": [
+    {
+     "ref": "8:3",
+     "contiene": [
+      "y te sustentó con maná"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "mana",
+    "con mana",
+    "el mana",
+    "con el mana"
+   ],
+   "mostrar": "Maná"
+  },
+  {
+   "id": "DT08-F03",
+   "dif": "facil",
+   "ref": "Dt 8:3",
+   "pregunta": "Según Moisés, ¿de qué vivirá el hombre, además de pan?",
+   "explicacion": "Israel debía aprenderlo en el desierto.",
+   "verificar": [
+    {
+     "ref": "8:3",
+     "contiene": [
+      "mas de todo lo que sale de la boca de Jehová vivirá el hombre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De lo que sale de la boca de Jehová",
+    "De lo que gana con sus propias manos",
+    "De lo que heredó de sus padres",
+    "De lo que produce su ganado"
+   ]
+  },
+  {
+   "id": "DT08-F04",
+   "dif": "facil",
+   "ref": "Dt 8:4",
+   "pregunta": "¿Qué no se envejeció sobre Israel durante sus años en el desierto?",
+   "explicacion": "Moisés se lo recuerda al pueblo.",
+   "verificar": [
+    {
+     "ref": "8:4",
+     "contiene": [
+      "Tu vestido nunca se envejeció sobre ti"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "vestido",
+    "el vestido",
+    "su vestido",
+    "los vestidos",
+    "sus vestidos",
+    "la ropa",
+    "su ropa",
+    "ropa"
+   ],
+   "mostrar": "Su vestido"
+  },
+  {
+   "id": "DT08-F05",
+   "dif": "facil",
+   "ref": "Dt 8:5",
+   "pregunta": "¿Con quién compara Moisés a Jehová cuando castiga a Israel?",
+   "explicacion": "Israel debía reconocerlo en su corazón.",
+   "verificar": [
+    {
+     "ref": "8:5",
+     "contiene": [
+      "como castiga el hombre a su hijo, así Jehová tu Dios te castiga"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con un hombre y su hijo",
+    "Con un rey y su siervo",
+    "Con un juez y un ladrón",
+    "Con un pastor y su oveja"
+   ]
+  },
+  {
+   "id": "DT08-F06",
+   "dif": "facil",
+   "ref": "Dt 8:8",
+   "pregunta": "¿Qué dos cereales se nombran entre los productos de la tierra adonde entraba Israel?",
+   "explicacion": "La tierra tenía también árboles frutales.",
+   "verificar": [
+    {
+     "ref": "8:8",
+     "contiene": [
+      "tierra de trigo y cebada"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "trigo cebada",
+    "trigo y cebada",
+    "el trigo y la cebada"
+   ],
+   "mostrar": "Trigo y cebada",
+   "conjunto": true
+  },
+  {
+   "id": "DT08-F07",
+   "dif": "facil",
+   "ref": "Dt 8:9",
+   "pregunta": "¿Qué metal sacaría Israel de los montes de su tierra?",
+   "explicacion": "Nada le faltaría en aquella tierra.",
+   "verificar": [
+    {
+     "ref": "8:9",
+     "contiene": [
+      "de cuyos montes sacarás cobre"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cobre",
+    "el cobre"
+   ],
+   "mostrar": "Cobre"
+  },
+  {
+   "id": "DT08-F08",
+   "dif": "facil",
+   "ref": "Dt 8:10",
+   "pregunta": "¿Por qué bendeciría Israel a Jehová después de comer y saciarse?",
+   "explicacion": "Jehová se la habría dado.",
+   "verificar": [
+    {
+     "ref": "8:10",
+     "contiene": [
+      "bendecirás a Jehová tu Dios por la buena tierra que te habrá dado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por la buena tierra recibida",
+    "Por la victoria en la guerra",
+    "Por los hijos que le nacieran",
+    "Por la salida de Egipto"
+   ]
+  },
+  {
+   "id": "DT08-F09",
+   "dif": "facil",
+   "ref": "Dt 8:14",
+   "pregunta": "¿Qué podía pasarle al corazón de Israel cuando se aumentara todo lo que tenía?",
+   "explicacion": "Moisés avisa también del peligro de olvidar a Jehová.",
+   "verificar": [
+    {
+     "ref": "8:14",
+     "contiene": [
+      "y se enorgullezca tu corazón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que se enorgulleciera",
+    "Que se entristeciera",
+    "Que se acobardara",
+    "Que se dividiera"
+   ]
+  },
+  {
+   "id": "DT08-F10",
+   "dif": "facil",
+   "ref": "Dt 8:15",
+   "pregunta": "¿Qué dos clases de animales llenaban el desierto que atravesó Israel?",
+   "explicacion": "Jehová hizo caminar a Israel por allí.",
+   "verificar": [
+    {
+     "ref": "8:15",
+     "contiene": [
+      "lleno de serpientes ardientes, y de escorpiones"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "serpientes escorpiones",
+    "serpientes y escorpiones",
+    "serpientes ardientes y escorpiones",
+    "serpientes ardientes escorpiones",
+    "las serpientes y los escorpiones"
+   ],
+   "mostrar": "Serpientes y escorpiones",
+   "conjunto": true
+  },
+  {
+   "id": "DT08-F11",
+   "dif": "facil",
+   "ref": "Dt 8:15",
+   "pregunta": "¿De dónde sacó Jehová agua para Israel en el desierto?",
+   "explicacion": "Era un lugar donde no había agua.",
+   "verificar": [
+    {
+     "ref": "8:15",
+     "contiene": [
+      "él te sacó agua de la roca del pedernal"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "de la roca",
+    "roca",
+    "la roca",
+    "de una roca",
+    "de la roca del pedernal",
+    "roca del pedernal",
+    "la roca del pedernal",
+    "del pedernal",
+    "pedernal"
+   ],
+   "mostrar": "De la roca"
+  },
+  {
+   "id": "DT08-F12",
+   "dif": "facil",
+   "ref": "Dt 8:17",
+   "pregunta": "¿A qué podría atribuir Israel su riqueza al hablar en su corazón?",
+   "explicacion": "Moisés responde que debe acordarse de Jehová.",
+   "verificar": [
+    {
+     "ref": "8:17",
+     "contiene": [
+      "Mi poder y la fuerza de mi mano me han traído esta riqueza"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A la fuerza de su mano",
+    "A la herencia de sus padres",
+    "A los dioses de la tierra",
+    "Al botín de sus guerras"
+   ]
+  },
+  {
+   "id": "DT08-F13",
+   "dif": "facil",
+   "ref": "Dt 8:19-20",
+   "pregunta": "¿Como quiénes perecería Israel si se olvidaba de Jehová y servía a dioses ajenos?",
+   "explicacion": "Moisés lo afirma aquel mismo día ante el pueblo.",
+   "verificar": [
+    {
+     "ref": "8:19-20",
+     "contiene": [
+      "Como las naciones que Jehová destruirá delante de vosotros, así pereceréis"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como las naciones que Jehová destruiría",
+    "Como los egipcios que persiguieron a Israel",
+    "Como los ancianos que murieron en el desierto",
+    "Como los reyes que pelearon contra Moisés"
+   ]
+  },
+  {
+   "id": "DT08-D01",
+   "dif": "dificil",
+   "ref": "Dt 8:1",
+   "pregunta": "¿Cómo había prometido Jehová la tierra que Israel iba a poseer?",
+   "explicacion": "La promesa venía del tiempo de los padres.",
+   "verificar": [
+    {
+     "ref": "8:1",
+     "contiene": [
+      "la tierra que Jehová prometió con juramento a vuestros padres"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "con juramento",
+    "juramento",
+    "con un juramento",
+    "por juramento",
+    "bajo juramento",
+    "jurando"
+   ],
+   "mostrar": "Con juramento"
+  },
+  {
+   "id": "DT08-D02",
+   "dif": "dificil",
+   "ref": "Dt 8:1",
+   "pregunta": "Además de vivir y poseer la tierra, ¿qué lograría Israel al cumplir los mandamientos?",
+   "explicacion": "Debían cuidar de poner por obra todo mandamiento.",
+   "verificar": [
+    {
+     "ref": "8:1",
+     "contiene": [
+      "para que viváis, y seáis multiplicados"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ser multiplicado",
+    "Ser temido",
+    "Ser perdonado",
+    "Ser coronado"
+   ]
+  },
+  {
+   "id": "DT08-D03",
+   "dif": "dificil",
+   "ref": "Dt 8:3",
+   "pregunta": "¿Qué le hizo tener Jehová a Israel antes de sustentarlo?",
+   "explicacion": "Fue una parte de la aflicción de Israel.",
+   "verificar": [
+    {
+     "ref": "8:3",
+     "contiene": [
+      "Y te afligió, y te hizo tener hambre"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "hambre",
+    "el hambre"
+   ],
+   "mostrar": "Hambre"
+  },
+  {
+   "id": "DT08-D04",
+   "dif": "dificil",
+   "ref": "Dt 8:3",
+   "pregunta": "¿Quiénes tampoco habían conocido la comida con que Jehová sustentó a Israel?",
+   "explicacion": "Era algo nuevo para el pueblo.",
+   "verificar": [
+    {
+     "ref": "8:3",
+     "contiene": [
+      "comida que no conocías tú, ni tus padres la habían conocido"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los padres de Israel",
+    "Los reyes de Canaán",
+    "Los magos de Egipto",
+    "Los hijos de Esaú"
+   ]
+  },
+  {
+   "id": "DT08-D05",
+   "dif": "dificil",
+   "ref": "Dt 8:4",
+   "pregunta": "¿Qué parte del cuerpo no se le hinchó a Israel mientras andaba por el desierto?",
+   "explicacion": "Así fue durante cuarenta años.",
+   "verificar": [
+    {
+     "ref": "8:4",
+     "contiene": [
+      "ni el pie se te ha hinchado en estos cuarenta años"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "el pie",
+    "pie",
+    "su pie",
+    "los pies",
+    "pies",
+    "sus pies"
+   ],
+   "mostrar": "El pie"
+  },
+  {
+   "id": "DT08-D06",
+   "dif": "dificil",
+   "ref": "Dt 8:7",
+   "pregunta": "¿Dónde brotan las aguas de la tierra adonde Jehová introducía a Israel?",
+   "explicacion": "Allí hay arroyos y fuentes.",
+   "verificar": [
+    {
+     "ref": "8:7",
+     "contiene": [
+      "de fuentes y de manantiales, que brotan en vegas y montes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En vegas y montes",
+    "En cuevas y peñas",
+    "En bosques y llanos",
+    "En campos y viñas"
+   ]
+  },
+  {
+   "id": "DT08-D07",
+   "dif": "dificil",
+   "ref": "Dt 8:8",
+   "pregunta": "¿Qué alimento dulce se nombra entre los productos de la tierra adonde entraba Israel?",
+   "explicacion": "Moisés describe lo que da la tierra.",
+   "verificar": [
+    {
+     "ref": "8:8",
+     "contiene": [
+      "tierra de olivos, de aceite y de miel"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "miel",
+    "la miel",
+    "de miel"
+   ],
+   "mostrar": "Miel"
+  },
+  {
+   "id": "DT08-D08",
+   "dif": "dificil",
+   "ref": "Dt 8:9",
+   "pregunta": "Según Moisés, ¿qué son las piedras de la tierra adonde entraba Israel?",
+   "explicacion": "En los montes habría también otro metal.",
+   "verificar": [
+    {
+     "ref": "8:9",
+     "contiene": [
+      "tierra cuyas piedras son hierro"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "hierro",
+    "de hierro",
+    "el hierro"
+   ],
+   "mostrar": "Hierro"
+  },
+  {
+   "id": "DT08-D09",
+   "dif": "dificil",
+   "ref": "Dt 8:9",
+   "pregunta": "¿Cómo comería Israel el pan en la tierra que iba a recibir?",
+   "explicacion": "Tampoco le faltaría ninguna otra cosa.",
+   "verificar": [
+    {
+     "ref": "8:9",
+     "contiene": [
+      "no comerás el pan con escasez"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sin escasez",
+    "Sin levadura",
+    "Sin fatiga",
+    "Sin reposo"
+   ]
+  },
+  {
+   "id": "DT08-D10",
+   "dif": "dificil",
+   "ref": "Dt 8:12",
+   "pregunta": "¿Qué edificaría Israel en su tierra, según la advertencia de Moisés?",
+   "explicacion": "Israel habitaría en ellas.",
+   "verificar": [
+    {
+     "ref": "8:12",
+     "contiene": [
+      "y edifiques buenas casas en que habites"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Buenas casas",
+    "Altas torres",
+    "Grandes graneros",
+    "Fuertes murallas"
+   ]
+  },
+  {
+   "id": "DT08-D11",
+   "dif": "dificil",
+   "ref": "Dt 8:14",
+   "pregunta": "¿Cómo llama Moisés a Egipto al advertir a Israel que no olvide a Jehová?",
+   "explicacion": "Jehová sacó de allí a Israel.",
+   "verificar": [
+    {
+     "ref": "8:14",
+     "contiene": [
+      "te sacó de tierra de Egipto, de casa de servidumbre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Casa de servidumbre",
+    "Tierra de tinieblas",
+    "Casa de idolatría",
+    "Tierra de aflicción"
+   ]
+  },
+  {
+   "id": "DT08-D12",
+   "dif": "dificil",
+   "ref": "Dt 8:16",
+   "pregunta": "¿Qué quería hacer Jehová a la postre con Israel, después de afligirlo y probarlo?",
+   "explicacion": "La aflicción no era el final.",
+   "verificar": [
+    {
+     "ref": "8:16",
+     "contiene": [
+      "afligiéndote y probándote, para a la postre hacerte bien"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hacerle bien",
+    "Darle un rey",
+    "Hacerle sabio",
+    "Darle reposo"
+   ]
+  },
+  {
+   "id": "DT08-D13",
+   "dif": "dificil",
+   "ref": "Dt 8:18",
+   "pregunta": "¿A fin de qué da Jehová a Israel el poder para hacer las riquezas?",
+   "explicacion": "Por eso Israel debía acordarse de él.",
+   "verificar": [
+    {
+     "ref": "8:18",
+     "contiene": [
+      "a fin de confirmar su pacto que juró a tus padres"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De confirmar su pacto",
+    "De ayudar a los pobres",
+    "De premiar su justicia",
+    "De levantar un santuario"
+   ]
+  }
+ ]
+}
