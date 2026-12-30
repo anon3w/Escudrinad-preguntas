@@ -1,0 +1,868 @@
+{
+ "libro": "Deuteronomio",
+ "nivel": "Deuteronomio 5",
+ "titulo": "El pacto y los mandamientos",
+ "capitulos": [
+  5
+ ],
+ "preguntas": [
+  {
+   "id": "DT05-F01",
+   "dif": "facil",
+   "ref": "Dt 5:2",
+   "pregunta": "¿En qué lugar hizo Jehová pacto con Israel, según recuerda Moisés?",
+   "explicacion": "Moisés habla del pacto a todo Israel.",
+   "verificar": [
+    {
+     "ref": "5:2",
+     "contiene": [
+      "Jehová nuestro Dios hizo pacto con nosotros en Horeb"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Horeb",
+    "Nebo",
+    "Hermón",
+    "Gerizim"
+   ]
+  },
+  {
+   "id": "DT05-F02",
+   "dif": "facil",
+   "ref": "Dt 5:3",
+   "pregunta": "¿Con quiénes dice Moisés que Jehová no hizo este pacto?",
+   "explicacion": "Lo hizo con los que estaban vivos aquel día.",
+   "verificar": [
+    {
+     "ref": "5:3",
+     "contiene": [
+      "No con nuestros padres hizo Jehová este pacto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con sus padres",
+    "Con sus hijos",
+    "Con los levitas",
+    "Con los extranjeros"
+   ]
+  },
+  {
+   "id": "DT05-F03",
+   "dif": "facil",
+   "ref": "Dt 5:4",
+   "pregunta": "¿De qué manera dice Moisés que Jehová habló con el pueblo en el monte?",
+   "explicacion": "Moisés se lo recuerda a los que estaban allí presentes.",
+   "verificar": [
+    {
+     "ref": "5:4",
+     "contiene": [
+      "Cara a cara habló Jehová con vosotros en el monte"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cara a cara",
+    "Por sueños",
+    "Por visiones",
+    "Por medio de un ángel"
+   ]
+  },
+  {
+   "id": "DT05-F04",
+   "dif": "facil",
+   "ref": "Dt 5:5",
+   "pregunta": "¿De qué tuvo temor el pueblo, por lo que no subió al monte?",
+   "explicacion": "Moisés les declaraba la palabra de Jehová.",
+   "verificar": [
+    {
+     "ref": "5:5",
+     "contiene": [
+      "vosotros tuvisteis temor del fuego, y no subisteis al monte"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "del fuego",
+    "fuego",
+    "el fuego",
+    "al fuego",
+    "gran fuego",
+    "del gran fuego",
+    "de este gran fuego"
+   ],
+   "mostrar": "Del fuego"
+  },
+  {
+   "id": "DT05-F05",
+   "dif": "facil",
+   "ref": "Dt 5:7",
+   "pregunta": "¿Qué no debía tener Israel delante de Jehová?",
+   "explicacion": "Es lo primero que se prohíbe después de recordar la salida de Egipto.",
+   "verificar": [
+    {
+     "ref": "5:7",
+     "contiene": [
+      "No tendrás dioses ajenos delante de mí"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "dioses ajenos",
+    "otros dioses",
+    "dioses",
+    "dioses extranos",
+    "a dioses ajenos",
+    "a otros dioses"
+   ],
+   "mostrar": "Dioses ajenos"
+  },
+  {
+   "id": "DT05-F06",
+   "dif": "facil",
+   "ref": "Dt 5:11",
+   "pregunta": "¿Qué manda Jehová no tomar en vano?",
+   "explicacion": "Al que lo haga, Jehová no lo dará por inocente.",
+   "verificar": [
+    {
+     "ref": "5:11",
+     "contiene": [
+      "No tomarás el nombre de Jehová tu Dios en vano"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "el nombre de jehova",
+    "nombre de jehova",
+    "su nombre",
+    "el nombre",
+    "nombre",
+    "el nombre de dios",
+    "nombre de dios",
+    "el nombre de jehova tu dios",
+    "el nombre de jehova dios",
+    "el nombre del senor",
+    "nombre del senor",
+    "el nombre de jehova su dios"
+   ],
+   "mostrar": "El nombre de Jehová"
+  },
+  {
+   "id": "DT05-F07",
+   "dif": "facil",
+   "ref": "Dt 5:13",
+   "pregunta": "¿Cuántos días se debe trabajar y hacer toda la obra?",
+   "explicacion": "El día siguiente es de reposo.",
+   "verificar": [
+    {
+     "ref": "5:13",
+     "contiene": [
+      "Seis días trabajarás, y harás toda tu obra"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "seis",
+    "6",
+    "seis dias",
+    "6 dias"
+   ],
+   "mostrar": "Seis"
+  },
+  {
+   "id": "DT05-F08",
+   "dif": "facil",
+   "ref": "Dt 5:15",
+   "pregunta": "¿Qué debe recordar Israel de su pasado al guardar el día de reposo?",
+   "explicacion": "Jehová lo sacó de allá, y por eso le manda guardar ese día.",
+   "verificar": [
+    {
+     "ref": "5:15",
+     "contiene": [
+      "Acuérdate que fuiste siervo en tierra de Egipto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que fue siervo en Egipto",
+    "Que peregrinó en el desierto",
+    "Que descendía de Abraham",
+    "Que venció a sus enemigos"
+   ]
+  },
+  {
+   "id": "DT05-F09",
+   "dif": "facil",
+   "ref": "Dt 5:16",
+   "pregunta": "¿Qué se promete al que honra a su padre y a su madre?",
+   "explicacion": "Es sobre la tierra que Jehová da a Israel.",
+   "verificar": [
+    {
+     "ref": "5:16",
+     "contiene": [
+      "para que sean prolongados tus días, y para que te vaya bien"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Días prolongados y que le vaya bien",
+    "Muchos hijos y grandes rebaños",
+    "Victoria y descanso de sus enemigos",
+    "Lluvia y buenas cosechas"
+   ]
+  },
+  {
+   "id": "DT05-F10",
+   "dif": "facil",
+   "ref": "Dt 5:19",
+   "pregunta": "¿Cuál de estas prohibiciones está entre los mandamientos escritos en las dos tablas?",
+   "explicacion": "Es uno de los mandamientos más breves.",
+   "verificar": [
+    {
+     "ref": "5:19",
+     "contiene": [
+      "No hurtarás"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No hurtarás",
+    "No comerás sangre",
+    "No raparás tu cabeza",
+    "No tomarás soborno"
+   ]
+  },
+  {
+   "id": "DT05-F11",
+   "dif": "facil",
+   "ref": "Dt 5:20",
+   "pregunta": "¿Qué manda Jehová no decir contra el prójimo?",
+   "explicacion": "El mandamiento siguiente también habla del prójimo.",
+   "verificar": [
+    {
+     "ref": "5:20",
+     "contiene": [
+      "No dirás falso testimonio contra tu prójimo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "falso testimonio",
+    "falsos testimonios",
+    "un falso testimonio",
+    "testimonio falso"
+   ],
+   "mostrar": "Falso testimonio"
+  },
+  {
+   "id": "DT05-F12",
+   "dif": "facil",
+   "ref": "Dt 5:23",
+   "pregunta": "¿Quiénes fueron a hablar con Moisés tras oír la voz desde las tinieblas?",
+   "explicacion": "Le hablaron de lo que habían visto y oído.",
+   "verificar": [
+    {
+     "ref": "5:23",
+     "contiene": [
+      "vinisteis a mí, todos los príncipes de vuestras tribus, y vuestros ancianos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los príncipes de las tribus y los ancianos",
+    "Los sacerdotes y los levitas",
+    "Los jóvenes y los hombres de guerra",
+    "Los jueces y los escribas"
+   ]
+  },
+  {
+   "id": "DT05-F13",
+   "dif": "facil",
+   "ref": "Dt 5:25",
+   "pregunta": "¿Qué temían los que acudieron a Moisés que les pasara si oían otra vez a Jehová?",
+   "explicacion": "Por eso no querían volver a oírlo ellos mismos.",
+   "verificar": [
+    {
+     "ref": "5:25",
+     "contiene": [
+      "si oyéremos otra vez la voz de Jehová nuestro Dios, moriremos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que morirían",
+    "Que quedarían ciegos",
+    "Que perderían el habla",
+    "Que serían esparcidos"
+   ]
+  },
+  {
+   "id": "DT05-F14",
+   "dif": "facil",
+   "ref": "Dt 5:27",
+   "pregunta": "¿Qué pidieron a Moisés los que acudieron a él?",
+   "explicacion": "Dijeron que ellos lo oirían y lo harían.",
+   "verificar": [
+    {
+     "ref": "5:27",
+     "contiene": [
+      "tú nos dirás todo lo que Jehová nuestro Dios te dijere"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que oyera a Jehová y les dijera sus palabras",
+    "Que rogara a Jehová que perdonara al pueblo",
+    "Que los guiara de regreso a Egipto",
+    "Que pidiera a Jehová una señal en el cielo"
+   ]
+  },
+  {
+   "id": "DT05-F15",
+   "dif": "facil",
+   "ref": "Dt 5:30",
+   "pregunta": "¿Adónde mandó Jehová que volviera el pueblo?",
+   "explicacion": "Moisés debía llevarles este mensaje.",
+   "verificar": [
+    {
+     "ref": "5:30",
+     "contiene": [
+      "Volveos a vuestras tiendas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "a sus tiendas",
+    "tiendas",
+    "sus tiendas",
+    "las tiendas",
+    "a las tiendas",
+    "a vuestras tiendas",
+    "vuestras tiendas",
+    "a su tienda",
+    "a tiendas"
+   ],
+   "mostrar": "A sus tiendas"
+  },
+  {
+   "id": "DT05-D01",
+   "dif": "dificil",
+   "ref": "Dt 5:5",
+   "pregunta": "¿Dónde dice Moisés que estaba él cuando Jehová habló en el monte?",
+   "explicacion": "Desde allí declaraba al pueblo lo que Jehová decía.",
+   "verificar": [
+    {
+     "ref": "5:5",
+     "contiene": [
+      "Yo estaba entonces entre Jehová y vosotros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Entre Jehová y el pueblo",
+    "Detrás de todo el pueblo",
+    "Junto a la puerta del tabernáculo",
+    "En medio de los levitas"
+   ]
+  },
+  {
+   "id": "DT05-D02",
+   "dif": "dificil",
+   "ref": "Dt 5:8",
+   "pregunta": "No se debía hacer imagen de cosa de los cielos, ni de la tierra, ¿ni de qué otro lugar?",
+   "explicacion": "Son las que están debajo de la tierra.",
+   "verificar": [
+    {
+     "ref": "5:8",
+     "contiene": [
+      "ni en las aguas debajo de la tierra"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "de las aguas",
+    "las aguas",
+    "aguas",
+    "agua",
+    "el agua",
+    "del agua",
+    "en las aguas",
+    "las aguas debajo de la tierra",
+    "de las aguas debajo de la tierra",
+    "en las aguas debajo de la tierra",
+    "aguas debajo de la tierra"
+   ],
+   "mostrar": "De las aguas"
+  },
+  {
+   "id": "DT05-D03",
+   "dif": "dificil",
+   "ref": "Dt 5:9",
+   "pregunta": "¿Con qué dos palabras se describe Jehová al prohibir inclinarse ante las imágenes?",
+   "explicacion": "Prohíbe tanto inclinarse a ellas como servirlas.",
+   "verificar": [
+    {
+     "ref": "5:9",
+     "contiene": [
+      "yo soy Jehová tu Dios, fuerte, celoso"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "fuerte celoso",
+    "fuerte y celoso",
+    "fuerte o celoso",
+    "fuerte u celoso",
+    "dios fuerte celoso",
+    "dios fuerte y celoso",
+    "dios fuerte o celoso",
+    "dios fuerte u celoso",
+    "un dios fuerte celoso",
+    "un dios fuerte y celoso",
+    "un dios fuerte o celoso",
+    "un dios fuerte u celoso"
+   ],
+   "mostrar": "Fuerte y celoso",
+   "conjunto": true
+  },
+  {
+   "id": "DT05-D04",
+   "dif": "dificil",
+   "ref": "Dt 5:9",
+   "pregunta": "¿Hasta qué generación visita Jehová la maldad de los padres en los que le aborrecen?",
+   "explicacion": "La maldad de los padres es visitada sobre los hijos.",
+   "verificar": [
+    {
+     "ref": "5:9",
+     "contiene": [
+      "hasta la tercera y cuarta generación de los que me aborrecen"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hasta la tercera y cuarta",
+    "Hasta la primera y segunda",
+    "Hasta la sexta y séptima",
+    "Hasta la novena y décima"
+   ]
+  },
+  {
+   "id": "DT05-D05",
+   "dif": "dificil",
+   "ref": "Dt 5:10",
+   "pregunta": "¿A cuántos hace Jehová misericordia, de los que le aman y guardan sus mandamientos?",
+   "explicacion": "Lo dice al hablar de las imágenes.",
+   "verificar": [
+    {
+     "ref": "5:10",
+     "contiene": [
+      "que hago misericordia a millares, a los que me aman"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A millares",
+    "A centenares",
+    "A setenta",
+    "A siete"
+   ]
+  },
+  {
+   "id": "DT05-D06",
+   "dif": "dificil",
+   "ref": "Dt 5:14",
+   "pregunta": "¿Qué dos animales se nombran en el mandamiento del día de reposo?",
+   "explicacion": "Luego añade que tampoco trabaje ningún otro animal.",
+   "verificar": [
+    {
+     "ref": "5:14",
+     "contiene": [
+      "ni tu buey, ni tu asno, ni ningún animal tuyo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "buey asno",
+    "buey y asno",
+    "buey o asno",
+    "buey u asno",
+    "el buey el asno",
+    "el buey y el asno",
+    "el buey o el asno",
+    "el buey u el asno",
+    "tu buey tu asno",
+    "tu buey y tu asno",
+    "tu buey o tu asno",
+    "tu buey u tu asno",
+    "al buey al asno",
+    "al buey y al asno",
+    "al buey o al asno",
+    "al buey u al asno",
+    "su buey su asno",
+    "su buey y su asno",
+    "su buey o su asno",
+    "su buey u su asno",
+    "un buey un asno",
+    "un buey y un asno",
+    "un buey o un asno",
+    "un buey u un asno",
+    "bueyes asnos",
+    "bueyes y asnos",
+    "bueyes o asnos",
+    "bueyes u asnos",
+    "los bueyes los asnos",
+    "los bueyes y los asnos",
+    "los bueyes o los asnos",
+    "los bueyes u los asnos"
+   ],
+   "mostrar": "Buey y asno",
+   "conjunto": true
+  },
+  {
+   "id": "DT05-D07",
+   "dif": "dificil",
+   "ref": "Dt 5:14",
+   "pregunta": "En el mandamiento del día de reposo, ¿quiénes deben descansar «como tú»?",
+   "explicacion": "El mandamiento alcanza a toda la casa.",
+   "verificar": [
+    {
+     "ref": "5:14",
+     "contiene": [
+      "para que descanse tu siervo y tu sierva como tú"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El siervo y la sierva",
+    "La viuda y el huérfano",
+    "El padre y la madre",
+    "El sacerdote y el levita"
+   ]
+  },
+  {
+   "id": "DT05-D08",
+   "dif": "dificil",
+   "ref": "Dt 5:14",
+   "pregunta": "Además de los de la casa y los animales, ¿quién no debe trabajar el día de reposo?",
+   "explicacion": "Se refiere al que está dentro de las puertas de Israel.",
+   "verificar": [
+    {
+     "ref": "5:14",
+     "contiene": [
+      "ni el extranjero que está dentro de tus puertas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "el extranjero",
+    "extranjero",
+    "extranjeros",
+    "los extranjeros",
+    "un extranjero",
+    "ni el extranjero",
+    "el extranjero que esta dentro de tus puertas"
+   ],
+   "mostrar": "El extranjero"
+  },
+  {
+   "id": "DT05-D09",
+   "dif": "dificil",
+   "ref": "Dt 5:15",
+   "pregunta": "En el mandamiento del día de reposo, ¿con qué se dice que Jehová sacó a su pueblo?",
+   "explicacion": "Es algo de lo que el pueblo debe acordarse.",
+   "verificar": [
+    {
+     "ref": "5:15",
+     "contiene": [
+      "te sacó de allá con mano fuerte y brazo extendido"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con mano fuerte y brazo extendido",
+    "Con vara alzada y voz potente",
+    "Con carros y gente de a caballo",
+    "Con viento recio y lluvia grande"
+   ]
+  },
+  {
+   "id": "DT05-D10",
+   "dif": "dificil",
+   "ref": "Dt 5:21",
+   "pregunta": "¿Qué dos bienes del prójimo se nombran, además de personas y animales, entre lo que no se debe codiciar?",
+   "explicacion": "El mandamiento acaba incluyendo cualquier otra cosa del prójimo.",
+   "verificar": [
+    {
+     "ref": "5:21",
+     "contiene": [
+      "ni desearás la casa de tu prójimo, ni su tierra"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "casa tierra",
+    "casa y tierra",
+    "casa o tierra",
+    "casa u tierra",
+    "la casa la tierra",
+    "la casa y la tierra",
+    "la casa o la tierra",
+    "la casa u la tierra",
+    "su casa su tierra",
+    "su casa y su tierra",
+    "su casa o su tierra",
+    "su casa u su tierra",
+    "casas tierras",
+    "casas y tierras",
+    "casas o tierras",
+    "casas u tierras",
+    "la casa tierra",
+    "la casa y tierra",
+    "la casa o tierra",
+    "la casa u tierra",
+    "casa del projimo tierra",
+    "casa del projimo y tierra",
+    "casa del projimo o tierra",
+    "casa del projimo u tierra"
+   ],
+   "mostrar": "Casa y tierra",
+   "conjunto": true
+  },
+  {
+   "id": "DT05-D11",
+   "dif": "dificil",
+   "ref": "Dt 5:22",
+   "pregunta": "¿Cómo habló Jehová estas palabras a toda la congregación?",
+   "explicacion": "Dice Moisés que después no añadió más.",
+   "verificar": [
+    {
+     "ref": "5:22",
+     "contiene": [
+      "de la nube y de la oscuridad, a gran voz"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A gran voz",
+    "A media voz",
+    "Con voz apacible",
+    "Con voz de lamento"
+   ]
+  },
+  {
+   "id": "DT05-D12",
+   "dif": "dificil",
+   "ref": "Dt 5:24",
+   "pregunta": "¿Qué dos cosas suyas dijeron los que acudieron a Moisés que Jehová les había mostrado?",
+   "explicacion": "También decían haber oído su voz.",
+   "verificar": [
+    {
+     "ref": "5:24",
+     "contiene": [
+      "Jehová nuestro Dios nos ha mostrado su gloria y su grandeza"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "gloria grandeza",
+    "gloria y grandeza",
+    "gloria o grandeza",
+    "gloria u grandeza",
+    "la gloria la grandeza",
+    "la gloria y la grandeza",
+    "la gloria o la grandeza",
+    "la gloria u la grandeza",
+    "su gloria su grandeza",
+    "su gloria y su grandeza",
+    "su gloria o su grandeza",
+    "su gloria u su grandeza",
+    "su gloria grandeza",
+    "su gloria y grandeza",
+    "su gloria o grandeza",
+    "su gloria u grandeza",
+    "la gloria grandeza",
+    "la gloria y grandeza",
+    "la gloria o grandeza",
+    "la gloria u grandeza"
+   ],
+   "mostrar": "Su gloria y su grandeza",
+   "conjunto": true
+  },
+  {
+   "id": "DT05-D13",
+   "dif": "dificil",
+   "ref": "Dt 5:26",
+   "pregunta": "¿Qué nombre dieron a Dios los que preguntaron a Moisés: «¿Qué es el hombre…?»?",
+   "explicacion": "Se admiraban de haberlo oído hablar.",
+   "verificar": [
+    {
+     "ref": "5:26",
+     "contiene": [
+      "para que oiga la voz del Dios viviente"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El Dios viviente",
+    "El Dios altísimo",
+    "El Dios eterno",
+    "El Dios de los ejércitos"
+   ]
+  },
+  {
+   "id": "DT05-D14",
+   "dif": "dificil",
+   "ref": "Dt 5:28",
+   "pregunta": "¿Qué dijo Jehová a Moisés sobre las palabras que le había hablado el pueblo?",
+   "explicacion": "Jehová había oído lo que hablaron con Moisés.",
+   "verificar": [
+    {
+     "ref": "5:28",
+     "contiene": [
+      "bien está todo lo que han dicho"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que estaba bien todo lo dicho",
+    "Que eran palabras de murmuración",
+    "Que hablaban sin entendimiento",
+    "Que pronto las olvidarían"
+   ]
+  },
+  {
+   "id": "DT05-D15",
+   "dif": "dificil",
+   "ref": "Dt 5:29",
+   "pregunta": "¿Qué corazón deseó Jehová que tuviera el pueblo?",
+   "explicacion": "Así les iría bien a ellos y a sus hijos para siempre.",
+   "verificar": [
+    {
+     "ref": "5:29",
+     "contiene": [
+      "¡Quién diera que tuviesen tal corazón, que me temiesen"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Uno que le temiera",
+    "Uno que no desmayara",
+    "Uno que supiera perdonar",
+    "Uno que se alegrara"
+   ]
+  },
+  {
+   "id": "DT05-D16",
+   "dif": "dificil",
+   "ref": "Dt 5:31",
+   "pregunta": "Después de despedir al pueblo, ¿qué mandó Jehová a Moisés?",
+   "explicacion": "Moisés tendría que enseñárselos después al pueblo.",
+   "verificar": [
+    {
+     "ref": "5:31",
+     "contiene": [
+      "Y tú quédate aquí conmigo, y te diré todos los mandamientos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Quedarse con él para oír los mandamientos",
+    "Subir a otro monte para ver la tierra",
+    "Escoger varones para reconocer el camino",
+    "Escribir los nombres de las familias"
+   ]
+  },
+  {
+   "id": "DT05-D17",
+   "dif": "dificil",
+   "ref": "Dt 5:32",
+   "pregunta": "Al mandar hacer lo que Jehová ha ordenado, ¿a qué dos lados pide Moisés no apartarse?",
+   "explicacion": "Les pide seguir en todo el camino mandado.",
+   "verificar": [
+    {
+     "ref": "5:32",
+     "contiene": [
+      "no os apartéis a diestra ni a siniestra"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "diestra siniestra",
+    "diestra y siniestra",
+    "diestra o siniestra",
+    "diestra u siniestra",
+    "a diestra siniestra",
+    "a diestra y siniestra",
+    "a diestra o siniestra",
+    "a diestra u siniestra",
+    "a diestra a siniestra",
+    "a diestra y a siniestra",
+    "a diestra o a siniestra",
+    "a diestra u a siniestra",
+    "la diestra la siniestra",
+    "la diestra y la siniestra",
+    "la diestra o la siniestra",
+    "la diestra u la siniestra",
+    "a la diestra a la siniestra",
+    "a la diestra y a la siniestra",
+    "a la diestra o a la siniestra",
+    "a la diestra u a la siniestra",
+    "derecha izquierda",
+    "derecha y izquierda",
+    "derecha o izquierda",
+    "derecha u izquierda",
+    "a derecha a izquierda",
+    "a derecha y a izquierda",
+    "a derecha o a izquierda",
+    "a derecha u a izquierda",
+    "a derecha izquierda",
+    "a derecha y izquierda",
+    "a derecha o izquierda",
+    "a derecha u izquierda",
+    "la derecha la izquierda",
+    "la derecha y la izquierda",
+    "la derecha o la izquierda",
+    "la derecha u la izquierda",
+    "a la derecha a la izquierda",
+    "a la derecha y a la izquierda",
+    "a la derecha o a la izquierda",
+    "a la derecha u a la izquierda"
+   ],
+   "mostrar": "A diestra y a siniestra",
+   "conjunto": true
+  }
+ ]
+}

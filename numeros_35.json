@@ -1,0 +1,634 @@
+{
+ "libro": "Números",
+ "nivel": "Números 35",
+ "titulo": "Herencia de los levitas y ciudades de refugio",
+ "capitulos": [
+  35
+ ],
+ "preguntas": [
+  {
+   "id": "NM35-F01",
+   "dif": "facil",
+   "ref": "Nm 35:3",
+   "pregunta": "¿Para qué serían los ejidos de las ciudades de los levitas?",
+   "explicacion": "Las ciudades mismas eran para habitar.",
+   "verificar": [
+    {
+     "ref": "35:3",
+     "contiene": [
+      "los ejidos de ellas serán para sus animales"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para sus animales",
+    "Para sus sepulcros",
+    "Para sus mercados",
+    "Para sus huéspedes"
+   ]
+  },
+  {
+   "id": "NM35-F02",
+   "dif": "facil",
+   "ref": "Nm 35:6",
+   "pregunta": "¿Cuántas ciudades de refugio debía haber en total?",
+   "explicacion": "Salían de las ciudades dadas a los levitas.",
+   "verificar": [
+    {
+     "ref": "35:6",
+     "contiene": [
+      "seis ciudades serán de refugio"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "seis",
+    "6",
+    "seis ciudades",
+    "6 ciudades"
+   ],
+   "mostrar": "Seis"
+  },
+  {
+   "id": "NM35-F03",
+   "dif": "facil",
+   "ref": "Nm 35:7",
+   "pregunta": "¿Cuántas ciudades darían en total a los levitas?",
+   "explicacion": "Todas se daban con sus ejidos.",
+   "verificar": [
+    {
+     "ref": "35:7",
+     "contiene": [
+      "serán cuarenta y ocho ciudades con sus ejidos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cuarenta y ocho",
+    "48",
+    "cuarenta y ocho ciudades",
+    "48 ciudades"
+   ],
+   "mostrar": "Cuarenta y ocho"
+  },
+  {
+   "id": "NM35-F04",
+   "dif": "facil",
+   "ref": "Nm 35:10",
+   "pregunta": "¿Qué río pasarían los hijos de Israel antes de señalar las ciudades de refugio?",
+   "explicacion": "Al otro lado estaba la tierra de Canaán.",
+   "verificar": [
+    {
+     "ref": "35:10",
+     "contiene": [
+      "Cuando hayáis pasado al otro lado del Jordán"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jordan",
+    "el jordan",
+    "rio jordan",
+    "el rio jordan"
+   ],
+   "mostrar": "Jordán"
+  },
+  {
+   "id": "NM35-F05",
+   "dif": "facil",
+   "ref": "Nm 35:11",
+   "pregunta": "¿Qué condición debía cumplir el homicida para acogerse a una ciudad de refugio?",
+   "explicacion": "Para esos casos se señalaban las ciudades.",
+   "verificar": [
+    {
+     "ref": "35:11",
+     "contiene": [
+      "donde huya el homicida que hiriere a alguno de muerte sin intención"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Haber matado sin intención",
+    "Haber matado a un extranjero",
+    "Haber pagado a la familia",
+    "Haber confesado a un levita"
+   ]
+  },
+  {
+   "id": "NM35-F06",
+   "dif": "facil",
+   "ref": "Nm 35:12",
+   "pregunta": "¿De quién se refugiaba el homicida en las ciudades señaladas?",
+   "explicacion": "El homicida debía ser juzgado antes de morir.",
+   "verificar": [
+    {
+     "ref": "35:12",
+     "contiene": [
+      "os serán aquellas ciudades para refugiarse del vengador"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "vengador",
+    "del vengador",
+    "el vengador",
+    "vengador de la sangre",
+    "del vengador de la sangre",
+    "el vengador de la sangre"
+   ],
+   "mostrar": "Del vengador"
+  },
+  {
+   "id": "NM35-F07",
+   "dif": "facil",
+   "ref": "Nm 35:12",
+   "pregunta": "¿Delante de quién debía entrar en juicio el homicida refugiado?",
+   "explicacion": "No podía morir antes de ese juicio.",
+   "verificar": [
+    {
+     "ref": "35:12",
+     "contiene": [
+      "hasta que entre en juicio delante de la congregación"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De la congregación",
+    "De los levitas",
+    "Del sumo sacerdote",
+    "De los setenta ancianos"
+   ]
+  },
+  {
+   "id": "NM35-F08",
+   "dif": "facil",
+   "ref": "Nm 35:15",
+   "pregunta": "¿Para quiénes eran las ciudades de refugio, además de los hijos de Israel y del que morara entre ellos?",
+   "explicacion": "La misma protección alcanzaba a los de fuera.",
+   "verificar": [
+    {
+     "ref": "35:15",
+     "contiene": [
+      "para el extranjero y el que more entre ellos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "extranjero",
+    "el extranjero",
+    "para el extranjero",
+    "extranjeros",
+    "los extranjeros",
+    "para los extranjeros"
+   ],
+   "mostrar": "Para el extranjero"
+  },
+  {
+   "id": "NM35-F09",
+   "dif": "facil",
+   "ref": "Nm 35:16",
+   "pregunta": "¿Qué pena correspondía al que matara a otro con un instrumento de hierro?",
+   "explicacion": "El texto lo llama homicida.",
+   "verificar": [
+    {
+     "ref": "35:16",
+     "contiene": [
+      "homicida es; el homicida morirá"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "muerte",
+    "la muerte",
+    "morir",
+    "pena de muerte",
+    "la pena de muerte",
+    "de muerte"
+   ],
+   "mostrar": "La muerte"
+  },
+  {
+   "id": "NM35-F10",
+   "dif": "facil",
+   "ref": "Nm 35:25",
+   "pregunta": "¿Hasta la muerte de quién debía morar el homicida en su ciudad de refugio?",
+   "explicacion": "Después podía salir de la ciudad.",
+   "verificar": [
+    {
+     "ref": "35:25",
+     "contiene": [
+      "morará en ella hasta que muera el sumo sacerdote"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sumo sacerdote",
+    "el sumo sacerdote",
+    "del sumo sacerdote"
+   ],
+   "mostrar": "Del sumo sacerdote"
+  },
+  {
+   "id": "NM35-F11",
+   "dif": "facil",
+   "ref": "Nm 35:27",
+   "pregunta": "¿Dónde perdía su protección el homicida refugiado?",
+   "explicacion": "El refugiado no debía salir de allí.",
+   "verificar": [
+    {
+     "ref": "35:27",
+     "contiene": [
+      "le hallare fuera del límite de la ciudad de su refugio"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Fuera del límite de su ciudad",
+    "Dentro de la casa de un levita",
+    "Junto al muro de su ciudad",
+    "En la plaza de su ciudad"
+   ]
+  },
+  {
+   "id": "NM35-F12",
+   "dif": "facil",
+   "ref": "Nm 35:30",
+   "pregunta": "¿Por dicho de quiénes sería condenado el homicida?",
+   "explicacion": "Se exigía más de uno.",
+   "verificar": [
+    {
+     "ref": "35:30",
+     "contiene": [
+      "por dicho de testigos morirá el homicida"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "testigos",
+    "los testigos",
+    "de testigos",
+    "de los testigos",
+    "por testigos",
+    "por dicho de testigos"
+   ],
+   "mostrar": "De testigos"
+  },
+  {
+   "id": "NM35-F13",
+   "dif": "facil",
+   "ref": "Nm 35:31",
+   "pregunta": "¿Qué no debían tomar por la vida del homicida?",
+   "explicacion": "Su condena no se podía cambiar.",
+   "verificar": [
+    {
+     "ref": "35:31",
+     "contiene": [
+      "no tomaréis precio por la vida del homicida"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Precio",
+    "Juramento",
+    "Venganza",
+    "Testimonio"
+   ]
+  },
+  {
+   "id": "NM35-F14",
+   "dif": "facil",
+   "ref": "Nm 35:34",
+   "pregunta": "¿Qué no debían hacer con la tierra donde habitaban, según Jehová?",
+   "explicacion": "Jehová habitaba en medio de ella.",
+   "verificar": [
+    {
+     "ref": "35:34",
+     "contiene": [
+      "No contaminéis, pues, la tierra donde habitáis"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Contaminarla",
+    "Venderla",
+    "Medirla",
+    "Repartirla"
+   ]
+  },
+  {
+   "id": "NM35-D01",
+   "dif": "dificil",
+   "ref": "Nm 35:4",
+   "pregunta": "¿Cuántos codos alrededor de la ciudad tendrían los ejidos de los levitas?",
+   "explicacion": "Se contaban hacia afuera.",
+   "verificar": [
+    {
+     "ref": "35:4",
+     "contiene": [
+      "serán mil codos alrededor"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "mil",
+    "1000",
+    "mil codos",
+    "1000 codos"
+   ],
+   "mostrar": "Mil codos"
+  },
+  {
+   "id": "NM35-D02",
+   "dif": "dificil",
+   "ref": "Nm 35:4",
+   "pregunta": "¿Desde dónde se contaban hacia afuera los codos de los ejidos alrededor de la ciudad?",
+   "explicacion": "Los ejidos rodeaban la ciudad.",
+   "verificar": [
+    {
+     "ref": "35:4",
+     "contiene": [
+      "desde el muro de la ciudad para afuera"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Desde el muro",
+    "Desde la plaza",
+    "Desde el pozo",
+    "Desde el altar"
+   ]
+  },
+  {
+   "id": "NM35-D03",
+   "dif": "dificil",
+   "ref": "Nm 35:5",
+   "pregunta": "¿Cuántos codos debían medir fuera de la ciudad al lado del oriente?",
+   "explicacion": "La misma medida se tomaba en los otros lados.",
+   "verificar": [
+    {
+     "ref": "35:5",
+     "contiene": [
+      "al lado del oriente dos mil codos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "dos mil",
+    "2000",
+    "dos mil codos",
+    "2000 codos"
+   ],
+   "mostrar": "Dos mil codos"
+  },
+  {
+   "id": "NM35-D04",
+   "dif": "dificil",
+   "ref": "Nm 35:6",
+   "pregunta": "¿Cuántas ciudades darían a los levitas, aparte de las de refugio?",
+   "explicacion": "También ellas llevaban sus ejidos.",
+   "verificar": [
+    {
+     "ref": "35:6",
+     "contiene": [
+      "además de éstas daréis cuarenta y dos ciudades"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cuarenta y dos",
+    "42",
+    "cuarenta y dos ciudades",
+    "42 ciudades"
+   ],
+   "mostrar": "Cuarenta y dos"
+  },
+  {
+   "id": "NM35-D05",
+   "dif": "dificil",
+   "ref": "Nm 35:8",
+   "pregunta": "¿De quién debían tomar más ciudades para los levitas?",
+   "explicacion": "Cada uno daba según la posesión que heredara.",
+   "verificar": [
+    {
+     "ref": "35:8",
+     "contiene": [
+      "del que tiene mucho tomaréis mucho"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Del que tenía mucho",
+    "Del que vivía lejos",
+    "Del que tenía más hijos",
+    "Del que llegó primero"
+   ]
+  },
+  {
+   "id": "NM35-D06",
+   "dif": "dificil",
+   "ref": "Nm 35:14",
+   "pregunta": "¿Cuántas de las ciudades de refugio estarían en la tierra de Canaán?",
+   "explicacion": "Las otras estarían a este lado del Jordán.",
+   "verificar": [
+    {
+     "ref": "35:14",
+     "contiene": [
+      "tres ciudades daréis en la tierra de Canaán"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tres",
+    "3",
+    "tres ciudades",
+    "3 ciudades"
+   ],
+   "mostrar": "Tres"
+  },
+  {
+   "id": "NM35-D07",
+   "dif": "dificil",
+   "ref": "Nm 35:17-18",
+   "pregunta": "Además del instrumento de hierro, ¿con qué dos cosas en la mano podía alguien herir de muerte a otro?",
+   "explicacion": "En ambos casos el que hería era homicida.",
+   "verificar": [
+    {
+     "ref": "35:17-18",
+     "contiene": [
+      "si con piedra en la mano",
+      "si con instrumento de palo en la mano"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "piedra palo",
+    "piedra y palo",
+    "piedra o palo",
+    "piedra e instrumento de palo",
+    "piedra o instrumento de palo",
+    "piedra instrumento de palo",
+    "una piedra y un palo",
+    "una piedra o un palo",
+    "con piedra y con palo",
+    "con piedra o con palo",
+    "con piedra y palo",
+    "con piedra o palo"
+   ],
+   "mostrar": "Piedra e instrumento de palo",
+   "conjunto": true
+  },
+  {
+   "id": "NM35-D08",
+   "dif": "dificil",
+   "ref": "Nm 35:20",
+   "pregunta": "¿Por qué motivo empujaba a otro el que era culpable de su muerte?",
+   "explicacion": "Distinto era empujarlo casualmente.",
+   "verificar": [
+    {
+     "ref": "35:20",
+     "contiene": [
+      "si por odio lo empujó"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por odio",
+    "Por miedo",
+    "Por codicia",
+    "Por celos"
+   ]
+  },
+  {
+   "id": "NM35-D09",
+   "dif": "dificil",
+   "ref": "Nm 35:20",
+   "pregunta": "¿De qué modo echaba alguna cosa sobre otro el que era culpable de su muerte?",
+   "explicacion": "No era un hecho casual.",
+   "verificar": [
+    {
+     "ref": "35:20",
+     "contiene": [
+      "echó sobre él alguna cosa por asechanzas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por asechanzas",
+    "Por descuido",
+    "Por mandato",
+    "Por necesidad"
+   ]
+  },
+  {
+   "id": "NM35-D10",
+   "dif": "dificil",
+   "ref": "Nm 35:28",
+   "pregunta": "¿Adónde volvería el homicida al terminar su tiempo en la ciudad de refugio?",
+   "explicacion": "Antes de ese momento no podía regresar.",
+   "verificar": [
+    {
+     "ref": "35:28",
+     "contiene": [
+      "el homicida volverá a la tierra de su posesión"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A la tierra de su posesión",
+    "A la casa de un levita",
+    "A otra ciudad de refugio",
+    "A los campos del Jordán"
+   ]
+  },
+  {
+   "id": "NM35-D11",
+   "dif": "dificil",
+   "ref": "Nm 35:29",
+   "pregunta": "¿Qué serían las leyes sobre el homicida para Israel por sus edades?",
+   "explicacion": "Valían en todas sus habitaciones.",
+   "verificar": [
+    {
+     "ref": "35:29",
+     "contiene": [
+      "os serán por ordenanza de derecho por vuestras edades"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ordenanza de derecho",
+    "Memorial de guerra",
+    "Señal de pacto",
+    "Estatuto de sacerdotes"
+   ]
+  },
+  {
+   "id": "NM35-D12",
+   "dif": "dificil",
+   "ref": "Nm 35:33",
+   "pregunta": "¿Con qué sería expiada la tierra de la sangre derramada en ella?",
+   "explicacion": "No había otra expiación para la tierra.",
+   "verificar": [
+    {
+     "ref": "35:33",
+     "contiene": [
+      "sino por la sangre del que la derramó"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con la sangre del que la derramó",
+    "Con la sangre de un cordero",
+    "Con el agua de la purificación",
+    "Con la ofrenda de los levitas"
+   ]
+  },
+  {
+   "id": "NM35-D13",
+   "dif": "dificil",
+   "ref": "Nm 35:34",
+   "pregunta": "¿En medio de quiénes dice Jehová que habita?",
+   "explicacion": "Lo dice al hablar de la tierra que ellos habitan.",
+   "verificar": [
+    {
+     "ref": "35:34",
+     "contiene": [
+      "yo Jehová habito en medio de los hijos de Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De los hijos de Israel",
+    "De los sacerdotes",
+    "De los levitas",
+    "De los príncipes"
+   ]
+  }
+ ]
+}

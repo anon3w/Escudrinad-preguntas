@@ -1,0 +1,941 @@
+{
+ "libro": "Deuteronomio",
+ "nivel": "Deuteronomio 1",
+ "titulo": "Moisés recuerda el camino",
+ "capitulos": [
+  1
+ ],
+ "preguntas": [
+  {
+   "id": "DT01-F01",
+   "dif": "facil",
+   "ref": "Dt 1:3",
+   "pregunta": "¿A los cuántos años habló Moisés a los hijos de Israel lo que Jehová le había mandado?",
+   "explicacion": "Fue después de derrotar a dos reyes.",
+   "verificar": [
+    {
+     "ref": "1:3",
+     "contiene": [
+      "a los cuarenta años, en el mes undécimo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cuarenta",
+    "40",
+    "cuarenta anos",
+    "40 anos",
+    "a los cuarenta anos",
+    "a los 40 anos",
+    "a los cuarenta"
+   ],
+   "mostrar": "Cuarenta"
+  },
+  {
+   "id": "DT01-F02",
+   "dif": "facil",
+   "ref": "Dt 1:5",
+   "pregunta": "¿En qué tierra resolvió Moisés declarar la ley?",
+   "explicacion": "Aún estaban de este lado del Jordán.",
+   "verificar": [
+    {
+     "ref": "1:5",
+     "contiene": [
+      "en tierra de Moab, resolvió Moisés declarar esta ley"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "moab",
+    "en moab",
+    "tierra de moab",
+    "la tierra de moab",
+    "en tierra de moab"
+   ],
+   "mostrar": "Moab"
+  },
+  {
+   "id": "DT01-F03",
+   "dif": "facil",
+   "ref": "Dt 1:6",
+   "pregunta": "¿En qué monte habían estado bastante tiempo, según dijo Jehová a Israel?",
+   "explicacion": "Jehová les mandó volverse y partir de allí.",
+   "verificar": [
+    {
+     "ref": "1:6",
+     "contiene": [
+      "Jehová nuestro Dios nos habló en Horeb"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "horeb",
+    "en horeb",
+    "monte horeb",
+    "el monte horeb",
+    "monte de horeb",
+    "el monte de horeb"
+   ],
+   "mostrar": "Horeb"
+  },
+  {
+   "id": "DT01-F04",
+   "dif": "facil",
+   "ref": "Dt 1:7",
+   "pregunta": "¿Hasta qué gran río se extendía la tierra a la que Jehová mandó ir a Israel?",
+   "explicacion": "También se nombran el Neguev y el Líbano.",
+   "verificar": [
+    {
+     "ref": "1:7",
+     "contiene": [
+      "hasta el gran río, el río Eufrates"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "eufrates",
+    "el eufrates",
+    "rio eufrates",
+    "el rio eufrates",
+    "hasta el eufrates"
+   ],
+   "mostrar": "Eufrates"
+  },
+  {
+   "id": "DT01-F05",
+   "dif": "facil",
+   "ref": "Dt 1:8",
+   "pregunta": "¿A qué tres padres de Israel juró Jehová que les daría la tierra?",
+   "explicacion": "La promesa incluía a su descendencia.",
+   "verificar": [
+    {
+     "ref": "1:8",
+     "contiene": [
+      "juró a vuestros padres Abraham, Isaac y Jacob"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "abraham isaac jacob",
+    "abraham isaac y jacob",
+    "abraham y isaac y jacob",
+    "abraham e isaac y jacob",
+    "abraham isaac o jacob",
+    "a abraham isaac y jacob",
+    "a abraham a isaac y a jacob"
+   ],
+   "mostrar": "Abraham, Isaac y Jacob",
+   "conjunto": true
+  },
+  {
+   "id": "DT01-F06",
+   "dif": "facil",
+   "ref": "Dt 1:9",
+   "pregunta": "¿Qué dijo Moisés al pueblo que no podía hacer él solo?",
+   "explicacion": "Por eso buscó quien lo ayudara.",
+   "verificar": [
+    {
+     "ref": "1:9",
+     "contiene": [
+      "Yo solo no puedo llevaros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Llevarlos",
+    "Defenderlos",
+    "Alimentarlos",
+    "Contarlos"
+   ]
+  },
+  {
+   "id": "DT01-F07",
+   "dif": "facil",
+   "ref": "Dt 1:10",
+   "pregunta": "¿Con qué comparó Moisés la multitud del pueblo?",
+   "explicacion": "Dijo que Jehová los había multiplicado.",
+   "verificar": [
+    {
+     "ref": "1:10",
+     "contiene": [
+      "sois como las estrellas del cielo en multitud"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con las estrellas del cielo",
+    "Con la arena del mar",
+    "Con el polvo de la tierra",
+    "Con la hierba del campo"
+   ]
+  },
+  {
+   "id": "DT01-F08",
+   "dif": "facil",
+   "ref": "Dt 1:17",
+   "pregunta": "¿Qué debían hacer los jueces con la causa que les fuera difícil?",
+   "explicacion": "Él mismo la oiría.",
+   "verificar": [
+    {
+     "ref": "1:17",
+     "contiene": [
+      "la causa que os fuere difícil, la traeréis a mí"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Traerla a Moisés",
+    "Dejarla sin juzgar",
+    "Consultarla con los ancianos",
+    "Decidirla por suertes"
+   ]
+  },
+  {
+   "id": "DT01-F09",
+   "dif": "facil",
+   "ref": "Dt 1:19",
+   "pregunta": "¿A qué lugar llegó Israel después de salir del monte y andar todo el desierto?",
+   "explicacion": "Moisés les dijo allí que tomaran la tierra.",
+   "verificar": [
+    {
+     "ref": "1:19",
+     "contiene": [
+      "y llegamos hasta Cades-barnea"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cades barnea",
+    "cades",
+    "monte del amorreo",
+    "el monte del amorreo",
+    "al monte del amorreo",
+    "a cades barnea",
+    "a cades",
+    "cadesbarnea"
+   ],
+   "mostrar": "Cades-barnea"
+  },
+  {
+   "id": "DT01-F10",
+   "dif": "facil",
+   "ref": "Dt 1:22",
+   "pregunta": "¿De quién partió la idea de que unos varones reconocieran la tierra, según recordó Moisés?",
+   "explicacion": "Se lo pidieron a Moisés.",
+   "verificar": [
+    {
+     "ref": "1:22",
+     "contiene": [
+      "vinisteis a mí todos vosotros, y dijisteis: Enviemos varones"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Del pueblo",
+    "De Josué",
+    "De Caleb",
+    "De Aarón"
+   ]
+  },
+  {
+   "id": "DT01-F11",
+   "dif": "facil",
+   "ref": "Dt 1:23",
+   "pregunta": "¿Cuántos varones tomó Moisés para reconocer la tierra?",
+   "explicacion": "Había uno por cada tribu.",
+   "verificar": [
+    {
+     "ref": "1:23",
+     "contiene": [
+      "tomé doce varones de entre vosotros"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "doce",
+    "12",
+    "doce varones",
+    "12 varones"
+   ],
+   "mostrar": "Doce"
+  },
+  {
+   "id": "DT01-F12",
+   "dif": "facil",
+   "ref": "Dt 1:25",
+   "pregunta": "¿Qué trajeron en sus manos los varones que reconocieron la tierra?",
+   "explicacion": "Con ello dieron cuenta de cómo era la tierra.",
+   "verificar": [
+    {
+     "ref": "1:25",
+     "contiene": [
+      "tomaron en sus manos del fruto del país"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Fruto del país",
+    "Oro del país",
+    "Vestidos del país",
+    "Armas del país"
+   ]
+  },
+  {
+   "id": "DT01-F13",
+   "dif": "facil",
+   "ref": "Dt 1:26",
+   "pregunta": "¿Qué hizo el pueblo después de oír el informe sobre la tierra?",
+   "explicacion": "Moisés lo llamó rebeldía.",
+   "verificar": [
+    {
+     "ref": "1:26",
+     "contiene": [
+      "Sin embargo, no quisisteis subir"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No quiso subir",
+    "Subió ese mismo día",
+    "Pidió otro informe",
+    "Regresó a Egipto"
+   ]
+  },
+  {
+   "id": "DT01-F14",
+   "dif": "facil",
+   "ref": "Dt 1:28",
+   "pregunta": "¿A los hijos de quién se habían visto en la tierra, según decía el pueblo atemorizado?",
+   "explicacion": "También temían a un pueblo más alto que ellos.",
+   "verificar": [
+    {
+     "ref": "1:28",
+     "contiene": [
+      "también vimos allí a los hijos de Anac"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "anac",
+    "de anac",
+    "a los hijos de anac",
+    "los hijos de anac",
+    "hijos de anac"
+   ],
+   "mostrar": "De Anac"
+  },
+  {
+   "id": "DT01-F15",
+   "dif": "facil",
+   "ref": "Dt 1:30",
+   "pregunta": "¿Qué haría Jehová por el pueblo, según le aseguró Moisés cuando tenía miedo?",
+   "explicacion": "Les recordó lo que hizo en Egipto.",
+   "verificar": [
+    {
+     "ref": "1:30",
+     "contiene": [
+      "él peleará por vosotros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Pelear por ellos",
+    "Derribar los muros",
+    "Cegar a los enemigos",
+    "Enviar granizo"
+   ]
+  },
+  {
+   "id": "DT01-F16",
+   "dif": "facil",
+   "ref": "Dt 1:31",
+   "pregunta": "¿Cómo había traído Jehová a Israel por el desierto, según Moisés?",
+   "explicacion": "Así los trajo durante todo el camino.",
+   "verificar": [
+    {
+     "ref": "1:31",
+     "contiene": [
+      "como trae el hombre a su hijo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como un hombre a su hijo",
+    "Como un pastor a sus ovejas",
+    "Como un rey a su ejército",
+    "Como un águila a sus polluelos"
+   ]
+  },
+  {
+   "id": "DT01-F17",
+   "dif": "facil",
+   "ref": "Dt 1:33",
+   "pregunta": "¿Con qué mostraba Jehová el camino al pueblo durante el día?",
+   "explicacion": "De noche lo hacía con fuego.",
+   "verificar": [
+    {
+     "ref": "1:33",
+     "contiene": [
+      "y con nube de día"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "nube",
+    "con nube",
+    "una nube",
+    "con una nube",
+    "la nube",
+    "con la nube"
+   ],
+   "mostrar": "Con nube"
+  },
+  {
+   "id": "DT01-F18",
+   "dif": "facil",
+   "ref": "Dt 1:36",
+   "pregunta": "¿Quién recibiría la tierra que pisó por haber seguido fielmente a Jehová?",
+   "explicacion": "También sería para sus hijos.",
+   "verificar": [
+    {
+     "ref": "1:36",
+     "contiene": [
+      "a él le daré la tierra que pisó",
+      "excepto Caleb hijo de Jefone"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "caleb",
+    "caleb hijo de jefone"
+   ],
+   "mostrar": "Caleb"
+  },
+  {
+   "id": "DT01-F19",
+   "dif": "facil",
+   "ref": "Dt 1:37",
+   "pregunta": "¿Qué dijo Jehová a Moisés al airarse contra él por causa del pueblo?",
+   "explicacion": "Moisés dijo que fue por causa de ellos.",
+   "verificar": [
+    {
+     "ref": "1:37",
+     "contiene": [
+      "Tampoco tú entrarás allá"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que no entraría en la tierra",
+    "Que ya no hablaría con él",
+    "Que volvería solo a Egipto",
+    "Que otro escribiría la ley"
+   ]
+  },
+  {
+   "id": "DT01-F20",
+   "dif": "facil",
+   "ref": "Dt 1:38",
+   "pregunta": "¿Quién haría heredar la tierra a Israel, según dijo Jehová a Moisés?",
+   "explicacion": "Era quien servía a Moisés.",
+   "verificar": [
+    {
+     "ref": "1:38",
+     "contiene": [
+      "Josué hijo de Nun, el cual te sirve",
+      "él la hará heredar a Israel"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "josue",
+    "josue hijo de nun"
+   ],
+   "mostrar": "Josué"
+  },
+  {
+   "id": "DT01-F21",
+   "dif": "facil",
+   "ref": "Dt 1:44",
+   "pregunta": "¿Como qué animales persiguieron al pueblo los que habitaban en el monte?",
+   "explicacion": "Los persiguieron y los derrotaron.",
+   "verificar": [
+    {
+     "ref": "1:44",
+     "contiene": [
+      "os persiguieron como hacen las avispas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "avispas",
+    "las avispas",
+    "como avispas",
+    "como las avispas",
+    "avispa"
+   ],
+   "mostrar": "Avispas"
+  },
+  {
+   "id": "DT01-D01",
+   "dif": "dificil",
+   "ref": "Dt 1:2",
+   "pregunta": "¿Cuántas jornadas de camino se mencionan al comienzo de Deuteronomio?",
+   "explicacion": "Se cuentan por el camino del monte de Seir.",
+   "verificar": [
+    {
+     "ref": "1:2",
+     "contiene": [
+      "Once jornadas hay desde Horeb"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "once",
+    "11",
+    "once jornadas",
+    "11 jornadas"
+   ],
+   "mostrar": "Once"
+  },
+  {
+   "id": "DT01-D02",
+   "dif": "dificil",
+   "ref": "Dt 1:3",
+   "pregunta": "¿En qué mes habló Moisés a los hijos de Israel lo que Jehová le había mandado?",
+   "explicacion": "Era el primer día del mes.",
+   "verificar": [
+    {
+     "ref": "1:3",
+     "contiene": [
+      "en el mes undécimo, el primero del mes"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "undecimo",
+    "el undecimo",
+    "mes undecimo",
+    "el mes undecimo",
+    "undecimo mes",
+    "en el undecimo",
+    "en el mes undecimo",
+    "11",
+    "el 11",
+    "once"
+   ],
+   "mostrar": "En el undécimo"
+  },
+  {
+   "id": "DT01-D03",
+   "dif": "dificil",
+   "ref": "Dt 1:11",
+   "pregunta": "¿Cuántas veces más de lo que era deseó Moisés que Jehová hiciera al pueblo?",
+   "explicacion": "También deseó que los bendijera.",
+   "verificar": [
+    {
+     "ref": "1:11",
+     "contiene": [
+      "os haga mil veces más de lo que ahora sois"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "mil",
+    "1000",
+    "mil veces",
+    "1000 veces",
+    "mil veces mas"
+   ],
+   "mostrar": "Mil veces"
+  },
+  {
+   "id": "DT01-D04",
+   "dif": "dificil",
+   "ref": "Dt 1:12",
+   "pregunta": "¿Qué mencionó Moisés junto a las molestias y las cargas del pueblo?",
+   "explicacion": "Luego pidió varones para ponerlos por jefes.",
+   "verificar": [
+    {
+     "ref": "1:12",
+     "contiene": [
+      "vuestras molestias, vuestras cargas y vuestros pleitos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sus pleitos",
+    "Sus votos",
+    "Sus viajes",
+    "Sus hambres"
+   ]
+  },
+  {
+   "id": "DT01-D05",
+   "dif": "dificil",
+   "ref": "Dt 1:15",
+   "pregunta": "¿De cuántas personas era el grupo más pequeño que tenía jefe?",
+   "explicacion": "También había jefes de grupos mayores.",
+   "verificar": [
+    {
+     "ref": "1:15",
+     "contiene": [
+      "jefes de millares, de centenas, de cincuenta y de diez"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "diez",
+    "10",
+    "de diez",
+    "de 10",
+    "diez personas",
+    "10 personas"
+   ],
+   "mostrar": "Diez"
+  },
+  {
+   "id": "DT01-D06",
+   "dif": "dificil",
+   "ref": "Dt 1:16",
+   "pregunta": "¿A quién nombró Moisés, junto al hombre y su hermano, al mandar a los jueces juzgar justamente?",
+   "explicacion": "Los jueces debían oír a todos.",
+   "verificar": [
+    {
+     "ref": "1:16",
+     "contiene": [
+      "juzgad justamente entre el hombre y su hermano, y el extranjero"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "extranjero",
+    "el extranjero",
+    "al extranjero",
+    "con el extranjero",
+    "los extranjeros",
+    "extranjeros",
+    "a los extranjeros"
+   ],
+   "mostrar": "Al extranjero"
+  },
+  {
+   "id": "DT01-D07",
+   "dif": "dificil",
+   "ref": "Dt 1:19",
+   "pregunta": "¿Cómo describió Moisés el desierto que había andado el pueblo?",
+   "explicacion": "Así se lo había mandado Jehová.",
+   "verificar": [
+    {
+     "ref": "1:19",
+     "contiene": [
+      "anduvimos todo aquel grande y terrible desierto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Grande y terrible",
+    "Seco y estrecho",
+    "Oscuro y vacío",
+    "Largo y pedregoso"
+   ]
+  },
+  {
+   "id": "DT01-D08",
+   "dif": "dificil",
+   "ref": "Dt 1:22",
+   "pregunta": "¿De qué debían dar razón los varones enviados, además del camino por donde subir?",
+   "explicacion": "Debían traer esa noticia a su regreso.",
+   "verificar": [
+    {
+     "ref": "1:22",
+     "contiene": [
+      "y de las ciudades adonde hemos de llegar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De las ciudades",
+    "De los ganados",
+    "De los pozos",
+    "De los reyes"
+   ]
+  },
+  {
+   "id": "DT01-D09",
+   "dif": "dificil",
+   "ref": "Dt 1:24",
+   "pregunta": "¿Hasta qué valle llegaron los varones que reconocieron la tierra?",
+   "explicacion": "Antes habían subido al monte.",
+   "verificar": [
+    {
+     "ref": "1:24",
+     "contiene": [
+      "llegaron hasta el valle de Escol"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "escol",
+    "valle de escol",
+    "el valle de escol",
+    "de escol",
+    "al valle de escol"
+   ],
+   "mostrar": "Escol"
+  },
+  {
+   "id": "DT01-D10",
+   "dif": "dificil",
+   "ref": "Dt 1:27",
+   "pregunta": "¿Dónde murmuró el pueblo contra lo que Jehová había mandado?",
+   "explicacion": "Moisés se lo recordó años después.",
+   "verificar": [
+    {
+     "ref": "1:27",
+     "contiene": [
+      "murmurasteis en vuestras tiendas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "en sus tiendas",
+    "tiendas",
+    "sus tiendas",
+    "en las tiendas",
+    "las tiendas"
+   ],
+   "mostrar": "En sus tiendas"
+  },
+  {
+   "id": "DT01-D11",
+   "dif": "dificil",
+   "ref": "Dt 1:27",
+   "pregunta": "¿Por qué decía el pueblo al murmurar que Jehová lo había sacado de Egipto?",
+   "explicacion": "Creían que iban a ser destruidos.",
+   "verificar": [
+    {
+     "ref": "1:27",
+     "contiene": [
+      "Porque Jehová nos aborrece, nos ha sacado de tierra de Egipto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque los aborrecía",
+    "Porque Moisés se lo rogó",
+    "Porque quería probarlos",
+    "Porque Faraón los temía"
+   ]
+  },
+  {
+   "id": "DT01-D12",
+   "dif": "dificil",
+   "ref": "Dt 1:28",
+   "pregunta": "¿Hasta dónde estaban amuralladas las ciudades, según decía el pueblo atemorizado?",
+   "explicacion": "Lo habían oído de sus hermanos.",
+   "verificar": [
+    {
+     "ref": "1:28",
+     "contiene": [
+      "las ciudades grandes y amuralladas hasta el cielo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cielo",
+    "el cielo",
+    "hasta el cielo",
+    "al cielo"
+   ],
+   "mostrar": "Hasta el cielo"
+  },
+  {
+   "id": "DT01-D13",
+   "dif": "dificil",
+   "ref": "Dt 1:33",
+   "pregunta": "¿Qué reconocía Jehová para el pueblo al ir delante de ellos?",
+   "explicacion": "Aun así, ellos no le creyeron.",
+   "verificar": [
+    {
+     "ref": "1:33",
+     "contiene": [
+      "para reconoceros el lugar donde habíais de acampar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El lugar donde acampar",
+    "El pozo donde beber",
+    "El campo donde sembrar",
+    "El monte donde sacrificar"
+   ]
+  },
+  {
+   "id": "DT01-D14",
+   "dif": "dificil",
+   "ref": "Dt 1:38",
+   "pregunta": "¿Qué debía hacer Moisés con el que haría heredar la tierra a Israel?",
+   "explicacion": "Se lo mandó Jehová.",
+   "verificar": [
+    {
+     "ref": "1:38",
+     "contiene": [
+      "anímale, porque él la hará heredar a Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Animarlo",
+    "Ungirlo",
+    "Probarlo",
+    "Corregirlo"
+   ]
+  },
+  {
+   "id": "DT01-D15",
+   "dif": "dificil",
+   "ref": "Dt 1:39",
+   "pregunta": "¿Qué no sabían entonces los hijos del pueblo, según dijo Jehová?",
+   "explicacion": "Ellos sí heredarían la tierra.",
+   "verificar": [
+    {
+     "ref": "1:39",
+     "contiene": [
+      "vuestros hijos que no saben hoy lo bueno ni lo malo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ni lo bueno ni lo malo",
+    "Ni la ley ni los votos",
+    "Ni el camino ni la meta",
+    "Ni la siembra ni la siega"
+   ]
+  },
+  {
+   "id": "DT01-D16",
+   "dif": "dificil",
+   "ref": "Dt 1:42",
+   "pregunta": "¿Por qué dijo Jehová al pueblo que no subiera ni peleara?",
+   "explicacion": "Les avisó de que serían derrotados.",
+   "verificar": [
+    {
+     "ref": "1:42",
+     "contiene": [
+      "No subáis, ni peleéis, pues no estoy entre vosotros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque no estaba entre ellos",
+    "Porque eran muy pocos",
+    "Porque no tenían armas",
+    "Porque faltaban los jefes"
+   ]
+  },
+  {
+   "id": "DT01-D17",
+   "dif": "dificil",
+   "ref": "Dt 1:43",
+   "pregunta": "¿Cómo persistió el pueblo en subir al monte cuando se le mandó no hacerlo?",
+   "explicacion": "Moisés les había hablado y no lo oyeron.",
+   "verificar": [
+    {
+     "ref": "1:43",
+     "contiene": [
+      "persistiendo con altivez subisteis al monte"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con altivez",
+    "Con temor",
+    "Con llanto",
+    "Con engaño"
+   ]
+  },
+  {
+   "id": "DT01-D18",
+   "dif": "dificil",
+   "ref": "Dt 1:44",
+   "pregunta": "¿Qué pueblo salió al encuentro de los israelitas que subieron al monte?",
+   "explicacion": "Habitaba en aquel mismo monte.",
+   "verificar": [
+    {
+     "ref": "1:44",
+     "contiene": [
+      "salió a vuestro encuentro el amorreo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El amorreo",
+    "El edomita",
+    "El moabita",
+    "El filisteo"
+   ]
+  },
+  {
+   "id": "DT01-D19",
+   "dif": "dificil",
+   "ref": "Dt 1:44",
+   "pregunta": "¿Hasta qué lugar llegó la derrota del pueblo en Seir?",
+   "explicacion": "Después volvieron y lloraron delante de Jehová.",
+   "verificar": [
+    {
+     "ref": "1:44",
+     "contiene": [
+      "os derrotaron en Seir, hasta Horma"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "horma",
+    "hasta horma",
+    "a horma"
+   ],
+   "mostrar": "Hasta Horma"
+  }
+ ]
+}
