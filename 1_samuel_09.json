@@ -1,0 +1,793 @@
+{
+ "libro": "1 Samuel",
+ "nivel": "1 Samuel 9",
+ "titulo": "Saúl conoce a Samuel",
+ "capitulos": [
+  9
+ ],
+ "preguntas": [
+  {
+   "id": "1S09-F01",
+   "dif": "facil",
+   "ref": "1 S 9:1",
+   "pregunta": "¿Cómo se llamaba el padre de Saúl?",
+   "explicacion": "Era un hombre valeroso.",
+   "verificar": [
+    {
+     "ref": "9:1",
+     "contiene": [
+      "hombre valeroso, el cual se llamaba Cis"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cis"
+   ],
+   "mostrar": "Cis"
+  },
+  {
+   "id": "1S09-F02",
+   "dif": "facil",
+   "ref": "1 S 9:2",
+   "pregunta": "¿Qué se dice del aspecto del joven Saúl?",
+   "explicacion": "También destacaba por su estatura.",
+   "verificar": [
+    {
+     "ref": "9:2",
+     "contiene": [
+      "Entre los hijos de Israel no había otro más hermoso que él"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que ninguno en Israel era más hermoso",
+    "Que era rubio y de hermosos ojos",
+    "Que tenía el cuerpo velludo",
+    "Que tenía una larga cabellera"
+   ]
+  },
+  {
+   "id": "1S09-F03",
+   "dif": "facil",
+   "ref": "1 S 9:3",
+   "pregunta": "¿Qué animales se le habían perdido al padre de Saúl?",
+   "explicacion": "Mandó a su hijo a buscarlas.",
+   "verificar": [
+    {
+     "ref": "9:3",
+     "contiene": [
+      "se habían perdido las asnas de Cis, padre de Saúl"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "asnas",
+    "las asnas",
+    "unas asnas",
+    "sus asnas"
+   ],
+   "mostrar": "Las asnas"
+  },
+  {
+   "id": "1S09-F04",
+   "dif": "facil",
+   "ref": "1 S 9:5",
+   "pregunta": "¿Por qué propuso Saúl a su criado volver a casa?",
+   "explicacion": "Llevaban ya mucho camino recorrido.",
+   "verificar": [
+    {
+     "ref": "9:5",
+     "contiene": [
+      "estará acongojado por nosotros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque su padre estaría acongojado por ellos",
+    "Porque el criado había caído enfermo",
+    "Porque se acercaba el ejército enemigo",
+    "Porque su padre los había mandado llamar"
+   ]
+  },
+  {
+   "id": "1S09-F05",
+   "dif": "facil",
+   "ref": "1 S 9:6",
+   "pregunta": "¿Qué dijo el criado de Saúl sobre las palabras del varón de Dios?",
+   "explicacion": "Por eso propuso ir a verlo.",
+   "verificar": [
+    {
+     "ref": "9:6",
+     "contiene": [
+      "todo lo que él dice acontece sin falta"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que todo lo que decía acontecía sin falta",
+    "Que nadie en la ciudad las entendía",
+    "Que solo las decía a los ancianos",
+    "Que las escribía todas en un libro"
+   ]
+  },
+  {
+   "id": "1S09-F06",
+   "dif": "facil",
+   "ref": "1 S 9:7",
+   "pregunta": "¿Qué se les había acabado a Saúl y a su criado en las alforjas?",
+   "explicacion": "No les quedaba comida para ofrecer.",
+   "verificar": [
+    {
+     "ref": "9:7",
+     "contiene": [
+      "el pan de nuestras alforjas se ha acabado"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "pan",
+    "el pan"
+   ],
+   "mostrar": "El pan"
+  },
+  {
+   "id": "1S09-F07",
+   "dif": "facil",
+   "ref": "1 S 9:9",
+   "pregunta": "¿Cómo se llamaba antiguamente en Israel al que después se llamó profeta?",
+   "explicacion": "Iban a él para consultar a Dios.",
+   "verificar": [
+    {
+     "ref": "9:9",
+     "contiene": [
+      "al que hoy se llama profeta, entonces se le llamaba vidente"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "vidente",
+    "el vidente"
+   ],
+   "mostrar": "Vidente"
+  },
+  {
+   "id": "1S09-F08",
+   "dif": "facil",
+   "ref": "1 S 9:11",
+   "pregunta": "¿A quiénes hallaron Saúl y su criado al subir la cuesta de la ciudad?",
+   "explicacion": "Les preguntaron si Samuel estaba allí.",
+   "verificar": [
+    {
+     "ref": "9:11",
+     "contiene": [
+      "hallaron unas doncellas que salían por agua"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A unas doncellas que salían por agua",
+    "A unos pastores que guardaban ovejas",
+    "A unos mercaderes que vendían trigo",
+    "A unos soldados que volvían de la guerra"
+   ]
+  },
+  {
+   "id": "1S09-F09",
+   "dif": "facil",
+   "ref": "1 S 9:13",
+   "pregunta": "¿A qué lugar iba a subir Samuel a comer el día en que llegó Saúl?",
+   "explicacion": "El pueblo lo esperaba para comer.",
+   "verificar": [
+    {
+     "ref": "9:13",
+     "contiene": [
+      "antes que suba al lugar alto a comer"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "al lugar alto",
+    "en el lugar alto",
+    "lugar alto",
+    "el lugar alto",
+    "a el lugar alto"
+   ],
+   "mostrar": "Al lugar alto"
+  },
+  {
+   "id": "1S09-F10",
+   "dif": "facil",
+   "ref": "1 S 9:13",
+   "pregunta": "¿Qué hacía Samuel antes de que comieran los convidados?",
+   "explicacion": "El pueblo no comía hasta que él llegaba.",
+   "verificar": [
+    {
+     "ref": "9:13",
+     "contiene": [
+      "él es el que bendice el sacrificio"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Bendecía el sacrificio",
+    "Lavaba los pies a todos",
+    "Leía el libro de la ley",
+    "Repartía las porciones"
+   ]
+  },
+  {
+   "id": "1S09-F11",
+   "dif": "facil",
+   "ref": "1 S 9:16",
+   "pregunta": "¿De mano de quiénes salvaría a Israel el varón que Jehová enviaba a Samuel?",
+   "explicacion": "Jehová se lo reveló a Samuel.",
+   "verificar": [
+    {
+     "ref": "9:16",
+     "contiene": [
+      "salvará a mi pueblo de mano de los filisteos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "filisteos",
+    "los filisteos",
+    "de los filisteos",
+    "de mano de los filisteos"
+   ],
+   "mostrar": "De los filisteos"
+  },
+  {
+   "id": "1S09-F12",
+   "dif": "facil",
+   "ref": "1 S 9:19",
+   "pregunta": "¿Qué prometió Samuel descubrirle a Saúl?",
+   "explicacion": "Lo haría a la mañana siguiente.",
+   "verificar": [
+    {
+     "ref": "9:19",
+     "contiene": [
+      "te descubriré todo lo que está en tu corazón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Todo lo que estaba en su corazón",
+    "El nombre de todos sus enemigos",
+    "El día en que moriría su padre",
+    "El lugar donde nació Moisés"
+   ]
+  },
+  {
+   "id": "1S09-F13",
+   "dif": "facil",
+   "ref": "1 S 9:20",
+   "pregunta": "¿Qué noticia dio Samuel a Saúl sobre lo que andaba buscando?",
+   "explicacion": "Le dijo que perdiera cuidado.",
+   "verificar": [
+    {
+     "ref": "9:20",
+     "contiene": [
+      "pierde cuidado de ellas, porque se han hallado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que ya se había hallado",
+    "Que lo habían robado",
+    "Que nunca aparecería",
+    "Que estaba en otra ciudad"
+   ]
+  },
+  {
+   "id": "1S09-F14",
+   "dif": "facil",
+   "ref": "1 S 9:21",
+   "pregunta": "¿De qué tribu era Saúl?",
+   "explicacion": "Él mismo se lo recordó a Samuel.",
+   "verificar": [
+    {
+     "ref": "9:21",
+     "contiene": [
+      "¿No soy yo hijo de Benjamín"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "benjamin",
+    "de benjamin",
+    "la de benjamin",
+    "tribu de benjamin",
+    "la tribu de benjamin",
+    "de la tribu de benjamin"
+   ],
+   "mostrar": "De Benjamín"
+  },
+  {
+   "id": "1S09-F15",
+   "dif": "facil",
+   "ref": "1 S 9:22",
+   "pregunta": "¿Qué lugar dio Samuel a Saúl y a su criado en la comida?",
+   "explicacion": "Los introdujo él mismo en la sala.",
+   "verificar": [
+    {
+     "ref": "9:22",
+     "contiene": [
+      "les dio lugar a la cabecera de los convidados"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La cabecera de los convidados",
+    "Un rincón junto a la entrada",
+    "El sitio de los sirvientes",
+    "Una mesa aparte de los demás"
+   ]
+  },
+  {
+   "id": "1S09-F16",
+   "dif": "facil",
+   "ref": "1 S 9:23",
+   "pregunta": "¿A quién había mandado Samuel guardar una porción aparte?",
+   "explicacion": "La porción estaba reservada para Saúl.",
+   "verificar": [
+    {
+     "ref": "9:23",
+     "contiene": [
+      "dijo Samuel al cocinero: Trae acá la porción que te di"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "al cocinero",
+    "cocinero",
+    "el cocinero",
+    "a el cocinero"
+   ],
+   "mostrar": "Al cocinero"
+  },
+  {
+   "id": "1S09-F17",
+   "dif": "facil",
+   "ref": "1 S 9:25",
+   "pregunta": "¿En qué parte de la casa habló Samuel con Saúl después de la comida?",
+   "explicacion": "Ya habían bajado a la ciudad.",
+   "verificar": [
+    {
+     "ref": "9:25",
+     "contiene": [
+      "él habló con Saúl en el terrado"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "en el terrado",
+    "terrado",
+    "el terrado"
+   ],
+   "mostrar": "En el terrado"
+  },
+  {
+   "id": "1S09-F18",
+   "dif": "facil",
+   "ref": "1 S 9:27",
+   "pregunta": "¿Qué mandó Samuel que hiciera el criado de Saúl al salir de la ciudad?",
+   "explicacion": "Samuel quería hablar a solas con Saúl.",
+   "verificar": [
+    {
+     "ref": "9:27",
+     "contiene": [
+      "Di al criado que se adelante"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que se adelantara",
+    "Que volviera a la sala",
+    "Que trajera aceite",
+    "Que guardara silencio"
+   ]
+  },
+  {
+   "id": "1S09-D01",
+   "dif": "dificil",
+   "ref": "1 S 9:1",
+   "pregunta": "¿Quién era el abuelo de Saúl?",
+   "explicacion": "Los otros tres son antepasados más lejanos.",
+   "verificar": [
+    {
+     "ref": "9:1",
+     "contiene": [
+      "hijo de Abiel, hijo de Zeror"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Abiel",
+    "Zeror",
+    "Becorat",
+    "Afía"
+   ]
+  },
+  {
+   "id": "1S09-D02",
+   "dif": "dificil",
+   "ref": "1 S 9:1",
+   "pregunta": "¿Cómo describe el capítulo al padre de Saúl?",
+   "explicacion": "Su linaje se nombra a continuación.",
+   "verificar": [
+    {
+     "ref": "9:1",
+     "contiene": [
+      "Había un varón de Benjamín, hombre valeroso"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como hombre valeroso",
+    "Como hombre anciano",
+    "Como hombre iracundo",
+    "Como hombre pobre"
+   ]
+  },
+  {
+   "id": "1S09-D03",
+   "dif": "dificil",
+   "ref": "1 S 9:2",
+   "pregunta": "¿Cuánto sobrepasaba Saúl en estatura a los demás del pueblo?",
+   "explicacion": "Nadie era tan alto como él.",
+   "verificar": [
+    {
+     "ref": "9:2",
+     "contiene": [
+      "de hombros arriba sobrepasaba a cualquiera del pueblo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De hombros arriba",
+    "De cintura arriba",
+    "Un palmo justo",
+    "Dos codos y medio"
+   ]
+  },
+  {
+   "id": "1S09-D04",
+   "dif": "dificil",
+   "ref": "1 S 9:4",
+   "pregunta": "¿Qué monte pasó Saúl al comenzar su búsqueda?",
+   "explicacion": "Después recorrió otras tierras sin éxito.",
+   "verificar": [
+    {
+     "ref": "9:4",
+     "contiene": [
+      "Y él pasó el monte de Efraín"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "efrain",
+    "el de efrain",
+    "monte de efrain",
+    "el monte de efrain"
+   ],
+   "mostrar": "El monte de Efraín"
+  },
+  {
+   "id": "1S09-D05",
+   "dif": "dificil",
+   "ref": "1 S 9:5",
+   "pregunta": "¿En qué tierra estaba Saúl cuando dijo a su criado que se volvieran?",
+   "explicacion": "Cerca había una ciudad con un varón de Dios.",
+   "verificar": [
+    {
+     "ref": "9:5",
+     "contiene": [
+      "Cuando vinieron a la tierra de Zuf, Saúl dijo a su criado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Zuf",
+    "Salisa",
+    "Saalim",
+    "Galaad"
+   ]
+  },
+  {
+   "id": "1S09-D06",
+   "dif": "dificil",
+   "ref": "1 S 9:8",
+   "pregunta": "¿Qué tenía el criado de Saúl para dar al varón de Dios?",
+   "explicacion": "Esperaba que les declarase su camino.",
+   "verificar": [
+    {
+     "ref": "9:8",
+     "contiene": [
+      "la cuarta parte de un siclo de plata"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La cuarta parte de un siclo de plata",
+    "La mitad de un siclo de oro",
+    "Dos siclos enteros de plata",
+    "La décima parte de un talento"
+   ]
+  },
+  {
+   "id": "1S09-D07",
+   "dif": "dificil",
+   "ref": "1 S 9:15",
+   "pregunta": "¿Cuándo reveló Jehová a Samuel que le enviaría a Saúl?",
+   "explicacion": "Samuel ya lo esperaba.",
+   "verificar": [
+    {
+     "ref": "9:15",
+     "contiene": [
+      "un día antes que Saúl viniese, Jehová había revelado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un día antes de que llegara",
+    "Una semana antes de que llegara",
+    "Un mes antes de que llegara",
+    "Un año antes de que llegara"
+   ]
+  },
+  {
+   "id": "1S09-D08",
+   "dif": "dificil",
+   "ref": "1 S 9:16",
+   "pregunta": "¿Como qué debía ungir Samuel a Saúl, según le mandó Jehová?",
+   "explicacion": "Sería sobre el pueblo de Israel.",
+   "verificar": [
+    {
+     "ref": "9:16",
+     "contiene": [
+      "al cual ungirás por príncipe sobre mi pueblo Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como príncipe",
+    "Como sacerdote",
+    "Como juez",
+    "Como escriba"
+   ]
+  },
+  {
+   "id": "1S09-D09",
+   "dif": "dificil",
+   "ref": "1 S 9:16",
+   "pregunta": "¿Qué había llegado del pueblo hasta Jehová, según reveló a Samuel?",
+   "explicacion": "Por eso había mirado a su pueblo.",
+   "verificar": [
+    {
+     "ref": "9:16",
+     "contiene": [
+      "por cuanto su clamor ha llegado hasta mí"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "su clamor",
+    "clamor",
+    "el clamor",
+    "el clamor del pueblo"
+   ],
+   "mostrar": "Su clamor"
+  },
+  {
+   "id": "1S09-D10",
+   "dif": "dificil",
+   "ref": "1 S 9:18",
+   "pregunta": "¿Dónde se acercó Saúl a Samuel para hablarle por primera vez?",
+   "explicacion": "Saúl aún no sabía quién era.",
+   "verificar": [
+    {
+     "ref": "9:18",
+     "contiene": [
+      "Acercándose, pues, Saúl a Samuel en medio de la puerta"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En medio de la puerta",
+    "Junto al pozo",
+    "Al pie del altar",
+    "Delante de un sepulcro"
+   ]
+  },
+  {
+   "id": "1S09-D11",
+   "dif": "dificil",
+   "ref": "1 S 9:20",
+   "pregunta": "¿Cuántos días hacía que se había perdido lo que buscaba Saúl, según Samuel?",
+   "explicacion": "Saúl no se lo había contado.",
+   "verificar": [
+    {
+     "ref": "9:20",
+     "contiene": [
+      "se te perdieron hace ya tres días"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "3",
+    "tres",
+    "tres dias",
+    "3 dias",
+    "hace tres dias",
+    "hacia tres dias"
+   ],
+   "mostrar": "Tres días"
+  },
+  {
+   "id": "1S09-D12",
+   "dif": "dificil",
+   "ref": "1 S 9:20",
+   "pregunta": "¿Para quién dijo Samuel que era todo lo codiciable de Israel?",
+   "explicacion": "Saúl se sorprendió al oírlo.",
+   "verificar": [
+    {
+     "ref": "9:20",
+     "contiene": [
+      "sino para ti y para toda la casa de tu padre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para Saúl y la casa de su padre",
+    "Para los ancianos y sus familias",
+    "Para los sacerdotes y sus hijos",
+    "Para los convidados y sus siervos"
+   ]
+  },
+  {
+   "id": "1S09-D13",
+   "dif": "dificil",
+   "ref": "1 S 9:21",
+   "pregunta": "¿Qué dijo Saúl a Samuel acerca de su propia tribu?",
+   "explicacion": "Lo mismo pensaba de su familia.",
+   "verificar": [
+    {
+     "ref": "9:21",
+     "contiene": [
+      "de la más pequeña de las tribus de Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que era la más pequeña de Israel",
+    "Que era la más rica de Israel",
+    "Que era la más antigua de Israel",
+    "Que era la más temida de Israel"
+   ]
+  },
+  {
+   "id": "1S09-D14",
+   "dif": "dificil",
+   "ref": "1 S 9:22",
+   "pregunta": "¿Cuántos eran, aproximadamente, los convidados a la comida con Samuel?",
+   "explicacion": "Estaban reunidos en la sala.",
+   "verificar": [
+    {
+     "ref": "9:22",
+     "contiene": [
+      "que eran unos treinta hombres"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "30",
+    "treinta",
+    "unos treinta",
+    "unos 30",
+    "treinta hombres",
+    "unos treinta hombres",
+    "30 hombres"
+   ],
+   "mostrar": "Unos treinta"
+  },
+  {
+   "id": "1S09-D15",
+   "dif": "dificil",
+   "ref": "1 S 9:24",
+   "pregunta": "¿Qué pieza de carne pusieron delante de Saúl en la comida?",
+   "explicacion": "Se la habían reservado para aquella ocasión.",
+   "verificar": [
+    {
+     "ref": "9:24",
+     "contiene": [
+      "una espaldilla, con lo que estaba sobre ella"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "espaldilla",
+    "una espaldilla",
+    "la espaldilla"
+   ],
+   "mostrar": "Una espaldilla"
+  },
+  {
+   "id": "1S09-D16",
+   "dif": "dificil",
+   "ref": "1 S 9:26",
+   "pregunta": "¿En qué momento llamó Samuel a Saúl para despedirlo?",
+   "explicacion": "Era el día después de la comida.",
+   "verificar": [
+    {
+     "ref": "9:26",
+     "contiene": [
+      "al despuntar el alba, Samuel llamó a Saúl"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al despuntar el alba",
+    "Al ponerse el sol",
+    "Al llegar el mediodía",
+    "Al caer la medianoche"
+   ]
+  },
+  {
+   "id": "1S09-D17",
+   "dif": "dificil",
+   "ref": "1 S 9:27",
+   "pregunta": "¿Para qué pidió Samuel a Saúl que esperase un poco en el extremo de la ciudad?",
+   "explicacion": "Los dos se quedaron solos.",
+   "verificar": [
+    {
+     "ref": "9:27",
+     "contiene": [
+      "espera tú un poco para que te declare la palabra de Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para declararle la palabra de Dios",
+    "Para entregarle una carta",
+    "Para presentarle a sus hijos",
+    "Para darle pan y agua"
+   ]
+  }
+ ]
+}

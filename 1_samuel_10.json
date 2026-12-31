@@ -1,0 +1,846 @@
+{
+ "libro": "1 Samuel",
+ "nivel": "1 Samuel 10",
+ "titulo": "Samuel unge a Saúl",
+ "capitulos": [
+  10
+ ],
+ "preguntas": [
+  {
+   "id": "1S10-F01",
+   "dif": "facil",
+   "ref": "1 S 10:1",
+   "pregunta": "¿Qué derramó Samuel sobre la cabeza de Saúl?",
+   "explicacion": "Lo llevaba en una redoma.",
+   "verificar": [
+    {
+     "ref": "10:1",
+     "contiene": [
+      "una redoma de aceite, la derramó sobre su cabeza"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "aceite",
+    "el aceite",
+    "una redoma de aceite",
+    "redoma de aceite"
+   ],
+   "mostrar": "Aceite"
+  },
+  {
+   "id": "1S10-F02",
+   "dif": "facil",
+   "ref": "1 S 10:1",
+   "pregunta": "¿Qué gesto tuvo Samuel con Saúl al ungirlo?",
+   "explicacion": "Luego le habló de su misión.",
+   "verificar": [
+    {
+     "ref": "10:1",
+     "contiene": [
+      "la derramó sobre su cabeza, y lo besó"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo besó",
+    "Le lavó los pies",
+    "Le puso su manto",
+    "Le dio su vara"
+   ]
+  },
+  {
+   "id": "1S10-F03",
+   "dif": "facil",
+   "ref": "1 S 10:2",
+   "pregunta": "¿Junto al sepulcro de quién hallaría Saúl a dos hombres, según le anunció Samuel?",
+   "explicacion": "Los hombres le darían noticias de su casa.",
+   "verificar": [
+    {
+     "ref": "10:2",
+     "contiene": [
+      "hallarás dos hombres junto al sepulcro de Raquel"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "raquel",
+    "de raquel",
+    "el de raquel",
+    "sepulcro de raquel",
+    "el sepulcro de raquel"
+   ],
+   "mostrar": "De Raquel"
+  },
+  {
+   "id": "1S10-F04",
+   "dif": "facil",
+   "ref": "1 S 10:3",
+   "pregunta": "¿Qué contendría la vasija de uno de los tres hombres que Saúl iba a encontrar?",
+   "explicacion": "Cada uno de los tres llevaría algo distinto.",
+   "verificar": [
+    {
+     "ref": "10:3",
+     "contiene": [
+      "y el tercero una vasija de vino"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "vino",
+    "el vino"
+   ],
+   "mostrar": "Vino"
+  },
+  {
+   "id": "1S10-F05",
+   "dif": "facil",
+   "ref": "1 S 10:4",
+   "pregunta": "¿Qué darían a Saúl los tres hombres, después de saludarlo?",
+   "explicacion": "Saúl debía tomarlos de su mano.",
+   "verificar": [
+    {
+     "ref": "10:4",
+     "contiene": [
+      "te darán dos panes, los que tomarás de mano de ellos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Dos panes",
+    "Dos mantos",
+    "Diez siclos",
+    "Una lanza"
+   ]
+  },
+  {
+   "id": "1S10-F06",
+   "dif": "facil",
+   "ref": "1 S 10:6",
+   "pregunta": "¿En qué sería mudado Saúl cuando el Espíritu de Jehová viniera sobre él?",
+   "explicacion": "Samuel se lo anunció antes de despedirlo.",
+   "verificar": [
+    {
+     "ref": "10:6",
+     "contiene": [
+      "serás mudado en otro hombre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En otro hombre",
+    "En un niño",
+    "En un anciano",
+    "En un ángel"
+   ]
+  },
+  {
+   "id": "1S10-F07",
+   "dif": "facil",
+   "ref": "1 S 10:8",
+   "pregunta": "¿Cuántos días debía esperar Saúl a Samuel en Gilgal?",
+   "explicacion": "Samuel le enseñaría entonces lo que debía hacer.",
+   "verificar": [
+    {
+     "ref": "10:8",
+     "contiene": [
+      "Espera siete días, hasta que yo venga a ti"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "7",
+    "siete",
+    "siete dias",
+    "7 dias"
+   ],
+   "mostrar": "Siete días"
+  },
+  {
+   "id": "1S10-F08",
+   "dif": "facil",
+   "ref": "1 S 10:9",
+   "pregunta": "¿Qué le mudó Dios a Saúl cuando se apartaba de Samuel?",
+   "explicacion": "Sucedió al volver él la espalda.",
+   "verificar": [
+    {
+     "ref": "10:9",
+     "contiene": [
+      "le mudó Dios su corazón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "el corazon",
+    "corazon",
+    "su corazon"
+   ],
+   "mostrar": "El corazón"
+  },
+  {
+   "id": "1S10-F09",
+   "dif": "facil",
+   "ref": "1 S 10:12",
+   "pregunta": "¿Qué dicho se hizo proverbio a causa de Saúl?",
+   "explicacion": "Nació del asombro de la gente.",
+   "verificar": [
+    {
+     "ref": "10:12",
+     "contiene": [
+      "se hizo proverbio: ¿También Saúl entre los profetas?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "«¿También Saúl entre los profetas?»",
+    "«¿También Saúl entre los jueces?»",
+    "«¿También Saúl entre los sacerdotes?»",
+    "«¿También Saúl entre los pastores?»"
+   ]
+  },
+  {
+   "id": "1S10-F10",
+   "dif": "facil",
+   "ref": "1 S 10:14",
+   "pregunta": "¿Qué pariente de Saúl le preguntó a dónde había ido?",
+   "explicacion": "También preguntó al criado.",
+   "verificar": [
+    {
+     "ref": "10:14",
+     "contiene": [
+      "Un tío de Saúl dijo a él y a su criado"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "su tio",
+    "tio",
+    "un tio",
+    "el tio",
+    "un tio suyo",
+    "tio de saul",
+    "un tio de saul"
+   ],
+   "mostrar": "Su tío"
+  },
+  {
+   "id": "1S10-F11",
+   "dif": "facil",
+   "ref": "1 S 10:16",
+   "pregunta": "¿Qué asunto se calló Saúl cuando un pariente le preguntó qué había dicho Samuel?",
+   "explicacion": "Solo contó una parte de la conversación.",
+   "verificar": [
+    {
+     "ref": "10:16",
+     "contiene": [
+      "Mas del asunto del reino, de que Samuel le había hablado, no le descubrió nada"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El del reino",
+    "El de las asnas",
+    "El de la comida",
+    "El de la cosecha"
+   ]
+  },
+  {
+   "id": "1S10-F12",
+   "dif": "facil",
+   "ref": "1 S 10:17",
+   "pregunta": "¿En qué lugar convocó Samuel al pueblo para la elección del rey?",
+   "explicacion": "Allí les habló de parte de Jehová.",
+   "verificar": [
+    {
+     "ref": "10:17",
+     "contiene": [
+      "Samuel convocó al pueblo delante de Jehová en Mizpa"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "mizpa",
+    "en mizpa"
+   ],
+   "mostrar": "En Mizpa"
+  },
+  {
+   "id": "1S10-F13",
+   "dif": "facil",
+   "ref": "1 S 10:18",
+   "pregunta": "¿De qué tierra había sacado Jehová a Israel, según recordó Samuel al pueblo?",
+   "explicacion": "También los había librado de otros reinos.",
+   "verificar": [
+    {
+     "ref": "10:18",
+     "contiene": [
+      "Yo saqué a Israel de Egipto"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "egipto",
+    "de egipto",
+    "la tierra de egipto",
+    "de la tierra de egipto"
+   ],
+   "mostrar": "De Egipto"
+  },
+  {
+   "id": "1S10-F14",
+   "dif": "facil",
+   "ref": "1 S 10:19",
+   "pregunta": "Según dijo Samuel antes de elegir al rey, ¿de qué guardaba Dios al pueblo?",
+   "explicacion": "Aun así, el pueblo pidió un rey.",
+   "verificar": [
+    {
+     "ref": "10:19",
+     "contiene": [
+      "a vuestro Dios, que os guarda de todas vuestras aflicciones y angustias"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De sus aflicciones y angustias",
+    "De sus pleitos y deudas",
+    "De la sequía y el granizo",
+    "De los sueños y visiones"
+   ]
+  },
+  {
+   "id": "1S10-F15",
+   "dif": "facil",
+   "ref": "1 S 10:22",
+   "pregunta": "¿Dónde estaba escondido Saúl cuando lo buscaban?",
+   "explicacion": "Corrieron a traerlo de allí.",
+   "verificar": [
+    {
+     "ref": "10:22",
+     "contiene": [
+      "él está escondido entre el bagaje"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Entre el bagaje",
+    "Dentro de una cueva",
+    "Detrás del altar",
+    "Bajo una encina"
+   ]
+  },
+  {
+   "id": "1S10-F16",
+   "dif": "facil",
+   "ref": "1 S 10:24",
+   "pregunta": "¿Qué clamó el pueblo con alegría cuando Samuel les presentó a Saúl?",
+   "explicacion": "Samuel lo había presentado como elegido de Jehová.",
+   "verificar": [
+    {
+     "ref": "10:24",
+     "contiene": [
+      "el pueblo clamó con alegría, diciendo: ¡Viva el rey!"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "¡Viva el rey!",
+    "¡Paz a Israel!",
+    "¡Bendito el ungido!",
+    "¡Gloria a Jehová!"
+   ]
+  },
+  {
+   "id": "1S10-F17",
+   "dif": "facil",
+   "ref": "1 S 10:25",
+   "pregunta": "¿En qué escribió Samuel las leyes que recitó al pueblo?",
+   "explicacion": "Antes las dijo en voz alta.",
+   "verificar": [
+    {
+     "ref": "10:25",
+     "contiene": [
+      "las escribió en un libro"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "en un libro",
+    "libro",
+    "un libro",
+    "el libro"
+   ],
+   "mostrar": "En un libro"
+  },
+  {
+   "id": "1S10-F18",
+   "dif": "facil",
+   "ref": "1 S 10:27",
+   "pregunta": "¿Qué hizo Saúl cuando algunos perversos lo tuvieron en poco?",
+   "explicacion": "No respondió al desprecio.",
+   "verificar": [
+    {
+     "ref": "10:27",
+     "contiene": [
+      "le tuvieron en poco, y no le trajeron presente; mas él disimuló"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Disimuló",
+    "Los castigó",
+    "Lloró",
+    "Se marchó"
+   ]
+  },
+  {
+   "id": "1S10-D01",
+   "dif": "dificil",
+   "ref": "1 S 10:2",
+   "pregunta": "¿En qué lugar del territorio de Benjamín hallaría Saúl a dos hombres?",
+   "explicacion": "Era la primera señal anunciada por Samuel.",
+   "verificar": [
+    {
+     "ref": "10:2",
+     "contiene": [
+      "en el territorio de Benjamín, en Selsa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Selsa",
+    "Silo",
+    "Ramá",
+    "Jericó"
+   ]
+  },
+  {
+   "id": "1S10-D02",
+   "dif": "dificil",
+   "ref": "1 S 10:3",
+   "pregunta": "¿A qué encina llegaría Saúl para que le salieran al encuentro tres hombres?",
+   "explicacion": "Llegaría allí después de ver a otros dos hombres.",
+   "verificar": [
+    {
+     "ref": "10:3",
+     "contiene": [
+      "llegues a la encina de Tabor, te saldrán al encuentro tres hombres"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A la de Tabor",
+    "A la de Mamre",
+    "A la de More",
+    "A la de Siquem"
+   ]
+  },
+  {
+   "id": "1S10-D03",
+   "dif": "dificil",
+   "ref": "1 S 10:3",
+   "pregunta": "¿A qué lugar subirían a Dios los tres hombres que Saúl iba a encontrar?",
+   "explicacion": "Irían cargados con alimentos.",
+   "verificar": [
+    {
+     "ref": "10:3",
+     "contiene": [
+      "tres hombres que suben a Dios en Bet-el"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "bet el",
+    "bet el",
+    "betel",
+    "a bet el",
+    "a bet el",
+    "a betel",
+    "en bet el",
+    "en bet el",
+    "en betel"
+   ],
+   "mostrar": "A Bet-el"
+  },
+  {
+   "id": "1S10-D04",
+   "dif": "dificil",
+   "ref": "1 S 10:3",
+   "pregunta": "¿Qué animales llevaría uno de los tres hombres que saldrían al encuentro de Saúl?",
+   "explicacion": "Los otros dos llevarían comida y bebida.",
+   "verificar": [
+    {
+     "ref": "10:3",
+     "contiene": [
+      "llevando uno tres cabritos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tres cabritos",
+    "Tres corderos",
+    "Tres palomas",
+    "Tres becerros"
+   ]
+  },
+  {
+   "id": "1S10-D05",
+   "dif": "dificil",
+   "ref": "1 S 10:5",
+   "pregunta": "¿De quiénes era la guarnición que estaba en el collado de Dios?",
+   "explicacion": "Samuel la mencionó al anunciar la tercera señal.",
+   "verificar": [
+    {
+     "ref": "10:5",
+     "contiene": [
+      "al collado de Dios donde está la guarnición de los filisteos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "filisteos",
+    "los filisteos",
+    "de los filisteos"
+   ],
+   "mostrar": "De los filisteos"
+  },
+  {
+   "id": "1S10-D06",
+   "dif": "dificil",
+   "ref": "1 S 10:5",
+   "pregunta": "¿Qué instrumento, además de salterio, pandero y flauta, iría delante de la compañía que Saúl encontraría en el collado?",
+   "explicacion": "La compañía bajaría del lugar alto.",
+   "verificar": [
+    {
+     "ref": "10:5",
+     "contiene": [
+      "salterio, pandero, flauta y arpa"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "arpa",
+    "el arpa",
+    "un arpa",
+    "una arpa"
+   ],
+   "mostrar": "Arpa"
+  },
+  {
+   "id": "1S10-D07",
+   "dif": "dificil",
+   "ref": "1 S 10:7",
+   "pregunta": "¿Qué debía hacer Saúl cuando le hubieran sucedido las señales anunciadas?",
+   "explicacion": "Samuel le aseguró que Dios estaba con él.",
+   "verificar": [
+    {
+     "ref": "10:7",
+     "contiene": [
+      "haz lo que te viniere a la mano, porque Dios está contigo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo que le viniera a la mano",
+    "Lo que le mandara su padre",
+    "Lo que decidiera el pueblo",
+    "Lo que le aconsejara su criado"
+   ]
+  },
+  {
+   "id": "1S10-D08",
+   "dif": "dificil",
+   "ref": "1 S 10:8",
+   "pregunta": "¿Para qué dijo Samuel que descendería a Gilgal?",
+   "explicacion": "Saúl debía bajar delante de él.",
+   "verificar": [
+    {
+     "ref": "10:8",
+     "contiene": [
+      "para ofrecer holocaustos y sacrificar ofrendas de paz"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para ofrecer holocaustos y ofrendas de paz",
+    "Para juzgar los pleitos de las tribus",
+    "Para contar a los hombres de guerra",
+    "Para levantar un altar de doce piedras"
+   ]
+  },
+  {
+   "id": "1S10-D09",
+   "dif": "dificil",
+   "ref": "1 S 10:9",
+   "pregunta": "¿Cuándo acontecieron las señales que Samuel había anunciado a Saúl?",
+   "explicacion": "Se cumplieron todas.",
+   "verificar": [
+    {
+     "ref": "10:9",
+     "contiene": [
+      "todas estas señales acontecieron en aquel día"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En aquel mismo día",
+    "Al día siguiente",
+    "Al cabo de un mes",
+    "Al año siguiente"
+   ]
+  },
+  {
+   "id": "1S10-D10",
+   "dif": "dificil",
+   "ref": "1 S 10:11",
+   "pregunta": "¿Quiénes se preguntaban qué le había sucedido al hijo de Cis?",
+   "explicacion": "Lo habían visto en la compañía del collado.",
+   "verificar": [
+    {
+     "ref": "10:11",
+     "contiene": [
+      "todos los que le conocían antes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los que le conocían antes",
+    "Los ancianos de otra tribu",
+    "Los hijos de Samuel",
+    "Los siervos de su padre"
+   ]
+  },
+  {
+   "id": "1S10-D11",
+   "dif": "dificil",
+   "ref": "1 S 10:19",
+   "pregunta": "¿Cómo mandó Samuel al pueblo que se presentara delante de Jehová?",
+   "explicacion": "Así comenzó la elección.",
+   "verificar": [
+    {
+     "ref": "10:19",
+     "contiene": [
+      "presentaos delante de Jehová por vuestras tribus y por vuestros millares"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por tribus y por millares",
+    "Por edades y por oficios",
+    "Por ciudades y por aldeas",
+    "Por parejas y por casas"
+   ]
+  },
+  {
+   "id": "1S10-D12",
+   "dif": "dificil",
+   "ref": "1 S 10:21",
+   "pregunta": "¿Qué familia de la tribu de Saúl fue tomada en la elección?",
+   "explicacion": "De ella fue tomado después Saúl.",
+   "verificar": [
+    {
+     "ref": "10:21",
+     "contiene": [
+      "fue tomada la familia de Matri"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "matri",
+    "la de matri",
+    "de matri",
+    "familia de matri",
+    "la familia de matri"
+   ],
+   "mostrar": "La de Matri"
+  },
+  {
+   "id": "1S10-D13",
+   "dif": "dificil",
+   "ref": "1 S 10:22",
+   "pregunta": "¿Quién respondió dónde estaba Saúl cuando no lo hallaban?",
+   "explicacion": "El pueblo le había preguntado.",
+   "verificar": [
+    {
+     "ref": "10:22",
+     "contiene": [
+      "Y respondió Jehová: He aquí que él está escondido"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jehova",
+    "dios",
+    "jehova dios",
+    "el senor",
+    "senor"
+   ],
+   "mostrar": "Jehová"
+  },
+  {
+   "id": "1S10-D14",
+   "dif": "dificil",
+   "ref": "1 S 10:24",
+   "pregunta": "¿Qué dijo Samuel de Saúl al presentarlo ante todo el pueblo?",
+   "explicacion": "Lo llamó elegido de Jehová.",
+   "verificar": [
+    {
+     "ref": "10:24",
+     "contiene": [
+      "no hay semejante a él en todo el pueblo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que no había otro semejante a él",
+    "Que era el más joven de todos",
+    "Que era el más sabio de su casa",
+    "Que venía de una gran familia"
+   ]
+  },
+  {
+   "id": "1S10-D15",
+   "dif": "dificil",
+   "ref": "1 S 10:25",
+   "pregunta": "¿Dónde guardó Samuel las leyes después de escribirlas?",
+   "explicacion": "Después envió a cada uno a su casa.",
+   "verificar": [
+    {
+     "ref": "10:25",
+     "contiene": [
+      "el cual guardó delante de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Delante de Jehová",
+    "En casa de Saúl",
+    "En su propia casa",
+    "Debajo de una piedra"
+   ]
+  },
+  {
+   "id": "1S10-D16",
+   "dif": "dificil",
+   "ref": "1 S 10:26",
+   "pregunta": "¿En qué lugar tenía Saúl su casa?",
+   "explicacion": "Volvió allí cuando Samuel despidió al pueblo.",
+   "verificar": [
+    {
+     "ref": "10:26",
+     "contiene": [
+      "Saúl también se fue a su casa en Gabaa"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "gabaa",
+    "en gabaa"
+   ],
+   "mostrar": "En Gabaa"
+  },
+  {
+   "id": "1S10-D17",
+   "dif": "dificil",
+   "ref": "1 S 10:26",
+   "pregunta": "¿Quiénes acompañaron a Saúl a su casa tras la elección?",
+   "explicacion": "Los demás se fueron cada uno a su casa.",
+   "verificar": [
+    {
+     "ref": "10:26",
+     "contiene": [
+      "fueron con él los hombres de guerra cuyos corazones Dios había tocado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hombres de guerra tocados por Dios",
+    "Ancianos escogidos por Samuel",
+    "Levitas venidos de cada tribu",
+    "Mensajeros enviados por su padre"
+   ]
+  },
+  {
+   "id": "1S10-D18",
+   "dif": "dificil",
+   "ref": "1 S 10:27",
+   "pregunta": "¿Qué dijeron de Saúl algunos perversos?",
+   "explicacion": "No creían en él.",
+   "verificar": [
+    {
+     "ref": "10:27",
+     "contiene": [
+      "algunos perversos dijeron: ¿Cómo nos ha de salvar éste?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "«¿Cómo nos ha de salvar éste?»",
+    "«¿Quién es el padre de éste?»",
+    "«¿De dónde ha venido éste?»",
+    "«¿Cuánto nos ha de pedir éste?»"
+   ]
+  },
+  {
+   "id": "1S10-D19",
+   "dif": "dificil",
+   "ref": "1 S 10:27",
+   "pregunta": "¿Qué dejaron de traer a Saúl los que lo despreciaron?",
+   "explicacion": "Así mostraron que lo tenían en poco.",
+   "verificar": [
+    {
+     "ref": "10:27",
+     "contiene": [
+      "le tuvieron en poco, y no le trajeron presente"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "presente",
+    "un presente",
+    "el presente",
+    "presentes",
+    "regalo",
+    "un regalo",
+    "regalos"
+   ],
+   "mostrar": "Un presente"
+  }
+ ]
+}

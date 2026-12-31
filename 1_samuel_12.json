@@ -1,0 +1,762 @@
+{
+ "libro": "1 Samuel",
+ "nivel": "1 Samuel 12",
+ "titulo": "Samuel habla a todo Israel",
+ "capitulos": [
+  12
+ ],
+ "preguntas": [
+  {
+   "id": "1S12-F01",
+   "dif": "facil",
+   "ref": "1 S 12:2",
+   "pregunta": "¿Cómo dijo Samuel que se encontraba ya?",
+   "explicacion": "Había servido al pueblo muchos años.",
+   "verificar": [
+    {
+     "ref": "12:2",
+     "contiene": [
+      "Yo soy ya viejo y lleno de canas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Viejo y lleno de canas",
+    "Enfermo y sin fuerzas",
+    "Ciego y muy cansado",
+    "Triste y olvidado"
+   ]
+  },
+  {
+   "id": "1S12-F02",
+   "dif": "facil",
+   "ref": "1 S 12:2",
+   "pregunta": "¿Quién dijo Samuel que iba ahora delante del pueblo?",
+   "explicacion": "Antes lo había hecho el propio Samuel.",
+   "verificar": [
+    {
+     "ref": "12:2",
+     "contiene": [
+      "vuestro rey va delante de vosotros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El rey",
+    "El arca",
+    "Un ángel",
+    "El sacerdote"
+   ]
+  },
+  {
+   "id": "1S12-F03",
+   "dif": "facil",
+   "ref": "1 S 12:3",
+   "pregunta": "¿Qué haría Samuel si había tomado algo de alguien?",
+   "explicacion": "Pidió que atestiguaran contra él.",
+   "verificar": [
+    {
+     "ref": "12:3",
+     "contiene": [
+      "y os lo restituiré"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Restituirlo",
+    "Negarlo",
+    "Esconderlo",
+    "Venderlo"
+   ]
+  },
+  {
+   "id": "1S12-F04",
+   "dif": "facil",
+   "ref": "1 S 12:4",
+   "pregunta": "¿Qué respondió el pueblo cuando Samuel pidió que atestiguaran contra él?",
+   "explicacion": "Reconocieron su honradez.",
+   "verificar": [
+    {
+     "ref": "12:4",
+     "contiene": [
+      "Nunca nos has calumniado ni agraviado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que nunca los había agraviado",
+    "Que debía preguntar a los jueces",
+    "Que no recordaban sus hechos",
+    "Que sus hijos hablarían por él"
+   ]
+  },
+  {
+   "id": "1S12-F05",
+   "dif": "facil",
+   "ref": "1 S 12:8",
+   "pregunta": "¿A quiénes envió Jehová para sacar a los padres de Israel de Egipto, según Samuel?",
+   "explicacion": "El pueblo había clamado a Jehová.",
+   "verificar": [
+    {
+     "ref": "12:8",
+     "contiene": [
+      "Jehová envió a Moisés y a Aarón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "moises aaron",
+    "moises y aaron",
+    "a moises y a aaron"
+   ],
+   "mostrar": "Moisés y Aarón",
+   "conjunto": true
+  },
+  {
+   "id": "1S12-F06",
+   "dif": "facil",
+   "ref": "1 S 12:9",
+   "pregunta": "¿Por qué vendió Jehová a los padres en mano de sus enemigos, según Samuel?",
+   "explicacion": "Aquellos enemigos les hicieron guerra.",
+   "verificar": [
+    {
+     "ref": "12:9",
+     "contiene": [
+      "olvidaron a Jehová su Dios, y él los vendió"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque olvidaron a Jehová su Dios",
+    "Porque no quisieron ir a la guerra",
+    "Porque maltrataron a los extranjeros",
+    "Porque dejaron de sembrar la tierra"
+   ]
+  },
+  {
+   "id": "1S12-F07",
+   "dif": "facil",
+   "ref": "1 S 12:11",
+   "pregunta": "¿Cómo habitó Israel cuando Jehová lo libró de los enemigos de alrededor?",
+   "explicacion": "Jehová les había enviado libertadores.",
+   "verificar": [
+    {
+     "ref": "12:11",
+     "contiene": [
+      "os libró de mano de vuestros enemigos en derredor, y habitasteis seguros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Seguro",
+    "Disperso",
+    "Cautivo",
+    "Errante"
+   ]
+  },
+  {
+   "id": "1S12-F08",
+   "dif": "facil",
+   "ref": "1 S 12:12",
+   "pregunta": "¿Quién era ya el rey de Israel cuando el pueblo pidió uno, según Samuel?",
+   "explicacion": "Aun así, el pueblo insistió.",
+   "verificar": [
+    {
+     "ref": "12:12",
+     "contiene": [
+      "siendo así que Jehová vuestro Dios era vuestro rey"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jehova",
+    "dios",
+    "jehova dios",
+    "el senor",
+    "senor",
+    "jehova su dios"
+   ],
+   "mostrar": "Jehová"
+  },
+  {
+   "id": "1S12-F09",
+   "dif": "facil",
+   "ref": "1 S 12:15",
+   "pregunta": "¿Qué estaría contra el pueblo si no oía la voz de Jehová?",
+   "explicacion": "Ya había ocurrido así con sus padres.",
+   "verificar": [
+    {
+     "ref": "12:15",
+     "contiene": [
+      "la mano de Jehová estará contra vosotros"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "la mano de jehova",
+    "mano de jehova",
+    "la mano",
+    "mano",
+    "su mano",
+    "la mano de dios",
+    "mano de dios"
+   ],
+   "mostrar": "La mano de Jehová"
+  },
+  {
+   "id": "1S12-F10",
+   "dif": "facil",
+   "ref": "1 S 12:17",
+   "pregunta": "¿De qué cereal era la siega cuando Samuel habló al pueblo?",
+   "explicacion": "Samuel lo mencionó al anunciar una gran señal.",
+   "verificar": [
+    {
+     "ref": "12:17",
+     "contiene": [
+      "¿No es ahora la siega del trigo?"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "trigo",
+    "el trigo",
+    "de trigo",
+    "del trigo"
+   ],
+   "mostrar": "Trigo"
+  },
+  {
+   "id": "1S12-F11",
+   "dif": "facil",
+   "ref": "1 S 12:18",
+   "pregunta": "¿Qué dio Jehová el día en que Samuel clamó a él?",
+   "explicacion": "Era tiempo de siega.",
+   "verificar": [
+    {
+     "ref": "12:18",
+     "contiene": [
+      "Jehová dio truenos y lluvias en aquel día"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "truenos lluvias",
+    "truenos y lluvias",
+    "truenos lluvia",
+    "truenos y lluvia",
+    "trueno lluvia",
+    "trueno y lluvia"
+   ],
+   "mostrar": "Truenos y lluvias",
+   "conjunto": true
+  },
+  {
+   "id": "1S12-F12",
+   "dif": "facil",
+   "ref": "1 S 12:18",
+   "pregunta": "¿A quién temió el pueblo, además de a Jehová, al ver la gran señal?",
+   "explicacion": "Él había clamado para que sucediera.",
+   "verificar": [
+    {
+     "ref": "12:18",
+     "contiene": [
+      "todo el pueblo tuvo gran temor de Jehová y de Samuel"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "samuel",
+    "a samuel"
+   ],
+   "mostrar": "A Samuel"
+  },
+  {
+   "id": "1S12-F13",
+   "dif": "facil",
+   "ref": "1 S 12:19",
+   "pregunta": "¿Qué pidió el pueblo a Samuel cuando se llenó de temor?",
+   "explicacion": "Reconocieron que habían obrado mal.",
+   "verificar": [
+    {
+     "ref": "12:19",
+     "contiene": [
+      "Ruega por tus siervos a Jehová tu Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que rogara por ellos a Jehová",
+    "Que les buscara otro rey",
+    "Que los dejara volver a casa",
+    "Que ofreciera un becerro"
+   ]
+  },
+  {
+   "id": "1S12-F14",
+   "dif": "facil",
+   "ref": "1 S 12:20",
+   "pregunta": "¿Con qué debía servir el pueblo a Jehová, según Samuel?",
+   "explicacion": "Se lo dijo dos veces.",
+   "verificar": [
+    {
+     "ref": "12:20",
+     "contiene": [
+      "servidle con todo vuestro corazón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con todo su corazón",
+    "Con todos sus rebaños",
+    "Con toda su plata",
+    "Con todos sus soldados"
+   ]
+  },
+  {
+   "id": "1S12-F15",
+   "dif": "facil",
+   "ref": "1 S 12:25",
+   "pregunta": "¿Quiénes perecerían si el pueblo perseveraba en hacer mal?",
+   "explicacion": "Con ese aviso termina Samuel.",
+   "verificar": [
+    {
+     "ref": "12:25",
+     "contiene": [
+      "vosotros y vuestro rey pereceréis"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El pueblo y su rey",
+    "Solo los ancianos",
+    "Solo los hijos del rey",
+    "El rey y los sacerdotes"
+   ]
+  },
+  {
+   "id": "1S12-D01",
+   "dif": "dificil",
+   "ref": "1 S 12:2",
+   "pregunta": "¿Desde cuándo había andado Samuel delante del pueblo?",
+   "explicacion": "Lo había hecho hasta aquel día.",
+   "verificar": [
+    {
+     "ref": "12:2",
+     "contiene": [
+      "yo he andado delante de vosotros desde mi juventud"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "desde su juventud",
+    "su juventud",
+    "juventud",
+    "la juventud",
+    "desde la juventud",
+    "desde joven"
+   ],
+   "mostrar": "Desde su juventud"
+  },
+  {
+   "id": "1S12-D02",
+   "dif": "dificil",
+   "ref": "1 S 12:2",
+   "pregunta": "¿Qué dijo Samuel al pueblo acerca de sus propios hijos?",
+   "explicacion": "Los mencionó al hablar de su vejez.",
+   "verificar": [
+    {
+     "ref": "12:2",
+     "contiene": [
+      "mis hijos están con vosotros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que estaban con ellos",
+    "Que iban a reinar",
+    "Que habían muerto",
+    "Que vivían lejos"
+   ]
+  },
+  {
+   "id": "1S12-D03",
+   "dif": "dificil",
+   "ref": "1 S 12:3",
+   "pregunta": "¿Qué dos animales nombró Samuel al preguntar si había tomado algo de alguien?",
+   "explicacion": "Nadie pudo acusarlo de ello.",
+   "verificar": [
+    {
+     "ref": "12:3",
+     "contiene": [
+      "si he tomado el buey de alguno, si he tomado el asno de alguno"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "buey asno",
+    "buey y asno",
+    "el buey y el asno",
+    "un buey y un asno",
+    "asno y buey",
+    "el asno y el buey",
+    "un asno y un buey"
+   ],
+   "mostrar": "Buey y asno",
+   "conjunto": true
+  },
+  {
+   "id": "1S12-D04",
+   "dif": "dificil",
+   "ref": "1 S 12:3",
+   "pregunta": "¿Para qué habría servido el cohecho que Samuel negó haber tomado?",
+   "explicacion": "Pidió que dijeran si lo había recibido.",
+   "verificar": [
+    {
+     "ref": "12:3",
+     "contiene": [
+      "he tomado cohecho para cegar mis ojos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para cegar sus ojos",
+    "Para cerrar su boca",
+    "Para torcer su camino",
+    "Para endurecer su corazón"
+   ]
+  },
+  {
+   "id": "1S12-D05",
+   "dif": "dificil",
+   "ref": "1 S 12:5",
+   "pregunta": "¿Quién era testigo, junto con Jehová, de que nada hallaron en mano de Samuel?",
+   "explicacion": "El pueblo estuvo de acuerdo.",
+   "verificar": [
+    {
+     "ref": "12:5",
+     "contiene": [
+      "su ungido también es testigo en este día"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "su ungido",
+    "ungido",
+    "el ungido",
+    "el ungido de jehova",
+    "ungido de jehova",
+    "el rey",
+    "rey",
+    "su rey",
+    "saul",
+    "el rey saul"
+   ],
+   "mostrar": "Su ungido"
+  },
+  {
+   "id": "1S12-D06",
+   "dif": "dificil",
+   "ref": "1 S 12:7",
+   "pregunta": "¿Acerca de qué contendería Samuel con el pueblo delante de Jehová?",
+   "explicacion": "Repasó la historia de sus padres.",
+   "verificar": [
+    {
+     "ref": "12:7",
+     "contiene": [
+      "acerca de todos los hechos de salvación que Jehová ha hecho"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De los hechos de salvación de Jehová",
+    "De las ofrendas que no habían traído",
+    "De los límites de cada tribu",
+    "De las promesas hechas a sus hijos"
+   ]
+  },
+  {
+   "id": "1S12-D07",
+   "dif": "dificil",
+   "ref": "1 S 12:8",
+   "pregunta": "¿Quién había entrado en Egipto antes de que los padres clamaran, según Samuel?",
+   "explicacion": "Con él comienza el repaso de la historia.",
+   "verificar": [
+    {
+     "ref": "12:8",
+     "contiene": [
+      "Cuando Jacob hubo entrado en Egipto"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jacob"
+   ],
+   "mostrar": "Jacob"
+  },
+  {
+   "id": "1S12-D08",
+   "dif": "dificil",
+   "ref": "1 S 12:9",
+   "pregunta": "¿De qué lugar era el ejército cuyo jefe era Sísara?",
+   "explicacion": "Israel fue vendido en su mano.",
+   "verificar": [
+    {
+     "ref": "12:9",
+     "contiene": [
+      "Sísara jefe del ejército de Hazor"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "hazor",
+    "de hazor"
+   ],
+   "mostrar": "De Hazor"
+  },
+  {
+   "id": "1S12-D09",
+   "dif": "dificil",
+   "ref": "1 S 12:9",
+   "pregunta": "¿El rey de qué tierra hizo guerra a los padres, además de Sísara y los filisteos?",
+   "explicacion": "Samuel no menciona su nombre.",
+   "verificar": [
+    {
+     "ref": "12:9",
+     "contiene": [
+      "en mano del rey de Moab, los cuales les hicieron guerra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Moab",
+    "Edom",
+    "Siria",
+    "Asiria"
+   ]
+  },
+  {
+   "id": "1S12-D10",
+   "dif": "dificil",
+   "ref": "1 S 12:10",
+   "pregunta": "¿A quién confesaron los padres haber servido, además de a los baales?",
+   "explicacion": "Entonces pidieron ser librados.",
+   "verificar": [
+    {
+     "ref": "12:10",
+     "contiene": [
+      "hemos servido a los baales y a Astarot"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "astarot",
+    "a astarot"
+   ],
+   "mostrar": "A Astarot"
+  },
+  {
+   "id": "1S12-D11",
+   "dif": "dificil",
+   "ref": "1 S 12:11",
+   "pregunta": "Además de Jerobaal y Barac, ¿a cuál de estos libertadores nombró Samuel en su discurso?",
+   "explicacion": "Samuel recordó que Jehová los había enviado.",
+   "verificar": [
+    {
+     "ref": "12:11",
+     "contiene": [
+      "envió a Jerobaal, a Barac, a Jefté y a Samuel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Jefté",
+    "Aod",
+    "Otoniel",
+    "Jair"
+   ]
+  },
+  {
+   "id": "1S12-D12",
+   "dif": "dificil",
+   "ref": "1 S 12:12",
+   "pregunta": "¿Qué había visto el pueblo cuando dijo a Samuel que quería un rey?",
+   "explicacion": "Samuel se lo recordó en su discurso.",
+   "verificar": [
+    {
+     "ref": "12:12",
+     "contiene": [
+      "habiendo visto que Nahas rey de los hijos de Amón venía contra vosotros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que Nahas venía contra ellos",
+    "Que Samuel iba a morir",
+    "Que faltaba pan en la tierra",
+    "Que sus tribus se separaban"
+   ]
+  },
+  {
+   "id": "1S12-D13",
+   "dif": "dificil",
+   "ref": "1 S 12:17",
+   "pregunta": "¿Qué debía conocer el pueblo por medio de la gran señal que anunció Samuel?",
+   "explicacion": "Se refería a lo que habían pedido.",
+   "verificar": [
+    {
+     "ref": "12:17",
+     "contiene": [
+      "para que conozcáis y veáis que es grande vuestra maldad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que era grande su maldad",
+    "Que era corta su vida",
+    "Que era cercana la guerra",
+    "Que era firme su reino"
+   ]
+  },
+  {
+   "id": "1S12-D14",
+   "dif": "dificil",
+   "ref": "1 S 12:19",
+   "pregunta": "¿Qué temía el pueblo que le ocurriera después de ver la gran señal?",
+   "explicacion": "Por eso acudió a Samuel.",
+   "verificar": [
+    {
+     "ref": "12:19",
+     "contiene": [
+      "para que no muramos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Morir",
+    "Pasar hambre",
+    "Volver a Egipto",
+    "Ir cautivo"
+   ]
+  },
+  {
+   "id": "1S12-D15",
+   "dif": "dificil",
+   "ref": "1 S 12:21",
+   "pregunta": "¿En pos de qué no debía apartarse el pueblo, porque no aprovecha ni libra?",
+   "explicacion": "Samuel les pidió seguir a Jehová.",
+   "verificar": [
+    {
+     "ref": "12:21",
+     "contiene": [
+      "No os apartéis en pos de vanidades que no aprovechan ni libran"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "vanidades",
+    "de vanidades",
+    "las vanidades",
+    "vanidad",
+    "la vanidad",
+    "en pos de vanidades"
+   ],
+   "mostrar": "De vanidades"
+  },
+  {
+   "id": "1S12-D16",
+   "dif": "dificil",
+   "ref": "1 S 12:22",
+   "pregunta": "¿Por qué no desampararía Jehová a su pueblo, según Samuel?",
+   "explicacion": "Había querido hacerlos pueblo suyo.",
+   "verificar": [
+    {
+     "ref": "12:22",
+     "contiene": [
+      "Jehová no desamparará a su pueblo, por su grande nombre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por su grande nombre",
+    "Por la fuerza de su rey",
+    "Por los muchos sacrificios",
+    "Por la justicia del pueblo"
+   ]
+  },
+  {
+   "id": "1S12-D17",
+   "dif": "dificil",
+   "ref": "1 S 12:23",
+   "pregunta": "¿En qué camino prometió Samuel instruir al pueblo?",
+   "explicacion": "No pensaba abandonarlos.",
+   "verificar": [
+    {
+     "ref": "12:23",
+     "contiene": [
+      "os instruiré en el camino bueno y recto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el bueno y recto",
+    "En el largo y estrecho",
+    "En el antiguo y secreto",
+    "En el llano y seguro"
+   ]
+  },
+  {
+   "id": "1S12-D18",
+   "dif": "dificil",
+   "ref": "1 S 12:24",
+   "pregunta": "¿Qué debía considerar el pueblo para temer y servir a Jehová?",
+   "explicacion": "Samuel los llamó a servirle de verdad.",
+   "verificar": [
+    {
+     "ref": "12:24",
+     "contiene": [
+      "considerad cuán grandes cosas ha hecho por vosotros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las grandes cosas que hizo por ellos",
+    "Los años que vivieron sus padres",
+    "Las riquezas que tendría su rey",
+    "Los enemigos que aún quedaban"
+   ]
+  }
+ ]
+}

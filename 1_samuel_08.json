@@ -1,0 +1,686 @@
+{
+ "libro": "1 Samuel",
+ "nivel": "1 Samuel 8",
+ "titulo": "Israel pide un rey",
+ "capitulos": [
+  8
+ ],
+ "preguntas": [
+  {
+   "id": "1S08-F01",
+   "dif": "facil",
+   "ref": "1 S 8:1",
+   "pregunta": "¿Qué cargo dio Samuel a sus hijos?",
+   "explicacion": "Los puso sobre Israel.",
+   "verificar": [
+    {
+     "ref": "8:1",
+     "contiene": [
+      "puso a sus hijos por jueces sobre Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Jueces",
+    "Sacerdotes",
+    "Capitanes",
+    "Escribas"
+   ]
+  },
+  {
+   "id": "1S08-F02",
+   "dif": "facil",
+   "ref": "1 S 8:2",
+   "pregunta": "¿Cómo se llamaba el hijo primogénito de Samuel?",
+   "explicacion": "Tenía el mismo cargo que su hermano.",
+   "verificar": [
+    {
+     "ref": "8:2",
+     "contiene": [
+      "el nombre de su hijo primogénito fue Joel"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "joel"
+   ],
+   "mostrar": "Joel"
+  },
+  {
+   "id": "1S08-F03",
+   "dif": "facil",
+   "ref": "1 S 8:3",
+   "pregunta": "¿Tras qué se volvieron los hijos de Samuel, en vez de seguir los caminos de su padre?",
+   "explicacion": "Su conducta fue uno de los motivos para pedir rey.",
+   "verificar": [
+    {
+     "ref": "8:3",
+     "contiene": [
+      "se volvieron tras la avaricia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La avaricia",
+    "La embriaguez",
+    "La hechicería",
+    "La venganza"
+   ]
+  },
+  {
+   "id": "1S08-F04",
+   "dif": "facil",
+   "ref": "1 S 8:4",
+   "pregunta": "¿Quiénes se juntaron y fueron a ver a Samuel para pedirle un rey?",
+   "explicacion": "Hablaron en nombre del pueblo.",
+   "verificar": [
+    {
+     "ref": "8:4",
+     "contiene": [
+      "todos los ancianos de Israel se juntaron"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los ancianos de Israel",
+    "Los sacerdotes de Silo",
+    "Los capitanes del ejército",
+    "Los mensajeros de Judá"
+   ]
+  },
+  {
+   "id": "1S08-F05",
+   "dif": "facil",
+   "ref": "1 S 8:5",
+   "pregunta": "¿Qué le dijeron a Samuel sobre él mismo los que fueron a pedirle un rey?",
+   "explicacion": "También se quejaron de sus hijos.",
+   "verificar": [
+    {
+     "ref": "8:5",
+     "contiene": [
+      "He aquí tú has envejecido"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que había envejecido",
+    "Que había enfermado",
+    "Que juzgaba con dureza",
+    "Que vivía demasiado lejos"
+   ]
+  },
+  {
+   "id": "1S08-F06",
+   "dif": "facil",
+   "ref": "1 S 8:6",
+   "pregunta": "¿Cómo recibió Samuel la petición de un rey?",
+   "explicacion": "Aun así, no contestó por su cuenta.",
+   "verificar": [
+    {
+     "ref": "8:6",
+     "contiene": [
+      "no agradó a Samuel esta palabra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No le agradó",
+    "Le causó alegría",
+    "Le dio risa",
+    "Le pareció justa"
+   ]
+  },
+  {
+   "id": "1S08-F07",
+   "dif": "facil",
+   "ref": "1 S 8:6",
+   "pregunta": "¿Qué hizo Samuel después de oír la petición de un rey, antes de contestar?",
+   "explicacion": "Luego recibió instrucciones.",
+   "verificar": [
+    {
+     "ref": "8:6",
+     "contiene": [
+      "Y Samuel oró a Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Oró a Jehová",
+    "Consultó a sus hijos",
+    "Rasgó sus vestidos",
+    "Echó suertes"
+   ]
+  },
+  {
+   "id": "1S08-F08",
+   "dif": "facil",
+   "ref": "1 S 8:7",
+   "pregunta": "¿Qué mandó Jehová a Samuel cuando el pueblo pidió rey?",
+   "explicacion": "Más adelante se lo volvió a decir.",
+   "verificar": [
+    {
+     "ref": "8:7",
+     "contiene": [
+      "Oye la voz del pueblo en todo lo que te digan"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que oyera la voz del pueblo",
+    "Que castigara a los culpables",
+    "Que reuniera al ejército",
+    "Que se marchara de su ciudad"
+   ]
+  },
+  {
+   "id": "1S08-F09",
+   "dif": "facil",
+   "ref": "1 S 8:7",
+   "pregunta": "Según Jehová, ¿a quién habían desechado los israelitas al pedir un rey?",
+   "explicacion": "Así explicó Jehová a Samuel el sentido de la petición.",
+   "verificar": [
+    {
+     "ref": "8:7",
+     "contiene": [
+      "no te han desechado a ti, sino a mí me han desechado"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "a jehova",
+    "jehova",
+    "a dios",
+    "dios",
+    "a jehova dios",
+    "jehova dios",
+    "al senor",
+    "el senor",
+    "a el",
+    "a el mismo"
+   ],
+   "mostrar": "A Jehová"
+  },
+  {
+   "id": "1S08-F10",
+   "dif": "facil",
+   "ref": "1 S 8:11",
+   "pregunta": "¿En qué pondría el rey a los hijos de los israelitas, según advirtió Samuel?",
+   "explicacion": "Es el primer aviso sobre lo que haría el rey.",
+   "verificar": [
+    {
+     "ref": "8:11",
+     "contiene": [
+      "los pondrá en sus carros y en su gente de a caballo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En sus carros y su gente de a caballo",
+    "En sus naves y sus puertos",
+    "En sus minas y sus canteras",
+    "En sus templos y sus altares"
+   ]
+  },
+  {
+   "id": "1S08-F11",
+   "dif": "facil",
+   "ref": "1 S 8:13",
+   "pregunta": "¿Qué serían las hijas de los israelitas al servicio del rey?",
+   "explicacion": "El rey las tomaría para esos oficios.",
+   "verificar": [
+    {
+     "ref": "8:13",
+     "contiene": [
+      "para que sean perfumadoras, cocineras y amasadoras"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Perfumadoras, cocineras y amasadoras",
+    "Tejedoras, hilanderas y costureras",
+    "Cantoras, músicas y danzarinas",
+    "Pastoras, segadoras y molineras"
+   ]
+  },
+  {
+   "id": "1S08-F12",
+   "dif": "facil",
+   "ref": "1 S 8:17",
+   "pregunta": "¿Qué llegarían a ser los propios israelitas respecto al rey que pedían, según Samuel?",
+   "explicacion": "Con ese aviso termina la lista de lo que haría el rey.",
+   "verificar": [
+    {
+     "ref": "8:17",
+     "contiene": [
+      "y seréis sus siervos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sus siervos",
+    "Sus consejeros",
+    "Sus herederos",
+    "Sus jueces"
+   ]
+  },
+  {
+   "id": "1S08-F13",
+   "dif": "facil",
+   "ref": "1 S 8:18",
+   "pregunta": "¿Qué haría Jehová el día en que los israelitas clamaran a causa de su rey?",
+   "explicacion": "Samuel les recordó que ellos lo habrían elegido.",
+   "verificar": [
+    {
+     "ref": "8:18",
+     "contiene": [
+      "mas Jehová no os responderá en aquel día"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No les respondería",
+    "Les daría otro rey",
+    "Les enviaría un ángel",
+    "Los llevaría a otra tierra"
+   ]
+  },
+  {
+   "id": "1S08-F14",
+   "dif": "facil",
+   "ref": "1 S 8:19",
+   "pregunta": "¿Qué hizo el pueblo tras las advertencias de Samuel sobre el rey?",
+   "explicacion": "Mantuvo su petición.",
+   "verificar": [
+    {
+     "ref": "8:19",
+     "contiene": [
+      "el pueblo no quiso oír la voz de Samuel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No quiso oír su voz",
+    "Pidió perdón a Jehová",
+    "Pidió tiempo para pensarlo",
+    "Lloró delante de él"
+   ]
+  },
+  {
+   "id": "1S08-F15",
+   "dif": "facil",
+   "ref": "1 S 8:20",
+   "pregunta": "¿A quiénes quería parecerse el pueblo al tener un rey?",
+   "explicacion": "Lo dijeron en más de una ocasión.",
+   "verificar": [
+    {
+     "ref": "8:20",
+     "contiene": [
+      "nosotros seremos también como todas las naciones"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A todas las naciones",
+    "A sus antepasados",
+    "A los profetas",
+    "A los levitas"
+   ]
+  },
+  {
+   "id": "1S08-F16",
+   "dif": "facil",
+   "ref": "1 S 8:20",
+   "pregunta": "Según el pueblo, ¿qué haría por ellos su rey, además de gobernarlos y salir delante de ellos?",
+   "explicacion": "Fue su respuesta final a Samuel.",
+   "verificar": [
+    {
+     "ref": "8:20",
+     "contiene": [
+      "saldrá delante de nosotros, y hará nuestras guerras"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sus guerras",
+    "Sus sacrificios",
+    "Sus ciudades",
+    "Sus leyes"
+   ]
+  },
+  {
+   "id": "1S08-D01",
+   "dif": "dificil",
+   "ref": "1 S 8:2",
+   "pregunta": "¿Cómo se llamaba el segundo hijo de Samuel?",
+   "explicacion": "Se nombra junto a su hermano mayor.",
+   "verificar": [
+    {
+     "ref": "8:2",
+     "contiene": [
+      "el nombre del segundo, Abías"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "abias"
+   ],
+   "mostrar": "Abías"
+  },
+  {
+   "id": "1S08-D02",
+   "dif": "dificil",
+   "ref": "1 S 8:2",
+   "pregunta": "¿En qué ciudad ejercían su cargo los hijos de Samuel?",
+   "explicacion": "Los había puesto allí su padre.",
+   "verificar": [
+    {
+     "ref": "8:2",
+     "contiene": [
+      "eran jueces en Beerseba"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "beerseba",
+    "en beerseba"
+   ],
+   "mostrar": "Beerseba"
+  },
+  {
+   "id": "1S08-D03",
+   "dif": "dificil",
+   "ref": "1 S 8:3",
+   "pregunta": "¿Qué pervertían los hijos de Samuel en el ejercicio de su cargo?",
+   "explicacion": "No siguieron el ejemplo de su padre.",
+   "verificar": [
+    {
+     "ref": "8:3",
+     "contiene": [
+      "dejándose sobornar y pervirtiendo el derecho"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El derecho",
+    "El sacerdocio",
+    "El día de reposo",
+    "El sacrificio"
+   ]
+  },
+  {
+   "id": "1S08-D04",
+   "dif": "dificil",
+   "ref": "1 S 8:5",
+   "pregunta": "En la primera petición que hicieron a Samuel, ¿para qué querían un rey?",
+   "explicacion": "Después añadirían otros motivos.",
+   "verificar": [
+    {
+     "ref": "8:5",
+     "contiene": [
+      "constitúyenos ahora un rey que nos juzgue"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para que los juzgara",
+    "Para que edificara un templo",
+    "Para que repartiera la tierra",
+    "Para que guardara el arca"
+   ]
+  },
+  {
+   "id": "1S08-D05",
+   "dif": "dificil",
+   "ref": "1 S 8:8",
+   "pregunta": "Según dijo Jehová a Samuel, ¿desde cuándo servía Israel a dioses ajenos?",
+   "explicacion": "Lo comparó con lo que ahora hacían con Samuel.",
+   "verificar": [
+    {
+     "ref": "8:8",
+     "contiene": [
+      "desde el día que los saqué de Egipto hasta hoy",
+      "sirviendo a dioses ajenos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Desde que los sacó de Egipto",
+    "Desde que murió Josué",
+    "Desde que cayó Jericó",
+    "Desde que perdieron el arca"
+   ]
+  },
+  {
+   "id": "1S08-D06",
+   "dif": "dificil",
+   "ref": "1 S 8:12",
+   "pregunta": "Además de jefes de miles, ¿qué otros jefes nombraría el rey, según Samuel?",
+   "explicacion": "Los nombraría para sí mismo.",
+   "verificar": [
+    {
+     "ref": "8:12",
+     "contiene": [
+      "jefes de miles y jefes de cincuentenas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Jefes de cincuentenas",
+    "Jefes de centenas",
+    "Jefes de decenas",
+    "Jefes de tribus"
+   ]
+  },
+  {
+   "id": "1S08-D07",
+   "dif": "dificil",
+   "ref": "1 S 8:12",
+   "pregunta": "¿Qué harían los israelitas en los campos del rey, según Samuel?",
+   "explicacion": "También segarían sus mieses.",
+   "verificar": [
+    {
+     "ref": "8:12",
+     "contiene": [
+      "a que aren sus campos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ararlos",
+    "Cercarlos",
+    "Medirlos",
+    "Guardarlos de noche"
+   ]
+  },
+  {
+   "id": "1S08-D08",
+   "dif": "dificil",
+   "ref": "1 S 8:12",
+   "pregunta": "¿Qué tendrían que fabricar los israelitas para el rey, según Samuel?",
+   "explicacion": "Se suma a las labores del campo.",
+   "verificar": [
+    {
+     "ref": "8:12",
+     "contiene": [
+      "a que hagan sus armas de guerra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Armas de guerra",
+    "Vasos de plata",
+    "Naves de cedro",
+    "Estatuas de bronce"
+   ]
+  },
+  {
+   "id": "1S08-D09",
+   "dif": "dificil",
+   "ref": "1 S 8:14",
+   "pregunta": "Además de tierras y viñas, ¿de qué otra propiedad tomaría el rey lo mejor?",
+   "explicacion": "Samuel avisó de que lo entregaría a otros.",
+   "verificar": [
+    {
+     "ref": "8:14",
+     "contiene": [
+      "de vuestras viñas y de vuestros olivares"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "olivares",
+    "los olivares",
+    "de los olivares",
+    "sus olivares",
+    "olivos",
+    "los olivos"
+   ],
+   "mostrar": "De los olivares"
+  },
+  {
+   "id": "1S08-D10",
+   "dif": "dificil",
+   "ref": "1 S 8:15",
+   "pregunta": "¿A quiénes daría el rey el diezmo del grano y de las viñas?",
+   "explicacion": "No sería para el pueblo que lo había cultivado.",
+   "verificar": [
+    {
+     "ref": "8:15",
+     "contiene": [
+      "para dar a sus oficiales y a sus siervos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "oficiales siervos",
+    "oficiales y siervos",
+    "sus oficiales y siervos",
+    "sus oficiales y sus siervos",
+    "a sus oficiales y siervos",
+    "a sus oficiales y a sus siervos",
+    "los oficiales y los siervos"
+   ],
+   "mostrar": "A sus oficiales y a sus siervos",
+   "conjunto": true
+  },
+  {
+   "id": "1S08-D11",
+   "dif": "dificil",
+   "ref": "1 S 8:16",
+   "pregunta": "¿Qué animales de los israelitas tomaría el rey para hacer sus obras?",
+   "explicacion": "Los tomaría junto con siervos, siervas y jóvenes.",
+   "verificar": [
+    {
+     "ref": "8:16",
+     "contiene": [
+      "vuestros asnos, y con ellos hará sus obras"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "asnos",
+    "los asnos",
+    "sus asnos",
+    "burros",
+    "los burros"
+   ],
+   "mostrar": "Asnos"
+  },
+  {
+   "id": "1S08-D12",
+   "dif": "dificil",
+   "ref": "1 S 8:17",
+   "pregunta": "Además del grano y las viñas, ¿qué diezmaría el rey?",
+   "explicacion": "Samuel lo anunció casi al final de sus avisos.",
+   "verificar": [
+    {
+     "ref": "8:17",
+     "contiene": [
+      "Diezmará también vuestros rebaños"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "rebanos",
+    "los rebanos",
+    "sus rebanos",
+    "el rebano",
+    "ganado",
+    "el ganado"
+   ],
+   "mostrar": "Los rebaños"
+  },
+  {
+   "id": "1S08-D13",
+   "dif": "dificil",
+   "ref": "1 S 8:21",
+   "pregunta": "¿A quién refirió Samuel las últimas palabras del pueblo sobre el rey?",
+   "explicacion": "Antes había escuchado todas sus palabras.",
+   "verificar": [
+    {
+     "ref": "8:21",
+     "contiene": [
+      "las refirió en oídos de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A Jehová",
+    "A sus dos hijos",
+    "A los sacerdotes",
+    "A los jefes de las tribus"
+   ]
+  },
+  {
+   "id": "1S08-D14",
+   "dif": "dificil",
+   "ref": "1 S 8:22",
+   "pregunta": "¿Qué dijo Samuel a los varones de Israel al final del capítulo?",
+   "explicacion": "Jehová ya le había mandado ponerles rey.",
+   "verificar": [
+    {
+     "ref": "8:22",
+     "contiene": [
+      "Idos cada uno a vuestra ciudad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que se fueran a sus ciudades",
+    "Que se reunieran en Gilgal",
+    "Que prepararan una ofrenda",
+    "Que buscaran al futuro rey"
+   ]
+  }
+ ]
+}

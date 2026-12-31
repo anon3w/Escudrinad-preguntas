@@ -1,0 +1,795 @@
+{
+ "libro": "1 Samuel",
+ "nivel": "1 Samuel 6",
+ "titulo": "El regreso del arca",
+ "capitulos": [
+  6
+ ],
+ "preguntas": [
+  {
+   "id": "1S06-F01",
+   "dif": "facil",
+   "ref": "1 S 6:1",
+   "pregunta": "¿Cuántos meses estuvo el arca de Jehová en la tierra de los filisteos?",
+   "explicacion": "Después quisieron saber cómo enviarla de vuelta.",
+   "verificar": [
+    {
+     "ref": "6:1",
+     "contiene": [
+      "en la tierra de los filisteos siete meses"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "7",
+    "siete",
+    "siete meses",
+    "7 meses"
+   ],
+   "mostrar": "Siete meses"
+  },
+  {
+   "id": "1S06-F02",
+   "dif": "facil",
+   "ref": "1 S 6:3",
+   "pregunta": "¿Cómo no debían enviar los filisteos el arca, según quienes los aconsejaron?",
+   "explicacion": "Tenían que acompañarla de una expiación.",
+   "verificar": [
+    {
+     "ref": "6:3",
+     "contiene": [
+      "no la enviéis vacía, sino pagadle la expiación"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Vacía",
+    "Cubierta",
+    "Abierta",
+    "De noche"
+   ]
+  },
+  {
+   "id": "1S06-F03",
+   "dif": "facil",
+   "ref": "1 S 6:3",
+   "pregunta": "¿Qué les pasaría a los filisteos si pagaban la expiación, según quienes los aconsejaron?",
+   "explicacion": "También conocerían por qué seguía el castigo.",
+   "verificar": [
+    {
+     "ref": "6:3",
+     "contiene": [
+      "pagadle la expiación; entonces seréis sanos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Serían sanos",
+    "Vencerían a Israel",
+    "Tendrían lluvia",
+    "Recobrarían sus ciudades"
+   ]
+  },
+  {
+   "id": "1S06-F04",
+   "dif": "facil",
+   "ref": "1 S 6:4",
+   "pregunta": "¿Cuántos tumores de oro debían enviar los filisteos con el arca?",
+   "explicacion": "Eran parte de la expiación.",
+   "verificar": [
+    {
+     "ref": "6:4",
+     "contiene": [
+      "cinco tumores de oro"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "5",
+    "cinco",
+    "cinco tumores",
+    "5 tumores"
+   ],
+   "mostrar": "Cinco"
+  },
+  {
+   "id": "1S06-F05",
+   "dif": "facil",
+   "ref": "1 S 6:4",
+   "pregunta": "Además de los tumores, ¿de qué animales debían hacer figuras de oro los filisteos?",
+   "explicacion": "Eran animales que les destruían la tierra.",
+   "verificar": [
+    {
+     "ref": "6:4",
+     "contiene": [
+      "cinco ratones de oro"
+     ]
+    },
+    {
+     "ref": "6:5",
+     "contiene": [
+      "de vuestros ratones que destruyen la tierra"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ratones",
+    "de ratones",
+    "los ratones",
+    "raton"
+   ],
+   "mostrar": "Ratones"
+  },
+  {
+   "id": "1S06-F06",
+   "dif": "facil",
+   "ref": "1 S 6:6",
+   "pregunta": "¿Quiénes habían endurecido su corazón, según recordaron a los filisteos sus consejeros?",
+   "explicacion": "Les pusieron ese caso como aviso.",
+   "verificar": [
+    {
+     "ref": "6:6",
+     "contiene": [
+      "como los egipcios y Faraón endurecieron su corazón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los egipcios y Faraón",
+    "Los moabitas y Balac",
+    "Los amorreos y Sehón",
+    "Los madianitas y Zeba"
+   ]
+  },
+  {
+   "id": "1S06-F07",
+   "dif": "facil",
+   "ref": "1 S 6:7",
+   "pregunta": "¿Cómo debía ser el carro que hicieran los filisteos para llevar el arca?",
+   "explicacion": "Había que hacerlo para aquel viaje.",
+   "verificar": [
+    {
+     "ref": "6:7",
+     "contiene": [
+      "Haced, pues, ahora un carro nuevo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Nuevo",
+    "De hierro",
+    "Dorado",
+    "Cubierto"
+   ]
+  },
+  {
+   "id": "1S06-F08",
+   "dif": "facil",
+   "ref": "1 S 6:7",
+   "pregunta": "¿Cuántas vacas debían tirar del carro que llevaba el arca?",
+   "explicacion": "Eran vacas que estaban criando.",
+   "verificar": [
+    {
+     "ref": "6:7",
+     "contiene": [
+      "tomad luego dos vacas que críen"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "2",
+    "dos",
+    "dos vacas",
+    "2 vacas"
+   ],
+   "mostrar": "Dos"
+  },
+  {
+   "id": "1S06-F09",
+   "dif": "facil",
+   "ref": "1 S 6:10",
+   "pregunta": "¿Qué hicieron los filisteos con los becerros de las vacas que tiraban del carro?",
+   "explicacion": "Así quedaron separados de sus madres.",
+   "verificar": [
+    {
+     "ref": "6:10",
+     "contiene": [
+      "encerraron en casa sus becerros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los encerraron en casa",
+    "Los ataron detrás del carro",
+    "Los ofrecieron a Dagón",
+    "Los soltaron en el campo"
+   ]
+  },
+  {
+   "id": "1S06-F10",
+   "dif": "facil",
+   "ref": "1 S 6:12",
+   "pregunta": "¿Hacia qué ciudad se encaminaron las vacas que llevaban el arca?",
+   "explicacion": "Era la señal que esperaban los filisteos.",
+   "verificar": [
+    {
+     "ref": "6:12",
+     "contiene": [
+      "las vacas se encaminaron por el camino de Bet-semes"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "bet semes",
+    "betsemes",
+    "a bet semes",
+    "hacia bet semes",
+    "bet semes"
+   ],
+   "mostrar": "Bet-semes"
+  },
+  {
+   "id": "1S06-F11",
+   "dif": "facil",
+   "ref": "1 S 6:12",
+   "pregunta": "¿Cómo hicieron el camino las vacas que llevaban el arca?",
+   "explicacion": "Fueron por donde los filisteos querían comprobar.",
+   "verificar": [
+    {
+     "ref": "6:12",
+     "contiene": [
+      "seguían camino recto",
+      "sin apartarse ni a derecha ni a izquierda"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Recto, sin apartarse a los lados",
+    "Con rodeos, por los montes",
+    "Despacio, volviendo atrás",
+    "De noche, guiadas por un siervo"
+   ]
+  },
+  {
+   "id": "1S06-F12",
+   "dif": "facil",
+   "ref": "1 S 6:12",
+   "pregunta": "¿Quiénes fueron tras las vacas que llevaban el arca?",
+   "explicacion": "Las siguieron hasta el límite de la ciudad.",
+   "verificar": [
+    {
+     "ref": "6:12",
+     "contiene": [
+      "los príncipes de los filisteos fueron tras ellas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los príncipes de los filisteos",
+    "Los sacerdotes de Dagón",
+    "Los mercaderes de Gaza",
+    "Los soldados de Israel"
+   ]
+  },
+  {
+   "id": "1S06-F13",
+   "dif": "facil",
+   "ref": "1 S 6:13",
+   "pregunta": "¿Qué segaban los hombres que vieron llegar el arca?",
+   "explicacion": "Estaban trabajando cuando alzaron los ojos.",
+   "verificar": [
+    {
+     "ref": "6:13",
+     "contiene": [
+      "los de Bet-semes segaban el trigo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "trigo",
+    "el trigo"
+   ],
+   "mostrar": "Trigo"
+  },
+  {
+   "id": "1S06-F14",
+   "dif": "facil",
+   "ref": "1 S 6:13",
+   "pregunta": "¿Qué hicieron los segadores cuando vieron el arca?",
+   "explicacion": "El arca volvía después de meses de ausencia.",
+   "verificar": [
+    {
+     "ref": "6:13",
+     "contiene": [
+      "se regocijaron cuando la vieron"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se regocijaron",
+    "Se escondieron",
+    "Rasgaron sus vestidos",
+    "Tomaron sus armas"
+   ]
+  },
+  {
+   "id": "1S06-F15",
+   "dif": "facil",
+   "ref": "1 S 6:14",
+   "pregunta": "¿Qué había en el lugar donde paró el carro con el arca?",
+   "explicacion": "El capítulo dice que seguía allí «hasta hoy».",
+   "verificar": [
+    {
+     "ref": "6:14",
+     "contiene": [
+      "paró allí donde había una gran piedra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Una gran piedra",
+    "Un pozo de agua",
+    "Una encina",
+    "Una torre"
+   ]
+  },
+  {
+   "id": "1S06-F16",
+   "dif": "facil",
+   "ref": "1 S 6:14",
+   "pregunta": "¿Qué hicieron con las vacas los hombres de la ciudad adonde llegó el arca?",
+   "explicacion": "Fue una ofrenda a Jehová.",
+   "verificar": [
+    {
+     "ref": "6:14",
+     "contiene": [
+      "ofrecieron las vacas en holocausto a Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las ofrecieron en holocausto",
+    "Las devolvieron a los filisteos",
+    "Las soltaron en el campo",
+    "Las dieron a los pobres"
+   ]
+  },
+  {
+   "id": "1S06-F17",
+   "dif": "facil",
+   "ref": "1 S 6:15",
+   "pregunta": "¿Quiénes bajaron el arca cuando el carro se detuvo?",
+   "explicacion": "Bajaron también las joyas de oro.",
+   "verificar": [
+    {
+     "ref": "6:15",
+     "contiene": [
+      "los levitas bajaron el arca de Jehová"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "los levitas",
+    "levitas"
+   ],
+   "mostrar": "Los levitas"
+  },
+  {
+   "id": "1S06-F18",
+   "dif": "facil",
+   "ref": "1 S 6:19",
+   "pregunta": "¿Por qué hizo morir Dios a hombres de la ciudad adonde llegó el arca?",
+   "explicacion": "El suceso cambió el ánimo de la ciudad.",
+   "verificar": [
+    {
+     "ref": "6:19",
+     "contiene": [
+      "porque habían mirado dentro del arca de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por haber mirado dentro del arca",
+    "Por haber robado las joyas de oro",
+    "Por haber adorado a Dagón",
+    "Por haber quemado el carro"
+   ]
+  },
+  {
+   "id": "1S06-F19",
+   "dif": "facil",
+   "ref": "1 S 6:21",
+   "pregunta": "Tras la mortandad, ¿a los habitantes de qué ciudad pidieron que descendieran a llevarse el arca?",
+   "explicacion": "Les enviaron el aviso con mensajeros.",
+   "verificar": [
+    {
+     "ref": "6:21",
+     "contiene": [
+      "enviaron mensajeros a los habitantes de Quiriat-jearim"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Quiriat-jearim",
+    "Silo",
+    "Hebrón",
+    "Jericó"
+   ]
+  },
+  {
+   "id": "1S06-D01",
+   "dif": "dificil",
+   "ref": "1 S 6:2",
+   "pregunta": "¿A quiénes llamaron los filisteos para preguntarles qué hacer con el arca?",
+   "explicacion": "Querían saber de qué manera devolverla.",
+   "verificar": [
+    {
+     "ref": "6:2",
+     "contiene": [
+      "los filisteos, llamando a los sacerdotes y adivinos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sacerdotes adivinos",
+    "sacerdotes y adivinos",
+    "los sacerdotes y adivinos",
+    "los sacerdotes y los adivinos",
+    "a los sacerdotes y adivinos",
+    "a los sacerdotes y a los adivinos"
+   ],
+   "mostrar": "Sacerdotes y adivinos",
+   "conjunto": true
+  },
+  {
+   "id": "1S06-D02",
+   "dif": "dificil",
+   "ref": "1 S 6:4",
+   "pregunta": "¿Conforme a qué número se fijó cuántos tumores de oro enviarían los filisteos?",
+   "explicacion": "Una misma plaga los había afligido a todos.",
+   "verificar": [
+    {
+     "ref": "6:4",
+     "contiene": [
+      "Conforme al número de los príncipes de los filisteos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El de sus príncipes",
+    "El de los meses pasados",
+    "El de sus dioses",
+    "El de los muertos"
+   ]
+  },
+  {
+   "id": "1S06-D03",
+   "dif": "dificil",
+   "ref": "1 S 6:5",
+   "pregunta": "¿Qué aliviaría quizá Dios de sobre los filisteos si le daban gloria?",
+   "explicacion": "También la aliviaría de sobre sus dioses y su tierra.",
+   "verificar": [
+    {
+     "ref": "6:5",
+     "contiene": [
+      "quizá aliviará su mano de sobre vosotros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su mano",
+    "Su mirada",
+    "Su espada",
+    "Su voz"
+   ]
+  },
+  {
+   "id": "1S06-D04",
+   "dif": "dificil",
+   "ref": "1 S 6:7",
+   "pregunta": "¿Qué no debía haberse puesto nunca a las vacas elegidas para llevar el arca?",
+   "explicacion": "No estaban acostumbradas a tirar de un carro.",
+   "verificar": [
+    {
+     "ref": "6:7",
+     "contiene": [
+      "a las cuales no haya sido puesto yugo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "yugo",
+    "el yugo",
+    "un yugo"
+   ],
+   "mostrar": "Yugo"
+  },
+  {
+   "id": "1S06-D05",
+   "dif": "dificil",
+   "ref": "1 S 6:8",
+   "pregunta": "¿Dónde debían poner los filisteos las joyas de oro para el viaje?",
+   "explicacion": "Iban en el mismo carro.",
+   "verificar": [
+    {
+     "ref": "6:8",
+     "contiene": [
+      "las pondréis en una caja al lado de ella"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En una caja al lado del arca",
+    "En un cofre dentro del arca",
+    "En sacos sobre las vacas",
+    "En un segundo carro"
+   ]
+  },
+  {
+   "id": "1S06-D06",
+   "dif": "dificil",
+   "ref": "1 S 6:8",
+   "pregunta": "¿Como qué clase de ofrenda debían pagar los filisteos las joyas de oro?",
+   "explicacion": "Así lo indicaron quienes los aconsejaron.",
+   "verificar": [
+    {
+     "ref": "6:8",
+     "contiene": [
+      "que le habéis de pagar en ofrenda por la culpa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ofrenda por la culpa",
+    "Ofrenda de paz",
+    "Ofrenda de primicias",
+    "Ofrenda voluntaria"
+   ]
+  },
+  {
+   "id": "1S06-D07",
+   "dif": "dificil",
+   "ref": "1 S 6:9",
+   "pregunta": "¿Qué pensarían los filisteos si el arca no subía por el camino de su tierra?",
+   "explicacion": "Entonces no lo atribuirían a la mano de Dios.",
+   "verificar": [
+    {
+     "ref": "6:9",
+     "contiene": [
+      "sino que esto ocurrió por accidente"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que el mal ocurrió por accidente",
+    "Que Dagón los había castigado",
+    "Que faltaba más oro en la ofrenda",
+    "Que Israel los había engañado"
+   ]
+  },
+  {
+   "id": "1S06-D08",
+   "dif": "dificil",
+   "ref": "1 S 6:12",
+   "pregunta": "¿Qué hacían las vacas mientras andaban con el arca?",
+   "explicacion": "Aun así siguieron adelante.",
+   "verificar": [
+    {
+     "ref": "6:12",
+     "contiene": [
+      "andando y bramando"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Bramaban",
+    "Pacían",
+    "Cojeaban",
+    "Se detenían a beber"
+   ]
+  },
+  {
+   "id": "1S06-D09",
+   "dif": "dificil",
+   "ref": "1 S 6:13",
+   "pregunta": "¿Dónde trabajaban los segadores que vieron llegar el arca?",
+   "explicacion": "Desde allí alzaron los ojos y la vieron.",
+   "verificar": [
+    {
+     "ref": "6:13",
+     "contiene": [
+      "segaban el trigo en el valle"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el valle",
+    "En el collado",
+    "Junto al mar",
+    "En la ribera del Jordán"
+   ]
+  },
+  {
+   "id": "1S06-D10",
+   "dif": "dificil",
+   "ref": "1 S 6:14",
+   "pregunta": "¿Cómo se llamaba el dueño del campo donde paró el carro con el arca?",
+   "explicacion": "Lleva el mismo nombre que el sucesor de Moisés.",
+   "verificar": [
+    {
+     "ref": "6:14",
+     "contiene": [
+      "el carro vino al campo de Josué de Bet-semes"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "josue",
+    "josue de bet semes",
+    "josue de betsemes",
+    "josue de bet semes"
+   ],
+   "mostrar": "Josué"
+  },
+  {
+   "id": "1S06-D11",
+   "dif": "dificil",
+   "ref": "1 S 6:14",
+   "pregunta": "¿Qué hicieron con el carro los hombres de la ciudad adonde llegó el arca?",
+   "explicacion": "El carro no volvió a usarse.",
+   "verificar": [
+    {
+     "ref": "6:14",
+     "contiene": [
+      "ellos cortaron la madera del carro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cortaron su madera",
+    "Lo devolvieron a los filisteos",
+    "Lo guardaron para otro viaje",
+    "Lo dejaron a la puerta de la ciudad"
+   ]
+  },
+  {
+   "id": "1S06-D12",
+   "dif": "dificil",
+   "ref": "1 S 6:16",
+   "pregunta": "¿A qué ciudad volvieron aquel mismo día los filisteos que habían seguido al carro?",
+   "explicacion": "Antes vieron lo que se hizo con el arca.",
+   "verificar": [
+    {
+     "ref": "6:16",
+     "contiene": [
+      "volvieron a Ecrón el mismo día"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ecron",
+    "a ecron"
+   ],
+   "mostrar": "Ecrón"
+  },
+  {
+   "id": "1S06-D13",
+   "dif": "dificil",
+   "ref": "1 S 6:17",
+   "pregunta": "¿Por cuál de estas ciudades pagaron los filisteos un tumor de oro?",
+   "explicacion": "Cada una de las ciudades nombradas aportó uno.",
+   "verificar": [
+    {
+     "ref": "6:17",
+     "contiene": [
+      "por Ascalón uno"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ascalón",
+    "Siclag",
+    "Timnat",
+    "Gerar"
+   ]
+  },
+  {
+   "id": "1S06-D14",
+   "dif": "dificil",
+   "ref": "1 S 6:18",
+   "pregunta": "Además de las ciudades fortificadas, ¿qué otros lugares filisteos se tuvieron en cuenta en la ofrenda de oro?",
+   "explicacion": "Todos pertenecían a los príncipes filisteos.",
+   "verificar": [
+    {
+     "ref": "6:18",
+     "contiene": [
+      "así las ciudades fortificadas como las aldeas sin muro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las aldeas sin muro",
+    "Los puertos del mar",
+    "Los campamentos del desierto",
+    "Las torres de los caminos"
+   ]
+  },
+  {
+   "id": "1S06-D15",
+   "dif": "dificil",
+   "ref": "1 S 6:19",
+   "pregunta": "¿Qué hizo el pueblo de la ciudad adonde llegó el arca, al verse herido por Jehová?",
+   "explicacion": "La mortandad había sido grande.",
+   "verificar": [
+    {
+     "ref": "6:19",
+     "contiene": [
+      "lloró el pueblo, porque Jehová lo había herido"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lloró",
+    "Ayunó",
+    "Huyó",
+    "Se rebeló"
+   ]
+  },
+  {
+   "id": "1S06-D16",
+   "dif": "dificil",
+   "ref": "1 S 6:20",
+   "pregunta": "Tras la mortandad, ¿cómo llamaron a Jehová los que preguntaron quién podría estar delante de él?",
+   "explicacion": "También se preguntaron a quién iría el arca.",
+   "verificar": [
+    {
+     "ref": "6:20",
+     "contiene": [
+      "¿Quién podrá estar delante de Jehová el Dios santo?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El Dios santo",
+    "El Dios celoso",
+    "El Dios eterno",
+    "El Dios altísimo"
+   ]
+  }
+ ]
+}

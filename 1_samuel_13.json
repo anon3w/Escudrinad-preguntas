@@ -1,0 +1,910 @@
+{
+ "libro": "1 Samuel",
+ "nivel": "1 Samuel 13",
+ "titulo": "El error de Saúl",
+ "capitulos": [
+  13
+ ],
+ "preguntas": [
+  {
+   "id": "1S13-F01",
+   "dif": "facil",
+   "ref": "1 S 13:2",
+   "pregunta": "¿Cuántos hombres de Israel escogió Saúl en total, contando los que puso con Jonatán?",
+   "explicacion": "Al resto del pueblo no lo retuvo.",
+   "verificar": [
+    {
+     "ref": "13:2",
+     "contiene": [
+      "escogió luego a tres mil hombres de Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tres mil",
+    "Cinco mil",
+    "Diez mil",
+    "Doce mil"
+   ]
+  },
+  {
+   "id": "1S13-F02",
+   "dif": "facil",
+   "ref": "1 S 13:2",
+   "pregunta": "¿Qué hizo Saúl con el resto del pueblo después de escoger a sus hombres?",
+   "explicacion": "Solo se quedó con los escogidos.",
+   "verificar": [
+    {
+     "ref": "13:2",
+     "contiene": [
+      "envió al resto del pueblo cada uno a sus tiendas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo envió a sus tiendas",
+    "Lo mandó a segar",
+    "Lo llevó a Silo",
+    "Lo puso a edificar muros"
+   ]
+  },
+  {
+   "id": "1S13-F03",
+   "dif": "facil",
+   "ref": "1 S 13:3",
+   "pregunta": "¿Quién atacó a la guarnición de los filisteos que había en el collado?",
+   "explicacion": "La noticia llegó a oídos de los filisteos.",
+   "verificar": [
+    {
+     "ref": "13:3",
+     "contiene": [
+      "Jonatán atacó a la guarnición de los filisteos que había en el collado"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jonatan",
+    "jonatan hijo de saul",
+    "jonatan el hijo de saul"
+   ],
+   "mostrar": "Jonatán"
+  },
+  {
+   "id": "1S13-F04",
+   "dif": "facil",
+   "ref": "1 S 13:3",
+   "pregunta": "¿Qué instrumento hizo tocar Saúl por todo el país?",
+   "explicacion": "Quería que la noticia se oyera en todas partes.",
+   "verificar": [
+    {
+     "ref": "13:3",
+     "contiene": [
+      "hizo Saúl tocar trompeta por todo el país"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "trompeta",
+    "la trompeta",
+    "una trompeta",
+    "trompetas"
+   ],
+   "mostrar": "Trompeta"
+  },
+  {
+   "id": "1S13-F05",
+   "dif": "facil",
+   "ref": "1 S 13:4",
+   "pregunta": "¿En qué lugar se juntó el pueblo en pos de Saúl?",
+   "explicacion": "Acudieron al saber del ataque a la guarnición.",
+   "verificar": [
+    {
+     "ref": "13:4",
+     "contiene": [
+      "se juntó el pueblo en pos de Saúl en Gilgal"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "gilgal",
+    "en gilgal"
+   ],
+   "mostrar": "En Gilgal"
+  },
+  {
+   "id": "1S13-F06",
+   "dif": "facil",
+   "ref": "1 S 13:5",
+   "pregunta": "¿Con qué se compara lo numeroso que era el pueblo de los filisteos?",
+   "explicacion": "Además traían carros y jinetes.",
+   "verificar": [
+    {
+     "ref": "13:5",
+     "contiene": [
+      "pueblo numeroso como la arena que está a la orilla del mar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con la arena del mar",
+    "Con las estrellas del cielo",
+    "Con las langostas del campo",
+    "Con el polvo de la tierra"
+   ]
+  },
+  {
+   "id": "1S13-F07",
+   "dif": "facil",
+   "ref": "1 S 13:5",
+   "pregunta": "¿Dónde acamparon los filisteos que se juntaron para pelear contra Israel?",
+   "explicacion": "Subieron allí con un gran ejército.",
+   "verificar": [
+    {
+     "ref": "13:5",
+     "contiene": [
+      "subieron y acamparon en Micmas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En Micmas",
+    "En Jericó",
+    "En Hebrón",
+    "En Siquem"
+   ]
+  },
+  {
+   "id": "1S13-F08",
+   "dif": "facil",
+   "ref": "1 S 13:6",
+   "pregunta": "¿Dónde se escondieron los hombres de Israel al verse en estrecho?",
+   "explicacion": "También buscaron refugio en fosos, peñascos y rocas.",
+   "verificar": [
+    {
+     "ref": "13:6",
+     "contiene": [
+      "se escondieron en cuevas, en fosos, en peñascos, en rocas y en cisternas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En cuevas y cisternas",
+    "En casas y torres",
+    "En viñas y olivares",
+    "En barcas y puertos"
+   ]
+  },
+  {
+   "id": "1S13-F09",
+   "dif": "facil",
+   "ref": "1 S 13:7",
+   "pregunta": "¿Qué río pasaron algunos de los hebreos?",
+   "explicacion": "Saúl no se fue con ellos.",
+   "verificar": [
+    {
+     "ref": "13:7",
+     "contiene": [
+      "algunos de los hebreos pasaron el Jordán"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jordan",
+    "el jordan",
+    "rio jordan",
+    "el rio jordan"
+   ],
+   "mostrar": "El Jordán"
+  },
+  {
+   "id": "1S13-F10",
+   "dif": "facil",
+   "ref": "1 S 13:8",
+   "pregunta": "¿Cuántos días esperó Saúl, conforme al plazo que Samuel había dicho?",
+   "explicacion": "Samuel aún no había venido.",
+   "verificar": [
+    {
+     "ref": "13:8",
+     "contiene": [
+      "él esperó siete días, conforme al plazo que Samuel había dicho"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "siete",
+    "7",
+    "siete dias",
+    "7 dias"
+   ],
+   "mostrar": "Siete días"
+  },
+  {
+   "id": "1S13-F11",
+   "dif": "facil",
+   "ref": "1 S 13:8",
+   "pregunta": "¿Qué hacía el pueblo mientras Saúl esperaba a Samuel?",
+   "explicacion": "Saúl veía cómo se quedaba sin gente.",
+   "verificar": [
+    {
+     "ref": "13:8",
+     "contiene": [
+      "Samuel no venía a Gilgal, y el pueblo se le desertaba"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Desertaba",
+    "Ayunaba",
+    "Festejaba",
+    "Sembraba"
+   ]
+  },
+  {
+   "id": "1S13-F12",
+   "dif": "facil",
+   "ref": "1 S 13:9",
+   "pregunta": "¿Qué pidió Saúl que le trajeran antes de que llegara Samuel?",
+   "explicacion": "No aguardó más a Samuel.",
+   "verificar": [
+    {
+     "ref": "13:9",
+     "contiene": [
+      "Traedme holocausto y ofrendas de paz"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Holocausto y ofrendas de paz",
+    "Aceite y panes sin levadura",
+    "Incienso y flor de harina",
+    "Primicias y vasos de plata"
+   ]
+  },
+  {
+   "id": "1S13-F13",
+   "dif": "facil",
+   "ref": "1 S 13:11",
+   "pregunta": "¿Qué le preguntó Samuel a Saúl cuando llegó?",
+   "explicacion": "Saúl contestó dando sus motivos.",
+   "verificar": [
+    {
+     "ref": "13:11",
+     "contiene": [
+      "Entonces Samuel dijo: ¿Qué has hecho?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "¿Qué has hecho?",
+    "¿Dónde está tu hijo?",
+    "¿Por qué lloras?",
+    "¿Quién te ha enviado?"
+   ]
+  },
+  {
+   "id": "1S13-F14",
+   "dif": "facil",
+   "ref": "1 S 13:13",
+   "pregunta": "¿Cómo dijo Samuel que había actuado Saúl?",
+   "explicacion": "Se lo dijo cara a cara, después de oír sus razones.",
+   "verificar": [
+    {
+     "ref": "13:13",
+     "contiene": [
+      "Samuel dijo a Saúl: Locamente has hecho"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Locamente",
+    "Cobardemente",
+    "Perezosamente",
+    "Cruelmente"
+   ]
+  },
+  {
+   "id": "1S13-F15",
+   "dif": "facil",
+   "ref": "1 S 13:13",
+   "pregunta": "¿Qué no guardó Saúl, según le dijo Samuel?",
+   "explicacion": "Era algo que se le había ordenado.",
+   "verificar": [
+    {
+     "ref": "13:13",
+     "contiene": [
+      "no guardaste el mandamiento de Jehová tu Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El mandamiento de Jehová",
+    "El día de reposo",
+    "El arca del pacto",
+    "El voto de su padre"
+   ]
+  },
+  {
+   "id": "1S13-F16",
+   "dif": "facil",
+   "ref": "1 S 13:14",
+   "pregunta": "¿Qué anunció Samuel a Saúl acerca de su reino?",
+   "explicacion": "Fue la consecuencia de lo que Saúl había hecho.",
+   "verificar": [
+    {
+     "ref": "13:14",
+     "contiene": [
+      "Mas ahora tu reino no será duradero"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que no sería duradero",
+    "Que se partiría en dos",
+    "Que lo heredaría Jonatán",
+    "Que lo tomaría Egipto"
+   ]
+  },
+  {
+   "id": "1S13-F17",
+   "dif": "facil",
+   "ref": "1 S 13:14",
+   "pregunta": "¿Qué clase de varón se ha buscado Jehová, según Samuel?",
+   "explicacion": "Samuel no dice cómo se llama.",
+   "verificar": [
+    {
+     "ref": "13:14",
+     "contiene": [
+      "Jehová se ha buscado un varón conforme a su corazón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Uno conforme a su corazón",
+    "Uno de la casa de Elí",
+    "Uno diestro con la espada",
+    "Uno anciano y rico"
+   ]
+  },
+  {
+   "id": "1S13-F18",
+   "dif": "facil",
+   "ref": "1 S 13:17",
+   "pregunta": "¿En cuántos escuadrones salieron los merodeadores de los filisteos?",
+   "explicacion": "Cada uno tomó un rumbo distinto.",
+   "verificar": [
+    {
+     "ref": "13:17",
+     "contiene": [
+      "salieron merodeadores del campamento de los filisteos en tres escuadrones"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tres",
+    "3",
+    "en tres",
+    "tres escuadrones",
+    "en tres escuadrones"
+   ],
+   "mostrar": "En tres"
+  },
+  {
+   "id": "1S13-F19",
+   "dif": "facil",
+   "ref": "1 S 13:19",
+   "pregunta": "¿Qué artesano no se hallaba en toda la tierra de Israel?",
+   "explicacion": "Los filisteos tenían interés en que fuera así.",
+   "verificar": [
+    {
+     "ref": "13:19",
+     "contiene": [
+      "en toda la tierra de Israel no se hallaba herrero"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Herrero",
+    "Alfarero",
+    "Carpintero",
+    "Tejedor"
+   ]
+  },
+  {
+   "id": "1S13-F20",
+   "dif": "facil",
+   "ref": "1 S 13:20",
+   "pregunta": "¿A quiénes tenían que acudir los de Israel para afilar sus herramientas?",
+   "explicacion": "Dependían de ellos para trabajar el campo.",
+   "verificar": [
+    {
+     "ref": "13:20",
+     "contiene": [
+      "tenían que descender a los filisteos para afilar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los filisteos",
+    "A los amonitas",
+    "A los sidonios",
+    "A los madianitas"
+   ]
+  },
+  {
+   "id": "1S13-F21",
+   "dif": "facil",
+   "ref": "1 S 13:22",
+   "pregunta": "Entre los de Israel, ¿quiénes eran los únicos que tenían espada y lanza el día de la batalla?",
+   "explicacion": "El resto del pueblo no las tenía.",
+   "verificar": [
+    {
+     "ref": "13:22",
+     "contiene": [
+      "excepto Saúl y Jonatán su hijo, que las tenían"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "saul jonatan",
+    "saul y jonatan",
+    "saul y jonatan su hijo",
+    "saul y su hijo jonatan",
+    "saul y su hijo",
+    "jonatan y su padre saul",
+    "jonatan y su padre"
+   ],
+   "mostrar": "Saúl y Jonatán",
+   "conjunto": true
+  },
+  {
+   "id": "1S13-D01",
+   "dif": "dificil",
+   "ref": "1 S 13:2",
+   "pregunta": "De los hombres que escogió Saúl, ¿cuántos estaban con Jonatán?",
+   "explicacion": "Los demás escogidos estaban con Saúl.",
+   "verificar": [
+    {
+     "ref": "13:2",
+     "contiene": [
+      "mil estaban con Jonatán en Gabaa de Benjamín"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "mil",
+    "1000",
+    "mil hombres",
+    "1000 hombres"
+   ],
+   "mostrar": "Mil"
+  },
+  {
+   "id": "1S13-D02",
+   "dif": "dificil",
+   "ref": "1 S 13:3",
+   "pregunta": "¿Qué dijo Saúl al dar aviso por todo el país?",
+   "explicacion": "Lo dijo después del ataque a la guarnición.",
+   "verificar": [
+    {
+     "ref": "13:3",
+     "contiene": [
+      "Oigan los hebreos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Oigan los hebreos",
+    "Levántense los valientes",
+    "Huyan los filisteos",
+    "Vengan los ancianos"
+   ]
+  },
+  {
+   "id": "1S13-D03",
+   "dif": "dificil",
+   "ref": "1 S 13:4",
+   "pregunta": "¿Qué se decía que era ahora Israel para los filisteos?",
+   "explicacion": "Todo Israel oyó esa noticia.",
+   "verificar": [
+    {
+     "ref": "13:4",
+     "contiene": [
+      "Israel se había hecho abominable a los filisteos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Abominable",
+    "Temible",
+    "Tributario",
+    "Desconocido"
+   ]
+  },
+  {
+   "id": "1S13-D04",
+   "dif": "dificil",
+   "ref": "1 S 13:5",
+   "pregunta": "¿Cuántos carros juntaron los filisteos para pelear contra Israel?",
+   "explicacion": "Llevaban también gente a caballo.",
+   "verificar": [
+    {
+     "ref": "13:5",
+     "contiene": [
+      "treinta mil carros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Treinta mil",
+    "Novecientos",
+    "Doce mil",
+    "Cuarenta mil"
+   ]
+  },
+  {
+   "id": "1S13-D05",
+   "dif": "dificil",
+   "ref": "1 S 13:5",
+   "pregunta": "¿Cuántos hombres de a caballo juntaron los filisteos contra Israel?",
+   "explicacion": "Iban con los carros y con mucho pueblo.",
+   "verificar": [
+    {
+     "ref": "13:5",
+     "contiene": [
+      "seis mil hombres de a caballo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Seis mil",
+    "Mil quinientos",
+    "Ocho mil",
+    "Veinte mil"
+   ]
+  },
+  {
+   "id": "1S13-D06",
+   "dif": "dificil",
+   "ref": "1 S 13:5",
+   "pregunta": "¿Al oriente de qué lugar acamparon los filisteos?",
+   "explicacion": "Subieron allí para pelear contra Israel.",
+   "verificar": [
+    {
+     "ref": "13:5",
+     "contiene": [
+      "al oriente de Bet-avén"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "bet aven",
+    "bet aven",
+    "betaven",
+    "de bet aven",
+    "de bet aven"
+   ],
+   "mostrar": "De Bet-avén"
+  },
+  {
+   "id": "1S13-D07",
+   "dif": "dificil",
+   "ref": "1 S 13:7",
+   "pregunta": "Con el pueblo en aprieto, algunos hebreos se fueron a otra tierra. ¿Con qué dos nombres se la menciona?",
+   "explicacion": "Otros prefirieron esconderse.",
+   "verificar": [
+    {
+     "ref": "13:7",
+     "contiene": [
+      "a la tierra de Gad y de Galaad"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "gad galaad",
+    "gad y galaad",
+    "gad y de galaad",
+    "de gad y de galaad",
+    "de gad y galaad"
+   ],
+   "mostrar": "Gad y Galaad",
+   "conjunto": true
+  },
+  {
+   "id": "1S13-D08",
+   "dif": "dificil",
+   "ref": "1 S 13:7",
+   "pregunta": "¿Cómo iba tras Saúl el pueblo que seguía con él?",
+   "explicacion": "Veían muy cerca el peligro.",
+   "verificar": [
+    {
+     "ref": "13:7",
+     "contiene": [
+      "todo el pueblo iba tras él temblando"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Temblando",
+    "Cantando",
+    "Murmurando",
+    "Corriendo"
+   ]
+  },
+  {
+   "id": "1S13-D09",
+   "dif": "dificil",
+   "ref": "1 S 13:10",
+   "pregunta": "¿Para qué salió Saúl a recibir a Samuel?",
+   "explicacion": "Samuel llegó justo al terminar la ofrenda.",
+   "verificar": [
+    {
+     "ref": "13:10",
+     "contiene": [
+      "Saúl salió a recibirle, para saludarle"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para saludarle",
+    "Para pedirle pan",
+    "Para despedirle",
+    "Para darle un presente"
+   ]
+  },
+  {
+   "id": "1S13-D10",
+   "dif": "dificil",
+   "ref": "1 S 13:12",
+   "pregunta": "¿Qué dijo Saúl que aún no había implorado cuando temía el ataque de los filisteos?",
+   "explicacion": "Lo alegó para explicar lo que hizo.",
+   "verificar": [
+    {
+     "ref": "13:12",
+     "contiene": [
+      "yo no he implorado el favor de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El favor de Jehová",
+    "El perdón de Samuel",
+    "El auxilio de Judá",
+    "El consejo de los ancianos"
+   ]
+  },
+  {
+   "id": "1S13-D11",
+   "dif": "dificil",
+   "ref": "1 S 13:13",
+   "pregunta": "De no haber fallado Saúl, ¿por cuánto tiempo habría confirmado Jehová su reino sobre Israel?",
+   "explicacion": "Samuel le dice lo que ha perdido.",
+   "verificar": [
+    {
+     "ref": "13:13",
+     "contiene": [
+      "Jehová hubiera confirmado tu reino sobre Israel para siempre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para siempre",
+    "Por cuarenta años",
+    "Por tres generaciones",
+    "Hasta su vejez"
+   ]
+  },
+  {
+   "id": "1S13-D12",
+   "dif": "dificil",
+   "ref": "1 S 13:14",
+   "pregunta": "¿Para qué ha designado Jehová al varón que se ha buscado?",
+   "explicacion": "Lo será sobre el pueblo de Jehová.",
+   "verificar": [
+    {
+     "ref": "13:14",
+     "contiene": [
+      "Jehová ha designado para que sea príncipe sobre su pueblo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para que sea príncipe",
+    "Para que sea sacerdote",
+    "Para que sea profeta",
+    "Para que sea escriba"
+   ]
+  },
+  {
+   "id": "1S13-D13",
+   "dif": "dificil",
+   "ref": "1 S 13:15",
+   "pregunta": "¿Adónde subió Samuel después de reprender a Saúl?",
+   "explicacion": "Saúl se quedó contando a su gente.",
+   "verificar": [
+    {
+     "ref": "13:15",
+     "contiene": [
+      "subió de Gilgal a Gabaa de Benjamín"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A Gabaa de Benjamín",
+    "A Ramá de Efraín",
+    "A Quiriat-jearim",
+    "A Mizpa de Galaad"
+   ]
+  },
+  {
+   "id": "1S13-D14",
+   "dif": "dificil",
+   "ref": "1 S 13:15",
+   "pregunta": "¿Como cuántos hombres contó Saúl con él cuando Samuel se marchó?",
+   "explicacion": "Eran muchos menos que al principio.",
+   "verificar": [
+    {
+     "ref": "13:15",
+     "contiene": [
+      "Saúl contó la gente que se hallaba con él, como seiscientos hombres"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "seiscientos",
+    "600",
+    "seiscientos hombres",
+    "600 hombres",
+    "como seiscientos",
+    "como seiscientos hombres"
+   ],
+   "mostrar": "Seiscientos"
+  },
+  {
+   "id": "1S13-D15",
+   "dif": "dificil",
+   "ref": "1 S 13:17",
+   "pregunta": "¿Hacia qué tierra iba el escuadrón filisteo que marchaba por el camino de Ofra?",
+   "explicacion": "Era un grupo de merodeadores.",
+   "verificar": [
+    {
+     "ref": "13:17",
+     "contiene": [
+      "por el camino de Ofra hacia la tierra de Sual"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sual",
+    "tierra de sual",
+    "la tierra de sual",
+    "hacia sual",
+    "hacia la tierra de sual"
+   ],
+   "mostrar": "Sual"
+  },
+  {
+   "id": "1S13-D16",
+   "dif": "dificil",
+   "ref": "1 S 13:18",
+   "pregunta": "Un escuadrón filisteo iba a una región hacia el desierto. ¿A qué valle miraba esa región?",
+   "explicacion": "Los merodeadores se repartieron por varios caminos.",
+   "verificar": [
+    {
+     "ref": "13:18",
+     "contiene": [
+      "la región que mira al valle de Zeboim, hacia el desierto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al de Zeboim",
+    "Al de Ela",
+    "Al de Jezreel",
+    "Al de Hinom"
+   ]
+  },
+  {
+   "id": "1S13-D17",
+   "dif": "dificil",
+   "ref": "1 S 13:20",
+   "pregunta": "Además de la reja del arado, el azadón y el hacha, ¿qué herramienta tenían que llevar a afilar los de Israel?",
+   "explicacion": "Todas eran herramientas de trabajo.",
+   "verificar": [
+    {
+     "ref": "13:20",
+     "contiene": [
+      "la reja de su arado, su azadón, su hacha o su hoz"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La hoz",
+    "El martillo",
+    "La sierra",
+    "El cuchillo"
+   ]
+  },
+  {
+   "id": "1S13-D18",
+   "dif": "dificil",
+   "ref": "1 S 13:21",
+   "pregunta": "¿Cuál era el precio por las rejas de arado y los azadones?",
+   "explicacion": "Por las hachas se cobraba otro precio.",
+   "verificar": [
+    {
+     "ref": "13:21",
+     "contiene": [
+      "el precio era un pim por las rejas de arado y por los azadones"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "un pim",
+    "pim",
+    "1 pim"
+   ],
+   "mostrar": "Un pim"
+  },
+  {
+   "id": "1S13-D19",
+   "dif": "dificil",
+   "ref": "1 S 13:21",
+   "pregunta": "¿Qué se pagaba por afilar las hachas?",
+   "explicacion": "Lo mismo costaba componer las aguijadas.",
+   "verificar": [
+    {
+     "ref": "13:21",
+     "contiene": [
+      "la tercera parte de un siclo por afilar las hachas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La tercera parte de un siclo",
+    "La mitad de un talento",
+    "Dos siclos de plata",
+    "La décima parte de un efa"
+   ]
+  }
+ ]
+}
