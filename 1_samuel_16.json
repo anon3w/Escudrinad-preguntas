@@ -1,0 +1,789 @@
+{
+ "libro": "1 Samuel",
+ "nivel": "1 Samuel 16",
+ "titulo": "Samuel y los hijos de Isaí",
+ "capitulos": [
+  16
+ ],
+ "preguntas": [
+  {
+   "id": "1S16-F01",
+   "dif": "facil",
+   "ref": "1 S 16:1",
+   "pregunta": "¿De qué debía llenar Samuel su cuerno?",
+   "explicacion": "Jehová se lo mandó antes de enviarlo.",
+   "verificar": [
+    {
+     "ref": "16:1",
+     "contiene": [
+      "Llena tu cuerno de aceite"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "aceite",
+    "de aceite"
+   ],
+   "mostrar": "De aceite"
+  },
+  {
+   "id": "1S16-F02",
+   "dif": "facil",
+   "ref": "1 S 16:1",
+   "pregunta": "¿De qué ciudad era Isaí?",
+   "explicacion": "Jehová envió allí a Samuel.",
+   "verificar": [
+    {
+     "ref": "16:1",
+     "contiene": [
+      "te enviaré a Isaí de Belén"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "belen",
+    "de belen",
+    "belen de juda",
+    "de belen de juda"
+   ],
+   "mostrar": "De Belén"
+  },
+  {
+   "id": "1S16-F03",
+   "dif": "facil",
+   "ref": "1 S 16:1",
+   "pregunta": "¿Qué se había provisto Jehová de entre los hijos de Isaí?",
+   "explicacion": "Por eso envió a Samuel a su casa.",
+   "verificar": [
+    {
+     "ref": "16:1",
+     "contiene": [
+      "de sus hijos me he provisto de rey"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un rey",
+    "Un profeta",
+    "Un sacerdote",
+    "Un juez"
+   ]
+  },
+  {
+   "id": "1S16-F04",
+   "dif": "facil",
+   "ref": "1 S 16:2",
+   "pregunta": "¿Quién temía Samuel que lo matara si se enteraba de su viaje?",
+   "explicacion": "Samuel se lo dijo a Jehová antes de ir.",
+   "verificar": [
+    {
+     "ref": "16:2",
+     "contiene": [
+      "Si Saúl lo supiera, me mataría"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "saul",
+    "el rey saul",
+    "rey saul",
+    "el rey"
+   ],
+   "mostrar": "Saúl"
+  },
+  {
+   "id": "1S16-F05",
+   "dif": "facil",
+   "ref": "1 S 16:2",
+   "pregunta": "¿Qué debía decir Samuel que venía a hacer en la ciudad de Isaí?",
+   "explicacion": "Fue la respuesta de Jehová a su temor.",
+   "verificar": [
+    {
+     "ref": "16:2",
+     "contiene": [
+      "y di: A ofrecer sacrificio a Jehová he venido"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ofrecer sacrificio a Jehová",
+    "Visitar a unos parientes",
+    "Juzgar un pleito",
+    "Comprar ganado"
+   ]
+  },
+  {
+   "id": "1S16-F06",
+   "dif": "facil",
+   "ref": "1 S 16:6",
+   "pregunta": "¿Qué hijo de Isaí pensó Samuel, al verlo, que era el ungido de Jehová?",
+   "explicacion": "Jehová le respondió que lo desechaba.",
+   "verificar": [
+    {
+     "ref": "16:6",
+     "contiene": [
+      "él vio a Eliab, y dijo: De cierto delante de Jehová está su ungido"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "eliab"
+   ],
+   "mostrar": "Eliab"
+  },
+  {
+   "id": "1S16-F07",
+   "dif": "facil",
+   "ref": "1 S 16:7",
+   "pregunta": "¿Qué mira Jehová, a diferencia del hombre?",
+   "explicacion": "Se lo enseñó a Samuel en casa de Isaí.",
+   "verificar": [
+    {
+     "ref": "16:7",
+     "contiene": [
+      "pero Jehová mira el corazón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "el corazon",
+    "corazon",
+    "al corazon"
+   ],
+   "mostrar": "El corazón"
+  },
+  {
+   "id": "1S16-F08",
+   "dif": "facil",
+   "ref": "1 S 16:10",
+   "pregunta": "¿Cuántos hijos hizo pasar Isaí delante de Samuel antes de que llegara el que faltaba?",
+   "explicacion": "Jehová no había elegido a ninguno de ellos.",
+   "verificar": [
+    {
+     "ref": "16:10",
+     "contiene": [
+      "hizo pasar Isaí siete hijos suyos delante de Samuel"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "siete",
+    "7",
+    "siete hijos"
+   ],
+   "mostrar": "Siete"
+  },
+  {
+   "id": "1S16-F09",
+   "dif": "facil",
+   "ref": "1 S 16:11",
+   "pregunta": "¿Qué hacía el hijo de Isaí que faltaba cuando Samuel preguntó por él?",
+   "explicacion": "Tuvieron que enviar por él.",
+   "verificar": [
+    {
+     "ref": "16:11",
+     "contiene": [
+      "que apacienta las ovejas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Apacentaba las ovejas",
+    "Segaba el trigo",
+    "Servía en el ejército",
+    "Sacaba agua del pozo"
+   ]
+  },
+  {
+   "id": "1S16-F10",
+   "dif": "facil",
+   "ref": "1 S 16:11",
+   "pregunta": "¿Qué lugar ocupaba entre sus hermanos el hijo de Isaí que faltaba?",
+   "explicacion": "Su padre lo mencionó solo cuando Samuel le preguntó.",
+   "verificar": [
+    {
+     "ref": "16:11",
+     "contiene": [
+      "Queda aún el menor"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Era el menor",
+    "Era el mayor",
+    "Era el segundo",
+    "Era el tercero"
+   ]
+  },
+  {
+   "id": "1S16-F11",
+   "dif": "facil",
+   "ref": "1 S 16:12-13",
+   "pregunta": "¿A qué hijo de Isaí ungió Samuel?",
+   "explicacion": "Jehová le dijo: «éste es».",
+   "verificar": [
+    {
+     "ref": "16:12-13",
+     "contiene": [
+      "Levántate y úngelo, porque éste es",
+      "el Espíritu de Jehová vino sobre David"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "david",
+    "a david"
+   ],
+   "mostrar": "A David"
+  },
+  {
+   "id": "1S16-F12",
+   "dif": "facil",
+   "ref": "1 S 16:13",
+   "pregunta": "¿Qué vino sobre el hijo de Isaí desde el día en que fue ungido?",
+   "explicacion": "Sucedió desde aquel día en adelante.",
+   "verificar": [
+    {
+     "ref": "16:13",
+     "contiene": [
+      "desde aquel día en adelante el Espíritu de Jehová vino sobre David"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El Espíritu de Jehová",
+    "El ángel de Jehová",
+    "La gloria de Jehová",
+    "La palabra de Jehová"
+   ]
+  },
+  {
+   "id": "1S16-F13",
+   "dif": "facil",
+   "ref": "1 S 16:14",
+   "pregunta": "¿De parte de quién era el espíritu malo que atormentaba a Saúl, según el texto?",
+   "explicacion": "Los que servían a Saúl dijeron lo mismo.",
+   "verificar": [
+    {
+     "ref": "16:14",
+     "contiene": [
+      "le atormentaba un espíritu malo de parte de Jehová"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "de jehova",
+    "jehova",
+    "de parte de jehova",
+    "dios",
+    "de dios",
+    "de parte de dios",
+    "jehova dios",
+    "el senor",
+    "del senor"
+   ],
+   "mostrar": "De Jehová"
+  },
+  {
+   "id": "1S16-F14",
+   "dif": "facil",
+   "ref": "1 S 16:16",
+   "pregunta": "¿Qué instrumento debía saber tocar el hombre que buscaban para Saúl?",
+   "explicacion": "Debía tocar cuando viniera sobre él el espíritu malo.",
+   "verificar": [
+    {
+     "ref": "16:16",
+     "contiene": [
+      "que busquen a alguno que sepa tocar el arpa"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "arpa",
+    "el arpa",
+    "un arpa"
+   ],
+   "mostrar": "El arpa"
+  },
+  {
+   "id": "1S16-F15",
+   "dif": "facil",
+   "ref": "1 S 16:18",
+   "pregunta": "¿Quién estaba con David, según el que habló de él a Saúl?",
+   "explicacion": "Fue lo último que dijo al describirlo.",
+   "verificar": [
+    {
+     "ref": "16:18",
+     "contiene": [
+      "y Jehová está con él"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jehova",
+    "dios",
+    "jehova dios",
+    "el senor"
+   ],
+   "mostrar": "Jehová"
+  },
+  {
+   "id": "1S16-F16",
+   "dif": "facil",
+   "ref": "1 S 16:21",
+   "pregunta": "¿Qué sintió Saúl por David cuando vino a él?",
+   "explicacion": "David se quedó a su servicio.",
+   "verificar": [
+    {
+     "ref": "16:21",
+     "contiene": [
+      "él le amó mucho"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo amó mucho",
+    "Le tuvo miedo",
+    "Le tuvo envidia",
+    "Lo aborreció"
+   ]
+  },
+  {
+   "id": "1S16-F17",
+   "dif": "facil",
+   "ref": "1 S 16:21",
+   "pregunta": "¿Qué cargo dio Saúl a David?",
+   "explicacion": "David estuvo delante del rey.",
+   "verificar": [
+    {
+     "ref": "16:21",
+     "contiene": [
+      "le hizo su paje de armas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Paje de armas",
+    "Jefe de los mil",
+    "Copero del rey",
+    "Portero de su casa"
+   ]
+  },
+  {
+   "id": "1S16-F18",
+   "dif": "facil",
+   "ref": "1 S 16:22",
+   "pregunta": "¿Qué rogó Saúl a Isaí acerca de David?",
+   "explicacion": "David le había agradado.",
+   "verificar": [
+    {
+     "ref": "16:22",
+     "contiene": [
+      "Yo te ruego que esté David conmigo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que estuviese con él",
+    "Que volviese a su casa",
+    "Que se casase con su hija",
+    "Que trajese a sus hermanos"
+   ]
+  },
+  {
+   "id": "1S16-F19",
+   "dif": "facil",
+   "ref": "1 S 16:23",
+   "pregunta": "¿Qué le pasaba a Saúl cuando David tocaba para él?",
+   "explicacion": "El espíritu malo se apartaba de él.",
+   "verificar": [
+    {
+     "ref": "16:23",
+     "contiene": [
+      "Saúl tenía alivio y estaba mejor"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tenía alivio y estaba mejor",
+    "Lloraba y rasgaba su ropa",
+    "Se dormía hasta la mañana",
+    "Danzaba delante de todos"
+   ]
+  },
+  {
+   "id": "1S16-D01",
+   "dif": "dificil",
+   "ref": "1 S 16:2",
+   "pregunta": "¿Qué animal mandó Jehová a Samuel que tomara consigo?",
+   "explicacion": "Debía tomarla de la vacada.",
+   "verificar": [
+    {
+     "ref": "16:2",
+     "contiene": [
+      "Toma contigo una becerra de la vacada"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "becerra",
+    "una becerra",
+    "una becerra de la vacada",
+    "becerra de la vacada"
+   ],
+   "mostrar": "Una becerra"
+  },
+  {
+   "id": "1S16-D02",
+   "dif": "dificil",
+   "ref": "1 S 16:4",
+   "pregunta": "¿Quiénes salieron a recibir a Samuel cuando llegó a la ciudad de Isaí?",
+   "explicacion": "Salieron a recibirle con miedo.",
+   "verificar": [
+    {
+     "ref": "16:4",
+     "contiene": [
+      "los ancianos de la ciudad salieron a recibirle"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ancianos",
+    "los ancianos",
+    "los ancianos de la ciudad",
+    "ancianos de la ciudad",
+    "los ancianos de belen"
+   ],
+   "mostrar": "Los ancianos de la ciudad"
+  },
+  {
+   "id": "1S16-D03",
+   "dif": "dificil",
+   "ref": "1 S 16:4",
+   "pregunta": "¿Qué preguntaron a Samuel los que salieron a recibirle?",
+   "explicacion": "Samuel les respondió que sí.",
+   "verificar": [
+    {
+     "ref": "16:4",
+     "contiene": [
+      "¿Es pacífica tu venida?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Si era pacífica su venida",
+    "Si venía de parte de Saúl",
+    "Si traía pan para el pueblo",
+    "Si iba a quedarse con ellos"
+   ]
+  },
+  {
+   "id": "1S16-D04",
+   "dif": "dificil",
+   "ref": "1 S 16:5",
+   "pregunta": "¿Qué mandó Samuel a los que salieron a recibirle antes de que fuesen con él?",
+   "explicacion": "Samuel hizo venir también a Isaí y a su familia.",
+   "verificar": [
+    {
+     "ref": "16:5",
+     "contiene": [
+      "santificaos, y venid conmigo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que se santificasen",
+    "Que ayunasen tres días",
+    "Que lavasen sus pies",
+    "Que callasen ante el pueblo"
+   ]
+  },
+  {
+   "id": "1S16-D05",
+   "dif": "dificil",
+   "ref": "1 S 16:7",
+   "pregunta": "¿Qué dos cosas del primer hijo que vio no debía mirar Samuel?",
+   "explicacion": "Jehová ya había desechado a aquel hijo.",
+   "verificar": [
+    {
+     "ref": "16:7",
+     "contiene": [
+      "No mires a su parecer, ni a lo grande de su estatura"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su parecer y su estatura",
+    "Su fuerza y su valor",
+    "Su edad y su riqueza",
+    "Su vestido y sus armas"
+   ]
+  },
+  {
+   "id": "1S16-D06",
+   "dif": "dificil",
+   "ref": "1 S 16:7",
+   "pregunta": "¿Qué mira el hombre, a diferencia de Jehová?",
+   "explicacion": "Jehová se lo dijo a Samuel.",
+   "verificar": [
+    {
+     "ref": "16:7",
+     "contiene": [
+      "el hombre mira lo que está delante de sus ojos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo que está delante de sus ojos",
+    "Lo que dicen los ancianos",
+    "Lo que hicieron sus padres",
+    "Lo que guarda en su casa"
+   ]
+  },
+  {
+   "id": "1S16-D07",
+   "dif": "dificil",
+   "ref": "1 S 16:8-9",
+   "pregunta": "¿A qué hijo hizo pasar Isaí delante de Samuel justo antes que a Sama?",
+   "explicacion": "Samuel dijo que Jehová tampoco lo había escogido.",
+   "verificar": [
+    {
+     "ref": "16:8-9",
+     "contiene": [
+      "llamó Isaí a Abinadab, y lo hizo pasar delante de Samuel",
+      "Hizo luego pasar Isaí a Sama"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "abinadab",
+    "a abinadab"
+   ],
+   "mostrar": "A Abinadab"
+  },
+  {
+   "id": "1S16-D08",
+   "dif": "dificil",
+   "ref": "1 S 16:11",
+   "pregunta": "¿Qué no harían Samuel y los demás hasta que llegara el hijo que faltaba?",
+   "explicacion": "Samuel pidió a Isaí que enviase por él.",
+   "verificar": [
+    {
+     "ref": "16:11",
+     "contiene": [
+      "no nos sentaremos a la mesa hasta que él venga aquí"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sentarse a la mesa",
+    "Salir de la ciudad",
+    "Encender el fuego",
+    "Quitarse el calzado"
+   ]
+  },
+  {
+   "id": "1S16-D09",
+   "dif": "dificil",
+   "ref": "1 S 16:12",
+   "pregunta": "¿Cómo era el hijo de Isaí que Jehová escogió, además de hermoso de ojos y de buen parecer?",
+   "explicacion": "El texto lo describe cuando entra en la casa.",
+   "verificar": [
+    {
+     "ref": "16:12",
+     "contiene": [
+      "y era rubio, hermoso de ojos, y de buen parecer"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "rubio",
+    "era rubio"
+   ],
+   "mostrar": "Rubio"
+  },
+  {
+   "id": "1S16-D10",
+   "dif": "dificil",
+   "ref": "1 S 16:13",
+   "pregunta": "¿En medio de quiénes fue ungido el hijo de Isaí?",
+   "explicacion": "Después de ungirlo, Samuel se marchó.",
+   "verificar": [
+    {
+     "ref": "16:13",
+     "contiene": [
+      "lo ungió en medio de sus hermanos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sus hermanos",
+    "de sus hermanos",
+    "hermanos",
+    "en medio de sus hermanos",
+    "los hermanos"
+   ],
+   "mostrar": "De sus hermanos"
+  },
+  {
+   "id": "1S16-D11",
+   "dif": "dificil",
+   "ref": "1 S 16:15-16",
+   "pregunta": "¿Quiénes propusieron buscar a alguien que tocase para Saúl?",
+   "explicacion": "Habían visto cómo era atormentado.",
+   "verificar": [
+    {
+     "ref": "16:15-16",
+     "contiene": [
+      "los criados de Saúl le dijeron",
+      "que busquen a alguno que sepa tocar el arpa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sus criados",
+    "Sus hijos",
+    "Los sacerdotes",
+    "Los capitanes"
+   ]
+  },
+  {
+   "id": "1S16-D12",
+   "dif": "dificil",
+   "ref": "1 S 16:18",
+   "pregunta": "¿Cómo era David en sus palabras, según el que habló de él a Saúl?",
+   "explicacion": "También alabó su valor.",
+   "verificar": [
+    {
+     "ref": "16:18",
+     "contiene": [
+      "prudente en sus palabras"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "prudente",
+    "era prudente"
+   ],
+   "mostrar": "Prudente"
+  },
+  {
+   "id": "1S16-D13",
+   "dif": "dificil",
+   "ref": "1 S 16:18",
+   "pregunta": "Además de valiente y vigoroso, ¿qué dijo que era David el que habló de él a Saúl?",
+   "explicacion": "Dijo que él mismo lo había visto.",
+   "verificar": [
+    {
+     "ref": "16:18",
+     "contiene": [
+      "es valiente y vigoroso y hombre de guerra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hombre de guerra",
+    "Hombre de campo",
+    "Hombre de letras",
+    "Hombre de paz"
+   ]
+  },
+  {
+   "id": "1S16-D14",
+   "dif": "dificil",
+   "ref": "1 S 16:20",
+   "pregunta": "¿Qué bebida envió Isaí a Saúl por medio de David?",
+   "explicacion": "Iba en una vasija.",
+   "verificar": [
+    {
+     "ref": "16:20",
+     "contiene": [
+      "una vasija de vino"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "vino",
+    "el vino",
+    "una vasija de vino",
+    "vasija de vino"
+   ],
+   "mostrar": "Vino"
+  },
+  {
+   "id": "1S16-D15",
+   "dif": "dificil",
+   "ref": "1 S 16:20",
+   "pregunta": "¿Qué animal envió Isaí a Saúl, además de un asno?",
+   "explicacion": "David llevó el envío de su padre.",
+   "verificar": [
+    {
+     "ref": "16:20",
+     "contiene": [
+      "Isaí un asno cargado de pan, una vasija de vino y un cabrito"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cabrito",
+    "un cabrito"
+   ],
+   "mostrar": "Un cabrito"
+  },
+  {
+   "id": "1S16-D16",
+   "dif": "dificil",
+   "ref": "1 S 16:22",
+   "pregunta": "¿Qué había hallado David en los ojos de Saúl?",
+   "explicacion": "Saúl se lo mandó decir a Isaí.",
+   "verificar": [
+    {
+     "ref": "16:22",
+     "contiene": [
+      "pues ha hallado gracia en mis ojos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "gracia",
+    "la gracia"
+   ],
+   "mostrar": "Gracia"
+  }
+ ]
+}

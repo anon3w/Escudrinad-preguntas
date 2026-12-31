@@ -1,0 +1,902 @@
+{
+ "libro": "1 Samuel",
+ "nivel": "1 Samuel 20",
+ "titulo": "La despedida de Jonatán y David",
+ "capitulos": [
+  20
+ ],
+ "preguntas": [
+  {
+   "id": "1S20-F01",
+   "dif": "facil",
+   "ref": "1 S 20:1",
+   "pregunta": "¿Qué quiso saber David cuando vino delante de Jonatán?",
+   "explicacion": "No entendía por qué lo perseguían.",
+   "verificar": [
+    {
+     "ref": "20:1",
+     "contiene": [
+      "o cuál mi pecado contra tu padre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cuál era su pecado contra Saúl",
+    "Cuándo volvería a la guerra",
+    "Quién sería el nuevo rey",
+    "Dónde estaba el ejército de Saúl"
+   ]
+  },
+  {
+   "id": "1S20-F02",
+   "dif": "facil",
+   "ref": "1 S 20:3",
+   "pregunta": "¿Qué distancia dijo David que había entre él y la muerte?",
+   "explicacion": "Así explicó el peligro que corría.",
+   "verificar": [
+    {
+     "ref": "20:3",
+     "contiene": [
+      "apenas hay un paso entre mí y la muerte"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "un paso",
+    "apenas un paso",
+    "paso",
+    "1 paso",
+    "solo un paso"
+   ],
+   "mostrar": "Apenas un paso"
+  },
+  {
+   "id": "1S20-F03",
+   "dif": "facil",
+   "ref": "1 S 20:4",
+   "pregunta": "¿Qué ofreció Jonatán hacer por David?",
+   "explicacion": "David le contó entonces su plan.",
+   "verificar": [
+    {
+     "ref": "20:4",
+     "contiene": [
+      "Lo que deseare tu alma, haré por ti"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo que deseara su alma",
+    "Lo que mandara Samuel",
+    "Lo que decidiera el pueblo",
+    "Lo que ordenara Abner"
+   ]
+  },
+  {
+   "id": "1S20-F04",
+   "dif": "facil",
+   "ref": "1 S 20:5",
+   "pregunta": "¿Qué sería al día siguiente, según David, cuando solía sentarse a comer con el rey?",
+   "explicacion": "Se esperaba que David acudiera a la mesa.",
+   "verificar": [
+    {
+     "ref": "20:5",
+     "contiene": [
+      "mañana será nueva luna, y yo acostumbro sentarme con el rey a comer"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "nueva luna",
+    "luna nueva",
+    "la nueva luna",
+    "la luna nueva"
+   ],
+   "mostrar": "Nueva luna"
+  },
+  {
+   "id": "1S20-F05",
+   "dif": "facil",
+   "ref": "1 S 20:5",
+   "pregunta": "¿Dónde pidió David que Jonatán lo dejara esconderse?",
+   "explicacion": "Quería saber antes qué pensaba Saúl.",
+   "verificar": [
+    {
+     "ref": "20:5",
+     "contiene": [
+      "tú dejarás que me esconda en el campo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el campo",
+    "En el templo",
+    "En la casa del rey",
+    "En una cueva"
+   ]
+  },
+  {
+   "id": "1S20-F06",
+   "dif": "facil",
+   "ref": "1 S 20:6",
+   "pregunta": "¿A qué ciudad debía decir Jonatán que había ido David?",
+   "explicacion": "Era la ciudad de David.",
+   "verificar": [
+    {
+     "ref": "20:6",
+     "contiene": [
+      "lo dejase ir corriendo a Belén su ciudad"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "belen",
+    "a belen"
+   ],
+   "mostrar": "A Belén"
+  },
+  {
+   "id": "1S20-F07",
+   "dif": "facil",
+   "ref": "1 S 20:6",
+   "pregunta": "¿Qué celebraba la familia de David, según debía decir Jonatán a Saúl?",
+   "explicacion": "Era la excusa para faltar a la mesa.",
+   "verificar": [
+    {
+     "ref": "20:6",
+     "contiene": [
+      "todos los de su familia celebran allá el sacrificio anual"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El sacrificio anual",
+    "La fiesta de la siega",
+    "La boda de un hermano",
+    "El nacimiento de un hijo"
+   ]
+  },
+  {
+   "id": "1S20-F08",
+   "dif": "facil",
+   "ref": "1 S 20:12",
+   "pregunta": "¿A quién puso Jonatán por testigo cuando prometió averiguar qué pensaba su padre?",
+   "explicacion": "Se comprometió a contarle a David el resultado.",
+   "verificar": [
+    {
+     "ref": "20:12",
+     "contiene": [
+      "¡Jehová Dios de Israel, sea testigo!"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A Jehová Dios de Israel",
+    "Al profeta Samuel",
+    "A los ancianos de Israel",
+    "A los siervos de Saúl"
+   ]
+  },
+  {
+   "id": "1S20-F09",
+   "dif": "facil",
+   "ref": "1 S 20:18",
+   "pregunta": "¿Por qué dijo Jonatán que David sería echado de menos en la comida?",
+   "explicacion": "Saúl lo notaría.",
+   "verificar": [
+    {
+     "ref": "20:18",
+     "contiene": [
+      "serás echado de menos, porque tu asiento estará vacío"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque su asiento estaría vacío",
+    "Porque nadie cantaría",
+    "Porque el rey lo llamaría",
+    "Porque faltarían siervos"
+   ]
+  },
+  {
+   "id": "1S20-F10",
+   "dif": "facil",
+   "ref": "1 S 20:20",
+   "pregunta": "¿Cuántas saetas dijo Jonatán que tiraría como señal para David?",
+   "explicacion": "Solo ellos dos conocían la señal.",
+   "verificar": [
+    {
+     "ref": "20:20",
+     "contiene": [
+      "yo tiraré tres saetas hacia aquel lado"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tres",
+    "3",
+    "tres saetas",
+    "3 saetas"
+   ],
+   "mostrar": "Tres"
+  },
+  {
+   "id": "1S20-F11",
+   "dif": "facil",
+   "ref": "1 S 20:22",
+   "pregunta": "¿Qué debía hacer David si Jonatán decía al muchacho que las saetas estaban más allá de él?",
+   "explicacion": "La señal contraria era decir «más acá».",
+   "verificar": [
+    {
+     "ref": "20:22",
+     "contiene": [
+      "He allí las saetas más allá de ti; vete"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Irse",
+    "Salir a recoger las saetas",
+    "Presentarse ante Saúl",
+    "Esperar un día más"
+   ]
+  },
+  {
+   "id": "1S20-F12",
+   "dif": "facil",
+   "ref": "1 S 20:25",
+   "pregunta": "¿Quién se sentó al lado de Saúl en la comida a la que faltó David?",
+   "explicacion": "El rey ocupaba su silla de costumbre.",
+   "verificar": [
+    {
+     "ref": "20:25",
+     "contiene": [
+      "se sentó Abner al lado de Saúl"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "abner"
+   ],
+   "mostrar": "Abner"
+  },
+  {
+   "id": "1S20-F13",
+   "dif": "facil",
+   "ref": "1 S 20:27",
+   "pregunta": "¿Cómo llamó Saúl a David al preguntar por qué no había venido a comer?",
+   "explicacion": "No dijo su nombre.",
+   "verificar": [
+    {
+     "ref": "20:27",
+     "contiene": [
+      "¿Por qué no ha venido a comer el hijo de Isaí"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "el hijo de isai",
+    "hijo de isai"
+   ],
+   "mostrar": "El hijo de Isaí"
+  },
+  {
+   "id": "1S20-F14",
+   "dif": "facil",
+   "ref": "1 S 20:31",
+   "pregunta": "Según Saúl, ¿qué no estaría firme, además del propio Jonatán, mientras David viviera?",
+   "explicacion": "Con eso quiso ponerlo en contra de David.",
+   "verificar": [
+    {
+     "ref": "20:31",
+     "contiene": [
+      "ni tú estarás firme, ni tu reino"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su reino",
+    "Su matrimonio",
+    "Su ejército",
+    "Su ciudad"
+   ]
+  },
+  {
+   "id": "1S20-F15",
+   "dif": "facil",
+   "ref": "1 S 20:32",
+   "pregunta": "¿Qué preguntó Jonatán a Saúl en defensa de David?",
+   "explicacion": "Pidió razones a su padre.",
+   "verificar": [
+    {
+     "ref": "20:32",
+     "contiene": [
+      "¿Por qué morirá? ¿Qué ha hecho?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "¿Qué ha hecho?",
+    "¿Quién lo acusa?",
+    "¿Adónde irá?",
+    "¿Quién lo ha visto?"
+   ]
+  },
+  {
+   "id": "1S20-F16",
+   "dif": "facil",
+   "ref": "1 S 20:33",
+   "pregunta": "¿Qué entendió Jonatán cuando Saúl le arrojó una lanza en la comida?",
+   "explicacion": "Ya no le quedó duda.",
+   "verificar": [
+    {
+     "ref": "20:33",
+     "contiene": [
+      "entendió Jonatán que su padre estaba resuelto a matar a David"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que Saúl estaba resuelto a matar a David",
+    "Que Saúl quería dejar el reino",
+    "Que Saúl había descubierto las saetas",
+    "Que Saúl quería ir a buscar a Samuel"
+   ]
+  },
+  {
+   "id": "1S20-F17",
+   "dif": "facil",
+   "ref": "1 S 20:34",
+   "pregunta": "Según el texto, ¿de qué se privó Jonatán por el dolor que tenía a causa de David?",
+   "explicacion": "Fue el día en que discutió con su padre.",
+   "verificar": [
+    {
+     "ref": "20:34",
+     "contiene": [
+      "no comió pan el segundo día de la nueva luna"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De comer pan",
+    "De beber vino",
+    "De dormir en su cama",
+    "De lavarse los pies"
+   ]
+  },
+  {
+   "id": "1S20-F18",
+   "dif": "facil",
+   "ref": "1 S 20:39",
+   "pregunta": "¿Qué entendió el muchacho de lo que hacía Jonatán con las saetas?",
+   "explicacion": "El secreto era de dos.",
+   "verificar": [
+    {
+     "ref": "20:39",
+     "contiene": [
+      "ninguna cosa entendió el muchacho"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ninguna cosa",
+    "Que había un ladrón",
+    "Que venían enemigos",
+    "Que David estaba cerca"
+   ]
+  },
+  {
+   "id": "1S20-F19",
+   "dif": "facil",
+   "ref": "1 S 20:40",
+   "pregunta": "¿Qué mandó Jonatán al muchacho que llevara a la ciudad?",
+   "explicacion": "Así pudo quedarse a solas con David.",
+   "verificar": [
+    {
+     "ref": "20:40",
+     "contiene": [
+      "dio Jonatán sus armas a su muchacho, y le dijo: Vete y llévalas a la ciudad"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sus armas",
+    "armas",
+    "las armas",
+    "las armas de jonatan"
+   ],
+   "mostrar": "Sus armas"
+  },
+  {
+   "id": "1S20-F20",
+   "dif": "facil",
+   "ref": "1 S 20:41",
+   "pregunta": "Al despedirse Jonatán y David, ¿cuál de los dos lloró más?",
+   "explicacion": "Los dos lloraron juntos.",
+   "verificar": [
+    {
+     "ref": "20:41",
+     "contiene": [
+      "y David lloró más"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "david"
+   ],
+   "mostrar": "David"
+  },
+  {
+   "id": "1S20-F21",
+   "dif": "facil",
+   "ref": "1 S 20:42",
+   "pregunta": "¿Con qué palabras empezó Jonatán su despedida de David?",
+   "explicacion": "Le recordó lo que ambos se habían prometido.",
+   "verificar": [
+    {
+     "ref": "20:42",
+     "contiene": [
+      "Jonatán dijo a David: Vete en paz"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Vete en paz",
+    "Vuelve pronto",
+    "No temas",
+    "Perdona a mi padre"
+   ]
+  },
+  {
+   "id": "1S20-D01",
+   "dif": "dificil",
+   "ref": "1 S 20:2",
+   "pregunta": "Según Jonatán, ¿qué hacía su padre con toda cosa que iba a hacer, grande o pequeña?",
+   "explicacion": "Por eso no creía que hubiese un plan oculto.",
+   "verificar": [
+    {
+     "ref": "20:2",
+     "contiene": [
+      "ninguna cosa hará, grande ni pequeña, que no me la descubra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se la descubría a él",
+    "Se la consultaba a Samuel",
+    "Se la ocultaba a todos",
+    "Se la encargaba a Abner"
+   ]
+  },
+  {
+   "id": "1S20-D02",
+   "dif": "dificil",
+   "ref": "1 S 20:3",
+   "pregunta": "Según David, ¿por qué no querría Saúl que Jonatán supiera su propósito?",
+   "explicacion": "Saúl sabía que Jonatán apreciaba a David.",
+   "verificar": [
+    {
+     "ref": "20:3",
+     "contiene": [
+      "No sepa esto Jonatán, para que no se entristezca"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para que no se entristeciera",
+    "Para que no huyera",
+    "Para que no le pidiera el reino",
+    "Para que no avisara al pueblo"
+   ]
+  },
+  {
+   "id": "1S20-D03",
+   "dif": "dificil",
+   "ref": "1 S 20:5",
+   "pregunta": "¿Hasta cuándo pidió David estar escondido?",
+   "explicacion": "Era tiempo suficiente para conocer la respuesta de Saúl.",
+   "verificar": [
+    {
+     "ref": "20:5",
+     "contiene": [
+      "hasta la tarde del tercer día"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hasta la tarde del tercer día",
+    "Hasta la mañana del séptimo día",
+    "Hasta el mediodía siguiente",
+    "Hasta la noche del quinto día"
+   ]
+  },
+  {
+   "id": "1S20-D04",
+   "dif": "dificil",
+   "ref": "1 S 20:8",
+   "pregunta": "¿Qué pidió David a Jonatán que hiciera si había maldad en él?",
+   "explicacion": "Jonatán rechazó la idea.",
+   "verificar": [
+    {
+     "ref": "20:8",
+     "contiene": [
+      "si hay maldad en mí, mátame tú"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que lo matara él mismo",
+    "Que lo llevara ante Saúl",
+    "Que lo entregara al pueblo",
+    "Que lo enviara a otra tierra"
+   ]
+  },
+  {
+   "id": "1S20-D05",
+   "dif": "dificil",
+   "ref": "1 S 20:10",
+   "pregunta": "¿Qué preguntó David para el caso de que Saúl respondiera ásperamente?",
+   "explicacion": "Jonatán lo llevó aparte para responderle.",
+   "verificar": [
+    {
+     "ref": "20:10",
+     "contiene": [
+      "¿Quién me dará aviso si tu padre te respondiere ásperamente?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Quién le daría aviso",
+    "Quién le daría pan",
+    "Quién iría con él",
+    "Quién calmaría al rey"
+   ]
+  },
+  {
+   "id": "1S20-D06",
+   "dif": "dificil",
+   "ref": "1 S 20:13",
+   "pregunta": "¿Con quién había estado Jehová, según dijo Jonatán al desear lo mismo para David?",
+   "explicacion": "Fue un buen deseo para David.",
+   "verificar": [
+    {
+     "ref": "20:13",
+     "contiene": [
+      "esté Jehová contigo, como estuvo con mi padre"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "saul",
+    "con saul",
+    "su padre",
+    "con su padre",
+    "con su padre saul",
+    "su padre saul",
+    "el padre de jonatan",
+    "con el padre de jonatan"
+   ],
+   "mostrar": "Con su padre, Saúl"
+  },
+  {
+   "id": "1S20-D07",
+   "dif": "dificil",
+   "ref": "1 S 20:15",
+   "pregunta": "¿De quién pidió Jonatán a David que no apartara nunca su misericordia?",
+   "explicacion": "Pensaba también en el futuro.",
+   "verificar": [
+    {
+     "ref": "20:15",
+     "contiene": [
+      "no apartarás tu misericordia de mi casa para siempre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De la casa de Jonatán",
+    "De los siervos de Saúl",
+    "De los pobres de Israel",
+    "De la ciudad de Belén"
+   ]
+  },
+  {
+   "id": "1S20-D08",
+   "dif": "dificil",
+   "ref": "1 S 20:17",
+   "pregunta": "¿Qué hizo Jonatán que David hiciera otra vez, porque lo amaba?",
+   "explicacion": "No era la primera vez.",
+   "verificar": [
+    {
+     "ref": "20:17",
+     "contiene": [
+      "Jonatán hizo jurar a David otra vez"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Jurar",
+    "Ayunar",
+    "Cantar",
+    "Huir"
+   ]
+  },
+  {
+   "id": "1S20-D09",
+   "dif": "dificil",
+   "ref": "1 S 20:19",
+   "pregunta": "¿Junto a qué piedra debía esperar David?",
+   "explicacion": "Estaba donde David se había escondido.",
+   "verificar": [
+    {
+     "ref": "20:19",
+     "contiene": [
+      "esperarás junto a la piedra de Ezel"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ezel",
+    "la piedra de ezel",
+    "piedra de ezel",
+    "la de ezel",
+    "junto a la piedra de ezel",
+    "de ezel"
+   ],
+   "mostrar": "La piedra de Ezel"
+  },
+  {
+   "id": "1S20-D10",
+   "dif": "dificil",
+   "ref": "1 S 20:20",
+   "pregunta": "¿Qué aparentaría hacer Jonatán al tirar las saetas?",
+   "explicacion": "Así nadie sospecharía.",
+   "verificar": [
+    {
+     "ref": "20:20",
+     "contiene": [
+      "como ejercitándome al blanco"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ejercitarse al blanco",
+    "Cazar un ciervo",
+    "Espantar a las aves",
+    "Enseñar al muchacho"
+   ]
+  },
+  {
+   "id": "1S20-D11",
+   "dif": "dificil",
+   "ref": "1 S 20:25",
+   "pregunta": "¿Junto a qué estaba el asiento del rey en la comida?",
+   "explicacion": "Era su lugar de costumbre.",
+   "verificar": [
+    {
+     "ref": "20:25",
+     "contiene": [
+      "en el asiento junto a la pared"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "pared",
+    "la pared",
+    "junto a la pared",
+    "a la pared"
+   ],
+   "mostrar": "Junto a la pared"
+  },
+  {
+   "id": "1S20-D12",
+   "dif": "dificil",
+   "ref": "1 S 20:26",
+   "pregunta": "¿Qué pensó Saúl el primer día que David faltó a la mesa?",
+   "explicacion": "Por eso no dijo nada.",
+   "verificar": [
+    {
+     "ref": "20:26",
+     "contiene": [
+      "no está limpio; de seguro no está purificado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que no estaba purificado",
+    "Que estaba en la guerra",
+    "Que se había dormido",
+    "Que estaba con Samuel"
+   ]
+  },
+  {
+   "id": "1S20-D13",
+   "dif": "dificil",
+   "ref": "1 S 20:27",
+   "pregunta": "¿Qué día preguntó Saúl a Jonatán por la ausencia de David?",
+   "explicacion": "Hasta entonces había callado.",
+   "verificar": [
+    {
+     "ref": "20:27",
+     "contiene": [
+      "el segundo día de la nueva luna, aconteció también que el asiento de David quedó vacío. Y Saúl dijo a Jonatán"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El segundo día",
+    "El primer día",
+    "El cuarto día",
+    "El séptimo día"
+   ]
+  },
+  {
+   "id": "1S20-D14",
+   "dif": "dificil",
+   "ref": "1 S 20:29",
+   "pregunta": "Según contó Jonatán a Saúl, ¿qué familiar había mandado a David que fuera a su ciudad?",
+   "explicacion": "David habría pedido permiso para ir.",
+   "verificar": [
+    {
+     "ref": "20:29",
+     "contiene": [
+      "mi hermano me lo ha mandado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su hermano",
+    "Su padre",
+    "Su madre",
+    "Su tío"
+   ]
+  },
+  {
+   "id": "1S20-D15",
+   "dif": "dificil",
+   "ref": "1 S 20:34",
+   "pregunta": "¿Cómo se levantó Jonatán de la mesa de Saúl?",
+   "explicacion": "Su padre lo había afrentado.",
+   "verificar": [
+    {
+     "ref": "20:34",
+     "contiene": [
+      "se levantó Jonatán de la mesa con exaltada ira"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con exaltada ira",
+    "Con gran temor",
+    "Con mucha calma",
+    "Con alegre semblante"
+   ]
+  },
+  {
+   "id": "1S20-D16",
+   "dif": "dificil",
+   "ref": "1 S 20:38",
+   "pregunta": "¿Qué gritó Jonatán al muchacho que buscaba las saetas?",
+   "explicacion": "El muchacho volvió después a su señor.",
+   "verificar": [
+    {
+     "ref": "20:38",
+     "contiene": [
+      "Corre, date prisa, no te pares"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Corre, date prisa, no te pares",
+    "Vuelve, deja las saetas ahí",
+    "Calla, no digas nada a nadie",
+    "Espera, voy contigo ahora"
+   ]
+  },
+  {
+   "id": "1S20-D17",
+   "dif": "dificil",
+   "ref": "1 S 20:41",
+   "pregunta": "¿De qué lado se levantó David cuando se fue el muchacho?",
+   "explicacion": "Salió de donde estaba escondido.",
+   "verificar": [
+    {
+     "ref": "20:41",
+     "contiene": [
+      "se levantó David del lado del sur"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sur",
+    "del sur",
+    "el sur",
+    "del lado del sur",
+    "lado del sur",
+    "el lado del sur"
+   ],
+   "mostrar": "Del lado del sur"
+  },
+  {
+   "id": "1S20-D18",
+   "dif": "dificil",
+   "ref": "1 S 20:41",
+   "pregunta": "¿Cuántas veces se inclinó David ante Jonatán en la despedida?",
+   "explicacion": "Se postraba hasta la tierra.",
+   "verificar": [
+    {
+     "ref": "20:41",
+     "contiene": [
+      "se inclinó tres veces postrándose hasta la tierra"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tres",
+    "3",
+    "tres veces",
+    "3 veces"
+   ],
+   "mostrar": "Tres veces"
+  },
+  {
+   "id": "1S20-D19",
+   "dif": "dificil",
+   "ref": "1 S 20:42",
+   "pregunta": "Según la despedida de Jonatán, ¿entre quiénes estaría Jehová, además de entre ellos dos?",
+   "explicacion": "Sería para siempre.",
+   "verificar": [
+    {
+     "ref": "20:42",
+     "contiene": [
+      "entre tu descendencia y mi descendencia, para siempre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Entre sus descendencias",
+    "Entre sus ejércitos",
+    "Entre sus padres",
+    "Entre sus ciudades"
+   ]
+  }
+ ]
+}

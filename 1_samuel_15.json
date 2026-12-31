@@ -1,0 +1,926 @@
+{
+ "libro": "1 Samuel",
+ "nivel": "1 Samuel 15",
+ "titulo": "La desobediencia de Saúl",
+ "capitulos": [
+  15
+ ],
+ "preguntas": [
+  {
+   "id": "1S15-F01",
+   "dif": "facil",
+   "ref": "1 S 15:2",
+   "pregunta": "¿Por qué iba Jehová a castigar a Amalec?",
+   "explicacion": "Jehová recordaba algo ocurrido mucho antes.",
+   "verificar": [
+    {
+     "ref": "15:2",
+     "contiene": [
+      "Yo castigaré lo que hizo Amalec a Israel al oponérsele en el camino"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por oponerse a Israel en el camino",
+    "Por robar el arca del pacto",
+    "Por matar a los hijos de Samuel",
+    "Por quemar las ciudades de Judá"
+   ]
+  },
+  {
+   "id": "1S15-F02",
+   "dif": "facil",
+   "ref": "1 S 15:3",
+   "pregunta": "¿Qué mandato recibió Saúl acerca de todo lo que tenía Amalec?",
+   "explicacion": "La orden abarcaba personas y animales.",
+   "verificar": [
+    {
+     "ref": "15:3",
+     "contiene": [
+      "hiere a Amalec, y destruye todo lo que tiene"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Destruirlo",
+    "Repartirlo entre el pueblo",
+    "Entregarlo a los ancianos",
+    "Guardarlo para Samuel"
+   ]
+  },
+  {
+   "id": "1S15-F03",
+   "dif": "facil",
+   "ref": "1 S 15:6",
+   "pregunta": "¿A qué pueblo mandó Saúl que se apartase de los de Amalec?",
+   "explicacion": "Saúl no quería destruirlos juntamente con ellos.",
+   "verificar": [
+    {
+     "ref": "15:6",
+     "contiene": [
+      "dijo Saúl a los ceneos: Idos, apartaos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ceneos",
+    "los ceneos",
+    "a los ceneos",
+    "ceneo"
+   ],
+   "mostrar": "A los ceneos"
+  },
+  {
+   "id": "1S15-F04",
+   "dif": "facil",
+   "ref": "1 S 15:8",
+   "pregunta": "¿Cómo se llamaba el rey de Amalec que Saúl tomó vivo?",
+   "explicacion": "El resto de su pueblo murió a filo de espada.",
+   "verificar": [
+    {
+     "ref": "15:8",
+     "contiene": [
+      "tomó vivo a Agag rey de Amalec"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "agag",
+    "rey agag",
+    "el rey agag"
+   ],
+   "mostrar": "Agag"
+  },
+  {
+   "id": "1S15-F05",
+   "dif": "facil",
+   "ref": "1 S 15:9",
+   "pregunta": "¿Qué parte de las ovejas y del ganado mayor de Amalec perdonaron Saúl y el pueblo?",
+   "explicacion": "También perdonaron otras cosas buenas.",
+   "verificar": [
+    {
+     "ref": "15:9",
+     "contiene": [
+      "a lo mejor de las ovejas y del ganado mayor"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo mejor",
+    "La mitad",
+    "Lo más pequeño",
+    "La décima parte"
+   ]
+  },
+  {
+   "id": "1S15-F06",
+   "dif": "facil",
+   "ref": "1 S 15:11",
+   "pregunta": "¿Qué hizo Samuel toda la noche al saber que Saúl no había cumplido las palabras de Jehová?",
+   "explicacion": "La noticia lo había apesadumbrado.",
+   "verificar": [
+    {
+     "ref": "15:11",
+     "contiene": [
+      "se apesadumbró Samuel, y clamó a Jehová toda aquella noche"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Clamó a Jehová",
+    "Caminó en busca de Saúl",
+    "Habló con los ancianos",
+    "Lloró junto al altar"
+   ]
+  },
+  {
+   "id": "1S15-F07",
+   "dif": "facil",
+   "ref": "1 S 15:12",
+   "pregunta": "¿Qué se levantó Saúl en Carmel?",
+   "explicacion": "Samuel recibió aviso de ello cuando iba a su encuentro.",
+   "verificar": [
+    {
+     "ref": "15:12",
+     "contiene": [
+      "Saúl ha venido a Carmel, y he aquí se levantó un monumento"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "monumento",
+    "un monumento"
+   ],
+   "mostrar": "Un monumento"
+  },
+  {
+   "id": "1S15-F08",
+   "dif": "facil",
+   "ref": "1 S 15:13",
+   "pregunta": "¿Qué afirmó Saúl al saludar a Samuel después de la guerra?",
+   "explicacion": "Lo dijo después de bendecir a Samuel.",
+   "verificar": [
+    {
+     "ref": "15:13",
+     "contiene": [
+      "yo he cumplido la palabra de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que había cumplido la palabra de Jehová",
+    "Que no había podido vencer a Amalec",
+    "Que quería dejar de ser rey",
+    "Que había perdido a muchos hombres"
+   ]
+  },
+  {
+   "id": "1S15-F09",
+   "dif": "facil",
+   "ref": "1 S 15:14",
+   "pregunta": "¿Qué dijo Samuel que oía cuando se encontró con Saúl?",
+   "explicacion": "Se lo preguntó a Saúl nada más oír su saludo.",
+   "verificar": [
+    {
+     "ref": "15:14",
+     "contiene": [
+      "¿Pues qué balido de ovejas y bramido de vacas es este"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Balido de ovejas y bramido de vacas",
+    "Relincho de caballos y ruido de carros",
+    "Canto de mujeres y son de panderos",
+    "Gritos de guerra y son de trompetas"
+   ]
+  },
+  {
+   "id": "1S15-F10",
+   "dif": "facil",
+   "ref": "1 S 15:15",
+   "pregunta": "¿Para qué había perdonado el pueblo animales de Amalec, según Saúl?",
+   "explicacion": "Saúl atribuyó esa decisión al pueblo.",
+   "verificar": [
+    {
+     "ref": "15:15",
+     "contiene": [
+      "para sacrificarlas a Jehová tu Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para sacrificarlos a Jehová",
+    "Para regalarlos a Samuel",
+    "Para venderlos en Judá",
+    "Para dar de comer al ejército"
+   ]
+  },
+  {
+   "id": "1S15-F11",
+   "dif": "facil",
+   "ref": "1 S 15:22",
+   "pregunta": "¿Qué es mejor que los sacrificios, según dijo Samuel a Saúl?",
+   "explicacion": "Samuel se lo dijo a Saúl al responderle.",
+   "verificar": [
+    {
+     "ref": "15:22",
+     "contiene": [
+      "Ciertamente el obedecer es mejor que los sacrificios"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "obedecer",
+    "el obedecer",
+    "la obediencia",
+    "obediencia",
+    "obedecer a jehova",
+    "obedecer a dios",
+    "obedecer las palabras de jehova"
+   ],
+   "mostrar": "Obedecer"
+  },
+  {
+   "id": "1S15-F12",
+   "dif": "facil",
+   "ref": "1 S 15:23",
+   "pregunta": "¿Por qué desechó Jehová a Saúl para que no fuese rey, según Samuel?",
+   "explicacion": "Samuel se lo repitió poco después.",
+   "verificar": [
+    {
+     "ref": "15:23",
+     "contiene": [
+      "Por cuanto tú desechaste la palabra de Jehová, él también te ha desechado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque Saúl desechó su palabra",
+    "Porque Saúl huyó de la batalla",
+    "Porque Saúl quiso matar a Samuel",
+    "Porque Saúl adoró a otros dioses"
+   ]
+  },
+  {
+   "id": "1S15-F13",
+   "dif": "facil",
+   "ref": "1 S 15:24",
+   "pregunta": "¿A quién temió Saúl, según confesó a Samuel?",
+   "explicacion": "Reconoció que había consentido a su voz.",
+   "verificar": [
+    {
+     "ref": "15:24",
+     "contiene": [
+      "porque temí al pueblo y consentí a la voz de ellos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "al pueblo",
+    "pueblo",
+    "el pueblo",
+    "a su pueblo",
+    "al pueblo de israel"
+   ],
+   "mostrar": "Al pueblo"
+  },
+  {
+   "id": "1S15-F14",
+   "dif": "facil",
+   "ref": "1 S 15:25",
+   "pregunta": "¿Para qué pidió Saúl a Samuel que volviese con él?",
+   "explicacion": "Antes le había pedido que perdonase su pecado.",
+   "verificar": [
+    {
+     "ref": "15:25",
+     "contiene": [
+      "vuelve conmigo para que adore a Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para adorar a Jehová",
+    "Para pelear otra vez",
+    "Para ungir a su hijo",
+    "Para repartir el ganado"
+   ]
+  },
+  {
+   "id": "1S15-F15",
+   "dif": "facil",
+   "ref": "1 S 15:27",
+   "pregunta": "¿Qué prenda de Samuel se rasgó cuando él se volvía para irse?",
+   "explicacion": "Saúl se había asido de ella.",
+   "verificar": [
+    {
+     "ref": "15:27",
+     "contiene": [
+      "él se asió de la punta de su manto, y éste se rasgó"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "manto",
+    "su manto",
+    "el manto",
+    "la punta de su manto",
+    "la punta del manto"
+   ],
+   "mostrar": "Su manto"
+  },
+  {
+   "id": "1S15-F16",
+   "dif": "facil",
+   "ref": "1 S 15:28",
+   "pregunta": "¿Qué dijo Samuel que Jehová había rasgado de Saúl aquel día?",
+   "explicacion": "Samuel lo anunció cuando estaba a punto de marcharse.",
+   "verificar": [
+    {
+     "ref": "15:28",
+     "contiene": [
+      "Jehová ha rasgado hoy de ti el reino de Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El reino de Israel",
+    "La victoria sobre Amalec",
+    "El favor de su pueblo",
+    "La casa de su padre"
+   ]
+  },
+  {
+   "id": "1S15-F17",
+   "dif": "facil",
+   "ref": "1 S 15:31",
+   "pregunta": "¿Qué hizo Samuel cuando Saúl le rogó por segunda vez que volviese con él?",
+   "explicacion": "La primera vez se había negado.",
+   "verificar": [
+    {
+     "ref": "15:31",
+     "contiene": [
+      "volvió Samuel tras Saúl"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Volvió tras Saúl",
+    "Se marchó sin responder",
+    "Lo maldijo ante el pueblo",
+    "Le mandó ayunar tres días"
+   ]
+  },
+  {
+   "id": "1S15-F18",
+   "dif": "facil",
+   "ref": "1 S 15:33",
+   "pregunta": "¿Quién cortó en pedazos al rey de Amalec?",
+   "explicacion": "Lo hizo delante de Jehová.",
+   "verificar": [
+    {
+     "ref": "15:33",
+     "contiene": [
+      "Entonces Samuel cortó en pedazos a Agag"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Samuel",
+    "Saúl",
+    "Jonatán",
+    "Abner"
+   ]
+  },
+  {
+   "id": "1S15-F19",
+   "dif": "facil",
+   "ref": "1 S 15:33",
+   "pregunta": "¿En qué lugar murió cortado en pedazos el rey de Amalec?",
+   "explicacion": "Había sido llevado vivo hasta allí.",
+   "verificar": [
+    {
+     "ref": "15:33",
+     "contiene": [
+      "cortó en pedazos a Agag delante de Jehová en Gilgal"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "gilgal",
+    "en gilgal"
+   ],
+   "mostrar": "En Gilgal"
+  },
+  {
+   "id": "1S15-F20",
+   "dif": "facil",
+   "ref": "1 S 15:35",
+   "pregunta": "¿Qué hacía Samuel por Saúl después de separarse de él?",
+   "explicacion": "No volvió a verlo en toda su vida.",
+   "verificar": [
+    {
+     "ref": "15:35",
+     "contiene": [
+      "Samuel lloraba a Saúl"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo lloraba",
+    "Le enviaba mensajeros",
+    "Lo seguía de lejos",
+    "Le buscaba esposa"
+   ]
+  },
+  {
+   "id": "1S15-D01",
+   "dif": "dificil",
+   "ref": "1 S 15:3",
+   "pregunta": "¿Qué dos animales nombra la orden contra Amalec, además de vacas y ovejas?",
+   "explicacion": "La orden no excluía a ninguno de sus animales.",
+   "verificar": [
+    {
+     "ref": "15:3",
+     "contiene": [
+      "vacas, ovejas, camellos y asnos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "camellos asnos",
+    "camellos y asnos",
+    "los camellos y los asnos",
+    "camello asno",
+    "camello y asno"
+   ],
+   "mostrar": "Camellos y asnos",
+   "conjunto": true
+  },
+  {
+   "id": "1S15-D02",
+   "dif": "dificil",
+   "ref": "1 S 15:4",
+   "pregunta": "¿En qué lugar pasó Saúl revista al pueblo antes de ir contra Amalec?",
+   "explicacion": "Allí se reunió la gente que había convocado.",
+   "verificar": [
+    {
+     "ref": "15:4",
+     "contiene": [
+      "les pasó revista en Telaim"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "telaim",
+    "en telaim"
+   ],
+   "mostrar": "En Telaim"
+  },
+  {
+   "id": "1S15-D03",
+   "dif": "dificil",
+   "ref": "1 S 15:4",
+   "pregunta": "Aparte de los hombres de Judá, ¿cuántos de a pie reunió Saúl contra Amalec?",
+   "explicacion": "Saúl les pasó revista antes de la campaña.",
+   "verificar": [
+    {
+     "ref": "15:4",
+     "contiene": [
+      "doscientos mil de a pie"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Doscientos mil",
+    "Trescientos mil",
+    "Cuarenta mil",
+    "Seiscientos mil"
+   ]
+  },
+  {
+   "id": "1S15-D04",
+   "dif": "dificil",
+   "ref": "1 S 15:4",
+   "pregunta": "¿Cuántos hombres de Judá reunió Saúl para ir contra Amalec?",
+   "explicacion": "El texto los cuenta aparte del resto.",
+   "verificar": [
+    {
+     "ref": "15:4",
+     "contiene": [
+      "diez mil hombres de Judá"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "diez mil",
+    "10000",
+    "10 mil",
+    "diez mil hombres"
+   ],
+   "mostrar": "Diez mil"
+  },
+  {
+   "id": "1S15-D05",
+   "dif": "dificil",
+   "ref": "1 S 15:6",
+   "pregunta": "¿Por qué permitió Saúl que cierto pueblo saliese de entre los de Amalec?",
+   "explicacion": "Saúl recordó cómo había tratado a los israelitas.",
+   "verificar": [
+    {
+     "ref": "15:6",
+     "contiene": [
+      "porque vosotros mostrasteis misericordia a todos los hijos de Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque mostró misericordia a Israel",
+    "Porque pagaba tributo a Saúl",
+    "Porque era descendiente de Judá",
+    "Porque le ayudó en la batalla"
+   ]
+  },
+  {
+   "id": "1S15-D06",
+   "dif": "dificil",
+   "ref": "1 S 15:7",
+   "pregunta": "¿Desde qué lugar hasta Shur derrotó Saúl a los amalecitas?",
+   "explicacion": "Shur está al oriente de Egipto.",
+   "verificar": [
+    {
+     "ref": "15:7",
+     "contiene": [
+      "Saúl derrotó a los amalecitas desde Havila hasta llegar a Shur"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "havila",
+    "desde havila",
+    "avila"
+   ],
+   "mostrar": "Desde Havila"
+  },
+  {
+   "id": "1S15-D07",
+   "dif": "dificil",
+   "ref": "1 S 15:9",
+   "pregunta": "¿Qué no perdonaron Saúl y el pueblo de lo que tenía Amalec?",
+   "explicacion": "Solo eso llegaron a destruir.",
+   "verificar": [
+    {
+     "ref": "15:9",
+     "contiene": [
+      "mas todo lo que era vil y despreciable destruyeron"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo vil y despreciable",
+    "Los animales engordados",
+    "Los carneros",
+    "El ganado mayor"
+   ]
+  },
+  {
+   "id": "1S15-D08",
+   "dif": "dificil",
+   "ref": "1 S 15:17",
+   "pregunta": "¿Cómo era Saúl en sus propios ojos, según le recordó Samuel?",
+   "explicacion": "Aun así fue hecho jefe de las tribus de Israel.",
+   "verificar": [
+    {
+     "ref": "15:17",
+     "contiene": [
+      "Aunque eras pequeño en tus propios ojos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "pequeno",
+    "era pequeno",
+    "muy pequeno"
+   ],
+   "mostrar": "Pequeño"
+  },
+  {
+   "id": "1S15-D09",
+   "dif": "dificil",
+   "ref": "1 S 15:19",
+   "pregunta": "¿A qué se había vuelto Saúl, según Samuel, en vez de oír la voz de Jehová?",
+   "explicacion": "Samuel lo llamó hacer lo malo ante los ojos de Jehová.",
+   "verificar": [
+    {
+     "ref": "15:19",
+     "contiene": [
+      "vuelto al botín has hecho lo malo ante los ojos de Jehová"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "al botin",
+    "botin",
+    "el botin"
+   ],
+   "mostrar": "Al botín"
+  },
+  {
+   "id": "1S15-D10",
+   "dif": "dificil",
+   "ref": "1 S 15:21",
+   "pregunta": "¿De qué eran primicias las ovejas y vacas que tomó el pueblo, según Saúl?",
+   "explicacion": "Saúl lo dijo al defenderse ante Samuel.",
+   "verificar": [
+    {
+     "ref": "15:21",
+     "contiene": [
+      "ovejas y vacas, las primicias del anatema"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "del anatema",
+    "anatema",
+    "el anatema"
+   ],
+   "mostrar": "Del anatema"
+  },
+  {
+   "id": "1S15-D11",
+   "dif": "dificil",
+   "ref": "1 S 15:22",
+   "pregunta": "¿Qué es mejor que la grosura de los carneros, según Samuel?",
+   "explicacion": "Samuel lo dijo hablando de los holocaustos y víctimas.",
+   "verificar": [
+    {
+     "ref": "15:22",
+     "contiene": [
+      "el prestar atención que la grosura de los carneros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Prestar atención",
+    "Guardar silencio",
+    "Dar limosna",
+    "Decir la verdad"
+   ]
+  },
+  {
+   "id": "1S15-D12",
+   "dif": "dificil",
+   "ref": "1 S 15:23",
+   "pregunta": "¿Con qué pecado comparó Samuel la rebelión?",
+   "explicacion": "Se lo dijo a Saúl al reprenderlo.",
+   "verificar": [
+    {
+     "ref": "15:23",
+     "contiene": [
+      "como pecado de adivinación es la rebelión"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "adivinacion",
+    "la adivinacion",
+    "con la adivinacion",
+    "con adivinacion",
+    "pecado de adivinacion",
+    "el pecado de adivinacion",
+    "con el pecado de adivinacion"
+   ],
+   "mostrar": "Con la adivinación"
+  },
+  {
+   "id": "1S15-D13",
+   "dif": "dificil",
+   "ref": "1 S 15:23",
+   "pregunta": "¿Con qué comparó Samuel la obstinación?",
+   "explicacion": "Formaba parte de su reprensión a Saúl.",
+   "verificar": [
+    {
+     "ref": "15:23",
+     "contiene": [
+      "como ídolos e idolatría la obstinación"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con ídolos e idolatría",
+    "Con robo y mentira",
+    "Con adulterio y engaño",
+    "Con homicidio y violencia"
+   ]
+  },
+  {
+   "id": "1S15-D14",
+   "dif": "dificil",
+   "ref": "1 S 15:28",
+   "pregunta": "¿Cómo era, según Samuel, el prójimo que ocuparía el lugar de Saúl?",
+   "explicacion": "Samuel no dijo su nombre.",
+   "verificar": [
+    {
+     "ref": "15:28",
+     "contiene": [
+      "lo ha dado a un prójimo tuyo mejor que tú"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Mejor que él",
+    "Más joven que él",
+    "Más alto que él",
+    "Más rico que él"
+   ]
+  },
+  {
+   "id": "1S15-D15",
+   "dif": "dificil",
+   "ref": "1 S 15:29",
+   "pregunta": "¿Con qué título nombró Samuel al que no mentirá?",
+   "explicacion": "Añadió que no es hombre.",
+   "verificar": [
+    {
+     "ref": "15:29",
+     "contiene": [
+      "el que es la Gloria de Israel no mentirá"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La Gloria de Israel",
+    "La Roca de Israel",
+    "El Pastor de Israel",
+    "El Santo de Israel"
+   ]
+  },
+  {
+   "id": "1S15-D16",
+   "dif": "dificil",
+   "ref": "1 S 15:30",
+   "pregunta": "¿Delante de quiénes, además de Israel, pidió Saúl a Samuel que le honrase?",
+   "explicacion": "Lo rogó después de reconocer su pecado.",
+   "verificar": [
+    {
+     "ref": "15:30",
+     "contiene": [
+      "que me honres delante de los ancianos de mi pueblo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De los ancianos de su pueblo",
+    "De los sacerdotes de Silo",
+    "De los hombres de Judá",
+    "De los hijos de su casa"
+   ]
+  },
+  {
+   "id": "1S15-D17",
+   "dif": "dificil",
+   "ref": "1 S 15:32",
+   "pregunta": "¿Cómo vino el rey de Amalec cuando Samuel mandó traerlo?",
+   "explicacion": "Samuel había pedido que se lo trajesen.",
+   "verificar": [
+    {
+     "ref": "15:32",
+     "contiene": [
+      "Agag vino a él alegremente"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "alegremente",
+    "alegre",
+    "con alegria",
+    "vino alegremente"
+   ],
+   "mostrar": "Alegremente"
+  },
+  {
+   "id": "1S15-D18",
+   "dif": "dificil",
+   "ref": "1 S 15:32",
+   "pregunta": "¿Qué dijo el rey de Amalec que ya había pasado?",
+   "explicacion": "Lo dijo al presentarse ante Samuel.",
+   "verificar": [
+    {
+     "ref": "15:32",
+     "contiene": [
+      "Ciertamente ya pasó la amargura de la muerte"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La amargura de la muerte",
+    "La ira de Jehová",
+    "El tiempo de la guerra",
+    "La angustia de su pueblo"
+   ]
+  },
+  {
+   "id": "1S15-D19",
+   "dif": "dificil",
+   "ref": "1 S 15:33",
+   "pregunta": "¿Qué había hecho a las mujeres la espada del rey de Amalec, según Samuel?",
+   "explicacion": "Samuel le anunció que a su madre le pasaría lo mismo.",
+   "verificar": [
+    {
+     "ref": "15:33",
+     "contiene": [
+      "Como tu espada dejó a las mujeres sin hijos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Dejarlas sin hijos",
+    "Dejarlas sin marido",
+    "Dejarlas sin padres",
+    "Dejarlas sin hermanos"
+   ]
+  },
+  {
+   "id": "1S15-D20",
+   "dif": "dificil",
+   "ref": "1 S 15:34",
+   "pregunta": "¿A qué ciudad se fue Samuel después de la muerte del rey de Amalec?",
+   "explicacion": "Saúl y él tomaron caminos distintos.",
+   "verificar": [
+    {
+     "ref": "15:34",
+     "contiene": [
+      "Se fue luego Samuel a Ramá"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "rama",
+    "a rama"
+   ],
+   "mostrar": "A Ramá"
+  },
+  {
+   "id": "1S15-D21",
+   "dif": "dificil",
+   "ref": "1 S 15:5",
+   "pregunta": "¿Dónde puso Saúl emboscada al llegar a la ciudad de Amalec?",
+   "explicacion": "Había reunido antes a un gran ejército.",
+   "verificar": [
+    {
+     "ref": "15:5",
+     "contiene": [
+      "puso emboscada en el valle"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el valle",
+    "En el bosque",
+    "En el collado",
+    "En el desierto"
+   ]
+  }
+ ]
+}

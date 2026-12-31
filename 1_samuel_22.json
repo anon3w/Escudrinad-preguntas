@@ -1,0 +1,772 @@
+{
+ "libro": "1 Samuel",
+ "nivel": "1 Samuel 22",
+ "titulo": "Saúl contra los sacerdotes",
+ "capitulos": [
+  22
+ ],
+ "preguntas": [
+  {
+   "id": "1S22-F01",
+   "dif": "facil",
+   "ref": "1 S 22:1",
+   "pregunta": "¿A qué cueva huyó David después de estar con Aquis?",
+   "explicacion": "Su familia supo que estaba allí.",
+   "verificar": [
+    {
+     "ref": "22:1",
+     "contiene": [
+      "huyó a la cueva de Adulam"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "adulam",
+    "de adulam",
+    "la cueva de adulam",
+    "a la cueva de adulam",
+    "cueva de adulam"
+   ],
+   "mostrar": "Adulam"
+  },
+  {
+   "id": "1S22-F02",
+   "dif": "facil",
+   "ref": "1 S 22:1",
+   "pregunta": "¿Quiénes fueron a la cueva al saber que David estaba en ella?",
+   "explicacion": "Luego se le juntó mucha más gente.",
+   "verificar": [
+    {
+     "ref": "22:1",
+     "contiene": [
+      "sus hermanos y toda la casa de su padre lo supieron, vinieron allí a él"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sus hermanos y la casa de su padre",
+    "Los ancianos de Belén y sus hijos",
+    "Jonatán y sus escuderos",
+    "Samuel y los profetas"
+   ]
+  },
+  {
+   "id": "1S22-F03",
+   "dif": "facil",
+   "ref": "1 S 22:2",
+   "pregunta": "¿Cuántos hombres, más o menos, tuvo David consigo cuando estaba en la cueva? (escribe el número)",
+   "explicacion": "Se le fueron juntando en aquel refugio.",
+   "verificar": [
+    {
+     "ref": "22:2",
+     "contiene": [
+      "tuvo consigo como cuatrocientos hombres"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cuatrocientos",
+    "400",
+    "cuatrocientos hombres",
+    "como cuatrocientos",
+    "400 hombres",
+    "unos cuatrocientos"
+   ],
+   "mostrar": "Cuatrocientos"
+  },
+  {
+   "id": "1S22-F04",
+   "dif": "facil",
+   "ref": "1 S 22:2",
+   "pregunta": "¿Qué llegó a ser David para los que se juntaron con él en la cueva?",
+   "explicacion": "Era gente que pasaba apuros.",
+   "verificar": [
+    {
+     "ref": "22:2",
+     "contiene": [
+      "fue hecho jefe de ellos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su jefe",
+    "Su sacerdote",
+    "Su juez",
+    "Su maestro"
+   ]
+  },
+  {
+   "id": "1S22-F05",
+   "dif": "facil",
+   "ref": "1 S 22:2",
+   "pregunta": "¿Quiénes se juntaron con David en la cueva, además de los afligidos y los que tenían amargura de espíritu?",
+   "explicacion": "Todos ellos vivían en dificultad.",
+   "verificar": [
+    {
+     "ref": "22:2",
+     "contiene": [
+      "todo el que estaba endeudado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los endeudados",
+    "Los leprosos",
+    "Los extranjeros",
+    "Los ciegos"
+   ]
+  },
+  {
+   "id": "1S22-F06",
+   "dif": "facil",
+   "ref": "1 S 22:3",
+   "pregunta": "¿Para quiénes pidió David acogida al rey de Moab?",
+   "explicacion": "David los llevó a su presencia.",
+   "verificar": [
+    {
+     "ref": "22:3",
+     "contiene": [
+      "Yo te ruego que mi padre y mi madre estén con vosotros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para su padre y su madre",
+    "Para sus hermanos menores",
+    "Para sus esposas e hijos",
+    "Para los heridos de guerra"
+   ]
+  },
+  {
+   "id": "1S22-F07",
+   "dif": "facil",
+   "ref": "1 S 22:5",
+   "pregunta": "¿Qué profeta dijo a David que no se quedara en el lugar fuerte?",
+   "explicacion": "David hizo lo que le dijo.",
+   "verificar": [
+    {
+     "ref": "22:5",
+     "contiene": [
+      "Pero el profeta Gad dijo a David"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "gad",
+    "el profeta gad"
+   ],
+   "mostrar": "Gad"
+  },
+  {
+   "id": "1S22-F08",
+   "dif": "facil",
+   "ref": "1 S 22:6",
+   "pregunta": "¿Qué tenía Saúl en su mano mientras sus siervos estaban alrededor de él?",
+   "explicacion": "Había oído noticias de David.",
+   "verificar": [
+    {
+     "ref": "22:6",
+     "contiene": [
+      "tenía su lanza en su mano"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "lanza",
+    "su lanza",
+    "una lanza",
+    "la lanza"
+   ],
+   "mostrar": "Su lanza"
+  },
+  {
+   "id": "1S22-F09",
+   "dif": "facil",
+   "ref": "1 S 22:7",
+   "pregunta": "¿Cómo llamó Saúl a David al hablar a los siervos que lo rodeaban?",
+   "explicacion": "No lo llamó por su nombre.",
+   "verificar": [
+    {
+     "ref": "22:7",
+     "contiene": [
+      "¿Os dará también a todos vosotros el hijo de Isaí"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El hijo de Isaí",
+    "El pastor de Belén",
+    "El tañedor de arpa",
+    "El amigo de Jonatán"
+   ]
+  },
+  {
+   "id": "1S22-F10",
+   "dif": "facil",
+   "ref": "1 S 22:9",
+   "pregunta": "¿Qué siervo contó a Saúl que había visto a David con Ahimelec?",
+   "explicacion": "Habló cuando Saúl se quejaba de los suyos.",
+   "verificar": [
+    {
+     "ref": "22:9",
+     "contiene": [
+      "Entonces Doeg edomita, que era el principal de los siervos de Saúl",
+      "Yo vi al hijo de Isaí que vino a Nob"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "doeg",
+    "doeg edomita",
+    "doeg el edomita"
+   ],
+   "mostrar": "Doeg"
+  },
+  {
+   "id": "1S22-F11",
+   "dif": "facil",
+   "ref": "1 S 22:13",
+   "pregunta": "¿De qué acusó Saúl a Ahimelec cuando lo tuvo delante?",
+   "explicacion": "La acusación incluía también a David.",
+   "verificar": [
+    {
+     "ref": "22:13",
+     "contiene": [
+      "¿Por qué habéis conspirado contra mí, tú y el hijo de Isaí"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De conspirar contra él",
+    "De robar las ofrendas",
+    "De huir de la guerra",
+    "De profetizar mentira"
+   ]
+  },
+  {
+   "id": "1S22-F12",
+   "dif": "facil",
+   "ref": "1 S 22:14",
+   "pregunta": "¿Qué dijo Ahimelec de David al defenderse ante Saúl?",
+   "explicacion": "Habló bien de David ante el rey.",
+   "verificar": [
+    {
+     "ref": "22:14",
+     "contiene": [
+      "¿Y quién entre todos tus siervos es tan fiel como David"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que ningún siervo era tan fiel",
+    "Que ningún siervo era tan valiente",
+    "Que ningún siervo era tan sabio",
+    "Que ningún siervo era tan humilde"
+   ]
+  },
+  {
+   "id": "1S22-F13",
+   "dif": "facil",
+   "ref": "1 S 22:17",
+   "pregunta": "¿Qué hizo la guardia de Saúl cuando él mandó matar a los sacerdotes?",
+   "explicacion": "Eran sacerdotes de Jehová.",
+   "verificar": [
+    {
+     "ref": "22:17",
+     "contiene": [
+      "no quisieron extender sus manos para matar a los sacerdotes de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No quiso extender la mano",
+    "Cumplió la orden enseguida",
+    "Pidió tres días de plazo",
+    "Avisó antes a David"
+   ]
+  },
+  {
+   "id": "1S22-F14",
+   "dif": "facil",
+   "ref": "1 S 22:18",
+   "pregunta": "¿Cuántos sacerdotes murieron el día en que Saúl mandó acometerlos? (escribe el número)",
+   "explicacion": "El capítulo da la cifra de aquel día.",
+   "verificar": [
+    {
+     "ref": "22:18",
+     "contiene": [
+      "mató en aquel día a ochenta y cinco varones"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ochenta y cinco",
+    "85",
+    "ochenta y cinco varones",
+    "ochenta y cinco sacerdotes",
+    "85 varones",
+    "85 sacerdotes"
+   ],
+   "mostrar": "Ochenta y cinco"
+  },
+  {
+   "id": "1S22-F15",
+   "dif": "facil",
+   "ref": "1 S 22:20",
+   "pregunta": "¿Cómo se llamaba el hijo de Ahimelec que escapó de la matanza?",
+   "explicacion": "Fue en busca de David.",
+   "verificar": [
+    {
+     "ref": "22:20",
+     "contiene": [
+      "que se llamaba Abiatar, escapó"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "abiatar"
+   ],
+   "mostrar": "Abiatar"
+  },
+  {
+   "id": "1S22-F16",
+   "dif": "facil",
+   "ref": "1 S 22:23",
+   "pregunta": "¿Qué pidió David al hijo de Ahimelec que llegó huyendo?",
+   "explicacion": "Le aseguró que estaría a salvo.",
+   "verificar": [
+    {
+     "ref": "22:23",
+     "contiene": [
+      "Quédate conmigo, no temas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que se quedara con él",
+    "Que volviera a su ciudad",
+    "Que hablara con Saúl",
+    "Que buscara a Samuel"
+   ]
+  },
+  {
+   "id": "1S22-D01",
+   "dif": "dificil",
+   "ref": "1 S 22:3",
+   "pregunta": "¿A qué lugar de Moab fue David desde la cueva?",
+   "explicacion": "Allí habló con el rey de aquella tierra.",
+   "verificar": [
+    {
+     "ref": "22:3",
+     "contiene": [
+      "se fue David de allí a Mizpa de Moab"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "mizpa",
+    "a mizpa",
+    "mizpa de moab",
+    "a mizpa de moab"
+   ],
+   "mostrar": "Mizpa"
+  },
+  {
+   "id": "1S22-D02",
+   "dif": "dificil",
+   "ref": "1 S 22:3",
+   "pregunta": "¿Hasta cuándo pidió David al rey de Moab que mantuviera su favor?",
+   "explicacion": "David aún no conocía su futuro.",
+   "verificar": [
+    {
+     "ref": "22:3",
+     "contiene": [
+      "hasta que sepa lo que Dios hará de mí"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hasta saber lo que Dios haría de él",
+    "Hasta que muriera el rey Saúl",
+    "Hasta que pasara la siega",
+    "Hasta que Jonatán lo llamara"
+   ]
+  },
+  {
+   "id": "1S22-D03",
+   "dif": "dificil",
+   "ref": "1 S 22:5",
+   "pregunta": "¿A qué tierra debía irse David, según le dijo el profeta?",
+   "explicacion": "No debía seguir en el lugar fuerte.",
+   "verificar": [
+    {
+     "ref": "22:5",
+     "contiene": [
+      "anda y vete a tierra de Judá"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "juda",
+    "a juda",
+    "tierra de juda",
+    "a tierra de juda",
+    "la tierra de juda",
+    "a la tierra de juda"
+   ],
+   "mostrar": "A tierra de Judá"
+  },
+  {
+   "id": "1S22-D04",
+   "dif": "dificil",
+   "ref": "1 S 22:5",
+   "pregunta": "¿A qué bosque llegó David después de escuchar al profeta?",
+   "explicacion": "Había dejado el lugar fuerte.",
+   "verificar": [
+    {
+     "ref": "22:5",
+     "contiene": [
+      "vino al bosque de Haret"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "haret",
+    "de haret",
+    "al bosque de haret",
+    "el bosque de haret",
+    "bosque de haret",
+    "a haret"
+   ],
+   "mostrar": "Al bosque de Haret"
+  },
+  {
+   "id": "1S22-D05",
+   "dif": "dificil",
+   "ref": "1 S 22:6",
+   "pregunta": "¿En qué ciudad estaba sentado Saúl cuando oyó que se sabía de David?",
+   "explicacion": "Estaba sobre un alto, con los suyos.",
+   "verificar": [
+    {
+     "ref": "22:6",
+     "contiene": [
+      "Saúl estaba sentado en Gabaa"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "gabaa",
+    "en gabaa"
+   ],
+   "mostrar": "En Gabaa"
+  },
+  {
+   "id": "1S22-D06",
+   "dif": "dificil",
+   "ref": "1 S 22:6",
+   "pregunta": "¿Debajo de qué árbol estaba sentado Saúl cuando oyó noticias de David?",
+   "explicacion": "El árbol estaba sobre un alto.",
+   "verificar": [
+    {
+     "ref": "22:6",
+     "contiene": [
+      "debajo de un tamarisco sobre un alto"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tamarisco",
+    "un tamarisco",
+    "de un tamarisco",
+    "debajo de un tamarisco"
+   ],
+   "mostrar": "Un tamarisco"
+  },
+  {
+   "id": "1S22-D07",
+   "dif": "dificil",
+   "ref": "1 S 22:7",
+   "pregunta": "¿De quién llamó Saúl hijos a los siervos que lo rodeaban?",
+   "explicacion": "Así comenzó a hablarles.",
+   "verificar": [
+    {
+     "ref": "22:7",
+     "contiene": [
+      "Oíd ahora, hijos de Benjamín"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "benjamin",
+    "de benjamin",
+    "hijos de benjamin"
+   ],
+   "mostrar": "De Benjamín"
+  },
+  {
+   "id": "1S22-D08",
+   "dif": "dificil",
+   "ref": "1 S 22:7",
+   "pregunta": "¿Qué bienes preguntó Saúl a sus siervos si les daría David?",
+   "explicacion": "Habló también de hacerlos jefes.",
+   "verificar": [
+    {
+     "ref": "22:7",
+     "contiene": [
+      "tierras y viñas, y os hará a todos vosotros jefes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tierras y viñas",
+    "Oro y plata",
+    "Ovejas y bueyes",
+    "Casas y siervas"
+   ]
+  },
+  {
+   "id": "1S22-D09",
+   "dif": "dificil",
+   "ref": "1 S 22:8",
+   "pregunta": "¿Qué se quejó Saúl de que nadie le hubiera descubierto acerca de su hijo?",
+   "explicacion": "Decía que ninguno se dolía de él.",
+   "verificar": [
+    {
+     "ref": "22:8",
+     "contiene": [
+      "cómo mi hijo ha hecho alianza con el hijo de Isaí"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que había hecho alianza con David",
+    "Que había huido a Moab",
+    "Que había perdido una batalla",
+    "Que había comido con los sacerdotes"
+   ]
+  },
+  {
+   "id": "1S22-D10",
+   "dif": "dificil",
+   "ref": "1 S 22:9",
+   "pregunta": "¿Cómo se llamaba el padre del sacerdote Ahimelec?",
+   "explicacion": "Saúl llamó también a la casa de su padre.",
+   "verificar": [
+    {
+     "ref": "22:9",
+     "contiene": [
+      "a Ahimelec hijo de Ahitob"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ahitob"
+   ],
+   "mostrar": "Ahitob"
+  },
+  {
+   "id": "1S22-D11",
+   "dif": "dificil",
+   "ref": "1 S 22:10",
+   "pregunta": "Según la denuncia hecha a Saúl, ¿qué hizo Ahimelec por David, además de darle provisiones y una espada?",
+   "explicacion": "Saúl se lo echó luego en cara.",
+   "verificar": [
+    {
+     "ref": "22:10",
+     "contiene": [
+      "el cual consultó por él a Jehová y le dio provisiones"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Consultar por él a Jehová",
+    "Ungirlo con aceite",
+    "Ofrecer un sacrificio por él",
+    "Esconderlo en su casa"
+   ]
+  },
+  {
+   "id": "1S22-D12",
+   "dif": "dificil",
+   "ref": "1 S 22:12",
+   "pregunta": "¿Qué contestó Ahimelec cuando Saúl le dijo que oyera?",
+   "explicacion": "El rey lo había hecho venir.",
+   "verificar": [
+    {
+     "ref": "22:12",
+     "contiene": [
+      "Y él dijo: Heme aquí, señor mío"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "«Heme aquí, señor mío»",
+    "«Habla, que tu siervo oye»",
+    "«Para siempre viva el rey»",
+    "«¿Quién soy yo, señor?»"
+   ]
+  },
+  {
+   "id": "1S22-D13",
+   "dif": "dificil",
+   "ref": "1 S 22:14",
+   "pregunta": "¿Qué parentesco con Saúl recordó Ahimelec que tenía David?",
+   "explicacion": "Añadió que era ilustre en su casa.",
+   "verificar": [
+    {
+     "ref": "22:14",
+     "contiene": [
+      "David, yerno también del rey"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "yerno",
+    "su yerno",
+    "yerno del rey",
+    "era su yerno",
+    "yerno de saul"
+   ],
+   "mostrar": "Yerno"
+  },
+  {
+   "id": "1S22-D14",
+   "dif": "dificil",
+   "ref": "1 S 22:15",
+   "pregunta": "¿Qué respondió Ahimelec a Saúl sobre el asunto del que lo acusaba?",
+   "explicacion": "Pidió al rey que no lo culpara.",
+   "verificar": [
+    {
+     "ref": "22:15",
+     "contiene": [
+      "tu siervo ninguna cosa sabe de este asunto, grande ni pequeña"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que no sabía cosa alguna",
+    "Que lo sabía desde hacía un mes",
+    "Que lo supo por Jonatán",
+    "Que se lo contó un profeta"
+   ]
+  },
+  {
+   "id": "1S22-D15",
+   "dif": "dificil",
+   "ref": "1 S 22:17",
+   "pregunta": "¿Qué no habían hecho los sacerdotes, según dijo Saúl a su guardia?",
+   "explicacion": "Por eso los creía de parte de David.",
+   "verificar": [
+    {
+     "ref": "22:17",
+     "contiene": [
+      "pues sabiendo ellos que huía, no me lo descubrieron"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Descubrirle que David huía",
+    "Pagarle el tributo",
+    "Orar por su ejército",
+    "Acudir a su llamada"
+   ]
+  },
+  {
+   "id": "1S22-D16",
+   "dif": "dificil",
+   "ref": "1 S 22:18",
+   "pregunta": "¿Qué vestían los sacerdotes que murieron por orden de Saúl?",
+   "explicacion": "Era su vestidura de sacerdotes.",
+   "verificar": [
+    {
+     "ref": "22:18",
+     "contiene": [
+      "varones que vestían efod de lino"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Efod de lino",
+    "Manto de púrpura",
+    "Cilicio de pelo",
+    "Túnica de pieles"
+   ]
+  },
+  {
+   "id": "1S22-D17",
+   "dif": "dificil",
+   "ref": "1 S 22:19",
+   "pregunta": "¿Cómo se describe a Nob en este capítulo?",
+   "explicacion": "También sus habitantes sufrieron la ira de Saúl.",
+   "verificar": [
+    {
+     "ref": "22:19",
+     "contiene": [
+      "Y a Nob, ciudad de los sacerdotes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ciudad de los sacerdotes",
+    "Ciudad de los profetas",
+    "Ciudad de las palmeras",
+    "Ciudad de los valientes"
+   ]
+  },
+  {
+   "id": "1S22-D18",
+   "dif": "dificil",
+   "ref": "1 S 22:22",
+   "pregunta": "¿De qué se reconoció causante David ante el hijo de Ahimelec?",
+   "explicacion": "Recordó quién estaba presente cuando él visitó Nob.",
+   "verificar": [
+    {
+     "ref": "22:22",
+     "contiene": [
+      "Yo he ocasionado la muerte a todas las personas de la casa de tu padre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De la muerte de la casa de su padre",
+    "De la guerra contra Moab",
+    "De la huida de Jonatán",
+    "De la enfermedad del rey"
+   ]
+  }
+ ]
+}

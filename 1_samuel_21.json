@@ -1,0 +1,690 @@
+{
+ "libro": "1 Samuel",
+ "nivel": "1 Samuel 21",
+ "titulo": "David, Ahimelec y Aquis",
+ "capitulos": [
+  21
+ ],
+ "preguntas": [
+  {
+   "id": "1S21-F01",
+   "dif": "facil",
+   "ref": "1 S 21:1",
+   "pregunta": "¿A qué ciudad llegó David cuando fue a ver al sacerdote Ahimelec?",
+   "explicacion": "El sacerdote se sorprendió de su encuentro.",
+   "verificar": [
+    {
+     "ref": "21:1",
+     "contiene": [
+      "Vino David a Nob, al sacerdote Ahimelec"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "nob",
+    "a nob"
+   ],
+   "mostrar": "Nob"
+  },
+  {
+   "id": "1S21-F02",
+   "dif": "facil",
+   "ref": "1 S 21:1",
+   "pregunta": "¿Qué le extrañó al sacerdote Ahimelec al encontrarse con David?",
+   "explicacion": "Fue lo primero que le preguntó.",
+   "verificar": [
+    {
+     "ref": "21:1",
+     "contiene": [
+      "¿Cómo vienes tú solo, y nadie contigo?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que viniera solo",
+    "Que viniera herido",
+    "Que viniera de noche",
+    "Que viniera llorando"
+   ]
+  },
+  {
+   "id": "1S21-F03",
+   "dif": "facil",
+   "ref": "1 S 21:2",
+   "pregunta": "¿Quién le había encomendado un asunto, según dijo David a Ahimelec?",
+   "explicacion": "Así explicó David su llegada.",
+   "verificar": [
+    {
+     "ref": "21:2",
+     "contiene": [
+      "El rey me encomendó un asunto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El rey",
+    "Jonatán",
+    "El profeta Samuel",
+    "Su padre Isaí"
+   ]
+  },
+  {
+   "id": "1S21-F04",
+   "dif": "facil",
+   "ref": "1 S 21:3",
+   "pregunta": "¿Cuántos panes pidió David a Ahimelec? (escribe el número)",
+   "explicacion": "También aceptaba lo que tuviera a mano.",
+   "verificar": [
+    {
+     "ref": "21:3",
+     "contiene": [
+      "Dame cinco panes, o lo que tengas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cinco",
+    "5",
+    "cinco panes"
+   ],
+   "mostrar": "Cinco"
+  },
+  {
+   "id": "1S21-F05",
+   "dif": "facil",
+   "ref": "1 S 21:4",
+   "pregunta": "¿Qué clase de pan era la única que tenía Ahimelec a mano?",
+   "explicacion": "No tenía pan común.",
+   "verificar": [
+    {
+     "ref": "21:4",
+     "contiene": [
+      "solamente tengo pan sagrado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Pan sagrado",
+    "Pan de cebada",
+    "Pan de centeno",
+    "Pan de higos"
+   ]
+  },
+  {
+   "id": "1S21-F06",
+   "dif": "facil",
+   "ref": "1 S 21:7",
+   "pregunta": "¿Qué cargo tenía Doeg al servicio de Saúl?",
+   "explicacion": "Estaba allí el día en que llegó David.",
+   "verificar": [
+    {
+     "ref": "21:7",
+     "contiene": [
+      "el principal de los pastores de Saúl"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El principal de los pastores",
+    "El principal de los porteros",
+    "El principal de los escribas",
+    "El principal de los coperos"
+   ]
+  },
+  {
+   "id": "1S21-F07",
+   "dif": "facil",
+   "ref": "1 S 21:9",
+   "pregunta": "¿De quién había sido la espada que Ahimelec ofreció a David?",
+   "explicacion": "Era la única que había en aquel lugar.",
+   "verificar": [
+    {
+     "ref": "21:9",
+     "contiene": [
+      "La espada de Goliat el filisteo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "goliat",
+    "de goliat",
+    "goliat el filisteo",
+    "de goliat el filisteo",
+    "el filisteo goliat"
+   ],
+   "mostrar": "De Goliat"
+  },
+  {
+   "id": "1S21-F08",
+   "dif": "facil",
+   "ref": "1 S 21:10",
+   "pregunta": "¿De qué ciudad era rey Aquis, a quien acudió David en su huida?",
+   "explicacion": "David se fue allí el mismo día en que dejó a Ahimelec.",
+   "verificar": [
+    {
+     "ref": "21:10",
+     "contiene": [
+      "se fue a Aquis rey de Gat"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "gat",
+    "de gat"
+   ],
+   "mostrar": "Gat"
+  },
+  {
+   "id": "1S21-F09",
+   "dif": "facil",
+   "ref": "1 S 21:10",
+   "pregunta": "¿De quién huía David cuando se fue a ver a Aquis?",
+   "explicacion": "Se levantó y huyó aquel mismo día.",
+   "verificar": [
+    {
+     "ref": "21:10",
+     "contiene": [
+      "huyó de la presencia de Saúl"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "saul",
+    "de saul",
+    "del rey saul",
+    "el rey saul"
+   ],
+   "mostrar": "De Saúl"
+  },
+  {
+   "id": "1S21-F10",
+   "dif": "facil",
+   "ref": "1 S 21:11",
+   "pregunta": "¿Cómo llamaron a David los siervos de Aquis al verlo?",
+   "explicacion": "Lo dijeron en forma de pregunta a su señor.",
+   "verificar": [
+    {
+     "ref": "21:11",
+     "contiene": [
+      "¿No es éste David, el rey de la tierra?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El rey de la tierra",
+    "El ungido de Jehová",
+    "El hijo de Isaí",
+    "El pastor de Belén"
+   ]
+  },
+  {
+   "id": "1S21-F11",
+   "dif": "facil",
+   "ref": "1 S 21:12",
+   "pregunta": "¿Qué sintió David hacia Aquis tras oír lo que decían sus siervos?",
+   "explicacion": "Guardó aquellas palabras en su corazón.",
+   "verificar": [
+    {
+     "ref": "21:12",
+     "contiene": [
+      "tuvo gran temor de Aquis"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "temor",
+    "gran temor",
+    "miedo",
+    "gran miedo",
+    "mucho temor",
+    "mucho miedo"
+   ],
+   "mostrar": "Gran temor"
+  },
+  {
+   "id": "1S21-F12",
+   "dif": "facil",
+   "ref": "1 S 21:13",
+   "pregunta": "¿Qué fingió David estando ante Aquis y sus siervos?",
+   "explicacion": "Cambió su manera de comportarse.",
+   "verificar": [
+    {
+     "ref": "21:13",
+     "contiene": [
+      "se fingió loco entre ellos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Estar loco",
+    "Estar ciego",
+    "Estar mudo",
+    "Estar muerto"
+   ]
+  },
+  {
+   "id": "1S21-F13",
+   "dif": "facil",
+   "ref": "1 S 21:13",
+   "pregunta": "¿Qué dejaba correr David por su barba delante de los siervos de Aquis?",
+   "explicacion": "Había cambiado su manera de comportarse.",
+   "verificar": [
+    {
+     "ref": "21:13",
+     "contiene": [
+      "dejaba correr la saliva por su barba"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "saliva",
+    "la saliva",
+    "su saliva"
+   ],
+   "mostrar": "La saliva"
+  },
+  {
+   "id": "1S21-F14",
+   "dif": "facil",
+   "ref": "1 S 21:14",
+   "pregunta": "¿Qué reprochó Aquis a sus siervos al ver a David?",
+   "explicacion": "Aquis no quería tenerlo delante.",
+   "verificar": [
+    {
+     "ref": "21:14",
+     "contiene": [
+      "¿por qué lo habéis traído a mí?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que lo hubieran traído a él",
+    "Que lo hubieran dejado sin comer",
+    "Que lo hubieran golpeado",
+    "Que lo hubieran dejado armado"
+   ]
+  },
+  {
+   "id": "1S21-D01",
+   "dif": "dificil",
+   "ref": "1 S 21:2",
+   "pregunta": "¿Qué condición tenía el asunto encomendado a David, según contó a Ahimelec?",
+   "explicacion": "Con eso explicó su manera de llegar.",
+   "verificar": [
+    {
+     "ref": "21:2",
+     "contiene": [
+      "Nadie sepa cosa alguna del asunto a que te envío"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que nadie supiera nada de él",
+    "Que se cumpliera en un solo día",
+    "Que lo aprobara un profeta",
+    "Que participaran sus hermanos"
+   ]
+  },
+  {
+   "id": "1S21-D02",
+   "dif": "dificil",
+   "ref": "1 S 21:2",
+   "pregunta": "¿A quiénes había señalado David un cierto lugar, según dijo a Ahimelec?",
+   "explicacion": "No estaban con él en ese momento.",
+   "verificar": [
+    {
+     "ref": "21:2",
+     "contiene": [
+      "yo les señalé a los criados un cierto lugar"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "a los criados",
+    "criados",
+    "los criados",
+    "sus criados",
+    "a sus criados",
+    "los jovenes",
+    "a los jovenes"
+   ],
+   "mostrar": "A los criados"
+  },
+  {
+   "id": "1S21-D03",
+   "dif": "dificil",
+   "ref": "1 S 21:4",
+   "pregunta": "¿De qué debían haberse guardado los acompañantes de David para recibir el pan de Ahimelec?",
+   "explicacion": "El sacerdote puso esa condición.",
+   "verificar": [
+    {
+     "ref": "21:4",
+     "contiene": [
+      "si los criados se han guardado a lo menos de mujeres"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De mujeres",
+    "De vino",
+    "De sangre",
+    "De muertos"
+   ]
+  },
+  {
+   "id": "1S21-D04",
+   "dif": "dificil",
+   "ref": "1 S 21:5",
+   "pregunta": "¿Qué dijo David a Ahimelec que ya era santo cuando él salió?",
+   "explicacion": "Respondía a la condición del sacerdote.",
+   "verificar": [
+    {
+     "ref": "21:5",
+     "contiene": [
+      "ya los vasos de los jóvenes eran santos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los vasos de los jóvenes",
+    "Las vestiduras de los sacerdotes",
+    "Las ofrendas de los príncipes",
+    "Los calzados de los mensajeros"
+   ]
+  },
+  {
+   "id": "1S21-D05",
+   "dif": "dificil",
+   "ref": "1 S 21:5",
+   "pregunta": "¿Cómo calificó David su viaje al hablar con Ahimelec?",
+   "explicacion": "Lo dijo al responder a la condición del sacerdote.",
+   "verificar": [
+    {
+     "ref": "21:5",
+     "contiene": [
+      "aunque el viaje es profano"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Profano",
+    "Santo",
+    "Largo",
+    "Peligroso"
+   ]
+  },
+  {
+   "id": "1S21-D06",
+   "dif": "dificil",
+   "ref": "1 S 21:6",
+   "pregunta": "¿Qué nombre reciben los panes que Ahimelec entregó a David?",
+   "explicacion": "No había otro pan en aquel lugar.",
+   "verificar": [
+    {
+     "ref": "21:6",
+     "contiene": [
+      "no había otro pan sino los panes de la proposición"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Panes de la proposición",
+    "Panes de las primicias",
+    "Panes de la pascua",
+    "Panes de la consagración"
+   ]
+  },
+  {
+   "id": "1S21-D07",
+   "dif": "dificil",
+   "ref": "1 S 21:6",
+   "pregunta": "¿Qué se ponía el día en que se quitaban los panes como los que recibió David?",
+   "explicacion": "Se hacía el mismo día.",
+   "verificar": [
+    {
+     "ref": "21:6",
+     "contiene": [
+      "para poner panes calientes el día que aquéllos fueron quitados"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Panes calientes",
+    "Tortas con aceite",
+    "Incienso puro",
+    "Espigas tostadas"
+   ]
+  },
+  {
+   "id": "1S21-D08",
+   "dif": "dificil",
+   "ref": "1 S 21:7",
+   "pregunta": "¿Delante de quién estaba detenido Doeg el día en que David visitó a Ahimelec?",
+   "explicacion": "Estaba allí al mismo tiempo que David.",
+   "verificar": [
+    {
+     "ref": "21:7",
+     "contiene": [
+      "detenido delante de Jehová uno de los siervos de Saúl, cuyo nombre era Doeg"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jehova",
+    "delante de jehova",
+    "de jehova",
+    "dios",
+    "delante de dios",
+    "de dios",
+    "jehova dios",
+    "el senor",
+    "del senor"
+   ],
+   "mostrar": "Delante de Jehová"
+  },
+  {
+   "id": "1S21-D09",
+   "dif": "dificil",
+   "ref": "1 S 21:7",
+   "pregunta": "¿De qué pueblo era Doeg, el siervo de Saúl?",
+   "explicacion": "Servía a un rey de Israel.",
+   "verificar": [
+    {
+     "ref": "21:7",
+     "contiene": [
+      "cuyo nombre era Doeg, edomita"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "edomita",
+    "edom",
+    "de edom",
+    "edomitas",
+    "los edomitas",
+    "de los edomitas",
+    "era edomita"
+   ],
+   "mostrar": "Edomita"
+  },
+  {
+   "id": "1S21-D10",
+   "dif": "dificil",
+   "ref": "1 S 21:8",
+   "pregunta": "¿Por qué no había tomado David sus armas, según dijo a Ahimelec?",
+   "explicacion": "Por eso preguntó si había alguna a mano.",
+   "verificar": [
+    {
+     "ref": "21:8",
+     "contiene": [
+      "por cuanto la orden del rey era apremiante"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque la orden era apremiante",
+    "Porque se las habían robado",
+    "Porque las había vendido",
+    "Porque se le habían quebrado"
+   ]
+  },
+  {
+   "id": "1S21-D11",
+   "dif": "dificil",
+   "ref": "1 S 21:9",
+   "pregunta": "¿En qué estaba envuelta la espada que Ahimelec tenía guardada?",
+   "explicacion": "El sacerdote le dijo a David dónde estaba.",
+   "verificar": [
+    {
+     "ref": "21:9",
+     "contiene": [
+      "está aquí envuelta en un velo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "velo",
+    "un velo",
+    "en un velo",
+    "el velo"
+   ],
+   "mostrar": "En un velo"
+  },
+  {
+   "id": "1S21-D12",
+   "dif": "dificil",
+   "ref": "1 S 21:9",
+   "pregunta": "¿Detrás de qué guardaba Ahimelec la espada que ofreció a David?",
+   "explicacion": "David pidió que se la diera.",
+   "verificar": [
+    {
+     "ref": "21:9",
+     "contiene": [
+      "envuelta en un velo detrás del efod"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "efod",
+    "el efod",
+    "del efod",
+    "detras del efod"
+   ],
+   "mostrar": "Del efod"
+  },
+  {
+   "id": "1S21-D13",
+   "dif": "dificil",
+   "ref": "1 S 21:9",
+   "pregunta": "¿Qué dijo David de la espada que le ofreció Ahimelec?",
+   "explicacion": "Quiso llevársela.",
+   "verificar": [
+    {
+     "ref": "21:9",
+     "contiene": [
+      "Ninguna como ella; dámela"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que ninguna era como ella",
+    "Que pesaba demasiado",
+    "Que la devolvería pronto",
+    "Que no sabía usarla"
+   ]
+  },
+  {
+   "id": "1S21-D14",
+   "dif": "dificil",
+   "ref": "1 S 21:11",
+   "pregunta": "¿En qué ocasión se cantaba sobre David, según los siervos de Aquis?",
+   "explicacion": "Conocían aquel canto y se lo repitieron a su rey.",
+   "verificar": [
+    {
+     "ref": "21:11",
+     "contiene": [
+      "¿no es éste de quien cantaban en las danzas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En las danzas",
+    "En las bodas",
+    "En las vendimias",
+    "En los sacrificios"
+   ]
+  },
+  {
+   "id": "1S21-D15",
+   "dif": "dificil",
+   "ref": "1 S 21:13",
+   "pregunta": "¿Dónde escribía David estando ante los siervos de Aquis?",
+   "explicacion": "Era parte de su cambio de comportamiento.",
+   "verificar": [
+    {
+     "ref": "21:13",
+     "contiene": [
+      "escribía en las portadas de las puertas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En las portadas de las puertas",
+    "En las piedras del camino",
+    "En las columnas de la casa",
+    "En el polvo de la plaza"
+   ]
+  },
+  {
+   "id": "1S21-D16",
+   "dif": "dificil",
+   "ref": "1 S 21:15",
+   "pregunta": "¿Dónde no quería Aquis que entrara David?",
+   "explicacion": "Lo dijo como una pregunta de protesta.",
+   "verificar": [
+    {
+     "ref": "21:15",
+     "contiene": [
+      "¿Había de entrar éste en mi casa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En su casa",
+    "En su viña",
+    "En su templo",
+    "En su carro"
+   ]
+  }
+ ]
+}

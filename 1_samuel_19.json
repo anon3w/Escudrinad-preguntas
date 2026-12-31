@@ -1,0 +1,810 @@
+{
+ "libro": "1 Samuel",
+ "nivel": "1 Samuel 19",
+ "titulo": "David escapa de Saúl",
+ "capitulos": [
+  19
+ ],
+ "preguntas": [
+  {
+   "id": "1S19-F01",
+   "dif": "facil",
+   "ref": "1 S 19:2",
+   "pregunta": "¿Dónde aconsejó Jonatán a David que estuviera cuando le avisó del peligro?",
+   "explicacion": "Debía cuidarse hasta la mañana.",
+   "verificar": [
+    {
+     "ref": "19:2",
+     "contiene": [
+      "estate en lugar oculto y escóndete"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En un lugar oculto",
+    "En casa de su padre",
+    "En la puerta de la ciudad",
+    "En medio del pueblo"
+   ]
+  },
+  {
+   "id": "1S19-F02",
+   "dif": "facil",
+   "ref": "1 S 19:4",
+   "pregunta": "¿Cómo dijo Jonatán que habían sido las obras de David para con Saúl?",
+   "explicacion": "Con ello defendía a David ante el rey.",
+   "verificar": [
+    {
+     "ref": "19:4",
+     "contiene": [
+      "sus obras han sido muy buenas para contigo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Muy buenas",
+    "Muy pocas",
+    "Muy costosas",
+    "Muy secretas"
+   ]
+  },
+  {
+   "id": "1S19-F03",
+   "dif": "facil",
+   "ref": "1 S 19:5",
+   "pregunta": "Según Jonatán, ¿qué dio Jehová a todo Israel cuando David mató al filisteo?",
+   "explicacion": "Se lo recordó a su padre.",
+   "verificar": [
+    {
+     "ref": "19:5",
+     "contiene": [
+      "Jehová dio gran salvación a todo Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Gran salvación",
+    "Larga paz",
+    "Muchas riquezas",
+    "Nuevas tierras"
+   ]
+  },
+  {
+   "id": "1S19-F04",
+   "dif": "facil",
+   "ref": "1 S 19:6",
+   "pregunta": "¿Qué juró Saúl acerca de David después de escuchar a Jonatán?",
+   "explicacion": "Lo juró por Jehová.",
+   "verificar": [
+    {
+     "ref": "19:6",
+     "contiene": [
+      "Vive Jehová, que no morirá"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que no moriría",
+    "Que no reinaría",
+    "Que no volvería a la guerra",
+    "Que no saldría de la ciudad"
+   ]
+  },
+  {
+   "id": "1S19-F05",
+   "dif": "facil",
+   "ref": "1 S 19:7",
+   "pregunta": "¿Quién trajo a David ante Saúl después de que el rey hizo su juramento?",
+   "explicacion": "Antes le contó todo lo que se había hablado.",
+   "verificar": [
+    {
+     "ref": "19:7",
+     "contiene": [
+      "él mismo trajo a David a Saúl",
+      "llamó Jonatán a David"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Jonatán",
+    "Abner",
+    "Eliab",
+    "Isaí"
+   ]
+  },
+  {
+   "id": "1S19-F06",
+   "dif": "facil",
+   "ref": "1 S 19:8",
+   "pregunta": "¿Qué hicieron los filisteos cuando David peleó contra ellos en la nueva guerra?",
+   "explicacion": "David había salido de nuevo a pelear.",
+   "verificar": [
+    {
+     "ref": "19:8",
+     "contiene": [
+      "y huyeron delante de él"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Huyeron delante de él",
+    "Le pidieron la paz",
+    "Se escondieron en cuevas",
+    "Le pagaron tributo"
+   ]
+  },
+  {
+   "id": "1S19-F07",
+   "dif": "facil",
+   "ref": "1 S 19:10",
+   "pregunta": "Cuando David se apartó de Saúl después de la nueva guerra, ¿en qué hirió la lanza?",
+   "explicacion": "David no recibió el golpe.",
+   "verificar": [
+    {
+     "ref": "19:10",
+     "contiene": [
+      "el cual hirió con la lanza en la pared"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "pared",
+    "la pared",
+    "en la pared"
+   ],
+   "mostrar": "En la pared"
+  },
+  {
+   "id": "1S19-F08",
+   "dif": "facil",
+   "ref": "1 S 19:11",
+   "pregunta": "¿Cómo se llamaba la mujer de David que lo ayudó a escapar?",
+   "explicacion": "Ella le advirtió del peligro.",
+   "verificar": [
+    {
+     "ref": "19:11",
+     "contiene": [
+      "Mical su mujer avisó a David"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "mical"
+   ],
+   "mostrar": "Mical"
+  },
+  {
+   "id": "1S19-F09",
+   "dif": "facil",
+   "ref": "1 S 19:12",
+   "pregunta": "¿Por dónde fue descolgado David para que escapara de su casa?",
+   "explicacion": "Así burló a los que vigilaban.",
+   "verificar": [
+    {
+     "ref": "19:12",
+     "contiene": [
+      "descolgó Mical a David por una ventana"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ventana",
+    "una ventana",
+    "la ventana",
+    "por una ventana",
+    "por la ventana"
+   ],
+   "mostrar": "Por una ventana"
+  },
+  {
+   "id": "1S19-F10",
+   "dif": "facil",
+   "ref": "1 S 19:13",
+   "pregunta": "¿Qué puso la mujer de David sobre la cama cuando él escapó?",
+   "explicacion": "Los mensajeros la descubrieron después.",
+   "verificar": [
+    {
+     "ref": "19:13",
+     "contiene": [
+      "Tomó luego Mical una estatua, y la puso sobre la cama"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "estatua",
+    "una estatua",
+    "la estatua"
+   ],
+   "mostrar": "Una estatua"
+  },
+  {
+   "id": "1S19-F11",
+   "dif": "facil",
+   "ref": "1 S 19:14",
+   "pregunta": "¿Qué dijo la mujer de David a los mensajeros que venían a prenderlo?",
+   "explicacion": "Con eso ganó tiempo.",
+   "verificar": [
+    {
+     "ref": "19:14",
+     "contiene": [
+      "ella respondió: Está enfermo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que estaba enfermo",
+    "Que estaba de viaje",
+    "Que estaba en la guerra",
+    "Que estaba con Jonatán"
+   ]
+  },
+  {
+   "id": "1S19-F12",
+   "dif": "facil",
+   "ref": "1 S 19:17",
+   "pregunta": "¿Qué reprochó Saúl a la mujer de David al saber que él había escapado?",
+   "explicacion": "Saúl le pidió explicaciones.",
+   "verificar": [
+    {
+     "ref": "19:17",
+     "contiene": [
+      "¿Por qué me has engañado así"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que lo había engañado",
+    "Que lo había insultado",
+    "Que le había robado",
+    "Que lo había olvidado"
+   ]
+  },
+  {
+   "id": "1S19-F13",
+   "dif": "facil",
+   "ref": "1 S 19:18",
+   "pregunta": "¿A quién vino David en Ramá después de escapar?",
+   "explicacion": "Le contó todo lo que Saúl le había hecho.",
+   "verificar": [
+    {
+     "ref": "19:18",
+     "contiene": [
+      "vino a Samuel en Ramá"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "samuel",
+    "a samuel"
+   ],
+   "mostrar": "A Samuel"
+  },
+  {
+   "id": "1S19-F14",
+   "dif": "facil",
+   "ref": "1 S 19:18",
+   "pregunta": "¿En qué lugar, situado en Ramá, moró David después de escapar?",
+   "explicacion": "Alguien dio aviso de ello a Saúl.",
+   "verificar": [
+    {
+     "ref": "19:18",
+     "contiene": [
+      "se fueron y moraron en Naiot"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "naiot",
+    "en naiot",
+    "naiot en rama",
+    "en naiot en rama"
+   ],
+   "mostrar": "En Naiot"
+  },
+  {
+   "id": "1S19-F15",
+   "dif": "facil",
+   "ref": "1 S 19:20",
+   "pregunta": "¿Qué vino en Ramá sobre los primeros mensajeros de Saúl?",
+   "explicacion": "No cumplieron el encargo del rey.",
+   "verificar": [
+    {
+     "ref": "19:20",
+     "contiene": [
+      "vino el Espíritu de Dios sobre los mensajeros de Saúl"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El Espíritu de Dios",
+    "Un sueño profundo",
+    "Una gran tempestad",
+    "El miedo a los filisteos"
+   ]
+  },
+  {
+   "id": "1S19-F16",
+   "dif": "facil",
+   "ref": "1 S 19:21",
+   "pregunta": "¿Cuántas veces envió Saúl mensajeros a Ramá para traer a David?",
+   "explicacion": "Ningún grupo le trajo a David.",
+   "verificar": [
+    {
+     "ref": "19:21",
+     "contiene": [
+      "Saúl volvió a enviar mensajeros por tercera vez"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tres",
+    "3",
+    "tres veces",
+    "3 veces"
+   ],
+   "mostrar": "Tres veces"
+  },
+  {
+   "id": "1S19-F17",
+   "dif": "facil",
+   "ref": "1 S 19:21",
+   "pregunta": "¿Qué hicieron en Ramá todos los grupos de mensajeros de Saúl?",
+   "explicacion": "A todos les ocurrió lo mismo.",
+   "verificar": [
+    {
+     "ref": "19:21",
+     "contiene": [
+      "envió otros mensajeros, los cuales también profetizaron",
+      "por tercera vez, y ellos también profetizaron"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Profetizaron",
+    "Se durmieron",
+    "Ofrecieron sacrificios",
+    "Pelearon entre sí"
+   ]
+  },
+  {
+   "id": "1S19-F18",
+   "dif": "facil",
+   "ref": "1 S 19:24",
+   "pregunta": "¿Qué se dijo a raíz de lo que le ocurrió a Saúl en Ramá?",
+   "explicacion": "El dicho nació de aquel suceso.",
+   "verificar": [
+    {
+     "ref": "19:24",
+     "contiene": [
+      "¿También Saúl entre los profetas?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "¿También Saúl entre los profetas?",
+    "¿También Saúl entre los sacerdotes?",
+    "¿También Saúl entre los cantores?",
+    "¿También Saúl entre los jueces?"
+   ]
+  },
+  {
+   "id": "1S19-D01",
+   "dif": "dificil",
+   "ref": "1 S 19:3",
+   "pregunta": "¿En qué lugar dijo Jonatán a David que saldría a estar junto a su padre?",
+   "explicacion": "Allí le hablaría de David.",
+   "verificar": [
+    {
+     "ref": "19:3",
+     "contiene": [
+      "estaré junto a mi padre en el campo donde estés"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "campo",
+    "el campo",
+    "en el campo"
+   ],
+   "mostrar": "En el campo"
+  },
+  {
+   "id": "1S19-D02",
+   "dif": "dificil",
+   "ref": "1 S 19:4",
+   "pregunta": "¿Qué pidió Jonatán al rey que no hiciera contra David?",
+   "explicacion": "Alegó que David nada había cometido contra él.",
+   "verificar": [
+    {
+     "ref": "19:4",
+     "contiene": [
+      "No peque el rey contra su siervo David"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que no pecara",
+    "Que no mintiera",
+    "Que no enviara cartas",
+    "Que no levantara ejército"
+   ]
+  },
+  {
+   "id": "1S19-D03",
+   "dif": "dificil",
+   "ref": "1 S 19:5",
+   "pregunta": "Según Jonatán, ¿qué tomó David en su mano cuando mató al filisteo?",
+   "explicacion": "Así expresó el riesgo que corrió David.",
+   "verificar": [
+    {
+     "ref": "19:5",
+     "contiene": [
+      "él tomó su vida en su mano, y mató al filisteo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "su vida",
+    "vida",
+    "la vida",
+    "su propia vida"
+   ],
+   "mostrar": "Su vida"
+  },
+  {
+   "id": "1S19-D04",
+   "dif": "dificil",
+   "ref": "1 S 19:5",
+   "pregunta": "Según Jonatán, ¿qué sintió Saúl al ver que David mató al filisteo?",
+   "explicacion": "Jonatán le hizo recordar aquel día.",
+   "verificar": [
+    {
+     "ref": "19:5",
+     "contiene": [
+      "Tú lo viste, y te alegraste"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Alegría",
+    "Envidia",
+    "Vergüenza",
+    "Temor"
+   ]
+  },
+  {
+   "id": "1S19-D05",
+   "dif": "dificil",
+   "ref": "1 S 19:5",
+   "pregunta": "¿Cómo llamó Jonatán a la sangre de David al hablar con Saúl?",
+   "explicacion": "No había motivo para matarlo.",
+   "verificar": [
+    {
+     "ref": "19:5",
+     "contiene": [
+      "pecarás contra la sangre inocente"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "inocente",
+    "sangre inocente",
+    "la sangre inocente"
+   ],
+   "mostrar": "Inocente"
+  },
+  {
+   "id": "1S19-D06",
+   "dif": "dificil",
+   "ref": "1 S 19:7",
+   "pregunta": "¿Cómo estuvo David delante de Saúl cuando lo llevaron de nuevo ante él?",
+   "explicacion": "La reconciliación duró poco.",
+   "verificar": [
+    {
+     "ref": "19:7",
+     "contiene": [
+      "estuvo delante de él como antes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como antes",
+    "Como prisionero",
+    "Como extranjero",
+    "Como mensajero"
+   ]
+  },
+  {
+   "id": "1S19-D07",
+   "dif": "dificil",
+   "ref": "1 S 19:8",
+   "pregunta": "¿Cómo hirió David a los filisteos cuando hubo de nuevo guerra?",
+   "explicacion": "Fue una victoria clara.",
+   "verificar": [
+    {
+     "ref": "19:8",
+     "contiene": [
+      "los hirió con gran estrago"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con gran estrago",
+    "Con pocos hombres",
+    "Con una emboscada",
+    "Con piedras y fuego"
+   ]
+  },
+  {
+   "id": "1S19-D08",
+   "dif": "dificil",
+   "ref": "1 S 19:9",
+   "pregunta": "¿Dónde estaba sentado Saúl cuando vino sobre él el espíritu malo, tras la nueva guerra?",
+   "explicacion": "Tenía un arma a mano.",
+   "verificar": [
+    {
+     "ref": "19:9",
+     "contiene": [
+      "estando sentado en su casa tenía una lanza a mano"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En su casa",
+    "En su carro",
+    "Bajo un árbol",
+    "A la puerta de la ciudad"
+   ]
+  },
+  {
+   "id": "1S19-D09",
+   "dif": "dificil",
+   "ref": "1 S 19:10",
+   "pregunta": "¿En qué momento del día escapó David después de que Saúl quisiera enclavarlo?",
+   "explicacion": "No esperó para ponerse a salvo.",
+   "verificar": [
+    {
+     "ref": "19:10",
+     "contiene": [
+      "David huyó, y escapó aquella noche"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De noche",
+    "Al amanecer",
+    "Al mediodía",
+    "A media tarde"
+   ]
+  },
+  {
+   "id": "1S19-D10",
+   "dif": "dificil",
+   "ref": "1 S 19:11",
+   "pregunta": "¿Cuándo debían matar a David los mensajeros enviados a vigilarlo en su casa?",
+   "explicacion": "Antes de eso tenían que vigilarlo.",
+   "verificar": [
+    {
+     "ref": "19:11",
+     "contiene": [
+      "para que lo vigilasen, y lo matasen a la mañana"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A la mañana",
+    "A la medianoche",
+    "Al tercer día",
+    "Al fin de la semana"
+   ]
+  },
+  {
+   "id": "1S19-D11",
+   "dif": "dificil",
+   "ref": "1 S 19:13",
+   "pregunta": "¿De qué era la almohada que la mujer de David puso por cabecera?",
+   "explicacion": "Formaba parte del engaño.",
+   "verificar": [
+    {
+     "ref": "19:13",
+     "contiene": [
+      "una almohada de pelo de cabra"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "pelo de cabra",
+    "de pelo de cabra",
+    "pelo de cabras",
+    "de pelo de cabras",
+    "cabra",
+    "de cabra"
+   ],
+   "mostrar": "De pelo de cabra"
+  },
+  {
+   "id": "1S19-D12",
+   "dif": "dificil",
+   "ref": "1 S 19:13",
+   "pregunta": "¿Con qué cubrió la mujer de David lo que había puesto en lugar de él?",
+   "explicacion": "Quería que pareciese David.",
+   "verificar": [
+    {
+     "ref": "19:13",
+     "contiene": [
+      "y la cubrió con la ropa"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ropa",
+    "la ropa",
+    "con la ropa",
+    "con ropa"
+   ],
+   "mostrar": "Con la ropa"
+  },
+  {
+   "id": "1S19-D13",
+   "dif": "dificil",
+   "ref": "1 S 19:15",
+   "pregunta": "¿Cómo mandó Saúl que le trajeran a David al enviar otra vez mensajeros a su casa?",
+   "explicacion": "No quiso esperar más para matarlo.",
+   "verificar": [
+    {
+     "ref": "19:15",
+     "contiene": [
+      "Traédmelo en la cama para que lo mate"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En la cama",
+    "Atado con cuerdas",
+    "Sobre un asno",
+    "Con el rostro cubierto"
+   ]
+  },
+  {
+   "id": "1S19-D14",
+   "dif": "dificil",
+   "ref": "1 S 19:17",
+   "pregunta": "¿Qué contó a Saúl la mujer de David que este le había dicho?",
+   "explicacion": "Así se justificó ante su padre.",
+   "verificar": [
+    {
+     "ref": "19:17",
+     "contiene": [
+      "Déjame ir; si no, yo te mataré"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que la mataría si no lo dejaba ir",
+    "Que volvería a buscarla pronto",
+    "Que Jonatán lo mandaba llamar",
+    "Que huiría a tierra de filisteos"
+   ]
+  },
+  {
+   "id": "1S19-D15",
+   "dif": "dificil",
+   "ref": "1 S 19:20",
+   "pregunta": "¿Quién presidía en Ramá cuando llegaron los primeros mensajeros de Saúl?",
+   "explicacion": "Los mensajeros lo vieron allí.",
+   "verificar": [
+    {
+     "ref": "19:20",
+     "contiene": [
+      "a Samuel que estaba allí y los presidía"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "samuel"
+   ],
+   "mostrar": "Samuel"
+  },
+  {
+   "id": "1S19-D16",
+   "dif": "dificil",
+   "ref": "1 S 19:22",
+   "pregunta": "¿Qué había en Secú, adonde llegó Saúl cuando él mismo fue a Ramá?",
+   "explicacion": "Allí se detuvo a preguntar.",
+   "verificar": [
+    {
+     "ref": "19:22",
+     "contiene": [
+      "llegando al gran pozo que está en Secú"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un gran pozo",
+    "Una gran piedra",
+    "Un gran árbol",
+    "Una gran torre"
+   ]
+  },
+  {
+   "id": "1S19-D17",
+   "dif": "dificil",
+   "ref": "1 S 19:22",
+   "pregunta": "¿Por quiénes preguntó Saúl en Secú cuando iba a Ramá?",
+   "explicacion": "Alguien le indicó dónde estaban.",
+   "verificar": [
+    {
+     "ref": "19:22",
+     "contiene": [
+      "¿Dónde están Samuel y David?"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "samuel david",
+    "samuel y david",
+    "por samuel y david",
+    "por samuel y por david"
+   ],
+   "mostrar": "Samuel y David",
+   "conjunto": true
+  },
+  {
+   "id": "1S19-D18",
+   "dif": "dificil",
+   "ref": "1 S 19:24",
+   "pregunta": "¿De qué se despojó Saúl en Ramá?",
+   "explicacion": "Lo hizo delante de Samuel.",
+   "verificar": [
+    {
+     "ref": "19:24",
+     "contiene": [
+      "él también se despojó de sus vestidos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De sus vestidos",
+    "De su corona",
+    "De su espada",
+    "De sus anillos"
+   ]
+  }
+ ]
+}
