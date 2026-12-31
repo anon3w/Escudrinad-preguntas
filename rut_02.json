@@ -1,0 +1,779 @@
+{
+ "libro": "Rut",
+ "nivel": "Rut 2",
+ "titulo": "Rut en el campo de Booz",
+ "capitulos": [
+  2
+ ],
+ "preguntas": [
+  {
+   "id": "RT02-F01",
+   "dif": "facil",
+   "ref": "Rt 2:1",
+   "pregunta": "¿Cómo describe el capítulo a Booz?",
+   "explicacion": "Tenía campo y criados.",
+   "verificar": [
+    {
+     "ref": "2:1",
+     "contiene": [
+      "hombre rico de la familia de Elimelec"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hombre rico",
+    "Hombre pobre",
+    "Hombre enfermo",
+    "Hombre extranjero"
+   ]
+  },
+  {
+   "id": "RT02-F02",
+   "dif": "facil",
+   "ref": "Rt 2:1",
+   "pregunta": "¿De la familia de quién era Booz?",
+   "explicacion": "El capítulo lo dice dos veces.",
+   "verificar": [
+    {
+     "ref": "2:1",
+     "contiene": [
+      "hombre rico de la familia de Elimelec"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "elimelec",
+    "de elimelec",
+    "la familia de elimelec",
+    "de la familia de elimelec"
+   ],
+   "mostrar": "De Elimelec"
+  },
+  {
+   "id": "RT02-F03",
+   "dif": "facil",
+   "ref": "Rt 2:2",
+   "pregunta": "¿Qué contestó Noemí cuando Rut le pidió ir a recoger espigas?",
+   "explicacion": "Rut salió con su permiso.",
+   "verificar": [
+    {
+     "ref": "2:2",
+     "contiene": [
+      "Y ella le respondió: Ve, hija mía"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ve, hija mía",
+    "Quédate en casa",
+    "Espera a mañana",
+    "Iré yo contigo"
+   ]
+  },
+  {
+   "id": "RT02-F04",
+   "dif": "facil",
+   "ref": "Rt 2:4",
+   "pregunta": "¿De qué lugar vino Booz al campo?",
+   "explicacion": "Llegó cuando Rut ya estaba espigando.",
+   "verificar": [
+    {
+     "ref": "2:4",
+     "contiene": [
+      "Booz vino de Belén"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "belen",
+    "de belen"
+   ],
+   "mostrar": "De Belén"
+  },
+  {
+   "id": "RT02-F05",
+   "dif": "facil",
+   "ref": "Rt 2:4",
+   "pregunta": "¿Con qué palabras saludó Booz a los que trabajaban en el campo?",
+   "explicacion": "Los trabajadores le devolvieron el saludo.",
+   "verificar": [
+    {
+     "ref": "2:4",
+     "contiene": [
+      "dijo a los segadores: Jehová sea con vosotros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Jehová sea con vosotros",
+    "Paz sea a esta tierra",
+    "Bendito sea vuestro pan",
+    "Alegraos en este día"
+   ]
+  },
+  {
+   "id": "RT02-F06",
+   "dif": "facil",
+   "ref": "Rt 2:8",
+   "pregunta": "¿Qué pidió Booz a Rut que no hiciera?",
+   "explicacion": "Quería que siguiera en el suyo.",
+   "verificar": [
+    {
+     "ref": "2:8",
+     "contiene": [
+      "no vayas a espigar a otro campo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ir a espigar a otro campo",
+    "Hablar con los criados",
+    "Recoger más que los demás",
+    "Irse antes del mediodía"
+   ]
+  },
+  {
+   "id": "RT02-F07",
+   "dif": "facil",
+   "ref": "Rt 2:8",
+   "pregunta": "¿Junto a quiénes dijo Booz a Rut que estuviera en el campo?",
+   "explicacion": "Rut le hizo caso.",
+   "verificar": [
+    {
+     "ref": "2:8",
+     "contiene": [
+      "aquí estarás junto a mis criadas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "criadas",
+    "sus criadas",
+    "las criadas",
+    "junto a sus criadas",
+    "junto a las criadas",
+    "las criadas de booz",
+    "las criadas de el",
+    "junto a las criadas de booz"
+   ],
+   "mostrar": "Junto a sus criadas"
+  },
+  {
+   "id": "RT02-F08",
+   "dif": "facil",
+   "ref": "Rt 2:9",
+   "pregunta": "¿Qué había mandado Booz a los criados acerca de Rut?",
+   "explicacion": "Se lo dijo a ella para que estuviera tranquila.",
+   "verificar": [
+    {
+     "ref": "2:9",
+     "contiene": [
+      "yo he mandado a los criados que no te molesten"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que no la molestaran",
+    "Que no le hablaran",
+    "Que le pagaran bien",
+    "Que la acompañaran a casa"
+   ]
+  },
+  {
+   "id": "RT02-F09",
+   "dif": "facil",
+   "ref": "Rt 2:9",
+   "pregunta": "¿Adónde debía ir Rut cuando tuviera sed?",
+   "explicacion": "Booz le permitió beber con los suyos.",
+   "verificar": [
+    {
+     "ref": "2:9",
+     "contiene": [
+      "cuando tengas sed, ve a las vasijas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A las vasijas",
+    "Al pozo",
+    "Al arroyo",
+    "A la fuente"
+   ]
+  },
+  {
+   "id": "RT02-F10",
+   "dif": "facil",
+   "ref": "Rt 2:10",
+   "pregunta": "¿Qué hizo Rut ante las primeras palabras de Booz?",
+   "explicacion": "Le respondió con una pregunta.",
+   "verificar": [
+    {
+     "ref": "2:10",
+     "contiene": [
+      "bajando su rostro se inclinó a tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se inclinó a tierra",
+    "Se cubrió la cara",
+    "Le besó las manos",
+    "Se apartó de él"
+   ]
+  },
+  {
+   "id": "RT02-F11",
+   "dif": "facil",
+   "ref": "Rt 2:12",
+   "pregunta": "¿Bajo qué había venido Rut a refugiarse, según Booz?",
+   "explicacion": "Booz le deseó una remuneración cumplida.",
+   "verificar": [
+    {
+     "ref": "2:12",
+     "contiene": [
+      "Jehová Dios de Israel, bajo cuyas alas has venido a refugiarte"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Bajo las alas de Jehová",
+    "Bajo el techo de Noemí",
+    "Bajo la sombra de un árbol",
+    "Bajo la ley de los ancianos"
+   ]
+  },
+  {
+   "id": "RT02-F12",
+   "dif": "facil",
+   "ref": "Rt 2:14",
+   "pregunta": "¿En qué dijo Booz a Rut que mojara su bocado?",
+   "explicacion": "Fue a la hora de comer.",
+   "verificar": [
+    {
+     "ref": "2:14",
+     "contiene": [
+      "moja tu bocado en el vinagre"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "vinagre",
+    "en vinagre",
+    "el vinagre",
+    "en el vinagre"
+   ],
+   "mostrar": "En el vinagre"
+  },
+  {
+   "id": "RT02-F13",
+   "dif": "facil",
+   "ref": "Rt 2:17",
+   "pregunta": "¿Hasta cuándo espigó Rut aquel primer día?",
+   "explicacion": "Aprovechó toda la jornada.",
+   "verificar": [
+    {
+     "ref": "2:17",
+     "contiene": [
+      "Espigó, pues, en el campo hasta la noche"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "noche",
+    "la noche",
+    "hasta la noche"
+   ],
+   "mostrar": "Hasta la noche"
+  },
+  {
+   "id": "RT02-F14",
+   "dif": "facil",
+   "ref": "Rt 2:17",
+   "pregunta": "¿Qué hizo Rut con lo recogido antes de llevárselo a la ciudad?",
+   "explicacion": "Así pudo llevarse solo el grano.",
+   "verificar": [
+    {
+     "ref": "2:17",
+     "contiene": [
+      "desgranó lo que había recogido"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo desgranó",
+    "Lo vendió",
+    "Lo molió",
+    "Lo tostó"
+   ]
+  },
+  {
+   "id": "RT02-F15",
+   "dif": "facil",
+   "ref": "Rt 2:19",
+   "pregunta": "¿Qué preguntó Noemí a Rut al ver lo que traía?",
+   "explicacion": "Rut le contó cómo había ido el día.",
+   "verificar": [
+    {
+     "ref": "2:19",
+     "contiene": [
+      "le dijo su suegra: ¿Dónde has espigado hoy?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Dónde había espigado",
+    "Cuánto le había costado",
+    "Quién la había acompañado",
+    "Quién se lo había cargado"
+   ]
+  },
+  {
+   "id": "RT02-F16",
+   "dif": "facil",
+   "ref": "Rt 2:20",
+   "pregunta": "¿Qué podía hacer Booz por Noemí y Rut, según dijo Noemí?",
+   "explicacion": "No era el único que podía hacerlo.",
+   "verificar": [
+    {
+     "ref": "2:20",
+     "contiene": [
+      "uno de los que pueden redimirnos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Redimirlas",
+    "Adoptarlas",
+    "Juzgarlas",
+    "Desterrarlas"
+   ]
+  },
+  {
+   "id": "RT02-F17",
+   "dif": "facil",
+   "ref": "Rt 2:23",
+   "pregunta": "¿Con quién vivía Rut mientras trabajaba en el campo de Booz?",
+   "explicacion": "Volvía con ella al terminar la jornada.",
+   "verificar": [
+    {
+     "ref": "2:23",
+     "contiene": [
+      "y vivía con su suegra"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "suegra",
+    "su suegra",
+    "con su suegra",
+    "noemi",
+    "con noemi",
+    "con su suegra noemi",
+    "su suegra noemi"
+   ],
+   "mostrar": "Con su suegra"
+  },
+  {
+   "id": "RT02-D01",
+   "dif": "dificil",
+   "ref": "Rt 2:2",
+   "pregunta": "¿En pos de quién quería Rut recoger espigas?",
+   "explicacion": "Todavía no sabía a qué campo llegaría.",
+   "verificar": [
+    {
+     "ref": "2:2",
+     "contiene": [
+      "en pos de aquel a cuyos ojos hallare gracia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Del que la mirara con gracia",
+    "Del más anciano del lugar",
+    "Del que tuviera más tierras",
+    "Del primero que pasara"
+   ]
+  },
+  {
+   "id": "RT02-D02",
+   "dif": "dificil",
+   "ref": "Rt 2:4",
+   "pregunta": "¿Qué respondieron a Booz cuando saludó al llegar?",
+   "explicacion": "Contestaron todos a su saludo.",
+   "verificar": [
+    {
+     "ref": "2:4",
+     "contiene": [
+      "Y ellos respondieron: Jehová te bendiga"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Jehová te bendiga",
+    "Jehová te guarde",
+    "Vive para siempre",
+    "Paz a tu casa"
+   ]
+  },
+  {
+   "id": "RT02-D03",
+   "dif": "dificil",
+   "ref": "Rt 2:5",
+   "pregunta": "¿A quién preguntó Booz de quién era la joven?",
+   "explicacion": "El hombre supo decirle quién era.",
+   "verificar": [
+    {
+     "ref": "2:5",
+     "contiene": [
+      "Booz dijo a su criado el mayordomo de los segadores: ¿De quién es esta joven?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A su mayordomo",
+    "A Noemí",
+    "A los ancianos",
+    "A la propia Rut"
+   ]
+  },
+  {
+   "id": "RT02-D04",
+   "dif": "dificil",
+   "ref": "Rt 2:7",
+   "pregunta": "¿Desde cuándo estaba Rut en el campo cuando Booz preguntó por ella?",
+   "explicacion": "Así se lo contaron a Booz.",
+   "verificar": [
+    {
+     "ref": "2:7",
+     "contiene": [
+      "está desde por la mañana hasta ahora"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Desde por la mañana",
+    "Desde el mediodía",
+    "Desde la víspera",
+    "Desde hacía una semana"
+   ]
+  },
+  {
+   "id": "RT02-D05",
+   "dif": "dificil",
+   "ref": "Rt 2:7",
+   "pregunta": "¿Cómo había trabajado Rut antes de que Booz la viera?",
+   "explicacion": "A Booz le informaron de su esfuerzo.",
+   "verificar": [
+    {
+     "ref": "2:7",
+     "contiene": [
+      "sin descansar ni aun por un momento"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sin descansar un momento",
+    "Sin hablar con nadie",
+    "Sin recoger casi nada",
+    "Sin pedir permiso"
+   ]
+  },
+  {
+   "id": "RT02-D06",
+   "dif": "dificil",
+   "ref": "Rt 2:9",
+   "pregunta": "¿Quiénes sacaban el agua que Rut podía beber?",
+   "explicacion": "Booz le ofreció beber de ella.",
+   "verificar": [
+    {
+     "ref": "2:9",
+     "contiene": [
+      "bebe del agua que sacan los criados"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los criados",
+    "Las hijas de Booz",
+    "Los pastores",
+    "Las mujeres de la ciudad"
+   ]
+  },
+  {
+   "id": "RT02-D07",
+   "dif": "dificil",
+   "ref": "Rt 2:10",
+   "pregunta": "¿Por qué se extrañó Rut de que Booz la tratara con favor?",
+   "explicacion": "Se lo preguntó al propio Booz.",
+   "verificar": [
+    {
+     "ref": "2:10",
+     "contiene": [
+      "para que me reconozcas, siendo yo extranjera"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque era extranjera",
+    "Porque era viuda",
+    "Porque era muy joven",
+    "Porque era pobre"
+   ]
+  },
+  {
+   "id": "RT02-D08",
+   "dif": "dificil",
+   "ref": "Rt 2:11",
+   "pregunta": "¿A quiénes había dejado Rut, según lo que sabía Booz?",
+   "explicacion": "Booz conocía bien su historia.",
+   "verificar": [
+    {
+     "ref": "2:11",
+     "contiene": [
+      "dejando a tu padre y a tu madre"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "a su padre y a su madre",
+    "su padre y su madre",
+    "padre y madre",
+    "a su padre y su madre",
+    "su madre y su padre",
+    "a su madre y a su padre",
+    "madre y padre",
+    "a sus padres",
+    "sus padres",
+    "padres",
+    "a su padre y madre",
+    "su padre y madre"
+   ],
+   "mostrar": "A su padre y a su madre"
+  },
+  {
+   "id": "RT02-D09",
+   "dif": "dificil",
+   "ref": "Rt 2:13",
+   "pregunta": "¿Qué dijo Rut que había hecho Booz con ella, además de hablarle al corazón?",
+   "explicacion": "Ella agradeció sus palabras.",
+   "verificar": [
+    {
+     "ref": "2:13",
+     "contiene": [
+      "porque me has consolado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Consolarla",
+    "Perdonarla",
+    "Enseñarla",
+    "Corregirla"
+   ]
+  },
+  {
+   "id": "RT02-D10",
+   "dif": "dificil",
+   "ref": "Rt 2:14",
+   "pregunta": "Además de ofrecerle pan, ¿qué comida le dio Booz a Rut?",
+   "explicacion": "Rut comió hasta saciarse.",
+   "verificar": [
+    {
+     "ref": "2:14",
+     "contiene": [
+      "él le dio del potaje"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Potaje",
+    "Carne asada",
+    "Pescado",
+    "Miel"
+   ]
+  },
+  {
+   "id": "RT02-D11",
+   "dif": "dificil",
+   "ref": "Rt 2:14",
+   "pregunta": "¿Dónde se sentó Rut a la hora de comer?",
+   "explicacion": "Booz la había invitado a acercarse.",
+   "verificar": [
+    {
+     "ref": "2:14",
+     "contiene": [
+      "ella se sentó junto a los segadores"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Junto a los segadores",
+    "A la puerta de la ciudad",
+    "Sola, lejos del campo",
+    "A los pies de Noemí"
+   ]
+  },
+  {
+   "id": "RT02-D12",
+   "dif": "dificil",
+   "ref": "Rt 2:15",
+   "pregunta": "¿Entre qué mandó Booz que dejaran a Rut recoger espigas?",
+   "explicacion": "Fue una orden para sus criados.",
+   "verificar": [
+    {
+     "ref": "2:15",
+     "contiene": [
+      "Que recoja también espigas entre las gavillas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "gavillas",
+    "las gavillas",
+    "entre las gavillas",
+    "entre gavillas"
+   ],
+   "mostrar": "Entre las gavillas"
+  },
+  {
+   "id": "RT02-D13",
+   "dif": "dificil",
+   "ref": "Rt 2:16",
+   "pregunta": "¿Qué debían dejar caer los criados para que Rut lo recogiera?",
+   "explicacion": "Booz quiso facilitarle el trabajo.",
+   "verificar": [
+    {
+     "ref": "2:16",
+     "contiene": [
+      "dejaréis también caer para ella algo de los manojos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Algo de los manojos",
+    "Trozos de pan",
+    "Racimos de uvas",
+    "Algunas monedas"
+   ]
+  },
+  {
+   "id": "RT02-D14",
+   "dif": "dificil",
+   "ref": "Rt 2:17",
+   "pregunta": "¿Cuánto grano reunió Rut el primer día?",
+   "explicacion": "Es la medida que da el texto.",
+   "verificar": [
+    {
+     "ref": "2:17",
+     "contiene": [
+      "fue como un efa de cebada"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como un efa",
+    "Como un gomer",
+    "Como tres efas",
+    "Como un homer"
+   ]
+  },
+  {
+   "id": "RT02-D15",
+   "dif": "dificil",
+   "ref": "Rt 2:18",
+   "pregunta": "¿Qué sacó Rut para su suegra, además del grano recogido?",
+   "explicacion": "No guardó para ella aquella porción.",
+   "verificar": [
+    {
+     "ref": "2:18",
+     "contiene": [
+      "Sacó también luego lo que le había sobrado después de haber quedado saciada"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo que le sobró al comer",
+    "Una vasija de aceite",
+    "Un regalo de las vecinas",
+    "Un manto nuevo"
+   ]
+  },
+  {
+   "id": "RT02-D16",
+   "dif": "dificil",
+   "ref": "Rt 2:20",
+   "pregunta": "¿Qué no había rehusado Booz a los vivos, según Noemí?",
+   "explicacion": "También la tuvo con los que habían muerto.",
+   "verificar": [
+    {
+     "ref": "2:20",
+     "contiene": [
+      "no ha rehusado a los vivos la benevolencia"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "benevolencia",
+    "la benevolencia",
+    "su benevolencia"
+   ],
+   "mostrar": "La benevolencia"
+  },
+  {
+   "id": "RT02-D17",
+   "dif": "dificil",
+   "ref": "Rt 2:23",
+   "pregunta": "¿Qué dos cereales se segaron mientras Rut espigaba en el campo de Booz?",
+   "explicacion": "Rut trabajó durante las dos siegas.",
+   "verificar": [
+    {
+     "ref": "2:23",
+     "contiene": [
+      "hasta que se acabó la siega de la cebada y la del trigo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cebada trigo",
+    "cebada y trigo",
+    "la cebada y el trigo"
+   ],
+   "mostrar": "Cebada y trigo",
+   "conjunto": true
+  }
+ ]
+}

@@ -1,0 +1,744 @@
+{
+ "libro": "1 Samuel",
+ "nivel": "1 Samuel 4",
+ "titulo": "Israel pelea contra los filisteos",
+ "capitulos": [
+  4
+ ],
+ "preguntas": [
+  {
+   "id": "1S04-F01",
+   "dif": "facil",
+   "ref": "1 S 4:3",
+   "pregunta": "¿Quiénes propusieron traer el arca del pacto al campamento de Israel?",
+   "explicacion": "Hablaron cuando el pueblo volvió vencido al campamento.",
+   "verificar": [
+    {
+     "ref": "4:3",
+     "contiene": [
+      "los ancianos de Israel dijeron",
+      "Traigamos a nosotros de Silo el arca del pacto de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los ancianos de Israel",
+    "Los capitanes del ejército",
+    "Los jueces de las tribus",
+    "Los hijos de Elí"
+   ]
+  },
+  {
+   "id": "1S04-F02",
+   "dif": "facil",
+   "ref": "1 S 4:3",
+   "pregunta": "¿Para qué quería Israel tener el arca del pacto en su campamento?",
+   "explicacion": "Acababan de ser vencidos por los filisteos.",
+   "verificar": [
+    {
+     "ref": "4:3",
+     "contiene": [
+      "nos salve de la mano de nuestros enemigos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para que los salvara de sus enemigos",
+    "Para ofrecer sacrificios ante ella",
+    "Para protegerla de los ladrones",
+    "Para jurar el pacto ante ella"
+   ]
+  },
+  {
+   "id": "1S04-F03",
+   "dif": "facil",
+   "ref": "1 S 4:4",
+   "pregunta": "¿De dónde trajeron el arca del pacto al campamento de Israel?",
+   "explicacion": "El pueblo envió a buscarla.",
+   "verificar": [
+    {
+     "ref": "4:4",
+     "contiene": [
+      "envió el pueblo a Silo, y trajeron de allá el arca del pacto"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "de silo",
+    "silo",
+    "desde silo"
+   ],
+   "mostrar": "De Silo"
+  },
+  {
+   "id": "1S04-F04",
+   "dif": "facil",
+   "ref": "1 S 4:4",
+   "pregunta": "¿Quiénes estaban con el arca del pacto cuando el pueblo envió a traerla?",
+   "explicacion": "Se llamaban Ofni y Finees.",
+   "verificar": [
+    {
+     "ref": "4:4",
+     "contiene": [
+      "los dos hijos de Elí, Ofni y Finees, estaban allí con el arca"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los dos hijos de Elí",
+    "Samuel y su madre",
+    "Elí y su nuera",
+    "Elí y Samuel"
+   ]
+  },
+  {
+   "id": "1S04-F05",
+   "dif": "facil",
+   "ref": "1 S 4:5",
+   "pregunta": "¿Qué hizo todo Israel cuando el arca del pacto llegó al campamento?",
+   "explicacion": "Los filisteos oyeron aquella voz.",
+   "verificar": [
+    {
+     "ref": "4:5",
+     "contiene": [
+      "todo Israel gritó con tan gran júbilo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Gritó con gran júbilo",
+    "Guardó silencio",
+    "Lloró hasta la noche",
+    "Levantó un altar"
+   ]
+  },
+  {
+   "id": "1S04-F06",
+   "dif": "facil",
+   "ref": "1 S 4:7",
+   "pregunta": "¿Qué tuvieron los filisteos al saber que el arca había llegado al campamento de Israel?",
+   "explicacion": "Decían que antes no había sido así.",
+   "verificar": [
+    {
+     "ref": "4:7",
+     "contiene": [
+      "los filisteos tuvieron miedo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "miedo",
+    "temor",
+    "mucho miedo",
+    "gran miedo",
+    "tuvieron miedo"
+   ],
+   "mostrar": "Miedo"
+  },
+  {
+   "id": "1S04-F07",
+   "dif": "facil",
+   "ref": "1 S 4:10",
+   "pregunta": "¿Cuántos hombres de a pie cayeron de Israel en la segunda batalla contra los filisteos?",
+   "explicacion": "El texto habla de muy grande mortandad.",
+   "verificar": [
+    {
+     "ref": "4:10",
+     "contiene": [
+      "cayeron de Israel treinta mil hombres de a pie"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Treinta mil",
+    "Diez mil",
+    "Veinte mil",
+    "Cincuenta mil"
+   ]
+  },
+  {
+   "id": "1S04-F08",
+   "dif": "facil",
+   "ref": "1 S 4:10",
+   "pregunta": "¿Adónde huyeron los de Israel al ser vencidos en la segunda batalla?",
+   "explicacion": "Huyó cada cual por su lado.",
+   "verificar": [
+    {
+     "ref": "4:10",
+     "contiene": [
+      "huyeron cada cual a sus tiendas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "a sus tiendas",
+    "sus tiendas",
+    "tiendas",
+    "a las tiendas",
+    "las tiendas",
+    "cada cual a sus tiendas"
+   ],
+   "mostrar": "A sus tiendas"
+  },
+  {
+   "id": "1S04-F09",
+   "dif": "facil",
+   "ref": "1 S 4:11",
+   "pregunta": "¿Qué ocurrió con el arca de Dios en la segunda batalla contra los filisteos?",
+   "explicacion": "Israel la había llevado al campamento.",
+   "verificar": [
+    {
+     "ref": "4:11",
+     "contiene": [
+      "Y el arca de Dios fue tomada"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Fue tomada",
+    "Fue quemada",
+    "Fue escondida",
+    "Fue quebrada"
+   ]
+  },
+  {
+   "id": "1S04-F10",
+   "dif": "facil",
+   "ref": "1 S 4:11",
+   "pregunta": "¿Qué les ocurrió a los dos hijos de Elí en la segunda batalla contra los filisteos?",
+   "explicacion": "Habían estado con el arca del pacto.",
+   "verificar": [
+    {
+     "ref": "4:11",
+     "contiene": [
+      "muertos los dos hijos de Elí"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Fueron muertos",
+    "Fueron hechos cautivos",
+    "Huyeron al desierto",
+    "Quedaron ciegos"
+   ]
+  },
+  {
+   "id": "1S04-F11",
+   "dif": "facil",
+   "ref": "1 S 4:12",
+   "pregunta": "¿De qué tribu era el hombre que vino corriendo de la batalla?",
+   "explicacion": "Traía las nuevas del combate.",
+   "verificar": [
+    {
+     "ref": "4:12",
+     "contiene": [
+      "corriendo de la batalla un hombre de Benjamín"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "de benjamin",
+    "benjamin",
+    "la de benjamin",
+    "tribu de benjamin",
+    "de la tribu de benjamin",
+    "la tribu de benjamin"
+   ],
+   "mostrar": "De Benjamín"
+  },
+  {
+   "id": "1S04-F12",
+   "dif": "facil",
+   "ref": "1 S 4:12",
+   "pregunta": "¿Cómo llegó el hombre que vino corriendo de la batalla?",
+   "explicacion": "Traía malas nuevas.",
+   "verificar": [
+    {
+     "ref": "4:12",
+     "contiene": [
+      "rotos sus vestidos y tierra sobre su cabeza"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con los vestidos rotos y tierra en la cabeza",
+    "Con los pies heridos y sangre en la frente",
+    "Con la espada rota y el escudo perdido",
+    "Con cilicio en el cuerpo y ceniza en las manos"
+   ]
+  },
+  {
+   "id": "1S04-F13",
+   "dif": "facil",
+   "ref": "1 S 4:13",
+   "pregunta": "¿Por causa de qué temblaba el corazón de Elí mientras esperaba noticias de la batalla?",
+   "explicacion": "Elí estaba sentado, vigilando.",
+   "verificar": [
+    {
+     "ref": "4:13",
+     "contiene": [
+      "su corazón estaba temblando por causa del arca de Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Del arca de Dios",
+    "De su propia vida",
+    "De la ciudad",
+    "Del joven Samuel"
+   ]
+  },
+  {
+   "id": "1S04-F14",
+   "dif": "facil",
+   "ref": "1 S 4:15",
+   "pregunta": "¿Qué edad tenía Elí cuando le dieron las nuevas de la batalla?",
+   "explicacion": "Ya no podía ver.",
+   "verificar": [
+    {
+     "ref": "4:15",
+     "contiene": [
+      "Era ya Elí de edad de noventa y ocho años"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "noventa y ocho anos",
+    "noventa y ocho",
+    "98",
+    "98 anos"
+   ],
+   "mostrar": "Noventa y ocho años"
+  },
+  {
+   "id": "1S04-F15",
+   "dif": "facil",
+   "ref": "1 S 4:18",
+   "pregunta": "¿Cómo murió Elí?",
+   "explicacion": "Estaba en su silla, al lado de la puerta.",
+   "verificar": [
+    {
+     "ref": "4:18",
+     "contiene": [
+      "Elí cayó hacia atrás de la silla al lado de la puerta, y se desnucó y murió"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cayó hacia atrás y se desnucó",
+    "Enfermó y murió en su lecho",
+    "Lo hirieron a espada",
+    "Lo atropelló la multitud"
+   ]
+  },
+  {
+   "id": "1S04-F16",
+   "dif": "facil",
+   "ref": "1 S 4:21",
+   "pregunta": "¿Qué nombre puso la nuera de Elí a su niño?",
+   "explicacion": "Se lo puso en medio de su dolor.",
+   "verificar": [
+    {
+     "ref": "4:21",
+     "contiene": [
+      "Y llamó al niño Icabod"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "icabod"
+   ],
+   "mostrar": "Icabod"
+  },
+  {
+   "id": "1S04-F17",
+   "dif": "facil",
+   "ref": "1 S 4:22",
+   "pregunta": "¿Qué dijo la nuera de Elí que era traspasada?",
+   "explicacion": "Lo dijo después de dar a luz.",
+   "verificar": [
+    {
+     "ref": "4:22",
+     "contiene": [
+      "Traspasada es la gloria de Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La gloria de Israel",
+    "La corona de Israel",
+    "La heredad de su marido",
+    "La bendición de su casa"
+   ]
+  },
+  {
+   "id": "1S04-D01",
+   "dif": "dificil",
+   "ref": "1 S 4:1",
+   "pregunta": "¿Junto a qué lugar acampó Israel para pelear contra los filisteos?",
+   "explicacion": "Israel había salido a encontrarlos en batalla.",
+   "verificar": [
+    {
+     "ref": "4:1",
+     "contiene": [
+      "acampó junto a Eben-ezer"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "eben ezer",
+    "ebenezer",
+    "junto a eben ezer",
+    "junto a ebenezer",
+    "en eben ezer",
+    "en ebenezer"
+   ],
+   "mostrar": "Eben-ezer"
+  },
+  {
+   "id": "1S04-D02",
+   "dif": "dificil",
+   "ref": "1 S 4:1",
+   "pregunta": "¿En qué lugar acamparon los filisteos para pelear contra Israel?",
+   "explicacion": "Desde allí presentaron la batalla.",
+   "verificar": [
+    {
+     "ref": "4:1",
+     "contiene": [
+      "los filisteos acamparon en Afec"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "en afec",
+    "afec"
+   ],
+   "mostrar": "En Afec"
+  },
+  {
+   "id": "1S04-D03",
+   "dif": "dificil",
+   "ref": "1 S 4:2",
+   "pregunta": "¿Cuántos hombres de Israel, más o menos, hirieron los filisteos en la primera batalla?",
+   "explicacion": "Ocurrió en el campo, antes de que trajeran el arca.",
+   "verificar": [
+    {
+     "ref": "4:2",
+     "contiene": [
+      "hirieron en la batalla en el campo como a cuatro mil hombres"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cuatro mil",
+    "Dos mil",
+    "Siete mil",
+    "Doce mil"
+   ]
+  },
+  {
+   "id": "1S04-D04",
+   "dif": "dificil",
+   "ref": "1 S 4:3",
+   "pregunta": "Tras la primera batalla, ¿quién decían en el campamento de Israel que los había herido delante de los filisteos?",
+   "explicacion": "Se preguntaban por qué lo había hecho.",
+   "verificar": [
+    {
+     "ref": "4:3",
+     "contiene": [
+      "¿Por qué nos ha herido hoy Jehová delante de los filisteos?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Jehová",
+    "Samuel",
+    "Un espíritu malo",
+    "El dios de los filisteos"
+   ]
+  },
+  {
+   "id": "1S04-D05",
+   "dif": "dificil",
+   "ref": "1 S 4:4",
+   "pregunta": "¿Entre quiénes moraba Jehová de los ejércitos, según se dice al hablar del arca del pacto?",
+   "explicacion": "Se dice cuando el pueblo manda traer el arca.",
+   "verificar": [
+    {
+     "ref": "4:4",
+     "contiene": [
+      "que moraba entre los querubines"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "entre los querubines",
+    "los querubines",
+    "querubines",
+    "entre querubines"
+   ],
+   "mostrar": "Entre los querubines"
+  },
+  {
+   "id": "1S04-D06",
+   "dif": "dificil",
+   "ref": "1 S 4:5",
+   "pregunta": "¿Qué tembló cuando el arca del pacto llegó al campamento de Israel?",
+   "explicacion": "Fue por el gran júbilo de Israel.",
+   "verificar": [
+    {
+     "ref": "4:5",
+     "contiene": [
+      "que la tierra tembló"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "la tierra",
+    "tierra"
+   ],
+   "mostrar": "La tierra"
+  },
+  {
+   "id": "1S04-D07",
+   "dif": "dificil",
+   "ref": "1 S 4:8",
+   "pregunta": "¿A qué país decían los filisteos que habían herido con toda plaga los dioses de Israel?",
+   "explicacion": "Hablaban de ellos como dioses poderosos.",
+   "verificar": [
+    {
+     "ref": "4:8",
+     "contiene": [
+      "los dioses que hirieron a Egipto con toda plaga"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "a egipto",
+    "egipto"
+   ],
+   "mostrar": "A Egipto"
+  },
+  {
+   "id": "1S04-D08",
+   "dif": "dificil",
+   "ref": "1 S 4:9",
+   "pregunta": "¿Qué querían evitar los filisteos al animarse unos a otros a pelear?",
+   "explicacion": "Los hebreos les habían servido a ellos.",
+   "verificar": [
+    {
+     "ref": "4:9",
+     "contiene": [
+      "para que no sirváis a los hebreos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Servir a los hebreos",
+    "Perder sus ganados",
+    "Pagar tributo de oro",
+    "Ser echados al mar"
+   ]
+  },
+  {
+   "id": "1S04-D09",
+   "dif": "dificil",
+   "ref": "1 S 4:12",
+   "pregunta": "¿Cuándo llegó a la ciudad de Elí el hombre que vino corriendo de la batalla?",
+   "explicacion": "Había escapado del combate.",
+   "verificar": [
+    {
+     "ref": "4:12",
+     "contiene": [
+      "llegó el mismo día a Silo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El mismo día",
+    "Al día siguiente",
+    "Al tercer día",
+    "A los siete días"
+   ]
+  },
+  {
+   "id": "1S04-D10",
+   "dif": "dificil",
+   "ref": "1 S 4:13",
+   "pregunta": "¿Junto a qué estaba Elí sentado, vigilando, cuando llegó el hombre de la batalla?",
+   "explicacion": "Esperaba con el corazón inquieto.",
+   "verificar": [
+    {
+     "ref": "4:13",
+     "contiene": [
+      "sentado en una silla vigilando junto al camino"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Junto al camino",
+    "Junto al altar",
+    "Junto al pozo",
+    "Junto al fuego"
+   ]
+  },
+  {
+   "id": "1S04-D11",
+   "dif": "dificil",
+   "ref": "1 S 4:13",
+   "pregunta": "¿Qué hizo toda la ciudad de Elí al recibir las nuevas de la batalla?",
+   "explicacion": "Elí oyó el estruendo y preguntó qué era.",
+   "verificar": [
+    {
+     "ref": "4:13",
+     "contiene": [
+      "dadas las nuevas, toda la ciudad gritó"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Gritó",
+    "Huyó",
+    "Ayunó",
+    "Se armó"
+   ]
+  },
+  {
+   "id": "1S04-D12",
+   "dif": "dificil",
+   "ref": "1 S 4:16",
+   "pregunta": "¿Cómo llamó Elí al hombre que le traía noticias de la batalla? (dos palabras)",
+   "explicacion": "Le preguntó qué había acontecido.",
+   "verificar": [
+    {
+     "ref": "4:16",
+     "contiene": [
+      "¿Qué ha acontecido, hijo mío?"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "hijo mio",
+    "mi hijo"
+   ],
+   "mostrar": "Hijo mío"
+  },
+  {
+   "id": "1S04-D13",
+   "dif": "dificil",
+   "ref": "1 S 4:18",
+   "pregunta": "¿Cuántos años había juzgado Elí a Israel?",
+   "explicacion": "Se dice al contar su muerte.",
+   "verificar": [
+    {
+     "ref": "4:18",
+     "contiene": [
+      "había juzgado a Israel cuarenta años"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cuarenta",
+    "40",
+    "cuarenta anos",
+    "40 anos"
+   ],
+   "mostrar": "Cuarenta"
+  },
+  {
+   "id": "1S04-D14",
+   "dif": "dificil",
+   "ref": "1 S 4:18",
+   "pregunta": "Además de viejo, ¿cómo era Elí cuando murió, según el texto?",
+   "explicacion": "El texto lo menciona al explicar su muerte.",
+   "verificar": [
+    {
+     "ref": "4:18",
+     "contiene": [
+      "era hombre viejo y pesado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Pesado",
+    "Cojo",
+    "Sordo",
+    "Encorvado"
+   ]
+  },
+  {
+   "id": "1S04-D15",
+   "dif": "dificil",
+   "ref": "1 S 4:19",
+   "pregunta": "¿De quién era mujer la nuera de Elí que estaba encinta?",
+   "explicacion": "Le vinieron los dolores de repente al oír las nuevas.",
+   "verificar": [
+    {
+     "ref": "4:19",
+     "contiene": [
+      "su nuera la mujer de Finees, que estaba encinta"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "de finees",
+    "finees"
+   ],
+   "mostrar": "De Finees"
+  },
+  {
+   "id": "1S04-D16",
+   "dif": "dificil",
+   "ref": "1 S 4:20",
+   "pregunta": "¿Qué hizo la nuera de Elí cuando las que estaban junto a ella le decían que no temiera?",
+   "explicacion": "Querían animarla porque había tenido un hijo.",
+   "verificar": [
+    {
+     "ref": "4:20",
+     "contiene": [
+      "ella no respondió, ni se dio por entendida"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No respondió ni se dio por entendida",
+    "Pidió ver a su suegro",
+    "Rasgó sus vestidos y lloró",
+    "Dio gracias a Jehová en voz alta"
+   ]
+  }
+ ]
+}

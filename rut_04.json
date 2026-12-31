@@ -1,0 +1,666 @@
+{
+ "libro": "Rut",
+ "nivel": "Rut 4",
+ "titulo": "El acuerdo de Booz",
+ "capitulos": [
+  4
+ ],
+ "preguntas": [
+  {
+   "id": "RT04-F01",
+   "dif": "facil",
+   "ref": "Rt 4:1",
+   "pregunta": "¿En qué lugar de la ciudad se sentó Booz para tratar el asunto?",
+   "explicacion": "Por allí pasó el hombre que buscaba.",
+   "verificar": [
+    {
+     "ref": "4:1",
+     "contiene": [
+      "Booz subió a la puerta y se sentó allí"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "puerta",
+    "la puerta",
+    "a la puerta",
+    "en la puerta",
+    "puerta de la ciudad",
+    "la puerta de la ciudad",
+    "a la puerta de la ciudad",
+    "en la puerta de la ciudad"
+   ],
+   "mostrar": "A la puerta"
+  },
+  {
+   "id": "RT04-F02",
+   "dif": "facil",
+   "ref": "Rt 4:2",
+   "pregunta": "¿Cuántos ancianos de la ciudad tomó Booz?",
+   "explicacion": "Les pidió que se sentaran.",
+   "verificar": [
+    {
+     "ref": "4:2",
+     "contiene": [
+      "tomó a diez varones de los ancianos de la ciudad"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "diez",
+    "10",
+    "diez ancianos",
+    "10 ancianos",
+    "diez varones"
+   ],
+   "mostrar": "Diez"
+  },
+  {
+   "id": "RT04-F03",
+   "dif": "facil",
+   "ref": "Rt 4:3",
+   "pregunta": "¿Qué vendía Noemí?",
+   "explicacion": "Booz se lo comunicó a otro pariente.",
+   "verificar": [
+    {
+     "ref": "4:3",
+     "contiene": [
+      "vende una parte de las tierras"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Una parte de las tierras",
+    "Una casa en la ciudad",
+    "Un rebaño de ovejas",
+    "Un depósito de trigo"
+   ]
+  },
+  {
+   "id": "RT04-F04",
+   "dif": "facil",
+   "ref": "Rt 4:4",
+   "pregunta": "¿Qué respondió al principio el pariente cuando Booz le habló de la venta?",
+   "explicacion": "Aún no había oído toda la propuesta.",
+   "verificar": [
+    {
+     "ref": "4:4",
+     "contiene": [
+      "Y él respondió: Yo redimiré"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que él redimiría",
+    "Que no podía redimir",
+    "Que redimiera Booz",
+    "Que lo pensaría un día"
+   ]
+  },
+  {
+   "id": "RT04-F05",
+   "dif": "facil",
+   "ref": "Rt 4:5",
+   "pregunta": "¿A quién debía tomar también quien hiciera la compra, según Booz?",
+   "explicacion": "Booz lo añadió después de la primera respuesta.",
+   "verificar": [
+    {
+     "ref": "4:5",
+     "contiene": [
+      "debes tomar también a Rut la moabita"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A Rut",
+    "A Noemí",
+    "A una criada",
+    "A una hija de Booz"
+   ]
+  },
+  {
+   "id": "RT04-F06",
+   "dif": "facil",
+   "ref": "Rt 4:7",
+   "pregunta": "¿Qué se quitaba uno en Israel para confirmar un negocio?",
+   "explicacion": "Luego se lo daba a su compañero.",
+   "verificar": [
+    {
+     "ref": "4:7",
+     "contiene": [
+      "el uno se quitaba el zapato y lo daba a su compañero"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "zapato",
+    "el zapato",
+    "un zapato",
+    "su zapato"
+   ],
+   "mostrar": "El zapato"
+  },
+  {
+   "id": "RT04-F07",
+   "dif": "facil",
+   "ref": "Rt 4:9",
+   "pregunta": "¿Qué eran aquel día los ancianos y todo el pueblo, según Booz?",
+   "explicacion": "Ellos mismos lo aceptaron.",
+   "verificar": [
+    {
+     "ref": "4:9",
+     "contiene": [
+      "Vosotros sois testigos hoy"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "testigos",
+    "sus testigos",
+    "los testigos"
+   ],
+   "mostrar": "Testigos"
+  },
+  {
+   "id": "RT04-F08",
+   "dif": "facil",
+   "ref": "Rt 4:10",
+   "pregunta": "¿De quién había sido mujer Rut antes?",
+   "explicacion": "Booz lo nombró ante todos.",
+   "verificar": [
+    {
+     "ref": "4:10",
+     "contiene": [
+      "Rut la moabita, mujer de Mahlón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "mahlon",
+    "de mahlon"
+   ],
+   "mostrar": "De Mahlón"
+  },
+  {
+   "id": "RT04-F09",
+   "dif": "facil",
+   "ref": "Rt 4:11",
+   "pregunta": "¿Como qué dos mujeres deseó el pueblo que fuera Rut?",
+   "explicacion": "El pueblo las recordó al dar su bendición.",
+   "verificar": [
+    {
+     "ref": "4:11",
+     "contiene": [
+      "como a Raquel y a Lea, las cuales edificaron la casa de Israel"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "raquel lea",
+    "raquel y lea",
+    "a raquel y a lea",
+    "como raquel y lea",
+    "como raquel y como lea"
+   ],
+   "mostrar": "Raquel y Lea",
+   "conjunto": true
+  },
+  {
+   "id": "RT04-F10",
+   "dif": "facil",
+   "ref": "Rt 4:13",
+   "pregunta": "Según el relato, ¿quién concedió a Rut tener un hijo?",
+   "explicacion": "Así lo dice el relato.",
+   "verificar": [
+    {
+     "ref": "4:13",
+     "contiene": [
+      "Jehová le dio que concibiese"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jehova",
+    "dios",
+    "jehova dios",
+    "el senor"
+   ],
+   "mostrar": "Jehová"
+  },
+  {
+   "id": "RT04-F11",
+   "dif": "facil",
+   "ref": "Rt 4:15",
+   "pregunta": "¿Más que cuántos hijos valía Rut para Noemí, según las mujeres?",
+   "explicacion": "También dijeron que Rut la amaba.",
+   "verificar": [
+    {
+     "ref": "4:15",
+     "contiene": [
+      "ella es de más valor para ti que siete hijos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "siete",
+    "7",
+    "siete hijos",
+    "7 hijos",
+    "que siete hijos",
+    "mas que siete hijos"
+   ],
+   "mostrar": "Siete"
+  },
+  {
+   "id": "RT04-F12",
+   "dif": "facil",
+   "ref": "Rt 4:16",
+   "pregunta": "¿Dónde puso Noemí al hijo de Rut?",
+   "explicacion": "Lo tomó con cariño y cuidó de él.",
+   "verificar": [
+    {
+     "ref": "4:16",
+     "contiene": [
+      "Noemí el hijo, lo puso en su regazo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "regazo",
+    "el regazo",
+    "su regazo",
+    "en su regazo",
+    "en el regazo"
+   ],
+   "mostrar": "En su regazo"
+  },
+  {
+   "id": "RT04-F13",
+   "dif": "facil",
+   "ref": "Rt 4:17",
+   "pregunta": "¿Qué nombre recibió el hijo de Rut?",
+   "explicacion": "Fue antepasado de un rey.",
+   "verificar": [
+    {
+     "ref": "4:17",
+     "contiene": [
+      "y lo llamaron Obed"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "obed"
+   ],
+   "mostrar": "Obed"
+  },
+  {
+   "id": "RT04-F14",
+   "dif": "facil",
+   "ref": "Rt 4:17",
+   "pregunta": "¿Quién fue el padre de David?",
+   "explicacion": "Era nieto de Booz.",
+   "verificar": [
+    {
+     "ref": "4:17",
+     "contiene": [
+      "Este es padre de Isaí, padre de David"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "isai"
+   ],
+   "mostrar": "Isaí"
+  },
+  {
+   "id": "RT04-D01",
+   "dif": "dificil",
+   "ref": "Rt 4:1",
+   "pregunta": "¿Cómo llamó Booz al pariente que pasaba?",
+   "explicacion": "El capítulo no da su nombre.",
+   "verificar": [
+    {
+     "ref": "4:1",
+     "contiene": [
+      "Eh, fulano, ven acá y siéntate"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "fulano",
+    "eh fulano"
+   ],
+   "mostrar": "Fulano"
+  },
+  {
+   "id": "RT04-D02",
+   "dif": "dificil",
+   "ref": "Rt 4:3",
+   "pregunta": "¿De qué tierra había vuelto Noemí, según dijo Booz?",
+   "explicacion": "Lo mencionó al empezar la negociación.",
+   "verificar": [
+    {
+     "ref": "4:3",
+     "contiene": [
+      "Noemí, que ha vuelto del campo de Moab"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "moab",
+    "de moab",
+    "campo de moab",
+    "del campo de moab",
+    "el campo de moab",
+    "los campos de moab",
+    "de los campos de moab"
+   ],
+   "mostrar": "De Moab"
+  },
+  {
+   "id": "RT04-D03",
+   "dif": "dificil",
+   "ref": "Rt 4:6",
+   "pregunta": "¿Qué temía dañar el pariente?",
+   "explicacion": "Por eso cambió de parecer.",
+   "verificar": [
+    {
+     "ref": "4:6",
+     "contiene": [
+      "no sea que dañe mi heredad"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "heredad",
+    "su heredad",
+    "la heredad",
+    "su propia heredad"
+   ],
+   "mostrar": "Su heredad"
+  },
+  {
+   "id": "RT04-D04",
+   "dif": "dificil",
+   "ref": "Rt 4:6",
+   "pregunta": "¿Qué ofreció el pariente a Booz que usara?",
+   "explicacion": "Le cedió el paso.",
+   "verificar": [
+    {
+     "ref": "4:6",
+     "contiene": [
+      "Redime tú, usando de mi derecho"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su derecho",
+    "Su nombre",
+    "Su dinero",
+    "Su casa"
+   ]
+  },
+  {
+   "id": "RT04-D05",
+   "dif": "dificil",
+   "ref": "Rt 4:9",
+   "pregunta": "¿Qué dos hombres nombró Booz, junto a Elimelec, al decir de quiénes era lo adquirido?",
+   "explicacion": "Todo lo adquirió de mano de Noemí.",
+   "verificar": [
+    {
+     "ref": "4:9",
+     "contiene": [
+      "todo lo que fue de Quelión y de Mahlón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "quelion mahlon",
+    "quelion y mahlon",
+    "de quelion y de mahlon"
+   ],
+   "mostrar": "Quelión y Mahlón",
+   "conjunto": true
+  },
+  {
+   "id": "RT04-D06",
+   "dif": "dificil",
+   "ref": "Rt 4:10",
+   "pregunta": "¿Qué no debía borrarse de entre sus hermanos, según Booz?",
+   "explicacion": "Era uno de los motivos de su decisión.",
+   "verificar": [
+    {
+     "ref": "4:10",
+     "contiene": [
+      "para que el nombre del muerto no se borre de entre sus hermanos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El nombre del muerto",
+    "La deuda de Noemí",
+    "El recuerdo de la siega",
+    "La señal de los ancianos"
+   ]
+  },
+  {
+   "id": "RT04-D07",
+   "dif": "dificil",
+   "ref": "Rt 4:11",
+   "pregunta": "¿Dónde deseó el pueblo que Booz fuera ilustre, además de tener renombre en Belén?",
+   "explicacion": "Formaba parte de la bendición del pueblo.",
+   "verificar": [
+    {
+     "ref": "4:11",
+     "contiene": [
+      "tú seas ilustre en Efrata"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "efrata",
+    "en efrata"
+   ],
+   "mostrar": "En Efrata"
+  },
+  {
+   "id": "RT04-D08",
+   "dif": "dificil",
+   "ref": "Rt 4:12",
+   "pregunta": "¿A la casa de qué hijo de Judá desearon que se pareciera la de Booz?",
+   "explicacion": "Su madre fue Tamar.",
+   "verificar": [
+    {
+     "ref": "4:12",
+     "contiene": [
+      "sea tu casa como la casa de Fares, el que Tamar dio a luz a Judá"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "fares",
+    "a la de fares",
+    "la de fares",
+    "de fares",
+    "a la casa de fares",
+    "la casa de fares"
+   ],
+   "mostrar": "Fares"
+  },
+  {
+   "id": "RT04-D09",
+   "dif": "dificil",
+   "ref": "Rt 4:14",
+   "pregunta": "¿Dónde sería celebrado el nombre del pariente de Noemí, según las mujeres?",
+   "explicacion": "Las mujeres alababan a Jehová.",
+   "verificar": [
+    {
+     "ref": "4:14",
+     "contiene": [
+      "cuyo nombre será celebrado en Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En Israel",
+    "En Moab",
+    "En Egipto",
+    "En Jerusalén"
+   ]
+  },
+  {
+   "id": "RT04-D10",
+   "dif": "dificil",
+   "ref": "Rt 4:15",
+   "pregunta": "¿De qué sería restaurador el niño para Noemí?",
+   "explicacion": "Se lo dijeron las mujeres.",
+   "verificar": [
+    {
+     "ref": "4:15",
+     "contiene": [
+      "el cual será restaurador de tu alma"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De su alma",
+    "De su casa",
+    "De sus campos",
+    "De su salud"
+   ]
+  },
+  {
+   "id": "RT04-D11",
+   "dif": "dificil",
+   "ref": "Rt 4:15",
+   "pregunta": "¿Qué sustentaría el niño, según dijeron las mujeres a Noemí?",
+   "explicacion": "Era una esperanza para el futuro.",
+   "verificar": [
+    {
+     "ref": "4:15",
+     "contiene": [
+      "y sustentará tu vejez"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "vejez",
+    "su vejez",
+    "la vejez",
+    "la vejez de noemi"
+   ],
+   "mostrar": "Su vejez"
+  },
+  {
+   "id": "RT04-D12",
+   "dif": "dificil",
+   "ref": "Rt 4:16",
+   "pregunta": "¿Qué fue Noemí para el niño?",
+   "explicacion": "Se ocupó de él.",
+   "verificar": [
+    {
+     "ref": "4:16",
+     "contiene": [
+      "lo puso en su regazo, y fue su aya"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "aya",
+    "su aya",
+    "el aya",
+    "la aya"
+   ],
+   "mostrar": "Su aya"
+  },
+  {
+   "id": "RT04-D13",
+   "dif": "dificil",
+   "ref": "Rt 4:17",
+   "pregunta": "¿Quiénes dieron nombre al niño?",
+   "explicacion": "Celebraban lo que le había sucedido a Noemí.",
+   "verificar": [
+    {
+     "ref": "4:17",
+     "contiene": [
+      "Y le dieron nombre las vecinas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las vecinas",
+    "Los ancianos",
+    "Las parteras",
+    "Los hermanos de Booz"
+   ]
+  },
+  {
+   "id": "RT04-D14",
+   "dif": "dificil",
+   "ref": "Rt 4:20",
+   "pregunta": "En la genealogía final del libro de Rut, ¿a quién engendró Aminadab?",
+   "explicacion": "Él fue el siguiente en la lista.",
+   "verificar": [
+    {
+     "ref": "4:20",
+     "contiene": [
+      "Aminadab engendró a Naasón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "naason",
+    "a naason"
+   ],
+   "mostrar": "Naasón"
+  },
+  {
+   "id": "RT04-D15",
+   "dif": "dificil",
+   "ref": "Rt 4:21",
+   "pregunta": "En la genealogía final del libro de Rut, ¿quién engendró a Booz?",
+   "explicacion": "Aparece una generación antes que Booz.",
+   "verificar": [
+    {
+     "ref": "4:21",
+     "contiene": [
+      "Salmón engendró a Booz"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "salmon"
+   ],
+   "mostrar": "Salmón"
+  }
+ ]
+}

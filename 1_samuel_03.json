@@ -1,0 +1,687 @@
+{
+ "libro": "1 Samuel",
+ "nivel": "1 Samuel 3",
+ "titulo": "Jehová llama a Samuel",
+ "capitulos": [
+  3
+ ],
+ "preguntas": [
+  {
+   "id": "1S03-F01",
+   "dif": "facil",
+   "ref": "1 S 3:1",
+   "pregunta": "¿Qué escaseaba en los días en que el joven Samuel ministraba?",
+   "explicacion": "Samuel ministraba entonces en presencia de Elí.",
+   "verificar": [
+    {
+     "ref": "3:1",
+     "contiene": [
+      "la palabra de Jehová escaseaba en aquellos días"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La palabra de Jehová",
+    "El trigo de los campos",
+    "La lluvia del cielo",
+    "El aceite de la unción"
+   ]
+  },
+  {
+   "id": "1S03-F02",
+   "dif": "facil",
+   "ref": "1 S 3:2",
+   "pregunta": "¿Qué les pasaba a los ojos de Elí en los días en que Samuel fue llamado?",
+   "explicacion": "Ya no podía ver.",
+   "verificar": [
+    {
+     "ref": "3:2",
+     "contiene": [
+      "sus ojos comenzaban a oscurecerse de modo que no podía ver"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Comenzaban a oscurecerse",
+    "Se llenaban de lágrimas",
+    "Le ardían como fuego",
+    "Se le cerraban de sueño"
+   ]
+  },
+  {
+   "id": "1S03-F03",
+   "dif": "facil",
+   "ref": "1 S 3:3",
+   "pregunta": "¿Dónde estaba durmiendo Samuel cuando Jehová lo llamó?",
+   "explicacion": "Era de noche y Elí estaba en otro lugar.",
+   "verificar": [
+    {
+     "ref": "3:3",
+     "contiene": [
+      "Samuel estaba durmiendo en el templo de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el templo de Jehová",
+    "En la casa de sus padres",
+    "Junto a la cama de Elí",
+    "En una tienda del campamento"
+   ]
+  },
+  {
+   "id": "1S03-F04",
+   "dif": "facil",
+   "ref": "1 S 3:3",
+   "pregunta": "¿Qué había en el lugar donde dormía Samuel cuando Jehová lo llamó?",
+   "explicacion": "Allí servía el joven Samuel.",
+   "verificar": [
+    {
+     "ref": "3:3",
+     "contiene": [
+      "donde estaba el arca de Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El arca de Dios",
+    "El trono del rey",
+    "La serpiente de bronce",
+    "La espada de Elí"
+   ]
+  },
+  {
+   "id": "1S03-F05",
+   "dif": "facil",
+   "ref": "1 S 3:4",
+   "pregunta": "¿Qué respondió Samuel la primera vez que Jehová lo llamó? (dos palabras)",
+   "explicacion": "Creyó que lo llamaba Elí.",
+   "verificar": [
+    {
+     "ref": "3:4",
+     "contiene": [
+      "Jehová llamó a Samuel; y él respondió: Heme aquí"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "heme aqui"
+   ],
+   "mostrar": "Heme aquí"
+  },
+  {
+   "id": "1S03-F06",
+   "dif": "facil",
+   "ref": "1 S 3:5",
+   "pregunta": "¿Qué le mandó Elí a Samuel cuando acudió a él tras la primera llamada?",
+   "explicacion": "Elí no lo había llamado.",
+   "verificar": [
+    {
+     "ref": "3:5",
+     "contiene": [
+      "Yo no he llamado; vuelve y acuéstate"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que volviera y se acostara",
+    "Que se quedara a su lado",
+    "Que saliera a mirar fuera",
+    "Que fuera a buscar a sus hijos"
+   ]
+  },
+  {
+   "id": "1S03-F07",
+   "dif": "facil",
+   "ref": "1 S 3:8",
+   "pregunta": "¿En cuál de las llamadas a Samuel entendió Elí que era Jehová quien llamaba?",
+   "explicacion": "Entonces le explicó a Samuel qué debía hacer.",
+   "verificar": [
+    {
+     "ref": "3:8",
+     "contiene": [
+      "Jehová, pues, llamó la tercera vez a Samuel",
+      "Entonces entendió Elí que Jehová llamaba al joven"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "en la tercera",
+    "la tercera",
+    "tercera",
+    "a la tercera",
+    "3",
+    "tres",
+    "la tercera vez",
+    "tercera vez",
+    "en la tercera llamada",
+    "la tercera llamada",
+    "tercera llamada",
+    "en la tercera vez",
+    "a la tercera vez"
+   ],
+   "mostrar": "En la tercera"
+  },
+  {
+   "id": "1S03-F08",
+   "dif": "facil",
+   "ref": "1 S 3:9",
+   "pregunta": "¿Qué debía decir Samuel si volvía a ser llamado, según le enseñó Elí?",
+   "explicacion": "Samuel se fue y se acostó en su lugar.",
+   "verificar": [
+    {
+     "ref": "3:9",
+     "contiene": [
+      "Habla, Jehová, porque tu siervo oye"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Habla, Jehová, porque tu siervo oye",
+    "Aquí estoy, Jehová, envíame a mí",
+    "Jehová, ten misericordia de tu siervo",
+    "Dime, Jehová, cuál es tu nombre"
+   ]
+  },
+  {
+   "id": "1S03-F09",
+   "dif": "facil",
+   "ref": "1 S 3:13",
+   "pregunta": "¿Qué habían hecho los hijos de Elí, según dijo Jehová a Samuel?",
+   "explicacion": "Por esa iniquidad Jehová juzgaría la casa de Elí.",
+   "verificar": [
+    {
+     "ref": "3:13",
+     "contiene": [
+      "sus hijos han blasfemado a Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Habían blasfemado a Dios",
+    "Habían matado a un profeta",
+    "Habían adorado a Baal",
+    "Habían vendido el efod"
+   ]
+  },
+  {
+   "id": "1S03-F10",
+   "dif": "facil",
+   "ref": "1 S 3:15",
+   "pregunta": "¿Hasta cuándo estuvo acostado Samuel después de oír el mensaje sobre la casa de Elí?",
+   "explicacion": "Después volvió a sus tareas en la casa de Jehová.",
+   "verificar": [
+    {
+     "ref": "3:15",
+     "contiene": [
+      "Samuel estuvo acostado hasta la mañana"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "hasta la manana",
+    "la manana",
+    "manana",
+    "por la manana"
+   ],
+   "mostrar": "Hasta la mañana"
+  },
+  {
+   "id": "1S03-F11",
+   "dif": "facil",
+   "ref": "1 S 3:15",
+   "pregunta": "¿A quién temía Samuel descubrir lo que Jehová le había dicho?",
+   "explicacion": "El mensaje trataba de su casa.",
+   "verificar": [
+    {
+     "ref": "3:15",
+     "contiene": [
+      "Samuel temía descubrir la visión a Elí"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A Elí",
+    "A su madre",
+    "Al pueblo",
+    "A los sacerdotes"
+   ]
+  },
+  {
+   "id": "1S03-F12",
+   "dif": "facil",
+   "ref": "1 S 3:17",
+   "pregunta": "¿Qué rogó Elí a Samuel al preguntarle por lo que Jehová le había hablado?",
+   "explicacion": "Le habló con mucha seriedad.",
+   "verificar": [
+    {
+     "ref": "3:17",
+     "contiene": [
+      "Te ruego que no me la encubras"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que no se lo encubriera",
+    "Que no lo repitiera a nadie",
+    "Que no lo olvidara nunca",
+    "Que no se lo creyera"
+   ]
+  },
+  {
+   "id": "1S03-F13",
+   "dif": "facil",
+   "ref": "1 S 3:18",
+   "pregunta": "¿Qué dijo Elí al conocer el mensaje de Jehová sobre su casa?",
+   "explicacion": "Lo dijo al terminar de escuchar a Samuel.",
+   "verificar": [
+    {
+     "ref": "3:18",
+     "contiene": [
+      "Jehová es; haga lo que bien le pareciere"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que Jehová hiciera lo que bien le pareciera",
+    "Que Jehová tuviera misericordia de sus hijos",
+    "Que Jehová lo dejara morir en paz",
+    "Que Jehová volviera a hablar con Samuel"
+   ]
+  },
+  {
+   "id": "1S03-F14",
+   "dif": "facil",
+   "ref": "1 S 3:19",
+   "pregunta": "¿Qué cosa de Samuel no dejó Jehová caer a tierra?",
+   "explicacion": "Samuel creció y Jehová estaba con él.",
+   "verificar": [
+    {
+     "ref": "3:19",
+     "contiene": [
+      "no dejó caer a tierra ninguna de sus palabras"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ninguna de sus palabras",
+    "Ninguna de sus lágrimas",
+    "Ninguna de sus ofrendas",
+    "Ninguno de sus cabellos"
+   ]
+  },
+  {
+   "id": "1S03-F15",
+   "dif": "facil",
+   "ref": "1 S 3:20",
+   "pregunta": "¿Qué conoció todo Israel que era Samuel?",
+   "explicacion": "Lo supo el país entero.",
+   "verificar": [
+    {
+     "ref": "3:20",
+     "contiene": [
+      "conoció que Samuel era fiel profeta de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Fiel profeta de Jehová",
+    "Heredero de la casa de Elí",
+    "Capitán del ejército",
+    "Rey escogido por Dios"
+   ]
+  },
+  {
+   "id": "1S03-F16",
+   "dif": "facil",
+   "ref": "1 S 3:21",
+   "pregunta": "¿En qué lugar volvió a aparecer Jehová después de llamar a Samuel?",
+   "explicacion": "Allí se manifestó a Samuel.",
+   "verificar": [
+    {
+     "ref": "3:21",
+     "contiene": [
+      "Jehová volvió a aparecer en Silo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "en silo",
+    "silo"
+   ],
+   "mostrar": "En Silo"
+  },
+  {
+   "id": "1S03-D01",
+   "dif": "dificil",
+   "ref": "1 S 3:1",
+   "pregunta": "¿Qué no había con frecuencia en los días en que Samuel ministraba ante Elí?",
+   "explicacion": "Así eran aquellos días.",
+   "verificar": [
+    {
+     "ref": "3:1",
+     "contiene": [
+      "no había visión con frecuencia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Visión",
+    "Sacrificio",
+    "Paz",
+    "Cosecha"
+   ]
+  },
+  {
+   "id": "1S03-D02",
+   "dif": "dificil",
+   "ref": "1 S 3:2",
+   "pregunta": "¿Dónde estaba acostado Elí cuando Jehová llamó a Samuel?",
+   "explicacion": "Samuel tuvo que ir hasta él.",
+   "verificar": [
+    {
+     "ref": "3:2",
+     "contiene": [
+      "estando Elí acostado en su aposento"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En su aposento",
+    "Junto al altar",
+    "A la puerta de la ciudad",
+    "En casa de sus hijos"
+   ]
+  },
+  {
+   "id": "1S03-D03",
+   "dif": "dificil",
+   "ref": "1 S 3:3",
+   "pregunta": "¿Qué no se había apagado aún cuando Jehová llamó a Samuel la primera vez?",
+   "explicacion": "Samuel estaba durmiendo en ese momento.",
+   "verificar": [
+    {
+     "ref": "3:3",
+     "contiene": [
+      "antes que la lámpara de Dios fuese apagada"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "la lampara de dios",
+    "lampara de dios",
+    "la lampara",
+    "lampara",
+    "la lampara de jehova",
+    "lampara de jehova"
+   ],
+   "mostrar": "La lámpara de Dios"
+  },
+  {
+   "id": "1S03-D04",
+   "dif": "dificil",
+   "ref": "1 S 3:5",
+   "pregunta": "¿Cómo fue Samuel hasta Elí después de la primera llamada?",
+   "explicacion": "Acudió luego, sin tardar.",
+   "verificar": [
+    {
+     "ref": "3:5",
+     "contiene": [
+      "Y corriendo luego a Elí"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Corriendo",
+    "Llorando",
+    "Temblando",
+    "Cantando"
+   ]
+  },
+  {
+   "id": "1S03-D05",
+   "dif": "dificil",
+   "ref": "1 S 3:6",
+   "pregunta": "¿Cómo llamó Elí a Samuel al contestarle tras la segunda llamada? (dos palabras)",
+   "explicacion": "Le dijo otra vez que él no lo había llamado.",
+   "verificar": [
+    {
+     "ref": "3:6",
+     "contiene": [
+      "Hijo mío, yo no he llamado"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "hijo mio",
+    "mi hijo"
+   ],
+   "mostrar": "Hijo mío"
+  },
+  {
+   "id": "1S03-D06",
+   "dif": "dificil",
+   "ref": "1 S 3:7",
+   "pregunta": "¿Qué se dice de Samuel entre la segunda y la tercera llamada?",
+   "explicacion": "La palabra de Jehová tampoco le había sido revelada.",
+   "verificar": [
+    {
+     "ref": "3:7",
+     "contiene": [
+      "Samuel no había conocido aún a Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que no había conocido aún a Jehová",
+    "Que no había cumplido aún doce años",
+    "Que no había ofrecido aún sacrificio",
+    "Que no había visto aún a sus hermanos"
+   ]
+  },
+  {
+   "id": "1S03-D07",
+   "dif": "dificil",
+   "ref": "1 S 3:10",
+   "pregunta": "¿Cuántas veces seguidas dijo Jehová el nombre de Samuel cuando vino y se paró?",
+   "explicacion": "Samuel contestó como Elí le había enseñado.",
+   "verificar": [
+    {
+     "ref": "3:10",
+     "contiene": [
+      "llamó como las otras veces: ¡Samuel, Samuel!"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "dos",
+    "2",
+    "dos veces",
+    "2 veces"
+   ],
+   "mostrar": "Dos"
+  },
+  {
+   "id": "1S03-D08",
+   "dif": "dificil",
+   "ref": "1 S 3:11",
+   "pregunta": "¿Qué le pasaría a quien oyera lo que Jehová iba a hacer en Israel?",
+   "explicacion": "Así comenzó Jehová su mensaje a Samuel.",
+   "verificar": [
+    {
+     "ref": "3:11",
+     "contiene": [
+      "a quien la oyere, le retiñirán ambos oídos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Le retiñirían ambos oídos",
+    "Le temblarían las rodillas",
+    "Se le pegaría la lengua",
+    "Se le caerían las manos"
+   ]
+  },
+  {
+   "id": "1S03-D09",
+   "dif": "dificil",
+   "ref": "1 S 3:12",
+   "pregunta": "¿Cómo dijo Jehová a Samuel que cumpliría lo que había dicho sobre la casa de Elí?",
+   "explicacion": "Cumpliría contra Elí todas aquellas cosas.",
+   "verificar": [
+    {
+     "ref": "3:12",
+     "contiene": [
+      "desde el principio hasta el fin"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Desde el principio hasta el fin",
+    "Poco a poco, año tras año",
+    "Después de siete años",
+    "Cuando Samuel fuera anciano"
+   ]
+  },
+  {
+   "id": "1S03-D10",
+   "dif": "dificil",
+   "ref": "1 S 3:13",
+   "pregunta": "¿Qué reprochó Jehová a Elí respecto al pecado de sus hijos?",
+   "explicacion": "Elí sabía de aquella iniquidad.",
+   "verificar": [
+    {
+     "ref": "3:13",
+     "contiene": [
+      "él no los ha estorbado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que no los había estorbado",
+    "Que no había orado por ellos",
+    "Que los había imitado",
+    "Que los había acusado en falso"
+   ]
+  },
+  {
+   "id": "1S03-D11",
+   "dif": "dificil",
+   "ref": "1 S 3:13",
+   "pregunta": "¿Por cuánto tiempo dijo Jehová que juzgaría la casa de Elí?",
+   "explicacion": "Lo dijo por la iniquidad que Elí conocía.",
+   "verificar": [
+    {
+     "ref": "3:13",
+     "contiene": [
+      "yo juzgaré su casa para siempre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para siempre",
+    "Por cuarenta años",
+    "Por siete generaciones",
+    "Hasta la muerte de Elí"
+   ]
+  },
+  {
+   "id": "1S03-D12",
+   "dif": "dificil",
+   "ref": "1 S 3:14",
+   "pregunta": "¿Con qué dos cosas no sería expiada la iniquidad de la casa de Elí?",
+   "explicacion": "Jehová lo juró a la casa de Elí.",
+   "verificar": [
+    {
+     "ref": "3:14",
+     "contiene": [
+      "ni con sacrificios ni con ofrendas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sacrificios ofrendas",
+    "sacrificios y ofrendas",
+    "sacrificio ofrenda",
+    "sacrificio y ofrenda",
+    "con sacrificios ofrendas",
+    "con sacrificios y ofrendas",
+    "con sacrificios ni con ofrendas",
+    "sacrificios ni ofrendas"
+   ],
+   "mostrar": "Sacrificios y ofrendas",
+   "conjunto": true
+  },
+  {
+   "id": "1S03-D13",
+   "dif": "dificil",
+   "ref": "1 S 3:15",
+   "pregunta": "¿Qué abrió Samuel al levantarse, después de oír el mensaje de Jehová?",
+   "explicacion": "Aún no había contado a nadie lo sucedido.",
+   "verificar": [
+    {
+     "ref": "3:15",
+     "contiene": [
+      "abrió las puertas de la casa de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las puertas de la casa de Jehová",
+    "Las puertas de la ciudad",
+    "Los graneros de Elí",
+    "Los rollos de la ley"
+   ]
+  },
+  {
+   "id": "1S03-D14",
+   "dif": "dificil",
+   "ref": "1 S 3:20",
+   "pregunta": "¿Desde Dan hasta qué lugar conoció todo Israel lo que era Samuel?",
+   "explicacion": "Con esos dos lugares se nombra a todo Israel.",
+   "verificar": [
+    {
+     "ref": "3:20",
+     "contiene": [
+      "todo Israel, desde Dan hasta Beerseba"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "beerseba",
+    "hasta beerseba"
+   ],
+   "mostrar": "Beerseba"
+  }
+ ]
+}

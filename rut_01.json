@@ -1,0 +1,797 @@
+{
+ "libro": "Rut",
+ "nivel": "Rut 1",
+ "titulo": "Una familia en tierra ajena",
+ "capitulos": [
+  1
+ ],
+ "preguntas": [
+  {
+   "id": "RT01-F01",
+   "dif": "facil",
+   "ref": "Rt 1:1",
+   "pregunta": "¿Quiénes gobernaban en los días en que comienza la historia de Rut?",
+   "explicacion": "Con ese dato se abre el libro.",
+   "verificar": [
+    {
+     "ref": "1:1",
+     "contiene": [
+      "en los días que gobernaban los jueces"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "los jueces",
+    "jueces"
+   ],
+   "mostrar": "Los jueces"
+  },
+  {
+   "id": "RT01-F02",
+   "dif": "facil",
+   "ref": "Rt 1:1",
+   "pregunta": "¿Qué hubo en la tierra cuando la familia de Noemí se marchó a otro lugar?",
+   "explicacion": "La familia era de cuatro personas.",
+   "verificar": [
+    {
+     "ref": "1:1",
+     "contiene": [
+      "gobernaban los jueces, que hubo hambre en la tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hambre",
+    "Guerra",
+    "Peste",
+    "Un terremoto"
+   ]
+  },
+  {
+   "id": "RT01-F03",
+   "dif": "facil",
+   "ref": "Rt 1:1",
+   "pregunta": "¿A qué tierra extranjera se fue a morar la familia de Noemí?",
+   "explicacion": "Se quedaron allí varios años.",
+   "verificar": [
+    {
+     "ref": "1:1",
+     "contiene": [
+      "fue a morar en los campos de Moab"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "moab",
+    "a moab",
+    "los campos de moab",
+    "a los campos de moab",
+    "campos de moab",
+    "en moab",
+    "en los campos de moab",
+    "la tierra de moab",
+    "tierra de moab",
+    "el campo de moab"
+   ],
+   "mostrar": "Moab"
+  },
+  {
+   "id": "RT01-F04",
+   "dif": "facil",
+   "ref": "Rt 1:2",
+   "pregunta": "¿Cómo se llamaba el marido de Noemí?",
+   "explicacion": "Era padre de dos hijos.",
+   "verificar": [
+    {
+     "ref": "1:2",
+     "contiene": [
+      "El nombre de aquel varón era Elimelec, y el de su mujer, Noemí"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "elimelec"
+   ],
+   "mostrar": "Elimelec"
+  },
+  {
+   "id": "RT01-F05",
+   "dif": "facil",
+   "ref": "Rt 1:5",
+   "pregunta": "¿De quiénes quedó desamparada Noemí en tierra extranjera?",
+   "explicacion": "Le quedaron las nueras.",
+   "verificar": [
+    {
+     "ref": "1:5",
+     "contiene": [
+      "quedando así la mujer desamparada de sus dos hijos y de su marido"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De su marido y sus dos hijos",
+    "De sus padres y sus hermanos",
+    "De sus dos nueras y sus nietos",
+    "De sus siervos y sus amigos"
+   ]
+  },
+  {
+   "id": "RT01-F06",
+   "dif": "facil",
+   "ref": "Rt 1:8",
+   "pregunta": "Al despedirse, ¿adónde dijo Noemí a sus nueras que se volviera cada una?",
+   "explicacion": "Se lo dijo cuando ya iban de camino.",
+   "verificar": [
+    {
+     "ref": "1:8",
+     "contiene": [
+      "Andad, volveos cada una a la casa de su madre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A casa de su madre",
+    "A casa de su hermano",
+    "A casa de un sacerdote",
+    "A casa de un pariente rico"
+   ]
+  },
+  {
+   "id": "RT01-F07",
+   "dif": "facil",
+   "ref": "Rt 1:9",
+   "pregunta": "¿Qué hizo Noemí con sus nueras después de desearles el bien?",
+   "explicacion": "Fue un momento de mucha emoción.",
+   "verificar": [
+    {
+     "ref": "1:9",
+     "contiene": [
+      "Luego las besó, y ellas alzaron su voz y lloraron"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las besó",
+    "Les repartió sus bienes",
+    "Les lavó los pies",
+    "Les cambió el nombre"
+   ]
+  },
+  {
+   "id": "RT01-F08",
+   "dif": "facil",
+   "ref": "Rt 1:10",
+   "pregunta": "¿Qué respondieron al principio las dos nueras cuando Noemí les dijo que se volvieran?",
+   "explicacion": "Noemí volvió a insistirles.",
+   "verificar": [
+    {
+     "ref": "1:10",
+     "contiene": [
+      "Ciertamente nosotras iremos contigo a tu pueblo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que irían con ella a su pueblo",
+    "Que se quedarían a vivir solas",
+    "Que buscarían otra suegra",
+    "Que esperarían un año más"
+   ]
+  },
+  {
+   "id": "RT01-F09",
+   "dif": "facil",
+   "ref": "Rt 1:12",
+   "pregunta": "¿Por qué dijo Noemí que ya no podía tener marido?",
+   "explicacion": "Es uno de sus argumentos ante las nueras.",
+   "verificar": [
+    {
+     "ref": "1:12",
+     "contiene": [
+      "porque yo ya soy vieja para tener marido"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque era vieja",
+    "Porque estaba enferma",
+    "Porque era pobre",
+    "Porque había hecho un voto"
+   ]
+  },
+  {
+   "id": "RT01-F10",
+   "dif": "facil",
+   "ref": "Rt 1:14",
+   "pregunta": "¿Qué nuera se despidió de Noemí y volvió a su pueblo?",
+   "explicacion": "La otra nuera no quiso dejarla.",
+   "verificar": [
+    {
+     "ref": "1:14",
+     "contiene": [
+      "y Orfa besó a su suegra, mas Rut se quedó con ella"
+     ]
+    },
+    {
+     "ref": "1:15",
+     "contiene": [
+      "He aquí tu cuñada se ha vuelto a su pueblo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "orfa"
+   ],
+   "mostrar": "Orfa"
+  },
+  {
+   "id": "RT01-F11",
+   "dif": "facil",
+   "ref": "Rt 1:16",
+   "pregunta": "¿Adónde dijo Rut a Noemí que iría?",
+   "explicacion": "Le pidió que no le rogara dejarla.",
+   "verificar": [
+    {
+     "ref": "1:16",
+     "contiene": [
+      "porque a dondequiera que tú fueres, iré yo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A dondequiera que ella fuese",
+    "A la tumba de su marido",
+    "A la ciudad más cercana",
+    "Al campo de sus padres"
+   ]
+  },
+  {
+   "id": "RT01-F12",
+   "dif": "facil",
+   "ref": "Rt 1:16",
+   "pregunta": "¿Qué dijo Rut a Noemí acerca del Dios de ésta?",
+   "explicacion": "También haría suyo el pueblo de su suegra.",
+   "verificar": [
+    {
+     "ref": "1:16",
+     "contiene": [
+      "Tu pueblo será mi pueblo, y tu Dios mi Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que sería también su Dios",
+    "Que no lo conocía aún",
+    "Que la había castigado",
+    "Que lo temían en su tierra"
+   ]
+  },
+  {
+   "id": "RT01-F13",
+   "dif": "facil",
+   "ref": "Rt 1:17",
+   "pregunta": "¿Qué era lo único que separaría a Rut de Noemí, según dijo Rut?",
+   "explicacion": "Lo afirmó con un juramento.",
+   "verificar": [
+    {
+     "ref": "1:17",
+     "contiene": [
+      "sólo la muerte hará separación entre nosotras dos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "la muerte",
+    "muerte",
+    "solo la muerte"
+   ],
+   "mostrar": "La muerte"
+  },
+  {
+   "id": "RT01-F14",
+   "dif": "facil",
+   "ref": "Rt 1:19",
+   "pregunta": "¿A qué ciudad llegaron Noemí y Rut al final de su viaje?",
+   "explicacion": "Noemí ya era conocida allí.",
+   "verificar": [
+    {
+     "ref": "1:19",
+     "contiene": [
+      "Anduvieron, pues, ellas dos hasta que llegaron a Belén"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "belen",
+    "a belen",
+    "belen de juda",
+    "a belen de juda"
+   ],
+   "mostrar": "Belén"
+  },
+  {
+   "id": "RT01-F15",
+   "dif": "facil",
+   "ref": "Rt 1:19",
+   "pregunta": "¿Cómo reaccionó la ciudad cuando entraron en ella Noemí y Rut?",
+   "explicacion": "La gente hablaba de su llegada.",
+   "verificar": [
+    {
+     "ref": "1:19",
+     "contiene": [
+      "toda la ciudad se conmovió por causa de ellas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se conmovió por ellas",
+    "Cerró sus puertas",
+    "Se burló de ellas",
+    "Les ofreció un banquete"
+   ]
+  },
+  {
+   "id": "RT01-F16",
+   "dif": "facil",
+   "ref": "Rt 1:20",
+   "pregunta": "¿Con qué nuevo nombre pidió Noemí que la llamaran?",
+   "explicacion": "Explicó el motivo a la gente de la ciudad.",
+   "verificar": [
+    {
+     "ref": "1:20",
+     "contiene": [
+      "No me llaméis Noemí, sino llamadme Mara"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "mara"
+   ],
+   "mostrar": "Mara"
+  },
+  {
+   "id": "RT01-F17",
+   "dif": "facil",
+   "ref": "Rt 1:21",
+   "pregunta": "¿Cómo dijo Noemí que Jehová la había hecho volver?",
+   "explicacion": "Comparaba su vuelta con su partida.",
+   "verificar": [
+    {
+     "ref": "1:21",
+     "contiene": [
+      "pero Jehová me ha vuelto con las manos vacías"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con las manos vacías",
+    "Con el rostro cubierto",
+    "Con los pies heridos",
+    "Con el corazón alegre"
+   ]
+  },
+  {
+   "id": "RT01-F18",
+   "dif": "facil",
+   "ref": "Rt 1:22",
+   "pregunta": "¿La siega de qué cereal comenzaba cuando llegaron Noemí y Rut?",
+   "explicacion": "Con ese dato termina el capítulo.",
+   "verificar": [
+    {
+     "ref": "1:22",
+     "contiene": [
+      "llegaron a Belén al comienzo de la siega de la cebada"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cebada",
+    "la cebada",
+    "de cebada",
+    "de la cebada",
+    "la de la cebada",
+    "la de cebada"
+   ],
+   "mostrar": "La cebada"
+  },
+  {
+   "id": "RT01-D01",
+   "dif": "dificil",
+   "ref": "Rt 1:2",
+   "pregunta": "¿Cómo se llamaban los dos hijos de Noemí?",
+   "explicacion": "Los dos se casaron en tierra extranjera.",
+   "verificar": [
+    {
+     "ref": "1:2",
+     "contiene": [
+      "los nombres de sus hijos eran Mahlón y Quelión"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "mahlon quelion",
+    "mahlon y quelion"
+   ],
+   "mostrar": "Mahlón y Quelión",
+   "conjunto": true
+  },
+  {
+   "id": "RT01-D02",
+   "dif": "dificil",
+   "ref": "Rt 1:2",
+   "pregunta": "¿Con qué nombre se designa a los miembros de la familia de Noemí por su origen?",
+   "explicacion": "Es un detalle de la presentación de la familia.",
+   "verificar": [
+    {
+     "ref": "1:2",
+     "contiene": [
+      "Mahlón y Quelión, efrateos de Belén de Judá"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Efrateos",
+    "Benjamitas",
+    "Gabaonitas",
+    "Recabitas"
+   ]
+  },
+  {
+   "id": "RT01-D03",
+   "dif": "dificil",
+   "ref": "Rt 1:3",
+   "pregunta": "¿Quién murió primero en la familia de Noemí?",
+   "explicacion": "Ella siguió viviendo allí con el resto.",
+   "verificar": [
+    {
+     "ref": "1:3",
+     "contiene": [
+      "Y murió Elimelec, marido de Noemí, y quedó ella con sus dos hijos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su marido",
+    "Su hijo mayor",
+    "Su hijo menor",
+    "Una de sus nueras"
+   ]
+  },
+  {
+   "id": "RT01-D04",
+   "dif": "dificil",
+   "ref": "Rt 1:4",
+   "pregunta": "¿Unos cuántos años habitó en tierra extranjera la familia de Noemí?",
+   "explicacion": "Después murieron los dos hijos.",
+   "verificar": [
+    {
+     "ref": "1:4",
+     "contiene": [
+      "y habitaron allí unos diez años"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "10",
+    "diez",
+    "diez anos",
+    "10 anos",
+    "unos diez",
+    "unos diez anos",
+    "unos 10",
+    "unos 10 anos"
+   ],
+   "mostrar": "Unos diez años"
+  },
+  {
+   "id": "RT01-D05",
+   "dif": "dificil",
+   "ref": "Rt 1:6",
+   "pregunta": "¿Qué oyó Noemí en el extranjero que Jehová había hecho con su pueblo?",
+   "explicacion": "La noticia la animó a regresar.",
+   "verificar": [
+    {
+     "ref": "1:6",
+     "contiene": [
+      "oyó en el campo de Moab que Jehová había visitado a su pueblo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que lo había visitado",
+    "Que lo había dispersado",
+    "Que lo había contado",
+    "Que lo había reprendido"
+   ]
+  },
+  {
+   "id": "RT01-D06",
+   "dif": "dificil",
+   "ref": "Rt 1:8",
+   "pregunta": "¿Qué deseó Noemí que Jehová hiciera con sus dos nueras?",
+   "explicacion": "Ellas habían tratado bien a los muertos y a Noemí.",
+   "verificar": [
+    {
+     "ref": "1:8",
+     "contiene": [
+      "Jehová haga con vosotras misericordia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Misericordia",
+    "Justicia",
+    "Un pacto",
+    "Grandes señales"
+   ]
+  },
+  {
+   "id": "RT01-D07",
+   "dif": "dificil",
+   "ref": "Rt 1:9",
+   "pregunta": "¿Qué deseó Noemí que hallara cada nuera en casa de su marido?",
+   "explicacion": "Se lo pedía a Jehová para ellas.",
+   "verificar": [
+    {
+     "ref": "1:9",
+     "contiene": [
+      "Os conceda Jehová que halléis descanso, cada una en casa de su marido"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "descanso",
+    "el descanso",
+    "reposo"
+   ],
+   "mostrar": "Descanso"
+  },
+  {
+   "id": "RT01-D08",
+   "dif": "dificil",
+   "ref": "Rt 1:11",
+   "pregunta": "¿Con qué palabras cariñosas llamó Noemí a sus nueras al insistirles en que se volvieran?",
+   "explicacion": "Lo repite varias veces.",
+   "verificar": [
+    {
+     "ref": "1:11",
+     "contiene": [
+      "Volveos, hijas mías; ¿para qué habéis de ir conmigo?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hijas mías",
+    "Hermanas mías",
+    "Amigas mías",
+    "Palomas mías"
+   ]
+  },
+  {
+   "id": "RT01-D09",
+   "dif": "dificil",
+   "ref": "Rt 1:11",
+   "pregunta": "¿Qué preguntó Noemí a sus nueras si acaso tenía ella todavía?",
+   "explicacion": "Quería convencerlas de no acompañarla.",
+   "verificar": [
+    {
+     "ref": "1:11",
+     "contiene": [
+      "¿Tengo yo más hijos en el vientre, que puedan ser vuestros maridos?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Más hijos que fueran sus maridos",
+    "Más tierras que pudieran labrar",
+    "Más parientes que las recibieran",
+    "Más plata que pudiera darles"
+   ]
+  },
+  {
+   "id": "RT01-D10",
+   "dif": "dificil",
+   "ref": "Rt 1:13",
+   "pregunta": "¿Qué dijo Noemí a sus nueras que tenía ella en mayor medida que ellas?",
+   "explicacion": "Pensaba en todo lo que había perdido.",
+   "verificar": [
+    {
+     "ref": "1:13",
+     "contiene": [
+      "que mayor amargura tengo yo que vosotras"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "amargura",
+    "mayor amargura",
+    "la amargura"
+   ],
+   "mostrar": "Amargura"
+  },
+  {
+   "id": "RT01-D11",
+   "dif": "dificil",
+   "ref": "Rt 1:13",
+   "pregunta": "¿Qué dijo Noemí a sus nueras que había salido contra ella?",
+   "explicacion": "Así explicaba su desgracia.",
+   "verificar": [
+    {
+     "ref": "1:13",
+     "contiene": [
+      "pues la mano de Jehová ha salido contra mí"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La mano de Jehová",
+    "La espada del enemigo",
+    "La voz de su pueblo",
+    "La ira de un rey"
+   ]
+  },
+  {
+   "id": "RT01-D12",
+   "dif": "dificil",
+   "ref": "Rt 1:14",
+   "pregunta": "¿Qué hicieron otra vez las dos nueras después de que Noemí les insistiera en volverse?",
+   "explicacion": "Después cada una tomó su propia decisión.",
+   "verificar": [
+    {
+     "ref": "1:14",
+     "contiene": [
+      "Y ellas alzaron otra vez su voz y lloraron"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lloraron",
+    "Oraron",
+    "Callaron",
+    "Ayunaron"
+   ]
+  },
+  {
+   "id": "RT01-D13",
+   "dif": "dificil",
+   "ref": "Rt 1:15",
+   "pregunta": "Noemí dijo que la cuñada de Rut había vuelto a su pueblo ¿y a quiénes más?",
+   "explicacion": "Animó a Rut a hacer lo mismo.",
+   "verificar": [
+    {
+     "ref": "1:15",
+     "contiene": [
+      "tu cuñada se ha vuelto a su pueblo y a sus dioses"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sus dioses",
+    "a sus dioses",
+    "dioses",
+    "los dioses",
+    "a los dioses"
+   ],
+   "mostrar": "A sus dioses"
+  },
+  {
+   "id": "RT01-D14",
+   "dif": "dificil",
+   "ref": "Rt 1:18",
+   "pregunta": "¿Qué hizo Noemí al ver la firme decisión de Rut?",
+   "explicacion": "Siguieron juntas el camino.",
+   "verificar": [
+    {
+     "ref": "1:18",
+     "contiene": [
+      "estaba tan resuelta a ir con ella, no dijo más"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No dijo más",
+    "La bendijo",
+    "Le pidió un juramento",
+    "Le dio su manto"
+   ]
+  },
+  {
+   "id": "RT01-D15",
+   "dif": "dificil",
+   "ref": "Rt 1:19",
+   "pregunta": "¿Qué decía la gente de la ciudad al ver llegar a Noemí con Rut?",
+   "explicacion": "Noemí les contestó hablando de su dolor.",
+   "verificar": [
+    {
+     "ref": "1:19",
+     "contiene": [
+      "y decían: ¿No es ésta Noemí?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "¿No es ésta Noemí?",
+    "¿De dónde venís?",
+    "¿Quién os ha enviado?",
+    "¿Venís en paz?"
+   ]
+  },
+  {
+   "id": "RT01-D16",
+   "dif": "dificil",
+   "ref": "Rt 1:20",
+   "pregunta": "Además de Jehová, ¿qué nombre dio Noemí a Dios al hablar con la gente de la ciudad?",
+   "explicacion": "Lo usa dos veces en su respuesta.",
+   "verificar": [
+    {
+     "ref": "1:20",
+     "contiene": [
+      "en grande amargura me ha puesto el Todopoderoso"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El Todopoderoso",
+    "El Altísimo",
+    "El Santo de Israel",
+    "El Dios de Jacob"
+   ]
+  },
+  {
+   "id": "RT01-D17",
+   "dif": "dificil",
+   "ref": "Rt 1:21",
+   "pregunta": "¿Qué había dado Jehová contra Noemí, según dijo ella a la gente de la ciudad?",
+   "explicacion": "Por eso no quería conservar su nombre.",
+   "verificar": [
+    {
+     "ref": "1:21",
+     "contiene": [
+      "ya que Jehová ha dado testimonio contra mí"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Testimonio",
+    "Sentencia",
+    "Consejo",
+    "Señal"
+   ]
+  }
+ ]
+}

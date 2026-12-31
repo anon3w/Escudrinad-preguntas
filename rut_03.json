@@ -1,0 +1,702 @@
+{
+ "libro": "Rut",
+ "nivel": "Rut 3",
+ "titulo": "Rut habla con Booz",
+ "capitulos": [
+  3
+ ],
+ "preguntas": [
+  {
+   "id": "RT03-F01",
+   "dif": "facil",
+   "ref": "Rt 3:1",
+   "pregunta": "¿Qué quería buscar Noemí para Rut?",
+   "explicacion": "Deseaba que le fuera bien.",
+   "verificar": [
+    {
+     "ref": "3:1",
+     "contiene": [
+      "¿no he de buscar hogar para ti"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un hogar",
+    "Un campo",
+    "Una criada",
+    "Un maestro"
+   ]
+  },
+  {
+   "id": "RT03-F02",
+   "dif": "facil",
+   "ref": "Rt 3:2",
+   "pregunta": "¿Qué iba a hacer Booz aquella noche, según Noemí?",
+   "explicacion": "Noemí sabía dónde encontrarlo.",
+   "verificar": [
+    {
+     "ref": "3:2",
+     "contiene": [
+      "él avienta esta noche la parva de las cebadas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Aventar la parva",
+    "Segar el campo",
+    "Contar el ganado",
+    "Reunir a los ancianos"
+   ]
+  },
+  {
+   "id": "RT03-F03",
+   "dif": "facil",
+   "ref": "Rt 3:3",
+   "pregunta": "¿A qué lugar mandó Noemí a Rut para encontrar a Booz?",
+   "explicacion": "Antes debía arreglarse.",
+   "verificar": [
+    {
+     "ref": "3:3",
+     "contiene": [
+      "vistiéndote tus vestidos, irás a la era"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "era",
+    "la era",
+    "a la era"
+   ],
+   "mostrar": "A la era"
+  },
+  {
+   "id": "RT03-F04",
+   "dif": "facil",
+   "ref": "Rt 3:5",
+   "pregunta": "¿Qué respondió Rut a las instrucciones de Noemí?",
+   "explicacion": "Y cumplió lo que dijo.",
+   "verificar": [
+    {
+     "ref": "3:5",
+     "contiene": [
+      "Haré todo lo que tú me mandes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Haré todo lo que me mandes",
+    "Iré cuando pase la siega",
+    "No me atrevo a ir sola",
+    "Déjame pensarlo esta noche"
+   ]
+  },
+  {
+   "id": "RT03-F05",
+   "dif": "facil",
+   "ref": "Rt 3:8",
+   "pregunta": "¿En qué momento de la noche se estremeció Booz?",
+   "explicacion": "Entonces se dio cuenta de que no estaba solo.",
+   "verificar": [
+    {
+     "ref": "3:8",
+     "contiene": [
+      "a la medianoche se estremeció aquel hombre"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "medianoche",
+    "a medianoche",
+    "a la medianoche",
+    "la medianoche",
+    "media noche",
+    "a media noche",
+    "a la media noche"
+   ],
+   "mostrar": "A la medianoche"
+  },
+  {
+   "id": "RT03-F06",
+   "dif": "facil",
+   "ref": "Rt 3:9",
+   "pregunta": "¿Qué preguntó Booz al descubrir que había una mujer?",
+   "explicacion": "Ella le contestó enseguida.",
+   "verificar": [
+    {
+     "ref": "3:9",
+     "contiene": [
+      "Entonces él dijo: ¿Quién eres?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "¿Quién eres?",
+    "¿Qué buscas?",
+    "¿Quién te envía?",
+    "¿De dónde vienes?"
+   ]
+  },
+  {
+   "id": "RT03-F07",
+   "dif": "facil",
+   "ref": "Rt 3:9",
+   "pregunta": "¿Qué pidió Rut a Booz que extendiera sobre ella?",
+   "explicacion": "Se lo pidió al decirle quién era.",
+   "verificar": [
+    {
+     "ref": "3:9",
+     "contiene": [
+      "extiende el borde de tu capa sobre tu sierva"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El borde de su capa",
+    "La palma de su mano",
+    "Una piel de oveja",
+    "Una red de pesca"
+   ]
+  },
+  {
+   "id": "RT03-F08",
+   "dif": "facil",
+   "ref": "Rt 3:10",
+   "pregunta": "¿A quiénes no había ido a buscar Rut, según Booz?",
+   "explicacion": "Booz lo dijo como elogio.",
+   "verificar": [
+    {
+     "ref": "3:10",
+     "contiene": [
+      "no yendo en busca de los jóvenes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los jóvenes",
+    "A los ancianos",
+    "A los sacerdotes",
+    "A los forasteros"
+   ]
+  },
+  {
+   "id": "RT03-F09",
+   "dif": "facil",
+   "ref": "Rt 3:11",
+   "pregunta": "¿Qué clase de mujer era Rut, según sabía toda la gente del pueblo?",
+   "explicacion": "Tenía buena fama en el lugar.",
+   "verificar": [
+    {
+     "ref": "3:11",
+     "contiene": [
+      "toda la gente de mi pueblo sabe que eres mujer virtuosa"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "virtuosa",
+    "mujer virtuosa",
+    "una mujer virtuosa"
+   ],
+   "mostrar": "Virtuosa"
+  },
+  {
+   "id": "RT03-F10",
+   "dif": "facil",
+   "ref": "Rt 3:12",
+   "pregunta": "¿Qué advirtió Booz a Rut sobre el parentesco?",
+   "explicacion": "Fue sincero con ella.",
+   "verificar": [
+    {
+     "ref": "3:12",
+     "contiene": [
+      "con todo eso hay pariente más cercano que yo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que había otro más cercano que él",
+    "Que él no era de la familia",
+    "Que Noemí lo había callado",
+    "Que ya no quedaba ningún otro"
+   ]
+  },
+  {
+   "id": "RT03-F11",
+   "dif": "facil",
+   "ref": "Rt 3:13",
+   "pregunta": "¿Qué prometió Booz a Rut con el juramento «vive Jehová»?",
+   "explicacion": "Dependía de lo que ocurriera al día siguiente.",
+   "verificar": [
+    {
+     "ref": "3:13",
+     "contiene": [
+      "yo te redimiré, vive Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Redimirla",
+    "Comprarle un campo",
+    "Llevarla a su tierra",
+    "Darle una criada"
+   ]
+  },
+  {
+   "id": "RT03-F12",
+   "dif": "facil",
+   "ref": "Rt 3:14",
+   "pregunta": "¿Dónde durmió Rut aquella noche?",
+   "explicacion": "Se marchó muy temprano.",
+   "verificar": [
+    {
+     "ref": "3:14",
+     "contiene": [
+      "después que durmió a sus pies hasta la mañana"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los pies de Booz",
+    "En casa de Noemí",
+    "A la puerta de la ciudad",
+    "En casa de una vecina"
+   ]
+  },
+  {
+   "id": "RT03-F13",
+   "dif": "facil",
+   "ref": "Rt 3:15",
+   "pregunta": "¿Qué grano dio Booz a Rut antes de que se marchara?",
+   "explicacion": "Ella se lo llevó a la ciudad.",
+   "verificar": [
+    {
+     "ref": "3:15",
+     "contiene": [
+      "él midió seis medidas de cebada"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cebada",
+    "la cebada"
+   ],
+   "mostrar": "Cebada"
+  },
+  {
+   "id": "RT03-F14",
+   "dif": "facil",
+   "ref": "Rt 3:15",
+   "pregunta": "¿Cuántas medidas de grano dio Booz a Rut?",
+   "explicacion": "Él mismo se las puso encima.",
+   "verificar": [
+    {
+     "ref": "3:15",
+     "contiene": [
+      "él midió seis medidas de cebada"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "seis",
+    "6",
+    "seis medidas",
+    "6 medidas"
+   ],
+   "mostrar": "Seis"
+  },
+  {
+   "id": "RT03-F15",
+   "dif": "facil",
+   "ref": "Rt 3:15",
+   "pregunta": "¿En qué prenda recibió Rut el grano?",
+   "explicacion": "Lo sostuvo mientras Booz medía.",
+   "verificar": [
+    {
+     "ref": "3:15",
+     "contiene": [
+      "Quítate el manto que traes sobre ti, y tenlo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "manto",
+    "el manto",
+    "su manto",
+    "en el manto",
+    "en su manto"
+   ],
+   "mostrar": "En su manto"
+  },
+  {
+   "id": "RT03-F16",
+   "dif": "facil",
+   "ref": "Rt 3:17",
+   "pregunta": "¿Cómo no quería Booz que Rut volviera a su suegra?",
+   "explicacion": "Rut se lo contó a Noemí.",
+   "verificar": [
+    {
+     "ref": "3:17",
+     "contiene": [
+      "no vayas a tu suegra con las manos vacías"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con las manos vacías",
+    "Con los pies descalzos",
+    "Con el rostro triste",
+    "Con la ropa mojada"
+   ]
+  },
+  {
+   "id": "RT03-D01",
+   "dif": "dificil",
+   "ref": "Rt 3:2",
+   "pregunta": "¿Con quiénes había estado Rut, según recordó Noemí?",
+   "explicacion": "Lo dijo al hablarle de Booz.",
+   "verificar": [
+    {
+     "ref": "3:2",
+     "contiene": [
+      "con cuyas criadas tú has estado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con las criadas de Booz",
+    "Con las hijas de los ancianos",
+    "Con las viudas del pueblo",
+    "Con las hermanas de Booz"
+   ]
+  },
+  {
+   "id": "RT03-D02",
+   "dif": "dificil",
+   "ref": "Rt 3:3",
+   "pregunta": "¿Qué debía hacer Rut antes de salir, además de lavarse y vestirse?",
+   "explicacion": "Eran los preparativos que indicó Noemí.",
+   "verificar": [
+    {
+     "ref": "3:3",
+     "contiene": [
+      "Te lavarás, pues, y te ungirás"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ungirse",
+    "ungir",
+    "ungirse a si misma"
+   ],
+   "mostrar": "Ungirse"
+  },
+  {
+   "id": "RT03-D03",
+   "dif": "dificil",
+   "ref": "Rt 3:3",
+   "pregunta": "¿Hasta cuándo no debía Rut darse a conocer a Booz?",
+   "explicacion": "Noemí pensó bien el momento.",
+   "verificar": [
+    {
+     "ref": "3:3",
+     "contiene": [
+      "hasta que él haya acabado de comer y de beber"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hasta que acabase de comer y beber",
+    "Hasta que hubiese salido el sol",
+    "Hasta que se fuesen los criados",
+    "Hasta que él la llamase por su nombre"
+   ]
+  },
+  {
+   "id": "RT03-D04",
+   "dif": "dificil",
+   "ref": "Rt 3:4",
+   "pregunta": "¿En qué debía fijarse Rut cuando Booz se acostara?",
+   "explicacion": "Era parte de las instrucciones de Noemí.",
+   "verificar": [
+    {
+     "ref": "3:4",
+     "contiene": [
+      "notarás el lugar donde se acuesta"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el lugar donde se acostaba",
+    "En la ropa que llevaba",
+    "En quién lo acompañaba",
+    "En las palabras que decía"
+   ]
+  },
+  {
+   "id": "RT03-D05",
+   "dif": "dificil",
+   "ref": "Rt 3:4",
+   "pregunta": "¿Quién diría a Rut lo que había de hacer una vez allí, según Noemí?",
+   "explicacion": "Noemí le dio solo los primeros pasos.",
+   "verificar": [
+    {
+     "ref": "3:4",
+     "contiene": [
+      "él te dirá lo que hayas de hacer"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Booz",
+    "La propia Noemí",
+    "Un criado",
+    "Un anciano"
+   ]
+  },
+  {
+   "id": "RT03-D06",
+   "dif": "dificil",
+   "ref": "Rt 3:7",
+   "pregunta": "¿Cómo estaba el corazón de Booz antes de retirarse a dormir?",
+   "explicacion": "Había terminado la jornada.",
+   "verificar": [
+    {
+     "ref": "3:7",
+     "contiene": [
+      "su corazón estuvo contento"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "contento",
+    "estaba contento"
+   ],
+   "mostrar": "Contento"
+  },
+  {
+   "id": "RT03-D07",
+   "dif": "dificil",
+   "ref": "Rt 3:7",
+   "pregunta": "¿Dónde se retiró a dormir Booz?",
+   "explicacion": "No volvió a su casa esa noche.",
+   "verificar": [
+    {
+     "ref": "3:7",
+     "contiene": [
+      "se retiró a dormir a un lado del montón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A un lado del montón",
+    "Encima de un carro",
+    "Debajo de una higuera",
+    "Dentro de una tienda"
+   ]
+  },
+  {
+   "id": "RT03-D08",
+   "dif": "dificil",
+   "ref": "Rt 3:7",
+   "pregunta": "¿Cómo se acercó Rut a donde dormía Booz?",
+   "explicacion": "Booz no se dio cuenta en ese momento.",
+   "verificar": [
+    {
+     "ref": "3:7",
+     "contiene": [
+      "Entonces ella vino calladamente"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Calladamente",
+    "Corriendo",
+    "Llorando",
+    "Temblando"
+   ]
+  },
+  {
+   "id": "RT03-D09",
+   "dif": "dificil",
+   "ref": "Rt 3:9",
+   "pregunta": "¿Cómo se presentó Rut a Booz, además de decir su nombre?",
+   "explicacion": "Habló con humildad.",
+   "verificar": [
+    {
+     "ref": "3:9",
+     "contiene": [
+      "Yo soy Rut tu sierva"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como su sierva",
+    "Como su vecina",
+    "Como su huésped",
+    "Como su hermana"
+   ]
+  },
+  {
+   "id": "RT03-D10",
+   "dif": "dificil",
+   "ref": "Rt 3:10",
+   "pregunta": "¿Cómo era la postrera bondad de Rut, según Booz?",
+   "explicacion": "Booz la bendijo por ella.",
+   "verificar": [
+    {
+     "ref": "3:10",
+     "contiene": [
+      "has hecho mejor tu postrera bondad que la primera"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Mejor que la primera",
+    "Igual que la primera",
+    "Menor que la primera",
+    "Más oculta que la primera"
+   ]
+  },
+  {
+   "id": "RT03-D11",
+   "dif": "dificil",
+   "ref": "Rt 3:11",
+   "pregunta": "¿Qué dijo Booz a Rut antes de asegurarle que haría lo que ella dijera?",
+   "explicacion": "Quiso darle tranquilidad.",
+   "verificar": [
+    {
+     "ref": "3:11",
+     "contiene": [
+      "no temas, hija mía; yo haré contigo lo que tú digas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No temas",
+    "No llores",
+    "No tardes",
+    "No hables"
+   ]
+  },
+  {
+   "id": "RT03-D12",
+   "dif": "dificil",
+   "ref": "Rt 3:14",
+   "pregunta": "¿Cuándo se levantó Rut para marcharse?",
+   "explicacion": "Booz prefería que nadie supiera de su visita.",
+   "verificar": [
+    {
+     "ref": "3:14",
+     "contiene": [
+      "se levantó antes que los hombres pudieran reconocerse unos a otros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Antes de que se reconociera la gente",
+    "Cuando ya calentaba el sol",
+    "Cuando llegaron los segadores",
+    "Después de comer con Booz"
+   ]
+  },
+  {
+   "id": "RT03-D13",
+   "dif": "dificil",
+   "ref": "Rt 3:16",
+   "pregunta": "¿Qué preguntó Noemí a Rut cuando regresó?",
+   "explicacion": "Rut se lo contó todo.",
+   "verificar": [
+    {
+     "ref": "3:16",
+     "contiene": [
+      "ésta le dijo: ¿Qué hay, hija mía?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "¿Qué hay, hija mía?",
+    "¿Quién te ha visto?",
+    "¿Por qué has tardado?",
+    "¿Has comido algo?"
+   ]
+  },
+  {
+   "id": "RT03-D14",
+   "dif": "dificil",
+   "ref": "Rt 3:18",
+   "pregunta": "¿Qué dijo Noemí a Rut que hiciera hasta saber cómo se resolvía el asunto?",
+   "explicacion": "Ya no dependía de ellas.",
+   "verificar": [
+    {
+     "ref": "3:18",
+     "contiene": [
+      "Espérate, hija mía, hasta que sepas cómo se resuelve el asunto"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "esperar",
+    "esperarse",
+    "espera",
+    "esperate",
+    "que esperase",
+    "que esperara",
+    "que se esperase",
+    "que se esperara"
+   ],
+   "mostrar": "Esperar"
+  },
+  {
+   "id": "RT03-D15",
+   "dif": "dificil",
+   "ref": "Rt 3:18",
+   "pregunta": "¿Cuándo dejaría Booz concluido el asunto, según Noemí?",
+   "explicacion": "Estaba segura de su diligencia.",
+   "verificar": [
+    {
+     "ref": "3:18",
+     "contiene": [
+      "no descansará hasta que concluya el asunto hoy"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ese mismo día",
+    "Al acabar la semana",
+    "Al cabo de un mes",
+    "Después de la siega"
+   ]
+  }
+ ]
+}

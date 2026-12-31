@@ -1,0 +1,804 @@
+{
+ "libro": "1 Samuel",
+ "nivel": "1 Samuel 1",
+ "titulo": "Ana y Elcana",
+ "capitulos": [
+  1
+ ],
+ "preguntas": [
+  {
+   "id": "1S01-F01",
+   "dif": "facil",
+   "ref": "1 S 1:2",
+   "pregunta": "¿Cómo se llamaba la otra mujer de Elcana, además de Ana?",
+   "explicacion": "Ella sí tenía hijos.",
+   "verificar": [
+    {
+     "ref": "1:2",
+     "contiene": [
+      "el nombre de una era Ana, y el de la otra, Penina"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "penina"
+   ],
+   "mostrar": "Penina"
+  },
+  {
+   "id": "1S01-F02",
+   "dif": "facil",
+   "ref": "1 S 1:3",
+   "pregunta": "¿A qué lugar subía Elcana todos los años para adorar?",
+   "explicacion": "También ofrecía allí sacrificios.",
+   "verificar": [
+    {
+     "ref": "1:3",
+     "contiene": [
+      "ofrecer sacrificios a Jehová de los ejércitos en Silo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "silo",
+    "a silo"
+   ],
+   "mostrar": "A Silo"
+  },
+  {
+   "id": "1S01-F03",
+   "dif": "facil",
+   "ref": "1 S 1:5",
+   "pregunta": "¿Qué daba Elcana a Ana el día del sacrificio?",
+   "explicacion": "Lo hacía porque la amaba.",
+   "verificar": [
+    {
+     "ref": "1:5",
+     "contiene": [
+      "Pero a Ana daba una parte escogida"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Una parte escogida",
+    "Un vestido nuevo",
+    "Un anillo de oro",
+    "Una parte pequeña"
+   ]
+  },
+  {
+   "id": "1S01-F04",
+   "dif": "facil",
+   "ref": "1 S 1:7",
+   "pregunta": "¿Qué hacía Ana cada año cuando su rival la irritaba?",
+   "explicacion": "Su marido se daba cuenta.",
+   "verificar": [
+    {
+     "ref": "1:7",
+     "contiene": [
+      "por lo cual Ana lloraba, y no comía"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lloraba y no comía",
+    "Respondía con enojo",
+    "Se quejaba a Elcana",
+    "Se marchaba sola a casa"
+   ]
+  },
+  {
+   "id": "1S01-F05",
+   "dif": "facil",
+   "ref": "1 S 1:8",
+   "pregunta": "¿Mejor que cuántos hijos decía Elcana que era él para Ana?",
+   "explicacion": "Se lo preguntó para animarla.",
+   "verificar": [
+    {
+     "ref": "1:8",
+     "contiene": [
+      "¿No te soy yo mejor que diez hijos?"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "diez",
+    "10",
+    "diez hijos",
+    "10 hijos",
+    "que diez hijos"
+   ],
+   "mostrar": "Diez"
+  },
+  {
+   "id": "1S01-F06",
+   "dif": "facil",
+   "ref": "1 S 1:9",
+   "pregunta": "¿Qué oficio tenía Elí?",
+   "explicacion": "Ana lo encontró en el templo.",
+   "verificar": [
+    {
+     "ref": "1:9",
+     "contiene": [
+      "mientras el sacerdote Elí estaba sentado"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sacerdote",
+    "un sacerdote",
+    "el sacerdote"
+   ],
+   "mostrar": "Sacerdote"
+  },
+  {
+   "id": "1S01-F07",
+   "dif": "facil",
+   "ref": "1 S 1:11",
+   "pregunta": "¿Qué prometió Ana hacer con su hijo antes de que naciera?",
+   "explicacion": "Lo ofreció para toda la vida.",
+   "verificar": [
+    {
+     "ref": "1:11",
+     "contiene": [
+      "yo lo dedicaré a Jehová todos los días de su vida"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Dedicarlo a Jehová",
+    "Ponerle el nombre de su padre",
+    "Enseñarle a labrar la tierra",
+    "Criarlo lejos de su rival"
+   ]
+  },
+  {
+   "id": "1S01-F08",
+   "dif": "facil",
+   "ref": "1 S 1:11",
+   "pregunta": "¿Qué no pasaría sobre la cabeza del hijo de Ana, según prometió ella?",
+   "explicacion": "Lo dijo al orar a Jehová.",
+   "verificar": [
+    {
+     "ref": "1:11",
+     "contiene": [
+      "no pasará navaja sobre su cabeza"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "navaja",
+    "la navaja",
+    "una navaja"
+   ],
+   "mostrar": "Navaja"
+  },
+  {
+   "id": "1S01-F09",
+   "dif": "facil",
+   "ref": "1 S 1:12",
+   "pregunta": "¿Qué observaba Elí en Ana mientras ella oraba?",
+   "explicacion": "Ella oró durante largo rato.",
+   "verificar": [
+    {
+     "ref": "1:12",
+     "contiene": [
+      "Elí estaba observando la boca de ella"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "boca",
+    "la boca",
+    "su boca",
+    "la boca de ella",
+    "la boca de ana"
+   ],
+   "mostrar": "La boca"
+  },
+  {
+   "id": "1S01-F10",
+   "dif": "facil",
+   "ref": "1 S 1:13",
+   "pregunta": "¿Qué pensó Elí de Ana al verla orar?",
+   "explicacion": "Ana le aclaró que se equivocaba.",
+   "verificar": [
+    {
+     "ref": "1:13",
+     "contiene": [
+      "y Elí la tuvo por ebria"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que estaba ebria",
+    "Que estaba enferma",
+    "Que estaba dormida",
+    "Que estaba enojada"
+   ]
+  },
+  {
+   "id": "1S01-F11",
+   "dif": "facil",
+   "ref": "1 S 1:15",
+   "pregunta": "¿Qué había derramado Ana delante de Jehová, según dijo a Elí?",
+   "explicacion": "Así explicó lo que estaba haciendo.",
+   "verificar": [
+    {
+     "ref": "1:15",
+     "contiene": [
+      "he derramado mi alma delante de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su alma",
+    "Su ofrenda",
+    "Su aceite",
+    "Su perfume"
+   ]
+  },
+  {
+   "id": "1S01-F12",
+   "dif": "facil",
+   "ref": "1 S 1:17",
+   "pregunta": "¿Qué dijo Elí a Ana al despedirla?",
+   "explicacion": "Después de escucharla, le habló bien.",
+   "verificar": [
+    {
+     "ref": "1:17",
+     "contiene": [
+      "Elí respondió y dijo: Ve en paz"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ve en paz",
+    "Vuelve mañana",
+    "No regreses aquí",
+    "Trae una ofrenda"
+   ]
+  },
+  {
+   "id": "1S01-F13",
+   "dif": "facil",
+   "ref": "1 S 1:18",
+   "pregunta": "¿Cómo quedó Ana después de hablar con Elí?",
+   "explicacion": "Se fue por su camino.",
+   "verificar": [
+    {
+     "ref": "1:18",
+     "contiene": [
+      "y comió, y no estuvo más triste"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ya no estuvo triste",
+    "Se quedó sin voz",
+    "Se sintió más afligida",
+    "Se enojó con él"
+   ]
+  },
+  {
+   "id": "1S01-F14",
+   "dif": "facil",
+   "ref": "1 S 1:20",
+   "pregunta": "¿Qué nombre puso Ana a su hijo?",
+   "explicacion": "Ella misma lo eligió.",
+   "verificar": [
+    {
+     "ref": "1:20",
+     "contiene": [
+      "le puso por nombre Samuel"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "samuel"
+   ],
+   "mostrar": "Samuel"
+  },
+  {
+   "id": "1S01-F15",
+   "dif": "facil",
+   "ref": "1 S 1:20",
+   "pregunta": "¿Qué razón dio Ana para el nombre de su hijo?",
+   "explicacion": "El nombre recordaba su oración.",
+   "verificar": [
+    {
+     "ref": "1:20",
+     "contiene": [
+      "Por cuanto lo pedí a Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que lo había pedido a Jehová",
+    "Que así se llamaba su abuelo",
+    "Que Elí se lo había indicado",
+    "Que nació al salir el sol"
+   ]
+  },
+  {
+   "id": "1S01-F16",
+   "dif": "facil",
+   "ref": "1 S 1:22",
+   "pregunta": "¿Hasta cuándo decidió Ana no subir con su marido?",
+   "explicacion": "Elcana estuvo de acuerdo.",
+   "verificar": [
+    {
+     "ref": "1:22",
+     "contiene": [
+      "Yo no subiré hasta que el niño sea destetado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hasta destetar al niño",
+    "Hasta tener otro hijo",
+    "Hasta que el niño hablase",
+    "Hasta la muerte de su rival"
+   ]
+  },
+  {
+   "id": "1S01-F17",
+   "dif": "facil",
+   "ref": "1 S 1:25",
+   "pregunta": "¿A quién llevaron el niño después de matar el becerro?",
+   "explicacion": "Ana habló entonces con él.",
+   "verificar": [
+    {
+     "ref": "1:25",
+     "contiene": [
+      "matando el becerro, trajeron el niño a Elí"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "eli",
+    "a eli",
+    "al sacerdote eli",
+    "sacerdote eli",
+    "el sacerdote eli"
+   ],
+   "mostrar": "A Elí"
+  },
+  {
+   "id": "1S01-D01",
+   "dif": "dificil",
+   "ref": "1 S 1:1",
+   "pregunta": "¿De qué monte era Elcana?",
+   "explicacion": "Se dice al presentarlo.",
+   "verificar": [
+    {
+     "ref": "1:1",
+     "contiene": [
+      "del monte de Efraín, que se llamaba Elcana"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "efrain",
+    "de efrain",
+    "monte de efrain",
+    "del monte de efrain",
+    "el monte de efrain",
+    "monte efrain"
+   ],
+   "mostrar": "Del monte de Efraín"
+  },
+  {
+   "id": "1S01-D02",
+   "dif": "dificil",
+   "ref": "1 S 1:1",
+   "pregunta": "¿Cómo se llamaba el padre de Elcana?",
+   "explicacion": "El capítulo menciona a varios antepasados suyos.",
+   "verificar": [
+    {
+     "ref": "1:1",
+     "contiene": [
+      "Elcana hijo de Jeroham"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jeroham"
+   ],
+   "mostrar": "Jeroham"
+  },
+  {
+   "id": "1S01-D03",
+   "dif": "dificil",
+   "ref": "1 S 1:3",
+   "pregunta": "¿Qué dos hijos de Elí estaban donde Elcana ofrecía sacrificios?",
+   "explicacion": "Servían en el mismo lugar que su padre.",
+   "verificar": [
+    {
+     "ref": "1:3",
+     "contiene": [
+      "donde estaban dos hijos de Elí, Ofni y Finees"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ofni finees",
+    "ofni y finees"
+   ],
+   "mostrar": "Ofni y Finees",
+   "conjunto": true
+  },
+  {
+   "id": "1S01-D04",
+   "dif": "dificil",
+   "ref": "1 S 1:9",
+   "pregunta": "¿Junto a qué estaba sentado Elí en el templo?",
+   "explicacion": "Desde su silla podía ver a Ana.",
+   "verificar": [
+    {
+     "ref": "1:9",
+     "contiene": [
+      "sentado en una silla junto a un pilar del templo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Junto a un pilar",
+    "Junto al altar",
+    "Junto al arca",
+    "Junto a una lámpara"
+   ]
+  },
+  {
+   "id": "1S01-D05",
+   "dif": "dificil",
+   "ref": "1 S 1:10",
+   "pregunta": "¿Con qué estado de ánimo oró Ana a Jehová?",
+   "explicacion": "Además lloró abundantemente.",
+   "verificar": [
+    {
+     "ref": "1:10",
+     "contiene": [
+      "ella con amargura de alma oró a Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con amargura de alma",
+    "Con gran alegría",
+    "Con temor de su marido",
+    "Con ira en el rostro"
+   ]
+  },
+  {
+   "id": "1S01-D06",
+   "dif": "dificil",
+   "ref": "1 S 1:11",
+   "pregunta": "¿Qué pidió Ana a Jehová que se dignara mirar?",
+   "explicacion": "También le pidió que no la olvidara.",
+   "verificar": [
+    {
+     "ref": "1:11",
+     "contiene": [
+      "si te dignares mirar a la aflicción de tu sierva"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su aflicción",
+    "Su ofrenda",
+    "Su casa",
+    "Su obediencia"
+   ]
+  },
+  {
+   "id": "1S01-D07",
+   "dif": "dificil",
+   "ref": "1 S 1:13",
+   "pregunta": "¿Dónde hablaba Ana mientras oraba?",
+   "explicacion": "Por eso Elí no la entendió.",
+   "verificar": [
+    {
+     "ref": "1:13",
+     "contiene": [
+      "Pero Ana hablaba en su corazón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "en su corazon",
+    "corazon",
+    "su corazon",
+    "en el corazon"
+   ],
+   "mostrar": "En su corazón"
+  },
+  {
+   "id": "1S01-D08",
+   "dif": "dificil",
+   "ref": "1 S 1:15",
+   "pregunta": "¿Cómo se describió Ana cuando Elí la reprendió?",
+   "explicacion": "Le respondió con respeto.",
+   "verificar": [
+    {
+     "ref": "1:15",
+     "contiene": [
+      "yo soy una mujer atribulada de espíritu"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Atribulada de espíritu",
+    "Cansada del camino",
+    "Extranjera en el lugar",
+    "Olvidada de los suyos"
+   ]
+  },
+  {
+   "id": "1S01-D09",
+   "dif": "dificil",
+   "ref": "1 S 1:16",
+   "pregunta": "¿Por qué clase de mujer no quería Ana que Elí la tuviera?",
+   "explicacion": "Le explicó por qué había hablado tanto.",
+   "verificar": [
+    {
+     "ref": "1:16",
+     "contiene": [
+      "No tengas a tu sierva por una mujer impía"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "impia",
+    "mujer impia",
+    "una mujer impia",
+    "por impia",
+    "por una mujer impia"
+   ],
+   "mostrar": "Impía"
+  },
+  {
+   "id": "1S01-D10",
+   "dif": "dificil",
+   "ref": "1 S 1:18",
+   "pregunta": "¿Qué deseó Ana hallar delante de los ojos de Elí?",
+   "explicacion": "Fueron sus palabras antes de irse.",
+   "verificar": [
+    {
+     "ref": "1:18",
+     "contiene": [
+      "Halle tu sierva gracia delante de tus ojos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "gracia"
+   ],
+   "mostrar": "Gracia"
+  },
+  {
+   "id": "1S01-D11",
+   "dif": "dificil",
+   "ref": "1 S 1:19",
+   "pregunta": "¿Qué hicieron Elcana y Ana por la mañana antes de volver a casa?",
+   "explicacion": "Se levantaron temprano para ello.",
+   "verificar": [
+    {
+     "ref": "1:19",
+     "contiene": [
+      "levantándose de mañana, adoraron delante de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Adoraron a Jehová",
+    "Compraron un becerro",
+    "Buscaron a Elí",
+    "Recogieron leña"
+   ]
+  },
+  {
+   "id": "1S01-D12",
+   "dif": "dificil",
+   "ref": "1 S 1:19",
+   "pregunta": "¿Dónde tenían su casa Elcana y Ana?",
+   "explicacion": "Allí regresaron después de adorar.",
+   "verificar": [
+    {
+     "ref": "1:19",
+     "contiene": [
+      "fueron a su casa en Ramá"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "rama",
+    "en rama"
+   ],
+   "mostrar": "En Ramá"
+  },
+  {
+   "id": "1S01-D13",
+   "dif": "dificil",
+   "ref": "1 S 1:21",
+   "pregunta": "¿Qué subió a ofrecer Elcana, además del sacrificio acostumbrado?",
+   "explicacion": "Aquella vez Ana se quedó en casa.",
+   "verificar": [
+    {
+     "ref": "1:21",
+     "contiene": [
+      "el sacrificio acostumbrado y su voto"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "voto",
+    "su voto",
+    "el voto",
+    "un voto"
+   ],
+   "mostrar": "Su voto"
+  },
+  {
+   "id": "1S01-D14",
+   "dif": "dificil",
+   "ref": "1 S 1:23",
+   "pregunta": "¿Qué contestó Elcana cuando Ana le dijo que no subiría?",
+   "explicacion": "Respetó la decisión de ella.",
+   "verificar": [
+    {
+     "ref": "1:23",
+     "contiene": [
+      "le respondió: Haz lo que bien te parezca"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Haz lo que bien te parezca",
+    "Sube conmigo este año",
+    "Pregúntaselo antes a Elí",
+    "Enviaré al niño sin ti"
+   ]
+  },
+  {
+   "id": "1S01-D15",
+   "dif": "dificil",
+   "ref": "1 S 1:23",
+   "pregunta": "¿Qué deseaba Elcana que Jehová cumpliera?",
+   "explicacion": "Lo dijo hablando con Ana.",
+   "verificar": [
+    {
+     "ref": "1:23",
+     "contiene": [
+      "solamente que cumpla Jehová su palabra"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "su palabra",
+    "palabra",
+    "la palabra"
+   ],
+   "mostrar": "Su palabra"
+  },
+  {
+   "id": "1S01-D16",
+   "dif": "dificil",
+   "ref": "1 S 1:24",
+   "pregunta": "¿Cuántos becerros llevó Ana cuando subió con el niño?",
+   "explicacion": "Formaban parte de lo que llevó consigo.",
+   "verificar": [
+    {
+     "ref": "1:24",
+     "contiene": [
+      "lo llevó consigo, con tres becerros"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tres",
+    "3",
+    "tres becerros",
+    "3 becerros"
+   ],
+   "mostrar": "Tres"
+  },
+  {
+   "id": "1S01-D17",
+   "dif": "dificil",
+   "ref": "1 S 1:24",
+   "pregunta": "¿Cuánta harina llevó Ana cuando subió con el niño?",
+   "explicacion": "La llevó junto con otras cosas.",
+   "verificar": [
+    {
+     "ref": "1:24",
+     "contiene": [
+      "un efa de harina"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un efa",
+    "Dos efas",
+    "Un gomer",
+    "Tres medidas"
+   ]
+  },
+  {
+   "id": "1S01-D18",
+   "dif": "dificil",
+   "ref": "1 S 1:24",
+   "pregunta": "¿Qué contenía la vasija que llevó Ana cuando subió con el niño?",
+   "explicacion": "No fue lo único que llevó.",
+   "verificar": [
+    {
+     "ref": "1:24",
+     "contiene": [
+      "y una vasija de vino"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "vino"
+   ],
+   "mostrar": "Vino"
+  },
+  {
+   "id": "1S01-D19",
+   "dif": "dificil",
+   "ref": "1 S 1:26",
+   "pregunta": "Al volver a ver a Elí, ¿qué le recordó Ana?",
+   "explicacion": "Había pasado tiempo desde aquel encuentro.",
+   "verificar": [
+    {
+     "ref": "1:26",
+     "contiene": [
+      "yo soy aquella mujer que estuvo aquí junto a ti orando a Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que había orado allí junto a él",
+    "Que él le debía un favor",
+    "Que su marido lo conocía",
+    "Que él la había enviado lejos"
+   ]
+  }
+ ]
+}
