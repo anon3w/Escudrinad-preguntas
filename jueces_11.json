@@ -1,0 +1,962 @@
+{
+ "libro": "Jueces",
+ "nivel": "Jueces 11",
+ "titulo": "El voto de Jefté",
+ "capitulos": [
+  11
+ ],
+ "preguntas": [
+  {
+   "id": "JUE11-F01",
+   "dif": "facil",
+   "ref": "Jue 11:1",
+   "pregunta": "¿Cómo se llamaba el padre de Jefté?",
+   "explicacion": "Se llamaba igual que la tierra de Galaad.",
+   "verificar": [
+    {
+     "ref": "11:1",
+     "contiene": [
+      "el padre de Jefté era Galaad"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "galaad"
+   ],
+   "mostrar": "Galaad"
+  },
+  {
+   "id": "JUE11-F02",
+   "dif": "facil",
+   "ref": "Jue 11:1",
+   "pregunta": "¿Cómo se describe a Jefté al comienzo del capítulo?",
+   "explicacion": "Más tarde acudieron a él para la guerra.",
+   "verificar": [
+    {
+     "ref": "11:1",
+     "contiene": [
+      "Jefté galaadita era esforzado y valeroso"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Esforzado y valeroso",
+    "Manso y paciente",
+    "Rico y generoso",
+    "Sabio y entendido"
+   ]
+  },
+  {
+   "id": "JUE11-F03",
+   "dif": "facil",
+   "ref": "Jue 11:2",
+   "pregunta": "¿Por qué echaron fuera a Jefté sus hermanos?",
+   "explicacion": "Lo hicieron cuando crecieron.",
+   "verificar": [
+    {
+     "ref": "11:2",
+     "contiene": [
+      "echaron fuera a Jefté",
+      "porque eres hijo de otra mujer"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque era hijo de otra mujer",
+    "Porque había matado a un hombre",
+    "Porque servía a otros dioses",
+    "Porque quería ser rey"
+   ]
+  },
+  {
+   "id": "JUE11-F04",
+   "dif": "facil",
+   "ref": "Jue 11:3",
+   "pregunta": "¿En qué tierra habitó Jefté al huir de sus hermanos?",
+   "explicacion": "Allí fueron más tarde a buscarlo.",
+   "verificar": [
+    {
+     "ref": "11:3",
+     "contiene": [
+      "y habitó en tierra de Tob"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tob",
+    "en tob",
+    "tierra de tob",
+    "en tierra de tob",
+    "la tierra de tob",
+    "en la tierra de tob"
+   ],
+   "mostrar": "En tierra de Tob"
+  },
+  {
+   "id": "JUE11-F05",
+   "dif": "facil",
+   "ref": "Jue 11:6",
+   "pregunta": "¿Qué ofrecieron los ancianos de Galaad a Jefté para que peleara contra los hijos de Amón?",
+   "explicacion": "Antes lo habían echado de la casa de su padre.",
+   "verificar": [
+    {
+     "ref": "11:6",
+     "contiene": [
+      "Ven, y serás nuestro jefe"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ser su jefe",
+    "Ser su sacerdote",
+    "Ser dueño de sus viñas",
+    "Ser libre de tributos"
+   ]
+  },
+  {
+   "id": "JUE11-F06",
+   "dif": "facil",
+   "ref": "Jue 11:10",
+   "pregunta": "¿A quién pusieron por testigo los ancianos de Galaad al responder a Jefté?",
+   "explicacion": "Se comprometieron a hacer lo que él decía.",
+   "verificar": [
+    {
+     "ref": "11:10",
+     "contiene": [
+      "Jehová sea testigo entre nosotros"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jehova",
+    "a jehova",
+    "dios",
+    "a dios",
+    "jehova dios",
+    "el senor",
+    "al senor"
+   ],
+   "mostrar": "A Jehová"
+  },
+  {
+   "id": "JUE11-F07",
+   "dif": "facil",
+   "ref": "Jue 11:13",
+   "pregunta": "¿De qué acusó el rey de los amonitas a Israel?",
+   "explicacion": "Contestaba a los mensajeros de Jefté.",
+   "verificar": [
+    {
+     "ref": "11:13",
+     "contiene": [
+      "Por cuanto Israel tomó mi tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De haber tomado su tierra",
+    "De haber matado a su hijo",
+    "De haber robado su ganado",
+    "De haber roto un pacto"
+   ]
+  },
+  {
+   "id": "JUE11-F08",
+   "dif": "facil",
+   "ref": "Jue 11:16",
+   "pregunta": "En el mensaje de Jefté, ¿de dónde había subido Israel antes de andar por el desierto?",
+   "explicacion": "Anduvo por el desierto hasta el Mar Rojo.",
+   "verificar": [
+    {
+     "ref": "11:16",
+     "contiene": [
+      "cuando Israel subió de Egipto, anduvo por el desierto"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "egipto",
+    "de egipto"
+   ],
+   "mostrar": "De Egipto"
+  },
+  {
+   "id": "JUE11-F09",
+   "dif": "facil",
+   "ref": "Jue 11:17",
+   "pregunta": "Según Jefté, ¿qué había pedido Israel al rey de Edom?",
+   "explicacion": "El rey de Edom no escuchó a los mensajeros.",
+   "verificar": [
+    {
+     "ref": "11:17",
+     "contiene": [
+      "diciendo: Yo te ruego que me dejes pasar por tu tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que lo dejase pasar por su tierra",
+    "Que le vendiese trigo y ganado",
+    "Que peleara a su lado",
+    "Que le entregase una ciudad"
+   ]
+  },
+  {
+   "id": "JUE11-F10",
+   "dif": "facil",
+   "ref": "Jue 11:20",
+   "pregunta": "Según Jefté, ¿por qué rechazó Sehón la petición de Israel?",
+   "explicacion": "Además reunió a toda su gente.",
+   "verificar": [
+    {
+     "ref": "11:20",
+     "contiene": [
+      "Mas Sehón no se fió de Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque no se fió de Israel",
+    "Porque lo prohibió su dios",
+    "Porque temía al rey de Edom",
+    "Porque pedía más dinero"
+   ]
+  },
+  {
+   "id": "JUE11-F11",
+   "dif": "facil",
+   "ref": "Jue 11:21",
+   "pregunta": "Según Jefté, ¿cómo terminó la batalla entre Sehón e Israel?",
+   "explicacion": "Jehová lo entregó en mano de Israel.",
+   "verificar": [
+    {
+     "ref": "11:21",
+     "contiene": [
+      "entregó a Sehón y a todo su pueblo en mano de Israel, y los derrotó"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Israel derrotó a Sehón",
+    "Sehón derrotó a Israel",
+    "Ambos hicieron un pacto",
+    "Ambos se retiraron"
+   ]
+  },
+  {
+   "id": "JUE11-F12",
+   "dif": "facil",
+   "ref": "Jue 11:24",
+   "pregunta": "¿Qué dios nombró Jefté como dios del rey de los amonitas?",
+   "explicacion": "Lo mencionó al hablar de quién poseía cada tierra.",
+   "verificar": [
+    {
+     "ref": "11:24",
+     "contiene": [
+      "Lo que te hiciere poseer Quemos tu dios"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "quemos"
+   ],
+   "mostrar": "Quemos"
+  },
+  {
+   "id": "JUE11-F13",
+   "dif": "facil",
+   "ref": "Jue 11:28",
+   "pregunta": "¿Qué hizo el rey de los hijos de Amón ante las razones que le envió Jefté?",
+   "explicacion": "Así que Jefté fue a pelear contra ellos.",
+   "verificar": [
+    {
+     "ref": "11:28",
+     "contiene": [
+      "no atendió a las razones que Jefté le envió"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No las atendió",
+    "Pidió la paz",
+    "Retiró su ejército",
+    "Mató a los mensajeros"
+   ]
+  },
+  {
+   "id": "JUE11-F14",
+   "dif": "facil",
+   "ref": "Jue 11:29",
+   "pregunta": "¿Quién vino sobre Jefté antes de pasar a los hijos de Amón?",
+   "explicacion": "Después Jefté recorrió varios territorios.",
+   "verificar": [
+    {
+     "ref": "11:29",
+     "contiene": [
+      "Y el Espíritu de Jehová vino sobre Jefté"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "el espiritu de jehova",
+    "espiritu de jehova",
+    "el espiritu",
+    "espiritu",
+    "el espiritu de dios",
+    "espiritu de dios",
+    "el espiritu del senor",
+    "espiritu del senor"
+   ],
+   "mostrar": "El Espíritu de Jehová"
+  },
+  {
+   "id": "JUE11-F15",
+   "dif": "facil",
+   "ref": "Jue 11:31",
+   "pregunta": "En su voto, ¿a quién dijo Jefté que ofrecería si regresaba victorioso?",
+   "explicacion": "Dijo que sería de Jehová.",
+   "verificar": [
+    {
+     "ref": "11:31",
+     "contiene": [
+      "cualquiera que saliere de las puertas de mi casa a recibirme",
+      "lo ofreceré en holocausto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A cualquiera que saliera de su casa a recibirle",
+    "Al primer cautivo que tomara en la batalla",
+    "Al rey de los hijos de Amón",
+    "Al primer guerrero que huyera de la batalla"
+   ]
+  },
+  {
+   "id": "JUE11-F16",
+   "dif": "facil",
+   "ref": "Jue 11:34",
+   "pregunta": "¿Con qué salió la hija de Jefté a recibir a su padre?",
+   "explicacion": "Jefté volvía a su casa de la guerra.",
+   "verificar": [
+    {
+     "ref": "11:34",
+     "contiene": [
+      "su hija que salía a recibirle con panderos y danzas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con panderos y danzas",
+    "Con arpas y salterios",
+    "Con pan y vino",
+    "Con ramas y flores"
+   ]
+  },
+  {
+   "id": "JUE11-F17",
+   "dif": "facil",
+   "ref": "Jue 11:34",
+   "pregunta": "¿Qué otros hijos tenía Jefté, además de la hija que salió a recibirle?",
+   "explicacion": "Ella era su hija única.",
+   "verificar": [
+    {
+     "ref": "11:34",
+     "contiene": [
+      "no tenía fuera de ella hijo ni hija"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ninguno",
+    "Un hijo varón",
+    "Dos hijas",
+    "Siete hijos"
+   ]
+  },
+  {
+   "id": "JUE11-F18",
+   "dif": "facil",
+   "ref": "Jue 11:35",
+   "pregunta": "¿Qué rompió Jefté al ver que su hija salía a recibirle?",
+   "explicacion": "Dijo que ella era causa de su dolor.",
+   "verificar": [
+    {
+     "ref": "11:35",
+     "contiene": [
+      "cuando él la vio, rompió sus vestidos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sus vestidos",
+    "vestidos",
+    "los vestidos",
+    "su vestido",
+    "el vestido",
+    "vestido",
+    "su ropa",
+    "la ropa",
+    "ropa",
+    "sus ropas",
+    "las ropas",
+    "ropas",
+    "sus vestiduras",
+    "las vestiduras",
+    "vestiduras"
+   ],
+   "mostrar": "Sus vestidos"
+  },
+  {
+   "id": "JUE11-F19",
+   "dif": "facil",
+   "ref": "Jue 11:36",
+   "pregunta": "¿Qué respondió la hija de Jefté cuando su padre le dijo que había dado palabra a Jehová?",
+   "explicacion": "Dijo que Jehová había hecho venganza en sus enemigos.",
+   "verificar": [
+    {
+     "ref": "11:36",
+     "contiene": [
+      "haz de mí conforme a lo que prometiste"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que hiciera conforme a lo que prometió",
+    "Que consultara a los ancianos",
+    "Que ofreciera un carnero en su lugar",
+    "Que la dejara huir a otra tierra"
+   ]
+  },
+  {
+   "id": "JUE11-F20",
+   "dif": "facil",
+   "ref": "Jue 11:37",
+   "pregunta": "¿Cuánto tiempo pidió la hija de Jefté a su padre?",
+   "explicacion": "Su padre se lo concedió.",
+   "verificar": [
+    {
+     "ref": "11:37",
+     "contiene": [
+      "déjame por dos meses"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "dos meses",
+    "2 meses",
+    "por dos meses",
+    "por 2 meses"
+   ],
+   "mostrar": "Dos meses"
+  },
+  {
+   "id": "JUE11-F21",
+   "dif": "facil",
+   "ref": "Jue 11:38",
+   "pregunta": "¿Quiénes fueron con la hija de Jefté durante el plazo que pidió?",
+   "explicacion": "Al terminar volvió a su padre.",
+   "verificar": [
+    {
+     "ref": "11:38",
+     "contiene": [
+      "Y ella fue con sus compañeras"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sus compañeras",
+    "Sus hermanos",
+    "Los ancianos",
+    "Las siervas de su madre"
+   ]
+  },
+  {
+   "id": "JUE11-D01",
+   "dif": "dificil",
+   "ref": "Jue 11:2",
+   "pregunta": "¿Qué dijeron los hermanos a Jefté que no tendría en la casa de su padre?",
+   "explicacion": "Eran hijos de la mujer de Galaad, el padre de Jefté.",
+   "verificar": [
+    {
+     "ref": "11:2",
+     "contiene": [
+      "No heredarás en la casa de nuestro padre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Herencia",
+    "Sepultura",
+    "Trabajo",
+    "Descanso"
+   ]
+  },
+  {
+   "id": "JUE11-D02",
+   "dif": "dificil",
+   "ref": "Jue 11:3",
+   "pregunta": "¿Qué clase de hombres se juntaron con Jefté tras huir de sus hermanos?",
+   "explicacion": "Salían con él.",
+   "verificar": [
+    {
+     "ref": "11:3",
+     "contiene": [
+      "se juntaron con él hombres ociosos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ociosos",
+    "Pastores",
+    "Mercaderes",
+    "Extranjeros"
+   ]
+  },
+  {
+   "id": "JUE11-D03",
+   "dif": "dificil",
+   "ref": "Jue 11:7",
+   "pregunta": "¿Qué reprochó Jefté a los ancianos de Galaad cuando fueron a buscarlo?",
+   "explicacion": "Les preguntó por qué acudían a él en su aflicción.",
+   "verificar": [
+    {
+     "ref": "11:7",
+     "contiene": [
+      "¿No me aborrecisteis vosotros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que lo habían aborrecido",
+    "Que habían huido de la guerra",
+    "Que habían adorado ídolos",
+    "Que habían robado su ganado"
+   ]
+  },
+  {
+   "id": "JUE11-D04",
+   "dif": "dificil",
+   "ref": "Jue 11:9",
+   "pregunta": "Según dijo Jefté a los ancianos de Galaad, ¿qué debía suceder para que se cumpliera lo que le ofrecían?",
+   "explicacion": "Se lo planteó como una pregunta.",
+   "verificar": [
+    {
+     "ref": "11:9",
+     "contiene": [
+      "y Jehová los entregare delante de mí, ¿seré yo vuestro caudillo?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que Jehová le entregara a los hijos de Amón",
+    "Que sus hermanos le pidieran perdón",
+    "Que le devolvieran la casa de su padre",
+    "Que todas las tribus lo aceptaran"
+   ]
+  },
+  {
+   "id": "JUE11-D05",
+   "dif": "dificil",
+   "ref": "Jue 11:11",
+   "pregunta": "¿Quién eligió a Jefté cuando vino con los ancianos de Galaad?",
+   "explicacion": "Le dieron el mando.",
+   "verificar": [
+    {
+     "ref": "11:11",
+     "contiene": [
+      "el pueblo lo eligió por su caudillo y jefe"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El pueblo",
+    "El rey de Moab",
+    "El sumo sacerdote",
+    "La casa de Efraín"
+   ]
+  },
+  {
+   "id": "JUE11-D06",
+   "dif": "dificil",
+   "ref": "Jue 11:11",
+   "pregunta": "¿En qué lugar habló Jefté todas sus palabras delante de Jehová?",
+   "explicacion": "Fue después de ser elegido.",
+   "verificar": [
+    {
+     "ref": "11:11",
+     "contiene": [
+      "Jefté habló todas sus palabras delante de Jehová en Mizpa"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "mizpa",
+    "en mizpa",
+    "mizpa de galaad",
+    "en mizpa de galaad"
+   ],
+   "mostrar": "En Mizpa"
+  },
+  {
+   "id": "JUE11-D07",
+   "dif": "dificil",
+   "ref": "Jue 11:13",
+   "pregunta": "En la respuesta del rey de los amonitas a Jefté, ¿desde dónde hasta Jaboc y el Jordán iba la tierra de la que hablaba?",
+   "explicacion": "Pedía que se la devolvieran en paz.",
+   "verificar": [
+    {
+     "ref": "11:13",
+     "contiene": [
+      "desde Arnón hasta Jaboc y el Jordán"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Desde Arnón",
+    "Desde Cades",
+    "Desde Hebrón",
+    "Desde Beerseba"
+   ]
+  },
+  {
+   "id": "JUE11-D08",
+   "dif": "dificil",
+   "ref": "Jue 11:16",
+   "pregunta": "En el mensaje de Jefté, ¿a qué lugar llegó Israel tras andar por el desierto hasta el Mar Rojo?",
+   "explicacion": "Desde allí se enviaron mensajeros a dos reyes.",
+   "verificar": [
+    {
+     "ref": "11:16",
+     "contiene": [
+      "anduvo por el desierto hasta el Mar Rojo, y llegó a Cades"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cades",
+    "a cades"
+   ],
+   "mostrar": "A Cades"
+  },
+  {
+   "id": "JUE11-D09",
+   "dif": "dificil",
+   "ref": "Jue 11:17",
+   "pregunta": "Además del rey de Edom, ¿cuál de estos reyes rechazó la petición de Israel, según Jefté?",
+   "explicacion": "Israel se quedó entonces donde estaba.",
+   "verificar": [
+    {
+     "ref": "11:17",
+     "contiene": [
+      "Envió también al rey de Moab, el cual tampoco quiso"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El rey de Moab",
+    "El rey de Siria",
+    "El rey de Madián",
+    "El rey de Sidón"
+   ]
+  },
+  {
+   "id": "JUE11-D10",
+   "dif": "dificil",
+   "ref": "Jue 11:18",
+   "pregunta": "Según Jefté, ¿por qué lado de la tierra de Moab vino Israel tras rodear aquella tierra?",
+   "explicacion": "Israel no entró en el territorio de Moab.",
+   "verificar": [
+    {
+     "ref": "11:18",
+     "contiene": [
+      "viniendo por el lado oriental de la tierra de Moab"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por el lado oriental",
+    "Por el lado occidental",
+    "Por el lado norte",
+    "Por el lado sur"
+   ]
+  },
+  {
+   "id": "JUE11-D11",
+   "dif": "dificil",
+   "ref": "Jue 11:19",
+   "pregunta": "¿De qué ciudad era rey Sehón, el rey de los amorreos?",
+   "explicacion": "Israel le envió mensajeros.",
+   "verificar": [
+    {
+     "ref": "11:19",
+     "contiene": [
+      "Sehón rey de los amorreos, rey de Hesbón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "hesbon",
+    "de hesbon"
+   ],
+   "mostrar": "De Hesbón"
+  },
+  {
+   "id": "JUE11-D12",
+   "dif": "dificil",
+   "ref": "Jue 11:20",
+   "pregunta": "¿Dónde acampó Sehón con toda su gente para pelear contra Israel?",
+   "explicacion": "Jefté lo recordó en su mensaje al rey de los amonitas.",
+   "verificar": [
+    {
+     "ref": "11:20",
+     "contiene": [
+      "acampó en Jahaza, y peleó contra Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En Jahaza",
+    "En Gilgal",
+    "En Siquem",
+    "En Jericó"
+   ]
+  },
+  {
+   "id": "JUE11-D13",
+   "dif": "dificil",
+   "ref": "Jue 11:25",
+   "pregunta": "¿De quién era hijo Balac, el rey al que Jefté mencionó en su mensaje?",
+   "explicacion": "Jefté preguntó si aquel rey hizo guerra contra Israel.",
+   "verificar": [
+    {
+     "ref": "11:25",
+     "contiene": [
+      "Balac hijo de Zipor, rey de Moab"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Zipor",
+    "De Beor",
+    "De Og",
+    "De Hamor"
+   ]
+  },
+  {
+   "id": "JUE11-D14",
+   "dif": "dificil",
+   "ref": "Jue 11:26",
+   "pregunta": "Según Jefté, ¿cuántos años llevaba Israel habitando Aroer y sus aldeas?",
+   "explicacion": "Preguntó por qué no las habían recobrado en ese tiempo.",
+   "verificar": [
+    {
+     "ref": "11:26",
+     "contiene": [
+      "habitando por trescientos años"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "trescientos",
+    "300",
+    "trescientos anos",
+    "300 anos"
+   ],
+   "mostrar": "Trescientos"
+  },
+  {
+   "id": "JUE11-D15",
+   "dif": "dificil",
+   "ref": "Jue 11:29",
+   "pregunta": "Además de Galaad, ¿por qué territorio pasó Jefté cuando iba hacia los hijos de Amón?",
+   "explicacion": "Después pasó a los hijos de Amón.",
+   "verificar": [
+    {
+     "ref": "11:29",
+     "contiene": [
+      "pasó por Galaad y Manasés, y de allí pasó a Mizpa de Galaad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Manasés",
+    "Judá",
+    "Benjamín",
+    "Isacar"
+   ]
+  },
+  {
+   "id": "JUE11-D16",
+   "dif": "dificil",
+   "ref": "Jue 11:31",
+   "pregunta": "¿Qué clase de ofrenda nombró Jefté en su voto a Jehová?",
+   "explicacion": "Hizo el voto antes de pelear contra los amonitas.",
+   "verificar": [
+    {
+     "ref": "11:31",
+     "contiene": [
+      "y lo ofreceré en holocausto"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "holocausto",
+    "un holocausto",
+    "en holocausto",
+    "el holocausto"
+   ],
+   "mostrar": "Holocausto"
+  },
+  {
+   "id": "JUE11-D17",
+   "dif": "dificil",
+   "ref": "Jue 11:33",
+   "pregunta": "¿Cuántas ciudades abarcó la derrota de los amonitas desde Aroer hasta Minit?",
+   "explicacion": "Los derrotó con muy grande estrago.",
+   "verificar": [
+    {
+     "ref": "11:33",
+     "contiene": [
+      "Y desde Aroer hasta llegar a Minit, veinte ciudades"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "veinte",
+    "20",
+    "veinte ciudades",
+    "20 ciudades"
+   ],
+   "mostrar": "Veinte"
+  },
+  {
+   "id": "JUE11-D18",
+   "dif": "dificil",
+   "ref": "Jue 11:33",
+   "pregunta": "Además de Minit, ¿hasta qué lugar derrotó Jefté a los amonitas?",
+   "explicacion": "Así fueron sometidos por los hijos de Israel.",
+   "verificar": [
+    {
+     "ref": "11:33",
+     "contiene": [
+      "y hasta la vega de las viñas, los derrotó"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hasta la vega de las viñas",
+    "Hasta el valle de la sal",
+    "Hasta el monte de los olivos",
+    "Hasta la fuente de las palmeras"
+   ]
+  },
+  {
+   "id": "JUE11-D19",
+   "dif": "dificil",
+   "ref": "Jue 11:35",
+   "pregunta": "¿Qué dijo Jefté a su hija que no podría hacer tras dar palabra a Jehová?",
+   "explicacion": "Le dijo que lo había abatido.",
+   "verificar": [
+    {
+     "ref": "11:35",
+     "contiene": [
+      "le he dado palabra a Jehová, y no podré retractarme"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Retractarse",
+    "Perdonarse",
+    "Alegrarse",
+    "Defenderse"
+   ]
+  },
+  {
+   "id": "JUE11-D20",
+   "dif": "dificil",
+   "ref": "Jue 11:38",
+   "pregunta": "¿Por dónde anduvo la hija de Jefté durante el plazo que le concedió su padre?",
+   "explicacion": "Lloró allí su virginidad.",
+   "verificar": [
+    {
+     "ref": "11:38",
+     "contiene": [
+      "y lloró su virginidad por los montes"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "por los montes",
+    "los montes",
+    "montes",
+    "en los montes",
+    "el monte",
+    "por el monte",
+    "monte"
+   ],
+   "mostrar": "Por los montes"
+  },
+  {
+   "id": "JUE11-D21",
+   "dif": "dificil",
+   "ref": "Jue 11:40",
+   "pregunta": "¿Cuántos días al año iban las doncellas de Israel a endechar a la hija de Jefté?",
+   "explicacion": "Se hizo costumbre en Israel.",
+   "verificar": [
+    {
+     "ref": "11:40",
+     "contiene": [
+      "a endechar a la hija de Jefté galaadita, cuatro días en el año"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cuatro",
+    "Siete",
+    "Tres",
+    "Diez"
+   ]
+  }
+ ]
+}

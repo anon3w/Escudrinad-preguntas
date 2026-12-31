@@ -1,0 +1,664 @@
+{
+ "libro": "Jueces",
+ "nivel": "Jueces 12",
+ "titulo": "Jefté y tres jueces más",
+ "capitulos": [
+  12
+ ],
+ "preguntas": [
+  {
+   "id": "JUE12-F01",
+   "dif": "facil",
+   "ref": "Jue 12:1",
+   "pregunta": "¿De qué se quejaron los varones de Efraín ante Jefté?",
+   "explicacion": "Se referían a la guerra contra los hijos de Amón.",
+   "verificar": [
+    {
+     "ref": "12:1",
+     "contiene": [
+      "y no nos llamaste para que fuéramos contigo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De que no los llamó a la guerra",
+    "De que ocupó sus ciudades",
+    "De que no repartió el botín",
+    "De que hizo paz con Amón"
+   ]
+  },
+  {
+   "id": "JUE12-F02",
+   "dif": "facil",
+   "ref": "Jue 12:1",
+   "pregunta": "¿Qué amenazaron los varones de Efraín con quemar junto con Jefté?",
+   "explicacion": "Estaban enojados con él.",
+   "verificar": [
+    {
+     "ref": "12:1",
+     "contiene": [
+      "Nosotros quemaremos tu casa contigo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "su casa",
+    "casa",
+    "la casa",
+    "la casa de jefte",
+    "casa de jefte"
+   ],
+   "mostrar": "Su casa"
+  },
+  {
+   "id": "JUE12-F03",
+   "dif": "facil",
+   "ref": "Jue 12:3",
+   "pregunta": "¿Qué dijo Jefté que arriesgó al pasar contra los hijos de Amón?",
+   "explicacion": "Lo dijo al responder a los varones de Efraín.",
+   "verificar": [
+    {
+     "ref": "12:3",
+     "contiene": [
+      "arriesgué mi vida, y pasé contra los hijos de Amón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "su vida",
+    "la vida",
+    "vida"
+   ],
+   "mostrar": "Su vida"
+  },
+  {
+   "id": "JUE12-F04",
+   "dif": "facil",
+   "ref": "Jue 12:3",
+   "pregunta": "Según Jefté, ¿quién le entregó a los hijos de Amón?",
+   "explicacion": "Por eso preguntó a los de Efraín por qué subían contra él.",
+   "verificar": [
+    {
+     "ref": "12:3",
+     "contiene": [
+      "y Jehová me los entregó"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jehova",
+    "dios",
+    "jehova dios",
+    "el senor"
+   ],
+   "mostrar": "Jehová"
+  },
+  {
+   "id": "JUE12-F05",
+   "dif": "facil",
+   "ref": "Jue 12:4",
+   "pregunta": "¿A quiénes reunió Jefté para pelear contra Efraín?",
+   "explicacion": "Eran los de su propia tierra.",
+   "verificar": [
+    {
+     "ref": "12:4",
+     "contiene": [
+      "reunió Jefté a todos los varones de Galaad, y peleó contra Efraín"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A todos los varones de Galaad",
+    "A todos los varones de Judá",
+    "A los mejores guerreros de Amón",
+    "A los ancianos de Manasés"
+   ]
+  },
+  {
+   "id": "JUE12-F06",
+   "dif": "facil",
+   "ref": "Jue 12:5",
+   "pregunta": "¿De qué río eran los vados que los galaaditas tomaron a los de Efraín?",
+   "explicacion": "Por allí querían pasar los que huían.",
+   "verificar": [
+    {
+     "ref": "12:5",
+     "contiene": [
+      "los galaaditas tomaron los vados del Jordán a los de Efraín"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jordan",
+    "el jordan",
+    "del jordan",
+    "rio jordan",
+    "el rio jordan",
+    "del rio jordan"
+   ],
+   "mostrar": "Del Jordán"
+  },
+  {
+   "id": "JUE12-F07",
+   "dif": "facil",
+   "ref": "Jue 12:6",
+   "pregunta": "¿Qué palabra pedían los de Galaad que dijera quien quería pasar por los vados?",
+   "explicacion": "Los de Efraín no podían pronunciarla correctamente.",
+   "verificar": [
+    {
+     "ref": "12:6",
+     "contiene": [
+      "Ahora, pues, di Shibolet"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "shibolet",
+    "shiboleth",
+    "shibbolet",
+    "shibboleth",
+    "schibolet",
+    "chibolet"
+   ],
+   "mostrar": "Shibolet"
+  },
+  {
+   "id": "JUE12-F08",
+   "dif": "facil",
+   "ref": "Jue 12:6",
+   "pregunta": "¿Cuántos murieron de los de Efraín?",
+   "explicacion": "Muchos cayeron junto a los vados.",
+   "verificar": [
+    {
+     "ref": "12:6",
+     "contiene": [
+      "murieron entonces de los de Efraín cuarenta y dos mil"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cuarenta y dos mil",
+    "Veintidós mil",
+    "Doce mil",
+    "Ciento veinte mil"
+   ]
+  },
+  {
+   "id": "JUE12-F09",
+   "dif": "facil",
+   "ref": "Jue 12:7",
+   "pregunta": "¿Cuántos años juzgó Jefté a Israel?",
+   "explicacion": "Después murió y fue sepultado.",
+   "verificar": [
+    {
+     "ref": "12:7",
+     "contiene": [
+      "Y Jefté juzgó a Israel seis años"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "seis",
+    "6",
+    "seis anos",
+    "6 anos"
+   ],
+   "mostrar": "Seis"
+  },
+  {
+   "id": "JUE12-F10",
+   "dif": "facil",
+   "ref": "Jue 12:8",
+   "pregunta": "¿Quién juzgó a Israel justo después de Jefté?",
+   "explicacion": "El capítulo nombra a tres jueces después de Jefté.",
+   "verificar": [
+    {
+     "ref": "12:8",
+     "contiene": [
+      "Después de él juzgó a Israel Ibzán"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ibzán",
+    "Elón",
+    "Abdón",
+    "Tola"
+   ]
+  },
+  {
+   "id": "JUE12-F11",
+   "dif": "facil",
+   "ref": "Jue 12:8",
+   "pregunta": "¿De qué ciudad era el juez Ibzán?",
+   "explicacion": "Allí mismo fue sepultado.",
+   "verificar": [
+    {
+     "ref": "12:8",
+     "contiene": [
+      "Después de él juzgó a Israel Ibzán de Belén"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "belen",
+    "de belen"
+   ],
+   "mostrar": "De Belén"
+  },
+  {
+   "id": "JUE12-F12",
+   "dif": "facil",
+   "ref": "Jue 12:9",
+   "pregunta": "¿Cuántos hijos e hijas tuvo el juez Ibzán?",
+   "explicacion": "Fue juez después de Jefté.",
+   "verificar": [
+    {
+     "ref": "12:9",
+     "contiene": [
+      "el cual tuvo treinta hijos y treinta hijas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Treinta hijos y treinta hijas",
+    "Cuarenta hijos y treinta hijas",
+    "Veinte hijos y diez hijas",
+    "Doce hijos y doce hijas"
+   ]
+  },
+  {
+   "id": "JUE12-F13",
+   "dif": "facil",
+   "ref": "Jue 12:11",
+   "pregunta": "¿Cuántos años juzgó Elón a Israel?",
+   "explicacion": "Fue juez después de Ibzán.",
+   "verificar": [
+    {
+     "ref": "12:11",
+     "contiene": [
+      "Elón zabulonita, el cual juzgó a Israel diez años"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Diez",
+    "Siete",
+    "Ocho",
+    "Veinte"
+   ]
+  },
+  {
+   "id": "JUE12-F14",
+   "dif": "facil",
+   "ref": "Jue 12:14",
+   "pregunta": "¿Cuántos hijos tuvo el juez Abdón?",
+   "explicacion": "También tuvo nietos.",
+   "verificar": [
+    {
+     "ref": "12:14",
+     "contiene": [
+      "Este tuvo cuarenta hijos y treinta nietos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cuarenta",
+    "40",
+    "cuarenta hijos",
+    "40 hijos"
+   ],
+   "mostrar": "Cuarenta"
+  },
+  {
+   "id": "JUE12-D01",
+   "dif": "dificil",
+   "ref": "Jue 12:1",
+   "pregunta": "¿Hacia dónde pasaron los varones de Efraín cuando se reunieron para hablar con Jefté?",
+   "explicacion": "Iban a pedirle explicaciones.",
+   "verificar": [
+    {
+     "ref": "12:1",
+     "contiene": [
+      "se reunieron los varones de Efraín, y pasaron hacia el norte"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hacia el norte",
+    "Hacia el sur",
+    "Hacia el oriente",
+    "Hacia el mar"
+   ]
+  },
+  {
+   "id": "JUE12-D02",
+   "dif": "dificil",
+   "ref": "Jue 12:2",
+   "pregunta": "¿Qué contestó Jefté a la queja de los varones de Efraín?",
+   "explicacion": "Su versión era distinta de la de ellos.",
+   "verificar": [
+    {
+     "ref": "12:2",
+     "contiene": [
+      "y os llamé, y no me defendisteis de su mano"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que los llamó y no lo defendieron",
+    "Que no tuvo tiempo de avisarlos",
+    "Que no confiaba en ellos",
+    "Que Jehová no quiso que fueran"
+   ]
+  },
+  {
+   "id": "JUE12-D03",
+   "dif": "dificil",
+   "ref": "Jue 12:4",
+   "pregunta": "¿Qué habían dicho los de Efraín que eran los galaaditas?",
+   "explicacion": "Se cuenta como causa de la derrota de Efraín.",
+   "verificar": [
+    {
+     "ref": "12:4",
+     "contiene": [
+      "porque habían dicho: Vosotros sois fugitivos de Efraín"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Fugitivos de Efraín",
+    "Siervos de Amón",
+    "Ladrones de Manasés",
+    "Extranjeros en Israel"
+   ]
+  },
+  {
+   "id": "JUE12-D04",
+   "dif": "dificil",
+   "ref": "Jue 12:5",
+   "pregunta": "¿Qué preguntaban los de Galaad a quien quería pasar por los vados?",
+   "explicacion": "Si lo negaba, lo sometían a otra prueba.",
+   "verificar": [
+    {
+     "ref": "12:5",
+     "contiene": [
+      "los de Galaad les preguntaban: ¿Eres tú efrateo?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Si era efrateo",
+    "Si llevaba armas",
+    "Si conocía a Jefté",
+    "Si servía a Jehová"
+   ]
+  },
+  {
+   "id": "JUE12-D05",
+   "dif": "dificil",
+   "ref": "Jue 12:7",
+   "pregunta": "¿Dónde fue sepultado Jefté?",
+   "explicacion": "El texto no da el nombre del lugar.",
+   "verificar": [
+    {
+     "ref": "12:7",
+     "contiene": [
+      "fue sepultado en una de las ciudades de Galaad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En una de las ciudades de Galaad",
+    "En una cueva del monte de Efraín",
+    "En un campo junto al Jordán",
+    "En la frontera de los amonitas"
+   ]
+  },
+  {
+   "id": "JUE12-D06",
+   "dif": "dificil",
+   "ref": "Jue 12:9",
+   "pregunta": "¿Qué hizo el juez Ibzán con sus hijas?",
+   "explicacion": "También buscó fuera mujeres para sus hijos.",
+   "verificar": [
+    {
+     "ref": "12:9",
+     "contiene": [
+      "treinta hijas, las cuales casó fuera"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las casó fuera",
+    "Las casó con levitas",
+    "Las casó con efrateos",
+    "Las dejó sin casar"
+   ]
+  },
+  {
+   "id": "JUE12-D07",
+   "dif": "dificil",
+   "ref": "Jue 12:9",
+   "pregunta": "¿Cuántos años juzgó Ibzán a Israel?",
+   "explicacion": "Fue el primer juez después de Jefté.",
+   "verificar": [
+    {
+     "ref": "12:9",
+     "contiene": [
+      "y juzgó a Israel siete años"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "siete",
+    "7",
+    "siete anos",
+    "7 anos"
+   ],
+   "mostrar": "Siete"
+  },
+  {
+   "id": "JUE12-D08",
+   "dif": "dificil",
+   "ref": "Jue 12:12",
+   "pregunta": "¿En qué lugar fue sepultado el juez Elón?",
+   "explicacion": "Estaba en la tierra de su tribu.",
+   "verificar": [
+    {
+     "ref": "12:12",
+     "contiene": [
+      "Y murió Elón zabulonita, y fue sepultado en Ajalón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En Ajalón",
+    "En Silo",
+    "En Samir",
+    "En Timnat"
+   ]
+  },
+  {
+   "id": "JUE12-D09",
+   "dif": "dificil",
+   "ref": "Jue 12:12",
+   "pregunta": "¿En la tierra de qué tribu fue sepultado el juez Elón?",
+   "explicacion": "Era la tribu a la que pertenecía.",
+   "verificar": [
+    {
+     "ref": "12:12",
+     "contiene": [
+      "en la tierra de Zabulón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "zabulon",
+    "de zabulon",
+    "en zabulon",
+    "la tribu de zabulon",
+    "tribu de zabulon",
+    "tierra de zabulon",
+    "en la tierra de zabulon",
+    "la tierra de zabulon"
+   ],
+   "mostrar": "Zabulón"
+  },
+  {
+   "id": "JUE12-D10",
+   "dif": "dificil",
+   "ref": "Jue 12:13",
+   "pregunta": "¿Quién juzgó a Israel después de Elón?",
+   "explicacion": "Es el último juez que nombra el capítulo.",
+   "verificar": [
+    {
+     "ref": "12:13",
+     "contiene": [
+      "Después de él juzgó a Israel Abdón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Abdón",
+    "Sansón",
+    "Jair",
+    "Aod"
+   ]
+  },
+  {
+   "id": "JUE12-D11",
+   "dif": "dificil",
+   "ref": "Jue 12:13",
+   "pregunta": "¿Cómo se llamaba el padre del juez Abdón?",
+   "explicacion": "Se nombra al empezar y al terminar su historia.",
+   "verificar": [
+    {
+     "ref": "12:13",
+     "contiene": [
+      "Abdón hijo de Hilel"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "hilel",
+    "hillel"
+   ],
+   "mostrar": "Hilel"
+  },
+  {
+   "id": "JUE12-D12",
+   "dif": "dificil",
+   "ref": "Jue 12:14",
+   "pregunta": "¿Sobre cuántos asnos cabalgaban los hijos y nietos del juez Abdón?",
+   "explicacion": "Había uno para cada uno de ellos.",
+   "verificar": [
+    {
+     "ref": "12:14",
+     "contiene": [
+      "que cabalgaban sobre setenta asnos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Setenta",
+    "Treinta",
+    "Cincuenta",
+    "Cien"
+   ]
+  },
+  {
+   "id": "JUE12-D13",
+   "dif": "dificil",
+   "ref": "Jue 12:14",
+   "pregunta": "¿Cuántos años juzgó Abdón a Israel?",
+   "explicacion": "Con su muerte termina el capítulo.",
+   "verificar": [
+    {
+     "ref": "12:14",
+     "contiene": [
+      "y juzgó a Israel ocho años"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ocho",
+    "8",
+    "ocho anos",
+    "8 anos"
+   ],
+   "mostrar": "Ocho"
+  },
+  {
+   "id": "JUE12-D14",
+   "dif": "dificil",
+   "ref": "Jue 12:15",
+   "pregunta": "¿En qué ciudad fue sepultado el juez Abdón?",
+   "explicacion": "Estaba en la tierra de Efraín.",
+   "verificar": [
+    {
+     "ref": "12:15",
+     "contiene": [
+      "fue sepultado en Piratón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En Piratón",
+    "En Belén",
+    "En Mizpa",
+    "En Ofra"
+   ]
+  },
+  {
+   "id": "JUE12-D15",
+   "dif": "dificil",
+   "ref": "Jue 12:15",
+   "pregunta": "¿En qué monte fue sepultado el juez Abdón?",
+   "explicacion": "El lugar pertenecía a la tierra de Efraín.",
+   "verificar": [
+    {
+     "ref": "12:15",
+     "contiene": [
+      "en la tierra de Efraín, en el monte de Amalec"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el monte de Amalec",
+    "En el monte Gerizim",
+    "En el monte Carmelo",
+    "En el monte Nebo"
+   ]
+  }
+ ]
+}

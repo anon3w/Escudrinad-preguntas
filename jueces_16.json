@@ -1,0 +1,983 @@
+{
+ "libro": "Jueces",
+ "nivel": "Jueces 16",
+ "titulo": "Sansón y Dalila",
+ "capitulos": [
+  16
+ ],
+ "preguntas": [
+  {
+   "id": "JUE16-F01",
+   "dif": "facil",
+   "ref": "Jue 16:1",
+   "pregunta": "¿En qué ciudad rodearon a Sansón para matarlo?",
+   "explicacion": "Estuvieron callados toda la noche.",
+   "verificar": [
+    {
+     "ref": "16:1",
+     "contiene": [
+      "Fue Sansón a Gaza"
+     ]
+    },
+    {
+     "ref": "16:2",
+     "contiene": [
+      "fue dicho a los de Gaza: Sansón ha venido acá. Y lo rodearon"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "gaza",
+    "en gaza",
+    "la ciudad de gaza"
+   ],
+   "mostrar": "Gaza"
+  },
+  {
+   "id": "JUE16-F02",
+   "dif": "facil",
+   "ref": "Jue 16:3",
+   "pregunta": "¿Qué se echó Sansón al hombro al salir de la ciudad donde lo acechaban?",
+   "explicacion": "Las subió a la cumbre de un monte.",
+   "verificar": [
+    {
+     "ref": "16:3",
+     "contiene": [
+      "tomando las puertas de la ciudad con sus dos pilares y su cerrojo, se las echó al hombro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las puertas de la ciudad",
+    "Las armas de los guardas",
+    "El altar de la ciudad",
+    "El trono del rey"
+   ]
+  },
+  {
+   "id": "JUE16-F03",
+   "dif": "facil",
+   "ref": "Jue 16:5",
+   "pregunta": "¿Quiénes pidieron a Dalila que engañara a Sansón?",
+   "explicacion": "Le prometieron dinero por hacerlo.",
+   "verificar": [
+    {
+     "ref": "16:5",
+     "contiene": [
+      "vinieron a ella los príncipes de los filisteos, y le dijeron: Engáñale"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los príncipes de los filisteos",
+    "Los ancianos de Judá",
+    "Los hermanos de Sansón",
+    "Los mercaderes de Madián"
+   ]
+  },
+  {
+   "id": "JUE16-F04",
+   "dif": "facil",
+   "ref": "Jue 16:5",
+   "pregunta": "¿Qué debía averiguar Dalila acerca de Sansón?",
+   "explicacion": "Querían atarlo y dominarlo.",
+   "verificar": [
+    {
+     "ref": "16:5",
+     "contiene": [
+      "infórmate en qué consiste su gran fuerza"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En qué consistía su fuerza",
+    "Dónde guardaba sus armas",
+    "Cuándo volvería a su casa",
+    "Quiénes eran sus aliados"
+   ]
+  },
+  {
+   "id": "JUE16-F05",
+   "dif": "facil",
+   "ref": "Jue 16:7",
+   "pregunta": "La primera vez que engañó a Dalila, ¿con qué dijo Sansón que debían atarlo?",
+   "explicacion": "Dijo que así se debilitaría.",
+   "verificar": [
+    {
+     "ref": "16:7",
+     "contiene": [
+      "Si me ataren con siete mimbres verdes que aún no estén enjutos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con siete mimbres verdes",
+    "Con siete cadenas de bronce",
+    "Con siete correas de cuero",
+    "Con siete lienzos de lino"
+   ]
+  },
+  {
+   "id": "JUE16-F06",
+   "dif": "facil",
+   "ref": "Jue 16:9",
+   "pregunta": "¿Qué decía Dalila a Sansón para probar si estaba vencido?",
+   "explicacion": "Se lo dijo en cada intento.",
+   "verificar": [
+    {
+     "ref": "16:9",
+     "contiene": [
+      "¡Sansón, los filisteos contra ti!"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que los filisteos iban contra él",
+    "Que los de Judá iban a entregarlo",
+    "Que la casa se estaba quemando",
+    "Que su padre venía a buscarlo"
+   ]
+  },
+  {
+   "id": "JUE16-F07",
+   "dif": "facil",
+   "ref": "Jue 16:11",
+   "pregunta": "La segunda vez que engañó a Dalila, ¿con qué dijo Sansón que debían atarlo?",
+   "explicacion": "No debían haberse usado antes.",
+   "verificar": [
+    {
+     "ref": "16:11",
+     "contiene": [
+      "Si me ataren fuertemente con cuerdas nuevas que no se hayan usado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con cuerdas nuevas",
+    "Con grillos de hierro",
+    "Con ramas de olivo",
+    "Con redes de pesca"
+   ]
+  },
+  {
+   "id": "JUE16-F08",
+   "dif": "facil",
+   "ref": "Jue 16:16",
+   "pregunta": "¿Cómo consiguió Dalila que Sansón le descubriera la verdad?",
+   "explicacion": "Él acabó por abrirle todo su corazón.",
+   "verificar": [
+    {
+     "ref": "16:16",
+     "contiene": [
+      "presionándole ella cada día con sus palabras e importunándole"
+     ]
+    },
+    {
+     "ref": "16:17",
+     "contiene": [
+      "Le descubrió, pues, todo su corazón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Presionándolo cada día",
+    "Dándole mucho vino",
+    "Amenazando a su padre",
+    "Ofreciéndole dinero"
+   ]
+  },
+  {
+   "id": "JUE16-F09",
+   "dif": "facil",
+   "ref": "Jue 16:17",
+   "pregunta": "¿Qué dijo Sansón a Dalila que nunca había llegado a su cabeza?",
+   "explicacion": "Le explicó que era por su consagración a Dios.",
+   "verificar": [
+    {
+     "ref": "16:17",
+     "contiene": [
+      "Nunca a mi cabeza llegó navaja"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "navaja",
+    "la navaja",
+    "una navaja"
+   ],
+   "mostrar": "Navaja"
+  },
+  {
+   "id": "JUE16-F10",
+   "dif": "facil",
+   "ref": "Jue 16:19",
+   "pregunta": "¿Sobre qué hizo Dalila que se durmiera Sansón antes de que lo raparan?",
+   "explicacion": "Después llamó a quien le cortaría el cabello.",
+   "verificar": [
+    {
+     "ref": "16:19",
+     "contiene": [
+      "ella hizo que él se durmiese sobre sus rodillas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sus rodillas",
+    "rodillas",
+    "las rodillas",
+    "sobre sus rodillas",
+    "las rodillas de dalila",
+    "sobre las rodillas de dalila",
+    "las rodillas de ella"
+   ],
+   "mostrar": "Sobre sus rodillas"
+  },
+  {
+   "id": "JUE16-F11",
+   "dif": "facil",
+   "ref": "Jue 16:20",
+   "pregunta": "¿Qué no sabía Sansón al despertar después de ser rapado?",
+   "explicacion": "Pensaba escapar como las otras veces.",
+   "verificar": [
+    {
+     "ref": "16:20",
+     "contiene": [
+      "él no sabía que Jehová ya se había apartado de él"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que Jehová se había apartado de él",
+    "Que Dalila se había marchado",
+    "Que había dormido tres días",
+    "Que estaba en otra ciudad"
+   ]
+  },
+  {
+   "id": "JUE16-F12",
+   "dif": "facil",
+   "ref": "Jue 16:21",
+   "pregunta": "¿Qué hicieron los filisteos a Sansón cuando le echaron mano?",
+   "explicacion": "Después se lo llevaron preso.",
+   "verificar": [
+    {
+     "ref": "16:21",
+     "contiene": [
+      "le echaron mano, y le sacaron los ojos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Le sacaron los ojos",
+    "Le cortaron las manos",
+    "Le quebraron las piernas",
+    "Le cortaron la lengua"
+   ]
+  },
+  {
+   "id": "JUE16-F13",
+   "dif": "facil",
+   "ref": "Jue 16:21",
+   "pregunta": "¿Qué trabajo hacía Sansón en la cárcel?",
+   "explicacion": "Lo hacía estando atado.",
+   "verificar": [
+    {
+     "ref": "16:21",
+     "contiene": [
+      "le ataron con cadenas para que moliese en la cárcel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Moler",
+    "Tejer",
+    "Cavar pozos",
+    "Hacer ladrillos"
+   ]
+  },
+  {
+   "id": "JUE16-F14",
+   "dif": "facil",
+   "ref": "Jue 16:22",
+   "pregunta": "¿Qué comenzó a crecerle a Sansón estando preso?",
+   "explicacion": "Ocurrió después de que lo raparan.",
+   "verificar": [
+    {
+     "ref": "16:22",
+     "contiene": [
+      "el cabello de su cabeza comenzó a crecer"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "el cabello",
+    "cabello",
+    "su cabello",
+    "el cabello de su cabeza",
+    "pelo",
+    "el pelo",
+    "su pelo"
+   ],
+   "mostrar": "El cabello"
+  },
+  {
+   "id": "JUE16-F15",
+   "dif": "facil",
+   "ref": "Jue 16:23",
+   "pregunta": "¿Cómo se llamaba el dios de los filisteos al que ofrecieron sacrificio por la captura de Sansón?",
+   "explicacion": "Creían que él les había entregado a su enemigo.",
+   "verificar": [
+    {
+     "ref": "16:23",
+     "contiene": [
+      "para ofrecer sacrificio a Dagón su dios"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "dagon"
+   ],
+   "mostrar": "Dagón"
+  },
+  {
+   "id": "JUE16-F16",
+   "dif": "facil",
+   "ref": "Jue 16:25",
+   "pregunta": "¿Para qué hicieron llamar a Sansón los filisteos reunidos en la casa?",
+   "explicacion": "Su corazón estaba alegre.",
+   "verificar": [
+    {
+     "ref": "16:25",
+     "contiene": [
+      "Llamad a Sansón, para que nos divierta"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para que los divirtiera",
+    "Para darle muerte",
+    "Para ponerlo en libertad",
+    "Para que adorara a su dios"
+   ]
+  },
+  {
+   "id": "JUE16-F17",
+   "dif": "facil",
+   "ref": "Jue 16:25",
+   "pregunta": "¿Entre qué partes de la casa pusieron a Sansón los filisteos?",
+   "explicacion": "Lo habían sacado de la cárcel.",
+   "verificar": [
+    {
+     "ref": "16:25",
+     "contiene": [
+      "lo pusieron entre las columnas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "columnas",
+    "las columnas",
+    "entre las columnas",
+    "las dos columnas",
+    "dos columnas"
+   ],
+   "mostrar": "Entre las columnas"
+  },
+  {
+   "id": "JUE16-F18",
+   "dif": "facil",
+   "ref": "Jue 16:28",
+   "pregunta": "¿Qué pidió Sansón a Jehová en su última oración?",
+   "explicacion": "Lo pidió «solamente esta vez».",
+   "verificar": [
+    {
+     "ref": "16:28",
+     "contiene": [
+      "fortaléceme, te ruego, solamente esta vez"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que lo fortaleciera",
+    "Que le devolviera la vista",
+    "Que lo librara de la muerte",
+    "Que enviara fuego del cielo"
+   ]
+  },
+  {
+   "id": "JUE16-F19",
+   "dif": "facil",
+   "ref": "Jue 16:30",
+   "pregunta": "¿Qué ocurrió cuando Sansón se inclinó con toda su fuerza?",
+   "explicacion": "Estaban allí los principales de los filisteos.",
+   "verificar": [
+    {
+     "ref": "16:30",
+     "contiene": [
+      "se inclinó con toda su fuerza, y cayó la casa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cayó la casa",
+    "Se abrieron las puertas",
+    "Tembló toda la ciudad",
+    "Huyeron los filisteos"
+   ]
+  },
+  {
+   "id": "JUE16-F20",
+   "dif": "facil",
+   "ref": "Jue 16:31",
+   "pregunta": "¿En el sepulcro de quién fue sepultado Sansón?",
+   "explicacion": "Su familia descendió a buscarlo.",
+   "verificar": [
+    {
+     "ref": "16:31",
+     "contiene": [
+      "en el sepulcro de su padre Manoa"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "manoa",
+    "de manoa",
+    "su padre",
+    "de su padre",
+    "su padre manoa",
+    "de su padre manoa",
+    "en el de su padre",
+    "el de su padre",
+    "el de manoa"
+   ],
+   "mostrar": "De su padre Manoa"
+  },
+  {
+   "id": "JUE16-F21",
+   "dif": "facil",
+   "ref": "Jue 16:21",
+   "pregunta": "¿Con qué tuvieron atado los filisteos a Sansón en la cárcel?",
+   "explicacion": "Lo habían llevado preso a Gaza.",
+   "verificar": [
+    {
+     "ref": "16:21",
+     "contiene": [
+      "le ataron con cadenas para que moliese en la cárcel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con cadenas",
+    "Con mimbres verdes",
+    "Con cuerdas nuevas",
+    "Con un yugo de madera"
+   ]
+  },
+  {
+   "id": "JUE16-D01",
+   "dif": "dificil",
+   "ref": "Jue 16:2",
+   "pregunta": "¿Hasta cuándo pensaban esperar para matar a Sansón los que lo acechaban en la ciudad?",
+   "explicacion": "Guardaron silencio para no ser descubiertos.",
+   "verificar": [
+    {
+     "ref": "16:2",
+     "contiene": [
+      "Hasta la luz de la mañana; entonces lo mataremos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hasta la luz de la mañana",
+    "Hasta la caída de la tarde",
+    "Hasta el día de reposo",
+    "Hasta el día siguiente al mediodía"
+   ]
+  },
+  {
+   "id": "JUE16-D02",
+   "dif": "dificil",
+   "ref": "Jue 16:3",
+   "pregunta": "¿A qué hora se levantó Sansón la noche en que lo acechaban en la ciudad?",
+   "explicacion": "Se marchó antes de que llegara el día.",
+   "verificar": [
+    {
+     "ref": "16:3",
+     "contiene": [
+      "a la medianoche se levantó"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "medianoche",
+    "a la medianoche",
+    "a medianoche",
+    "la medianoche",
+    "media noche",
+    "a media noche",
+    "a la media noche",
+    "a las doce"
+   ],
+   "mostrar": "A la medianoche"
+  },
+  {
+   "id": "JUE16-D03",
+   "dif": "dificil",
+   "ref": "Jue 16:3",
+   "pregunta": "¿Delante de qué ciudad estaba el monte al que subió Sansón con su carga al hombro?",
+   "explicacion": "Llegó hasta la cumbre.",
+   "verificar": [
+    {
+     "ref": "16:3",
+     "contiene": [
+      "las subió a la cumbre del monte que está delante de Hebrón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "hebron",
+    "de hebron"
+   ],
+   "mostrar": "Hebrón"
+  },
+  {
+   "id": "JUE16-D04",
+   "dif": "dificil",
+   "ref": "Jue 16:4",
+   "pregunta": "¿En qué valle se enamoró Sansón de Dalila?",
+   "explicacion": "Fue después de su huida nocturna.",
+   "verificar": [
+    {
+     "ref": "16:4",
+     "contiene": [
+      "se enamoró de una mujer en el valle de Sorec"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sorec",
+    "de sorec",
+    "el de sorec",
+    "valle de sorec",
+    "el valle de sorec",
+    "en el valle de sorec"
+   ],
+   "mostrar": "Sorec"
+  },
+  {
+   "id": "JUE16-D05",
+   "dif": "dificil",
+   "ref": "Jue 16:5",
+   "pregunta": "¿Cuántos siclos de plata prometió a Dalila cada uno de los que le pidieron engañar a Sansón?",
+   "explicacion": "Era la paga por descubrir su secreto.",
+   "verificar": [
+    {
+     "ref": "16:5",
+     "contiene": [
+      "cada uno de nosotros te dará mil cien siclos de plata"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "mil cien",
+    "1100",
+    "1 100",
+    "mil ciento",
+    "mil cien siclos",
+    "1100 siclos"
+   ],
+   "mostrar": "Mil cien"
+  },
+  {
+   "id": "JUE16-D06",
+   "dif": "dificil",
+   "ref": "Jue 16:9",
+   "pregunta": "En el primer intento de Dalila, ¿como qué rompió Sansón sus ataduras?",
+   "explicacion": "El secreto de su fuerza no se supo.",
+   "verificar": [
+    {
+     "ref": "16:9",
+     "contiene": [
+      "como se rompe una cuerda de estopa cuando toca el fuego"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como estopa que toca el fuego",
+    "Como caña que quiebra el viento",
+    "Como hierba que seca el sol",
+    "Como barro que pisa el alfarero"
+   ]
+  },
+  {
+   "id": "JUE16-D07",
+   "dif": "dificil",
+   "ref": "Jue 16:9",
+   "pregunta": "¿Dónde estaban los hombres en acecho cuando Dalila ató a Sansón?",
+   "explicacion": "Ella los tenía preparados.",
+   "verificar": [
+    {
+     "ref": "16:9",
+     "contiene": [
+      "ella tenía hombres en acecho en el aposento"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el aposento",
+    "En el terrado",
+    "En el patio",
+    "En el camino"
+   ]
+  },
+  {
+   "id": "JUE16-D08",
+   "dif": "dificil",
+   "ref": "Jue 16:12",
+   "pregunta": "En el segundo intento de Dalila, ¿como qué rompió Sansón sus ataduras?",
+   "explicacion": "Los espías lo esperaban cerca.",
+   "verificar": [
+    {
+     "ref": "16:12",
+     "contiene": [
+      "él las rompió de sus brazos como un hilo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "hilo",
+    "un hilo",
+    "como un hilo",
+    "como hilo"
+   ],
+   "mostrar": "Como un hilo"
+  },
+  {
+   "id": "JUE16-D09",
+   "dif": "dificil",
+   "ref": "Jue 16:13",
+   "pregunta": "La tercera vez que engañó a Dalila, ¿qué dijo Sansón que ella debía tejer con la tela?",
+   "explicacion": "Era un engaño más.",
+   "verificar": [
+    {
+     "ref": "16:13",
+     "contiene": [
+      "Si tejieres siete guedejas de mi cabeza con la tela"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Siete guedejas de su cabeza",
+    "Siete hebras de su manto",
+    "Siete hilos de púrpura",
+    "Siete tiras de cuero"
+   ]
+  },
+  {
+   "id": "JUE16-D10",
+   "dif": "dificil",
+   "ref": "Jue 16:14",
+   "pregunta": "¿Qué arrancó Sansón del telar, junto con la tela, al despertar en el tercer intento de Dalila?",
+   "explicacion": "Dalila la había usado para asegurarlo.",
+   "verificar": [
+    {
+     "ref": "16:14",
+     "contiene": [
+      "arrancó la estaca del telar con la tela"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "estaca",
+    "la estaca",
+    "una estaca",
+    "la estaca del telar",
+    "estaca del telar"
+   ],
+   "mostrar": "La estaca"
+  },
+  {
+   "id": "JUE16-D11",
+   "dif": "dificil",
+   "ref": "Jue 16:15",
+   "pregunta": "¿Qué reprochó Dalila a Sansón después de su tercer engaño?",
+   "explicacion": "Él le había dicho que la amaba.",
+   "verificar": [
+    {
+     "ref": "16:15",
+     "contiene": [
+      "cuando tu corazón no está conmigo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que su corazón no estaba con ella",
+    "Que su corazón estaba con otra mujer",
+    "Que su corazón temía a los filisteos",
+    "Que su corazón era duro como piedra"
+   ]
+  },
+  {
+   "id": "JUE16-D12",
+   "dif": "dificil",
+   "ref": "Jue 16:16",
+   "pregunta": "¿En qué estado quedó el alma de Sansón por la insistencia de Dalila?",
+   "explicacion": "Ella no dejaba de importunarlo.",
+   "verificar": [
+    {
+     "ref": "16:16",
+     "contiene": [
+      "su alma fue reducida a mortal angustia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En mortal angustia",
+    "En profundo sueño",
+    "En ardiente ira",
+    "En completa calma"
+   ]
+  },
+  {
+   "id": "JUE16-D13",
+   "dif": "dificil",
+   "ref": "Jue 16:17",
+   "pregunta": "¿Qué dijo Sansón a Dalila que era él desde el vientre de su madre?",
+   "explicacion": "Así le explicó el origen de su secreto.",
+   "verificar": [
+    {
+     "ref": "16:17",
+     "contiene": [
+      "porque soy nazareo de Dios desde el vientre de mi madre"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "nazareo",
+    "nazareo de dios",
+    "un nazareo",
+    "un nazareo de dios",
+    "nazareo a dios"
+   ],
+   "mostrar": "Nazareo de Dios"
+  },
+  {
+   "id": "JUE16-D14",
+   "dif": "dificil",
+   "ref": "Jue 16:18",
+   "pregunta": "¿Qué traían en la mano los que acudieron cuando Dalila supo por fin el secreto de Sansón?",
+   "explicacion": "Era lo que le habían prometido.",
+   "verificar": [
+    {
+     "ref": "16:18",
+     "contiene": [
+      "vinieron a ella, trayendo en su mano el dinero"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "dinero",
+    "el dinero",
+    "la plata",
+    "plata",
+    "los siclos",
+    "los siclos de plata"
+   ],
+   "mostrar": "El dinero"
+  },
+  {
+   "id": "JUE16-D15",
+   "dif": "dificil",
+   "ref": "Jue 16:19",
+   "pregunta": "¿Quién rapó la cabeza de Sansón?",
+   "explicacion": "Entonces su fuerza se apartó de él.",
+   "verificar": [
+    {
+     "ref": "16:19",
+     "contiene": [
+      "llamó a un hombre, quien le rapó las siete guedejas de su cabeza"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un hombre al que llamó Dalila",
+    "Dalila con su propia mano",
+    "Una sierva de Dalila",
+    "El carcelero de los filisteos"
+   ]
+  },
+  {
+   "id": "JUE16-D16",
+   "dif": "dificil",
+   "ref": "Jue 16:24",
+   "pregunta": "Además de enemigo, ¿cómo llamó a Sansón el pueblo que alababa a su dios?",
+   "explicacion": "Dijeron que había dado muerte a muchos de ellos.",
+   "verificar": [
+    {
+     "ref": "16:24",
+     "contiene": [
+      "al destruidor de nuestra tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Destruidor de su tierra",
+    "Ladrón de sus ganados",
+    "Rey de los hebreos",
+    "Blasfemo de su dios"
+   ]
+  },
+  {
+   "id": "JUE16-D17",
+   "dif": "dificil",
+   "ref": "Jue 16:26",
+   "pregunta": "¿Quién guiaba de la mano a Sansón en la casa donde murió?",
+   "explicacion": "Sansón le pidió que lo acercara.",
+   "verificar": [
+    {
+     "ref": "16:26",
+     "contiene": [
+      "Sansón dijo al joven que le guiaba de la mano"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "un joven",
+    "joven",
+    "el joven",
+    "un muchacho",
+    "muchacho"
+   ],
+   "mostrar": "Un joven"
+  },
+  {
+   "id": "JUE16-D18",
+   "dif": "dificil",
+   "ref": "Jue 16:27",
+   "pregunta": "¿Como cuántos hombres y mujeres había en el piso alto de la casa donde murió Sansón?",
+   "explicacion": "Miraban desde arriba.",
+   "verificar": [
+    {
+     "ref": "16:27",
+     "contiene": [
+      "en el piso alto había como tres mil hombres y mujeres"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tres mil",
+    "3000",
+    "3 000",
+    "como tres mil",
+    "unos tres mil"
+   ],
+   "mostrar": "Tres mil"
+  },
+  {
+   "id": "JUE16-D19",
+   "dif": "dificil",
+   "ref": "Jue 16:30",
+   "pregunta": "¿Qué se dice de los que Sansón mató al morir?",
+   "explicacion": "El texto compara las dos cifras sin decirlas.",
+   "verificar": [
+    {
+     "ref": "16:30",
+     "contiene": [
+      "los que mató al morir fueron muchos más que los que había matado durante su vida"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que fueron más que en toda su vida",
+    "Que fueron tantos como en su vida",
+    "Que fueron menos que en su vida",
+    "Que fueron solo los principales"
+   ]
+  },
+  {
+   "id": "JUE16-D20",
+   "dif": "dificil",
+   "ref": "Jue 16:31",
+   "pregunta": "¿Quiénes descendieron a recoger a Sansón, junto con la casa de su padre?",
+   "explicacion": "Se lo llevaron para enterrarlo.",
+   "verificar": [
+    {
+     "ref": "16:31",
+     "contiene": [
+      "descendieron sus hermanos y toda la casa de su padre"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sus hermanos",
+    "hermanos",
+    "los hermanos",
+    "los hermanos de sanson"
+   ],
+   "mostrar": "Sus hermanos"
+  },
+  {
+   "id": "JUE16-D21",
+   "dif": "dificil",
+   "ref": "Jue 16:31",
+   "pregunta": "¿Entre qué dos lugares sepultaron a Sansón?",
+   "explicacion": "Fue llevado allí por los suyos.",
+   "verificar": [
+    {
+     "ref": "16:31",
+     "contiene": [
+      "le sepultaron entre Zora y Estaol"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "zora estaol",
+    "entre zora y estaol"
+   ],
+   "mostrar": "Zora y Estaol",
+   "conjunto": true
+  }
+ ]
+}

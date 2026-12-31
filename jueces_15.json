@@ -1,0 +1,806 @@
+{
+ "libro": "Jueces",
+ "nivel": "Jueces 15",
+ "titulo": "Sansón contra los filisteos",
+ "capitulos": [
+  15
+ ],
+ "preguntas": [
+  {
+   "id": "JUE15-F01",
+   "dif": "facil",
+   "ref": "Jue 15:1",
+   "pregunta": "¿En los días de qué siega visitó Sansón a su mujer?",
+   "explicacion": "Había pasado algún tiempo.",
+   "verificar": [
+    {
+     "ref": "15:1",
+     "contiene": [
+      "en los días de la siega del trigo Sansón visitó a su mujer"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "trigo",
+    "del trigo",
+    "la del trigo",
+    "la siega del trigo",
+    "siega del trigo",
+    "de trigo"
+   ],
+   "mostrar": "La del trigo"
+  },
+  {
+   "id": "JUE15-F02",
+   "dif": "facil",
+   "ref": "Jue 15:1",
+   "pregunta": "¿Qué animal llevó Sansón cuando visitó a su mujer?",
+   "explicacion": "Quería entrar al aposento de ella.",
+   "verificar": [
+    {
+     "ref": "15:1",
+     "contiene": [
+      "Sansón visitó a su mujer con un cabrito"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cabrito",
+    "un cabrito",
+    "el cabrito"
+   ],
+   "mostrar": "Un cabrito"
+  },
+  {
+   "id": "JUE15-F03",
+   "dif": "facil",
+   "ref": "Jue 15:1",
+   "pregunta": "¿Qué hizo el padre de la mujer de Sansón cuando él quiso verla en su aposento?",
+   "explicacion": "Luego le explicó sus motivos.",
+   "verificar": [
+    {
+     "ref": "15:1",
+     "contiene": [
+      "Mas el padre de ella no lo dejó entrar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No lo dejó entrar",
+    "Lo invitó a comer",
+    "Le exigió dinero",
+    "Lo mandó prender"
+   ]
+  },
+  {
+   "id": "JUE15-F04",
+   "dif": "facil",
+   "ref": "Jue 15:2",
+   "pregunta": "¿A quién ofreció el padre de la mujer de Sansón en lugar de ella?",
+   "explicacion": "Le dijo que era más hermosa.",
+   "verificar": [
+    {
+     "ref": "15:2",
+     "contiene": [
+      "su hermana menor, ¿no es más hermosa que ella? Tómala, pues"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A su hermana menor",
+    "A su hermana mayor",
+    "A una sierva suya",
+    "A una prima suya"
+   ]
+  },
+  {
+   "id": "JUE15-F05",
+   "dif": "facil",
+   "ref": "Jue 15:4",
+   "pregunta": "¿Qué animales cazó Sansón para dañar los campos de los filisteos?",
+   "explicacion": "Después las soltó en los sembrados.",
+   "verificar": [
+    {
+     "ref": "15:4",
+     "contiene": [
+      "Sansón y cazó trescientas zorras"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "zorras",
+    "zorra",
+    "las zorras",
+    "zorros",
+    "unas zorras"
+   ],
+   "mostrar": "Zorras"
+  },
+  {
+   "id": "JUE15-F06",
+   "dif": "facil",
+   "ref": "Jue 15:5",
+   "pregunta": "¿Qué encendió Sansón antes de soltar los animales en los sembrados?",
+   "explicacion": "Las había sujetado a los animales.",
+   "verificar": [
+    {
+     "ref": "15:5",
+     "contiene": [
+      "encendiendo las teas, soltó las zorras en los sembrados"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "teas",
+    "las teas",
+    "unas teas",
+    "tea"
+   ],
+   "mostrar": "Teas"
+  },
+  {
+   "id": "JUE15-F07",
+   "dif": "facil",
+   "ref": "Jue 15:6",
+   "pregunta": "¿Qué hicieron los filisteos con la mujer de Sansón y con el padre de ella?",
+   "explicacion": "Actuaron al saber quién había dañado sus campos.",
+   "verificar": [
+    {
+     "ref": "15:6",
+     "contiene": [
+      "vinieron los filisteos y la quemaron a ella y a su padre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los quemaron",
+    "Los desterraron",
+    "Los apedrearon",
+    "Los encarcelaron"
+   ]
+  },
+  {
+   "id": "JUE15-F08",
+   "dif": "facil",
+   "ref": "Jue 15:7",
+   "pregunta": "¿Qué juró Sansón a los filisteos por lo que hicieron con su mujer y el padre de ella?",
+   "explicacion": "Añadió que después desistiría.",
+   "verificar": [
+    {
+     "ref": "15:7",
+     "contiene": [
+      "juro que me vengaré de vosotros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que se vengaría de ellos",
+    "Que saldría de su tierra",
+    "Que no volvería a verlos",
+    "Que los llevaría a juicio"
+   ]
+  },
+  {
+   "id": "JUE15-F09",
+   "dif": "facil",
+   "ref": "Jue 15:10",
+   "pregunta": "¿Para qué dijeron los filisteos que habían subido contra Judá?",
+   "explicacion": "Querían hacerle como él les había hecho.",
+   "verificar": [
+    {
+     "ref": "15:10",
+     "contiene": [
+      "A prender a Sansón hemos subido"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para prender a Sansón",
+    "Para cobrar tributo",
+    "Para robar ganado",
+    "Para tomar sus ciudades"
+   ]
+  },
+  {
+   "id": "JUE15-F10",
+   "dif": "facil",
+   "ref": "Jue 15:12",
+   "pregunta": "¿Qué pidió Sansón a los varones de Judá que le juraran?",
+   "explicacion": "Ellos se lo prometieron.",
+   "verificar": [
+    {
+     "ref": "15:12",
+     "contiene": [
+      "Juradme que vosotros no me mataréis"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que no lo matarían",
+    "Que no lo atarían",
+    "Que lo esconderían",
+    "Que lucharían con él"
+   ]
+  },
+  {
+   "id": "JUE15-F11",
+   "dif": "facil",
+   "ref": "Jue 15:13",
+   "pregunta": "¿Con qué ataron a Sansón los varones de Judá?",
+   "explicacion": "Así lo hicieron venir de la peña.",
+   "verificar": [
+    {
+     "ref": "15:13",
+     "contiene": [
+      "Entonces le ataron con dos cuerdas nuevas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con dos cuerdas nuevas",
+    "Con dos cadenas de bronce",
+    "Con siete mimbres verdes",
+    "Con tres correas de cuero"
+   ]
+  },
+  {
+   "id": "JUE15-F12",
+   "dif": "facil",
+   "ref": "Jue 15:14",
+   "pregunta": "¿Qué vino sobre Sansón cuando los filisteos salieron a su encuentro?",
+   "explicacion": "Sus ataduras se cayeron.",
+   "verificar": [
+    {
+     "ref": "15:14",
+     "contiene": [
+      "pero el Espíritu de Jehová vino sobre él"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "el espiritu de jehova",
+    "espiritu de jehova",
+    "el espiritu",
+    "espiritu",
+    "el espiritu de dios",
+    "espiritu de dios",
+    "el espiritu del senor",
+    "espiritu del senor"
+   ],
+   "mostrar": "El Espíritu de Jehová"
+  },
+  {
+   "id": "JUE15-F13",
+   "dif": "facil",
+   "ref": "Jue 15:15",
+   "pregunta": "¿Qué usó Sansón para matar a los filisteos que salieron a su encuentro?",
+   "explicacion": "La encontró allí mismo.",
+   "verificar": [
+    {
+     "ref": "15:15",
+     "contiene": [
+      "hallando una quijada de asno fresca aún"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Una quijada de asno",
+    "Una vara de almendro",
+    "Una espada de hierro",
+    "Una estaca de tienda"
+   ]
+  },
+  {
+   "id": "JUE15-F14",
+   "dif": "facil",
+   "ref": "Jue 15:15",
+   "pregunta": "¿A cuántos hombres mató Sansón cuando los filisteos salieron a su encuentro?",
+   "explicacion": "Él mismo lo celebró con unas palabras.",
+   "verificar": [
+    {
+     "ref": "15:15",
+     "contiene": [
+      "la tomó, y mató con ella a mil hombres"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "mil",
+    "1000",
+    "1 000",
+    "a mil",
+    "mil hombres",
+    "a mil hombres",
+    "1000 hombres"
+   ],
+   "mostrar": "Mil"
+  },
+  {
+   "id": "JUE15-F15",
+   "dif": "facil",
+   "ref": "Jue 15:18",
+   "pregunta": "¿Qué padecía Sansón cuando clamó a Jehová después de su victoria?",
+   "explicacion": "Temía morir por ello.",
+   "verificar": [
+    {
+     "ref": "15:18",
+     "contiene": [
+      "teniendo gran sed, clamó luego a Jehová"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sed",
+    "gran sed",
+    "mucha sed",
+    "la sed",
+    "una gran sed"
+   ],
+   "mostrar": "Sed"
+  },
+  {
+   "id": "JUE15-F16",
+   "dif": "facil",
+   "ref": "Jue 15:20",
+   "pregunta": "¿Cuántos años juzgó Sansón a Israel?",
+   "explicacion": "Fue en los días de los filisteos.",
+   "verificar": [
+    {
+     "ref": "15:20",
+     "contiene": [
+      "juzgó a Israel en los días de los filisteos veinte años"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "veinte",
+    "20",
+    "veinte anos",
+    "20 anos"
+   ],
+   "mostrar": "Veinte años"
+  },
+  {
+   "id": "JUE15-D01",
+   "dif": "dificil",
+   "ref": "Jue 15:2",
+   "pregunta": "¿Por qué dio a otro hombre a la mujer de Sansón el padre de ella?",
+   "explicacion": "La había dado al compañero de Sansón.",
+   "verificar": [
+    {
+     "ref": "15:2",
+     "contiene": [
+      "Me persuadí de que la aborrecías"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Creyó que Sansón la aborrecía",
+    "Creyó que Sansón había muerto",
+    "Creyó que Sansón tenía otra mujer",
+    "Creyó que Sansón no era de fiar"
+   ]
+  },
+  {
+   "id": "JUE15-D02",
+   "dif": "dificil",
+   "ref": "Jue 15:3",
+   "pregunta": "¿Qué dijo Sansón de sí mismo si hacía mal a los filisteos?",
+   "explicacion": "Lo dijo al enterarse de que su mujer era de otro.",
+   "verificar": [
+    {
+     "ref": "15:3",
+     "contiene": [
+      "Sin culpa seré esta vez respecto de los filisteos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que esta vez sería sin culpa",
+    "Que esta vez pagaría el daño",
+    "Que esta vez huiría lejos",
+    "Que esta vez pediría perdón"
+   ]
+  },
+  {
+   "id": "JUE15-D03",
+   "dif": "dificil",
+   "ref": "Jue 15:4",
+   "pregunta": "¿Cuántos animales cazó Sansón para dañar los campos de los filisteos?",
+   "explicacion": "Los dispuso de dos en dos.",
+   "verificar": [
+    {
+     "ref": "15:4",
+     "contiene": [
+      "cazó trescientas zorras"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "trescientos",
+    "trescientas",
+    "300",
+    "trescientas zorras",
+    "300 zorras"
+   ],
+   "mostrar": "Trescientos"
+  },
+  {
+   "id": "JUE15-D04",
+   "dif": "dificil",
+   "ref": "Jue 15:4",
+   "pregunta": "¿Cómo juntó Sansón los animales que cazó?",
+   "explicacion": "Lo hizo antes de soltarlos.",
+   "verificar": [
+    {
+     "ref": "15:4",
+     "contiene": [
+      "juntó cola con cola"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cola con cola",
+    "Cuello con cuello",
+    "Pata con pata",
+    "Lomo con lomo"
+   ]
+  },
+  {
+   "id": "JUE15-D05",
+   "dif": "dificil",
+   "ref": "Jue 15:5",
+   "pregunta": "¿Qué se quemó en los campos de los filisteos, además de las mieses y las viñas?",
+   "explicacion": "Ardieron las mieses amontonadas y las que estaban en pie.",
+   "verificar": [
+    {
+     "ref": "15:5",
+     "contiene": [
+      "quemó las mieses amontonadas y en pie, viñas y olivares"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "olivares",
+    "los olivares",
+    "olivar",
+    "olivos",
+    "los olivos"
+   ],
+   "mostrar": "Los olivares"
+  },
+  {
+   "id": "JUE15-D06",
+   "dif": "dificil",
+   "ref": "Jue 15:6",
+   "pregunta": "Cuando los filisteos preguntaron quién les había hecho el daño, ¿de quién les dijeron que era yerno Sansón?",
+   "explicacion": "Les contaron también el motivo.",
+   "verificar": [
+    {
+     "ref": "15:6",
+     "contiene": [
+      "Sansón, el yerno del timnateo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Del timnateo",
+    "Del heteo",
+    "Del betelita",
+    "Del gabaonita"
+   ]
+  },
+  {
+   "id": "JUE15-D07",
+   "dif": "dificil",
+   "ref": "Jue 15:8",
+   "pregunta": "¿Con qué expresión se describe cómo hirió Sansón a los filisteos antes de irse a habitar en una cueva?",
+   "explicacion": "El texto añade que hubo gran mortandad.",
+   "verificar": [
+    {
+     "ref": "15:8",
+     "contiene": [
+      "los hirió cadera y muslo con gran mortandad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cadera y muslo",
+    "Mano y pie",
+    "Cabeza y cuello",
+    "Hombro y pecho"
+   ]
+  },
+  {
+   "id": "JUE15-D08",
+   "dif": "dificil",
+   "ref": "Jue 15:8",
+   "pregunta": "¿En la cueva de qué peña habitó Sansón?",
+   "explicacion": "Allí fueron a buscarlo después.",
+   "verificar": [
+    {
+     "ref": "15:8",
+     "contiene": [
+      "habitó en la cueva de la peña de Etam"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "etam",
+    "de etam",
+    "la de etam",
+    "la pena de etam",
+    "pena de etam"
+   ],
+   "mostrar": "Etam"
+  },
+  {
+   "id": "JUE15-D09",
+   "dif": "dificil",
+   "ref": "Jue 15:9",
+   "pregunta": "¿Por qué lugar se extendieron los filisteos cuando acamparon en Judá?",
+   "explicacion": "Los varones de Judá les preguntaron a qué venían.",
+   "verificar": [
+    {
+     "ref": "15:9",
+     "contiene": [
+      "acamparon en Judá, y se extendieron por Lehi"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "lehi",
+    "por lehi"
+   ],
+   "mostrar": "Lehi"
+  },
+  {
+   "id": "JUE15-D10",
+   "dif": "dificil",
+   "ref": "Jue 15:11",
+   "pregunta": "¿Cuántos hombres de Judá fueron a la cueva donde estaba Sansón?",
+   "explicacion": "Iban con la intención de entregarlo.",
+   "verificar": [
+    {
+     "ref": "15:11",
+     "contiene": [
+      "vinieron tres mil hombres de Judá a la cueva"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tres mil",
+    "3000",
+    "3 000",
+    "tres mil hombres",
+    "3000 hombres"
+   ],
+   "mostrar": "Tres mil"
+  },
+  {
+   "id": "JUE15-D11",
+   "dif": "dificil",
+   "ref": "Jue 15:11",
+   "pregunta": "¿Qué recordaron a Sansón los hombres de Judá en la cueva?",
+   "explicacion": "Le reprocharon lo que había hecho.",
+   "verificar": [
+    {
+     "ref": "15:11",
+     "contiene": [
+      "¿No sabes tú que los filisteos dominan sobre nosotros?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que los filisteos los dominaban",
+    "Que él no era de su tribu",
+    "Que tenían un pacto con él",
+    "Que su padre lo buscaba"
+   ]
+  },
+  {
+   "id": "JUE15-D12",
+   "dif": "dificil",
+   "ref": "Jue 15:11",
+   "pregunta": "¿Cómo justificó Sansón ante los hombres de Judá lo que hizo a los filisteos?",
+   "explicacion": "Los filisteos habían usado un argumento parecido.",
+   "verificar": [
+    {
+     "ref": "15:11",
+     "contiene": [
+      "Yo les he hecho como ellos me hicieron"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Les hizo como ellos le hicieron",
+    "Se lo había mandado un profeta",
+    "Quería ganar tierras para Judá",
+    "Se lo había pedido su padre"
+   ]
+  },
+  {
+   "id": "JUE15-D13",
+   "dif": "dificil",
+   "ref": "Jue 15:14",
+   "pregunta": "¿Como qué se volvió lo que ataba los brazos de Sansón?",
+   "explicacion": "Sus manos quedaron libres.",
+   "verificar": [
+    {
+     "ref": "15:14",
+     "contiene": [
+      "se volvieron como lino quemado con fuego"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como lino quemado",
+    "Como hierba seca",
+    "Como cera derretida",
+    "Como paja mojada"
+   ]
+  },
+  {
+   "id": "JUE15-D14",
+   "dif": "dificil",
+   "ref": "Jue 15:14",
+   "pregunta": "¿Cómo salieron los filisteos al encuentro de Sansón cuando lo trajeron atado?",
+   "explicacion": "Los de Judá lo habían llevado hasta allí.",
+   "verificar": [
+    {
+     "ref": "15:14",
+     "contiene": [
+      "los filisteos salieron gritando a su encuentro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Gritando",
+    "Danzando",
+    "Llorando",
+    "En silencio"
+   ]
+  },
+  {
+   "id": "JUE15-D15",
+   "dif": "dificil",
+   "ref": "Jue 15:17",
+   "pregunta": "¿Qué nombre puso Sansón al lugar donde arrojó el arma con que había vencido?",
+   "explicacion": "La arrojó al acabar de hablar.",
+   "verificar": [
+    {
+     "ref": "15:17",
+     "contiene": [
+      "arrojó de su mano la quijada, y llamó a aquel lugar Ramat-lehi"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ramat lehi",
+    "ramatlehi",
+    "ramat"
+   ],
+   "mostrar": "Ramat-lehi"
+  },
+  {
+   "id": "JUE15-D16",
+   "dif": "dificil",
+   "ref": "Jue 15:18",
+   "pregunta": "Al clamar a Jehová, ¿qué dijo Sansón que Jehová había dado por mano de su siervo?",
+   "explicacion": "Así habló de su victoria.",
+   "verificar": [
+    {
+     "ref": "15:18",
+     "contiene": [
+      "Tú has dado esta grande salvación por mano de tu siervo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Una grande salvación",
+    "Una grande heredad",
+    "Una grande señal",
+    "Una grande enseñanza"
+   ]
+  },
+  {
+   "id": "JUE15-D17",
+   "dif": "dificil",
+   "ref": "Jue 15:18",
+   "pregunta": "Al clamar a Jehová, ¿con qué palabra se refirió Sansón a los enemigos en cuya mano temía caer?",
+   "explicacion": "Temía caer en su mano después de haber vencido.",
+   "verificar": [
+    {
+     "ref": "15:18",
+     "contiene": [
+      "caeré en mano de los incircuncisos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "incircuncisos",
+    "los incircuncisos",
+    "incircunciso",
+    "de los incircuncisos"
+   ],
+   "mostrar": "Incircuncisos"
+  },
+  {
+   "id": "JUE15-D18",
+   "dif": "dificil",
+   "ref": "Jue 15:19",
+   "pregunta": "¿Qué abrió Dios cuando Sansón clamó a él?",
+   "explicacion": "De allí salió lo que Sansón necesitaba.",
+   "verificar": [
+    {
+     "ref": "15:19",
+     "contiene": [
+      "Entonces abrió Dios la cuenca que hay en Lehi"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Una cuenca",
+    "Una cueva",
+    "Una puerta",
+    "Una zanja"
+   ]
+  },
+  {
+   "id": "JUE15-D19",
+   "dif": "dificil",
+   "ref": "Jue 15:19",
+   "pregunta": "¿Qué nombre recibió el lugar donde Sansón recobró su espíritu y se reanimó?",
+   "explicacion": "El texto dice que sigue allí «hasta hoy».",
+   "verificar": [
+    {
+     "ref": "15:19",
+     "contiene": [
+      "llamó el nombre de aquel lugar, En-hacore"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "en hacore",
+    "enhacore",
+    "hacore"
+   ],
+   "mostrar": "En-hacore"
+  }
+ ]
+}
