@@ -1,0 +1,610 @@
+{
+ "libro": "Amós",
+ "nivel": "Amós 1",
+ "titulo": "Oráculos contra los pueblos vecinos",
+ "capitulos": [
+  1
+ ],
+ "preguntas": [
+  {
+   "id": "AM01-F01",
+   "dif": "facil",
+   "ref": "Am 1:1",
+   "pregunta": "¿Qué oficio tenía Amós, según el comienzo de su libro?",
+   "explicacion": "Así se le presenta en el primer versículo.",
+   "verificar": [
+    {
+     "ref": "1:1",
+     "contiene": [
+      "Las palabras de Amós, que fue uno de los pastores"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "pastor",
+    "era pastor",
+    "pastores",
+    "uno de los pastores",
+    "pastor de ovejas"
+   ],
+   "mostrar": "Pastor"
+  },
+  {
+   "id": "AM01-F02",
+   "dif": "facil",
+   "ref": "Am 1:1",
+   "pregunta": "¿Con qué población se relaciona a Amós al presentarlo en su libro?",
+   "explicacion": "Era uno de los de aquel lugar.",
+   "verificar": [
+    {
+     "ref": "1:1",
+     "contiene": [
+      "uno de los pastores de Tecoa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tecoa",
+    "Belén",
+    "Hebrón",
+    "Siquem"
+   ]
+  },
+  {
+   "id": "AM01-F03",
+   "dif": "facil",
+   "ref": "Am 1:1",
+   "pregunta": "¿Qué rey de Judá reinaba cuando profetizó Amós?",
+   "explicacion": "Su nombre ayuda a fechar la profecía.",
+   "verificar": [
+    {
+     "ref": "1:1",
+     "contiene": [
+      "en días de Uzías rey de Judá"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "uzias",
+    "el rey uzias",
+    "rey uzias"
+   ],
+   "mostrar": "Uzías"
+  },
+  {
+   "id": "AM01-F04",
+   "dif": "facil",
+   "ref": "Am 1:1",
+   "pregunta": "¿Antes de qué suceso profetizó Amós, según el comienzo de su libro?",
+   "explicacion": "El libro lo usa para fechar la profecía.",
+   "verificar": [
+    {
+     "ref": "1:1",
+     "contiene": [
+      "dos años antes del terremoto"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "terremoto",
+    "el terremoto",
+    "del terremoto",
+    "un terremoto",
+    "de un terremoto",
+    "antes del terremoto"
+   ],
+   "mostrar": "Del terremoto"
+  },
+  {
+   "id": "AM01-F05",
+   "dif": "facil",
+   "ref": "Am 1:2",
+   "pregunta": "¿Desde dónde rugirá Jehová, según Amós?",
+   "explicacion": "También dará su voz.",
+   "verificar": [
+    {
+     "ref": "1:2",
+     "contiene": [
+      "Jehová rugirá desde Sion"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Desde Sion",
+    "Desde Horeb",
+    "Desde el Hermón",
+    "Desde el monte Nebo"
+   ]
+  },
+  {
+   "id": "AM01-F06",
+   "dif": "facil",
+   "ref": "Am 1:2",
+   "pregunta": "¿La cumbre de qué monte se secará, según Amós, cuando Jehová dé su voz?",
+   "explicacion": "También lo sentirán los campos.",
+   "verificar": [
+    {
+     "ref": "1:2",
+     "contiene": [
+      "se secará la cumbre del Carmelo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "carmelo",
+    "el carmelo",
+    "del carmelo",
+    "monte carmelo",
+    "el monte carmelo",
+    "la del carmelo"
+   ],
+   "mostrar": "Del Carmelo"
+  },
+  {
+   "id": "AM01-F07",
+   "dif": "facil",
+   "ref": "Am 1:3",
+   "pregunta": "¿Por cuántos pecados de cada pueblo, y por uno más, dice Jehová en Amós que no revocará su castigo?",
+   "explicacion": "La fórmula se repite con cada pueblo nombrado.",
+   "verificar": [
+    {
+     "ref": "1:3",
+     "contiene": [
+      "Por tres pecados de Damasco, y por el cuarto, no revocaré su castigo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tres",
+    "3",
+    "por tres",
+    "tres pecados",
+    "por tres pecados"
+   ],
+   "mostrar": "Por tres"
+  },
+  {
+   "id": "AM01-F08",
+   "dif": "facil",
+   "ref": "Am 1:3",
+   "pregunta": "Según Amós, ¿de qué material eran los trillos con que Damasco trilló a Galaad?",
+   "explicacion": "Es el motivo que se da para su castigo.",
+   "verificar": [
+    {
+     "ref": "1:3",
+     "contiene": [
+      "trillaron a Galaad con trillos de hierro"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "hierro",
+    "de hierro"
+   ],
+   "mostrar": "De hierro"
+  },
+  {
+   "id": "AM01-F09",
+   "dif": "facil",
+   "ref": "Am 1:5",
+   "pregunta": "En Amós, ¿qué dice Jehová que quebrará de Damasco?",
+   "explicacion": "Forma parte del castigo anunciado a la ciudad.",
+   "verificar": [
+    {
+     "ref": "1:5",
+     "contiene": [
+      "quebraré los cerrojos de Damasco"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sus cerrojos",
+    "Sus carros",
+    "Sus arcos",
+    "Sus columnas"
+   ]
+  },
+  {
+   "id": "AM01-F10",
+   "dif": "facil",
+   "ref": "Am 1:6",
+   "pregunta": "Según Amós, ¿a quién entregó Gaza el pueblo que llevó cautivo?",
+   "explicacion": "Se llevó a todo un pueblo.",
+   "verificar": [
+    {
+     "ref": "1:6",
+     "contiene": [
+      "llevó cautivo a todo un pueblo para entregarlo a Edom"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A Edom",
+    "A Egipto",
+    "A Moab",
+    "A Siria"
+   ]
+  },
+  {
+   "id": "AM01-F11",
+   "dif": "facil",
+   "ref": "Am 1:8",
+   "pregunta": "En Amós, ¿qué le ocurrirá al resto de los filisteos?",
+   "explicacion": "Lo anuncia Jehová el Señor en el oráculo sobre Gaza.",
+   "verificar": [
+    {
+     "ref": "1:8",
+     "contiene": [
+      "el resto de los filisteos perecerá"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Perecerá",
+    "Huirá a Egipto",
+    "Pagará tributo",
+    "Servirá a Israel"
+   ]
+  },
+  {
+   "id": "AM01-F12",
+   "dif": "facil",
+   "ref": "Am 1:9",
+   "pregunta": "Según Amós, ¿de qué no se acordaron los de Tiro?",
+   "explicacion": "Habían entregado cautivo a todo un pueblo.",
+   "verificar": [
+    {
+     "ref": "1:9",
+     "contiene": [
+      "no se acordaron del pacto de hermanos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Del pacto de hermanos",
+    "De la ley de sus padres",
+    "Del consejo de los ancianos",
+    "Del voto de sus reyes"
+   ]
+  },
+  {
+   "id": "AM01-F13",
+   "dif": "facil",
+   "ref": "Am 1:11",
+   "pregunta": "Según Amós, ¿a quién persiguió Edom a espada?",
+   "explicacion": "Es uno de los motivos de su castigo.",
+   "verificar": [
+    {
+     "ref": "1:11",
+     "contiene": [
+      "persiguió a espada a su hermano"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A su hermano",
+    "A su rey",
+    "A sus profetas",
+    "A sus siervos"
+   ]
+  },
+  {
+   "id": "AM01-D01",
+   "dif": "dificil",
+   "ref": "Am 1:1",
+   "pregunta": "¿Qué rey de Israel reinaba cuando profetizó Amós?",
+   "explicacion": "Era hijo de Joás.",
+   "verificar": [
+    {
+     "ref": "1:1",
+     "contiene": [
+      "en días de Jeroboam hijo de Joás, rey de Israel"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jeroboam",
+    "jeroboam hijo de joas",
+    "el rey jeroboam",
+    "rey jeroboam",
+    "jeroboam ii",
+    "jeroboam segundo"
+   ],
+   "mostrar": "Jeroboam"
+  },
+  {
+   "id": "AM01-D02",
+   "dif": "dificil",
+   "ref": "Am 1:1",
+   "pregunta": "El libro de Amós fecha su profecía por un suceso posterior. ¿Cuántos años antes de ese suceso fue?",
+   "explicacion": "El dato aparece en el primer versículo.",
+   "verificar": [
+    {
+     "ref": "1:1",
+     "contiene": [
+      "dos años antes del terremoto"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "dos",
+    "2",
+    "dos anos",
+    "2 anos",
+    "dos anos antes",
+    "2 anos antes"
+   ],
+   "mostrar": "Dos años"
+  },
+  {
+   "id": "AM01-D03",
+   "dif": "dificil",
+   "ref": "Am 1:2",
+   "pregunta": "En Amós, ¿qué les pasará a los campos cuando Jehová dé su voz?",
+   "explicacion": "La voz vendrá desde Jerusalén.",
+   "verificar": [
+    {
+     "ref": "1:2",
+     "contiene": [
+      "los campos de los pastores se enlutarán"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se enlutarán",
+    "Se inundarán",
+    "Se quemarán",
+    "Se llenarán de langostas"
+   ]
+  },
+  {
+   "id": "AM01-D04",
+   "dif": "dificil",
+   "ref": "Am 1:4",
+   "pregunta": "En el oráculo de Amós contra Damasco, ¿en la casa de quién prenderá fuego Jehová?",
+   "explicacion": "El fuego alcanzará también unos palacios.",
+   "verificar": [
+    {
+     "ref": "1:4",
+     "contiene": [
+      "Prenderé fuego en la casa de Hazael"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "hazael",
+    "de hazael",
+    "en la de hazael",
+    "la de hazael",
+    "la casa de hazael",
+    "en la casa de hazael"
+   ],
+   "mostrar": "De Hazael"
+  },
+  {
+   "id": "AM01-D05",
+   "dif": "dificil",
+   "ref": "Am 1:4",
+   "pregunta": "En el oráculo de Amós contra Damasco, ¿de quién son los palacios que consumirá el fuego?",
+   "explicacion": "El fuego lo prenderá Jehová.",
+   "verificar": [
+    {
+     "ref": "1:4",
+     "contiene": [
+      "consumirá los palacios de Ben-adad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Ben-adad",
+    "De Rezín",
+    "De Hadad-ezer",
+    "De Naamán"
+   ]
+  },
+  {
+   "id": "AM01-D06",
+   "dif": "dificil",
+   "ref": "Am 1:5",
+   "pregunta": "En el oráculo de Amós contra Damasco, ¿a los gobernadores de qué lugar destruirá Jehová?",
+   "explicacion": "También destruirá a los moradores de un valle.",
+   "verificar": [
+    {
+     "ref": "1:5",
+     "contiene": [
+      "destruiré a los moradores del valle de Avén, y los gobernadores de Bet-edén"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Bet-edén",
+    "De Bet-semes",
+    "De Bet-sán",
+    "De Bet-horón"
+   ]
+  },
+  {
+   "id": "AM01-D07",
+   "dif": "dificil",
+   "ref": "Am 1:5",
+   "pregunta": "Según Amós, ¿a dónde será transportado el pueblo de Siria?",
+   "explicacion": "Lo dice Jehová en el oráculo sobre Damasco.",
+   "verificar": [
+    {
+     "ref": "1:5",
+     "contiene": [
+      "el pueblo de Siria será transportado a Kir"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "kir",
+    "a kir"
+   ],
+   "mostrar": "A Kir"
+  },
+  {
+   "id": "AM01-D08",
+   "dif": "dificil",
+   "ref": "Am 1:8",
+   "pregunta": "En Amós, ¿contra qué ciudad dice Jehová que volverá su mano?",
+   "explicacion": "Se nombra en el oráculo sobre Gaza.",
+   "verificar": [
+    {
+     "ref": "1:8",
+     "contiene": [
+      "volveré mi mano contra Ecrón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ecron",
+    "contra ecron"
+   ],
+   "mostrar": "Contra Ecrón"
+  },
+  {
+   "id": "AM01-D09",
+   "dif": "dificil",
+   "ref": "Am 1:11",
+   "pregunta": "Según Amós, ¿qué ha guardado Edom perpetuamente?",
+   "explicacion": "En su furor, además, ha robado siempre.",
+   "verificar": [
+    {
+     "ref": "1:11",
+     "contiene": [
+      "perpetuamente ha guardado el rencor"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "rencor",
+    "el rencor",
+    "su rencor"
+   ],
+   "mostrar": "El rencor"
+  },
+  {
+   "id": "AM01-D10",
+   "dif": "dificil",
+   "ref": "Am 1:11",
+   "pregunta": "¿Qué violó Edom, según el oráculo de Amós?",
+   "explicacion": "Se dice al explicar por qué será castigado.",
+   "verificar": [
+    {
+     "ref": "1:11",
+     "contiene": [
+      "violó todo afecto natural"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Todo afecto natural",
+    "Todo pacto de paz",
+    "Todo voto de sus padres",
+    "Todo día de reposo"
+   ]
+  },
+  {
+   "id": "AM01-D11",
+   "dif": "dificil",
+   "ref": "Am 1:12",
+   "pregunta": "En el oráculo de Amós contra Edom, ¿de qué lugar son los palacios que consumirá el fuego?",
+   "explicacion": "El fuego se prenderá en Temán.",
+   "verificar": [
+    {
+     "ref": "1:12",
+     "contiene": [
+      "Prenderé fuego en Temán, y consumirá los palacios de Bosra"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "bosra",
+    "de bosra",
+    "los de bosra"
+   ],
+   "mostrar": "De Bosra"
+  },
+  {
+   "id": "AM01-D12",
+   "dif": "dificil",
+   "ref": "Am 1:14",
+   "pregunta": "En el oráculo de Amós contra los hijos de Amón, ¿en el muro de qué ciudad encenderá fuego Jehová?",
+   "explicacion": "Habrá estruendo en el día de la batalla.",
+   "verificar": [
+    {
+     "ref": "1:14",
+     "contiene": [
+      "Encenderé fuego en el muro de Rabá"
+     ]
+    },
+    {
+     "ref": "1:13",
+     "contiene": [
+      "Por tres pecados de los hijos de Amón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el de Rabá",
+    "En el de Hesbón",
+    "En el de Dibón",
+    "En el de Aroer"
+   ]
+  },
+  {
+   "id": "AM01-D13",
+   "dif": "dificil",
+   "ref": "Am 1:15",
+   "pregunta": "Según Amós, ¿quiénes irán en cautiverio con el rey de los hijos de Amón?",
+   "explicacion": "Ni el rey se librará.",
+   "verificar": [
+    {
+     "ref": "1:15",
+     "contiene": [
+      "su rey irá en cautiverio, él y todos sus príncipes"
+     ]
+    },
+    {
+     "ref": "1:13",
+     "contiene": [
+      "Por tres pecados de los hijos de Amón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Todos sus príncipes",
+    "Todos sus sacerdotes",
+    "Todos sus siervos",
+    "Todos sus profetas"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,530 @@
+{
+ "libro": "Amós",
+ "nivel": "Amós 8",
+ "titulo": "La visión del canastillo",
+ "capitulos": [
+  8
+ ],
+ "preguntas": [
+  {
+   "id": "AM08-F01",
+   "dif": "facil",
+   "ref": "Am 8:1",
+   "pregunta": "¿Qué había en el canastillo que Jehová mostró a Amós en una visión?",
+   "explicacion": "Jehová le preguntó qué veía.",
+   "verificar": [
+    {
+     "ref": "8:1",
+     "contiene": [
+      "He aquí un canastillo de fruta de verano"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Fruta de verano",
+    "Panes de cebada",
+    "Espigas de trigo",
+    "Flores del campo"
+   ]
+  },
+  {
+   "id": "AM08-F02",
+   "dif": "facil",
+   "ref": "Am 8:2",
+   "pregunta": "En la visión del canastillo, ¿qué dijo Jehová que había venido sobre su pueblo Israel?",
+   "explicacion": "Añadió que no lo toleraría más.",
+   "verificar": [
+    {
+     "ref": "8:2",
+     "contiene": [
+      "Ha venido el fin sobre mi pueblo Israel"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "el fin",
+    "fin",
+    "su fin"
+   ],
+   "mostrar": "El fin"
+  },
+  {
+   "id": "AM08-F03",
+   "dif": "facil",
+   "ref": "Am 8:3",
+   "pregunta": "Después de la visión del canastillo, ¿quiénes dice Jehová que gemirán en aquel día?",
+   "explicacion": "Jehová lo anuncia para aquel día.",
+   "verificar": [
+    {
+     "ref": "8:3",
+     "contiene": [
+      "los cantores del templo gemirán en aquel día"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los cantores del templo",
+    "Los pastores del campo",
+    "Los príncipes de Samaria",
+    "Los guardas de la ciudad"
+   ]
+  },
+  {
+   "id": "AM08-F04",
+   "dif": "facil",
+   "ref": "Am 8:5",
+   "pregunta": "Según Amós, ¿qué pensaban achicar los que explotaban a los menesterosos?",
+   "explicacion": "Hablaban de cómo vender su trigo.",
+   "verificar": [
+    {
+     "ref": "8:5",
+     "contiene": [
+      "achicaremos la medida"
+     ]
+    },
+    {
+     "ref": "8:4",
+     "contiene": [
+      "los que explotáis a los menesterosos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La medida",
+    "La ofrenda",
+    "El jornal",
+    "El campo"
+   ]
+  },
+  {
+   "id": "AM08-F05",
+   "dif": "facil",
+   "ref": "Am 8:7",
+   "pregunta": "¿Por qué juró Jehová al hablar contra los que explotaban a los pobres?",
+   "explicacion": "Juró que no olvidaría.",
+   "verificar": [
+    {
+     "ref": "8:7",
+     "contiene": [
+      "Jehová juró por la gloria de Jacob"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por la gloria de Jacob",
+    "Por el trono de David",
+    "Por el templo de Sion",
+    "Por el pacto de Abraham"
+   ]
+  },
+  {
+   "id": "AM08-F06",
+   "dif": "facil",
+   "ref": "Am 8:9",
+   "pregunta": "Según anuncia Jehová por medio de Amós, ¿en qué momento del día hará que se ponga el sol?",
+   "explicacion": "Lo anuncia para «aquel día».",
+   "verificar": [
+    {
+     "ref": "8:9",
+     "contiene": [
+      "haré que se ponga el sol a mediodía"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "a mediodia",
+    "mediodia",
+    "al mediodia",
+    "a medio dia",
+    "medio dia",
+    "al medio dia",
+    "el mediodia"
+   ],
+   "mostrar": "A mediodía"
+  },
+  {
+   "id": "AM08-F07",
+   "dif": "facil",
+   "ref": "Am 8:9",
+   "pregunta": "Según anuncia Jehová por medio de Amós, ¿de qué cubrirá la tierra en el día claro?",
+   "explicacion": "También anuncia algo sobre el sol.",
+   "verificar": [
+    {
+     "ref": "8:9",
+     "contiene": [
+      "cubriré de tinieblas la tierra en el día claro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De tinieblas",
+    "De langostas",
+    "De ceniza",
+    "De aguas"
+   ]
+  },
+  {
+   "id": "AM08-F08",
+   "dif": "facil",
+   "ref": "Am 8:10",
+   "pregunta": "Según Amós, ¿en qué dice Jehová que cambiará «vuestras fiestas»?",
+   "explicacion": "También cambiará sus cantares.",
+   "verificar": [
+    {
+     "ref": "8:10",
+     "contiene": [
+      "cambiaré vuestras fiestas en lloro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En lloro",
+    "En guerra",
+    "En ayuno",
+    "En olvido"
+   ]
+  },
+  {
+   "id": "AM08-F09",
+   "dif": "facil",
+   "ref": "Am 8:11",
+   "pregunta": "En los días que anuncia Amós, ¿de qué será el hambre que Jehová enviará a la tierra?",
+   "explicacion": "No será hambre de pan ni sed de agua.",
+   "verificar": [
+    {
+     "ref": "8:11",
+     "contiene": [
+      "enviaré hambre a la tierra",
+      "sino de oír la palabra de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De oír la palabra de Jehová",
+    "De ver el rostro de un rey",
+    "De volver a las fiestas del templo",
+    "De comer el fruto de la tierra"
+   ]
+  },
+  {
+   "id": "AM08-F10",
+   "dif": "facil",
+   "ref": "Am 8:13",
+   "pregunta": "Según Amós, ¿quiénes desmayarán de sed junto con los jóvenes?",
+   "explicacion": "Amós lo anuncia para «aquel tiempo».",
+   "verificar": [
+    {
+     "ref": "8:13",
+     "contiene": [
+      "las doncellas hermosas y los jóvenes desmayarán de sed"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las doncellas hermosas",
+    "Los ancianos del pueblo",
+    "Las viudas pobres",
+    "Los hombres de guerra"
+   ]
+  },
+  {
+   "id": "AM08-F11",
+   "dif": "facil",
+   "ref": "Am 8:14",
+   "pregunta": "¿Por el pecado de qué ciudad dice Amós que juran algunos?",
+   "explicacion": "Amós cita también las frases de sus juramentos.",
+   "verificar": [
+    {
+     "ref": "8:14",
+     "contiene": [
+      "Los que juran por el pecado de Samaria"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "samaria",
+    "de samaria",
+    "por samaria"
+   ],
+   "mostrar": "Samaria"
+  },
+  {
+   "id": "AM08-F12",
+   "dif": "facil",
+   "ref": "Am 8:14",
+   "pregunta": "¿Qué dice Amós que les pasará a los que juran «por el camino de Beerseba»?",
+   "explicacion": "Juraban también con otras palabras.",
+   "verificar": [
+    {
+     "ref": "8:14",
+     "contiene": [
+      "Por el camino de Beerseba, caerán, y nunca más se levantarán"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Caerán y nunca más se levantarán",
+    "Huirán y no serán alcanzados",
+    "Callarán y no volverán a jurar",
+    "Saldrán y morirán en el desierto"
+   ]
+  },
+  {
+   "id": "AM08-D01",
+   "dif": "dificil",
+   "ref": "Am 8:5",
+   "pregunta": "Según Amós, ¿qué esperaban que pasara los que explotaban a los menesterosos para vender el trigo?",
+   "explicacion": "Amós repite lo que ellos decían.",
+   "verificar": [
+    {
+     "ref": "8:5",
+     "contiene": [
+      "¿Cuándo pasará el mes, y venderemos el trigo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El mes",
+    "La siega",
+    "El invierno",
+    "La guerra"
+   ]
+  },
+  {
+   "id": "AM08-D02",
+   "dif": "dificil",
+   "ref": "Am 8:5",
+   "pregunta": "Según Amós, ¿qué querían abrir al pasar la semana los que explotaban a los menesterosos?",
+   "explicacion": "Hablaban también de subir el precio.",
+   "verificar": [
+    {
+     "ref": "8:5",
+     "contiene": [
+      "y la semana, y abriremos los graneros del pan"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los graneros del pan",
+    "Las puertas del templo",
+    "Los pozos del agua",
+    "Las bodegas del vino"
+   ]
+  },
+  {
+   "id": "AM08-D03",
+   "dif": "dificil",
+   "ref": "Am 8:5",
+   "pregunta": "Según Amós, ¿qué pensaban falsear con engaño los que explotaban a los menesterosos?",
+   "explicacion": "También querían subir el precio.",
+   "verificar": [
+    {
+     "ref": "8:5",
+     "contiene": [
+      "falsearemos con engaño la balanza"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La balanza",
+    "La moneda",
+    "El testimonio",
+    "El sello"
+   ]
+  },
+  {
+   "id": "AM08-D04",
+   "dif": "dificil",
+   "ref": "Am 8:6",
+   "pregunta": "Según Amós, ¿qué parte del trigo pensaban vender los que explotaban a los menesterosos?",
+   "explicacion": "También hablaban de comprar a los pobres por dinero.",
+   "verificar": [
+    {
+     "ref": "8:6",
+     "contiene": [
+      "venderemos los desechos del trigo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los desechos",
+    "Las primicias",
+    "Los diezmos",
+    "Las gavillas"
+   ]
+  },
+  {
+   "id": "AM08-D05",
+   "dif": "dificil",
+   "ref": "Am 8:7",
+   "pregunta": "¿De qué juró Jehová que no se olvidaría jamás, al hablar contra los que explotaban a los pobres?",
+   "explicacion": "Lo afirma con juramento.",
+   "verificar": [
+    {
+     "ref": "8:7",
+     "contiene": [
+      "No me olvidaré jamás de todas sus obras"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De todas sus obras",
+    "De todos sus nombres",
+    "De todas sus ofrendas",
+    "De todos sus padres"
+   ]
+  },
+  {
+   "id": "AM08-D06",
+   "dif": "dificil",
+   "ref": "Am 8:8",
+   "pregunta": "Cuando Amós anuncia que la tierra se estremecerá, ¿como el río de qué país dice que crecerá y mermará?",
+   "explicacion": "Dice que la tierra subirá toda.",
+   "verificar": [
+    {
+     "ref": "8:8",
+     "contiene": [
+      "crecerá y mermará como el río de Egipto"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "egipto",
+    "de egipto",
+    "rio de egipto",
+    "el rio de egipto",
+    "como el rio de egipto"
+   ],
+   "mostrar": "Egipto"
+  },
+  {
+   "id": "AM08-D07",
+   "dif": "dificil",
+   "ref": "Am 8:10",
+   "pregunta": "Según Amós, ¿en qué dice Jehová que cambiará «todos vuestros cantares»?",
+   "explicacion": "También cambiará sus fiestas.",
+   "verificar": [
+    {
+     "ref": "8:10",
+     "contiene": [
+      "todos vuestros cantares en lamentaciones"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En lamentaciones",
+    "En juramentos",
+    "En maldiciones",
+    "En burlas"
+   ]
+  },
+  {
+   "id": "AM08-D08",
+   "dif": "dificil",
+   "ref": "Am 8:10",
+   "pregunta": "Según Amós, ¿qué dice Jehová que hará poner sobre todo lomo?",
+   "explicacion": "También anuncia que se rapará toda cabeza.",
+   "verificar": [
+    {
+     "ref": "8:10",
+     "contiene": [
+      "haré poner cilicio sobre todo lomo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cilicio",
+    "el cilicio",
+    "un cilicio"
+   ],
+   "mostrar": "Cilicio"
+  },
+  {
+   "id": "AM08-D09",
+   "dif": "dificil",
+   "ref": "Am 8:10",
+   "pregunta": "Cuando Amós anuncia que toda cabeza será rapada, ¿qué llanto menciona Jehová como comparación?",
+   "explicacion": "También anuncia que cambiará los cantares.",
+   "verificar": [
+    {
+     "ref": "8:10",
+     "contiene": [
+      "la volveré como en llanto de unigénito",
+      "que se rape toda cabeza"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El de unigénito",
+    "El de viuda",
+    "El de cautivo",
+    "El de huérfano"
+   ]
+  },
+  {
+   "id": "AM08-D10",
+   "dif": "dificil",
+   "ref": "Am 8:12",
+   "pregunta": "Según Amós, los que irán errantes de mar a mar, ¿desde el norte hasta dónde discurrirán?",
+   "explicacion": "Irán buscando algo que no hallarán.",
+   "verificar": [
+    {
+     "ref": "8:12",
+     "contiene": [
+      "desde el norte hasta el oriente discurrirán"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "oriente",
+    "el oriente",
+    "hasta el oriente",
+    "al oriente"
+   ],
+   "mostrar": "Hasta el oriente"
+  },
+  {
+   "id": "AM08-D11",
+   "dif": "dificil",
+   "ref": "Am 8:14",
+   "pregunta": "Amós cita a los que juran diciendo «Por tu Dios, oh…». ¿Qué nombre sigue en ese juramento?",
+   "explicacion": "Amós anuncia que caerán.",
+   "verificar": [
+    {
+     "ref": "8:14",
+     "contiene": [
+      "Por tu Dios, oh Dan"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "dan",
+    "oh dan"
+   ],
+   "mostrar": "Dan"
+  }
+ ]
+}
