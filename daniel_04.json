@@ -1,0 +1,827 @@
+{
+ "libro": "Daniel",
+ "nivel": "Daniel 4",
+ "titulo": "El sueño del árbol",
+ "capitulos": [
+  4
+ ],
+ "preguntas": [
+  {
+   "id": "DN04-F01",
+   "dif": "facil",
+   "ref": "Dn 4:2",
+   "pregunta": "¿Qué dice Nabucodonosor que le conviene declarar a todos los pueblos?",
+   "explicacion": "Habla de lo que Dios ha hecho con él.",
+   "verificar": [
+    {
+     "ref": "4:2",
+     "contiene": [
+      "Conviene que yo declare las señales y milagros que el Dios Altísimo ha hecho conmigo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las señales y milagros del Dios Altísimo",
+    "Las victorias de su gran ejército",
+    "Las leyes de la provincia de Babilonia",
+    "Los nombres de los dioses de su casa"
+   ]
+  },
+  {
+   "id": "DN04-F02",
+   "dif": "facil",
+   "ref": "Dn 4:7",
+   "pregunta": "¿Qué ocurrió cuando Nabucodonosor contó el sueño del árbol a los sabios de Babilonia?",
+   "explicacion": "El rey los había mandado venir para eso.",
+   "verificar": [
+    {
+     "ref": "4:7",
+     "contiene": [
+      "les dije el sueño, pero no me pudieron mostrar su interpretación"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No pudieron interpretarlo",
+    "Le dieron respuestas contrarias",
+    "Le pidieron unos días de plazo",
+    "No quisieron escucharlo"
+   ]
+  },
+  {
+   "id": "DN04-F03",
+   "dif": "facil",
+   "ref": "Dn 4:8",
+   "pregunta": "¿Qué dice Nabucodonosor que mora en Daniel, al contarle el sueño del árbol?",
+   "explicacion": "Por eso espera de él la interpretación.",
+   "verificar": [
+    {
+     "ref": "4:8",
+     "contiene": [
+      "en quien mora el espíritu de los dioses santos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El espíritu de los dioses santos",
+    "La sabiduría de los antiguos reyes",
+    "La fuerza de los hijos de Judá",
+    "La palabra de los magos caldeos"
+   ]
+  },
+  {
+   "id": "DN04-F04",
+   "dif": "facil",
+   "ref": "Dn 4:11",
+   "pregunta": "¿Hasta dónde llegaba la copa del árbol que Nabucodonosor vio en su sueño?",
+   "explicacion": "El árbol crecía y se hacía fuerte.",
+   "verificar": [
+    {
+     "ref": "4:11",
+     "contiene": [
+      "su copa llegaba hasta el cielo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "hasta el cielo",
+    "cielo",
+    "el cielo",
+    "al cielo"
+   ],
+   "mostrar": "Hasta el cielo"
+  },
+  {
+   "id": "DN04-F05",
+   "dif": "facil",
+   "ref": "Dn 4:13",
+   "pregunta": "¿Quién descendía del cielo en el sueño del árbol de Nabucodonosor?",
+   "explicacion": "El rey lo vio mientras estaba en su cama.",
+   "verificar": [
+    {
+     "ref": "4:13",
+     "contiene": [
+      "un vigilante y santo descendía del cielo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un vigilante y santo",
+    "Un rey y sacerdote",
+    "Un jinete y guerrero",
+    "Un anciano y profeta"
+   ]
+  },
+  {
+   "id": "DN04-F06",
+   "dif": "facil",
+   "ref": "Dn 4:14",
+   "pregunta": "En el sueño de Nabucodonosor, ¿qué orden se dio a gran voz acerca del árbol?",
+   "explicacion": "La dio quien descendía del cielo.",
+   "verificar": [
+    {
+     "ref": "4:14",
+     "contiene": [
+      "Y clamaba fuertemente y decía así: Derribad el árbol"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que lo derribaran",
+    "Que lo regaran",
+    "Que lo trasplantaran",
+    "Que lo cercaran"
+   ]
+  },
+  {
+   "id": "DN04-F07",
+   "dif": "facil",
+   "ref": "Dn 4:15",
+   "pregunta": "¿Qué parte del árbol del sueño de Nabucodonosor debía dejarse en la tierra?",
+   "explicacion": "Quedaría entre la hierba del campo.",
+   "verificar": [
+    {
+     "ref": "4:15",
+     "contiene": [
+      "Mas la cepa de sus raíces dejaréis en la tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La cepa de sus raíces",
+    "La mitad de su tronco",
+    "La más alta de sus ramas",
+    "La semilla de su fruto"
+   ]
+  },
+  {
+   "id": "DN04-F08",
+   "dif": "facil",
+   "ref": "Dn 4:16",
+   "pregunta": "En el sueño del árbol de Nabucodonosor, ¿qué corazón se manda dar en lugar del corazón de hombre?",
+   "explicacion": "Lo dice quien descendía del cielo.",
+   "verificar": [
+    {
+     "ref": "4:16",
+     "contiene": [
+      "Su corazón de hombre sea cambiado, y le sea dado corazón de bestia"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "de bestia",
+    "bestia",
+    "corazon de bestia",
+    "un corazon de bestia",
+    "el de una bestia",
+    "de una bestia",
+    "de animal",
+    "animal"
+   ],
+   "mostrar": "Corazón de bestia"
+  },
+  {
+   "id": "DN04-F09",
+   "dif": "facil",
+   "ref": "Dn 4:16",
+   "pregunta": "¿Cuántos tiempos habían de pasar, según lo que oyó Nabucodonosor en el sueño del árbol?",
+   "explicacion": "Daniel repite el número al dar la interpretación.",
+   "verificar": [
+    {
+     "ref": "4:16",
+     "contiene": [
+      "y pasen sobre él siete tiempos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "siete",
+    "7",
+    "siete tiempos",
+    "7 tiempos"
+   ],
+   "mostrar": "Siete"
+  },
+  {
+   "id": "DN04-F10",
+   "dif": "facil",
+   "ref": "Dn 4:22",
+   "pregunta": "Según dijo Daniel a Nabucodonosor, ¿quién era el árbol del sueño?",
+   "explicacion": "Daniel le habla de su grandeza y su dominio.",
+   "verificar": [
+    {
+     "ref": "4:22",
+     "contiene": [
+      "tú mismo eres, oh rey, que creciste y te hiciste fuerte"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El mismo rey Nabucodonosor",
+    "El pueblo de Judá",
+    "El propio Daniel",
+    "Un rey que vendría después"
+   ]
+  },
+  {
+   "id": "DN04-F11",
+   "dif": "facil",
+   "ref": "Dn 4:25",
+   "pregunta": "Al interpretar el sueño del árbol, ¿de dónde dijo Daniel que echarían a Nabucodonosor?",
+   "explicacion": "Daniel se lo anunció al propio rey.",
+   "verificar": [
+    {
+     "ref": "4:25",
+     "contiene": [
+      "Que te echarán de entre los hombres"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De entre los hombres",
+    "De la casa de sus padres",
+    "Del consejo de los sabios",
+    "De la tierra de los caldeos"
+   ]
+  },
+  {
+   "id": "DN04-F12",
+   "dif": "facil",
+   "ref": "Dn 4:25",
+   "pregunta": "Según la interpretación de Daniel, ¿qué tenía que llegar a conocer Nabucodonosor?",
+   "explicacion": "Hasta entonces duraría lo anunciado.",
+   "verificar": [
+    {
+     "ref": "4:25",
+     "contiene": [
+      "hasta que conozcas que el Altísimo tiene dominio en el reino de los hombres"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que el Altísimo tiene dominio en el reino de los hombres",
+    "Que los sabios de Babilonia le ocultaban la verdad",
+    "Que los sueños de los reyes son para sus enemigos",
+    "Que su reino era menor que los de otras naciones"
+   ]
+  },
+  {
+   "id": "DN04-F13",
+   "dif": "facil",
+   "ref": "Dn 4:30",
+   "pregunta": "¿De qué habló Nabucodonosor mientras paseaba por el palacio real?",
+   "explicacion": "Lo atribuyó a la fuerza de su poder.",
+   "verificar": [
+    {
+     "ref": "4:30",
+     "contiene": [
+      "¿No es ésta la gran Babilonia que yo edifiqué"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De haber edificado la gran Babilonia",
+    "De haber vencido a muchos reyes",
+    "De haber levantado la estatua de oro",
+    "De haber reunido a los sabios"
+   ]
+  },
+  {
+   "id": "DN04-F14",
+   "dif": "facil",
+   "ref": "Dn 4:31",
+   "pregunta": "¿Qué le dijo a Nabucodonosor la voz del cielo que le había sido quitado?",
+   "explicacion": "El rey aún estaba hablando.",
+   "verificar": [
+    {
+     "ref": "4:31",
+     "contiene": [
+      "vino una voz del cielo",
+      "El reino ha sido quitado de ti"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "el reino",
+    "reino",
+    "su reino"
+   ],
+   "mostrar": "El reino"
+  },
+  {
+   "id": "DN04-F15",
+   "dif": "facil",
+   "ref": "Dn 4:33",
+   "pregunta": "¿Como qué animales comía hierba Nabucodonosor cuando se cumplió lo anunciado?",
+   "explicacion": "Había sido echado de entre los hombres.",
+   "verificar": [
+    {
+     "ref": "4:33",
+     "contiene": [
+      "y comía hierba como los bueyes"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "bueyes",
+    "los bueyes",
+    "como los bueyes",
+    "como bueyes",
+    "buey",
+    "como un buey",
+    "un buey"
+   ],
+   "mostrar": "Como los bueyes"
+  },
+  {
+   "id": "DN04-F16",
+   "dif": "facil",
+   "ref": "Dn 4:33",
+   "pregunta": "¿A las plumas de qué ave se compara el pelo que le creció a Nabucodonosor?",
+   "explicacion": "También le crecieron las uñas.",
+   "verificar": [
+    {
+     "ref": "4:33",
+     "contiene": [
+      "su pelo creció como plumas de águila"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "aguila",
+    "el aguila",
+    "de aguila",
+    "un aguila",
+    "al aguila",
+    "del aguila",
+    "aguilas"
+   ],
+   "mostrar": "Águila"
+  },
+  {
+   "id": "DN04-F17",
+   "dif": "facil",
+   "ref": "Dn 4:34",
+   "pregunta": "¿Qué dice Nabucodonosor que le fue devuelto al fin del tiempo, además de volver a él la majestad de su reino?",
+   "explicacion": "Entonces bendijo al Altísimo.",
+   "verificar": [
+    {
+     "ref": "4:34",
+     "contiene": [
+      "y mi razón me fue devuelta; y bendije al Altísimo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "la razon",
+    "razon",
+    "su razon",
+    "mi razon"
+   ],
+   "mostrar": "La razón"
+  },
+  {
+   "id": "DN04-F18",
+   "dif": "facil",
+   "ref": "Dn 4:37",
+   "pregunta": "¿A quiénes dice Nabucodonosor que puede humillar el Rey del cielo?",
+   "explicacion": "Lo dice mientras lo alaba y lo glorifica.",
+   "verificar": [
+    {
+     "ref": "4:37",
+     "contiene": [
+      "él puede humillar a los que andan con soberbia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los que andan con soberbia",
+    "A los que adoran estatuas",
+    "A los que oprimen al pobre",
+    "A los que hablan con engaño"
+   ]
+  },
+  {
+   "id": "DN04-D01",
+   "dif": "dificil",
+   "ref": "Dn 4:1",
+   "pregunta": "¿Qué desea Nabucodonosor que sea multiplicada a los pueblos, naciones y lenguas a quienes se dirige?",
+   "explicacion": "Es su saludo a los que moran en toda la tierra.",
+   "verificar": [
+    {
+     "ref": "4:1",
+     "contiene": [
+      "Paz os sea multiplicada"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "paz",
+    "la paz"
+   ],
+   "mostrar": "La paz"
+  },
+  {
+   "id": "DN04-D02",
+   "dif": "dificil",
+   "ref": "Dn 4:4",
+   "pregunta": "¿Cómo dice Nabucodonosor que estaba en su casa antes de tener el sueño del árbol?",
+   "explicacion": "En su palacio se hallaba floreciente.",
+   "verificar": [
+    {
+     "ref": "4:4",
+     "contiene": [
+      "Yo Nabucodonosor estaba tranquilo en mi casa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tranquilo",
+    "Enfermo",
+    "Airado",
+    "Triste"
+   ]
+  },
+  {
+   "id": "DN04-D03",
+   "dif": "dificil",
+   "ref": "Dn 4:7",
+   "pregunta": "Además de magos, astrólogos y caldeos, ¿quiénes acudieron a oír el sueño del árbol de Nabucodonosor?",
+   "explicacion": "El rey les contó lo que había soñado.",
+   "verificar": [
+    {
+     "ref": "4:7",
+     "contiene": [
+      "vinieron magos, astrólogos, caldeos y adivinos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "adivinos",
+    "los adivinos",
+    "unos adivinos"
+   ],
+   "mostrar": "Adivinos"
+  },
+  {
+   "id": "DN04-D04",
+   "dif": "dificil",
+   "ref": "Dn 4:9",
+   "pregunta": "¿Qué título da Nabucodonosor a Daniel al pedirle que interprete el sueño del árbol?",
+   "explicacion": "El rey confiaba en que podría declarárselo.",
+   "verificar": [
+    {
+     "ref": "4:9",
+     "contiene": [
+      "Beltsasar, jefe de los magos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Jefe de los magos",
+    "Príncipe de los judíos",
+    "Padre de los sabios",
+    "Varón de los misterios"
+   ]
+  },
+  {
+   "id": "DN04-D05",
+   "dif": "dificil",
+   "ref": "Dn 4:10",
+   "pregunta": "¿Dónde le parecía a Nabucodonosor ver el árbol de su sueño?",
+   "explicacion": "Lo primero que dice de él es su gran altura.",
+   "verificar": [
+    {
+     "ref": "4:10",
+     "contiene": [
+      "Me parecía ver en medio de la tierra un árbol"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En medio de la tierra",
+    "A la orilla de un río",
+    "En la cumbre de un monte",
+    "Junto al palacio real"
+   ]
+  },
+  {
+   "id": "DN04-D06",
+   "dif": "dificil",
+   "ref": "Dn 4:11",
+   "pregunta": "¿Desde dónde se alcanzaba a ver el árbol del sueño de Nabucodonosor?",
+   "explicacion": "Era un árbol fuerte que no dejaba de crecer.",
+   "verificar": [
+    {
+     "ref": "4:11",
+     "contiene": [
+      "se le alcanzaba a ver desde todos los confines de la tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Desde todos los confines de la tierra",
+    "Desde todas las puertas de Babilonia",
+    "Desde las islas del mar",
+    "Desde los montes de Judá"
+   ]
+  },
+  {
+   "id": "DN04-D07",
+   "dif": "dificil",
+   "ref": "Dn 4:14",
+   "pregunta": "¿Qué se mandó hacer con el fruto del árbol en el sueño de Nabucodonosor?",
+   "explicacion": "También se dieron órdenes sobre las ramas y el follaje.",
+   "verificar": [
+    {
+     "ref": "4:14",
+     "contiene": [
+      "quitadle el follaje, y dispersad su fruto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Dispersarlo",
+    "Quemarlo",
+    "Recogerlo",
+    "Enterrarlo"
+   ]
+  },
+  {
+   "id": "DN04-D08",
+   "dif": "dificil",
+   "ref": "Dn 4:15",
+   "pregunta": "¿De qué dos metales era la atadura que se menciona en el sueño del árbol de Nabucodonosor?",
+   "explicacion": "Estaría entre la hierba del campo.",
+   "verificar": [
+    {
+     "ref": "4:15",
+     "contiene": [
+      "con atadura de hierro y de bronce entre la hierba del campo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "hierro bronce",
+    "hierro y bronce",
+    "de hierro y de bronce",
+    "de hierro y bronce"
+   ],
+   "mostrar": "Hierro y bronce",
+   "conjunto": true
+  },
+  {
+   "id": "DN04-D09",
+   "dif": "dificil",
+   "ref": "Dn 4:15",
+   "pregunta": "En el sueño de Nabucodonosor, ¿con qué había de ser mojado lo que quedase del árbol en la tierra?",
+   "explicacion": "Su parte sería con las bestias.",
+   "verificar": [
+    {
+     "ref": "4:15",
+     "contiene": [
+      "sea mojado con el rocío del cielo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "rocio",
+    "el rocio",
+    "con rocio",
+    "con el rocio",
+    "rocio del cielo",
+    "el rocio del cielo",
+    "con el rocio del cielo",
+    "con rocio del cielo"
+   ],
+   "mostrar": "Con el rocío del cielo"
+  },
+  {
+   "id": "DN04-D10",
+   "dif": "dificil",
+   "ref": "Dn 4:19",
+   "pregunta": "¿Cuánto tiempo quedó atónito Daniel al oír el sueño del árbol de Nabucodonosor?",
+   "explicacion": "Sus pensamientos lo turbaban.",
+   "verificar": [
+    {
+     "ref": "4:19",
+     "contiene": [
+      "quedó atónito casi una hora"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Casi una hora",
+    "Casi un día",
+    "Casi tres días",
+    "Casi una semana"
+   ]
+  },
+  {
+   "id": "DN04-D11",
+   "dif": "dificil",
+   "ref": "Dn 4:19",
+   "pregunta": "¿Para quiénes deseó Daniel que fuera el sueño del árbol, antes de interpretárselo a Nabucodonosor?",
+   "explicacion": "El rey le había dicho que no se turbara.",
+   "verificar": [
+    {
+     "ref": "4:19",
+     "contiene": [
+      "Señor mío, el sueño sea para tus enemigos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para los enemigos del rey",
+    "Para los sabios de Babilonia",
+    "Para los hijos del rey",
+    "Para los jueces del reino"
+   ]
+  },
+  {
+   "id": "DN04-D12",
+   "dif": "dificil",
+   "ref": "Dn 4:26",
+   "pregunta": "¿Qué significaba, según Daniel, que una parte del árbol del sueño quedara en la tierra?",
+   "explicacion": "Daniel lo explica al hablar de la orden de dejarla.",
+   "verificar": [
+    {
+     "ref": "4:26",
+     "contiene": [
+      "significa que tu reino te quedará firme"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que el reino le quedaría firme al rey",
+    "Que el rey tendría muchos hijos",
+    "Que Babilonia sería edificada de nuevo",
+    "Que otro rey gobernaría en su lugar"
+   ]
+  },
+  {
+   "id": "DN04-D13",
+   "dif": "dificil",
+   "ref": "Dn 4:27",
+   "pregunta": "¿Para con quiénes aconsejó Daniel a Nabucodonosor que hiciera misericordias?",
+   "explicacion": "Tal vez así se prolongaría su tranquilidad.",
+   "verificar": [
+    {
+     "ref": "4:27",
+     "contiene": [
+      "haciendo misericordias para con los oprimidos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los oprimidos",
+    "Los cautivos",
+    "Los ancianos",
+    "Los extranjeros"
+   ]
+  },
+  {
+   "id": "DN04-D14",
+   "dif": "dificil",
+   "ref": "Dn 4:29",
+   "pregunta": "¿Al cabo de cuántos meses, tras oír la interpretación del sueño del árbol, paseaba Nabucodonosor por su palacio?",
+   "explicacion": "El palacio real estaba en Babilonia.",
+   "verificar": [
+    {
+     "ref": "4:29",
+     "contiene": [
+      "Al cabo de doce meses, paseando en el palacio real"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "doce",
+    "12",
+    "doce meses",
+    "12 meses",
+    "a los doce"
+   ],
+   "mostrar": "Doce meses"
+  },
+  {
+   "id": "DN04-D15",
+   "dif": "dificil",
+   "ref": "Dn 4:33",
+   "pregunta": "¿Cuándo se cumplió lo que la voz del cielo dijo a Nabucodonosor?",
+   "explicacion": "La voz le habló cuando estaba en su palacio.",
+   "verificar": [
+    {
+     "ref": "4:33",
+     "contiene": [
+      "En la misma hora se cumplió la palabra sobre Nabucodonosor"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En la misma hora",
+    "A la mañana siguiente",
+    "Al tercer día",
+    "Al cabo de un mes"
+   ]
+  },
+  {
+   "id": "DN04-D16",
+   "dif": "dificil",
+   "ref": "Dn 4:34",
+   "pregunta": "¿Qué dice Nabucodonosor que hizo al fin del tiempo, antes de bendecir al Altísimo?",
+   "explicacion": "Luego alabó y glorificó al que vive para siempre.",
+   "verificar": [
+    {
+     "ref": "4:34",
+     "contiene": [
+      "Mas al fin del tiempo yo Nabucodonosor alcé mis ojos al cielo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Alzó sus ojos al cielo",
+    "Rasgó sus vestidos",
+    "Mandó llamar a Daniel",
+    "Se postró en tierra"
+   ]
+  },
+  {
+   "id": "DN04-D17",
+   "dif": "dificil",
+   "ref": "Dn 4:35",
+   "pregunta": "Según dice Nabucodonosor al alabar al Altísimo, ¿cómo son considerados todos los habitantes de la tierra?",
+   "explicacion": "Añade que nadie puede detener la mano de Dios.",
+   "verificar": [
+    {
+     "ref": "4:35",
+     "contiene": [
+      "Todos los habitantes de la tierra son considerados como nada"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como nada",
+    "Como hierba",
+    "Como polvo",
+    "Como sombra"
+   ]
+  },
+  {
+   "id": "DN04-D18",
+   "dif": "dificil",
+   "ref": "Dn 4:36",
+   "pregunta": "¿Quiénes buscaron a Nabucodonosor cuando volvió a él la majestad de su reino?",
+   "explicacion": "Fue restablecido y recibió mayor grandeza.",
+   "verificar": [
+    {
+     "ref": "4:36",
+     "contiene": [
+      "mis gobernadores y mis consejeros me buscaron"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sus gobernadores y consejeros",
+    "Sus hijos y hermanos",
+    "Sus magos y astrólogos",
+    "Sus capitanes y soldados"
+   ]
+  }
+ ]
+}

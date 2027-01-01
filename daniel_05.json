@@ -1,0 +1,715 @@
+{
+ "libro": "Daniel",
+ "nivel": "Daniel 5",
+ "titulo": "La escritura en la pared",
+ "capitulos": [
+  5
+ ],
+ "preguntas": [
+  {
+   "id": "DN05-F01",
+   "dif": "facil",
+   "ref": "Dn 5:1",
+   "pregunta": "¿A cuántos de sus príncipes hizo el rey Belsasar un gran banquete?",
+   "explicacion": "El rey bebía vino en presencia de todos ellos.",
+   "verificar": [
+    {
+     "ref": "5:1",
+     "contiene": [
+      "El rey Belsasar hizo un gran banquete a mil de sus príncipes"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "mil",
+    "1000",
+    "a mil",
+    "a 1000",
+    "mil principes"
+   ],
+   "mostrar": "Mil"
+  },
+  {
+   "id": "DN05-F02",
+   "dif": "facil",
+   "ref": "Dn 5:2",
+   "pregunta": "¿Para qué mandó Belsasar traer a su banquete los vasos del templo de Jerusalén?",
+   "explicacion": "Dio la orden con el gusto del vino.",
+   "verificar": [
+    {
+     "ref": "5:2",
+     "contiene": [
+      "mandó que trajesen los vasos de oro y de plata",
+      "para que bebiesen en ellos el rey y sus grandes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para beber en ellos",
+    "Para fundirlos",
+    "Para regalarlos a sus sabios",
+    "Para devolverlos al templo"
+   ]
+  },
+  {
+   "id": "DN05-F03",
+   "dif": "facil",
+   "ref": "Dn 5:5",
+   "pregunta": "¿Qué vio el rey Belsasar que escribía en la pared de su palacio?",
+   "explicacion": "Ocurrió durante el banquete.",
+   "verificar": [
+    {
+     "ref": "5:5",
+     "contiene": [
+      "aparecieron los dedos de una mano de hombre",
+      "el rey veía la mano que escribía"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Una mano de hombre",
+    "Un ángel de Jehová",
+    "Un varón vestido de lino",
+    "Un niño pequeño"
+   ]
+  },
+  {
+   "id": "DN05-F04",
+   "dif": "facil",
+   "ref": "Dn 5:6",
+   "pregunta": "¿Qué parte del cuerpo de Belsasar daba la una contra la otra cuando vio lo que se escribía en la pared?",
+   "explicacion": "Sus pensamientos lo turbaron.",
+   "verificar": [
+    {
+     "ref": "5:6",
+     "contiene": [
+      "sus rodillas daban la una contra la otra"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "rodillas",
+    "las rodillas",
+    "sus rodillas",
+    "la rodilla",
+    "rodilla"
+   ],
+   "mostrar": "Las rodillas"
+  },
+  {
+   "id": "DN05-F05",
+   "dif": "facil",
+   "ref": "Dn 5:7",
+   "pregunta": "¿De qué color o tela prometió Belsasar que sería vestido quien leyera e interpretara la escritura de la pared?",
+   "explicacion": "Lo prometió primero a los sabios de Babilonia.",
+   "verificar": [
+    {
+     "ref": "5:7",
+     "contiene": [
+      "Cualquiera que lea esta escritura y me muestre su interpretación, será vestido de púrpura"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "purpura",
+    "de purpura",
+    "la purpura"
+   ],
+   "mostrar": "De púrpura"
+  },
+  {
+   "id": "DN05-F06",
+   "dif": "facil",
+   "ref": "Dn 5:7",
+   "pregunta": "¿Qué lugar en el reino ofreció Belsasar a quien leyera e interpretara la escritura de la pared?",
+   "explicacion": "También se lo ofreció a Daniel en persona.",
+   "verificar": [
+    {
+     "ref": "5:7",
+     "contiene": [
+      "y será el tercer señor en el reino"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El de tercer señor",
+    "El de segundo señor",
+    "El de jefe de los ejércitos",
+    "El de copero del rey"
+   ]
+  },
+  {
+   "id": "DN05-F07",
+   "dif": "facil",
+   "ref": "Dn 5:8",
+   "pregunta": "¿Qué ocurrió cuando los sabios de Belsasar entraron a ver la escritura de la pared?",
+   "explicacion": "El rey se turbó sobremanera.",
+   "verificar": [
+    {
+     "ref": "5:8",
+     "contiene": [
+      "pero no pudieron leer la escritura ni mostrar al rey su interpretación"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No pudieron leerla",
+    "La leyeron, pero no la explicaron",
+    "Dieron cada uno una interpretación",
+    "Pidieron un plazo para estudiarla"
+   ]
+  },
+  {
+   "id": "DN05-F08",
+   "dif": "facil",
+   "ref": "Dn 5:10",
+   "pregunta": "¿Quién entró a la sala del banquete y le dijo a Belsasar que llamase a Daniel?",
+   "explicacion": "Entró por las palabras del rey y de sus príncipes.",
+   "verificar": [
+    {
+     "ref": "5:10",
+     "contiene": [
+      "La reina, por las palabras del rey y de sus príncipes, entró a la sala del banquete"
+     ]
+    },
+    {
+     "ref": "5:12",
+     "contiene": [
+      "Llámese, pues, ahora a Daniel"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "la reina",
+    "reina"
+   ],
+   "mostrar": "La reina"
+  },
+  {
+   "id": "DN05-F09",
+   "dif": "facil",
+   "ref": "Dn 5:17",
+   "pregunta": "¿Qué contestó Daniel a Belsasar sobre los dones que le ofrecía por interpretar la escritura?",
+   "explicacion": "Aun así, accedió a leer la escritura.",
+   "verificar": [
+    {
+     "ref": "5:17",
+     "contiene": [
+      "Entonces Daniel respondió y dijo delante del rey: Tus dones sean para ti"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que fueran para el propio rey",
+    "Que los enviara a Jerusalén",
+    "Que los quería antes de leer",
+    "Que le parecían pocos"
+   ]
+  },
+  {
+   "id": "DN05-F10",
+   "dif": "facil",
+   "ref": "Dn 5:26",
+   "pregunta": "Según explicó Daniel a Belsasar, ¿qué significaba la palabra MENE?",
+   "explicacion": "Es lo primero que Daniel interpretó de la escritura.",
+   "verificar": [
+    {
+     "ref": "5:26",
+     "contiene": [
+      "MENE: Contó Dios tu reino, y le ha puesto fin"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que Dios contó su reino y le puso fin",
+    "Que Dios alargó los días de su reino",
+    "Que su reino pasaría a manos de su hijo",
+    "Que su reino sería dividido entre hermanos"
+   ]
+  },
+  {
+   "id": "DN05-F11",
+   "dif": "facil",
+   "ref": "Dn 5:27",
+   "pregunta": "Según explicó Daniel a Belsasar, ¿qué significaba la palabra TEKEL?",
+   "explicacion": "Daniel habla de una balanza.",
+   "verificar": [
+    {
+     "ref": "5:27",
+     "contiene": [
+      "TEKEL: Pesado has sido en balanza, y fuiste hallado falto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que fue pesado y hallado falto",
+    "Que fue buscado y no hallado",
+    "Que fue llamado y no respondió",
+    "Que fue avisado y no escuchó"
+   ]
+  },
+  {
+   "id": "DN05-F12",
+   "dif": "facil",
+   "ref": "Dn 5:28",
+   "pregunta": "Según la interpretación que Daniel dio a la palabra PERES, ¿a qué dos pueblos fue dado el reino de Belsasar?",
+   "explicacion": "Daniel dijo también que el reino había sido roto.",
+   "verificar": [
+    {
+     "ref": "5:28",
+     "contiene": [
+      "PERES: Tu reino ha sido roto, y dado a los medos y a los persas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "medos persas",
+    "medos y persas",
+    "los medos y los persas",
+    "los medos y persas",
+    "a los medos y a los persas",
+    "medos y a los persas",
+    "media persia",
+    "media y persia"
+   ],
+   "mostrar": "A los medos y a los persas",
+   "conjunto": true
+  },
+  {
+   "id": "DN05-F13",
+   "dif": "facil",
+   "ref": "Dn 5:29",
+   "pregunta": "¿Qué mandó Belsasar después de oír de Daniel la interpretación de la escritura de la pared?",
+   "explicacion": "Dio la orden cuando Daniel terminó de hablar.",
+   "verificar": [
+    {
+     "ref": "5:29",
+     "contiene": [
+      "Entonces mandó Belsasar vestir a Daniel de púrpura, y poner en su cuello un collar de oro"
+     ]
+    },
+    {
+     "ref": "5:16",
+     "contiene": [
+      "serás vestido de púrpura, y un collar de oro llevarás en tu cuello"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que le dieran lo que había ofrecido",
+    "Que lo echaran de su presencia",
+    "Que lo encerraran en la cárcel",
+    "Que trajeran a otro intérprete"
+   ]
+  },
+  {
+   "id": "DN05-F14",
+   "dif": "facil",
+   "ref": "Dn 5:30",
+   "pregunta": "¿Cuándo murió el rey Belsasar?",
+   "explicacion": "El relato lo cuenta tras la interpretación de la escritura de la pared.",
+   "verificar": [
+    {
+     "ref": "5:30",
+     "contiene": [
+      "La misma noche fue muerto Belsasar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La misma noche",
+    "Al tercer día",
+    "Siete días después",
+    "Al cabo de un año"
+   ]
+  },
+  {
+   "id": "DN05-F15",
+   "dif": "facil",
+   "ref": "Dn 5:31",
+   "pregunta": "¿Quién tomó el reino tras la muerte de Belsasar?",
+   "explicacion": "El relato da también su edad.",
+   "verificar": [
+    {
+     "ref": "5:31",
+     "contiene": [
+      "Y Darío de Media tomó el reino"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "dario",
+    "dario de media",
+    "dario el medo",
+    "el rey dario"
+   ],
+   "mostrar": "Darío de Media"
+  },
+  {
+   "id": "DN05-D01",
+   "dif": "dificil",
+   "ref": "Dn 5:5",
+   "pregunta": "¿Delante de qué objeto del palacio de Belsasar se escribía en la pared?",
+   "explicacion": "Se escribía sobre la parte encalada.",
+   "verificar": [
+    {
+     "ref": "5:5",
+     "contiene": [
+      "que escribía delante del candelero sobre lo encalado de la pared del palacio real"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "candelero",
+    "el candelero",
+    "del candelero",
+    "un candelero",
+    "delante del candelero",
+    "candelabro",
+    "el candelabro"
+   ],
+   "mostrar": "Del candelero"
+  },
+  {
+   "id": "DN05-D02",
+   "dif": "dificil",
+   "ref": "Dn 5:6",
+   "pregunta": "¿Qué se le debilitó a Belsasar cuando vio lo que se escribía en la pared?",
+   "explicacion": "Además, el rey palideció.",
+   "verificar": [
+    {
+     "ref": "5:6",
+     "contiene": [
+      "y se debilitaron sus lomos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los lomos",
+    "Los brazos",
+    "Los ojos",
+    "La voz"
+   ]
+  },
+  {
+   "id": "DN05-D03",
+   "dif": "dificil",
+   "ref": "Dn 5:7",
+   "pregunta": "Al ver la escritura de la pared, ¿a quiénes gritó Belsasar que hiciesen venir, además de los caldeos?",
+   "explicacion": "Quería que alguien leyera la escritura.",
+   "verificar": [
+    {
+     "ref": "5:7",
+     "contiene": [
+      "El rey gritó en alta voz que hiciesen venir magos, caldeos y adivinos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A magos y adivinos",
+    "A escribas y sacerdotes",
+    "A jueces y capitanes",
+    "A profetas y videntes"
+   ]
+  },
+  {
+   "id": "DN05-D04",
+   "dif": "dificil",
+   "ref": "Dn 5:7",
+   "pregunta": "¿Qué llevaría en el cuello, según prometió Belsasar, quien leyera e interpretara la escritura de la pared?",
+   "explicacion": "Era una de las recompensas anunciadas a los sabios.",
+   "verificar": [
+    {
+     "ref": "5:7",
+     "contiene": [
+      "y un collar de oro llevará en su cuello"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "un collar de oro",
+    "collar de oro",
+    "collar",
+    "un collar",
+    "el collar de oro"
+   ],
+   "mostrar": "Un collar de oro"
+  },
+  {
+   "id": "DN05-D05",
+   "dif": "dificil",
+   "ref": "Dn 5:9",
+   "pregunta": "¿Cómo estaban los príncipes de Belsasar cuando el rey se turbó sobremanera por la escritura de la pared?",
+   "explicacion": "El rey, mientras tanto, palideció.",
+   "verificar": [
+    {
+     "ref": "5:9",
+     "contiene": [
+      "y sus príncipes estaban perplejos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Perplejos",
+    "Airados",
+    "Avergonzados",
+    "Confiados"
+   ]
+  },
+  {
+   "id": "DN05-D06",
+   "dif": "dificil",
+   "ref": "Dn 5:11",
+   "pregunta": "Según le recordaron a Belsasar en su banquete, ¿qué cargo había dado Nabucodonosor a Daniel?",
+   "explicacion": "También estaba sobre astrólogos y caldeos.",
+   "verificar": [
+    {
+     "ref": "5:11",
+     "contiene": [
+      "constituyó jefe sobre todos los magos, astrólogos, caldeos y adivinos"
+     ]
+    },
+    {
+     "ref": "5:10",
+     "contiene": [
+      "La reina, por las palabras del rey"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Jefe de los magos y adivinos",
+    "Capitán de la guardia real",
+    "Mayordomo del palacio",
+    "Tesorero del reino"
+   ]
+  },
+  {
+   "id": "DN05-D07",
+   "dif": "dificil",
+   "ref": "Dn 5:12",
+   "pregunta": "Según le dijeron a Belsasar en su banquete, ¿qué sabía hacer Daniel, además de interpretar sueños y resolver dudas?",
+   "explicacion": "El rey mandó entonces traerlo.",
+   "verificar": [
+    {
+     "ref": "5:12",
+     "contiene": [
+      "para interpretar sueños y descifrar enigmas y resolver dudas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Descifrar enigmas",
+    "Curar enfermedades",
+    "Componer cánticos",
+    "Contar las estrellas"
+   ]
+  },
+  {
+   "id": "DN05-D08",
+   "dif": "dificil",
+   "ref": "Dn 5:13",
+   "pregunta": "Cuando Daniel llegó ante Belsasar, el rey le preguntó si era de los hijos de la cautividad. ¿De la cautividad de qué lugar?",
+   "explicacion": "El rey dijo que su padre lo había traído de allí.",
+   "verificar": [
+    {
+     "ref": "5:13",
+     "contiene": [
+      "¿Eres tú aquel Daniel de los hijos de la cautividad de Judá"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "juda",
+    "de juda",
+    "judea",
+    "de judea"
+   ],
+   "mostrar": "De Judá"
+  },
+  {
+   "id": "DN05-D09",
+   "dif": "dificil",
+   "ref": "Dn 5:21",
+   "pregunta": "Según contó Daniel a Belsasar, ¿con qué animales tuvo su morada Nabucodonosor al ser echado de entre los hombres?",
+   "explicacion": "Daniel se lo recordó antes de leer la escritura de la pared.",
+   "verificar": [
+    {
+     "ref": "5:21",
+     "contiene": [
+      "y con los asnos monteses fue su morada"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con los asnos monteses",
+    "Con las cabras monteses",
+    "Con los ciervos",
+    "Con los camellos"
+   ]
+  },
+  {
+   "id": "DN05-D10",
+   "dif": "dificil",
+   "ref": "Dn 5:22",
+   "pregunta": "¿Qué le reprochó Daniel a Belsasar no haber hecho, aunque sabía lo que le ocurrió a Nabucodonosor?",
+   "explicacion": "Daniel se lo dijo antes de leer la escritura de la pared.",
+   "verificar": [
+    {
+     "ref": "5:22",
+     "contiene": [
+      "Y tú, su hijo Belsasar, no has humillado tu corazón, sabiendo todo esto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Humillar su corazón",
+    "Escuchar a sus sabios",
+    "Reedificar el templo",
+    "Cuidar de su pueblo"
+   ]
+  },
+  {
+   "id": "DN05-D11",
+   "dif": "dificil",
+   "ref": "Dn 5:23",
+   "pregunta": "Según dijo Daniel a Belsasar, ¿qué tres cosas no hacen los dioses de plata, oro, bronce, hierro, madera y piedra?",
+   "explicacion": "Belsasar les había dado alabanza.",
+   "verificar": [
+    {
+     "ref": "5:23",
+     "contiene": [
+      "de madera y de piedra, que ni ven, ni oyen, ni saben"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ver, oír y saber",
+    "Hablar, andar y oler",
+    "Comer, beber y dormir",
+    "Reinar, juzgar y salvar"
+   ]
+  },
+  {
+   "id": "DN05-D12",
+   "dif": "dificil",
+   "ref": "Dn 5:23",
+   "pregunta": "Según dijo Daniel a Belsasar, ¿qué estaba en la mano del Dios a quien el rey nunca honró?",
+   "explicacion": "Daniel añadió que también eran de Dios todos sus caminos.",
+   "verificar": [
+    {
+     "ref": "5:23",
+     "contiene": [
+      "y al Dios en cuya mano está tu vida, y cuyos son todos tus caminos, nunca honraste"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La vida de Belsasar",
+    "El trono de Belsasar",
+    "El ejército de Belsasar",
+    "La corona de Belsasar"
+   ]
+  },
+  {
+   "id": "DN05-D13",
+   "dif": "dificil",
+   "ref": "Dn 5:25",
+   "pregunta": "¿Qué palabra aparece dos veces en la escritura de la pared que Daniel leyó a Belsasar?",
+   "explicacion": "La escritura tenía cuatro palabras, contando la repetida.",
+   "verificar": [
+    {
+     "ref": "5:25",
+     "contiene": [
+      "Y la escritura que trazó es: MENE, MENE, TEKEL, UPARSIN"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "mene",
+    "mene mene"
+   ],
+   "mostrar": "MENE"
+  },
+  {
+   "id": "DN05-D14",
+   "dif": "dificil",
+   "ref": "Dn 5:30",
+   "pregunta": "Al contar la muerte de Belsasar, ¿de qué pueblo dice el relato que era rey?",
+   "explicacion": "Su reino pasó entonces a otro rey.",
+   "verificar": [
+    {
+     "ref": "5:30",
+     "contiene": [
+      "fue muerto Belsasar rey de los caldeos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "caldeos",
+    "los caldeos",
+    "de los caldeos",
+    "caldeo",
+    "el caldeo"
+   ],
+   "mostrar": "De los caldeos"
+  },
+  {
+   "id": "DN05-D15",
+   "dif": "dificil",
+   "ref": "Dn 5:31",
+   "pregunta": "¿Qué edad tenía el rey que tomó el reino tras la muerte de Belsasar?",
+   "explicacion": "Así termina el relato de la escritura en la pared.",
+   "verificar": [
+    {
+     "ref": "5:31",
+     "contiene": [
+      "tomó el reino, siendo de sesenta y dos años"
+     ]
+    },
+    {
+     "ref": "5:30",
+     "contiene": [
+      "fue muerto Belsasar"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "62",
+    "sesenta y dos",
+    "sesenta y dos anos",
+    "62 anos"
+   ],
+   "mostrar": "Sesenta y dos años"
+  }
+ ]
+}

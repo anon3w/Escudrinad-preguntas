@@ -1,0 +1,1000 @@
+{
+ "libro": "Daniel",
+ "nivel": "Daniel 2",
+ "titulo": "El sueño de Nabucodonosor",
+ "capitulos": [
+  2
+ ],
+ "preguntas": [
+  {
+   "id": "DN02-F01",
+   "dif": "facil",
+   "ref": "Dn 2:4",
+   "pregunta": "¿Qué pidieron los caldeos a Nabucodonosor para poder mostrarle la interpretación?",
+   "explicacion": "Se lo pidieron dos veces.",
+   "verificar": [
+    {
+     "ref": "2:4",
+     "contiene": [
+      "di el sueño a tus siervos, y te mostraremos la interpretación"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que les dijese el sueño",
+    "Que les pagase primero",
+    "Que los dejase a solas",
+    "Que llamase a otros sabios"
+   ]
+  },
+  {
+   "id": "DN02-F02",
+   "dif": "facil",
+   "ref": "Dn 2:5",
+   "pregunta": "¿Qué dijo Nabucodonosor a los caldeos sobre el asunto de su sueño?",
+   "explicacion": "Aun así, les exigió una respuesta.",
+   "verificar": [
+    {
+     "ref": "2:5",
+     "contiene": [
+      "El asunto lo olvidé"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que lo había olvidado",
+    "Que le daba vergüenza",
+    "Que lo tenía escrito",
+    "Que le daba alegría"
+   ]
+  },
+  {
+   "id": "DN02-F03",
+   "dif": "facil",
+   "ref": "Dn 2:6",
+   "pregunta": "¿Qué prometió Nabucodonosor a los caldeos si le respondían acerca de su sueño?",
+   "explicacion": "La promesa iba junto a una amenaza.",
+   "verificar": [
+    {
+     "ref": "2:6",
+     "contiene": [
+      "recibiréis de mí dones y favores y gran honra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Dones, favores y gran honra",
+    "Tierras, ganados y siervos",
+    "Una parte de su reino",
+    "Libertad para volver a su tierra"
+   ]
+  },
+  {
+   "id": "DN02-F04",
+   "dif": "facil",
+   "ref": "Dn 2:12",
+   "pregunta": "Airado porque no le declaraban su sueño, ¿qué mandó Nabucodonosor hacer con los sabios de Babilonia?",
+   "explicacion": "La orden afectaba a todos ellos.",
+   "verificar": [
+    {
+     "ref": "2:12",
+     "contiene": [
+      "mandó que matasen a todos los sabios de Babilonia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que los matasen",
+    "Que los encarcelasen",
+    "Que los desterrasen",
+    "Que los azotasen"
+   ]
+  },
+  {
+   "id": "DN02-F05",
+   "dif": "facil",
+   "ref": "Dn 2:14",
+   "pregunta": "¿Cómo se llamaba el capitán de la guardia de Nabucodonosor con quien habló Daniel?",
+   "explicacion": "Daniel le habló sabia y prudentemente.",
+   "verificar": [
+    {
+     "ref": "2:14",
+     "contiene": [
+      "Daniel habló sabia y prudentemente a Arioc, capitán de la guardia del rey"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "arioc",
+    "a arioc"
+   ],
+   "mostrar": "Arioc"
+  },
+  {
+   "id": "DN02-F06",
+   "dif": "facil",
+   "ref": "Dn 2:16",
+   "pregunta": "¿Qué pidió Daniel a Nabucodonosor para poder mostrarle la interpretación del sueño?",
+   "explicacion": "Entró él mismo a pedírselo.",
+   "verificar": [
+    {
+     "ref": "2:16",
+     "contiene": [
+      "Daniel entró y pidió al rey que le diese tiempo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tiempo",
+    "que le diese tiempo",
+    "que le diera tiempo",
+    "mas tiempo"
+   ],
+   "mostrar": "Tiempo"
+  },
+  {
+   "id": "DN02-F07",
+   "dif": "facil",
+   "ref": "Dn 2:19",
+   "pregunta": "¿De qué manera le fue revelado a Daniel el secreto del sueño de Nabucodonosor?",
+   "explicacion": "Era el secreto que pedía el rey.",
+   "verificar": [
+    {
+     "ref": "2:19",
+     "contiene": [
+      "el secreto fue revelado a Daniel en visión de noche"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En visión de noche",
+    "Por medio de un ángel",
+    "Por una voz del cielo",
+    "En la lectura de un libro"
+   ]
+  },
+  {
+   "id": "DN02-F08",
+   "dif": "facil",
+   "ref": "Dn 2:19",
+   "pregunta": "¿Qué hizo Daniel cuando le fue revelado el secreto del sueño de Nabucodonosor?",
+   "explicacion": "Lo hizo antes de ser llevado de nuevo ante el rey.",
+   "verificar": [
+    {
+     "ref": "2:19",
+     "contiene": [
+      "por lo cual bendijo Daniel al Dios del cielo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Bendijo al Dios del cielo",
+    "Edificó un altar en su casa",
+    "Ayunó durante tres días",
+    "Lo escribió todo en un libro"
+   ]
+  },
+  {
+   "id": "DN02-F09",
+   "dif": "facil",
+   "ref": "Dn 2:28",
+   "pregunta": "¿Quién revela los misterios, según dijo Daniel a Nabucodonosor al hablarle de su sueño?",
+   "explicacion": "Daniel no se atribuyó el mérito.",
+   "verificar": [
+    {
+     "ref": "2:28",
+     "contiene": [
+      "hay un Dios en los cielos, el cual revela los misterios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un Dios en los cielos",
+    "Un ángel que guarda al rey",
+    "Un profeta enviado a Judá",
+    "Un anciano entre los sabios"
+   ]
+  },
+  {
+   "id": "DN02-F10",
+   "dif": "facil",
+   "ref": "Dn 2:32",
+   "pregunta": "¿De qué era la cabeza de la gran imagen que soñó Nabucodonosor?",
+   "explicacion": "Daniel describe la imagen de arriba abajo.",
+   "verificar": [
+    {
+     "ref": "2:32",
+     "contiene": [
+      "La cabeza de esta imagen era de oro fino"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "oro",
+    "de oro",
+    "oro fino",
+    "de oro fino"
+   ],
+   "mostrar": "De oro fino"
+  },
+  {
+   "id": "DN02-F11",
+   "dif": "facil",
+   "ref": "Dn 2:32",
+   "pregunta": "¿De qué eran el pecho y los brazos de la gran imagen que soñó Nabucodonosor?",
+   "explicacion": "Cada parte tenía su propio material.",
+   "verificar": [
+    {
+     "ref": "2:32",
+     "contiene": [
+      "su pecho y sus brazos, de plata"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "plata",
+    "de plata"
+   ],
+   "mostrar": "De plata"
+  },
+  {
+   "id": "DN02-F12",
+   "dif": "facil",
+   "ref": "Dn 2:33",
+   "pregunta": "¿De qué dos materiales eran los pies de la gran imagen que soñó Nabucodonosor?",
+   "explicacion": "Una parte era de un material y otra parte del otro.",
+   "verificar": [
+    {
+     "ref": "2:33",
+     "contiene": [
+      "sus pies, en parte de hierro y en parte de barro cocido"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "hierro barro",
+    "hierro y barro",
+    "hierro barro cocido",
+    "hierro y barro cocido",
+    "de hierro y de barro cocido",
+    "de hierro y barro cocido",
+    "de hierro y barro",
+    "de hierro y de barro"
+   ],
+   "mostrar": "Hierro y barro cocido",
+   "conjunto": true
+  },
+  {
+   "id": "DN02-F13",
+   "dif": "facil",
+   "ref": "Dn 2:34",
+   "pregunta": "¿Qué hirió a la gran imagen en el sueño de Nabucodonosor?",
+   "explicacion": "La imagen quedó desmenuzada.",
+   "verificar": [
+    {
+     "ref": "2:34",
+     "contiene": [
+      "una piedra fue cortada, no con mano, e hirió a la imagen"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "una piedra",
+    "piedra",
+    "la piedra"
+   ],
+   "mostrar": "Una piedra"
+  },
+  {
+   "id": "DN02-F14",
+   "dif": "facil",
+   "ref": "Dn 2:34",
+   "pregunta": "¿En qué parte fue herida la gran imagen del sueño de Nabucodonosor?",
+   "explicacion": "Después quedó desmenuzada entera.",
+   "verificar": [
+    {
+     "ref": "2:34",
+     "contiene": [
+      "hirió a la imagen en sus pies"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En los pies",
+    "En el pecho",
+    "En la cabeza",
+    "En los brazos"
+   ]
+  },
+  {
+   "id": "DN02-F15",
+   "dif": "facil",
+   "ref": "Dn 2:35",
+   "pregunta": "¿Qué se llevó los restos desmenuzados de la gran imagen que soñó Nabucodonosor?",
+   "explicacion": "No quedó de ellos rastro alguno.",
+   "verificar": [
+    {
+     "ref": "2:35",
+     "contiene": [
+      "se los llevó el viento sin que de ellos quedara rastro alguno"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "el viento",
+    "viento",
+    "un viento"
+   ],
+   "mostrar": "El viento"
+  },
+  {
+   "id": "DN02-F16",
+   "dif": "facil",
+   "ref": "Dn 2:35",
+   "pregunta": "En el sueño de Nabucodonosor, ¿qué fue hecho lo que hirió a la gran imagen?",
+   "explicacion": "Llenó toda la tierra.",
+   "verificar": [
+    {
+     "ref": "2:35",
+     "contiene": [
+      "la piedra que hirió a la imagen fue hecha un gran monte"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un gran monte",
+    "Un gran río",
+    "Una gran torre",
+    "Una gran ciudad"
+   ]
+  },
+  {
+   "id": "DN02-F17",
+   "dif": "facil",
+   "ref": "Dn 2:37",
+   "pregunta": "¿Cómo llamó Daniel a Nabucodonosor al interpretarle el sueño de la gran imagen?",
+   "explicacion": "Añadió que su reino se lo había dado Dios.",
+   "verificar": [
+    {
+     "ref": "2:37",
+     "contiene": [
+      "Tú, oh rey, eres rey de reyes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Rey de reyes",
+    "Hijo del cielo",
+    "Siervo del Altísimo",
+    "Pastor de pueblos"
+   ]
+  },
+  {
+   "id": "DN02-F18",
+   "dif": "facil",
+   "ref": "Dn 2:38",
+   "pregunta": "¿Qué parte de la gran imagen dijo Daniel a Nabucodonosor que era él?",
+   "explicacion": "Se lo dijo al darle la interpretación.",
+   "verificar": [
+    {
+     "ref": "2:38",
+     "contiene": [
+      "tú eres aquella cabeza de oro"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "la cabeza",
+    "cabeza",
+    "cabeza de oro",
+    "la cabeza de oro",
+    "aquella cabeza de oro"
+   ],
+   "mostrar": "La cabeza"
+  },
+  {
+   "id": "DN02-F19",
+   "dif": "facil",
+   "ref": "Dn 2:44",
+   "pregunta": "Según la interpretación de Daniel, ¿quién levantará un reino que no será jamás destruido?",
+   "explicacion": "Ese reino permanecerá para siempre.",
+   "verificar": [
+    {
+     "ref": "2:44",
+     "contiene": [
+      "el Dios del cielo levantará un reino que no será jamás destruido"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "dios",
+    "el dios del cielo",
+    "dios del cielo",
+    "jehova",
+    "jehova dios",
+    "el senor"
+   ],
+   "mostrar": "El Dios del cielo"
+  },
+  {
+   "id": "DN02-F20",
+   "dif": "facil",
+   "ref": "Dn 2:46",
+   "pregunta": "¿Qué hizo Nabucodonosor ante Daniel después de oír la interpretación de su sueño?",
+   "explicacion": "El texto dice también que se humilló.",
+   "verificar": [
+    {
+     "ref": "2:46",
+     "contiene": [
+      "el rey Nabucodonosor se postró sobre su rostro y se humilló ante Daniel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se postró sobre su rostro",
+    "Rasgó sus vestidos",
+    "Se quitó la corona",
+    "Lloró en alta voz"
+   ]
+  },
+  {
+   "id": "DN02-F21",
+   "dif": "facil",
+   "ref": "Dn 2:47",
+   "pregunta": "¿Qué dijo Nabucodonosor del Dios de Daniel después de oír la interpretación del sueño?",
+   "explicacion": "Reconoció que Daniel había podido revelar el misterio.",
+   "verificar": [
+    {
+     "ref": "2:47",
+     "contiene": [
+      "Ciertamente el Dios vuestro es Dios de dioses"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que es Dios de dioses",
+    "Que es Dios de los montes",
+    "Que es Dios de los ejércitos",
+    "Que es Dios de los caldeos"
+   ]
+  },
+  {
+   "id": "DN02-F22",
+   "dif": "facil",
+   "ref": "Dn 2:48",
+   "pregunta": "¿De qué hizo Nabucodonosor gobernador a Daniel por interpretarle el sueño?",
+   "explicacion": "Le dio además grandes dones.",
+   "verificar": [
+    {
+     "ref": "2:48",
+     "contiene": [
+      "le hizo gobernador de toda la provincia de Babilonia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De toda la provincia de Babilonia",
+    "De toda la tierra de Judá",
+    "De todas las ciudades del norte",
+    "De todos los puertos del mar"
+   ]
+  },
+  {
+   "id": "DN02-D01",
+   "dif": "dificil",
+   "ref": "Dn 2:1",
+   "pregunta": "¿En qué año de su reinado tuvo Nabucodonosor los sueños que perturbaron su espíritu?",
+   "explicacion": "Con esa fecha empieza el relato.",
+   "verificar": [
+    {
+     "ref": "2:1",
+     "contiene": [
+      "En el segundo año del reinado de Nabucodonosor, tuvo Nabucodonosor sueños"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "segundo",
+    "el segundo",
+    "2",
+    "segundo ano",
+    "el segundo ano",
+    "en el segundo",
+    "en el segundo ano",
+    "ano segundo",
+    "dos",
+    "ano dos"
+   ],
+   "mostrar": "En el segundo año"
+  },
+  {
+   "id": "DN02-D02",
+   "dif": "dificil",
+   "ref": "Dn 2:4",
+   "pregunta": "¿En qué lengua hablaron los caldeos a Nabucodonosor cuando los llamó por su sueño?",
+   "explicacion": "Comenzaron deseándole que viviera para siempre.",
+   "verificar": [
+    {
+     "ref": "2:4",
+     "contiene": [
+      "hablaron los caldeos al rey en lengua aramea"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "aramea",
+    "en aramea",
+    "lengua aramea",
+    "en lengua aramea",
+    "arameo",
+    "en arameo"
+   ],
+   "mostrar": "En lengua aramea"
+  },
+  {
+   "id": "DN02-D03",
+   "dif": "dificil",
+   "ref": "Dn 2:5",
+   "pregunta": "¿En qué serían convertidas las casas de los caldeos si no cumplían lo que pedía Nabucodonosor?",
+   "explicacion": "Era parte de la amenaza del rey.",
+   "verificar": [
+    {
+     "ref": "2:5",
+     "contiene": [
+      "vuestras casas serán convertidas en muladares"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En muladares",
+    "En graneros",
+    "En establos",
+    "En cárceles"
+   ]
+  },
+  {
+   "id": "DN02-D04",
+   "dif": "dificil",
+   "ref": "Dn 2:9",
+   "pregunta": "¿Qué clase de respuesta dijo Nabucodonosor que le preparaban los caldeos sobre su sueño?",
+   "explicacion": "No se fiaba de ellos.",
+   "verificar": [
+    {
+     "ref": "2:9",
+     "contiene": [
+      "Ciertamente preparáis respuesta mentirosa y perversa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Mentirosa y perversa",
+    "Larga y confusa",
+    "Necia y atrevida",
+    "Breve y temerosa"
+   ]
+  },
+  {
+   "id": "DN02-D05",
+   "dif": "dificil",
+   "ref": "Dn 2:11",
+   "pregunta": "¿Quiénes eran los únicos que podían declarar el asunto de Nabucodonosor, según los caldeos?",
+   "explicacion": "Consideraban difícil lo que pedía el rey.",
+   "verificar": [
+    {
+     "ref": "2:11",
+     "contiene": [
+      "salvo los dioses cuya morada no es con la carne"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los dioses, que no moran con la carne",
+    "Los ancianos, que guardan los libros",
+    "Los profetas, que viven en el desierto",
+    "Los sacerdotes, que sirven en el templo"
+   ]
+  },
+  {
+   "id": "DN02-D06",
+   "dif": "dificil",
+   "ref": "Dn 2:15",
+   "pregunta": "¿Qué preguntó Daniel al capitán de la guardia sobre el edicto contra los sabios de Babilonia?",
+   "explicacion": "El capitán le hizo saber lo que había.",
+   "verificar": [
+    {
+     "ref": "2:15",
+     "contiene": [
+      "¿Cuál es la causa de que este edicto se publique de parte del rey tan apresuradamente?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por qué se publicaba tan apresuradamente",
+    "Quién lo había escrito y sellado",
+    "Cuántos días faltaban para cumplirlo",
+    "En qué provincias se había leído"
+   ]
+  },
+  {
+   "id": "DN02-D07",
+   "dif": "dificil",
+   "ref": "Dn 2:18",
+   "pregunta": "¿Qué debían pedir a Dios los compañeros de Daniel sobre el misterio del sueño del rey?",
+   "explicacion": "Estaba en juego la vida de los cuatro.",
+   "verificar": [
+    {
+     "ref": "2:18",
+     "contiene": [
+      "para que pidiesen misericordias del Dios del cielo sobre este misterio"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Misericordias",
+    "Riquezas",
+    "Victorias",
+    "Consejeros"
+   ]
+  },
+  {
+   "id": "DN02-D08",
+   "dif": "dificil",
+   "ref": "Dn 2:20",
+   "pregunta": "En su oración tras conocer el secreto del sueño del rey, ¿qué dos cosas dijo Daniel que son de Dios?",
+   "explicacion": "Así comenzó su alabanza.",
+   "verificar": [
+    {
+     "ref": "2:20",
+     "contiene": [
+      "porque suyos son el poder y la sabiduría"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "poder sabiduria",
+    "poder y sabiduria",
+    "el poder y la sabiduria",
+    "el poder la sabiduria"
+   ],
+   "mostrar": "El poder y la sabiduría",
+   "conjunto": true
+  },
+  {
+   "id": "DN02-D09",
+   "dif": "dificil",
+   "ref": "Dn 2:21",
+   "pregunta": "En su oración tras conocer el secreto del sueño del rey, ¿a quiénes dijo Daniel que Dios quita y pone?",
+   "explicacion": "Dijo también que Dios muda los tiempos.",
+   "verificar": [
+    {
+     "ref": "2:21",
+     "contiene": [
+      "quita reyes, y pone reyes"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "reyes",
+    "a reyes",
+    "a los reyes",
+    "los reyes"
+   ],
+   "mostrar": "A los reyes"
+  },
+  {
+   "id": "DN02-D10",
+   "dif": "dificil",
+   "ref": "Dn 2:22",
+   "pregunta": "En su oración tras conocer el secreto del sueño del rey, ¿qué dijo Daniel que mora con Dios?",
+   "explicacion": "Añadió que Dios conoce lo que está en tinieblas.",
+   "verificar": [
+    {
+     "ref": "2:22",
+     "contiene": [
+      "conoce lo que está en tinieblas, y con él mora la luz"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "la luz",
+    "luz"
+   ],
+   "mostrar": "La luz"
+  },
+  {
+   "id": "DN02-D11",
+   "dif": "dificil",
+   "ref": "Dn 2:25",
+   "pregunta": "¿Cómo presentó el capitán de la guardia a Daniel ante Nabucodonosor?",
+   "explicacion": "Lo llevó prontamente ante el rey.",
+   "verificar": [
+    {
+     "ref": "2:25",
+     "contiene": [
+      "He hallado un varón de los deportados de Judá"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como un varón de los deportados de Judá",
+    "Como el mayor de los sabios de Babilonia",
+    "Como un príncipe de la casa de David",
+    "Como un siervo de la casa del tesoro"
+   ]
+  },
+  {
+   "id": "DN02-D12",
+   "dif": "dificil",
+   "ref": "Dn 2:30",
+   "pregunta": "¿Qué motivo descartó Daniel al decir al rey por qué le había sido revelado el misterio del sueño?",
+   "explicacion": "Dijo que era para que el rey conociera la interpretación.",
+   "verificar": [
+    {
+     "ref": "2:30",
+     "contiene": [
+      "no porque en mí haya más sabiduría que en todos los vivientes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tener más sabiduría que los demás vivientes",
+    "Haber ayunado más que sus compañeros",
+    "Ser de mejor linaje que los caldeos",
+    "Haber servido mejor que nadie al rey"
+   ]
+  },
+  {
+   "id": "DN02-D13",
+   "dif": "dificil",
+   "ref": "Dn 2:32",
+   "pregunta": "¿De qué eran el vientre y los muslos de la gran imagen que soñó Nabucodonosor?",
+   "explicacion": "Daniel los menciona después del pecho y los brazos.",
+   "verificar": [
+    {
+     "ref": "2:32",
+     "contiene": [
+      "su vientre y sus muslos, de bronce"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "bronce",
+    "de bronce"
+   ],
+   "mostrar": "De bronce"
+  },
+  {
+   "id": "DN02-D14",
+   "dif": "dificil",
+   "ref": "Dn 2:33",
+   "pregunta": "¿De qué eran las piernas de la gran imagen que soñó Nabucodonosor?",
+   "explicacion": "Daniel las menciona antes que los pies.",
+   "verificar": [
+    {
+     "ref": "2:33",
+     "contiene": [
+      "sus piernas, de hierro"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "hierro",
+    "de hierro"
+   ],
+   "mostrar": "De hierro"
+  },
+  {
+   "id": "DN02-D15",
+   "dif": "dificil",
+   "ref": "Dn 2:34",
+   "pregunta": "En el sueño de Nabucodonosor, ¿cómo fue cortado lo que hirió a la gran imagen?",
+   "explicacion": "Daniel lo repite al dar la interpretación.",
+   "verificar": [
+    {
+     "ref": "2:34",
+     "contiene": [
+      "una piedra fue cortada, no con mano"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No con mano",
+    "Con una espada",
+    "Con fuego",
+    "Con un martillo"
+   ]
+  },
+  {
+   "id": "DN02-D16",
+   "dif": "dificil",
+   "ref": "Dn 2:35",
+   "pregunta": "¿Como qué fueron los materiales desmenuzados de la gran imagen que soñó Nabucodonosor?",
+   "explicacion": "No quedó rastro de ellos.",
+   "verificar": [
+    {
+     "ref": "2:35",
+     "contiene": [
+      "fueron como tamo de las eras del verano"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como tamo de las eras del verano",
+    "Como arena de la orilla del mar",
+    "Como ceniza de los hornos de cal",
+    "Como hojas de los árboles secos"
+   ]
+  },
+  {
+   "id": "DN02-D17",
+   "dif": "dificil",
+   "ref": "Dn 2:39",
+   "pregunta": "¿Cómo sería, según Daniel, el reino que se levantaría después del de Nabucodonosor?",
+   "explicacion": "Lo dijo al interpretar el sueño de la gran imagen.",
+   "verificar": [
+    {
+     "ref": "2:39",
+     "contiene": [
+      "después de ti se levantará otro reino inferior al tuyo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Inferior al suyo",
+    "Mayor que el suyo",
+    "Aliado del suyo",
+    "Igual al suyo"
+   ]
+  },
+  {
+   "id": "DN02-D18",
+   "dif": "dificil",
+   "ref": "Dn 2:41",
+   "pregunta": "¿Qué sería, según Daniel, lo que Nabucodonosor vio de los pies y los dedos de la gran imagen?",
+   "explicacion": "Tendría, aun así, algo de fuerza.",
+   "verificar": [
+    {
+     "ref": "2:41",
+     "contiene": [
+      "Y lo que viste de los pies y los dedos",
+      "será un reino dividido"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un reino dividido",
+    "Un reino escondido",
+    "Un reino pacífico",
+    "Un reino sin rey"
+   ]
+  },
+  {
+   "id": "DN02-D19",
+   "dif": "dificil",
+   "ref": "Dn 2:43",
+   "pregunta": "Al interpretar el hierro mezclado con barro de la gran imagen, Daniel dijo: «se mezclarán por medio de…». ¿De qué?",
+   "explicacion": "Añadió que no se unirían el uno con el otro.",
+   "verificar": [
+    {
+     "ref": "2:43",
+     "contiene": [
+      "se mezclarán por medio de alianzas humanas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De alianzas humanas",
+    "De guerras y conquistas",
+    "De tributos y dones",
+    "De leyes y edictos"
+   ]
+  },
+  {
+   "id": "DN02-D20",
+   "dif": "dificil",
+   "ref": "Dn 2:44",
+   "pregunta": "Según Daniel, ¿qué hará con los otros reinos el reino que no será jamás destruido?",
+   "explicacion": "Lo dijo en la interpretación del sueño.",
+   "verificar": [
+    {
+     "ref": "2:44",
+     "contiene": [
+      "desmenuzará y consumirá a todos estos reinos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los desmenuzará y consumirá",
+    "Los reunirá y gobernará",
+    "Los comprará y repartirá",
+    "Los castigará y perdonará"
+   ]
+  },
+  {
+   "id": "DN02-D21",
+   "dif": "dificil",
+   "ref": "Dn 2:46",
+   "pregunta": "¿Qué mandó Nabucodonosor que ofreciesen a Daniel tras la interpretación del sueño?",
+   "explicacion": "Fue antes de darle honores y un alto cargo.",
+   "verificar": [
+    {
+     "ref": "2:46",
+     "contiene": [
+      "mandó que le ofreciesen presentes e incienso"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Presentes e incienso",
+    "Vino y aceite",
+    "Oro y mirra",
+    "Panes y frutos"
+   ]
+  },
+  {
+   "id": "DN02-D22",
+   "dif": "dificil",
+   "ref": "Dn 2:48",
+   "pregunta": "¿De quiénes hizo Nabucodonosor jefe supremo a Daniel por interpretarle el sueño?",
+   "explicacion": "Recibió también muchos honores.",
+   "verificar": [
+    {
+     "ref": "2:48",
+     "contiene": [
+      "jefe supremo de todos los sabios de Babilonia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De todos los sabios de Babilonia",
+    "De todos los eunucos del palacio",
+    "De todos los capitanes del ejército",
+    "De todos los deportados de Judá"
+   ]
+  }
+ ]
+}

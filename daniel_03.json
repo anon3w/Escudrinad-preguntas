@@ -1,0 +1,762 @@
+{
+ "libro": "Daniel",
+ "nivel": "Daniel 3",
+ "titulo": "La estatua de oro",
+ "capitulos": [
+  3
+ ],
+ "preguntas": [
+  {
+   "id": "DN03-F01",
+   "dif": "facil",
+   "ref": "Dn 3:1",
+   "pregunta": "¿Cuántos codos de altura tenía la estatua de oro que hizo el rey Nabucodonosor?",
+   "explicacion": "La hizo y la levantó el rey.",
+   "verificar": [
+    {
+     "ref": "3:1",
+     "contiene": [
+      "una estatua de oro cuya altura era de sesenta codos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sesenta",
+    "60",
+    "sesenta codos",
+    "60 codos"
+   ],
+   "mostrar": "Sesenta codos"
+  },
+  {
+   "id": "DN03-F02",
+   "dif": "facil",
+   "ref": "Dn 3:1",
+   "pregunta": "¿En qué campo levantó Nabucodonosor la estatua de oro?",
+   "explicacion": "Estaba en la provincia de Babilonia.",
+   "verificar": [
+    {
+     "ref": "3:1",
+     "contiene": [
+      "la levantó en el campo de Dura"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "dura",
+    "en dura",
+    "campo de dura",
+    "el campo de dura",
+    "en el campo de dura"
+   ],
+   "mostrar": "Dura"
+  },
+  {
+   "id": "DN03-F03",
+   "dif": "facil",
+   "ref": "Dn 3:2",
+   "pregunta": "¿Para qué hizo venir Nabucodonosor a los sátrapas y gobernadores ante la estatua de oro?",
+   "explicacion": "Acudieron autoridades de muchas clases.",
+   "verificar": [
+    {
+     "ref": "3:2",
+     "contiene": [
+      "para que viniesen a la dedicación de la estatua"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para dedicarla",
+    "Para trasladarla",
+    "Para repararla",
+    "Para custodiarla"
+   ]
+  },
+  {
+   "id": "DN03-F04",
+   "dif": "facil",
+   "ref": "Dn 3:4",
+   "pregunta": "¿Quién anunciaba en alta voz la orden de postrarse ante la estatua de oro de Nabucodonosor?",
+   "explicacion": "También anunció el castigo para quien no obedeciera.",
+   "verificar": [
+    {
+     "ref": "3:4",
+     "contiene": [
+      "Y el pregonero anunciaba en alta voz"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "pregonero",
+    "el pregonero",
+    "un pregonero"
+   ],
+   "mostrar": "El pregonero"
+  },
+  {
+   "id": "DN03-F05",
+   "dif": "facil",
+   "ref": "Dn 3:8",
+   "pregunta": "¿Quiénes acusaron maliciosamente a los judíos ante Nabucodonosor por causa de la estatua de oro?",
+   "explicacion": "Le recordaron al rey la ley que había dado.",
+   "verificar": [
+    {
+     "ref": "3:8",
+     "contiene": [
+      "algunos varones caldeos vinieron y acusaron maliciosamente a los judíos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Algunos varones caldeos",
+    "Algunos sacerdotes egipcios",
+    "Unos mercaderes de Tiro",
+    "Unos príncipes de Persia"
+   ]
+  },
+  {
+   "id": "DN03-F06",
+   "dif": "facil",
+   "ref": "Dn 3:15",
+   "pregunta": "¿Qué pregunta hizo Nabucodonosor a Sadrac, Mesac y Abed-nego al amenazarlos con el horno?",
+   "explicacion": "Antes les dio otra ocasión de adorar la estatua.",
+   "verificar": [
+    {
+     "ref": "3:15",
+     "contiene": [
+      "¿y qué dios será aquel que os libre de mis manos?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "¿Qué dios será aquel que os libre de mis manos?",
+    "¿Quién os ha mandado desobedecer al rey?",
+    "¿Por qué habéis venido a mi provincia?",
+    "¿Dónde están los demás varones judíos?"
+   ]
+  },
+  {
+   "id": "DN03-F07",
+   "dif": "facil",
+   "ref": "Dn 3:18",
+   "pregunta": "¿Qué dijeron Sadrac, Mesac y Abed-nego que harían si su Dios no los libraba del horno?",
+   "explicacion": "Se lo dijeron al propio rey Nabucodonosor.",
+   "verificar": [
+    {
+     "ref": "3:18",
+     "contiene": [
+      "Y si no, sepas, oh rey",
+      "ni tampoco adoraremos la estatua que has levantado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tampoco adorarían la estatua",
+    "Adorarían la estatua una sola vez",
+    "Pedirían perdón al rey",
+    "Se irían de la provincia"
+   ]
+  },
+  {
+   "id": "DN03-F08",
+   "dif": "facil",
+   "ref": "Dn 3:19",
+   "pregunta": "¿Cuántas veces más de lo acostumbrado mandó Nabucodonosor calentar el horno?",
+   "explicacion": "Dio la orden lleno de ira.",
+   "verificar": [
+    {
+     "ref": "3:19",
+     "contiene": [
+      "ordenó que el horno se calentase siete veces más de lo acostumbrado"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "siete",
+    "7",
+    "siete veces",
+    "7 veces",
+    "siete veces mas"
+   ],
+   "mostrar": "Siete veces"
+  },
+  {
+   "id": "DN03-F09",
+   "dif": "facil",
+   "ref": "Dn 3:22",
+   "pregunta": "¿Qué les sucedió a los que alzaron a Sadrac, Mesac y Abed-nego para echarlos al horno?",
+   "explicacion": "El horno estaba muy caliente.",
+   "verificar": [
+    {
+     "ref": "3:22",
+     "contiene": [
+      "la llama del fuego mató a aquellos que habían alzado a Sadrac, Mesac y Abed-nego"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los mató la llama del fuego",
+    "Huyeron por miedo al rey",
+    "Cayeron atados dentro del horno",
+    "Quedaron ciegos por el humo"
+   ]
+  },
+  {
+   "id": "DN03-F10",
+   "dif": "facil",
+   "ref": "Dn 3:25",
+   "pregunta": "¿Cuántos varones dijo Nabucodonosor que veía en medio del fuego del horno?",
+   "explicacion": "Al fuego habían echado a tres.",
+   "verificar": [
+    {
+     "ref": "3:25",
+     "contiene": [
+      "He aquí yo veo cuatro varones"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cuatro",
+    "4",
+    "cuatro varones",
+    "4 varones",
+    "a cuatro"
+   ],
+   "mostrar": "Cuatro"
+  },
+  {
+   "id": "DN03-F11",
+   "dif": "facil",
+   "ref": "Dn 3:25",
+   "pregunta": "¿Cómo vio Nabucodonosor a los varones que estaban en medio del fuego del horno?",
+   "explicacion": "No sufrían ningún daño.",
+   "verificar": [
+    {
+     "ref": "3:25",
+     "contiene": [
+      "varones sueltos, que se pasean en medio del fuego"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sueltos y paseándose",
+    "Atados y de rodillas",
+    "Sentados y cantando",
+    "Tendidos y dormidos"
+   ]
+  },
+  {
+   "id": "DN03-F12",
+   "dif": "facil",
+   "ref": "Dn 3:25",
+   "pregunta": "¿A qué dijo Nabucodonosor que era semejante el aspecto de uno de los varones que veía dentro del horno?",
+   "explicacion": "Son palabras del rey a los de su consejo.",
+   "verificar": [
+    {
+     "ref": "3:25",
+     "contiene": [
+      "el aspecto del cuarto es semejante a hijo de los dioses"
+     ]
+    },
+    {
+     "ref": "3:24",
+     "contiene": [
+      "el rey Nabucodonosor se espantó"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A hijo de los dioses",
+    "A un rey de Judá",
+    "A un príncipe de los caldeos",
+    "A un varón de su ejército"
+   ]
+  },
+  {
+   "id": "DN03-F13",
+   "dif": "facil",
+   "ref": "Dn 3:26",
+   "pregunta": "¿Cómo llamó Nabucodonosor a Sadrac, Mesac y Abed-nego al mandarles salir del horno?",
+   "explicacion": "Ellos salieron de en medio del fuego.",
+   "verificar": [
+    {
+     "ref": "3:26",
+     "contiene": [
+      "siervos del Dios Altísimo, salid y venid"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Siervos del Dios Altísimo",
+    "Varones sabios de Judá",
+    "Príncipes de Babilonia",
+    "Hijos de los profetas"
+   ]
+  },
+  {
+   "id": "DN03-F14",
+   "dif": "facil",
+   "ref": "Dn 3:27",
+   "pregunta": "¿Qué vieron los sátrapas y los consejeros al mirar a Sadrac, Mesac y Abed-nego fuera del horno?",
+   "explicacion": "El fuego no tuvo poder sobre sus cuerpos.",
+   "verificar": [
+    {
+     "ref": "3:27",
+     "contiene": [
+      "sus ropas estaban intactas, y ni siquiera olor de fuego tenían"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que ni siquiera olían a fuego",
+    "Que solo sus mantos se habían quemado",
+    "Que tenían ceniza en la cabeza",
+    "Que tenían heridas en las manos"
+   ]
+  },
+  {
+   "id": "DN03-F15",
+   "dif": "facil",
+   "ref": "Dn 3:28",
+   "pregunta": "¿A quién dijo Nabucodonosor que envió el Dios de Sadrac, Mesac y Abed-nego para librarlos?",
+   "explicacion": "El rey bendijo entonces al Dios de ellos.",
+   "verificar": [
+    {
+     "ref": "3:28",
+     "contiene": [
+      "que envió su ángel y libró a sus siervos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "a su angel",
+    "su angel",
+    "angel",
+    "un angel",
+    "a un angel",
+    "el angel",
+    "al angel"
+   ],
+   "mostrar": "A su ángel"
+  },
+  {
+   "id": "DN03-F16",
+   "dif": "facil",
+   "ref": "Dn 3:29",
+   "pregunta": "¿Qué castigaba el decreto que dio Nabucodonosor cuando Sadrac, Mesac y Abed-nego ya habían salido del horno?",
+   "explicacion": "Alcanzaba a todo pueblo, nación o lengua.",
+   "verificar": [
+    {
+     "ref": "3:29",
+     "contiene": [
+      "que dijere blasfemia contra el Dios de Sadrac, Mesac y Abed-nego"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Decir blasfemia contra el Dios de ellos",
+    "Negarse a adorar la estatua de oro",
+    "Acusar sin pruebas a un judío",
+    "Hablar mal del rey de Babilonia"
+   ]
+  },
+  {
+   "id": "DN03-F17",
+   "dif": "facil",
+   "ref": "Dn 3:30",
+   "pregunta": "¿Qué hizo al final Nabucodonosor con Sadrac, Mesac y Abed-nego, después de lo ocurrido en el horno?",
+   "explicacion": "Siguieron en Babilonia.",
+   "verificar": [
+    {
+     "ref": "3:30",
+     "contiene": [
+      "el rey engrandeció a Sadrac, Mesac y Abed-nego en la provincia de Babilonia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los engrandeció en la provincia",
+    "Los envió de vuelta a Judá",
+    "Los puso al mando de su ejército",
+    "Los apartó de sus cargos"
+   ]
+  },
+  {
+   "id": "DN03-D01",
+   "dif": "dificil",
+   "ref": "Dn 3:1",
+   "pregunta": "¿Cuántos codos de anchura tenía la estatua de oro de Nabucodonosor?",
+   "explicacion": "Era mucho más alta que ancha.",
+   "verificar": [
+    {
+     "ref": "3:1",
+     "contiene": [
+      "y su anchura de seis codos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "seis",
+    "6",
+    "seis codos",
+    "6 codos"
+   ],
+   "mostrar": "Seis codos"
+  },
+  {
+   "id": "DN03-D02",
+   "dif": "dificil",
+   "ref": "Dn 3:2",
+   "pregunta": "¿Cuáles de estos funcionarios fueron convocados por Nabucodonosor ante la estatua de oro?",
+   "explicacion": "Están entre los magistrados, capitanes y tesoreros.",
+   "verificar": [
+    {
+     "ref": "3:2",
+     "contiene": [
+      "los magistrados y capitanes, oidores, tesoreros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los oidores",
+    "Los coperos",
+    "Los escribas",
+    "Los porteros"
+   ]
+  },
+  {
+   "id": "DN03-D03",
+   "dif": "dificil",
+   "ref": "Dn 3:3",
+   "pregunta": "¿Cómo estaban los sátrapas y demás autoridades delante de la estatua de oro antes de oírse el pregón?",
+   "explicacion": "Ya se habían reunido todos.",
+   "verificar": [
+    {
+     "ref": "3:3",
+     "contiene": [
+      "estaban en pie delante de la estatua"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En pie",
+    "De rodillas",
+    "Sentados",
+    "Postrados"
+   ]
+  },
+  {
+   "id": "DN03-D04",
+   "dif": "dificil",
+   "ref": "Dn 3:4",
+   "pregunta": "¿A quiénes iba dirigida la orden que se anunció en alta voz ante la estatua de oro?",
+   "explicacion": "La orden alcanzaba a gente muy diversa.",
+   "verificar": [
+    {
+     "ref": "3:4",
+     "contiene": [
+      "Mándase a vosotros, oh pueblos, naciones y lenguas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A pueblos, naciones y lenguas",
+    "A príncipes, sacerdotes y profetas",
+    "A judíos, caldeos y egipcios",
+    "A siervos, soldados y mercaderes"
+   ]
+  },
+  {
+   "id": "DN03-D05",
+   "dif": "dificil",
+   "ref": "Dn 3:5",
+   "pregunta": "¿Cuál de estos instrumentos se nombra en la orden de adorar la estatua de oro de Nabucodonosor?",
+   "explicacion": "Se nombra junto a otros instrumentos de música.",
+   "verificar": [
+    {
+     "ref": "3:5",
+     "contiene": [
+      "del salterio, de la zampoña y de todo instrumento de música"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La zampoña",
+    "El címbalo",
+    "El pandero",
+    "La campanilla"
+   ]
+  },
+  {
+   "id": "DN03-D06",
+   "dif": "dificil",
+   "ref": "Dn 3:6",
+   "pregunta": "¿Cuándo sería echado al horno quien no adorase la estatua de oro, según lo que se anunció en alta voz?",
+   "explicacion": "El aviso valía para cualquiera.",
+   "verificar": [
+    {
+     "ref": "3:6",
+     "contiene": [
+      "cualquiera que no se postre y adore, inmediatamente será echado dentro de un horno"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Inmediatamente",
+    "Al ponerse el sol",
+    "Al tercer día",
+    "Después de un juicio"
+   ]
+  },
+  {
+   "id": "DN03-D07",
+   "dif": "dificil",
+   "ref": "Dn 3:12",
+   "pregunta": "¿Qué dijeron los acusadores sobre el trato que Sadrac, Mesac y Abed-nego daban al rey Nabucodonosor?",
+   "explicacion": "También hablaron de los dioses del rey y de la estatua.",
+   "verificar": [
+    {
+     "ref": "3:12",
+     "contiene": [
+      "estos varones, oh rey, no te han respetado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que no lo habían respetado",
+    "Que lo habían maldecido",
+    "Que le habían mentido",
+    "Que se habían burlado de él"
+   ]
+  },
+  {
+   "id": "DN03-D08",
+   "dif": "dificil",
+   "ref": "Dn 3:14",
+   "pregunta": "Según la pregunta que Nabucodonosor hizo a Sadrac, Mesac y Abed-nego, ¿a quién no honraban?",
+   "explicacion": "Les preguntó también por la estatua de oro.",
+   "verificar": [
+    {
+     "ref": "3:14",
+     "contiene": [
+      "que vosotros no honráis a mi dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al dios del rey",
+    "Al padre del rey",
+    "Al consejo del rey",
+    "Al ejército del rey"
+   ]
+  },
+  {
+   "id": "DN03-D09",
+   "dif": "dificil",
+   "ref": "Dn 3:16",
+   "pregunta": "¿Qué fue lo primero que respondieron Sadrac, Mesac y Abed-nego a la amenaza de Nabucodonosor?",
+   "explicacion": "Después le hablaron del Dios a quien servían.",
+   "verificar": [
+    {
+     "ref": "3:16",
+     "contiene": [
+      "No es necesario que te respondamos sobre este asunto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que no era necesario responderle",
+    "Que les diera tiempo para pensarlo",
+    "Que preguntara antes a Daniel",
+    "Que otros tampoco la adoraban"
+   ]
+  },
+  {
+   "id": "DN03-D10",
+   "dif": "dificil",
+   "ref": "Dn 3:19",
+   "pregunta": "¿Qué se le demudó a Nabucodonosor al llenarse de ira contra Sadrac, Mesac y Abed-nego?",
+   "explicacion": "Había oído la respuesta de los tres.",
+   "verificar": [
+    {
+     "ref": "3:19",
+     "contiene": [
+      "se demudó el aspecto de su rostro contra Sadrac, Mesac y Abed-nego"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El aspecto de su rostro",
+    "El tono de su voz",
+    "La fuerza de sus manos",
+    "El ánimo de su corazón"
+   ]
+  },
+  {
+   "id": "DN03-D11",
+   "dif": "dificil",
+   "ref": "Dn 3:20",
+   "pregunta": "¿A quiénes mandó Nabucodonosor atar a Sadrac, Mesac y Abed-nego?",
+   "explicacion": "Debían echarlos después en el horno.",
+   "verificar": [
+    {
+     "ref": "3:20",
+     "contiene": [
+      "mandó a hombres muy vigorosos que tenía en su ejército, que atasen a Sadrac, Mesac y Abed-nego"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A hombres vigorosos de su ejército",
+    "A los varones que los acusaron",
+    "A los guardas de la cárcel",
+    "A los siervos de su palacio"
+   ]
+  },
+  {
+   "id": "DN03-D12",
+   "dif": "dificil",
+   "ref": "Dn 3:21",
+   "pregunta": "Además de los mantos, las calzas y los vestidos, ¿qué llevaban puesto Sadrac, Mesac y Abed-nego al ser atados?",
+   "explicacion": "Fueron echados al horno con su ropa.",
+   "verificar": [
+    {
+     "ref": "3:21",
+     "contiene": [
+      "fueron atados con sus mantos, sus calzas, sus turbantes y sus vestidos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "turbantes",
+    "los turbantes",
+    "sus turbantes",
+    "turbante"
+   ],
+   "mostrar": "Sus turbantes"
+  },
+  {
+   "id": "DN03-D13",
+   "dif": "dificil",
+   "ref": "Dn 3:22",
+   "pregunta": "¿Cómo era la orden de Nabucodonosor de echar al horno a Sadrac, Mesac y Abed-nego?",
+   "explicacion": "El horno, además, se había calentado mucho.",
+   "verificar": [
+    {
+     "ref": "3:22",
+     "contiene": [
+      "como la orden del rey era apremiante"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Apremiante",
+    "Secreta",
+    "Dudosa",
+    "Antigua"
+   ]
+  },
+  {
+   "id": "DN03-D14",
+   "dif": "dificil",
+   "ref": "Dn 3:24",
+   "pregunta": "¿A quiénes preguntó Nabucodonosor, espantado, si no habían echado a tres varones al fuego?",
+   "explicacion": "Le respondieron que era verdad.",
+   "verificar": [
+    {
+     "ref": "3:24",
+     "contiene": [
+      "dijo a los de su consejo: ¿No echaron a tres varones atados dentro del fuego?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los de su consejo",
+    "A los que los habían atado",
+    "A los que los acusaron",
+    "A los jueces de las provincias"
+   ]
+  },
+  {
+   "id": "DN03-D15",
+   "dif": "dificil",
+   "ref": "Dn 3:26",
+   "pregunta": "¿A qué parte del horno se acercó Nabucodonosor para llamar a Sadrac, Mesac y Abed-nego?",
+   "explicacion": "Desde allí los llamó por sus nombres.",
+   "verificar": [
+    {
+     "ref": "3:26",
+     "contiene": [
+      "Nabucodonosor se acercó a la puerta del horno"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "a la puerta",
+    "puerta",
+    "la puerta",
+    "a su puerta",
+    "la puerta del horno",
+    "a la puerta del horno",
+    "entrada",
+    "la entrada",
+    "a la entrada"
+   ],
+   "mostrar": "A la puerta"
+  },
+  {
+   "id": "DN03-D16",
+   "dif": "dificil",
+   "ref": "Dn 3:28",
+   "pregunta": "¿Qué dijo Nabucodonosor que entregaron Sadrac, Mesac y Abed-nego antes que adorar a otro dios?",
+   "explicacion": "El rey reconoció que no cumplieron su edicto.",
+   "verificar": [
+    {
+     "ref": "3:28",
+     "contiene": [
+      "entregaron sus cuerpos antes que servir y adorar a otro dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sus cuerpos",
+    "Sus bienes",
+    "Sus cargos",
+    "Sus casas"
+   ]
+  }
+ ]
+}
