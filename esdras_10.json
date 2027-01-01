@@ -1,0 +1,615 @@
+{
+ "libro": "Esdras",
+ "nivel": "Esdras 10",
+ "titulo": "El pacto del pueblo",
+ "capitulos": [
+  10
+ ],
+ "preguntas": [
+  {
+   "id": "ESD10-F01",
+   "dif": "facil",
+   "ref": "Esd 10:1",
+   "pregunta": "¿Qué hacía el pueblo que se juntó a Esdras mientras él oraba y hacía confesión?",
+   "explicacion": "Era una multitud muy grande.",
+   "verificar": [
+    {
+     "ref": "10:1",
+     "contiene": [
+      "y lloraba el pueblo amargamente"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lloraba amargamente",
+    "Callaba con temor",
+    "Cantaba salmos",
+    "Tocaba trompetas"
+   ]
+  },
+  {
+   "id": "ESD10-F02",
+   "dif": "facil",
+   "ref": "Esd 10:2-3",
+   "pregunta": "¿Quién propuso a Esdras hacer pacto con Dios?",
+   "explicacion": "Era de los hijos de Elam.",
+   "verificar": [
+    {
+     "ref": "10:2",
+     "contiene": [
+      "Entonces respondió Secanías hijo de Jehiel"
+     ]
+    },
+    {
+     "ref": "10:2-3",
+     "contiene": [
+      "hagamos pacto con nuestro Dios"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "secanias",
+    "secanias hijo de jehiel"
+   ],
+   "mostrar": "Secanías"
+  },
+  {
+   "id": "ESD10-F03",
+   "dif": "facil",
+   "ref": "Esd 10:2",
+   "pregunta": "Según dijo a Esdras el hijo de Jehiel, ¿qué había aún para Israel a pesar de su pecado?",
+   "explicacion": "Antes reconoció que habían pecado contra Dios.",
+   "verificar": [
+    {
+     "ref": "10:2",
+     "contiene": [
+      "mas a pesar de esto, aún hay esperanza para Israel"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "esperanza",
+    "la esperanza",
+    "aun esperanza"
+   ],
+   "mostrar": "Esperanza"
+  },
+  {
+   "id": "ESD10-F04",
+   "dif": "facil",
+   "ref": "Esd 10:4",
+   "pregunta": "¿Con qué palabras animó a Esdras el hijo de Jehiel?",
+   "explicacion": "También le dijo que estarían con él.",
+   "verificar": [
+    {
+     "ref": "10:4",
+     "contiene": [
+      "esfuérzate, y pon mano a la obra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "«Esfuérzate, y pon mano a la obra»",
+    "«No temas, porque el rey te ayudará»",
+    "«Ve en paz, y reposa en tu casa»",
+    "«Espera, hasta que pase este día»"
+   ]
+  },
+  {
+   "id": "ESD10-F05",
+   "dif": "facil",
+   "ref": "Esd 10:6",
+   "pregunta": "¿De qué se privó Esdras en la cámara adonde fue, triste por el pecado de los del cautiverio?",
+   "explicacion": "Había ido allí después de tomar juramento al pueblo.",
+   "verificar": [
+    {
+     "ref": "10:6",
+     "contiene": [
+      "no comió pan ni bebió agua, porque se entristeció"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De comer pan y beber agua",
+    "De comer carne y beber vino",
+    "De hablar con los levitas",
+    "De lavarse y ungirse"
+   ]
+  },
+  {
+   "id": "ESD10-F06",
+   "dif": "facil",
+   "ref": "Esd 10:7",
+   "pregunta": "En tiempo de Esdras se pregonó que los hijos del cautiverio se reuniesen. ¿En qué ciudad?",
+   "explicacion": "El pregón se hizo también en Judá.",
+   "verificar": [
+    {
+     "ref": "10:7",
+     "contiene": [
+      "que todos los hijos del cautiverio se reuniesen en Jerusalén"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jerusalen",
+    "en jerusalen"
+   ],
+   "mostrar": "Jerusalén"
+  },
+  {
+   "id": "ESD10-F07",
+   "dif": "facil",
+   "ref": "Esd 10:8",
+   "pregunta": "¿Dentro de cuántos días debían acudir los hijos del cautiverio a la reunión pregonada en tiempo de Esdras?",
+   "explicacion": "Había castigo para el que no viniera.",
+   "verificar": [
+    {
+     "ref": "10:8",
+     "contiene": [
+      "que el que no viniera dentro de tres días"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tres",
+    "3",
+    "tres dias",
+    "3 dias",
+    "dentro de tres dias"
+   ],
+   "mostrar": "Tres días"
+  },
+  {
+   "id": "ESD10-F08",
+   "dif": "facil",
+   "ref": "Esd 10:8",
+   "pregunta": "Además de ser excluido de la congregación, ¿qué perdería quien no acudiera a la reunión pregonada en tiempo de Esdras?",
+   "explicacion": "Así se acordó antes de la reunión.",
+   "verificar": [
+    {
+     "ref": "10:8",
+     "contiene": [
+      "perdiese toda su hacienda"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Toda su hacienda",
+    "Todos sus siervos",
+    "Su cargo en el templo",
+    "Su lugar entre los ancianos"
+   ]
+  },
+  {
+   "id": "ESD10-F09",
+   "dif": "facil",
+   "ref": "Esd 10:9",
+   "pregunta": "¿Dónde se sentó todo el pueblo reunido para oír a Esdras?",
+   "explicacion": "Estaban temblando.",
+   "verificar": [
+    {
+     "ref": "10:9",
+     "contiene": [
+      "se sentó todo el pueblo en la plaza de la casa de Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En la plaza de la casa de Dios",
+    "En la cámara de los tesoros",
+    "En el valle junto a la ciudad",
+    "En el patio de la casa del rey"
+   ]
+  },
+  {
+   "id": "ESD10-F10",
+   "dif": "facil",
+   "ref": "Esd 10:9",
+   "pregunta": "El pueblo reunido ante Esdras temblaba por el asunto que trataban ¿y a causa de qué más?",
+   "explicacion": "Habían acudido a la reunión que se pregonó.",
+   "verificar": [
+    {
+     "ref": "10:9",
+     "contiene": [
+      "temblando con motivo de aquel asunto, y a causa de la lluvia"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "lluvia",
+    "la lluvia",
+    "de la lluvia",
+    "a causa de la lluvia",
+    "por la lluvia"
+   ],
+   "mostrar": "La lluvia"
+  },
+  {
+   "id": "ESD10-F11",
+   "dif": "facil",
+   "ref": "Esd 10:10",
+   "pregunta": "¿En qué dijo Esdras al pueblo reunido que habían pecado?",
+   "explicacion": "Les dijo que así añadían sobre el pecado de Israel.",
+   "verificar": [
+    {
+     "ref": "10:10",
+     "contiene": [
+      "Vosotros habéis pecado, por cuanto tomasteis mujeres extranjeras"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En tomar mujeres extranjeras",
+    "En retener los diezmos",
+    "En trabajar el día de reposo",
+    "En adorar a otros dioses"
+   ]
+  },
+  {
+   "id": "ESD10-F12",
+   "dif": "facil",
+   "ref": "Esd 10:11",
+   "pregunta": "Además de hacer la voluntad de Jehová, ¿qué mandó Esdras al pueblo reunido que le diesen?",
+   "explicacion": "Lo llama Dios de sus padres.",
+   "verificar": [
+    {
+     "ref": "10:11",
+     "contiene": [
+      "dad gloria a Jehová Dios de vuestros padres, y haced su voluntad"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "gloria",
+    "la gloria"
+   ],
+   "mostrar": "Gloria"
+  },
+  {
+   "id": "ESD10-F13",
+   "dif": "facil",
+   "ref": "Esd 10:12",
+   "pregunta": "¿Qué respondió toda la asamblea cuando Esdras les habló?",
+   "explicacion": "Lo dijeron en alta voz.",
+   "verificar": [
+    {
+     "ref": "10:12",
+     "contiene": [
+      "Así se haga conforme a tu palabra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "«Así se haga conforme a tu palabra»",
+    "«Danos tiempo para consultar a Dios»",
+    "«Envía primero cartas al rey»",
+    "«No hemos pecado en este asunto»"
+   ]
+  },
+  {
+   "id": "ESD10-D01",
+   "dif": "dificil",
+   "ref": "Esd 10:3",
+   "pregunta": "¿Conforme a qué debía hacerse lo que el hijo de Jehiel propuso a Esdras?",
+   "explicacion": "También habló del consejo de los que temen el mandamiento de Dios.",
+   "verificar": [
+    {
+     "ref": "10:3",
+     "contiene": [
+      "y hágase conforme a la ley"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A la ley",
+    "Al decreto del rey",
+    "A la costumbre",
+    "A las suertes"
+   ]
+  },
+  {
+   "id": "ESD10-D02",
+   "dif": "dificil",
+   "ref": "Esd 10:5",
+   "pregunta": "Además de a todo Israel, ¿a quiénes juramentó Esdras?",
+   "explicacion": "Ellos juraron hacer lo propuesto.",
+   "verificar": [
+    {
+     "ref": "10:5",
+     "contiene": [
+      "juramentó a los príncipes de los sacerdotes y de los levitas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los príncipes de los sacerdotes y de los levitas",
+    "A los jefes de los cantores y de los porteros",
+    "A los capitanes de las tropas y de las ciudades",
+    "A los gobernadores de Judá y de Samaria"
+   ]
+  },
+  {
+   "id": "ESD10-D03",
+   "dif": "dificil",
+   "ref": "Esd 10:6",
+   "pregunta": "¿A la cámara de qué hijo de Eliasib se fue Esdras?",
+   "explicacion": "Fue allí entristecido.",
+   "verificar": [
+    {
+     "ref": "10:6",
+     "contiene": [
+      "se fue a la cámara de Johanán hijo de Eliasib"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "johanan",
+    "a la de johanan",
+    "de johanan",
+    "johanan hijo de eliasib"
+   ],
+   "mostrar": "Johanán"
+  },
+  {
+   "id": "ESD10-D04",
+   "dif": "dificil",
+   "ref": "Esd 10:8",
+   "pregunta": "¿Por acuerdo de quiénes se castigaría al que no acudiera a la reunión pregonada en tiempo de Esdras?",
+   "explicacion": "El acuerdo fijaba también un plazo.",
+   "verificar": [
+    {
+     "ref": "10:8",
+     "contiene": [
+      "conforme al acuerdo de los príncipes y de los ancianos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De los príncipes y de los ancianos",
+    "De los sátrapas y de los capitanes",
+    "De los profetas y de los escribas",
+    "De los cantores y de los porteros"
+   ]
+  },
+  {
+   "id": "ESD10-D05",
+   "dif": "dificil",
+   "ref": "Esd 10:9",
+   "pregunta": "Además de los de Judá, ¿los hombres de qué tribu se reunieron para oír a Esdras?",
+   "explicacion": "Acudieron dentro del plazo.",
+   "verificar": [
+    {
+     "ref": "10:9",
+     "contiene": [
+      "todos los hombres de Judá y de Benjamín se reunieron"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "benjamin",
+    "de benjamin",
+    "la de benjamin",
+    "tribu de benjamin",
+    "la tribu de benjamin"
+   ],
+   "mostrar": "Benjamín"
+  },
+  {
+   "id": "ESD10-D06",
+   "dif": "dificil",
+   "ref": "Esd 10:9",
+   "pregunta": "¿En qué fecha se reunieron todos los hombres para oír a Esdras?",
+   "explicacion": "Cumplieron el plazo que se había pregonado.",
+   "verificar": [
+    {
+     "ref": "10:9",
+     "contiene": [
+      "a los veinte días del mes, que era el mes noveno"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El día veinte del mes noveno",
+    "El día catorce del mes primero",
+    "El día diez del mes séptimo",
+    "El día quince del mes octavo"
+   ]
+  },
+  {
+   "id": "ESD10-D07",
+   "dif": "dificil",
+   "ref": "Esd 10:13",
+   "pregunta": "¿Por qué dijo la asamblea a Esdras que la obra no era de un día ni de dos?",
+   "explicacion": "Dijeron además que no podían estar en la calle.",
+   "verificar": [
+    {
+     "ref": "10:13",
+     "contiene": [
+      "porque somos muchos los que hemos pecado en esto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque eran muchos los que habían pecado",
+    "Porque faltaban levitas en la asamblea",
+    "Porque esperaban la respuesta del rey",
+    "Porque muchos no habían llegado aún"
+   ]
+  },
+  {
+   "id": "ESD10-D08",
+   "dif": "dificil",
+   "ref": "Esd 10:14",
+   "pregunta": "¿Quiénes propuso la asamblea a Esdras que se quedasen en lugar de toda la congregación?",
+   "explicacion": "Los demás vendrían en tiempos determinados.",
+   "verificar": [
+    {
+     "ref": "10:14",
+     "contiene": [
+      "Sean nuestros príncipes los que se queden en lugar de toda la congregación"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los príncipes",
+    "Los levitas",
+    "Los cantores",
+    "Los porteros"
+   ]
+  },
+  {
+   "id": "ESD10-D09",
+   "dif": "dificil",
+   "ref": "Esd 10:14",
+   "pregunta": "Según propuso la asamblea a Esdras, ¿quiénes de cada ciudad vendrían con los que debían presentarse?",
+   "explicacion": "Vendrían en tiempos determinados.",
+   "verificar": [
+    {
+     "ref": "10:14",
+     "contiene": [
+      "con ellos los ancianos de cada ciudad, y los jueces de ellas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los ancianos y los jueces",
+    "Los sacerdotes y los cantores",
+    "Los escribas y los porteros",
+    "Los padres y los hermanos"
+   ]
+  },
+  {
+   "id": "ESD10-D10",
+   "dif": "dificil",
+   "ref": "Esd 10:15",
+   "pregunta": "¿Quiénes se opusieron a lo que propuso la asamblea a Esdras?",
+   "explicacion": "Uno era hijo de Asael y el otro, de Ticva.",
+   "verificar": [
+    {
+     "ref": "10:15",
+     "contiene": [
+      "Solamente Jonatán hijo de Asael y Jahazías hijo de Ticva se opusieron a esto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Jonatán y Jahazías",
+    "Maasías y Gedalías",
+    "Hanani y Zebadías",
+    "Eliezer y Jarib"
+   ]
+  },
+  {
+   "id": "ESD10-D11",
+   "dif": "dificil",
+   "ref": "Esd 10:15",
+   "pregunta": "¿Qué dos levitas ayudaron a los que se opusieron a lo que propuso la asamblea a Esdras?",
+   "explicacion": "El texto solo nombra a cuatro hombres en esa oposición.",
+   "verificar": [
+    {
+     "ref": "10:15",
+     "contiene": [
+      "los levitas Mesulam y Sabetai les ayudaron"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "mesulam sabetai",
+    "mesulam y sabetai"
+   ],
+   "mostrar": "Mesulam y Sabetai",
+   "conjunto": true
+  },
+  {
+   "id": "ESD10-D12",
+   "dif": "dificil",
+   "ref": "Esd 10:16",
+   "pregunta": "¿Cuándo se sentaron Esdras y los jefes de casas paternas a inquirir sobre el asunto tratado con la asamblea?",
+   "explicacion": "Habían sido apartados por sus nombres.",
+   "verificar": [
+    {
+     "ref": "10:16",
+     "contiene": [
+      "se sentaron el primer día del mes décimo para inquirir sobre el asunto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El primer día del mes décimo",
+    "El tercer día del mes undécimo",
+    "El décimo día del mes undécimo",
+    "El último día del mes duodécimo"
+   ]
+  },
+  {
+   "id": "ESD10-D13",
+   "dif": "dificil",
+   "ref": "Esd 10:17",
+   "pregunta": "¿Cuándo terminó el juicio que llevaron Esdras y los jefes de casas paternas?",
+   "explicacion": "Habían juzgado a todos los implicados en el asunto.",
+   "verificar": [
+    {
+     "ref": "10:17",
+     "contiene": [
+      "Y terminaron el juicio",
+      "el primer día del mes primero"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El primer día del mes primero",
+    "El séptimo día del mes segundo",
+    "El día catorce del mes tercero",
+    "El día veinte del mes cuarto"
+   ]
+  },
+  {
+   "id": "ESD10-D14",
+   "dif": "dificil",
+   "ref": "Esd 10:19",
+   "pregunta": "¿Qué ofrecieron por su pecado los hijos de Jesúa y sus hermanos, hallados en falta en tiempo de Esdras?",
+   "explicacion": "Era de los rebaños.",
+   "verificar": [
+    {
+     "ref": "10:19",
+     "contiene": [
+      "ofrecieron como ofrenda por su pecado un carnero de los rebaños"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un carnero",
+    "Un becerro",
+    "Un macho cabrío",
+    "Un cordero"
+   ]
+  }
+ ]
+}

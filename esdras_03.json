@@ -1,0 +1,515 @@
+{
+ "libro": "Esdras",
+ "nivel": "Esdras 3",
+ "titulo": "Los cimientos del templo",
+ "capitulos": [
+  3
+ ],
+ "preguntas": [
+  {
+   "id": "ESD03-F01",
+   "dif": "facil",
+   "ref": "Esd 3:1",
+   "pregunta": "¿Cómo se juntó el pueblo en Jerusalén cuando llegó el mes séptimo, tras volver del cautiverio?",
+   "explicacion": "Ya estaban establecidos en las ciudades.",
+   "verificar": [
+    {
+     "ref": "3:1",
+     "contiene": [
+      "se juntó el pueblo como un solo hombre en Jerusalén"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como un solo hombre",
+    "Como un gran ejército",
+    "Como ovejas sin pastor",
+    "Como las estrellas del cielo"
+   ]
+  },
+  {
+   "id": "ESD03-F02",
+   "dif": "facil",
+   "ref": "Esd 3:2",
+   "pregunta": "¿Qué edificaron Jesúa, Zorobabel y sus hermanos para ofrecer holocaustos?",
+   "explicacion": "Lo hicieron antes de echar los cimientos del templo.",
+   "verificar": [
+    {
+     "ref": "3:2",
+     "contiene": [
+      "y edificaron el altar del Dios de Israel"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "un altar",
+    "altar",
+    "el altar",
+    "el altar de dios",
+    "el altar del dios de israel"
+   ],
+   "mostrar": "El altar"
+  },
+  {
+   "id": "ESD03-F03",
+   "dif": "facil",
+   "ref": "Esd 3:2",
+   "pregunta": "¿En la ley de quién estaba escrito lo que siguieron Jesúa y Zorobabel al ofrecer holocaustos?",
+   "explicacion": "El texto lo llama varón de Dios.",
+   "verificar": [
+    {
+     "ref": "3:2",
+     "contiene": [
+      "como está escrito en la ley de Moisés varón de Dios"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "moises",
+    "de moises",
+    "en la de moises",
+    "la de moises",
+    "la ley de moises"
+   ],
+   "mostrar": "Moisés"
+  },
+  {
+   "id": "ESD03-F04",
+   "dif": "facil",
+   "ref": "Esd 3:3",
+   "pregunta": "¿En qué momentos del día ofrecían holocaustos a Jehová los que volvieron a Jerusalén?",
+   "explicacion": "Antes habían colocado el altar sobre su base.",
+   "verificar": [
+    {
+     "ref": "3:3",
+     "contiene": [
+      "holocaustos por la mañana y por la tarde"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por la mañana y por la tarde",
+    "Al mediodía y a medianoche",
+    "Solo al salir el sol",
+    "Solo al caer la noche"
+   ]
+  },
+  {
+   "id": "ESD03-F05",
+   "dif": "facil",
+   "ref": "Esd 3:4",
+   "pregunta": "¿Qué fiesta solemne nombra el texto que celebraron los que volvieron, recién edificado el altar?",
+   "explicacion": "La celebraron como está escrito.",
+   "verificar": [
+    {
+     "ref": "3:4",
+     "contiene": [
+      "Celebraron asimismo la fiesta solemne de los tabernáculos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La de los tabernáculos",
+    "La de la pascua",
+    "La de las semanas",
+    "La de las trompetas"
+   ]
+  },
+  {
+   "id": "ESD03-F06",
+   "dif": "facil",
+   "ref": "Esd 3:7",
+   "pregunta": "¿Desde dónde se traía la madera de cedro para la obra en tiempos de Zorobabel?",
+   "explicacion": "Parte del viaje se hacía por mar.",
+   "verificar": [
+    {
+     "ref": "3:7",
+     "contiene": [
+      "para que trajesen madera de cedro desde el Líbano"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "libano",
+    "el libano",
+    "del libano",
+    "desde el libano"
+   ],
+   "mostrar": "Desde el Líbano"
+  },
+  {
+   "id": "ESD03-F07",
+   "dif": "facil",
+   "ref": "Esd 3:10",
+   "pregunta": "¿Qué llevaban los sacerdotes cuando se echaban los cimientos del templo con Zorobabel?",
+   "explicacion": "Iban vestidos de sus ropas.",
+   "verificar": [
+    {
+     "ref": "3:10",
+     "contiene": [
+      "pusieron a los sacerdotes vestidos de sus ropas y con trompetas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Trompetas",
+    "Arpas",
+    "Incensarios",
+    "Antorchas"
+   ]
+  },
+  {
+   "id": "ESD03-F08",
+   "dif": "facil",
+   "ref": "Esd 3:10",
+   "pregunta": "¿Según la ordenanza de qué rey de Israel alabaron a Jehová los levitas al echarse los cimientos del templo?",
+   "explicacion": "Los levitas acompañaban a los sacerdotes.",
+   "verificar": [
+    {
+     "ref": "3:10",
+     "contiene": [
+      "según la ordenanza de David rey de Israel"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "david",
+    "de david",
+    "rey david",
+    "el rey david",
+    "del rey david"
+   ],
+   "mostrar": "David"
+  },
+  {
+   "id": "ESD03-F09",
+   "dif": "facil",
+   "ref": "Esd 3:11",
+   "pregunta": "Al echarse los cimientos del templo, ¿qué cantaban que es para siempre sobre Israel?",
+   "explicacion": "También cantaban que él es bueno.",
+   "verificar": [
+    {
+     "ref": "3:11",
+     "contiene": [
+      "porque para siempre es su misericordia sobre Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La misericordia de Jehová",
+    "El pacto de Jehová",
+    "El reino de Jehová",
+    "La palabra de Jehová"
+   ]
+  },
+  {
+   "id": "ESD03-F10",
+   "dif": "facil",
+   "ref": "Esd 3:12",
+   "pregunta": "¿Qué hicieron muchos ancianos que habían visto la casa primera al ver echar los cimientos de la nueva?",
+   "explicacion": "Había entre ellos sacerdotes, levitas y jefes.",
+   "verificar": [
+    {
+     "ref": "3:12",
+     "contiene": [
+      "viendo echar los cimientos de esta casa, lloraban en alta voz"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lloraron en alta voz",
+    "Rasgaron sus vestidos",
+    "Se postraron en silencio",
+    "Ayunaron hasta la tarde"
+   ]
+  },
+  {
+   "id": "ESD03-F11",
+   "dif": "facil",
+   "ref": "Esd 3:13",
+   "pregunta": "¿Hasta dónde se oía el ruido del pueblo cuando se echaron los cimientos del templo?",
+   "explicacion": "El clamor era muy grande.",
+   "verificar": [
+    {
+     "ref": "3:13",
+     "contiene": [
+      "y se oía el ruido hasta de lejos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hasta de lejos",
+    "Hasta el Jordán",
+    "Hasta Samaria",
+    "Hasta la puerta de la ciudad"
+   ]
+  },
+  {
+   "id": "ESD03-D01",
+   "dif": "dificil",
+   "ref": "Esd 3:2",
+   "pregunta": "¿De quién era hijo el Jesúa que se levantó con Zorobabel y los sacerdotes?",
+   "explicacion": "Sus hermanos eran sacerdotes.",
+   "verificar": [
+    {
+     "ref": "3:2",
+     "contiene": [
+      "Jesúa hijo de Josadac y sus hermanos los sacerdotes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Josadac",
+    "Hilcías",
+    "Eliasib",
+    "Sadoc"
+   ]
+  },
+  {
+   "id": "ESD03-D02",
+   "dif": "dificil",
+   "ref": "Esd 3:2",
+   "pregunta": "¿De quién era hijo Zorobabel?",
+   "explicacion": "Participó en la obra con Jesúa.",
+   "verificar": [
+    {
+     "ref": "3:2",
+     "contiene": [
+      "y Zorobabel hijo de Salatiel y sus hermanos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "salatiel",
+    "de salatiel"
+   ],
+   "mostrar": "Salatiel"
+  },
+  {
+   "id": "ESD03-D03",
+   "dif": "dificil",
+   "ref": "Esd 3:3",
+   "pregunta": "¿A quiénes tenían miedo los que volvieron cuando colocaron el altar en Jerusalén?",
+   "explicacion": "Por ese miedo colocaron el altar sobre su base.",
+   "verificar": [
+    {
+     "ref": "3:3",
+     "contiene": [
+      "porque tenían miedo de los pueblos de las tierras"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los pueblos de las tierras",
+    "A los soldados de Persia",
+    "A los sidonios y tirios",
+    "A los jefes de Babilonia"
+   ]
+  },
+  {
+   "id": "ESD03-D04",
+   "dif": "dificil",
+   "ref": "Esd 3:6",
+   "pregunta": "¿Qué día del mes séptimo comenzaron a ofrecer holocaustos los que volvieron a Jerusalén?",
+   "explicacion": "Aún no se habían echado los cimientos del templo.",
+   "verificar": [
+    {
+     "ref": "3:6",
+     "contiene": [
+      "Desde el primer día del mes séptimo comenzaron a ofrecer holocaustos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "primero",
+    "el primero",
+    "primer dia",
+    "el primer dia",
+    "dia primero",
+    "el dia primero",
+    "1",
+    "dia 1",
+    "el dia 1",
+    "el 1",
+    "desde el primer dia"
+   ],
+   "mostrar": "El primer día"
+  },
+  {
+   "id": "ESD03-D05",
+   "dif": "dificil",
+   "ref": "Esd 3:7",
+   "pregunta": "¿Qué dieron los que volvieron a los sidonios y tirios por traer madera para la obra?",
+   "explicacion": "A los albañiles y carpinteros les dieron dinero.",
+   "verificar": [
+    {
+     "ref": "3:7",
+     "contiene": [
+      "comida, bebida y aceite a los sidonios y tirios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Comida, bebida y aceite",
+    "Plata, oro y bronce",
+    "Ovejas, bueyes y asnos",
+    "Lino, púrpura y lana"
+   ]
+  },
+  {
+   "id": "ESD03-D06",
+   "dif": "dificil",
+   "ref": "Esd 3:7",
+   "pregunta": "¿A qué lugar se llevaba por mar la madera de cedro para la obra en tiempos de Zorobabel?",
+   "explicacion": "Los sidonios y tirios se encargaban de traerla.",
+   "verificar": [
+    {
+     "ref": "3:7",
+     "contiene": [
+      "madera de cedro desde el Líbano por mar a Jope"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Jope",
+    "Gaza",
+    "Tarsis",
+    "Ezión-geber"
+   ]
+  },
+  {
+   "id": "ESD03-D07",
+   "dif": "dificil",
+   "ref": "Esd 3:7",
+   "pregunta": "¿Conforme a la voluntad de qué rey se trajo madera de cedro para la obra en tiempos de Zorobabel?",
+   "explicacion": "Era el rey de Persia.",
+   "verificar": [
+    {
+     "ref": "3:7",
+     "contiene": [
+      "conforme a la voluntad de Ciro rey de Persia acerca de esto"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ciro",
+    "de ciro",
+    "rey ciro",
+    "el rey ciro",
+    "ciro rey de persia"
+   ],
+   "mostrar": "Ciro"
+  },
+  {
+   "id": "ESD03-D08",
+   "dif": "dificil",
+   "ref": "Esd 3:8",
+   "pregunta": "¿En qué año de su venida a Jerusalén comenzaron Zorobabel y Jesúa la obra de la casa de Jehová?",
+   "explicacion": "Con ellos estaban los sacerdotes y los levitas.",
+   "verificar": [
+    {
+     "ref": "3:8",
+     "contiene": [
+      "En el año segundo de su venida a la casa de Dios en Jerusalén"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el segundo",
+    "En el cuarto",
+    "En el séptimo",
+    "En el décimo"
+   ]
+  },
+  {
+   "id": "ESD03-D09",
+   "dif": "dificil",
+   "ref": "Esd 3:8",
+   "pregunta": "¿Desde qué edad fueron puestos los levitas para activar la obra de la casa de Jehová con Zorobabel?",
+   "explicacion": "Los pusieron cuando la obra comenzaba.",
+   "verificar": [
+    {
+     "ref": "3:8",
+     "contiene": [
+      "pusieron a los levitas de veinte años arriba para que activasen la obra"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "veinte",
+    "veinte anos",
+    "20",
+    "20 anos",
+    "desde los veinte anos",
+    "desde los veinte",
+    "a los veinte anos",
+    "de veinte anos"
+   ],
+   "mostrar": "Veinte años"
+  },
+  {
+   "id": "ESD03-D10",
+   "dif": "dificil",
+   "ref": "Esd 3:9",
+   "pregunta": "Además de Jesúa y Cadmiel con los suyos, ¿los hijos de quién activaban a los que hacían la obra de la casa de Dios?",
+   "explicacion": "Eran levitas.",
+   "verificar": [
+    {
+     "ref": "3:9",
+     "contiene": [
+      "junto con los hijos de Henadad, sus hijos y sus hermanos, levitas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Henadad",
+    "Merari",
+    "Gersón",
+    "Mahli"
+   ]
+  },
+  {
+   "id": "ESD03-D11",
+   "dif": "dificil",
+   "ref": "Esd 3:10",
+   "pregunta": "¿Con qué instrumentos alababan a Jehová los levitas al echarse los cimientos del templo?",
+   "explicacion": "Los sacerdotes llevaban otro instrumento.",
+   "verificar": [
+    {
+     "ref": "3:10",
+     "contiene": [
+      "y a los levitas hijos de Asaf con címbalos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cimbalos",
+    "con cimbalos",
+    "los cimbalos"
+   ],
+   "mostrar": "Címbalos"
+  }
+ ]
+}

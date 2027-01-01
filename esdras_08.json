@@ -1,0 +1,660 @@
+{
+ "libro": "Esdras",
+ "nivel": "Esdras 8",
+ "titulo": "El viaje a Jerusalén",
+ "capitulos": [
+  8
+ ],
+ "preguntas": [
+  {
+   "id": "ESD08-F01",
+   "dif": "facil",
+   "ref": "Esd 8:1",
+   "pregunta": "¿Durante el reinado de qué rey subieron con Esdras los que salieron de Babilonia?",
+   "explicacion": "El capítulo empieza con los jefes de casas paternas que subieron con él.",
+   "verificar": [
+    {
+     "ref": "8:1",
+     "contiene": [
+      "subieron conmigo de Babilonia, reinando el rey Artajerjes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Artajerjes",
+    "Ciro",
+    "Darío",
+    "Nabucodonosor"
+   ]
+  },
+  {
+   "id": "ESD08-F02",
+   "dif": "facil",
+   "ref": "Esd 8:15",
+   "pregunta": "Esdras reunió junto a un río a los que subían con él de Babilonia. ¿A qué lugar venía ese río?",
+   "explicacion": "Allí acamparon antes de partir.",
+   "verificar": [
+    {
+     "ref": "8:15",
+     "contiene": [
+      "Los reuní junto al río que viene a Ahava"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ahava",
+    "a ahava",
+    "hasta ahava",
+    "rio ahava",
+    "el rio ahava"
+   ],
+   "mostrar": "Ahava"
+  },
+  {
+   "id": "ESD08-F03",
+   "dif": "facil",
+   "ref": "Esd 8:15",
+   "pregunta": "¿Cuántos días acampó Esdras con su gente junto al río antes de buscar entre el pueblo y los sacerdotes?",
+   "explicacion": "Después de buscar vio quiénes faltaban.",
+   "verificar": [
+    {
+     "ref": "8:15",
+     "contiene": [
+      "y acampamos allí tres días"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tres",
+    "3",
+    "tres dias",
+    "3 dias"
+   ],
+   "mostrar": "Tres días"
+  },
+  {
+   "id": "ESD08-F04",
+   "dif": "facil",
+   "ref": "Esd 8:15",
+   "pregunta": "Cuando Esdras buscó entre los acampados junto al río, ¿de qué hijos no halló a ninguno?",
+   "explicacion": "Entonces despachó a varios hombres en busca de ayuda.",
+   "verificar": [
+    {
+     "ref": "8:15",
+     "contiene": [
+      "no hallé allí de los hijos de Leví"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De los hijos de Leví",
+    "De los hijos de David",
+    "De los hijos de Finees",
+    "De los hijos de Elam"
+   ]
+  },
+  {
+   "id": "ESD08-F05",
+   "dif": "facil",
+   "ref": "Esd 8:17",
+   "pregunta": "¿Qué pidió Esdras a Iddo por medio de sus enviados?",
+   "explicacion": "Esdras puso en boca de ellos lo que habían de decirle.",
+   "verificar": [
+    {
+     "ref": "8:17",
+     "contiene": [
+      "para que nos trajesen ministros para la casa de nuestro Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ministros para la casa de Dios",
+    "Madera para la casa de Dios",
+    "Víveres para el viaje",
+    "Guías para el camino"
+   ]
+  },
+  {
+   "id": "ESD08-F06",
+   "dif": "facil",
+   "ref": "Esd 8:21",
+   "pregunta": "¿Qué publicó Esdras junto al río, para afligirse todos delante de Dios?",
+   "explicacion": "Querían pedir a Dios por el viaje.",
+   "verificar": [
+    {
+     "ref": "8:21",
+     "contiene": [
+      "Y publiqué ayuno allí junto al río Ahava"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ayuno",
+    "un ayuno",
+    "el ayuno"
+   ],
+   "mostrar": "Ayuno"
+  },
+  {
+   "id": "ESD08-F07",
+   "dif": "facil",
+   "ref": "Esd 8:21",
+   "pregunta": "¿Qué quería Esdras solicitar de Dios para ellos, para sus niños y para sus bienes?",
+   "explicacion": "Lo solicitó antes de partir del río.",
+   "verificar": [
+    {
+     "ref": "8:21",
+     "contiene": [
+      "para solicitar de él camino derecho para nosotros, y para nuestros niños"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Camino derecho",
+    "Larga vida",
+    "Tierra fértil",
+    "Casa segura"
+   ]
+  },
+  {
+   "id": "ESD08-F08",
+   "dif": "facil",
+   "ref": "Esd 8:22",
+   "pregunta": "¿Qué tuvo vergüenza Esdras de pedir al rey para el camino?",
+   "explicacion": "Ya habían hablado al rey de la mano de Dios.",
+   "verificar": [
+    {
+     "ref": "8:22",
+     "contiene": [
+      "tuve vergüenza de pedir al rey tropa y gente de a caballo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tropa y gente de a caballo",
+    "Carros y bestias de carga",
+    "Pan y vino para el pueblo",
+    "Cartas y sellos reales"
+   ]
+  },
+  {
+   "id": "ESD08-F09",
+   "dif": "facil",
+   "ref": "Esd 8:27",
+   "pregunta": "¿De qué metal eran los dos vasos que Esdras pesó, preciados como el oro?",
+   "explicacion": "El texto dice que era muy bueno.",
+   "verificar": [
+    {
+     "ref": "8:27",
+     "contiene": [
+      "dos vasos de bronce bruñido muy bueno, preciados como el oro"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "bronce",
+    "de bronce",
+    "bronce brunido",
+    "de bronce brunido",
+    "el bronce"
+   ],
+   "mostrar": "Bronce bruñido"
+  },
+  {
+   "id": "ESD08-F10",
+   "dif": "facil",
+   "ref": "Esd 8:28",
+   "pregunta": "¿Qué clase de ofrenda a Jehová eran la plata y el oro, según dijo Esdras a los que los recibieron?",
+   "explicacion": "También les dijo que los utensilios eran santos.",
+   "verificar": [
+    {
+     "ref": "8:28",
+     "contiene": [
+      "la plata y el oro, ofrenda voluntaria a Jehová Dios de nuestros padres"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ofrenda voluntaria",
+    "Ofrenda de primicias",
+    "Ofrenda por el pecado",
+    "Ofrenda de paz"
+   ]
+  },
+  {
+   "id": "ESD08-F11",
+   "dif": "facil",
+   "ref": "Esd 8:31",
+   "pregunta": "¿De quiénes libró la mano de Dios a Esdras y a su gente en el camino a Jerusalén?",
+   "explicacion": "La mano de Dios estaba sobre ellos.",
+   "verificar": [
+    {
+     "ref": "8:31",
+     "contiene": [
+      "nos libró de mano del enemigo y del acechador en el camino"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Del enemigo y del acechador",
+    "Del león y de la serpiente",
+    "Del egipcio y del filisteo",
+    "Del falso profeta y del adivino"
+   ]
+  },
+  {
+   "id": "ESD08-F12",
+   "dif": "facil",
+   "ref": "Esd 8:33",
+   "pregunta": "Cuando Esdras y su gente llegaron a Jerusalén, ¿en qué día se pesaron la plata y el oro en la casa de Dios?",
+   "explicacion": "Antes reposaron en la ciudad.",
+   "verificar": [
+    {
+     "ref": "8:33",
+     "contiene": [
+      "Al cuarto día fue luego pesada la plata, el oro y los utensilios"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cuarto",
+    "el cuarto",
+    "al cuarto",
+    "cuarto dia",
+    "el cuarto dia",
+    "al cuarto dia",
+    "4",
+    "dia 4",
+    "el dia 4"
+   ],
+   "mostrar": "Al cuarto día"
+  },
+  {
+   "id": "ESD08-F13",
+   "dif": "facil",
+   "ref": "Esd 8:35",
+   "pregunta": "¿Qué animales ofrecieron por expiación los que habían venido del cautiverio con Esdras?",
+   "explicacion": "Los cuatro tipos de animales formaron parte del holocausto.",
+   "verificar": [
+    {
+     "ref": "8:35",
+     "contiene": [
+      "y doce machos cabríos por expiación"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Machos cabríos",
+    "Becerros",
+    "Carneros",
+    "Corderos"
+   ]
+  },
+  {
+   "id": "ESD08-F14",
+   "dif": "facil",
+   "ref": "Esd 8:36",
+   "pregunta": "¿A quiénes se entregaron los despachos del rey después del viaje de Esdras?",
+   "explicacion": "Estaban del otro lado del río, y ayudaron al pueblo.",
+   "verificar": [
+    {
+     "ref": "8:36",
+     "contiene": [
+      "entregaron los despachos del rey a sus sátrapas y capitanes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A sus sátrapas y capitanes",
+    "A sus coperos y tesoreros",
+    "A sus sabios y adivinos",
+    "A sus escribas y mensajeros"
+   ]
+  },
+  {
+   "id": "ESD08-D01",
+   "dif": "dificil",
+   "ref": "Esd 8:16",
+   "pregunta": "Además de los hombres principales, ¿a qué dos hombres doctos despachó Esdras a hablar con Iddo?",
+   "explicacion": "Fueron enviados junto con los hombres principales.",
+   "verificar": [
+    {
+     "ref": "8:16",
+     "contiene": [
+      "asimismo a Joiarib y a Elnatán, hombres doctos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "joiarib elnatan",
+    "joiarib y elnatan",
+    "joiarib y a elnatan"
+   ],
+   "mostrar": "Joiarib y Elnatán",
+   "conjunto": true
+  },
+  {
+   "id": "ESD08-D02",
+   "dif": "dificil",
+   "ref": "Esd 8:17",
+   "pregunta": "¿En qué lugar era jefe Iddo, a quien Esdras envió sus mensajeros?",
+   "explicacion": "Allí estaban también los hermanos de Iddo.",
+   "verificar": [
+    {
+     "ref": "8:17",
+     "contiene": [
+      "los envié a Iddo, jefe en el lugar llamado Casifia"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "casifia",
+    "en casifia"
+   ],
+   "mostrar": "Casifia"
+  },
+  {
+   "id": "ESD08-D03",
+   "dif": "dificil",
+   "ref": "Esd 8:18",
+   "pregunta": "¿De los hijos de quién era el varón entendido que trajeron los enviados de Esdras?",
+   "explicacion": "Esdras lo atribuyó a la buena mano de Dios sobre ellos.",
+   "verificar": [
+    {
+     "ref": "8:18",
+     "contiene": [
+      "un varón entendido, de los hijos de Mahli"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Mahli",
+    "De Itamar",
+    "De Bebai",
+    "De Sefatías"
+   ]
+  },
+  {
+   "id": "ESD08-D04",
+   "dif": "dificil",
+   "ref": "Esd 8:20",
+   "pregunta": "¿Cuántos sirvientes del templo trajeron a Esdras sus enviados?",
+   "explicacion": "Todos fueron designados por sus nombres.",
+   "verificar": [
+    {
+     "ref": "8:20",
+     "contiene": [
+      "doscientos veinte sirvientes del templo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Doscientos veinte",
+    "Ciento veinte",
+    "Trescientos veinte",
+    "Cuatrocientos veinte"
+   ]
+  },
+  {
+   "id": "ESD08-D05",
+   "dif": "dificil",
+   "ref": "Esd 8:20",
+   "pregunta": "¿Quién había puesto, con los príncipes, a los sirvientes del templo para el ministerio de los levitas?",
+   "explicacion": "Esdras lo recuerda al contar quiénes llegaron.",
+   "verificar": [
+    {
+     "ref": "8:20",
+     "contiene": [
+      "sirvientes del templo, a quienes David con los príncipes puso para el ministerio"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "david",
+    "el rey david",
+    "rey david"
+   ],
+   "mostrar": "David"
+  },
+  {
+   "id": "ESD08-D06",
+   "dif": "dificil",
+   "ref": "Esd 8:22",
+   "pregunta": "Según lo que Esdras y los suyos dijeron al rey, ¿sobre quiénes es para bien la mano de Dios?",
+   "explicacion": "También le hablaron del poder y del furor de Dios.",
+   "verificar": [
+    {
+     "ref": "8:22",
+     "contiene": [
+      "La mano de nuestro Dios es para bien sobre todos los que le buscan"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sobre todos los que le buscan",
+    "Sobre todos los que le temen",
+    "Sobre todos los que le alaban",
+    "Sobre todos los que le sirven"
+   ]
+  },
+  {
+   "id": "ESD08-D07",
+   "dif": "dificil",
+   "ref": "Esd 8:24",
+   "pregunta": "¿Cuántos de los principales de los sacerdotes apartó Esdras para entregarles la plata y el oro?",
+   "explicacion": "Esdras les pesó la ofrenda.",
+   "verificar": [
+    {
+     "ref": "8:24",
+     "contiene": [
+      "Aparté luego a doce de los principales de los sacerdotes"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "doce",
+    "12",
+    "a doce"
+   ],
+   "mostrar": "Doce"
+  },
+  {
+   "id": "ESD08-D08",
+   "dif": "dificil",
+   "ref": "Esd 8:24",
+   "pregunta": "¿A qué dos hombres nombra Esdras entre los que apartó para confiarles la plata y el oro?",
+   "explicacion": "Con ellos apartó también a hermanos suyos.",
+   "verificar": [
+    {
+     "ref": "8:24",
+     "contiene": [
+      "a Serebías y a Hasabías, y con ellos diez de sus hermanos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "serebias hasabias",
+    "serebias y hasabias",
+    "serebias y a hasabias"
+   ],
+   "mostrar": "Serebías y Hasabías",
+   "conjunto": true
+  },
+  {
+   "id": "ESD08-D09",
+   "dif": "dificil",
+   "ref": "Esd 8:25",
+   "pregunta": "Además del rey y de todo Israel allí presente, ¿quiénes habían ofrecido la plata y el oro que pesó Esdras?",
+   "explicacion": "Era ofrenda para la casa de Dios.",
+   "verificar": [
+    {
+     "ref": "8:25",
+     "contiene": [
+      "habían ofrecido el rey y sus consejeros y sus príncipes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los consejeros y los príncipes del rey",
+    "Los jueces y los escribas del rey",
+    "Los coperos y los porteros del rey",
+    "Los siervos y los soldados del rey"
+   ]
+  },
+  {
+   "id": "ESD08-D10",
+   "dif": "dificil",
+   "ref": "Esd 8:26",
+   "pregunta": "¿Cuántos talentos de plata pesó Esdras en manos de los sacerdotes, sin contar los utensilios?",
+   "explicacion": "Los utensilios de plata se cuentan aparte.",
+   "verificar": [
+    {
+     "ref": "8:26",
+     "contiene": [
+      "seiscientos cincuenta talentos de plata"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Seiscientos cincuenta",
+    "Cuatrocientos cincuenta",
+    "Quinientos cincuenta",
+    "Trescientos cincuenta"
+   ]
+  },
+  {
+   "id": "ESD08-D11",
+   "dif": "dificil",
+   "ref": "Esd 8:26",
+   "pregunta": "¿Cuántos talentos de oro pesó Esdras en manos de los sacerdotes?",
+   "explicacion": "Los tazones de oro se cuentan aparte.",
+   "verificar": [
+    {
+     "ref": "8:26",
+     "contiene": [
+      "y cien talentos de oro"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cien",
+    "100",
+    "cien talentos",
+    "100 talentos"
+   ],
+   "mostrar": "Cien"
+  },
+  {
+   "id": "ESD08-D12",
+   "dif": "dificil",
+   "ref": "Esd 8:29",
+   "pregunta": "¿En qué parte de la casa de Jehová debían pesarse la plata y el oro al llegar, según ordenó Esdras?",
+   "explicacion": "Hasta entonces debían vigilarlos y guardarlos.",
+   "verificar": [
+    {
+     "ref": "8:29",
+     "contiene": [
+      "en los aposentos de la casa de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En los aposentos",
+    "En el atrio",
+    "Junto al altar",
+    "A la entrada"
+   ]
+  },
+  {
+   "id": "ESD08-D13",
+   "dif": "dificil",
+   "ref": "Esd 8:31",
+   "pregunta": "¿Qué día del mes primero partió Esdras del río para ir a Jerusalén?",
+   "explicacion": "La mano de Dios estuvo sobre ellos en el camino.",
+   "verificar": [
+    {
+     "ref": "8:31",
+     "contiene": [
+      "partimos del río Ahava el doce del mes primero"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El doce",
+    "El primero",
+    "El siete",
+    "El veinte"
+   ]
+  },
+  {
+   "id": "ESD08-D14",
+   "dif": "dificil",
+   "ref": "Esd 8:33",
+   "pregunta": "¿Qué sacerdote, hijo de Urías, pesó en la casa de Dios la plata y el oro que trajo Esdras?",
+   "explicacion": "Otros hombres estaban con él.",
+   "verificar": [
+    {
+     "ref": "8:33",
+     "contiene": [
+      "por mano del sacerdote Meremot hijo de Urías"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "meremot",
+    "el sacerdote meremot"
+   ],
+   "mostrar": "Meremot"
+  },
+  {
+   "id": "ESD08-D15",
+   "dif": "dificil",
+   "ref": "Esd 8:35",
+   "pregunta": "¿Cuántos carneros ofrecieron en holocausto los que habían venido del cautiverio con Esdras?",
+   "explicacion": "También ofrecieron otros animales.",
+   "verificar": [
+    {
+     "ref": "8:35",
+     "contiene": [
+      "noventa y seis carneros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Noventa y seis",
+    "Setenta y siete",
+    "Ochenta y cuatro",
+    "Cuarenta y dos"
+   ]
+  }
+ ]
+}

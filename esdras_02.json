@@ -1,0 +1,438 @@
+{
+ "libro": "Esdras",
+ "nivel": "Esdras 2",
+ "titulo": "Los que volvieron del cautiverio",
+ "capitulos": [
+  2
+ ],
+ "preguntas": [
+  {
+   "id": "ESD02-F01",
+   "dif": "facil",
+   "ref": "Esd 2:2",
+   "pregunta": "¿Con cuál de estos hombres vinieron los que volvieron del cautiverio a Jerusalén y a Judá?",
+   "explicacion": "El censo nombra a varios hombres más junto a él.",
+   "verificar": [
+    {
+     "ref": "2:2",
+     "contiene": [
+      "los cuales vinieron con Zorobabel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Zorobabel",
+    "Sedequías",
+    "Ezequiel",
+    "Gedalías"
+   ]
+  },
+  {
+   "id": "ESD02-F02",
+   "dif": "facil",
+   "ref": "Esd 2:58",
+   "pregunta": "Entre los que volvieron del cautiverio estaban los hijos de los siervos ¿de qué rey?",
+   "explicacion": "Se cuentan junto con los sirvientes del templo.",
+   "verificar": [
+    {
+     "ref": "2:58",
+     "contiene": [
+      "Todos los sirvientes del templo, e hijos de los siervos de Salomón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "salomon",
+    "de salomon",
+    "del rey salomon",
+    "el rey salomon",
+    "rey salomon"
+   ],
+   "mostrar": "Salomón"
+  },
+  {
+   "id": "ESD02-F03",
+   "dif": "facil",
+   "ref": "Esd 2:59",
+   "pregunta": "¿Qué no pudieron demostrar algunos de los que subieron de Tel-mela y Tel-harsa?",
+   "explicacion": "No pudieron probar cuál era la casa de sus padres.",
+   "verificar": [
+    {
+     "ref": "2:59",
+     "contiene": [
+      "no pudieron demostrar la casa de sus padres, ni su linaje, si eran de Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que eran de Israel",
+    "Que eran hombres libres",
+    "Que eran dueños de tierras",
+    "Que eran mayores de edad"
+   ]
+  },
+  {
+   "id": "ESD02-F04",
+   "dif": "facil",
+   "ref": "Esd 2:62",
+   "pregunta": "Algunos que volvieron del cautiverio no hallaron su registro de genealogías. ¿De qué fueron excluidos?",
+   "explicacion": "Habían buscado el registro sin éxito.",
+   "verificar": [
+    {
+     "ref": "2:62",
+     "contiene": [
+      "y no fue hallado; y fueron excluidos del sacerdocio"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sacerdocio",
+    "del sacerdocio",
+    "el sacerdocio"
+   ],
+   "mostrar": "Del sacerdocio"
+  },
+  {
+   "id": "ESD02-F05",
+   "dif": "facil",
+   "ref": "Esd 2:65",
+   "pregunta": "¿Cuántos cantores y cantoras tenían los que volvieron del cautiverio?",
+   "explicacion": "Se mencionan después de los siervos y siervas.",
+   "verificar": [
+    {
+     "ref": "2:65",
+     "contiene": [
+      "y tenían doscientos cantores y cantoras"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "doscientos",
+    "200"
+   ],
+   "mostrar": "Doscientos"
+  },
+  {
+   "id": "ESD02-F06",
+   "dif": "facil",
+   "ref": "Esd 2:67",
+   "pregunta": "¿De qué animales trajeron mayor número los que volvieron del cautiverio?",
+   "explicacion": "Pasaban de seis mil.",
+   "verificar": [
+    {
+     "ref": "2:67",
+     "contiene": [
+      "asnos, seis mil setecientos veinte"
+     ]
+    },
+    {
+     "ref": "2:66",
+     "contiene": [
+      "caballos eran setecientos treinta y seis"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Asnos",
+    "Caballos",
+    "Mulas",
+    "Camellos"
+   ]
+  },
+  {
+   "id": "ESD02-F07",
+   "dif": "facil",
+   "ref": "Esd 2:68",
+   "pregunta": "¿Para qué dieron ofrendas voluntarias algunos jefes de los que volvieron a Jerusalén?",
+   "explicacion": "La casa volvería a estar en su sitio.",
+   "verificar": [
+    {
+     "ref": "2:68",
+     "contiene": [
+      "hicieron ofrendas voluntarias para la casa de Dios, para reedificarla en su sitio"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para reedificar la casa de Dios",
+    "Para levantar los muros de la ciudad",
+    "Para comprar tierras de labranza",
+    "Para rescatar a los cautivos"
+   ]
+  },
+  {
+   "id": "ESD02-F08",
+   "dif": "facil",
+   "ref": "Esd 2:69",
+   "pregunta": "¿Cuánto dieron para la obra los jefes que ofrendaron al volver a Jerusalén?",
+   "explicacion": "Entregaron oro, plata y túnicas.",
+   "verificar": [
+    {
+     "ref": "2:69",
+     "contiene": [
+      "Según sus fuerzas dieron al tesorero de la obra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Según sus fuerzas",
+    "La décima parte",
+    "La mitad de sus bienes",
+    "Lo que fijó el gobernador"
+   ]
+  },
+  {
+   "id": "ESD02-F09",
+   "dif": "facil",
+   "ref": "Esd 2:70",
+   "pregunta": "¿Dónde habitaron los sacerdotes, los levitas y el pueblo que volvieron del cautiverio?",
+   "explicacion": "Lo mismo hizo todo Israel.",
+   "verificar": [
+    {
+     "ref": "2:70",
+     "contiene": [
+      "en sus ciudades; y todo Israel en sus ciudades"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En sus ciudades",
+    "En tiendas junto al río",
+    "En las cuevas de los montes",
+    "En los atrios del templo"
+   ]
+  },
+  {
+   "id": "ESD02-D01",
+   "dif": "dificil",
+   "ref": "Esd 2:41",
+   "pregunta": "¿De quién eran hijos los cantores contados en el censo de los que volvieron del cautiverio?",
+   "explicacion": "Eran ciento veintiocho.",
+   "verificar": [
+    {
+     "ref": "2:41",
+     "contiene": [
+      "Los cantores: los hijos de Asaf"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Asaf",
+    "Hemán",
+    "Jedutún",
+    "Coré"
+   ]
+  },
+  {
+   "id": "ESD02-D02",
+   "dif": "dificil",
+   "ref": "Esd 2:61",
+   "pregunta": "Un antepasado de algunos de los que volvieron del cautiverio tomó mujer de las hijas de un galaadita y fue llamado por el nombre de ellas. ¿Cómo se llamaba el galaadita?",
+   "explicacion": "Su nombre pasó a la familia que aparece en el censo.",
+   "verificar": [
+    {
+     "ref": "2:61",
+     "contiene": [
+      "tomó mujer de las hijas de Barzilai galaadita"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "barzilai",
+    "barzilai galaadita",
+    "barzilai el galaadita"
+   ],
+   "mostrar": "Barzilai"
+  },
+  {
+   "id": "ESD02-D03",
+   "dif": "dificil",
+   "ref": "Esd 2:63",
+   "pregunta": "¿Qué prohibió el gobernador a los que no hallaron su registro de genealogías?",
+   "explicacion": "La prohibición duraría hasta que se pudiera consultar.",
+   "verificar": [
+    {
+     "ref": "2:63",
+     "contiene": [
+      "que no comiesen de las cosas más santas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Comer de las cosas más santas",
+    "Entrar en la ciudad de Jerusalén",
+    "Casarse con mujeres de Judá",
+    "Recibir tierras en las ciudades"
+   ]
+  },
+  {
+   "id": "ESD02-D04",
+   "dif": "dificil",
+   "ref": "Esd 2:63",
+   "pregunta": "¿Con qué consultaría el sacerdote que debían esperar los que no hallaron su registro de genealogías?",
+   "explicacion": "Así lo dispuso el gobernador.",
+   "verificar": [
+    {
+     "ref": "2:63",
+     "contiene": [
+      "hasta que hubiese sacerdote para consultar con Urim y Tumim"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "con urim y tumim",
+    "urim y tumim",
+    "con el urim y el tumim",
+    "el urim y el tumim",
+    "urim tumim",
+    "con urim y con tumim"
+   ],
+   "mostrar": "Con Urim y Tumim"
+  },
+  {
+   "id": "ESD02-D05",
+   "dif": "dificil",
+   "ref": "Esd 2:64",
+   "pregunta": "¿Cuántos formaban toda la congregación que volvió del cautiverio, sin contar siervos y siervas?",
+   "explicacion": "Los siervos y siervas se cuentan aparte.",
+   "verificar": [
+    {
+     "ref": "2:64",
+     "contiene": [
+      "era de cuarenta y dos mil trescientos sesenta"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cuarenta y dos mil trescientos sesenta",
+    "Veintidós mil doscientos setenta y tres",
+    "Treinta y dos mil quinientos",
+    "Sesenta mil quinientos treinta"
+   ]
+  },
+  {
+   "id": "ESD02-D06",
+   "dif": "dificil",
+   "ref": "Esd 2:65",
+   "pregunta": "¿Cuántos siervos y siervas tenían los que volvieron del cautiverio?",
+   "explicacion": "No entran en el total de la congregación.",
+   "verificar": [
+    {
+     "ref": "2:65",
+     "contiene": [
+      "los cuales eran siete mil trescientos treinta y siete"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Siete mil trescientos treinta y siete",
+    "Dos mil seiscientos treinta",
+    "Cuatro mil ochocientos diecisiete",
+    "Nueve mil quinientos cuarenta"
+   ]
+  },
+  {
+   "id": "ESD02-D07",
+   "dif": "dificil",
+   "ref": "Esd 2:66",
+   "pregunta": "¿Cuántos caballos tenían los que volvieron del cautiverio?",
+   "explicacion": "También se cuentan sus mulas.",
+   "verificar": [
+    {
+     "ref": "2:66",
+     "contiene": [
+      "Sus caballos eran setecientos treinta y seis"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Setecientos treinta y seis",
+    "Ciento cincuenta y ocho",
+    "Trescientos ochenta y uno",
+    "Novecientos doce"
+   ]
+  },
+  {
+   "id": "ESD02-D08",
+   "dif": "dificil",
+   "ref": "Esd 2:67",
+   "pregunta": "¿Cuántos camellos tenían los que volvieron del cautiverio?",
+   "explicacion": "Se cuentan junto a los demás animales.",
+   "verificar": [
+    {
+     "ref": "2:67",
+     "contiene": [
+      "sus camellos, cuatrocientos treinta y cinco"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cuatrocientos treinta y cinco",
+    "Ciento sesenta y cuatro",
+    "Seiscientos noventa y uno",
+    "Ochocientos doce"
+   ]
+  },
+  {
+   "id": "ESD02-D09",
+   "dif": "dificil",
+   "ref": "Esd 2:69",
+   "pregunta": "¿Cuántas dracmas de oro dieron para la obra los jefes que ofrendaron al volver a Jerusalén?",
+   "explicacion": "La plata se contó en libras.",
+   "verificar": [
+    {
+     "ref": "2:69",
+     "contiene": [
+      "sesenta y un mil dracmas de oro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sesenta y un mil",
+    "Doce mil",
+    "Veintisiete mil",
+    "Cuarenta y ocho mil"
+   ]
+  },
+  {
+   "id": "ESD02-D10",
+   "dif": "dificil",
+   "ref": "Esd 2:69",
+   "pregunta": "¿Cuántas túnicas sacerdotales dieron para la obra los jefes que ofrendaron al volver a Jerusalén?",
+   "explicacion": "También dieron oro y plata.",
+   "verificar": [
+    {
+     "ref": "2:69",
+     "contiene": [
+      "y cien túnicas sacerdotales"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cien",
+    "100",
+    "cien tunicas"
+   ],
+   "mostrar": "Cien"
+  }
+ ]
+}

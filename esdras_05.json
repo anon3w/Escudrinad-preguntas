@@ -1,0 +1,542 @@
+{
+ "libro": "Esdras",
+ "nivel": "Esdras 5",
+ "titulo": "Una carta para el rey",
+ "capitulos": [
+  5
+ ],
+ "preguntas": [
+  {
+   "id": "ESD05-F01",
+   "dif": "facil",
+   "ref": "Esd 5:1",
+   "pregunta": "¿Qué dos profetas profetizaron a los judíos de Judá y de Jerusalén antes de que se volviera a edificar la casa de Dios?",
+   "explicacion": "Hablaron en el nombre del Dios de Israel.",
+   "verificar": [
+    {
+     "ref": "5:1",
+     "contiene": [
+      "Profetizaron Hageo y Zacarías hijo de Iddo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "hageo zacarias",
+    "hageo y zacarias"
+   ],
+   "mostrar": "Hageo y Zacarías",
+   "conjunto": true
+  },
+  {
+   "id": "ESD05-F02",
+   "dif": "facil",
+   "ref": "Esd 5:2",
+   "pregunta": "¿Quién se levantó junto a Jesúa para comenzar a reedificar la casa de Dios?",
+   "explicacion": "Era hijo de Salatiel.",
+   "verificar": [
+    {
+     "ref": "5:2",
+     "contiene": [
+      "se levantaron Zorobabel hijo de Salatiel y Jesúa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Zorobabel",
+    "Esdras",
+    "Nehemías",
+    "Mardoqueo"
+   ]
+  },
+  {
+   "id": "ESD05-F03",
+   "dif": "facil",
+   "ref": "Esd 5:2",
+   "pregunta": "¿Qué hacían los profetas de Dios mientras se comenzaba a reedificar la casa de Dios?",
+   "explicacion": "Estaban con ellos en la obra.",
+   "verificar": [
+    {
+     "ref": "5:2",
+     "contiene": [
+      "y con ellos los profetas de Dios que les ayudaban"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Les ayudaban",
+    "Les reprendían",
+    "Oraban en el monte",
+    "Escribían al rey"
+   ]
+  },
+  {
+   "id": "ESD05-F04",
+   "dif": "facil",
+   "ref": "Esd 5:3",
+   "pregunta": "¿Qué cargo tenía Tatnai, el que fue a pedir cuentas a los que edificaban el templo?",
+   "explicacion": "Vino con Setar-boznai y sus compañeros.",
+   "verificar": [
+    {
+     "ref": "5:3",
+     "contiene": [
+      "vino a ellos Tatnai gobernador del otro lado del río"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Gobernador del otro lado del río",
+    "Jefe de la guardia de Babilonia",
+    "Tesorero de la provincia de Media",
+    "Escriba del palacio del rey"
+   ]
+  },
+  {
+   "id": "ESD05-F05",
+   "dif": "facil",
+   "ref": "Esd 5:3",
+   "pregunta": "¿Qué preguntaron Tatnai y Setar-boznai a los judíos que reedificaban el templo?",
+   "explicacion": "Les hablaron de la casa y también de los muros.",
+   "verificar": [
+    {
+     "ref": "5:3",
+     "contiene": [
+      "¿Quién os ha dado orden para edificar esta casa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Quién les había dado orden de edificar",
+    "Cuánto les había costado la obra",
+    "Cuándo pensaban terminar la obra",
+    "De dónde habían traído las piedras"
+   ]
+  },
+  {
+   "id": "ESD05-F06",
+   "dif": "facil",
+   "ref": "Esd 5:5",
+   "pregunta": "Cuando Tatnai pidió explicaciones por la obra del templo, ¿sobre quiénes estaban los ojos de Dios?",
+   "explicacion": "No les hicieron cesar la obra.",
+   "verificar": [
+    {
+     "ref": "5:5",
+     "contiene": [
+      "los ojos de Dios estaban sobre los ancianos de los judíos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sobre los ancianos de los judíos",
+    "Sobre los sacerdotes y levitas",
+    "Sobre los mensajeros del rey",
+    "Sobre los cantores del templo"
+   ]
+  },
+  {
+   "id": "ESD05-F07",
+   "dif": "facil",
+   "ref": "Esd 5:6",
+   "pregunta": "¿A qué rey enviaron Tatnai y sus compañeros una carta sobre la obra del templo?",
+   "explicacion": "La enviaron con Setar-boznai y los demás gobernadores.",
+   "verificar": [
+    {
+     "ref": "5:6",
+     "contiene": [
+      "enviaron al rey Darío"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "dario",
+    "a dario",
+    "al rey dario",
+    "rey dario"
+   ],
+   "mostrar": "Darío"
+  },
+  {
+   "id": "ESD05-F08",
+   "dif": "facil",
+   "ref": "Esd 5:11",
+   "pregunta": "Según los ancianos de los judíos, ¿quién había edificado y terminado el templo muchos años antes?",
+   "explicacion": "Ellos reedificaban aquella misma casa.",
+   "verificar": [
+    {
+     "ref": "5:11",
+     "contiene": [
+      "la cual edificó y terminó el gran rey de Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un gran rey de Israel",
+    "Un profeta de Judá",
+    "Un sacerdote de Aarón",
+    "Un juez de Israel"
+   ]
+  },
+  {
+   "id": "ESD05-F09",
+   "dif": "facil",
+   "ref": "Esd 5:12",
+   "pregunta": "Según los ancianos de los judíos, ¿por qué entregó Dios a sus padres en mano del rey de Babilonia?",
+   "explicacion": "El pueblo fue llevado cautivo.",
+   "verificar": [
+    {
+     "ref": "5:12",
+     "contiene": [
+      "nuestros padres provocaron a ira al Dios de los cielos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque le provocaron a ira",
+    "Porque no terminaron el templo",
+    "Porque pidieron ayuda a Egipto",
+    "Porque se negaron a pelear"
+   ]
+  },
+  {
+   "id": "ESD05-F10",
+   "dif": "facil",
+   "ref": "Esd 5:12",
+   "pregunta": "Según los ancianos de los judíos, ¿qué rey destruyó la casa de Dios y llevó cautivo al pueblo?",
+   "explicacion": "Dios había entregado a sus padres en mano de él.",
+   "verificar": [
+    {
+     "ref": "5:12",
+     "contiene": [
+      "en mano de Nabucodonosor rey de Babilonia, caldeo, el cual destruyó esta casa"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "nabucodonosor",
+    "el rey nabucodonosor",
+    "rey nabucodonosor"
+   ],
+   "mostrar": "Nabucodonosor"
+  },
+  {
+   "id": "ESD05-F11",
+   "dif": "facil",
+   "ref": "Esd 5:13",
+   "pregunta": "Según dijeron los ancianos de los judíos a Tatnai, ¿qué rey había dado orden de reedificar la casa de Dios?",
+   "explicacion": "Así respondieron a la pregunta de Tatnai.",
+   "verificar": [
+    {
+     "ref": "5:13",
+     "contiene": [
+      "el mismo rey Ciro dio orden para que esta casa de Dios fuese reedificada"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ciro",
+    "el rey ciro",
+    "rey ciro"
+   ],
+   "mostrar": "Ciro"
+  },
+  {
+   "id": "ESD05-F12",
+   "dif": "facil",
+   "ref": "Esd 5:14",
+   "pregunta": "¿De qué eran los utensilios de la casa de Dios que habían sido llevados a Babilonia, según los ancianos?",
+   "explicacion": "Después fueron sacados de Babilonia.",
+   "verificar": [
+    {
+     "ref": "5:14",
+     "contiene": [
+      "los utensilios de oro y de plata de la casa de Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De oro y de plata",
+    "De bronce y de hierro",
+    "De plata y de bronce",
+    "De oro y de marfil"
+   ]
+  },
+  {
+   "id": "ESD05-F13",
+   "dif": "facil",
+   "ref": "Esd 5:16",
+   "pregunta": "¿Qué puso en Jerusalén el hombre que recibió del rey los utensilios del templo?",
+   "explicacion": "Desde entonces se edificaba la casa.",
+   "verificar": [
+    {
+     "ref": "5:16",
+     "contiene": [
+      "vino y puso los cimientos de la casa de Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los cimientos de la casa de Dios",
+    "Las puertas de la ciudad",
+    "Las cortinas de la casa de Dios",
+    "Las torres de la ciudad"
+   ]
+  },
+  {
+   "id": "ESD05-D01",
+   "dif": "dificil",
+   "ref": "Esd 5:7",
+   "pregunta": "¿Qué saludo abría la carta que Tatnai envió al rey sobre la obra del templo?",
+   "explicacion": "Después le informaba de la obra.",
+   "verificar": [
+    {
+     "ref": "5:7",
+     "contiene": [
+      "Al rey Darío toda paz"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Toda paz",
+    "Larga vida",
+    "Gran gozo",
+    "Buena salud"
+   ]
+  },
+  {
+   "id": "ESD05-D02",
+   "dif": "dificil",
+   "ref": "Esd 5:8",
+   "pregunta": "Según la carta de Tatnai, ¿con qué se edificaba la casa de Dios?",
+   "explicacion": "Tatnai contó al rey lo que había visto.",
+   "verificar": [
+    {
+     "ref": "5:8",
+     "contiene": [
+      "la cual se edifica con piedras grandes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con piedras grandes",
+    "Con ladrillos cocidos",
+    "Con bloques de mármol",
+    "Con barro y paja"
+   ]
+  },
+  {
+   "id": "ESD05-D03",
+   "dif": "dificil",
+   "ref": "Esd 5:8",
+   "pregunta": "Según la carta de Tatnai, ¿qué estaba ya puesto en las paredes de la casa de Dios?",
+   "explicacion": "La obra prosperaba.",
+   "verificar": [
+    {
+     "ref": "5:8",
+     "contiene": [
+      "ya los maderos están puestos en las paredes"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "los maderos",
+    "maderos",
+    "madera",
+    "la madera",
+    "maderas",
+    "las maderas"
+   ],
+   "mostrar": "Los maderos"
+  },
+  {
+   "id": "ESD05-D04",
+   "dif": "dificil",
+   "ref": "Esd 5:8",
+   "pregunta": "Según contó Tatnai al rey, ¿cómo se hacía la obra del templo?",
+   "explicacion": "También dijo que prosperaba.",
+   "verificar": [
+    {
+     "ref": "5:8",
+     "contiene": [
+      "la obra se hace de prisa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De prisa",
+    "En secreto",
+    "Con desorden",
+    "De noche"
+   ]
+  },
+  {
+   "id": "ESD05-D05",
+   "dif": "dificil",
+   "ref": "Esd 5:10",
+   "pregunta": "¿Para qué pidió Tatnai los nombres de los que estaban a la cabeza de la obra del templo?",
+   "explicacion": "Así lo explicó en su carta.",
+   "verificar": [
+    {
+     "ref": "5:10",
+     "contiene": [
+      "les preguntamos sus nombres para hacértelo saber, para escribirte los nombres"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para hacérselos saber al rey",
+    "Para cobrarles el tributo",
+    "Para llevarlos a la cárcel",
+    "Para pagarles su trabajo"
+   ]
+  },
+  {
+   "id": "ESD05-D06",
+   "dif": "dificil",
+   "ref": "Esd 5:11",
+   "pregunta": "¿Cómo se presentaron los ancianos de los judíos cuando Tatnai les preguntó por la obra?",
+   "explicacion": "Añadieron que reedificaban una casa antigua.",
+   "verificar": [
+    {
+     "ref": "5:11",
+     "contiene": [
+      "Nosotros somos siervos del Dios del cielo y de la tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como siervos del Dios del cielo y de la tierra",
+    "Como siervos del gran rey de Babilonia",
+    "Como hijos de los profetas de Israel",
+    "Como descendientes de los reyes de Judá"
+   ]
+  },
+  {
+   "id": "ESD05-D07",
+   "dif": "dificil",
+   "ref": "Esd 5:12",
+   "pregunta": "Según los ancianos de los judíos, ¿de qué pueblo era el rey que destruyó la casa de Dios?",
+   "explicacion": "Reinaba en Babilonia.",
+   "verificar": [
+    {
+     "ref": "5:12",
+     "contiene": [
+      "rey de Babilonia, caldeo, el cual destruyó esta casa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Caldeo",
+    "Persa",
+    "Medo",
+    "Asirio"
+   ]
+  },
+  {
+   "id": "ESD05-D08",
+   "dif": "dificil",
+   "ref": "Esd 5:14",
+   "pregunta": "¿En qué lugar de Babilonia estaban los utensilios de la casa de Dios cuando el rey mandó sacarlos?",
+   "explicacion": "Los habían llevado allí desde Jerusalén.",
+   "verificar": [
+    {
+     "ref": "5:14",
+     "contiene": [
+      "los sacó del templo de Babilonia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el templo",
+    "En el palacio real",
+    "En la casa de un príncipe",
+    "En la fortaleza"
+   ]
+  },
+  {
+   "id": "ESD05-D09",
+   "dif": "dificil",
+   "ref": "Esd 5:14",
+   "pregunta": "¿Qué cargo había dado el rey al hombre a quien entregó los utensilios para llevarlos a Jerusalén?",
+   "explicacion": "Recibió la orden de llevarlos al templo.",
+   "verificar": [
+    {
+     "ref": "5:14",
+     "contiene": [
+      "a quien había puesto por gobernador"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Gobernador",
+    "Tesorero",
+    "Copero",
+    "Escriba"
+   ]
+  },
+  {
+   "id": "ESD05-D10",
+   "dif": "dificil",
+   "ref": "Esd 5:17",
+   "pregunta": "¿Dónde propuso Tatnai que se buscara la orden de reedificar el templo?",
+   "explicacion": "Quería confirmar lo dicho por los ancianos.",
+   "verificar": [
+    {
+     "ref": "5:17",
+     "contiene": [
+      "búsquese en la casa de los tesoros del rey"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En la casa de los tesoros del rey",
+    "En el templo de Jerusalén",
+    "En la casa de los ancianos",
+    "En el palacio de Susa"
+   ]
+  },
+  {
+   "id": "ESD05-D11",
+   "dif": "dificil",
+   "ref": "Esd 5:17",
+   "pregunta": "¿Qué pidió Tatnai que se les enviara como respuesta a su carta sobre el templo?",
+   "explicacion": "Con esa petición termina la carta.",
+   "verificar": [
+    {
+     "ref": "5:17",
+     "contiene": [
+      "se nos envíe a decir la voluntad del rey sobre esto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La voluntad del rey sobre el asunto",
+    "Soldados para detener la obra",
+    "Maestros para revisar la obra",
+    "La lista de los cautivos"
+   ]
+  }
+ ]
+}

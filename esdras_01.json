@@ -1,0 +1,547 @@
+{
+ "libro": "Esdras",
+ "nivel": "Esdras 1",
+ "titulo": "El pregón de Ciro",
+ "capitulos": [
+  1
+ ],
+ "preguntas": [
+  {
+   "id": "ESD01-F01",
+   "dif": "facil",
+   "ref": "Esd 1:1",
+   "pregunta": "¿De qué país era rey Ciro?",
+   "explicacion": "Su pregón llegó a todo su reino.",
+   "verificar": [
+    {
+     "ref": "1:1",
+     "contiene": [
+      "En el primer año de Ciro rey de Persia"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "persia",
+    "de persia"
+   ],
+   "mostrar": "Persia"
+  },
+  {
+   "id": "ESD01-F02",
+   "dif": "facil",
+   "ref": "Esd 1:1",
+   "pregunta": "¿Por boca de qué profeta había hablado Jehová la palabra que se cumplió en tiempos de Ciro?",
+   "explicacion": "Ciro hizo entonces su pregón por todo el reino.",
+   "verificar": [
+    {
+     "ref": "1:1",
+     "contiene": [
+      "para que se cumpliese la palabra de Jehová por boca de Jeremías"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jeremias",
+    "por jeremias",
+    "el profeta jeremias",
+    "profeta jeremias"
+   ],
+   "mostrar": "Jeremías"
+  },
+  {
+   "id": "ESD01-F03",
+   "dif": "facil",
+   "ref": "Esd 1:2",
+   "pregunta": "¿Qué dijo Ciro que le había mandado Jehová?",
+   "explicacion": "Así lo hizo saber el rey en su pregón.",
+   "verificar": [
+    {
+     "ref": "1:2",
+     "contiene": [
+      "me ha mandado que le edifique casa en Jerusalén"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que le edificase casa",
+    "Que le ofreciese holocaustos",
+    "Que le consagrase sacerdotes",
+    "Que le celebrase fiesta"
+   ]
+  },
+  {
+   "id": "ESD01-F04",
+   "dif": "facil",
+   "ref": "Esd 1:3",
+   "pregunta": "¿Quiénes podían subir a Jerusalén, según el pregón de Ciro?",
+   "explicacion": "El rey no puso más condición que esa.",
+   "verificar": [
+    {
+     "ref": "1:3",
+     "contiene": [
+      "Quien haya entre vosotros de su pueblo, sea Dios con él, y suba a Jerusalén"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los que fuesen del pueblo de Jehová",
+    "Los que tuviesen plata y ganados",
+    "Los que hubiesen servido al rey",
+    "Los que fuesen mayores de veinte años"
+   ]
+  },
+  {
+   "id": "ESD01-F05",
+   "dif": "facil",
+   "ref": "Esd 1:5",
+   "pregunta": "Tras el pregón de Ciro se levantaron los jefes de las casas paternas de Judá y ¿de qué otra tribu?",
+   "explicacion": "También se levantaron otros para subir con ellos.",
+   "verificar": [
+    {
+     "ref": "1:5",
+     "contiene": [
+      "los jefes de las casas paternas de Judá y de Benjamín"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "benjamin",
+    "de benjamin",
+    "la de benjamin",
+    "la tribu de benjamin"
+   ],
+   "mostrar": "Benjamín"
+  },
+  {
+   "id": "ESD01-F06",
+   "dif": "facil",
+   "ref": "Esd 1:5",
+   "pregunta": "¿Qué hizo Dios en los que se levantaron para subir a Jerusalén en tiempos de Ciro?",
+   "explicacion": "Entre ellos había jefes de casas paternas.",
+   "verificar": [
+    {
+     "ref": "1:5",
+     "contiene": [
+      "todos aquellos cuyo espíritu despertó Dios para subir"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Despertó su espíritu",
+    "Les habló en sueños",
+    "Les envió un ángel",
+    "Les mostró una señal"
+   ]
+  },
+  {
+   "id": "ESD01-F07",
+   "dif": "facil",
+   "ref": "Esd 1:6",
+   "pregunta": "¿Con qué ayudaron sus vecinos a los que subían a Jerusalén en tiempos de Ciro?",
+   "explicacion": "También les dieron cosas preciosas.",
+   "verificar": [
+    {
+     "ref": "1:6",
+     "contiene": [
+      "les ayudaron con plata y oro, con bienes y ganado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con plata, oro, bienes y ganado",
+    "Con armas, carros y caballos",
+    "Con madera, piedra y hierro",
+    "Con trigo, vino y aceite"
+   ]
+  },
+  {
+   "id": "ESD01-F08",
+   "dif": "facil",
+   "ref": "Esd 1:7",
+   "pregunta": "¿Quién había sacado de Jerusalén los utensilios de la casa de Jehová que Ciro devolvió?",
+   "explicacion": "Ciro los sacó de donde estaban guardados.",
+   "verificar": [
+    {
+     "ref": "1:7",
+     "contiene": [
+      "que Nabucodonosor había sacado de Jerusalén"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "nabucodonosor",
+    "el rey nabucodonosor",
+    "rey nabucodonosor"
+   ],
+   "mostrar": "Nabucodonosor"
+  },
+  {
+   "id": "ESD01-F09",
+   "dif": "facil",
+   "ref": "Esd 1:7",
+   "pregunta": "¿Dónde había puesto los utensilios de la casa de Jehová el rey que los sacó de Jerusalén?",
+   "explicacion": "De allí los sacó el rey Ciro.",
+   "verificar": [
+    {
+     "ref": "1:7",
+     "contiene": [
+      "y los había puesto en la casa de sus dioses"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En la casa de sus dioses",
+    "En la casa de su tesorero",
+    "En el palacio de su hijo",
+    "En el sepulcro de sus padres"
+   ]
+  },
+  {
+   "id": "ESD01-F10",
+   "dif": "facil",
+   "ref": "Esd 1:8",
+   "pregunta": "¿A quién fueron entregados por cuenta los utensilios de la casa de Jehová que sacó Ciro?",
+   "explicacion": "Era príncipe de Judá.",
+   "verificar": [
+    {
+     "ref": "1:8",
+     "contiene": [
+      "el cual los dio por cuenta a Sesbasar príncipe de Judá"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sesbasar",
+    "Nehemías",
+    "Mardoqueo",
+    "Joacim"
+   ]
+  },
+  {
+   "id": "ESD01-F11",
+   "dif": "facil",
+   "ref": "Esd 1:11",
+   "pregunta": "¿De qué cautiverio subieron a Jerusalén los que llevaban los utensilios devueltos por Ciro?",
+   "explicacion": "Los utensilios viajaron con ellos.",
+   "verificar": [
+    {
+     "ref": "1:11",
+     "contiene": [
+      "los que subieron del cautiverio de Babilonia a Jerusalén"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "babilonia",
+    "de babilonia",
+    "el de babilonia",
+    "del de babilonia"
+   ],
+   "mostrar": "Babilonia"
+  },
+  {
+   "id": "ESD01-D01",
+   "dif": "dificil",
+   "ref": "Esd 1:1",
+   "pregunta": "¿En qué año de su reinado hizo Ciro el pregón sobre la casa de Jehová?",
+   "explicacion": "El mensaje llegó a todo su reino.",
+   "verificar": [
+    {
+     "ref": "1:1",
+     "contiene": [
+      "En el primer año de Ciro rey de Persia"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "primero",
+    "el primero",
+    "en el primero",
+    "primer ano",
+    "el primer ano",
+    "en el primer ano",
+    "1",
+    "ano 1",
+    "ano primero"
+   ],
+   "mostrar": "En el primero"
+  },
+  {
+   "id": "ESD01-D02",
+   "dif": "dificil",
+   "ref": "Esd 1:1",
+   "pregunta": "¿De qué forma hizo llegar Ciro su mensaje a todo su reino?",
+   "explicacion": "Lo hizo pregonar por todo el reino.",
+   "verificar": [
+    {
+     "ref": "1:1",
+     "contiene": [
+      "el cual hizo pregonar de palabra y también por escrito por todo su reino"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De palabra y por escrito",
+    "Con trompetas y banderas",
+    "Por medio de los levitas",
+    "Con sueños y señales"
+   ]
+  },
+  {
+   "id": "ESD01-D03",
+   "dif": "dificil",
+   "ref": "Esd 1:2",
+   "pregunta": "¿Qué dijo Ciro que le había dado Jehová?",
+   "explicacion": "Ciro lo declaró al comienzo de su pregón.",
+   "verificar": [
+    {
+     "ref": "1:2",
+     "contiene": [
+      "me ha dado todos los reinos de la tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Todos los reinos de la tierra",
+    "Toda la sabiduría de los magos",
+    "La victoria sobre Egipto",
+    "Una vida larga y tranquila"
+   ]
+  },
+  {
+   "id": "ESD01-D04",
+   "dif": "dificil",
+   "ref": "Esd 1:2",
+   "pregunta": "¿Cómo llamó Ciro a Jehová al comenzar su pregón?",
+   "explicacion": "Después lo llamó también Dios de Israel.",
+   "verificar": [
+    {
+     "ref": "1:2",
+     "contiene": [
+      "Jehová el Dios de los cielos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El Dios de los cielos",
+    "El Dios de los ejércitos",
+    "El Dios de Abraham",
+    "El Dios de los montes"
+   ]
+  },
+  {
+   "id": "ESD01-D05",
+   "dif": "dificil",
+   "ref": "Esd 1:3",
+   "pregunta": "¿Qué deseó Ciro para quien subiera a Jerusalén?",
+   "explicacion": "Lo dijo al invitarlo a subir.",
+   "verificar": [
+    {
+     "ref": "1:3",
+     "contiene": [
+      "sea Dios con él, y suba a Jerusalén"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que Dios fuese con él",
+    "Que hallase gracia ante los reyes",
+    "Que viviese muchos años",
+    "Que volviese pronto a su casa"
+   ]
+  },
+  {
+   "id": "ESD01-D06",
+   "dif": "dificil",
+   "ref": "Esd 1:4",
+   "pregunta": "¿Quiénes debían ayudar a todo el que hubiera quedado, según el pregón de Ciro?",
+   "explicacion": "El rey lo ordenó para cualquier lugar.",
+   "verificar": [
+    {
+     "ref": "1:4",
+     "contiene": [
+      "ayúdenle los hombres de su lugar con plata, oro, bienes y ganados"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los hombres del lugar donde morase",
+    "Los gobernadores de cada provincia",
+    "Los tesoreros del palacio del rey",
+    "Los mercaderes de Tiro y de Sidón"
+   ]
+  },
+  {
+   "id": "ESD01-D07",
+   "dif": "dificil",
+   "ref": "Esd 1:4",
+   "pregunta": "Según el pregón de Ciro, ¿qué se daría para la casa de Dios, aparte de la ayuda a quienes hubieran quedado?",
+   "explicacion": "No se fijó en el pregón una cantidad.",
+   "verificar": [
+    {
+     "ref": "1:4",
+     "contiene": [
+      "además de ofrendas voluntarias para la casa de Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ofrendas voluntarias",
+    "Vestiduras sacerdotales",
+    "Piedras labradas",
+    "Panes sin levadura"
+   ]
+  },
+  {
+   "id": "ESD01-D08",
+   "dif": "dificil",
+   "ref": "Esd 1:5",
+   "pregunta": "Además de los jefes de las casas paternas, ¿qué dos grupos se levantaron para subir tras el pregón de Ciro?",
+   "explicacion": "Subían para edificar la casa de Jehová.",
+   "verificar": [
+    {
+     "ref": "1:5",
+     "contiene": [
+      "y los sacerdotes y levitas, todos aquellos cuyo espíritu despertó Dios"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sacerdotes levitas",
+    "sacerdotes y levitas",
+    "los sacerdotes y levitas",
+    "los sacerdotes y los levitas"
+   ],
+   "mostrar": "Sacerdotes y levitas",
+   "conjunto": true
+  },
+  {
+   "id": "ESD01-D09",
+   "dif": "dificil",
+   "ref": "Esd 1:8",
+   "pregunta": "¿Qué cargo tenía Mitrídates, por cuya mano sacó Ciro los utensilios de la casa de Jehová?",
+   "explicacion": "Él los entregó contados.",
+   "verificar": [
+    {
+     "ref": "1:8",
+     "contiene": [
+      "por mano de Mitrídates tesorero"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tesorero",
+    "Copero",
+    "Escriba",
+    "Canciller"
+   ]
+  },
+  {
+   "id": "ESD01-D10",
+   "dif": "dificil",
+   "ref": "Esd 1:9",
+   "pregunta": "¿Cuántos cuchillos había entre los utensilios de la casa de Jehová que sacó Ciro?",
+   "explicacion": "Figuran en la cuenta junto a los tazones.",
+   "verificar": [
+    {
+     "ref": "1:9",
+     "contiene": [
+      "mil tazones de plata, veintinueve cuchillos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "veintinueve",
+    "29"
+   ],
+   "mostrar": "Veintinueve"
+  },
+  {
+   "id": "ESD01-D11",
+   "dif": "dificil",
+   "ref": "Esd 1:9",
+   "pregunta": "¿Cuántos tazones de plata había entre los utensilios de la casa de Jehová que sacó Ciro?",
+   "explicacion": "Los tazones de oro eran muchos menos.",
+   "verificar": [
+    {
+     "ref": "1:9",
+     "contiene": [
+      "treinta tazones de oro, mil tazones de plata"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Mil",
+    "Treinta",
+    "Cien",
+    "Quinientos"
+   ]
+  },
+  {
+   "id": "ESD01-D12",
+   "dif": "dificil",
+   "ref": "Esd 1:10",
+   "pregunta": "¿Cuántas tazas de plata había entre los utensilios de la casa de Jehová que sacó Ciro?",
+   "explicacion": "Se cuentan aparte de las tazas de oro.",
+   "verificar": [
+    {
+     "ref": "1:10",
+     "contiene": [
+      "otras cuatrocientas diez tazas de plata"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cuatrocientas diez",
+    "Doscientas cuarenta",
+    "Trescientas dieciocho",
+    "Seiscientas sesenta"
+   ]
+  },
+  {
+   "id": "ESD01-D13",
+   "dif": "dificil",
+   "ref": "Esd 1:11",
+   "pregunta": "¿Cuántos eran en total los utensilios de oro y de plata devueltos por Ciro?",
+   "explicacion": "Todos fueron llevados a Jerusalén.",
+   "verificar": [
+    {
+     "ref": "1:11",
+     "contiene": [
+      "Todos los utensilios de oro y de plata eran cinco mil cuatrocientos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cinco mil cuatrocientos",
+    "Dos mil quinientos",
+    "Tres mil setecientos",
+    "Siete mil doscientos"
+   ]
+  }
+ ]
+}

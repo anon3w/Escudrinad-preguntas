@@ -1,0 +1,764 @@
+{
+ "libro": "Esdras",
+ "nivel": "Esdras 6",
+ "titulo": "La casa de Dios, terminada",
+ "capitulos": [
+  6
+ ],
+ "preguntas": [
+  {
+   "id": "ESD06-F01",
+   "dif": "facil",
+   "ref": "Esd 6:3",
+   "pregunta": "Según la orden de Ciro hallada en un libro, ¿para qué debía reedificarse la casa de Dios?",
+   "explicacion": "La orden daba también sus medidas.",
+   "verificar": [
+    {
+     "ref": "6:3",
+     "contiene": [
+      "fuese la casa reedificada como lugar para ofrecer sacrificios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como lugar para ofrecer sacrificios",
+    "Como lugar para guardar tesoros",
+    "Como lugar para juzgar al pueblo",
+    "Como lugar para recibir a los reyes"
+   ]
+  },
+  {
+   "id": "ESD06-F02",
+   "dif": "facil",
+   "ref": "Esd 6:4",
+   "pregunta": "Según la orden de Ciro, ¿quién debía pagar el gasto de la casa de Dios?",
+   "explicacion": "Así constaba en el libro hallado.",
+   "verificar": [
+    {
+     "ref": "6:4",
+     "contiene": [
+      "que el gasto sea pagado por el tesoro del rey"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El tesoro del rey",
+    "Los ancianos de los judíos",
+    "Los sacerdotes de Jerusalén",
+    "Las tribus de Israel"
+   ]
+  },
+  {
+   "id": "ESD06-F03",
+   "dif": "facil",
+   "ref": "Esd 6:6",
+   "pregunta": "¿Qué ordenó Darío a Tatnai y a sus compañeros respecto al lugar donde se edificaba la casa de Dios?",
+   "explicacion": "Debían dejar que se hiciera la obra.",
+   "verificar": [
+    {
+     "ref": "6:6",
+     "contiene": [
+      "los gobernadores que estáis al otro lado del río, alejaos de allí"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que se alejaran de allí",
+    "Que lo vigilaran de noche",
+    "Que lo cercaran con un muro",
+    "Que pusieran allí su campamento"
+   ]
+  },
+  {
+   "id": "ESD06-F04",
+   "dif": "facil",
+   "ref": "Esd 6:9",
+   "pregunta": "¿Cada cuánto mandó Darío entregar lo necesario para los holocaustos del templo?",
+   "explicacion": "Debía darse sin obstáculo alguno.",
+   "verificar": [
+    {
+     "ref": "6:9",
+     "contiene": [
+      "les sea dado día por día sin obstáculo alguno"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Día por día",
+    "Cada día de reposo",
+    "Cada luna nueva",
+    "Una vez al año"
+   ]
+  },
+  {
+   "id": "ESD06-F05",
+   "dif": "facil",
+   "ref": "Esd 6:10",
+   "pregunta": "Según el decreto de Darío sobre el templo, ¿por qué debía orarse al Dios del cielo?",
+   "explicacion": "Lo dijo al mandar entregar las ofrendas.",
+   "verificar": [
+    {
+     "ref": "6:10",
+     "contiene": [
+      "oren por la vida del rey y por sus hijos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por la vida del rey y por sus hijos",
+    "Por la victoria de sus ejércitos",
+    "Por la lluvia y por las cosechas",
+    "Por los gobernadores de las provincias"
+   ]
+  },
+  {
+   "id": "ESD06-F06",
+   "dif": "facil",
+   "ref": "Esd 6:11",
+   "pregunta": "¿Qué se arrancaría de la casa de quien alterara el decreto de Darío sobre el templo?",
+   "explicacion": "Sería colgado en él.",
+   "verificar": [
+    {
+     "ref": "6:11",
+     "contiene": [
+      "se le arranque un madero de su casa"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "un madero",
+    "madero",
+    "el madero"
+   ],
+   "mostrar": "Un madero"
+  },
+  {
+   "id": "ESD06-F07",
+   "dif": "facil",
+   "ref": "Esd 6:13",
+   "pregunta": "¿Qué hicieron Tatnai y Setar-boznai al recibir el decreto de Darío sobre el templo?",
+   "explicacion": "Sus compañeros hicieron lo mismo.",
+   "verificar": [
+    {
+     "ref": "6:13",
+     "contiene": [
+      "hicieron puntualmente según el rey Darío había ordenado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo cumplieron puntualmente",
+    "Lo cumplieron solo en parte",
+    "Pidieron al rey que lo cambiara",
+    "Lo ocultaron a los judíos"
+   ]
+  },
+  {
+   "id": "ESD06-F08",
+   "dif": "facil",
+   "ref": "Esd 6:14",
+   "pregunta": "¿Qué rey de Persia se nombra, junto con Ciro y Darío, entre los que mandaron edificar la casa de Dios?",
+   "explicacion": "La obra se hizo también por orden del Dios de Israel.",
+   "verificar": [
+    {
+     "ref": "6:14",
+     "contiene": [
+      "por mandato de Ciro, de Darío, y de Artajerjes rey de Persia"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "artajerjes",
+    "el rey artajerjes",
+    "rey artajerjes"
+   ],
+   "mostrar": "Artajerjes"
+  },
+  {
+   "id": "ESD06-F09",
+   "dif": "facil",
+   "ref": "Esd 6:15",
+   "pregunta": "¿En qué año del reinado de Darío fue terminada la casa de Dios?",
+   "explicacion": "Después celebraron su dedicación.",
+   "verificar": [
+    {
+     "ref": "6:15",
+     "contiene": [
+      "era el sexto año del reinado del rey Darío"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sexto",
+    "el sexto",
+    "en el sexto",
+    "6",
+    "seis",
+    "sexto ano",
+    "el sexto ano",
+    "en el sexto ano",
+    "ano sexto",
+    "ano 6",
+    "6 ano"
+   ],
+   "mostrar": "En el sexto"
+  },
+  {
+   "id": "ESD06-F10",
+   "dif": "facil",
+   "ref": "Esd 6:16",
+   "pregunta": "¿Cómo hicieron los hijos de Israel la dedicación de la casa de Dios en tiempos de Darío?",
+   "explicacion": "Participaron los que habían venido de la cautividad.",
+   "verificar": [
+    {
+     "ref": "6:16",
+     "contiene": [
+      "hicieron la dedicación de esta casa de Dios con gozo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con gozo",
+    "Con llanto",
+    "Con ayuno",
+    "En silencio"
+   ]
+  },
+  {
+   "id": "ESD06-F11",
+   "dif": "facil",
+   "ref": "Esd 6:17",
+   "pregunta": "En la dedicación del templo, ¿conforme a qué número se ofrecieron los animales en expiación por todo Israel?",
+   "explicacion": "La ofrenda representaba a todo Israel.",
+   "verificar": [
+    {
+     "ref": "6:17",
+     "contiene": [
+      "en expiación por todo Israel, conforme al número de las tribus de Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al de las tribus de Israel",
+    "Al de los sacerdotes en turno",
+    "Al de los años de cautividad",
+    "Al de los ancianos del pueblo"
+   ]
+  },
+  {
+   "id": "ESD06-F12",
+   "dif": "facil",
+   "ref": "Esd 6:18",
+   "pregunta": "Tras la dedicación del templo, ¿conforme al libro de quién organizaron el servicio de los sacerdotes y levitas?",
+   "explicacion": "Servirían a Dios en Jerusalén.",
+   "verificar": [
+    {
+     "ref": "6:18",
+     "contiene": [
+      "conforme a lo escrito en el libro de Moisés"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "moises",
+    "de moises",
+    "al de moises",
+    "libro de moises",
+    "el libro de moises",
+    "al libro de moises"
+   ],
+   "mostrar": "De Moisés"
+  },
+  {
+   "id": "ESD06-F13",
+   "dif": "facil",
+   "ref": "Esd 6:19",
+   "pregunta": "Cuando ya estaba dedicada la casa de Dios, ¿qué día del mes primero celebraron la pascua los hijos de la cautividad?",
+   "explicacion": "La celebraron los que habían vuelto.",
+   "verificar": [
+    {
+     "ref": "6:19",
+     "contiene": [
+      "celebraron la pascua a los catorce días del mes primero"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "14",
+    "catorce",
+    "el catorce",
+    "el 14",
+    "dia catorce",
+    "dia 14",
+    "el dia catorce",
+    "el dia 14",
+    "a los catorce dias",
+    "a los 14 dias",
+    "catorce dias",
+    "14 dias"
+   ],
+   "mostrar": "El catorce"
+  },
+  {
+   "id": "ESD06-F14",
+   "dif": "facil",
+   "ref": "Esd 6:20",
+   "pregunta": "¿Quiénes se habían purificado a una y sacrificaron la pascua por los hijos de la cautividad?",
+   "explicacion": "Todos ellos estaban limpios.",
+   "verificar": [
+    {
+     "ref": "6:20",
+     "contiene": [
+      "los sacerdotes y los levitas se habían purificado a una"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los sacerdotes y los levitas",
+    "Los ancianos y los jueces",
+    "Los cantores y los porteros",
+    "Los profetas y los escribas"
+   ]
+  },
+  {
+   "id": "ESD06-F15",
+   "dif": "facil",
+   "ref": "Esd 6:22",
+   "pregunta": "¿Cuántos días celebraron la fiesta de los panes sin levadura los que habían vuelto del cautiverio?",
+   "explicacion": "Lo hicieron con regocijo.",
+   "verificar": [
+    {
+     "ref": "6:22",
+     "contiene": [
+      "la fiesta solemne de los panes sin levadura siete días"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "7",
+    "siete",
+    "siete dias",
+    "7 dias"
+   ],
+   "mostrar": "Siete"
+  },
+  {
+   "id": "ESD06-D01",
+   "dif": "dificil",
+   "ref": "Esd 6:1",
+   "pregunta": "¿Dónde mandó Darío buscar la orden sobre el templo de Jerusalén?",
+   "explicacion": "Allí se guardaban los tesoros, en Babilonia.",
+   "verificar": [
+    {
+     "ref": "6:1",
+     "contiene": [
+      "dio la orden de buscar en la casa de los archivos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En la casa de los archivos",
+    "En la casa de los escribas",
+    "En la casa del gobernador",
+    "En la casa de las armas"
+   ]
+  },
+  {
+   "id": "ESD06-D02",
+   "dif": "dificil",
+   "ref": "Esd 6:2",
+   "pregunta": "¿En qué lugar de la provincia de Media fue hallado el libro con la orden de Ciro?",
+   "explicacion": "Estaba en el palacio.",
+   "verificar": [
+    {
+     "ref": "6:2",
+     "contiene": [
+      "fue hallado en Acmeta, en el palacio que está en la provincia de Media"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En Acmeta",
+    "En Susa",
+    "En Nínive",
+    "En Carquemis"
+   ]
+  },
+  {
+   "id": "ESD06-D03",
+   "dif": "dificil",
+   "ref": "Esd 6:3",
+   "pregunta": "¿Cuántos codos de altura debía tener la casa de Dios, según la orden de Ciro?",
+   "explicacion": "La anchura sería la misma.",
+   "verificar": [
+    {
+     "ref": "6:3",
+     "contiene": [
+      "su altura de sesenta codos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "60",
+    "sesenta",
+    "sesenta codos",
+    "60 codos"
+   ],
+   "mostrar": "Sesenta"
+  },
+  {
+   "id": "ESD06-D04",
+   "dif": "dificil",
+   "ref": "Esd 6:4",
+   "pregunta": "¿Cuántas hileras de piedra debía llevar la casa de Dios, según la orden de Ciro?",
+   "explicacion": "Así lo decía el libro hallado.",
+   "verificar": [
+    {
+     "ref": "6:4",
+     "contiene": [
+      "y tres hileras de piedras grandes"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "3",
+    "tres",
+    "tres hileras",
+    "3 hileras"
+   ],
+   "mostrar": "Tres"
+  },
+  {
+   "id": "ESD06-D05",
+   "dif": "dificil",
+   "ref": "Esd 6:4",
+   "pregunta": "Además de las hileras de piedra, ¿de qué otro material mandó Ciro poner una hilera en la casa de Dios?",
+   "explicacion": "Era una sola hilera.",
+   "verificar": [
+    {
+     "ref": "6:4",
+     "contiene": [
+      "y una de madera nueva"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De madera nueva",
+    "De ladrillo cocido",
+    "De bronce bruñido",
+    "De mármol blanco"
+   ]
+  },
+  {
+   "id": "ESD06-D06",
+   "dif": "dificil",
+   "ref": "Esd 6:7",
+   "pregunta": "¿Quiénes debían reedificar la casa de Dios, según escribió Darío a Tatnai?",
+   "explicacion": "Debía levantarse en su lugar.",
+   "verificar": [
+    {
+     "ref": "6:7",
+     "contiene": [
+      "que el gobernador de los judíos y sus ancianos reedifiquen esa casa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El gobernador de los judíos y sus ancianos",
+    "Los gobernadores del otro lado del río",
+    "Los profetas de Judá y sus discípulos",
+    "Los siervos del rey y sus maestros de obra"
+   ]
+  },
+  {
+   "id": "ESD06-D07",
+   "dif": "dificil",
+   "ref": "Esd 6:8",
+   "pregunta": "¿De qué tributo mandó Darío sacar los gastos para la obra del templo?",
+   "explicacion": "Quería que la obra no cesara.",
+   "verificar": [
+    {
+     "ref": "6:8",
+     "contiene": [
+      "que tiene del tributo del otro lado del río, sean dados puntualmente"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Del tributo del otro lado del río",
+    "Del tributo de la provincia de Media",
+    "Del tributo de la tierra de Egipto",
+    "Del tributo de la ciudad de Babilonia"
+   ]
+  },
+  {
+   "id": "ESD06-D08",
+   "dif": "dificil",
+   "ref": "Esd 6:9",
+   "pregunta": "Según el decreto de Darío, ¿quiénes dirían lo que hacía falta para los holocaustos?",
+   "explicacion": "Se les daría sin obstáculo alguno.",
+   "verificar": [
+    {
+     "ref": "6:9",
+     "contiene": [
+      "conforme a lo que dijeren los sacerdotes que están en Jerusalén"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los sacerdotes de Jerusalén",
+    "Los gobernadores vecinos",
+    "Los profetas de Judá",
+    "Los tesoreros del rey"
+   ]
+  },
+  {
+   "id": "ESD06-D09",
+   "dif": "dificil",
+   "ref": "Esd 6:11",
+   "pregunta": "¿En qué se convertiría la casa de quien alterara el decreto de Darío sobre el templo?",
+   "explicacion": "Era parte del castigo anunciado.",
+   "verificar": [
+    {
+     "ref": "6:11",
+     "contiene": [
+      "su casa sea hecha muladar por esto"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "muladar",
+    "en muladar",
+    "un muladar",
+    "en un muladar"
+   ],
+   "mostrar": "En muladar"
+  },
+  {
+   "id": "ESD06-D10",
+   "dif": "dificil",
+   "ref": "Esd 6:12",
+   "pregunta": "¿Qué pidió Darío que hiciera Dios con el rey o pueblo que intentara cambiar o derribar la casa de Dios?",
+   "explicacion": "Lo dijo al final de su decreto.",
+   "verificar": [
+    {
+     "ref": "6:12",
+     "contiene": [
+      "destruya a todo rey y pueblo que pusiere su mano para cambiar o destruir"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que lo destruyera",
+    "Que lo hiciera cautivo",
+    "Que lo llenara de plagas",
+    "Que lo dejara sin lluvia"
+   ]
+  },
+  {
+   "id": "ESD06-D11",
+   "dif": "dificil",
+   "ref": "Esd 6:15",
+   "pregunta": "¿En qué mes fue terminada la casa de Dios en el reinado de Darío?",
+   "explicacion": "Los ancianos de los judíos prosperaban en la obra.",
+   "verificar": [
+    {
+     "ref": "6:15",
+     "contiene": [
+      "fue terminada el tercer día del mes de Adar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el mes de Adar",
+    "En el mes de Nisán",
+    "En el mes de Quisleu",
+    "En el mes de Elul"
+   ]
+  },
+  {
+   "id": "ESD06-D12",
+   "dif": "dificil",
+   "ref": "Esd 6:15",
+   "pregunta": "¿Qué día del mes fue terminada la casa de Dios en el reinado de Darío?",
+   "explicacion": "Después vino la dedicación.",
+   "verificar": [
+    {
+     "ref": "6:15",
+     "contiene": [
+      "Esta casa fue terminada el tercer día del mes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El tercero",
+    "El primero",
+    "El décimo",
+    "El vigésimo"
+   ]
+  },
+  {
+   "id": "ESD06-D13",
+   "dif": "dificil",
+   "ref": "Esd 6:17",
+   "pregunta": "¿Cuántos becerros se ofrecieron en la dedicación de la casa de Dios en tiempos de Darío?",
+   "explicacion": "También se ofrecieron otros animales.",
+   "verificar": [
+    {
+     "ref": "6:17",
+     "contiene": [
+      "cien becerros"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "100",
+    "cien",
+    "cien becerros",
+    "100 becerros"
+   ],
+   "mostrar": "Cien"
+  },
+  {
+   "id": "ESD06-D14",
+   "dif": "dificil",
+   "ref": "Esd 6:17",
+   "pregunta": "¿De qué animales se ofrecieron cuatrocientos en la dedicación de la casa de Dios en tiempos de Darío?",
+   "explicacion": "Fue la cantidad más alta de aquella ofrenda.",
+   "verificar": [
+    {
+     "ref": "6:17",
+     "contiene": [
+      "cuatrocientos corderos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Corderos",
+    "Carneros",
+    "Becerros",
+    "Palominos"
+   ]
+  },
+  {
+   "id": "ESD06-D15",
+   "dif": "dificil",
+   "ref": "Esd 6:17",
+   "pregunta": "¿Qué animales se ofrecieron en expiación por todo Israel en la dedicación del templo, en tiempos de Darío?",
+   "explicacion": "Los ofrecieron los hijos de Israel.",
+   "verificar": [
+    {
+     "ref": "6:17",
+     "contiene": [
+      "doce machos cabríos en expiación por todo Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Machos cabríos",
+    "Becerros",
+    "Carneros",
+    "Corderos"
+   ]
+  },
+  {
+   "id": "ESD06-D16",
+   "dif": "dificil",
+   "ref": "Esd 6:18",
+   "pregunta": "Tras dedicar la casa de Dios, pusieron a los sacerdotes en sus turnos. ¿En qué pusieron a los levitas?",
+   "explicacion": "Era para el servicio de Dios en Jerusalén.",
+   "verificar": [
+    {
+     "ref": "6:18",
+     "contiene": [
+      "y a los levitas en sus clases"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "en sus clases",
+    "sus clases",
+    "clases",
+    "en clases",
+    "en las clases",
+    "las clases"
+   ],
+   "mostrar": "En sus clases"
+  },
+  {
+   "id": "ESD06-D17",
+   "dif": "dificil",
+   "ref": "Esd 6:21",
+   "pregunta": "¿Quiénes comieron la pascua junto con los que habían vuelto del cautiverio?",
+   "explicacion": "Lo hicieron para buscar a Jehová.",
+   "verificar": [
+    {
+     "ref": "6:21",
+     "contiene": [
+      "todos aquellos que se habían apartado de las inmundicias de las gentes de la tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los apartados de las inmundicias de las gentes",
+    "Los gobernadores del otro lado del río",
+    "Los mensajeros enviados por el rey Darío",
+    "Los que habían traído la madera y la piedra"
+   ]
+  },
+  {
+   "id": "ESD06-D18",
+   "dif": "dificil",
+   "ref": "Esd 6:22",
+   "pregunta": "¿El corazón de qué rey había vuelto Jehová hacia los hijos de Israel cuando celebraron los panes sin levadura?",
+   "explicacion": "Así fortaleció sus manos en la obra.",
+   "verificar": [
+    {
+     "ref": "6:22",
+     "contiene": [
+      "había vuelto el corazón del rey de Asiria hacia ellos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El del rey de Asiria",
+    "El del rey de Egipto",
+    "El del rey de Tiro",
+    "El del rey de Edom"
+   ]
+  }
+ ]
+}

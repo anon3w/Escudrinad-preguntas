@@ -1,0 +1,681 @@
+{
+ "libro": "Esdras",
+ "nivel": "Esdras 4",
+ "titulo": "Cartas al rey Artajerjes",
+ "capitulos": [
+  4
+ ],
+ "preguntas": [
+  {
+   "id": "ESD04-F01",
+   "dif": "facil",
+   "ref": "Esd 4:2",
+   "pregunta": "¿Qué propusieron a Zorobabel los enemigos de Judá y de Benjamín?",
+   "explicacion": "Habían oído que se edificaba el templo.",
+   "verificar": [
+    {
+     "ref": "4:2",
+     "contiene": [
+      "Edificaremos con vosotros, porque como vosotros buscamos a vuestro Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Edificar junto con ellos",
+    "Comprarles la ciudad",
+    "Hacer un pacto de paz",
+    "Repartirse las tierras"
+   ]
+  },
+  {
+   "id": "ESD04-F02",
+   "dif": "facil",
+   "ref": "Esd 4:2",
+   "pregunta": "¿A quién dijeron buscar los enemigos de Judá y de Benjamín al hablar con Zorobabel?",
+   "explicacion": "Añadieron que le ofrecían sacrificios.",
+   "verificar": [
+    {
+     "ref": "4:2",
+     "contiene": [
+      "porque como vosotros buscamos a vuestro Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al mismo Dios que ellos",
+    "Al príncipe de Judá",
+    "Al enviado del rey Ciro",
+    "A un profeta de Israel"
+   ]
+  },
+  {
+   "id": "ESD04-F03",
+   "dif": "facil",
+   "ref": "Esd 4:3",
+   "pregunta": "¿Quiénes edificarían la casa a Jehová, según respondieron Zorobabel y Jesúa a sus enemigos?",
+   "explicacion": "Se apoyaron en lo que mandó el rey Ciro.",
+   "verificar": [
+    {
+     "ref": "4:3",
+     "contiene": [
+      "nosotros solos la edificaremos a Jehová Dios de Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los jefes de Israel solos",
+    "Israel y los de Persia",
+    "Israel y los de Samaria",
+    "Los siervos del rey solos"
+   ]
+  },
+  {
+   "id": "ESD04-F04",
+   "dif": "facil",
+   "ref": "Esd 4:4",
+   "pregunta": "¿Qué hizo el pueblo de la tierra con el pueblo de Judá que edificaba?",
+   "explicacion": "Quería que no edificara.",
+   "verificar": [
+    {
+     "ref": "4:4",
+     "contiene": [
+      "Pero el pueblo de la tierra intimidó al pueblo de Judá"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo intimidó",
+    "Lo alimentó",
+    "Lo llevó cautivo",
+    "Lo despojó de sus ganados"
+   ]
+  },
+  {
+   "id": "ESD04-F05",
+   "dif": "facil",
+   "ref": "Esd 4:7",
+   "pregunta": "¿En qué lengua estaba la carta que Bislam y sus compañeros escribieron a Artajerjes?",
+   "explicacion": "También lo estaba la escritura.",
+   "verificar": [
+    {
+     "ref": "4:7",
+     "contiene": [
+      "la escritura y el lenguaje de la carta eran en arameo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "arameo",
+    "en arameo",
+    "la aramea",
+    "lengua aramea",
+    "el arameo"
+   ],
+   "mostrar": "Arameo"
+  },
+  {
+   "id": "ESD04-F06",
+   "dif": "facil",
+   "ref": "Esd 4:8",
+   "pregunta": "¿Qué cargo tenía Rehum, uno de los que escribieron a Artajerjes contra Jerusalén?",
+   "explicacion": "Escribió junto con Simsai.",
+   "verificar": [
+    {
+     "ref": "4:8",
+     "contiene": [
+      "Rehum canciller y Simsai secretario escribieron una carta"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Canciller",
+    "Tesorero",
+    "Copero",
+    "Sacerdote"
+   ]
+  },
+  {
+   "id": "ESD04-F07",
+   "dif": "facil",
+   "ref": "Esd 4:8",
+   "pregunta": "¿Qué cargo tenía Simsai, uno de los que escribieron a Artajerjes contra Jerusalén?",
+   "explicacion": "Escribió junto con Rehum.",
+   "verificar": [
+    {
+     "ref": "4:8",
+     "contiene": [
+      "Simsai secretario escribieron una carta contra Jerusalén"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "secretario",
+    "el secretario",
+    "el de secretario",
+    "secretario del rey"
+   ],
+   "mostrar": "Secretario"
+  },
+  {
+   "id": "ESD04-F08",
+   "dif": "facil",
+   "ref": "Esd 4:12",
+   "pregunta": "¿Cómo llamaron Rehum y Simsai a Jerusalén en su carta a Artajerjes?",
+   "explicacion": "Avisaban al rey de que los judíos la edificaban.",
+   "verificar": [
+    {
+     "ref": "4:12",
+     "contiene": [
+      "y edifican la ciudad rebelde y mala"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ciudad rebelde y mala",
+    "Ciudad pobre y desierta",
+    "Ciudad santa y antigua",
+    "Ciudad rica y orgullosa"
+   ]
+  },
+  {
+   "id": "ESD04-F09",
+   "dif": "facil",
+   "ref": "Esd 4:13",
+   "pregunta": "Según Rehum y Simsai, ¿qué dejarían de pagar los judíos si se reedificaba Jerusalén?",
+   "explicacion": "Decían que los reyes saldrían perjudicados.",
+   "verificar": [
+    {
+     "ref": "4:13",
+     "contiene": [
+      "no pagarán tributo, impuesto y rentas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tributo, impuesto y rentas",
+    "Diezmos, primicias y votos",
+    "El salario de los jueces",
+    "El rescate de los cautivos"
+   ]
+  },
+  {
+   "id": "ESD04-F10",
+   "dif": "facil",
+   "ref": "Esd 4:14",
+   "pregunta": "¿Qué dijeron Rehum y Simsai a Artajerjes que no les era justo ver?",
+   "explicacion": "Por eso le enviaron la carta.",
+   "verificar": [
+    {
+     "ref": "4:14",
+     "contiene": [
+      "no nos es justo ver el menosprecio del rey"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El menosprecio del rey",
+    "La ruina del templo",
+    "La pobreza del pueblo",
+    "El dolor de los cautivos"
+   ]
+  },
+  {
+   "id": "ESD04-F11",
+   "dif": "facil",
+   "ref": "Esd 4:15",
+   "pregunta": "¿Qué libro mencionaron Rehum y Simsai en su carta a Artajerjes?",
+   "explicacion": "Era de los padres del rey.",
+   "verificar": [
+    {
+     "ref": "4:15",
+     "contiene": [
+      "para que se busque en el libro de las memorias de tus padres"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El de las memorias",
+    "El de la ley",
+    "El de las genealogías",
+    "El de las batallas"
+   ]
+  },
+  {
+   "id": "ESD04-F12",
+   "dif": "facil",
+   "ref": "Esd 4:17",
+   "pregunta": "¿Con qué saludo comenzó Artajerjes su respuesta a Rehum y Simsai?",
+   "explicacion": "La dirigió también a los compañeros de ellos.",
+   "verificar": [
+    {
+     "ref": "4:17",
+     "contiene": [
+      "a los demás del otro lado del río: Salud y paz"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Salud y paz",
+    "Gracia y verdad",
+    "Vida y honra",
+    "Gozo y victoria"
+   ]
+  },
+  {
+   "id": "ESD04-F13",
+   "dif": "facil",
+   "ref": "Esd 4:19",
+   "pregunta": "¿Qué hizo Artajerjes tras serle leída la carta de Rehum y Simsai?",
+   "explicacion": "Quería saber el pasado de Jerusalén.",
+   "verificar": [
+    {
+     "ref": "4:19",
+     "contiene": [
+      "Y por mí fue dada orden y buscaron"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Dio orden de buscar",
+    "Llamó a Zorobabel",
+    "Fue en persona a Jerusalén",
+    "Consultó a los sacerdotes"
+   ]
+  },
+  {
+   "id": "ESD04-F14",
+   "dif": "facil",
+   "ref": "Esd 4:23",
+   "pregunta": "¿Cómo hicieron cesar a los judíos Rehum, Simsai y sus compañeros?",
+   "explicacion": "Antes se les leyó la carta de Artajerjes.",
+   "verificar": [
+    {
+     "ref": "4:23",
+     "contiene": [
+      "y les hicieron cesar con poder y violencia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con poder y violencia",
+    "Con regalos y promesas",
+    "Con engaños y burlas",
+    "Con cartas y consejos"
+   ]
+  },
+  {
+   "id": "ESD04-F15",
+   "dif": "facil",
+   "ref": "Esd 4:24",
+   "pregunta": "¿Hasta el reinado de qué rey de Persia quedó suspendida la obra de la casa de Dios?",
+   "explicacion": "Quedó parada hasta el año segundo de su reinado.",
+   "verificar": [
+    {
+     "ref": "4:24",
+     "contiene": [
+      "quedó suspendida hasta el año segundo del reinado de Darío"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "dario",
+    "de dario",
+    "el de dario",
+    "rey dario",
+    "el rey dario",
+    "hasta el de dario"
+   ],
+   "mostrar": "Darío"
+  },
+  {
+   "id": "ESD04-D01",
+   "dif": "dificil",
+   "ref": "Esd 4:2",
+   "pregunta": "¿Desde los días de qué rey de Asiria decían ofrecer sacrificios a Dios los que hablaron con Zorobabel?",
+   "explicacion": "Ese rey los había hecho venir allí.",
+   "verificar": [
+    {
+     "ref": "4:2",
+     "contiene": [
+      "desde los días de Esar-hadón rey de Asiria"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Esar-hadón",
+    "Senaquerib",
+    "Salmanasar",
+    "Tiglat-pileser"
+   ]
+  },
+  {
+   "id": "ESD04-D02",
+   "dif": "dificil",
+   "ref": "Esd 4:5",
+   "pregunta": "¿A quiénes sobornaron contra los de Judá para frustrar sus propósitos en tiempos de Ciro?",
+   "explicacion": "El soborno continuó durante todo el tiempo de Ciro.",
+   "verificar": [
+    {
+     "ref": "4:5",
+     "contiene": [
+      "Sobornaron además contra ellos a los consejeros para frustrar sus propósitos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los consejeros",
+    "A los porteros",
+    "A los carpinteros",
+    "A los levitas"
+   ]
+  },
+  {
+   "id": "ESD04-D03",
+   "dif": "dificil",
+   "ref": "Esd 4:6",
+   "pregunta": "¿En el principio del reinado de qué rey se escribieron acusaciones contra los habitantes de Judá y de Jerusalén?",
+   "explicacion": "El texto no da el contenido de esas acusaciones.",
+   "verificar": [
+    {
+     "ref": "4:6",
+     "contiene": [
+      "en el reinado de Asuero, en el principio de su reinado, escribieron acusaciones"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "asuero",
+    "de asuero",
+    "el de asuero",
+    "rey asuero",
+    "el rey asuero",
+    "del rey asuero"
+   ],
+   "mostrar": "Asuero"
+  },
+  {
+   "id": "ESD04-D04",
+   "dif": "dificil",
+   "ref": "Esd 4:7",
+   "pregunta": "Además de Bislam y Tabeel, ¿quién se nombra entre los que escribieron juntos a Artajerjes?",
+   "explicacion": "También escribieron otros compañeros suyos.",
+   "verificar": [
+    {
+     "ref": "4:7",
+     "contiene": [
+      "escribieron Bislam, Mitrídates, Tabeel y los demás compañeros suyos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Mitrídates",
+    "Sanbalat",
+    "Tobías",
+    "Gesem"
+   ]
+  },
+  {
+   "id": "ESD04-D05",
+   "dif": "dificil",
+   "ref": "Esd 4:9",
+   "pregunta": "¿Con qué nombre se llama a los de Susa que escribieron a Artajerjes con Rehum y Simsai?",
+   "explicacion": "Se nombran después de los de Babilonia.",
+   "verificar": [
+    {
+     "ref": "4:9",
+     "contiene": [
+      "de Susa, esto es, los elamitas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "elamitas",
+    "los elamitas"
+   ],
+   "mostrar": "Elamitas"
+  },
+  {
+   "id": "ESD04-D06",
+   "dif": "dificil",
+   "ref": "Esd 4:10",
+   "pregunta": "¿Quién es llamado «grande y glorioso» al nombrar a los pueblos que escribieron a Artajerjes?",
+   "explicacion": "Había transportado a esos pueblos.",
+   "verificar": [
+    {
+     "ref": "4:10",
+     "contiene": [
+      "los demás pueblos que el grande y glorioso Asnapar transportó"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Asnapar",
+    "Nabucodonosor",
+    "Ciro",
+    "Senaquerib"
+   ]
+  },
+  {
+   "id": "ESD04-D07",
+   "dif": "dificil",
+   "ref": "Esd 4:12",
+   "pregunta": "Según Rehum y Simsai, ¿qué reparaban los judíos además de levantar los muros?",
+   "explicacion": "Lo escribieron al rey Artajerjes.",
+   "verificar": [
+    {
+     "ref": "4:12",
+     "contiene": [
+      "y levantan los muros y reparan los fundamentos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los fundamentos",
+    "Los caminos",
+    "Los estanques",
+    "Los graneros"
+   ]
+  },
+  {
+   "id": "ESD04-D08",
+   "dif": "dificil",
+   "ref": "Esd 4:14",
+   "pregunta": "¿De dónde dijeron Rehum y Simsai que los mantenían?",
+   "explicacion": "Lo dieron como razón para avisar a Artajerjes.",
+   "verificar": [
+    {
+     "ref": "4:14",
+     "contiene": [
+      "Siendo que nos mantienen del palacio"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "del palacio",
+    "palacio",
+    "el palacio",
+    "del palacio del rey",
+    "el palacio del rey",
+    "palacio del rey"
+   ],
+   "mostrar": "Del palacio"
+  },
+  {
+   "id": "ESD04-D09",
+   "dif": "dificil",
+   "ref": "Esd 4:16",
+   "pregunta": "¿Qué región dijeron Rehum y Simsai que perdería Artajerjes si se reedificaba Jerusalén?",
+   "explicacion": "Con ese aviso cerraron su carta.",
+   "verificar": [
+    {
+     "ref": "4:16",
+     "contiene": [
+      "la región de más allá del río no será tuya"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La de más allá del río",
+    "La de la costa del mar",
+    "La de los montes del Líbano",
+    "La de la tierra de Egipto"
+   ]
+  },
+  {
+   "id": "ESD04-D10",
+   "dif": "dificil",
+   "ref": "Esd 4:17",
+   "pregunta": "¿En qué lugar habitaban los compañeros de Rehum y Simsai a los que respondió Artajerjes?",
+   "explicacion": "También escribió a los demás del otro lado del río.",
+   "verificar": [
+    {
+     "ref": "4:17",
+     "contiene": [
+      "a los demás compañeros suyos que habitan en Samaria"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Samaria",
+    "Damasco",
+    "Jericó",
+    "Hebrón"
+   ]
+  },
+  {
+   "id": "ESD04-D11",
+   "dif": "dificil",
+   "ref": "Esd 4:18",
+   "pregunta": "¿Cómo fue leída delante de Artajerjes la carta de Rehum y Simsai?",
+   "explicacion": "El propio rey lo dijo en su respuesta.",
+   "verificar": [
+    {
+     "ref": "4:18",
+     "contiene": [
+      "La carta que nos enviasteis fue leída claramente delante de mí"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Claramente",
+    "Secretamente",
+    "Apresuradamente",
+    "Repetidamente"
+   ]
+  },
+  {
+   "id": "ESD04-D12",
+   "dif": "dificil",
+   "ref": "Esd 4:20",
+   "pregunta": "Según la respuesta de Artajerjes, ¿quiénes habían dominado desde Jerusalén más allá del río?",
+   "explicacion": "A ellos se les pagaba tributo.",
+   "verificar": [
+    {
+     "ref": "4:20",
+     "contiene": [
+      "hubo en Jerusalén reyes fuertes que dominaron en todo lo que hay más allá del río"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Reyes fuertes",
+    "Jueces sabios",
+    "Sacerdotes ricos",
+    "Capitanes extranjeros"
+   ]
+  },
+  {
+   "id": "ESD04-D13",
+   "dif": "dificil",
+   "ref": "Esd 4:21",
+   "pregunta": "¿Hasta cuándo no debía ser reedificada Jerusalén, según Artajerjes?",
+   "explicacion": "Se lo escribió a Rehum y a Simsai.",
+   "verificar": [
+    {
+     "ref": "4:21",
+     "contiene": [
+      "hasta que por mí sea dada nueva orden"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hasta que él diese nueva orden",
+    "Hasta que pagasen el tributo",
+    "Hasta que muriese Zorobabel",
+    "Hasta que pasasen siete años"
+   ]
+  },
+  {
+   "id": "ESD04-D14",
+   "dif": "dificil",
+   "ref": "Esd 4:22",
+   "pregunta": "¿Qué advirtió Artajerjes a Rehum y Simsai que no fuesen al cumplir su orden?",
+   "explicacion": "Temía que creciera el daño para los reyes.",
+   "verificar": [
+    {
+     "ref": "4:22",
+     "contiene": [
+      "Y mirad que no seáis negligentes en esto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Negligentes",
+    "Violentos",
+    "Codiciosos",
+    "Orgullosos"
+   ]
+  },
+  {
+   "id": "ESD04-D15",
+   "dif": "dificil",
+   "ref": "Esd 4:23",
+   "pregunta": "¿Cómo fueron a Jerusalén Rehum, Simsai y sus compañeros tras leerse la carta de Artajerjes?",
+   "explicacion": "Iban a detener a los judíos.",
+   "verificar": [
+    {
+     "ref": "4:23",
+     "contiene": [
+      "fueron apresuradamente a Jerusalén a los judíos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Apresuradamente",
+    "Secretamente",
+    "De noche",
+    "A caballo"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,573 @@
+{
+ "libro": "Esdras",
+ "nivel": "Esdras 9",
+ "titulo": "La oración de Esdras",
+ "capitulos": [
+  9
+ ],
+ "preguntas": [
+  {
+   "id": "ESD09-F01",
+   "dif": "facil",
+   "ref": "Esd 9:1",
+   "pregunta": "¿Quiénes fueron a decir a Esdras que Israel no se había separado de los pueblos de las tierras?",
+   "explicacion": "Incluyeron en su aviso a sacerdotes y levitas.",
+   "verificar": [
+    {
+     "ref": "9:1",
+     "contiene": [
+      "los príncipes vinieron a mí, diciendo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los príncipes",
+    "Los profetas",
+    "Los cantores",
+    "Los porteros"
+   ]
+  },
+  {
+   "id": "ESD09-F02",
+   "dif": "facil",
+   "ref": "Esd 9:3",
+   "pregunta": "¿Qué rasgó Esdras al oír que Israel no se había separado de los pueblos de las tierras?",
+   "explicacion": "Después se sentó angustiado en extremo.",
+   "verificar": [
+    {
+     "ref": "9:3",
+     "contiene": [
+      "rasgué mi vestido y mi manto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su vestido y su manto",
+    "Su túnica y su cinto",
+    "El velo y las cortinas",
+    "El libro y las cartas"
+   ]
+  },
+  {
+   "id": "ESD09-F03",
+   "dif": "facil",
+   "ref": "Esd 9:3",
+   "pregunta": "En su angustia, ¿de qué dos partes se arrancó pelo Esdras?",
+   "explicacion": "Lo hizo cuando oyó lo que había hecho el pueblo.",
+   "verificar": [
+    {
+     "ref": "9:3",
+     "contiene": [
+      "arranqué pelo de mi cabeza y de mi barba"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cabeza barba",
+    "cabeza y barba",
+    "la cabeza y la barba",
+    "de la cabeza y de la barba",
+    "de la cabeza y la barba",
+    "su cabeza y su barba",
+    "de su cabeza y de su barba",
+    "de su cabeza y su barba"
+   ],
+   "mostrar": "De la cabeza y de la barba",
+   "conjunto": true
+  },
+  {
+   "id": "ESD09-F04",
+   "dif": "facil",
+   "ref": "Esd 9:4",
+   "pregunta": "¿Hasta qué momento estuvo Esdras muy angustiado, antes de ponerse a orar?",
+   "explicacion": "Entonces se levantó de su aflicción.",
+   "verificar": [
+    {
+     "ref": "9:4",
+     "contiene": [
+      "estuve muy angustiado hasta la hora del sacrificio de la tarde"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hasta la hora del sacrificio de la tarde",
+    "Hasta la salida del sol del día siguiente",
+    "Hasta la medianoche de aquel día",
+    "Hasta la llegada del día de reposo"
+   ]
+  },
+  {
+   "id": "ESD09-F05",
+   "dif": "facil",
+   "ref": "Esd 9:5",
+   "pregunta": "Al levantarse de su aflicción, ¿cómo se puso Esdras para orar a Jehová?",
+   "explicacion": "Así empezó su oración.",
+   "verificar": [
+    {
+     "ref": "9:5",
+     "contiene": [
+      "me postré de rodillas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De rodillas",
+    "De pie",
+    "Sentado en el suelo",
+    "Con el rostro en tierra"
+   ]
+  },
+  {
+   "id": "ESD09-F06",
+   "dif": "facil",
+   "ref": "Esd 9:5",
+   "pregunta": "¿Qué hizo Esdras con sus manos al empezar a orar a Jehová?",
+   "explicacion": "Fue el gesto con que comenzó su oración.",
+   "verificar": [
+    {
+     "ref": "9:5",
+     "contiene": [
+      "extendí mis manos a Jehová mi Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las extendió a Jehová",
+    "Las puso sobre su cabeza",
+    "Las lavó con agua",
+    "Las juntó sobre su pecho"
+   ]
+  },
+  {
+   "id": "ESD09-F07",
+   "dif": "facil",
+   "ref": "Esd 9:6",
+   "pregunta": "¿Cómo dijo Esdras a Dios que estaba para levantar su rostro a él?",
+   "explicacion": "Habló luego de las iniquidades del pueblo.",
+   "verificar": [
+    {
+     "ref": "9:6",
+     "contiene": [
+      "confuso y avergonzado estoy para levantar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Confuso y avergonzado",
+    "Cansado y enfermo",
+    "Solo y desamparado",
+    "Airado y dolido"
+   ]
+  },
+  {
+   "id": "ESD09-F08",
+   "dif": "facil",
+   "ref": "Esd 9:6",
+   "pregunta": "Según la oración de Esdras, ¿hasta dónde habían crecido los delitos del pueblo?",
+   "explicacion": "Esdras se incluye al decir «nuestros delitos».",
+   "verificar": [
+    {
+     "ref": "9:6",
+     "contiene": [
+      "nuestros delitos han crecido hasta el cielo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cielo",
+    "el cielo",
+    "al cielo",
+    "hasta el cielo",
+    "los cielos",
+    "hasta los cielos"
+   ],
+   "mostrar": "Hasta el cielo"
+  },
+  {
+   "id": "ESD09-F09",
+   "dif": "facil",
+   "ref": "Esd 9:9",
+   "pregunta": "Según la oración de Esdras, ¿delante de los reyes de qué nación inclinó Dios su misericordia sobre ellos?",
+   "explicacion": "Esdras dice que Dios no los desamparó en su servidumbre.",
+   "verificar": [
+    {
+     "ref": "9:9",
+     "contiene": [
+      "inclinó sobre nosotros su misericordia delante de los reyes de Persia"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "persia",
+    "de persia"
+   ],
+   "mostrar": "Persia"
+  },
+  {
+   "id": "ESD09-F10",
+   "dif": "facil",
+   "ref": "Esd 9:9",
+   "pregunta": "Según la oración de Esdras, ¿para qué se les dio vida en su servidumbre?",
+   "explicacion": "También para restaurar las ruinas de ella.",
+   "verificar": [
+    {
+     "ref": "9:9",
+     "contiene": [
+      "para que se nos diese vida para levantar la casa de nuestro Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para levantar la casa de Dios",
+    "Para edificar ciudades fuertes",
+    "Para poner un rey en Judá",
+    "Para vencer a sus enemigos"
+   ]
+  },
+  {
+   "id": "ESD09-F11",
+   "dif": "facil",
+   "ref": "Esd 9:10",
+   "pregunta": "¿Qué confiesa Esdras a Dios que ellos han dejado?",
+   "explicacion": "Antes pregunta a Dios qué dirán después de esto.",
+   "verificar": [
+    {
+     "ref": "9:10",
+     "contiene": [
+      "nosotros hemos dejado tus mandamientos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sus mandamientos",
+    "Sus fiestas",
+    "Sus diezmos",
+    "Sus sacrificios"
+   ]
+  },
+  {
+   "id": "ESD09-F12",
+   "dif": "facil",
+   "ref": "Esd 9:15",
+   "pregunta": "¿Cómo llama Esdras a Jehová en las últimas palabras de su oración?",
+   "explicacion": "Después reconoce los delitos del pueblo.",
+   "verificar": [
+    {
+     "ref": "9:15",
+     "contiene": [
+      "Oh Jehová Dios de Israel, tú eres justo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Justo",
+    "Eterno",
+    "Celoso",
+    "Altísimo"
+   ]
+  },
+  {
+   "id": "ESD09-F13",
+   "dif": "facil",
+   "ref": "Esd 9:15",
+   "pregunta": "¿Con qué palabra llama Esdras en su oración a los que habían quedado y escapado?",
+   "explicacion": "Esdras se cuenta entre ellos.",
+   "verificar": [
+    {
+     "ref": "9:15",
+     "contiene": [
+      "hemos quedado un remanente que ha escapado"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "remanente",
+    "un remanente",
+    "el remanente",
+    "remanente libre",
+    "un remanente libre"
+   ],
+   "mostrar": "Remanente"
+  },
+  {
+   "id": "ESD09-D01",
+   "dif": "dificil",
+   "ref": "Esd 9:1",
+   "pregunta": "¿Cuál de estos pueblos nombraron a Esdras los que le avisaron de que Israel no se había separado de los pueblos de las tierras?",
+   "explicacion": "Nombraron ocho pueblos en total.",
+   "verificar": [
+    {
+     "ref": "9:1",
+     "contiene": [
+      "de los cananeos, heteos, ferezeos, jebuseos, amonitas, moabitas, egipcios y amorreos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los jebuseos",
+    "Los filisteos",
+    "Los edomitas",
+    "Los asirios"
+   ]
+  },
+  {
+   "id": "ESD09-D02",
+   "dif": "dificil",
+   "ref": "Esd 9:2",
+   "pregunta": "¿Qué había sido mezclado con los pueblos de las tierras, según dijeron a Esdras?",
+   "explicacion": "Son palabras de los que fueron a avisarle.",
+   "verificar": [
+    {
+     "ref": "9:2",
+     "contiene": [
+      "el linaje santo ha sido mezclado con los pueblos de las tierras"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "linaje santo",
+    "el linaje santo",
+    "linaje",
+    "el linaje",
+    "su linaje"
+   ],
+   "mostrar": "El linaje santo"
+  },
+  {
+   "id": "ESD09-D03",
+   "dif": "dificil",
+   "ref": "Esd 9:4",
+   "pregunta": "¿Quiénes se juntaron a Esdras mientras estaba angustiado?",
+   "explicacion": "Se le juntaron a causa de la prevaricación de los del cautiverio.",
+   "verificar": [
+    {
+     "ref": "9:4",
+     "contiene": [
+      "se me juntaron todos los que temían las palabras del Dios de Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los que temían las palabras de Dios",
+    "Los que guardaban las puertas del templo",
+    "Los que traían ofrendas para el altar",
+    "Los que servían en la casa del rey"
+   ]
+  },
+  {
+   "id": "ESD09-D04",
+   "dif": "dificil",
+   "ref": "Esd 9:7",
+   "pregunta": "Según la oración de Esdras, ¿desde cuándo habían vivido en gran pecado?",
+   "explicacion": "Esdras dice que seguía así hasta aquel día.",
+   "verificar": [
+    {
+     "ref": "9:7",
+     "contiene": [
+      "Desde los días de nuestros padres hasta este día hemos vivido en gran pecado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Desde los días de sus padres",
+    "Desde los días de Moisés",
+    "Desde los días de los jueces",
+    "Desde los días de David"
+   ]
+  },
+  {
+   "id": "ESD09-D05",
+   "dif": "dificil",
+   "ref": "Esd 9:7",
+   "pregunta": "Esdras ora que fueron entregados a espada, a cautiverio, a vergüenza ¿y a qué más?",
+   "explicacion": "Dice que fueron entregados en manos de los reyes de las tierras.",
+   "verificar": [
+    {
+     "ref": "9:7",
+     "contiene": [
+      "a espada, a cautiverio, a robo, y a vergüenza"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "robo",
+    "a robo",
+    "al robo",
+    "el robo"
+   ],
+   "mostrar": "A robo"
+  },
+  {
+   "id": "ESD09-D06",
+   "dif": "dificil",
+   "ref": "Esd 9:8",
+   "pregunta": "¿Por cuánto tiempo dice Esdras en su oración que ha habido misericordia de parte de Jehová?",
+   "explicacion": "Lo dice del tiempo en que él ora.",
+   "verificar": [
+    {
+     "ref": "9:8",
+     "contiene": [
+      "ahora por un breve momento ha habido misericordia de parte de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por un breve momento",
+    "Por setenta años",
+    "Por muchas generaciones",
+    "Por tres reinados"
+   ]
+  },
+  {
+   "id": "ESD09-D07",
+   "dif": "dificil",
+   "ref": "Esd 9:8",
+   "pregunta": "Según la oración de Esdras, ¿dónde les había dado Dios un lugar seguro?",
+   "explicacion": "Lo cuenta entre las muestras de la misericordia de Dios.",
+   "verificar": [
+    {
+     "ref": "9:8",
+     "contiene": [
+      "para darnos un lugar seguro en su santuario"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En su santuario",
+    "En el desierto",
+    "En tierra de Babilonia",
+    "En los montes"
+   ]
+  },
+  {
+   "id": "ESD09-D08",
+   "dif": "dificil",
+   "ref": "Esd 9:8",
+   "pregunta": "Según la oración de Esdras, ¿qué les alumbraría Dios?",
+   "explicacion": "También les daría un poco de vida en su servidumbre.",
+   "verificar": [
+    {
+     "ref": "9:8",
+     "contiene": [
+      "a fin de alumbrar nuestro Dios nuestros ojos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ojos",
+    "los ojos",
+    "sus ojos"
+   ],
+   "mostrar": "Los ojos"
+  },
+  {
+   "id": "ESD09-D09",
+   "dif": "dificil",
+   "ref": "Esd 9:11",
+   "pregunta": "Según la oración de Esdras, ¿por medio de qué siervos había hablado Dios de la tierra que iban a poseer?",
+   "explicacion": "Esdras repite en su oración lo que ellos dijeron.",
+   "verificar": [
+    {
+     "ref": "9:11",
+     "contiene": [
+      "que prescribiste por medio de tus siervos los profetas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los profetas",
+    "Los jueces",
+    "Los reyes",
+    "Los sacerdotes"
+   ]
+  },
+  {
+   "id": "ESD09-D10",
+   "dif": "dificil",
+   "ref": "Esd 9:12",
+   "pregunta": "Según la oración de Esdras, ¿qué comería el pueblo si cumplía lo que Dios había prescrito?",
+   "explicacion": "También serían fuertes.",
+   "verificar": [
+    {
+     "ref": "9:12",
+     "contiene": [
+      "para que seáis fuertes y comáis el bien de la tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El bien de la tierra",
+    "La leche y la miel",
+    "El pan del cielo",
+    "El fruto de las viñas"
+   ]
+  },
+  {
+   "id": "ESD09-D11",
+   "dif": "dificil",
+   "ref": "Esd 9:13",
+   "pregunta": "¿Qué reconoce Esdras en su oración sobre el castigo de Dios?",
+   "explicacion": "Lo dice tras recordar las malas obras del pueblo.",
+   "verificar": [
+    {
+     "ref": "9:13",
+     "contiene": [
+      "no nos has castigado de acuerdo con nuestras iniquidades"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que no fue de acuerdo con sus iniquidades",
+    "Que no fue anunciado antes a sus padres",
+    "Que alcanzó también a los otros pueblos",
+    "Que duró más que el de sus padres"
+   ]
+  },
+  {
+   "id": "ESD09-D12",
+   "dif": "dificil",
+   "ref": "Esd 9:15",
+   "pregunta": "Al acabar su oración, ¿qué dice Esdras que no es posible a causa de lo que han hecho?",
+   "explicacion": "Reconoce que están delante de Dios en sus delitos.",
+   "verificar": [
+    {
+     "ref": "9:15",
+     "contiene": [
+      "no es posible estar en tu presencia a causa de esto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Estar en la presencia de Dios",
+    "Ofrecer sacrificios en el altar",
+    "Habitar en las ciudades de Judá",
+    "Contar los pecados del pueblo"
+   ]
+  }
+ ]
+}
