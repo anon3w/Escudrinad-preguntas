@@ -1,0 +1,858 @@
+{
+ "libro": "2 Reyes",
+ "nivel": "2 Reyes 9",
+ "titulo": "Jehú llega a ser rey de Israel",
+ "capitulos": [
+  9
+ ],
+ "preguntas": [
+  {
+   "id": "2R09-F01",
+   "dif": "facil",
+   "ref": "2 R 9:1",
+   "pregunta": "¿A quién llamó Eliseo para enviarlo a buscar a Jehú?",
+   "explicacion": "Le dio instrucciones muy precisas.",
+   "verificar": [
+    {
+     "ref": "9:1",
+     "contiene": [
+      "Eliseo llamó a uno de los hijos de los profetas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A uno de los hijos de los profetas",
+    "A uno de los siervos de Acab",
+    "A uno de los sacerdotes de Jehová",
+    "A uno de los ancianos de Samaria"
+   ]
+  },
+  {
+   "id": "2R09-F02",
+   "dif": "facil",
+   "ref": "2 R 9:1",
+   "pregunta": "¿Qué debía llevar en la mano el enviado de Eliseo que fue a buscar a Jehú?",
+   "explicacion": "La usó en su encuentro con Jehú.",
+   "verificar": [
+    {
+     "ref": "9:1",
+     "contiene": [
+      "toma esta redoma de aceite en tu mano"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Una redoma de aceite",
+    "Un rollo de la ley",
+    "Una vara de almendro",
+    "Una espada de bronce"
+   ]
+  },
+  {
+   "id": "2R09-F03",
+   "dif": "facil",
+   "ref": "2 R 9:1",
+   "pregunta": "¿A qué lugar mandó Eliseo a su enviado para buscar a Jehú?",
+   "explicacion": "Jehú estaba allí con otros jefes militares.",
+   "verificar": [
+    {
+     "ref": "9:1",
+     "contiene": [
+      "ve a Ramot de Galaad"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ramot de galaad",
+    "ramot",
+    "a ramot de galaad",
+    "a ramot",
+    "ramot galaad"
+   ],
+   "mostrar": "Ramot de Galaad"
+  },
+  {
+   "id": "2R09-F04",
+   "dif": "facil",
+   "ref": "2 R 9:3",
+   "pregunta": "¿Qué debía hacer el enviado de Eliseo después de dar su mensaje a Jehú?",
+   "explicacion": "Eliseo le mandó no esperar.",
+   "verificar": [
+    {
+     "ref": "9:3",
+     "contiene": [
+      "abriendo la puerta, echa a huir, y no esperes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Abrir la puerta y echar a huir",
+    "Sentarse y esperar la respuesta",
+    "Ir con Jehú hasta Jezreel",
+    "Dar el mismo mensaje a Joram"
+   ]
+  },
+  {
+   "id": "2R09-F05",
+   "dif": "facil",
+   "ref": "2 R 9:7",
+   "pregunta": "Según el mensaje dado a Jehú, ¿la sangre de quiénes vengaría Jehová, además de la de todos sus siervos?",
+   "explicacion": "La vengaría de la mano de Jezabel.",
+   "verificar": [
+    {
+     "ref": "9:7",
+     "contiene": [
+      "para que yo vengue la sangre de mis siervos los profetas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La de los profetas",
+    "La de los sacerdotes",
+    "La de los ancianos",
+    "La de los jueces"
+   ]
+  },
+  {
+   "id": "2R09-F06",
+   "dif": "facil",
+   "ref": "2 R 9:11",
+   "pregunta": "¿Cómo llamaron los siervos del rey al enviado de Eliseo que había hablado con Jehú?",
+   "explicacion": "Querían saber para qué había venido.",
+   "verificar": [
+    {
+     "ref": "9:11",
+     "contiene": [
+      "¿Para qué vino a ti aquel loco?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "«Aquel loco»",
+    "«Aquel ladrón»",
+    "«Aquel anciano»",
+    "«Aquel extranjero»"
+   ]
+  },
+  {
+   "id": "2R09-F07",
+   "dif": "facil",
+   "ref": "2 R 9:13",
+   "pregunta": "¿Qué puso cada uno debajo de Jehú al reconocerlo como rey?",
+   "explicacion": "Lo hicieron apresuradamente.",
+   "verificar": [
+    {
+     "ref": "9:13",
+     "contiene": [
+      "cada uno tomó apresuradamente su manto, y lo puso debajo de Jehú"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "manto",
+    "su manto",
+    "mantos",
+    "sus mantos",
+    "el manto",
+    "los mantos",
+    "un manto"
+   ],
+   "mostrar": "Su manto"
+  },
+  {
+   "id": "2R09-F08",
+   "dif": "facil",
+   "ref": "2 R 9:13",
+   "pregunta": "¿Qué instrumento tocaron al proclamar rey a Jehú?",
+   "explicacion": "A la vez gritaban que Jehú era rey.",
+   "verificar": [
+    {
+     "ref": "9:13",
+     "contiene": [
+      "tocaron corneta, y dijeron: Jehú es rey"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "corneta",
+    "la corneta",
+    "una corneta",
+    "cornetas"
+   ],
+   "mostrar": "Corneta"
+  },
+  {
+   "id": "2R09-F09",
+   "dif": "facil",
+   "ref": "2 R 9:17",
+   "pregunta": "¿Quién avisó en Jezreel de que se acercaba una tropa?",
+   "explicacion": "Era la tropa de Jehú.",
+   "verificar": [
+    {
+     "ref": "9:17",
+     "contiene": [
+      "Y el atalaya que estaba en la torre de Jezreel vio la tropa de Jehú"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "atalaya",
+    "el atalaya",
+    "un atalaya",
+    "la atalaya"
+   ],
+   "mostrar": "El atalaya"
+  },
+  {
+   "id": "2R09-F10",
+   "dif": "facil",
+   "ref": "2 R 9:17",
+   "pregunta": "¿Qué pregunta mandó hacer Joram, rey de Israel, a la tropa que se acercaba a Jezreel?",
+   "explicacion": "Aún no sabía con qué intención venían.",
+   "verificar": [
+    {
+     "ref": "9:17",
+     "contiene": [
+      "vaya a reconocerlos, y les diga: ¿Hay paz?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "«¿Hay paz?»",
+    "«¿Quiénes sois?»",
+    "«¿Qué buscáis?»",
+    "«¿De dónde venís?»"
+   ]
+  },
+  {
+   "id": "2R09-F11",
+   "dif": "facil",
+   "ref": "2 R 9:20",
+   "pregunta": "¿Cómo venía Jehú hacia Jezreel, según avisaron a Joram, rey de Israel?",
+   "explicacion": "Por su forma de marchar lo reconocieron.",
+   "verificar": [
+    {
+     "ref": "9:20",
+     "contiene": [
+      "porque viene impetuosamente"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Impetuosamente",
+    "Lentamente",
+    "Calladamente",
+    "Temerosamente"
+   ]
+  },
+  {
+   "id": "2R09-F12",
+   "dif": "facil",
+   "ref": "2 R 9:21",
+   "pregunta": "¿Qué mandó preparar Joram, rey de Israel, para salir al encuentro de Jehú?",
+   "explicacion": "Salió acompañado de otro rey.",
+   "verificar": [
+    {
+     "ref": "9:21",
+     "contiene": [
+      "Entonces Joram dijo: Unce el carro"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "carro",
+    "su carro",
+    "el carro",
+    "un carro"
+   ],
+   "mostrar": "Su carro"
+  },
+  {
+   "id": "2R09-F13",
+   "dif": "facil",
+   "ref": "2 R 9:21",
+   "pregunta": "¿Quién salió con Joram, rey de Israel, a encontrar a Jehú?",
+   "explicacion": "Cada uno iba por separado.",
+   "verificar": [
+    {
+     "ref": "9:21",
+     "contiene": [
+      "salieron Joram rey de Israel y Ocozías rey de Judá"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ocozías, rey de Judá",
+    "Hazael, rey de Siria",
+    "Naamán, el general",
+    "Eliseo, el profeta"
+   ]
+  },
+  {
+   "id": "2R09-F14",
+   "dif": "facil",
+   "ref": "2 R 9:21",
+   "pregunta": "¿En la heredad de qué hombre de Jezreel encontró Joram, rey de Israel, a Jehú?",
+   "explicacion": "Jehú recordó allí una sentencia de Jehová.",
+   "verificar": [
+    {
+     "ref": "9:21",
+     "contiene": [
+      "hallaron en la heredad de Nabot de Jezreel"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "nabot",
+    "de nabot",
+    "nabot de jezreel",
+    "en la de nabot"
+   ],
+   "mostrar": "Nabot"
+  },
+  {
+   "id": "2R09-F15",
+   "dif": "facil",
+   "ref": "2 R 9:22",
+   "pregunta": "¿Cómo se llamaba la madre de Joram, rey de Israel?",
+   "explicacion": "Jehú la nombró al responder a Joram.",
+   "verificar": [
+    {
+     "ref": "9:22",
+     "contiene": [
+      "con las fornicaciones de Jezabel tu madre"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jezabel"
+   ],
+   "mostrar": "Jezabel"
+  },
+  {
+   "id": "2R09-F16",
+   "dif": "facil",
+   "ref": "2 R 9:23",
+   "pregunta": "¿Qué gritó Joram, rey de Israel, cuando huía de Jehú?",
+   "explicacion": "Había vuelto las riendas para escapar.",
+   "verificar": [
+    {
+     "ref": "9:23",
+     "contiene": [
+      "¡Traición, Ocozías!"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "«¡Traición!»",
+    "«¡Victoria!»",
+    "«¡Piedad!»",
+    "«¡Socorro!»"
+   ]
+  },
+  {
+   "id": "2R09-F17",
+   "dif": "facil",
+   "ref": "2 R 9:24",
+   "pregunta": "¿Qué arma usó Jehú contra Joram, rey de Israel?",
+   "explicacion": "Joram iba huyendo.",
+   "verificar": [
+    {
+     "ref": "9:24",
+     "contiene": [
+      "Jehú entesó su arco, e hirió a Joram"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un arco",
+    "Una espada",
+    "Una lanza",
+    "Una honda"
+   ]
+  },
+  {
+   "id": "2R09-F18",
+   "dif": "facil",
+   "ref": "2 R 9:30",
+   "pregunta": "¿A dónde se asomó Jezabel cuando Jehú llegó a Jezreel?",
+   "explicacion": "Desde allí habló a Jehú.",
+   "verificar": [
+    {
+     "ref": "9:30",
+     "contiene": [
+      "se asomó a una ventana"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ventana",
+    "a una ventana",
+    "una ventana",
+    "la ventana",
+    "a la ventana"
+   ],
+   "mostrar": "A una ventana"
+  },
+  {
+   "id": "2R09-F19",
+   "dif": "facil",
+   "ref": "2 R 9:32",
+   "pregunta": "¿Quiénes se inclinaron hacia Jehú cuando preguntó quién estaba con él?",
+   "explicacion": "Obedecieron la orden de Jehú.",
+   "verificar": [
+    {
+     "ref": "9:32",
+     "contiene": [
+      "se inclinaron hacia él dos o tres eunucos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Dos o tres eunucos",
+    "Dos o tres capitanes",
+    "Dos o tres sacerdotes",
+    "Dos o tres mensajeros"
+   ]
+  },
+  {
+   "id": "2R09-F20",
+   "dif": "facil",
+   "ref": "2 R 9:36",
+   "pregunta": "¿Por medio de qué siervo suyo había anunciado Dios lo que pasaría con Jezabel?",
+   "explicacion": "Jehú recordó aquellas palabras.",
+   "verificar": [
+    {
+     "ref": "9:36",
+     "contiene": [
+      "la cual él habló por medio de su siervo Elías tisbita"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "elias",
+    "elias tisbita",
+    "elias el tisbita",
+    "el profeta elias",
+    "por elias",
+    "por medio de elias"
+   ],
+   "mostrar": "Elías"
+  },
+  {
+   "id": "2R09-D01",
+   "dif": "dificil",
+   "ref": "2 R 9:2",
+   "pregunta": "¿A dónde debía llevar a Jehú el enviado de Eliseo para hablar con él?",
+   "explicacion": "Debía apartarlo de entre sus hermanos.",
+   "verificar": [
+    {
+     "ref": "9:2",
+     "contiene": [
+      "haz que se levante de entre sus hermanos, y llévalo a la cámara"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A la cámara",
+    "A la torre",
+    "Al campo",
+    "Al terrado"
+   ]
+  },
+  {
+   "id": "2R09-D02",
+   "dif": "dificil",
+   "ref": "2 R 9:2",
+   "pregunta": "¿Cómo se llamaba el padre de Jehú, que era hijo de Nimsi?",
+   "explicacion": "Eliseo lo nombró al dar sus instrucciones.",
+   "verificar": [
+    {
+     "ref": "9:2",
+     "contiene": [
+      "Jehú hijo de Josafat hijo de Nimsi"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "josafat"
+   ],
+   "mostrar": "Josafat"
+  },
+  {
+   "id": "2R09-D03",
+   "dif": "dificil",
+   "ref": "2 R 9:5",
+   "pregunta": "¿Quiénes estaban sentados cuando entró el enviado de Eliseo que buscaba a Jehú?",
+   "explicacion": "Jehú era uno de ellos.",
+   "verificar": [
+    {
+     "ref": "9:5",
+     "contiene": [
+      "los príncipes del ejército que estaban sentados"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los príncipes del ejército",
+    "Los ancianos de la ciudad",
+    "Los sacerdotes de Baal",
+    "Los mensajeros del rey"
+   ]
+  },
+  {
+   "id": "2R09-D04",
+   "dif": "dificil",
+   "ref": "2 R 9:11",
+   "pregunta": "¿Qué respondió primero Jehú cuando le preguntaron para qué había venido el enviado de Eliseo?",
+   "explicacion": "No se conformaron con esa respuesta.",
+   "verificar": [
+    {
+     "ref": "9:11",
+     "contiene": [
+      "Vosotros conocéis al hombre y sus palabras"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que ellos conocían al hombre y sus palabras",
+    "Que no había entendido nada del mensaje",
+    "Que era un enviado del rey de Siria",
+    "Que solo había venido a pedir pan"
+   ]
+  },
+  {
+   "id": "2R09-D05",
+   "dif": "dificil",
+   "ref": "2 R 9:15",
+   "pregunta": "¿Qué pidió Jehú a los suyos antes de salir hacia Jezreel?",
+   "explicacion": "Joram estaba entonces en Jezreel.",
+   "verificar": [
+    {
+     "ref": "9:15",
+     "contiene": [
+      "ninguno escape de la ciudad, para ir a dar las nuevas en Jezreel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que nadie escapara a dar las nuevas",
+    "Que enviaran un regalo a Joram",
+    "Que ayunaran hasta su regreso",
+    "Que avisaran a los de Samaria"
+   ]
+  },
+  {
+   "id": "2R09-D06",
+   "dif": "dificil",
+   "ref": "2 R 9:17",
+   "pregunta": "¿Desde dónde se vio en Jezreel venir la tropa de Jehú?",
+   "explicacion": "Informaron enseguida a Joram.",
+   "verificar": [
+    {
+     "ref": "9:17",
+     "contiene": [
+      "estaba en la torre de Jezreel vio la tropa de Jehú"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Desde la torre",
+    "Desde la puerta",
+    "Desde el terrado",
+    "Desde el monte"
+   ]
+  },
+  {
+   "id": "2R09-D07",
+   "dif": "dificil",
+   "ref": "2 R 9:18",
+   "pregunta": "¿Qué ordenó Jehú al mensajero de Joram que llegó hasta él?",
+   "explicacion": "El mensajero no regresó junto al rey.",
+   "verificar": [
+    {
+     "ref": "9:18",
+     "contiene": [
+      "Vuélvete conmigo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que se volviera con él",
+    "Que regresara con Joram",
+    "Que le diera su caballo",
+    "Que fuera a Samaria"
+   ]
+  },
+  {
+   "id": "2R09-D08",
+   "dif": "dificil",
+   "ref": "2 R 9:18-19",
+   "pregunta": "¿Cuántos jinetes envió Joram, rey de Israel, antes de salir él mismo al encuentro de Jehú?",
+   "explicacion": "Ninguno de ellos volvió.",
+   "verificar": [
+    {
+     "ref": "9:18-19",
+     "contiene": [
+      "Fue, pues, el jinete a reconocerlos",
+      "Entonces envió otro jinete"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "dos",
+    "2",
+    "dos jinetes",
+    "2 jinetes"
+   ],
+   "mostrar": "Dos"
+  },
+  {
+   "id": "2R09-D09",
+   "dif": "dificil",
+   "ref": "2 R 9:22",
+   "pregunta": "¿Qué reprochó Jehú a Jezabel, además de sus fornicaciones?",
+   "explicacion": "Así respondió cuando Joram le habló de paz.",
+   "verificar": [
+    {
+     "ref": "9:22",
+     "contiene": [
+      "las fornicaciones de Jezabel tu madre, y sus muchas hechicerías"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sus hechicerías",
+    "Sus mentiras",
+    "Sus robos",
+    "Sus burlas"
+   ]
+  },
+  {
+   "id": "2R09-D10",
+   "dif": "dificil",
+   "ref": "2 R 9:25",
+   "pregunta": "¿Cómo se llamaba el capitán de Jehú?",
+   "explicacion": "Él y Jehú habían oído juntos una sentencia de Jehová.",
+   "verificar": [
+    {
+     "ref": "9:25",
+     "contiene": [
+      "Dijo luego Jehú a Bidcar su capitán"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Bidcar",
+    "Abner",
+    "Amasa",
+    "Benaía"
+   ]
+  },
+  {
+   "id": "2R09-D11",
+   "dif": "dificil",
+   "ref": "2 R 9:25",
+   "pregunta": "¿Con la gente de qué rey iban Jehú y su capitán cuando Jehová pronunció la sentencia que Jehú recordó en Jezreel?",
+   "explicacion": "Jehú se lo recordó a su capitán.",
+   "verificar": [
+    {
+     "ref": "9:25",
+     "contiene": [
+      "cuando tú y yo íbamos juntos con la gente de Acab su padre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Acab",
+    "Omri",
+    "Josafat",
+    "Hazael"
+   ]
+  },
+  {
+   "id": "2R09-D12",
+   "dif": "dificil",
+   "ref": "2 R 9:27",
+   "pregunta": "¿Por qué camino huyó Ocozías, rey de Judá, al ver lo sucedido a Joram?",
+   "explicacion": "Jehú fue tras él.",
+   "verificar": [
+    {
+     "ref": "9:27",
+     "contiene": [
+      "huyó por el camino de la casa del huerto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por el de la casa del huerto",
+    "Por el de la fuente del valle",
+    "Por el de las viñas del rey",
+    "Por el de la puerta del pozo"
+   ]
+  },
+  {
+   "id": "2R09-D13",
+   "dif": "dificil",
+   "ref": "2 R 9:27",
+   "pregunta": "¿Junto a qué lugar estaba la subida de Gur?",
+   "explicacion": "Por allí pasó Ocozías, rey de Judá, en su huida.",
+   "verificar": [
+    {
+     "ref": "9:27",
+     "contiene": [
+      "a la subida de Gur, junto a Ibleam"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ibleam",
+    "Siquem",
+    "Jericó",
+    "Hebrón"
+   ]
+  },
+  {
+   "id": "2R09-D14",
+   "dif": "dificil",
+   "ref": "2 R 9:27",
+   "pregunta": "¿En qué lugar murió Ocozías, rey de Judá?",
+   "explicacion": "Había llegado allí huyendo de Jehú.",
+   "verificar": [
+    {
+     "ref": "9:27",
+     "contiene": [
+      "Ocozías huyó a Meguido, pero murió allí"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "meguido",
+    "en meguido"
+   ],
+   "mostrar": "Meguido"
+  },
+  {
+   "id": "2R09-D15",
+   "dif": "dificil",
+   "ref": "2 R 9:30",
+   "pregunta": "¿Con qué se pintó los ojos Jezabel al oír que llegaba Jehú?",
+   "explicacion": "También se adornó la cabeza.",
+   "verificar": [
+    {
+     "ref": "9:30",
+     "contiene": [
+      "se pintó los ojos con antimonio"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con antimonio",
+    "Con púrpura",
+    "Con azafrán",
+    "Con ceniza"
+   ]
+  },
+  {
+   "id": "2R09-D16",
+   "dif": "dificil",
+   "ref": "2 R 9:31",
+   "pregunta": "¿A qué hombre, que mató a su señor, nombró Jezabel cuando Jehú entraba por la puerta?",
+   "explicacion": "Le preguntó a Jehú si a aquel le había ido bien.",
+   "verificar": [
+    {
+     "ref": "9:31",
+     "contiene": [
+      "¿Sucedió bien a Zimri, que mató a su señor?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Zimri",
+    "Joab",
+    "Absalón",
+    "Simei"
+   ]
+  },
+  {
+   "id": "2R09-D17",
+   "dif": "dificil",
+   "ref": "2 R 9:34",
+   "pregunta": "¿Qué hizo Jehú antes de dar orden de sepultar a Jezabel?",
+   "explicacion": "Hacía poco que había entrado.",
+   "verificar": [
+    {
+     "ref": "9:34",
+     "contiene": [
+      "después que comió y bebió, dijo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Comió y bebió",
+    "Oró y ayunó",
+    "Se lavó y se ungió",
+    "Durmió y descansó"
+   ]
+  },
+  {
+   "id": "2R09-D18",
+   "dif": "dificil",
+   "ref": "2 R 9:34",
+   "pregunta": "¿Qué razón dio Jehú para que sepultaran a Jezabel?",
+   "explicacion": "Lo ordenó a los suyos.",
+   "verificar": [
+    {
+     "ref": "9:34",
+     "contiene": [
+      "sepultadla, pues es hija de rey"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que era hija de rey",
+    "Que era ya anciana",
+    "Que lo pedía el pueblo",
+    "Que lo mandaba la ley"
+   ]
+  }
+ ]
+}

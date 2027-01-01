@@ -1,0 +1,909 @@
+{
+ "libro": "2 Reyes",
+ "nivel": "2 Reyes 14",
+ "titulo": "El reinado de Amasías",
+ "capitulos": [
+  14
+ ],
+ "preguntas": [
+  {
+   "id": "2R14-F01",
+   "dif": "facil",
+   "ref": "2 R 14:2",
+   "pregunta": "¿Cuántos años tenía Amasías cuando comenzó a reinar?",
+   "explicacion": "Reinó en Jerusalén.",
+   "verificar": [
+    {
+     "ref": "14:2",
+     "contiene": [
+      "Cuando comenzó a reinar era de veinticinco años"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "25",
+    "veinticinco",
+    "veinticinco anos",
+    "25 anos"
+   ],
+   "mostrar": "Veinticinco años"
+  },
+  {
+   "id": "2R14-F02",
+   "dif": "facil",
+   "ref": "2 R 14:3",
+   "pregunta": "Amasías hizo lo recto, aunque no como uno de sus antepasados. ¿Como quién?",
+   "explicacion": "Hizo, eso sí, lo mismo que Joás su padre.",
+   "verificar": [
+    {
+     "ref": "14:3",
+     "contiene": [
+      "aunque no como David su padre"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "david",
+    "como david",
+    "el rey david",
+    "su padre david",
+    "david su padre",
+    "como david su padre"
+   ],
+   "mostrar": "David"
+  },
+  {
+   "id": "2R14-F03",
+   "dif": "facil",
+   "ref": "2 R 14:6",
+   "pregunta": "¿Qué hizo Amasías con los hijos de los que dieron muerte a su padre?",
+   "explicacion": "Siguió lo escrito en la ley de Moisés.",
+   "verificar": [
+    {
+     "ref": "14:6",
+     "contiene": [
+      "no mató a los hijos de los que le dieron muerte"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No los mató",
+    "Los desterró",
+    "Los hizo siervos",
+    "Los encarceló"
+   ]
+  },
+  {
+   "id": "2R14-F04",
+   "dif": "facil",
+   "ref": "2 R 14:7",
+   "pregunta": "¿A cuántos edomitas mató Amasías?",
+   "explicacion": "Los mató en un valle.",
+   "verificar": [
+    {
+     "ref": "14:7",
+     "contiene": [
+      "mató asimismo a diez mil edomitas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A diez mil",
+    "A dos mil",
+    "A veinte mil",
+    "A cuarenta mil"
+   ]
+  },
+  {
+   "id": "2R14-F05",
+   "dif": "facil",
+   "ref": "2 R 14:8",
+   "pregunta": "¿Qué propuso Amasías por mensajeros a Joás, rey de Israel?",
+   "explicacion": "Joás le contestó por medio de un relato.",
+   "verificar": [
+    {
+     "ref": "14:8",
+     "contiene": [
+      "Ven, para que nos veamos las caras"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que se vieran las caras",
+    "Que hicieran alianza",
+    "Que se repartieran Edom",
+    "Que le prestara soldados"
+   ]
+  },
+  {
+   "id": "2R14-F06",
+   "dif": "facil",
+   "ref": "2 R 14:9",
+   "pregunta": "En la respuesta de Joás, rey de Israel, ¿a qué árbol envió a decir algo el cardo?",
+   "explicacion": "La respuesta iba dirigida a Amasías.",
+   "verificar": [
+    {
+     "ref": "14:9",
+     "contiene": [
+      "envió a decir al cedro que está en el Líbano"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cedro",
+    "al cedro",
+    "el cedro",
+    "a un cedro",
+    "un cedro"
+   ],
+   "mostrar": "Al cedro"
+  },
+  {
+   "id": "2R14-F07",
+   "dif": "facil",
+   "ref": "2 R 14:9",
+   "pregunta": "¿Qué pidió el cardo en la respuesta de Joás, rey de Israel?",
+   "explicacion": "Lo envió a decir a un árbol.",
+   "verificar": [
+    {
+     "ref": "14:9",
+     "contiene": [
+      "Da tu hija por mujer a mi hijo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Una mujer para su hijo",
+    "Un lugar a la sombra",
+    "Agua para sus raíces",
+    "Ayuda contra el fuego"
+   ]
+  },
+  {
+   "id": "2R14-F08",
+   "dif": "facil",
+   "ref": "2 R 14:9",
+   "pregunta": "¿Quiénes hollaron el cardo en la respuesta de Joás, rey de Israel?",
+   "explicacion": "Pasaron por donde estaba.",
+   "verificar": [
+    {
+     "ref": "14:9",
+     "contiene": [
+      "pasaron las fieras que están en el Líbano, y hollaron el cardo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las fieras",
+    "Los leñadores",
+    "Los caballos",
+    "Los soldados"
+   ]
+  },
+  {
+   "id": "2R14-F09",
+   "dif": "facil",
+   "ref": "2 R 14:10",
+   "pregunta": "¿Qué aconsejó Joás, rey de Israel, a Amasías?",
+   "explicacion": "Amasías no lo escuchó.",
+   "verificar": [
+    {
+     "ref": "14:10",
+     "contiene": [
+      "gloríate pues, mas quédate en tu casa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que se quedara en su casa",
+    "Que le pagara tributo",
+    "Que volviera a Edom",
+    "Que consultara a un profeta"
+   ]
+  },
+  {
+   "id": "2R14-F10",
+   "dif": "facil",
+   "ref": "2 R 14:11",
+   "pregunta": "¿En qué lugar de Judá se enfrentaron Amasías y Joás, rey de Israel?",
+   "explicacion": "Judá cayó delante de Israel.",
+   "verificar": [
+    {
+     "ref": "14:11",
+     "contiene": [
+      "se vieron las caras él y Amasías rey de Judá, en Bet-semes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En Bet-semes",
+    "En Hebrón",
+    "En Beerseba",
+    "En Gabaa"
+   ]
+  },
+  {
+   "id": "2R14-F11",
+   "dif": "facil",
+   "ref": "2 R 14:13",
+   "pregunta": "¿Qué le ocurrió a Amasías al enfrentarse con Joás, rey de Israel?",
+   "explicacion": "Después Joás fue a Jerusalén.",
+   "verificar": [
+    {
+     "ref": "14:13",
+     "contiene": [
+      "Joás rey de Israel tomó a Amasías rey de Judá"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Joás lo capturó",
+    "Una saeta lo mató",
+    "Sus siervos lo entregaron",
+    "Escapó a Egipto"
+   ]
+  },
+  {
+   "id": "2R14-F12",
+   "dif": "facil",
+   "ref": "2 R 14:14",
+   "pregunta": "¿Qué tomó Joás, rey de Israel, en Jerusalén, además del oro, la plata y los utensilios?",
+   "explicacion": "Con todo ello regresó a su tierra.",
+   "verificar": [
+    {
+     "ref": "14:14",
+     "contiene": [
+      "a los hijos tomó en rehenes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Rehenes",
+    "Caballos",
+    "Ganado",
+    "Escudos"
+   ]
+  },
+  {
+   "id": "2R14-F13",
+   "dif": "facil",
+   "ref": "2 R 14:14",
+   "pregunta": "¿A qué ciudad volvió Joás, rey de Israel, después de saquear la casa de Jehová?",
+   "explicacion": "Llevó consigo los tesoros de la casa del rey.",
+   "verificar": [
+    {
+     "ref": "14:14",
+     "contiene": [
+      "y volvió a Samaria"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "samaria",
+    "a samaria"
+   ],
+   "mostrar": "Samaria"
+  },
+  {
+   "id": "2R14-F14",
+   "dif": "facil",
+   "ref": "2 R 14:19",
+   "pregunta": "¿A qué ciudad huyó Amasías cuando conspiraron contra él?",
+   "explicacion": "Hasta allí lo persiguieron.",
+   "verificar": [
+    {
+     "ref": "14:19",
+     "contiene": [
+      "él huyó a Laquis"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "laquis",
+    "a laquis"
+   ],
+   "mostrar": "Laquis"
+  },
+  {
+   "id": "2R14-F15",
+   "dif": "facil",
+   "ref": "2 R 14:20",
+   "pregunta": "¿Sobre qué animales trajeron el cuerpo de Amasías para sepultarlo?",
+   "explicacion": "Lo sepultaron en Jerusalén.",
+   "verificar": [
+    {
+     "ref": "14:20",
+     "contiene": [
+      "Lo trajeron luego sobre caballos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "caballos",
+    "sobre caballos",
+    "unos caballos",
+    "los caballos"
+   ],
+   "mostrar": "Caballos"
+  },
+  {
+   "id": "2R14-F16",
+   "dif": "facil",
+   "ref": "2 R 14:21",
+   "pregunta": "¿A quién hizo rey el pueblo de Judá en lugar de Amasías?",
+   "explicacion": "Era hijo de Amasías.",
+   "verificar": [
+    {
+     "ref": "14:21",
+     "contiene": [
+      "todo el pueblo de Judá tomó a Azarías",
+      "lo hicieron rey en lugar de Amasías su padre"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "azarias",
+    "a azarias"
+   ],
+   "mostrar": "Azarías"
+  },
+  {
+   "id": "2R14-F17",
+   "dif": "facil",
+   "ref": "2 R 14:25",
+   "pregunta": "¿Por medio de qué profeta había hablado Jehová sobre los límites de Israel?",
+   "explicacion": "Los límites fueron restaurados conforme a su palabra.",
+   "verificar": [
+    {
+     "ref": "14:25",
+     "contiene": [
+      "la cual él había hablado por su siervo Jonás hijo de Amitai"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jonas",
+    "jonas hijo de amitai",
+    "el profeta jonas",
+    "de jonas",
+    "por jonas"
+   ],
+   "mostrar": "Jonás"
+  },
+  {
+   "id": "2R14-F18",
+   "dif": "facil",
+   "ref": "2 R 14:27",
+   "pregunta": "¿Por mano de qué rey salvó Jehová a Israel?",
+   "explicacion": "Reinaba en Samaria.",
+   "verificar": [
+    {
+     "ref": "14:27",
+     "contiene": [
+      "los salvó por mano de Jeroboam hijo de Joás"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Jeroboam hijo de Joás",
+    "Jeroboam hijo de Nabat",
+    "Joás hijo de Joacaz",
+    "Amasías hijo de Joás"
+   ]
+  },
+  {
+   "id": "2R14-F19",
+   "dif": "facil",
+   "ref": "2 R 14:29",
+   "pregunta": "¿Quién reinó en lugar de Jeroboam hijo de Joás?",
+   "explicacion": "Era hijo suyo.",
+   "verificar": [
+    {
+     "ref": "14:29",
+     "contiene": [
+      "durmió Jeroboam con sus padres, los reyes de Israel, y reinó en su lugar Zacarías su hijo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "zacarias",
+    "zacarias su hijo",
+    "su hijo zacarias"
+   ],
+   "mostrar": "Zacarías"
+  },
+  {
+   "id": "2R14-D01",
+   "dif": "dificil",
+   "ref": "2 R 14:2",
+   "pregunta": "¿Cuántos años reinó Amasías en Jerusalén?",
+   "explicacion": "Era hijo de Joás, rey de Judá.",
+   "verificar": [
+    {
+     "ref": "14:2",
+     "contiene": [
+      "veintinueve años reinó en Jerusalén"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "29",
+    "veintinueve",
+    "veintinueve anos",
+    "29 anos"
+   ],
+   "mostrar": "Veintinueve años"
+  },
+  {
+   "id": "2R14-D02",
+   "dif": "dificil",
+   "ref": "2 R 14:2",
+   "pregunta": "¿Cómo se llamaba la madre de Amasías?",
+   "explicacion": "Era de Jerusalén.",
+   "verificar": [
+    {
+     "ref": "14:2",
+     "contiene": [
+      "el nombre de su madre fue Joadán"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "joadan"
+   ],
+   "mostrar": "Joadán"
+  },
+  {
+   "id": "2R14-D03",
+   "dif": "dificil",
+   "ref": "2 R 14:6",
+   "pregunta": "Según el mandato de Jehová que siguió Amasías, ¿por qué moriría cada uno?",
+   "explicacion": "Estaba escrito en el libro de la ley de Moisés.",
+   "verificar": [
+    {
+     "ref": "14:6",
+     "contiene": [
+      "cada uno morirá por su propio pecado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por su propio pecado",
+    "Por el pecado de su rey",
+    "Por el pecado de su pueblo",
+    "Por el pecado de su hermano"
+   ]
+  },
+  {
+   "id": "2R14-D04",
+   "dif": "dificil",
+   "ref": "2 R 14:7",
+   "pregunta": "¿En qué valle mató Amasías a los edomitas?",
+   "explicacion": "Después tomó otro lugar en batalla.",
+   "verificar": [
+    {
+     "ref": "14:7",
+     "contiene": [
+      "edomitas en el Valle de la Sal"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "la sal",
+    "sal",
+    "de la sal",
+    "valle de la sal",
+    "el valle de la sal",
+    "en el valle de la sal",
+    "el de la sal",
+    "en el de la sal"
+   ],
+   "mostrar": "El Valle de la Sal"
+  },
+  {
+   "id": "2R14-D05",
+   "dif": "dificil",
+   "ref": "2 R 14:7",
+   "pregunta": "¿Qué lugar tomó Amasías en batalla y le cambió el nombre?",
+   "explicacion": "El nombre nuevo se conservaba «hasta hoy».",
+   "verificar": [
+    {
+     "ref": "14:7",
+     "contiene": [
+      "tomó a Sela en batalla"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sela",
+    "a sela"
+   ],
+   "mostrar": "Sela"
+  },
+  {
+   "id": "2R14-D06",
+   "dif": "dificil",
+   "ref": "2 R 14:7",
+   "pregunta": "¿Qué nombre nuevo puso Amasías al lugar que tomó en batalla?",
+   "explicacion": "El nombre duraba «hasta hoy».",
+   "verificar": [
+    {
+     "ref": "14:7",
+     "contiene": [
+      "en batalla, y la llamó Jocteel, hasta hoy"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Jocteel",
+    "Bet-el",
+    "Peniel",
+    "Jezreel"
+   ]
+  },
+  {
+   "id": "2R14-D07",
+   "dif": "dificil",
+   "ref": "2 R 14:9",
+   "pregunta": "¿Dónde estaba el cardo del que habló Joás, rey de Israel?",
+   "explicacion": "Joás le hablaba así a Amasías.",
+   "verificar": [
+    {
+     "ref": "14:9",
+     "contiene": [
+      "El cardo que está en el Líbano"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "libano",
+    "el libano",
+    "en el libano",
+    "en libano"
+   ],
+   "mostrar": "En el Líbano"
+  },
+  {
+   "id": "2R14-D08",
+   "dif": "dificil",
+   "ref": "2 R 14:10",
+   "pregunta": "Según Joás, rey de Israel, ¿qué le había pasado al corazón de Amasías al derrotar a Edom?",
+   "explicacion": "Se lo dijo en su respuesta a los mensajeros.",
+   "verificar": [
+    {
+     "ref": "14:10",
+     "contiene": [
+      "has derrotado a Edom, y tu corazón se ha envanecido"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se había envanecido",
+    "Se había endurecido",
+    "Se había entristecido",
+    "Se había atemorizado"
+   ]
+  },
+  {
+   "id": "2R14-D09",
+   "dif": "dificil",
+   "ref": "2 R 14:10",
+   "pregunta": "Según la advertencia de Joás, rey de Israel, ¿quién caería junto con Amasías?",
+   "explicacion": "Le preguntó para qué se metía en un mal.",
+   "verificar": [
+    {
+     "ref": "14:10",
+     "contiene": [
+      "para que caigas tú y Judá contigo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Judá",
+    "Edom",
+    "Siria",
+    "Samaria"
+   ]
+  },
+  {
+   "id": "2R14-D10",
+   "dif": "dificil",
+   "ref": "2 R 14:12",
+   "pregunta": "¿Adónde huyeron los de Judá al caer delante de Israel?",
+   "explicacion": "Su rey no pudo escapar.",
+   "verificar": [
+    {
+     "ref": "14:12",
+     "contiene": [
+      "huyeron, cada uno a su tienda"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cada uno a su tienda",
+    "Todos a Jerusalén",
+    "Unos a Edom y otros a Egipto",
+    "Todos a los montes"
+   ]
+  },
+  {
+   "id": "2R14-D11",
+   "dif": "dificil",
+   "ref": "2 R 14:13",
+   "pregunta": "¿Cuántos codos del muro de Jerusalén rompió Joás, rey de Israel?",
+   "explicacion": "Era el tramo que había entre dos puertas.",
+   "verificar": [
+    {
+     "ref": "14:13",
+     "contiene": [
+      "hasta la puerta de la esquina, cuatrocientos codos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "400",
+    "cuatrocientos",
+    "cuatrocientos codos",
+    "400 codos"
+   ],
+   "mostrar": "Cuatrocientos codos"
+  },
+  {
+   "id": "2R14-D12",
+   "dif": "dificil",
+   "ref": "2 R 14:13",
+   "pregunta": "Joás, rey de Israel, rompió el muro de Jerusalén desde la puerta de Efraín. ¿Hasta qué puerta?",
+   "explicacion": "Venía de tomar a Amasías.",
+   "verificar": [
+    {
+     "ref": "14:13",
+     "contiene": [
+      "desde la puerta de Efraín hasta la puerta de la esquina"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La puerta de la esquina",
+    "La puerta del Pescado",
+    "La puerta de las Aguas",
+    "La puerta del Valle"
+   ]
+  },
+  {
+   "id": "2R14-D13",
+   "dif": "dificil",
+   "ref": "2 R 14:17",
+   "pregunta": "¿Cuántos años vivió Amasías después de la muerte de Joás, rey de Israel?",
+   "explicacion": "Sobrevivió al rey que lo había vencido.",
+   "verificar": [
+    {
+     "ref": "14:17",
+     "contiene": [
+      "vivió después de la muerte de Joás hijo de Joacaz, rey de Israel, quince años"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "15",
+    "quince",
+    "quince anos",
+    "15 anos"
+   ],
+   "mostrar": "Quince años"
+  },
+  {
+   "id": "2R14-D14",
+   "dif": "dificil",
+   "ref": "2 R 14:21",
+   "pregunta": "¿Cuántos años tenía el hijo de Amasías cuando el pueblo lo hizo rey?",
+   "explicacion": "Ocupó el lugar de su padre.",
+   "verificar": [
+    {
+     "ref": "14:21",
+     "contiene": [
+      "que era de dieciséis años, y lo hicieron rey"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "16",
+    "dieciseis",
+    "dieciseis anos",
+    "16 anos"
+   ],
+   "mostrar": "Dieciséis años"
+  },
+  {
+   "id": "2R14-D15",
+   "dif": "dificil",
+   "ref": "2 R 14:22",
+   "pregunta": "¿Qué lugar reedificó y restituyó a Judá el rey que siguió a Amasías?",
+   "explicacion": "Lo hizo después de la muerte de su padre.",
+   "verificar": [
+    {
+     "ref": "14:22",
+     "contiene": [
+      "Reedificó él a Elat, y la restituyó a Judá"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "elat",
+    "a elat"
+   ],
+   "mostrar": "Elat"
+  },
+  {
+   "id": "2R14-D16",
+   "dif": "dificil",
+   "ref": "2 R 14:23",
+   "pregunta": "¿Cuántos años reinó Jeroboam hijo de Joás?",
+   "explicacion": "Reinó sobre Israel en Samaria.",
+   "verificar": [
+    {
+     "ref": "14:23",
+     "contiene": [
+      "comenzó a reinar Jeroboam hijo de Joás",
+      "reinó cuarenta y un años"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "41",
+    "cuarenta y uno",
+    "cuarenta y un",
+    "cuarenta y un anos",
+    "41 anos"
+   ],
+   "mostrar": "Cuarenta y un años"
+  },
+  {
+   "id": "2R14-D17",
+   "dif": "dificil",
+   "ref": "2 R 14:25",
+   "pregunta": "Jeroboam hijo de Joás restauró los límites de Israel desde la entrada de Hamat. ¿Hasta qué mar?",
+   "explicacion": "Fue conforme a la palabra de Jehová.",
+   "verificar": [
+    {
+     "ref": "14:25",
+     "contiene": [
+      "desde la entrada de Hamat hasta el mar del Arabá"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "araba",
+    "el araba",
+    "del araba",
+    "mar del araba",
+    "el mar del araba",
+    "hasta el mar del araba",
+    "el del araba"
+   ],
+   "mostrar": "El mar del Arabá"
+  },
+  {
+   "id": "2R14-D18",
+   "dif": "dificil",
+   "ref": "2 R 14:25",
+   "pregunta": "¿De qué lugar era el profeta hijo de Amitai?",
+   "explicacion": "El relato lo llama siervo de Jehová.",
+   "verificar": [
+    {
+     "ref": "14:25",
+     "contiene": [
+      "hijo de Amitai, profeta que fue de Gat-hefer"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Gat-hefer",
+    "De Anatot",
+    "De Tecoa",
+    "De Abel-mehola"
+   ]
+  },
+  {
+   "id": "2R14-D19",
+   "dif": "dificil",
+   "ref": "2 R 14:26",
+   "pregunta": "¿Cómo era la aflicción de Israel que miró Jehová cuando no había quien le diese ayuda?",
+   "explicacion": "No quedaba siervo ni libre.",
+   "verificar": [
+    {
+     "ref": "14:26",
+     "contiene": [
+      "Jehová miró la muy amarga aflicción de Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Muy amarga",
+    "Muy breve",
+    "Muy antigua",
+    "Muy secreta"
+   ]
+  },
+  {
+   "id": "2R14-D20",
+   "dif": "dificil",
+   "ref": "2 R 14:27",
+   "pregunta": "¿Qué no había determinado Jehová hacer con el nombre de Israel?",
+   "explicacion": "Por eso los salvó.",
+   "verificar": [
+    {
+     "ref": "14:27",
+     "contiene": [
+      "Jehová no había determinado raer el nombre de Israel de debajo del cielo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Raerlo de debajo del cielo",
+    "Darlo a otro pueblo",
+    "Cambiarlo por el de Judá",
+    "Escribirlo en un libro"
+   ]
+  },
+  {
+   "id": "2R14-D21",
+   "dif": "dificil",
+   "ref": "2 R 14:28",
+   "pregunta": "¿Qué ciudad restituyó Jeroboam hijo de Joás al dominio de Israel, además de Hamat?",
+   "explicacion": "Habían pertenecido a Judá.",
+   "verificar": [
+    {
+     "ref": "14:28",
+     "contiene": [
+      "restituyó al dominio de Israel a Damasco y Hamat"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "damasco",
+    "a damasco"
+   ],
+   "mostrar": "Damasco"
+  }
+ ]
+}

@@ -1,0 +1,822 @@
+{
+ "libro": "2 Reyes",
+ "nivel": "2 Reyes 13",
+ "titulo": "El arco y las saetas",
+ "capitulos": [
+  13
+ ],
+ "preguntas": [
+  {
+   "id": "2R13-F01",
+   "dif": "facil",
+   "ref": "2 R 13:1",
+   "pregunta": "¿De quién era hijo Joacaz, rey de Israel?",
+   "explicacion": "Joacaz reinó en Samaria.",
+   "verificar": [
+    {
+     "ref": "13:1",
+     "contiene": [
+      "Joacaz hijo de Jehú"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jehu",
+    "de jehu"
+   ],
+   "mostrar": "Jehú"
+  },
+  {
+   "id": "2R13-F02",
+   "dif": "facil",
+   "ref": "2 R 13:2",
+   "pregunta": "¿Los pecados de qué hijo de Nabat siguió Joacaz?",
+   "explicacion": "Joacaz no se apartó de ellos.",
+   "verificar": [
+    {
+     "ref": "13:2",
+     "contiene": [
+      "siguió en los pecados de Jeroboam hijo de Nabat"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jeroboam",
+    "jeroboam hijo de nabat",
+    "los de jeroboam",
+    "de jeroboam"
+   ],
+   "mostrar": "Jeroboam"
+  },
+  {
+   "id": "2R13-F03",
+   "dif": "facil",
+   "ref": "2 R 13:22",
+   "pregunta": "¿Qué rey de Siria afligió a Israel todo el tiempo de Joacaz?",
+   "explicacion": "Jehová se compadeció de Israel.",
+   "verificar": [
+    {
+     "ref": "13:22",
+     "contiene": [
+      "Hazael, pues, rey de Siria, afligió a Israel todo el tiempo de Joacaz"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "hazael",
+    "el rey hazael"
+   ],
+   "mostrar": "Hazael"
+  },
+  {
+   "id": "2R13-F04",
+   "dif": "facil",
+   "ref": "2 R 13:4",
+   "pregunta": "¿Qué hizo Joacaz cuando Siria oprimía a Israel?",
+   "explicacion": "Jehová lo oyó.",
+   "verificar": [
+    {
+     "ref": "13:4",
+     "contiene": [
+      "Joacaz oró en presencia de Jehová, y Jehová lo oyó"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Oró en presencia de Jehová",
+    "Pidió ayuda al rey de Judá",
+    "Buscó refugio en Egipto",
+    "Envió plata y oro a Damasco"
+   ]
+  },
+  {
+   "id": "2R13-F05",
+   "dif": "facil",
+   "ref": "2 R 13:5",
+   "pregunta": "¿Qué dio Jehová a Israel en tiempos de Joacaz?",
+   "explicacion": "Así salieron del poder de los sirios.",
+   "verificar": [
+    {
+     "ref": "13:5",
+     "contiene": [
+      "dio Jehová salvador a Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un salvador",
+    "Un nuevo templo",
+    "Una gran cosecha",
+    "Un pacto con Siria"
+   ]
+  },
+  {
+   "id": "2R13-F06",
+   "dif": "facil",
+   "ref": "2 R 13:7",
+   "pregunta": "¿Cuántos hombres de a pie le quedaron a Joacaz?",
+   "explicacion": "El rey de Siria había destruido a los demás.",
+   "verificar": [
+    {
+     "ref": "13:7",
+     "contiene": [
+      "diez mil hombres de a pie"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Diez mil",
+    "Siete mil",
+    "Veinte mil",
+    "Cuarenta mil"
+   ]
+  },
+  {
+   "id": "2R13-F07",
+   "dif": "facil",
+   "ref": "2 R 13:9",
+   "pregunta": "¿En qué ciudad sepultaron a Joacaz, rey de Israel?",
+   "explicacion": "Otro reinó después en su lugar.",
+   "verificar": [
+    {
+     "ref": "13:9",
+     "contiene": [
+      "durmió Joacaz con sus padres, y lo sepultaron en Samaria"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "samaria",
+    "en samaria"
+   ],
+   "mostrar": "Samaria"
+  },
+  {
+   "id": "2R13-F08",
+   "dif": "facil",
+   "ref": "2 R 13:9",
+   "pregunta": "¿Quién reinó en lugar de Joacaz, rey de Israel?",
+   "explicacion": "Era hijo suyo.",
+   "verificar": [
+    {
+     "ref": "13:9",
+     "contiene": [
+      "reinó en su lugar Joás su hijo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "joas",
+    "joas su hijo",
+    "su hijo joas",
+    "joas hijo de joacaz"
+   ],
+   "mostrar": "Joás"
+  },
+  {
+   "id": "2R13-F09",
+   "dif": "facil",
+   "ref": "2 R 13:13",
+   "pregunta": "¿Quién se sentó sobre el trono de Joás, rey de Israel, después de su muerte?",
+   "explicacion": "Joás fue sepultado con los reyes de Israel.",
+   "verificar": [
+    {
+     "ref": "13:13",
+     "contiene": [
+      "durmió Joás con sus padres, y se sentó Jeroboam sobre su trono"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Jeroboam",
+    "Amasías",
+    "Ocozías",
+    "Azarías"
+   ]
+  },
+  {
+   "id": "2R13-F10",
+   "dif": "facil",
+   "ref": "2 R 13:14",
+   "pregunta": "¿Cómo estaba Eliseo cuando descendió a él Joás, rey de Israel?",
+   "explicacion": "De aquello murió después.",
+   "verificar": [
+    {
+     "ref": "13:14",
+     "contiene": [
+      "Estaba Eliseo enfermo de la enfermedad de que murió"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Enfermo",
+    "Encarcelado",
+    "Ayunando",
+    "Ciego"
+   ]
+  },
+  {
+   "id": "2R13-F11",
+   "dif": "facil",
+   "ref": "2 R 13:14",
+   "pregunta": "¿Qué hacía Joás, rey de Israel, mientras hablaba delante de Eliseo?",
+   "explicacion": "Había descendido a verlo.",
+   "verificar": [
+    {
+     "ref": "13:14",
+     "contiene": [
+      "descendió a él Joás rey de Israel, y llorando delante de él"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lloraba",
+    "Reía",
+    "Temblaba",
+    "Danzaba"
+   ]
+  },
+  {
+   "id": "2R13-F12",
+   "dif": "facil",
+   "ref": "2 R 13:14",
+   "pregunta": "¿Cómo llamó Joás, rey de Israel, a Eliseo?",
+   "explicacion": "Se lo dijo dos veces.",
+   "verificar": [
+    {
+     "ref": "13:14",
+     "contiene": [
+      "dijo: ¡Padre mío, padre mío"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Padre mío",
+    "Señor mío",
+    "Maestro mío",
+    "Hermano mío"
+   ]
+  },
+  {
+   "id": "2R13-F13",
+   "dif": "facil",
+   "ref": "2 R 13:16",
+   "pregunta": "¿Qué hizo Eliseo cuando el rey Joás puso su mano sobre el arco?",
+   "explicacion": "Luego le dio otra orden.",
+   "verificar": [
+    {
+     "ref": "13:16",
+     "contiene": [
+      "puso Eliseo sus manos sobre las manos del rey"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Puso sus manos sobre las del rey",
+    "Ungió con aceite la frente del rey",
+    "Derramó agua sobre la mano del rey",
+    "Ciñó con su manto los lomos del rey"
+   ]
+  },
+  {
+   "id": "2R13-F14",
+   "dif": "facil",
+   "ref": "2 R 13:17",
+   "pregunta": "¿Cómo llamó Eliseo a la saeta que tiró el rey Joás?",
+   "explicacion": "Anunciaba que heriría a los sirios.",
+   "verificar": [
+    {
+     "ref": "13:17",
+     "contiene": [
+      "dijo Eliseo: Saeta de salvación de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Saeta de salvación de Jehová",
+    "Saeta de juicio de Jehová",
+    "Saeta de fuego de Jehová",
+    "Saeta de paz de Jehová"
+   ]
+  },
+  {
+   "id": "2R13-F15",
+   "dif": "facil",
+   "ref": "2 R 13:18",
+   "pregunta": "¿Qué mandó Eliseo golpear al rey Joás?",
+   "explicacion": "Antes le hizo tomar las saetas.",
+   "verificar": [
+    {
+     "ref": "13:18",
+     "contiene": [
+      "le dijo: Golpea la tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La tierra",
+    "La puerta",
+    "El altar",
+    "El escudo"
+   ]
+  },
+  {
+   "id": "2R13-F16",
+   "dif": "facil",
+   "ref": "2 R 13:18",
+   "pregunta": "¿Cuántas veces golpeó el rey Joás antes de detenerse?",
+   "explicacion": "Al varón de Dios le parecieron pocas.",
+   "verificar": [
+    {
+     "ref": "13:18",
+     "contiene": [
+      "él la golpeó tres veces, y se detuvo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "3",
+    "tres",
+    "tres veces",
+    "3 veces"
+   ],
+   "mostrar": "Tres"
+  },
+  {
+   "id": "2R13-F17",
+   "dif": "facil",
+   "ref": "2 R 13:19",
+   "pregunta": "¿Cómo reaccionó Eliseo cuando el rey Joás dejó de golpear?",
+   "explicacion": "Esperaba que siguiera.",
+   "verificar": [
+    {
+     "ref": "13:19",
+     "contiene": [
+      "el varón de Dios, enojado contra él"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se enojó contra él",
+    "Se alegró con él",
+    "Lo bendijo",
+    "Se quedó callado"
+   ]
+  },
+  {
+   "id": "2R13-F18",
+   "dif": "facil",
+   "ref": "2 R 13:21",
+   "pregunta": "¿Qué le sucedió al muerto que arrojaron en el sepulcro de Eliseo?",
+   "explicacion": "Se levantó sobre sus pies.",
+   "verificar": [
+    {
+     "ref": "13:21",
+     "contiene": [
+      "revivió, y se levantó sobre sus pies"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Revivió",
+    "Se hizo polvo",
+    "Desapareció",
+    "Quedó sin sepultar"
+   ]
+  },
+  {
+   "id": "2R13-F19",
+   "dif": "facil",
+   "ref": "2 R 13:25",
+   "pregunta": "¿De mano de quién tomó Joás, rey de Israel, las ciudades que Siria había ganado en guerra?",
+   "explicacion": "Las restituyó a Israel.",
+   "verificar": [
+    {
+     "ref": "13:25",
+     "contiene": [
+      "tomó de mano de Ben-adad hijo de Hazael las ciudades"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ben adad",
+    "ben adad",
+    "benadad",
+    "de ben adad",
+    "de ben adad",
+    "de benadad",
+    "ben adad hijo de hazael",
+    "ben adad hijo de hazael"
+   ],
+   "mostrar": "Ben-adad"
+  },
+  {
+   "id": "2R13-D01",
+   "dif": "dificil",
+   "ref": "2 R 13:1",
+   "pregunta": "¿Cuántos años reinó Joacaz, rey de Israel?",
+   "explicacion": "Reinó en Samaria.",
+   "verificar": [
+    {
+     "ref": "13:1",
+     "contiene": [
+      "comenzó a reinar Joacaz",
+      "y reinó diecisiete años"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "17",
+    "diecisiete",
+    "diecisiete anos",
+    "17 anos"
+   ],
+   "mostrar": "Diecisiete años"
+  },
+  {
+   "id": "2R13-D02",
+   "dif": "dificil",
+   "ref": "2 R 13:4",
+   "pregunta": "¿Qué miró Jehová en Israel en tiempos de Joacaz?",
+   "explicacion": "La causaba el rey de Siria.",
+   "verificar": [
+    {
+     "ref": "13:4",
+     "contiene": [
+      "porque miró la aflicción de Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su aflicción",
+    "Su justicia",
+    "Su soberbia",
+    "Su riqueza"
+   ]
+  },
+  {
+   "id": "2R13-D03",
+   "dif": "dificil",
+   "ref": "2 R 13:5",
+   "pregunta": "¿Dónde habitaron los hijos de Israel tras salir del poder de los sirios?",
+   "explicacion": "Volvieron a vivir como antes.",
+   "verificar": [
+    {
+     "ref": "13:5",
+     "contiene": [
+      "habitaron los hijos de Israel en sus tiendas, como antes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En sus tiendas",
+    "En cuevas",
+    "En Jerusalén",
+    "Al otro lado del Jordán"
+   ]
+  },
+  {
+   "id": "2R13-D04",
+   "dif": "dificil",
+   "ref": "2 R 13:6",
+   "pregunta": "¿La imagen de qué diosa permaneció en Samaria?",
+   "explicacion": "Israel no se apartó de sus pecados.",
+   "verificar": [
+    {
+     "ref": "13:6",
+     "contiene": [
+      "la imagen de Asera permaneció en Samaria"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "asera",
+    "de asera",
+    "la de asera"
+   ],
+   "mostrar": "Asera"
+  },
+  {
+   "id": "2R13-D05",
+   "dif": "dificil",
+   "ref": "2 R 13:7",
+   "pregunta": "¿Cuántos hombres de a caballo le quedaron a Joacaz?",
+   "explicacion": "También le quedaron algunos carros.",
+   "verificar": [
+    {
+     "ref": "13:7",
+     "contiene": [
+      "cincuenta hombres de a caballo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "50",
+    "cincuenta",
+    "cincuenta hombres",
+    "50 hombres"
+   ],
+   "mostrar": "Cincuenta"
+  },
+  {
+   "id": "2R13-D06",
+   "dif": "dificil",
+   "ref": "2 R 13:7",
+   "pregunta": "¿Cuántos carros le quedaron a Joacaz?",
+   "explicacion": "El rey de Siria había destruido a su gente.",
+   "verificar": [
+    {
+     "ref": "13:7",
+     "contiene": [
+      "diez carros"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "10",
+    "diez",
+    "diez carros",
+    "10 carros"
+   ],
+   "mostrar": "Diez"
+  },
+  {
+   "id": "2R13-D07",
+   "dif": "dificil",
+   "ref": "2 R 13:7",
+   "pregunta": "¿Cómo había puesto el rey de Siria a la gente de Joacaz?",
+   "explicacion": "Le quedaron muy pocos hombres.",
+   "verificar": [
+    {
+     "ref": "13:7",
+     "contiene": [
+      "los había puesto como el polvo para hollar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como el polvo para hollar",
+    "Como la paja para quemar",
+    "Como la hierba para segar",
+    "Como el barro para pisar"
+   ]
+  },
+  {
+   "id": "2R13-D08",
+   "dif": "dificil",
+   "ref": "2 R 13:10",
+   "pregunta": "¿Cuántos años reinó Joás, rey de Israel?",
+   "explicacion": "Reinó en Samaria, como su padre.",
+   "verificar": [
+    {
+     "ref": "13:10",
+     "contiene": [
+      "comenzó a reinar Joás hijo de Joacaz",
+      "y reinó dieciséis años"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "16",
+    "dieciseis",
+    "dieciseis anos",
+    "16 anos"
+   ],
+   "mostrar": "Dieciséis años"
+  },
+  {
+   "id": "2R13-D09",
+   "dif": "dificil",
+   "ref": "2 R 13:12",
+   "pregunta": "¿Contra qué rey de Judá guerreó Joás, rey de Israel?",
+   "explicacion": "Sus hechos estaban escritos en las crónicas de los reyes de Israel.",
+   "verificar": [
+    {
+     "ref": "13:12",
+     "contiene": [
+      "el esfuerzo con que guerreó contra Amasías rey de Judá"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "amasias",
+    "contra amasias",
+    "el rey amasias"
+   ],
+   "mostrar": "Amasías"
+  },
+  {
+   "id": "2R13-D10",
+   "dif": "dificil",
+   "ref": "2 R 13:14",
+   "pregunta": "¿Qué dijo Joás, rey de Israel, que era Eliseo?",
+   "explicacion": "Lo dijo al visitarlo.",
+   "verificar": [
+    {
+     "ref": "13:14",
+     "contiene": [
+      "carro de Israel y su gente de a caballo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Carro de Israel y su gente de a caballo",
+    "Lámpara de Israel y su luz en la noche",
+    "Muro de Israel y su torre de defensa",
+    "Roca de Israel y su lugar de refugio"
+   ]
+  },
+  {
+   "id": "2R13-D11",
+   "dif": "dificil",
+   "ref": "2 R 13:17",
+   "pregunta": "¿Hacia dónde daba la ventana que Eliseo mandó abrir al rey Joás?",
+   "explicacion": "El rey mismo la abrió.",
+   "verificar": [
+    {
+     "ref": "13:17",
+     "contiene": [
+      "Abre la ventana que da al oriente"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "oriente",
+    "al oriente",
+    "hacia el oriente",
+    "el oriente",
+    "este",
+    "al este",
+    "hacia el este",
+    "el este"
+   ],
+   "mostrar": "Al oriente"
+  },
+  {
+   "id": "2R13-D12",
+   "dif": "dificil",
+   "ref": "2 R 13:17",
+   "pregunta": "¿Dónde heriría Joás, rey de Israel, a los sirios, según Eliseo?",
+   "explicacion": "Los heriría hasta consumirlos.",
+   "verificar": [
+    {
+     "ref": "13:17",
+     "contiene": [
+      "herirás a los sirios en Afec"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "afec",
+    "en afec"
+   ],
+   "mostrar": "Afec"
+  },
+  {
+   "id": "2R13-D13",
+   "dif": "dificil",
+   "ref": "2 R 13:19",
+   "pregunta": "Según Eliseo, ¿cuántos golpes habrían bastado para derrotar del todo a Siria?",
+   "explicacion": "El rey se había detenido antes.",
+   "verificar": [
+    {
+     "ref": "13:19",
+     "contiene": [
+      "Al dar cinco o seis golpes, hubieras derrotado a Siria"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cinco o seis",
+    "Siete u ocho",
+    "Nueve o diez",
+    "Once o doce"
+   ]
+  },
+  {
+   "id": "2R13-D14",
+   "dif": "dificil",
+   "ref": "2 R 13:20",
+   "pregunta": "¿De qué pueblo eran los que vinieron a la tierra, entrado el año, tras la muerte de Eliseo?",
+   "explicacion": "Llegaron en bandas armadas.",
+   "verificar": [
+    {
+     "ref": "13:20",
+     "contiene": [
+      "vinieron bandas armadas de moabitas a la tierra"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "moab",
+    "de moab",
+    "moabitas",
+    "los moabitas",
+    "moabita",
+    "de los moabitas"
+   ],
+   "mostrar": "Moabitas"
+  },
+  {
+   "id": "2R13-D15",
+   "dif": "dificil",
+   "ref": "2 R 13:21",
+   "pregunta": "¿Por qué arrojaron unos hombres un cadáver en el sepulcro de Eliseo?",
+   "explicacion": "Estaban sepultando a un hombre.",
+   "verificar": [
+    {
+     "ref": "13:21",
+     "contiene": [
+      "súbitamente vieron una banda armada, y arrojaron el cadáver"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque vieron una banda armada",
+    "Porque se lo mandó el rey Joás",
+    "Porque llegaba el día de reposo",
+    "Porque no hallaron otro lugar"
+   ]
+  },
+  {
+   "id": "2R13-D16",
+   "dif": "dificil",
+   "ref": "2 R 13:21",
+   "pregunta": "¿Qué tocó el muerto al caer en el sepulcro de Eliseo?",
+   "explicacion": "Entonces ocurrió algo asombroso.",
+   "verificar": [
+    {
+     "ref": "13:21",
+     "contiene": [
+      "cuando llegó a tocar el muerto los huesos de Eliseo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los huesos de Eliseo",
+    "El manto de Eliseo",
+    "La vara de Eliseo",
+    "Las saetas de Eliseo"
+   ]
+  },
+  {
+   "id": "2R13-D17",
+   "dif": "dificil",
+   "ref": "2 R 13:23",
+   "pregunta": "¿Con quiénes era el pacto por el que Jehová se compadeció de Israel?",
+   "explicacion": "Por eso no quiso destruirlos.",
+   "verificar": [
+    {
+     "ref": "13:23",
+     "contiene": [
+      "a causa de su pacto con Abraham, Isaac y Jacob"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "abraham isaac jacob",
+    "abraham isaac y jacob",
+    "con abraham isaac y jacob",
+    "abraham y isaac y jacob"
+   ],
+   "mostrar": "Abraham, Isaac y Jacob",
+   "conjunto": true
+  }
+ ]
+}

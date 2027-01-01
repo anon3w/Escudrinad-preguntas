@@ -1,0 +1,715 @@
+{
+ "libro": "2 Reyes",
+ "nivel": "2 Reyes 16",
+ "titulo": "Acaz, rey de Judá",
+ "capitulos": [
+  16
+ ],
+ "preguntas": [
+  {
+   "id": "2R16-F01",
+   "dif": "facil",
+   "ref": "2 R 16:2",
+   "pregunta": "¿Cuántos años reinó Acaz en Jerusalén?",
+   "explicacion": "No hizo lo recto ante los ojos de Jehová.",
+   "verificar": [
+    {
+     "ref": "16:2",
+     "contiene": [
+      "y reinó en Jerusalén dieciséis años"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Dieciséis",
+    "Dos",
+    "Treinta y uno",
+    "Cincuenta y cinco"
+   ]
+  },
+  {
+   "id": "2R16-F02",
+   "dif": "facil",
+   "ref": "2 R 16:2",
+   "pregunta": "¿Con qué rey se compara a Acaz al decir que no hizo lo recto?",
+   "explicacion": "El texto lo llama su padre.",
+   "verificar": [
+    {
+     "ref": "16:2",
+     "contiene": [
+      "no hizo lo recto ante los ojos de Jehová su Dios, como David su padre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "David",
+    "Salomón",
+    "Josafat",
+    "Asa"
+   ]
+  },
+  {
+   "id": "2R16-F03",
+   "dif": "facil",
+   "ref": "2 R 16:3",
+   "pregunta": "¿En el camino de quiénes anduvo Acaz?",
+   "explicacion": "Él reinaba en Judá.",
+   "verificar": [
+    {
+     "ref": "16:3",
+     "contiene": [
+      "Antes anduvo en el camino de los reyes de Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De los reyes de Israel",
+    "De los reyes de Egipto",
+    "De los jueces de Israel",
+    "De los príncipes de Edom"
+   ]
+  },
+  {
+   "id": "2R16-F04",
+   "dif": "facil",
+   "ref": "2 R 16:3",
+   "pregunta": "¿A quién hizo pasar Acaz por fuego?",
+   "explicacion": "Se cuenta entre las prácticas abominables.",
+   "verificar": [
+    {
+     "ref": "16:3",
+     "contiene": [
+      "y aun hizo pasar por fuego a su hijo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "a su hijo",
+    "su hijo",
+    "hijo",
+    "al hijo",
+    "un hijo",
+    "a un hijo",
+    "a su propio hijo",
+    "su propio hijo"
+   ],
+   "mostrar": "A su hijo"
+  },
+  {
+   "id": "2R16-F05",
+   "dif": "facil",
+   "ref": "2 R 16:5",
+   "pregunta": "¿Cómo terminó el ataque de los reyes de Siria y de Israel contra Jerusalén?",
+   "explicacion": "Habían subido a sitiar a Acaz.",
+   "verificar": [
+    {
+     "ref": "16:5",
+     "contiene": [
+      "sitiar a Acaz; mas no pudieron tomarla"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No pudieron tomar la ciudad",
+    "Quemaron toda la ciudad",
+    "Se llevaron cautivo a Acaz",
+    "Derribaron parte del muro"
+   ]
+  },
+  {
+   "id": "2R16-F06",
+   "dif": "facil",
+   "ref": "2 R 16:5",
+   "pregunta": "¿Qué rey de Israel subió con el rey de Siria a hacer guerra contra Acaz?",
+   "explicacion": "Los dos atacaron Jerusalén.",
+   "verificar": [
+    {
+     "ref": "16:5",
+     "contiene": [
+      "Rezín rey de Siria y Peka hijo de Remalías, rey de Israel, subieron a Jerusalén"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Peka",
+    "Oseas",
+    "Manahem",
+    "Salum"
+   ]
+  },
+  {
+   "id": "2R16-F07",
+   "dif": "facil",
+   "ref": "2 R 16:7",
+   "pregunta": "¿A qué rey pidió Acaz que subiera a defenderlo?",
+   "explicacion": "Le envió embajadores.",
+   "verificar": [
+    {
+     "ref": "16:7",
+     "contiene": [
+      "Acaz envió embajadores a Tiglat-pileser rey de Asiria",
+      "sube, y defiéndeme"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al rey de Asiria",
+    "Al rey de Egipto",
+    "Al rey de Edom",
+    "Al rey de Hamat"
+   ]
+  },
+  {
+   "id": "2R16-F08",
+   "dif": "facil",
+   "ref": "2 R 16:8",
+   "pregunta": "¿Qué dos metales envió Acaz como presente a Tiglat-pileser?",
+   "explicacion": "Así acompañó su petición de ayuda.",
+   "verificar": [
+    {
+     "ref": "16:8",
+     "contiene": [
+      "tomando Acaz la plata y el oro"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "plata oro",
+    "plata y oro",
+    "la plata y el oro",
+    "oro y plata",
+    "el oro y la plata"
+   ],
+   "mostrar": "Plata y oro",
+   "conjunto": true
+  },
+  {
+   "id": "2R16-F09",
+   "dif": "facil",
+   "ref": "2 R 16:9",
+   "pregunta": "¿Qué ciudad tomó Tiglat-pileser al atender la petición de Acaz?",
+   "explicacion": "Llevó cautivos a sus moradores.",
+   "verificar": [
+    {
+     "ref": "16:9",
+     "contiene": [
+      "subió el rey de Asiria contra Damasco, y la tomó"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "damasco",
+    "a damasco"
+   ],
+   "mostrar": "Damasco"
+  },
+  {
+   "id": "2R16-F10",
+   "dif": "facil",
+   "ref": "2 R 16:11",
+   "pregunta": "¿Qué sacerdote edificó el altar que quería Acaz?",
+   "explicacion": "Siguió las indicaciones del rey.",
+   "verificar": [
+    {
+     "ref": "16:11",
+     "contiene": [
+      "Y el sacerdote Urías edificó el altar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Urías",
+    "Sadoc",
+    "Hilcías",
+    "Joiada"
+   ]
+  },
+  {
+   "id": "2R16-F11",
+   "dif": "facil",
+   "ref": "2 R 16:15",
+   "pregunta": "¿Para qué se reservó Acaz el altar de bronce?",
+   "explicacion": "Los holocaustos pasaron al otro altar.",
+   "verificar": [
+    {
+     "ref": "16:15",
+     "contiene": [
+      "El altar de bronce será mío para consultar en él"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para consultar en él",
+    "Para quemar incienso en él",
+    "Para fundirlo y pagar tributo",
+    "Para llevarlo a su palacio"
+   ]
+  },
+  {
+   "id": "2R16-F12",
+   "dif": "facil",
+   "ref": "2 R 16:16",
+   "pregunta": "¿Cómo respondió el sacerdote a las órdenes de Acaz sobre los sacrificios?",
+   "explicacion": "No se cuenta ninguna protesta suya.",
+   "verificar": [
+    {
+     "ref": "16:16",
+     "contiene": [
+      "conforme a todas las cosas que el rey Acaz le mandó"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hizo todo lo que le mandó",
+    "Se negó a cumplirlas",
+    "Pidió consejo a un profeta",
+    "Cumplió solo una parte"
+   ]
+  },
+  {
+   "id": "2R16-F13",
+   "dif": "facil",
+   "ref": "2 R 16:17",
+   "pregunta": "¿Sobre qué animales de bronce estaba el mar que quitó Acaz?",
+   "explicacion": "Los bueyes estaban debajo del mar.",
+   "verificar": [
+    {
+     "ref": "16:17",
+     "contiene": [
+      "quitó también el mar de sobre los bueyes de bronce"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "bueyes",
+    "los bueyes",
+    "sobre bueyes",
+    "sobre los bueyes",
+    "bueyes de bronce"
+   ],
+   "mostrar": "Bueyes"
+  },
+  {
+   "id": "2R16-F14",
+   "dif": "facil",
+   "ref": "2 R 16:20",
+   "pregunta": "¿Qué hijo de Acaz reinó en su lugar?",
+   "explicacion": "Acaz fue sepultado en la ciudad de David.",
+   "verificar": [
+    {
+     "ref": "16:20",
+     "contiene": [
+      "reinó en su lugar su hijo Ezequías"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ezequias",
+    "su hijo ezequias"
+   ],
+   "mostrar": "Ezequías"
+  },
+  {
+   "id": "2R16-D01",
+   "dif": "dificil",
+   "ref": "2 R 16:2",
+   "pregunta": "¿Cuántos años tenía Acaz cuando comenzó a reinar?",
+   "explicacion": "Reinó en Jerusalén.",
+   "verificar": [
+    {
+     "ref": "16:2",
+     "contiene": [
+      "Cuando comenzó a reinar Acaz era de veinte años"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "20",
+    "veinte",
+    "20 anos",
+    "veinte anos"
+   ],
+   "mostrar": "Veinte años"
+  },
+  {
+   "id": "2R16-D02",
+   "dif": "dificil",
+   "ref": "2 R 16:3",
+   "pregunta": "¿Las prácticas abominables de quiénes siguió Acaz?",
+   "explicacion": "Jehová las había echado de delante de Israel.",
+   "verificar": [
+    {
+     "ref": "16:3",
+     "contiene": [
+      "según las prácticas abominables de las naciones que Jehová echó"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De las naciones que Jehová echó",
+    "De los mercaderes de Tiro",
+    "De los sacerdotes de Egipto",
+    "De los filisteos de Gat"
+   ]
+  },
+  {
+   "id": "2R16-D03",
+   "dif": "dificil",
+   "ref": "2 R 16:4",
+   "pregunta": "¿Dónde sacrificó y quemó incienso Acaz, además de en los lugares altos y los collados?",
+   "explicacion": "Lo hacía al aire libre.",
+   "verificar": [
+    {
+     "ref": "16:4",
+     "contiene": [
+      "y debajo de todo árbol frondoso"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Debajo de todo árbol frondoso",
+    "Junto a todo pozo de agua",
+    "En las azoteas de las casas",
+    "A la entrada de las cuevas"
+   ]
+  },
+  {
+   "id": "2R16-D04",
+   "dif": "dificil",
+   "ref": "2 R 16:6",
+   "pregunta": "¿Qué ciudad recobró el rey de Edom en tiempos de Acaz?",
+   "explicacion": "Echó de allí a los hombres de Judá.",
+   "verificar": [
+    {
+     "ref": "16:6",
+     "contiene": [
+      "el rey de Edom recobró Elat para Edom"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Elat",
+    "Bosra",
+    "Laquis",
+    "Gaza"
+   ]
+  },
+  {
+   "id": "2R16-D05",
+   "dif": "dificil",
+   "ref": "2 R 16:7",
+   "pregunta": "¿Cómo se presentó Acaz ante Tiglat-pileser al pedirle ayuda?",
+   "explicacion": "Se lo dijo por medio de embajadores.",
+   "verificar": [
+    {
+     "ref": "16:7",
+     "contiene": [
+      "Yo soy tu siervo y tu hijo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como su siervo y su hijo",
+    "Como su hermano y su amigo",
+    "Como ungido de Jehová",
+    "Como rey de todo Israel"
+   ]
+  },
+  {
+   "id": "2R16-D06",
+   "dif": "dificil",
+   "ref": "2 R 16:8",
+   "pregunta": "¿De dónde tomó Acaz el presente para Tiglat-pileser, además de los tesoros de la casa real?",
+   "explicacion": "Reunió lo que halló en los dos sitios.",
+   "verificar": [
+    {
+     "ref": "16:8",
+     "contiene": [
+      "que se halló en la casa de Jehová"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "de la casa de jehova",
+    "casa de jehova",
+    "la casa de jehova",
+    "casa de dios",
+    "la casa de dios",
+    "de la casa de dios",
+    "casa del senor",
+    "la casa del senor",
+    "de la casa del senor",
+    "templo",
+    "el templo",
+    "del templo",
+    "templo de jehova",
+    "el templo de jehova",
+    "del templo de jehova"
+   ],
+   "mostrar": "De la casa de Jehová"
+  },
+  {
+   "id": "2R16-D07",
+   "dif": "dificil",
+   "ref": "2 R 16:9",
+   "pregunta": "¿Adónde llevó Tiglat-pileser a los cautivos de la ciudad que tomó tras la petición de Acaz?",
+   "explicacion": "Eran los moradores de la ciudad.",
+   "verificar": [
+    {
+     "ref": "16:9",
+     "contiene": [
+      "y llevó cautivos a los moradores a Kir"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A Kir",
+    "A Nínive",
+    "A Babilonia",
+    "A Halah"
+   ]
+  },
+  {
+   "id": "2R16-D08",
+   "dif": "dificil",
+   "ref": "2 R 16:9",
+   "pregunta": "¿Qué fue del rey de Siria cuando Tiglat-pileser atendió a Acaz?",
+   "explicacion": "Había hecho guerra contra Acaz.",
+   "verificar": [
+    {
+     "ref": "16:9",
+     "contiene": [
+      "y mató a Rezín"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tiglat-pileser lo mató",
+    "Huyó a Egipto",
+    "Pagó tributo a Acaz",
+    "Quedó preso en Samaria"
+   ]
+  },
+  {
+   "id": "2R16-D09",
+   "dif": "dificil",
+   "ref": "2 R 16:10",
+   "pregunta": "¿Qué envió Acaz al sacerdote para que hiciera un altar como el que había visto?",
+   "explicacion": "Debía seguir toda su hechura.",
+   "verificar": [
+    {
+     "ref": "16:10",
+     "contiene": [
+      "el diseño y la descripción del altar, conforme a toda su hechura"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El diseño y la descripción",
+    "Las piedras y la madera",
+    "Un artífice y sus ayudantes",
+    "Una vara y un cordel de medir"
+   ]
+  },
+  {
+   "id": "2R16-D10",
+   "dif": "dificil",
+   "ref": "2 R 16:11",
+   "pregunta": "¿Cuándo edificó el sacerdote el altar que quería Acaz?",
+   "explicacion": "Así el rey lo encontró hecho.",
+   "verificar": [
+    {
+     "ref": "16:11",
+     "contiene": [
+      "entre tanto que el rey Acaz venía de Damasco"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Mientras Acaz venía de viaje",
+    "Cuando Acaz ya había muerto",
+    "Un año después de volver Acaz",
+    "Antes de que Acaz fuera rey"
+   ]
+  },
+  {
+   "id": "2R16-D11",
+   "dif": "dificil",
+   "ref": "2 R 16:13",
+   "pregunta": "¿Qué derramó Acaz al ofrecer sus sacrificios en el altar nuevo?",
+   "explicacion": "También encendió su holocausto.",
+   "verificar": [
+    {
+     "ref": "16:13",
+     "contiene": [
+      "y derramó sus libaciones"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sus libaciones",
+    "Agua del mar de bronce",
+    "Aceite de la unción",
+    "Harina con incienso"
+   ]
+  },
+  {
+   "id": "2R16-D12",
+   "dif": "dificil",
+   "ref": "2 R 16:13",
+   "pregunta": "¿La sangre de qué sacrificios suyos esparció Acaz junto al altar nuevo?",
+   "explicacion": "Lo hizo al estrenar el altar.",
+   "verificar": [
+    {
+     "ref": "16:13",
+     "contiene": [
+      "esparció la sangre de sus sacrificios de paz junto al altar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De los sacrificios de paz",
+    "De los sacrificios por la culpa",
+    "De los sacrificios de la Pascua",
+    "De los sacrificios por el pecado"
+   ]
+  },
+  {
+   "id": "2R16-D13",
+   "dif": "dificil",
+   "ref": "2 R 16:14",
+   "pregunta": "¿Hacia qué punto cardinal, al lado del altar nuevo, puso Acaz el altar de bronce?",
+   "explicacion": "Antes estaba en la parte delantera de la casa.",
+   "verificar": [
+    {
+     "ref": "16:14",
+     "contiene": [
+      "y lo puso al lado del altar hacia el norte"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "norte",
+    "el norte",
+    "hacia el norte",
+    "al norte"
+   ],
+   "mostrar": "Hacia el norte"
+  },
+  {
+   "id": "2R16-D14",
+   "dif": "dificil",
+   "ref": "2 R 16:15",
+   "pregunta": "¿Cómo llamó Acaz al altar nuevo al dar órdenes al sacerdote?",
+   "explicacion": "Allí debían encenderse los holocaustos.",
+   "verificar": [
+    {
+     "ref": "16:15",
+     "contiene": [
+      "En el gran altar encenderás el holocausto de la mañana"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El gran altar",
+    "El altar del rey",
+    "El altar santo",
+    "El altar de la paz"
+   ]
+  },
+  {
+   "id": "2R16-D15",
+   "dif": "dificil",
+   "ref": "2 R 16:17",
+   "pregunta": "¿Qué cortó Acaz de las basas?",
+   "explicacion": "También les quitó las fuentes.",
+   "verificar": [
+    {
+     "ref": "16:17",
+     "contiene": [
+      "Y cortó el rey Acaz los tableros de las basas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los tableros",
+    "Las ruedas",
+    "Las cadenas",
+    "Los capiteles"
+   ]
+  },
+  {
+   "id": "2R16-D16",
+   "dif": "dificil",
+   "ref": "2 R 16:17",
+   "pregunta": "¿Dónde puso Acaz el mar que quitó de su sitio?",
+   "explicacion": "Antes descansaba sobre figuras de bronce.",
+   "verificar": [
+    {
+     "ref": "16:17",
+     "contiene": [
+      "y lo puso sobre el suelo de piedra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sobre el suelo de piedra",
+    "Sobre cuatro ruedas",
+    "Junto a la puerta del rey",
+    "Dentro de su palacio"
+   ]
+  },
+  {
+   "id": "2R16-D17",
+   "dif": "dificil",
+   "ref": "2 R 16:18",
+   "pregunta": "¿Para qué días era el pórtico que Acaz quitó del templo?",
+   "explicacion": "También quitó el pasadizo de afuera.",
+   "verificar": [
+    {
+     "ref": "16:18",
+     "contiene": [
+      "el pórtico para los días de reposo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para los días de reposo",
+    "Para los días de ayuno",
+    "Para los días de luna nueva",
+    "Para los días de la Pascua"
+   ]
+  }
+ ]
+}

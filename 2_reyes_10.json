@@ -1,0 +1,878 @@
+{
+ "libro": "2 Reyes",
+ "nivel": "2 Reyes 10",
+ "titulo": "Jehú y los siervos de Baal",
+ "capitulos": [
+  10
+ ],
+ "preguntas": [
+  {
+   "id": "2R10-F01",
+   "dif": "facil",
+   "ref": "2 R 10:1",
+   "pregunta": "¿Cuántos hijos tenía Acab en Samaria?",
+   "explicacion": "Había en la ciudad quienes los criaban.",
+   "verificar": [
+    {
+     "ref": "10:1",
+     "contiene": [
+      "Tenía Acab en Samaria setenta hijos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "setenta",
+    "70",
+    "setenta hijos",
+    "70 hijos"
+   ],
+   "mostrar": "Setenta"
+  },
+  {
+   "id": "2R10-F02",
+   "dif": "facil",
+   "ref": "2 R 10:1",
+   "pregunta": "¿Qué envió Jehú a Samaria, a los ancianos y a los ayos de Acab?",
+   "explicacion": "Con ellas les propuso elegir un rey.",
+   "verificar": [
+    {
+     "ref": "10:1",
+     "contiene": [
+      "Jehú escribió cartas y las envió a Samaria"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cartas",
+    "Espadas",
+    "Camellos",
+    "Vestidos"
+   ]
+  },
+  {
+   "id": "2R10-F03",
+   "dif": "facil",
+   "ref": "2 R 10:4",
+   "pregunta": "¿Cómo reaccionaron los de Samaria cuando Jehú los desafió a pelear por la casa de Acab?",
+   "explicacion": "No se veían capaces de resistirle.",
+   "verificar": [
+    {
+     "ref": "10:4",
+     "contiene": [
+      "Pero ellos tuvieron gran temor"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tuvieron gran temor",
+    "Se burlaron de él",
+    "Salieron a pelear",
+    "Pidieron ayuda a Siria"
+   ]
+  },
+  {
+   "id": "2R10-F04",
+   "dif": "facil",
+   "ref": "2 R 10:5",
+   "pregunta": "¿Qué dijeron ser de Jehú el gobernador y los ancianos de Samaria?",
+   "explicacion": "Prometieron hacer todo lo que él mandase.",
+   "verificar": [
+    {
+     "ref": "10:5",
+     "contiene": [
+      "Siervos tuyos somos, y haremos todo lo que nos mandes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sus siervos",
+    "Sus hermanos",
+    "Sus jueces",
+    "Sus enemigos"
+   ]
+  },
+  {
+   "id": "2R10-F05",
+   "dif": "facil",
+   "ref": "2 R 10:13",
+   "pregunta": "¿De qué rey de Judá eran hermanos los hombres que Jehú halló cuando iba a Samaria?",
+   "explicacion": "Ellos mismos se lo dijeron a Jehú.",
+   "verificar": [
+    {
+     "ref": "10:13",
+     "contiene": [
+      "Somos hermanos de Ocozías"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ocozias",
+    "de ocozias",
+    "el rey ocozias",
+    "rey ocozias"
+   ],
+   "mostrar": "Ocozías"
+  },
+  {
+   "id": "2R10-F06",
+   "dif": "facil",
+   "ref": "2 R 10:15",
+   "pregunta": "¿Cómo se llamaba el hijo de Recab con quien se encontró Jehú?",
+   "explicacion": "Jehú lo saludó y habló con él.",
+   "verificar": [
+    {
+     "ref": "10:15",
+     "contiene": [
+      "se encontró con Jonadab hijo de Recab"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jonadab"
+   ],
+   "mostrar": "Jonadab"
+  },
+  {
+   "id": "2R10-F07",
+   "dif": "facil",
+   "ref": "2 R 10:15",
+   "pregunta": "¿Qué pidió Jehú al hijo de Recab que le diera?",
+   "explicacion": "Antes le había hecho una pregunta.",
+   "verificar": [
+    {
+     "ref": "10:15",
+     "contiene": [
+      "Pues que lo es, dame la mano"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "la mano",
+    "mano",
+    "su mano"
+   ],
+   "mostrar": "La mano"
+  },
+  {
+   "id": "2R10-F08",
+   "dif": "facil",
+   "ref": "2 R 10:15",
+   "pregunta": "¿A dónde hizo subir Jehú al hijo de Recab?",
+   "explicacion": "Siguieron juntos el viaje a Samaria.",
+   "verificar": [
+    {
+     "ref": "10:15",
+     "contiene": [
+      "lo hizo subir consigo en el carro"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "carro",
+    "al carro",
+    "a su carro",
+    "su carro",
+    "en el carro",
+    "el carro",
+    "en su carro"
+   ],
+   "mostrar": "A su carro"
+  },
+  {
+   "id": "2R10-F09",
+   "dif": "facil",
+   "ref": "2 R 10:16",
+   "pregunta": "¿Qué dijo Jehú al hijo de Recab que vería si iba con él?",
+   "explicacion": "Lo invitó a acompañarlo.",
+   "verificar": [
+    {
+     "ref": "10:16",
+     "contiene": [
+      "Ven conmigo, y verás mi celo por Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su celo por Jehová",
+    "Su casa en Samaria",
+    "Su victoria en Siria",
+    "Su trono de marfil"
+   ]
+  },
+  {
+   "id": "2R10-F10",
+   "dif": "facil",
+   "ref": "2 R 10:18",
+   "pregunta": "¿Qué rey, según Jehú, había servido poco a Baal?",
+   "explicacion": "Jehú afirmó que él lo serviría mucho.",
+   "verificar": [
+    {
+     "ref": "10:18",
+     "contiene": [
+      "Acab sirvió poco a Baal"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "acab",
+    "el rey acab",
+    "rey acab"
+   ],
+   "mostrar": "Acab"
+  },
+  {
+   "id": "2R10-F11",
+   "dif": "facil",
+   "ref": "2 R 10:19",
+   "pregunta": "¿Qué dijo Jehú que tenía para Baal?",
+   "explicacion": "Exigió que no faltara nadie.",
+   "verificar": [
+    {
+     "ref": "10:19",
+     "contiene": [
+      "tengo un gran sacrificio para Baal"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un gran sacrificio",
+    "Un templo nuevo",
+    "Un trono de oro",
+    "Un altar de bronce"
+   ]
+  },
+  {
+   "id": "2R10-F12",
+   "dif": "facil",
+   "ref": "2 R 10:22",
+   "pregunta": "¿Qué mandó Jehú sacar para todos los siervos de Baal?",
+   "explicacion": "Había un hombre encargado de ellas.",
+   "verificar": [
+    {
+     "ref": "10:22",
+     "contiene": [
+      "Saca vestiduras para todos los siervos de Baal"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "vestiduras",
+    "las vestiduras",
+    "vestidura",
+    "vestidos"
+   ],
+   "mostrar": "Vestiduras"
+  },
+  {
+   "id": "2R10-F13",
+   "dif": "facil",
+   "ref": "2 R 10:23",
+   "pregunta": "¿Quiénes no debían estar entre los que Jehú convocó para honrar a Baal?",
+   "explicacion": "Jehú mandó comprobarlo.",
+   "verificar": [
+    {
+     "ref": "10:23",
+     "contiene": [
+      "no haya aquí entre vosotros alguno de los siervos de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los siervos de Jehová",
+    "Los siervos de Acab",
+    "Los hombres de Judá",
+    "Los hijos de Recab"
+   ]
+  },
+  {
+   "id": "2R10-F14",
+   "dif": "facil",
+   "ref": "2 R 10:26",
+   "pregunta": "¿Qué hicieron los hombres de Jehú con las estatuas que sacaron del templo de Baal?",
+   "explicacion": "Después siguieron con el resto del templo.",
+   "verificar": [
+    {
+     "ref": "10:26",
+     "contiene": [
+      "sacaron las estatuas del templo de Baal, y las quemaron"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las quemaron",
+    "Las enterraron",
+    "Las vendieron",
+    "Las fundieron"
+   ]
+  },
+  {
+   "id": "2R10-F15",
+   "dif": "facil",
+   "ref": "2 R 10:27",
+   "pregunta": "¿En qué convirtieron el templo de Baal después de derribarlo?",
+   "explicacion": "El texto dice que así seguía «hasta hoy».",
+   "verificar": [
+    {
+     "ref": "10:27",
+     "contiene": [
+      "derribaron el templo de Baal, y lo convirtieron en letrinas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En letrinas",
+    "En establos",
+    "En graneros",
+    "En sepulcros"
+   ]
+  },
+  {
+   "id": "2R10-F16",
+   "dif": "facil",
+   "ref": "2 R 10:29",
+   "pregunta": "¿Qué ídolos dejó en pie Jehú?",
+   "explicacion": "No siguió del todo la ley de Jehová.",
+   "verificar": [
+    {
+     "ref": "10:29",
+     "contiene": [
+      "dejó en pie los becerros de oro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los becerros de oro",
+    "Las imágenes de Asera",
+    "Las serpientes de bronce",
+    "Los carros del sol"
+   ]
+  },
+  {
+   "id": "2R10-F17",
+   "dif": "facil",
+   "ref": "2 R 10:30",
+   "pregunta": "¿Hasta qué generación se sentarían los hijos de Jehú sobre el trono de Israel?",
+   "explicacion": "Se lo prometió Jehová.",
+   "verificar": [
+    {
+     "ref": "10:30",
+     "contiene": [
+      "tus hijos se sentarán sobre el trono de Israel hasta la cuarta generación"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cuarta",
+    "la cuarta",
+    "hasta la cuarta",
+    "cuarta generacion",
+    "la cuarta generacion",
+    "4",
+    "hasta la cuarta generacion"
+   ],
+   "mostrar": "Hasta la cuarta"
+  },
+  {
+   "id": "2R10-F18",
+   "dif": "facil",
+   "ref": "2 R 10:35",
+   "pregunta": "¿Dónde sepultaron a Jehú?",
+   "explicacion": "En esa misma ciudad había reinado.",
+   "verificar": [
+    {
+     "ref": "10:35",
+     "contiene": [
+      "durmió Jehú con sus padres, y lo sepultaron en Samaria"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En Samaria",
+    "En Jezreel",
+    "En Jerusalén",
+    "En Siquem"
+   ]
+  },
+  {
+   "id": "2R10-F19",
+   "dif": "facil",
+   "ref": "2 R 10:35",
+   "pregunta": "¿Cómo se llamaba el hijo de Jehú que reinó en su lugar?",
+   "explicacion": "Comenzó a reinar a la muerte de su padre.",
+   "verificar": [
+    {
+     "ref": "10:35",
+     "contiene": [
+      "reinó en su lugar Joacaz su hijo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "joacaz"
+   ],
+   "mostrar": "Joacaz"
+  },
+  {
+   "id": "2R10-F20",
+   "dif": "facil",
+   "ref": "2 R 10:36",
+   "pregunta": "¿Cuántos años reinó Jehú sobre Israel?",
+   "explicacion": "Es el último dato que se da de él.",
+   "verificar": [
+    {
+     "ref": "10:36",
+     "contiene": [
+      "El tiempo que reinó Jehú sobre Israel en Samaria fue de veintiocho años"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Veintiocho",
+    "Dieciocho",
+    "Cuarenta",
+    "Doce"
+   ]
+  },
+  {
+   "id": "2R10-D01",
+   "dif": "dificil",
+   "ref": "2 R 10:2",
+   "pregunta": "Según les mandó decir Jehú a los de Samaria, ¿qué tenían, además de carros, gente de a caballo y armas?",
+   "explicacion": "Jehú los retó a pelear.",
+   "verificar": [
+    {
+     "ref": "10:2",
+     "contiene": [
+      "carros y gente de a caballo, la ciudad fortificada, y las armas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Una ciudad fortificada",
+    "Un tesoro escondido",
+    "Un ejército aliado",
+    "Un profeta de Jehová"
+   ]
+  },
+  {
+   "id": "2R10-D02",
+   "dif": "dificil",
+   "ref": "2 R 10:3",
+   "pregunta": "¿A cuál de los hijos de Acab debían poner en el trono los de Samaria, según les mandó decir Jehú?",
+   "explicacion": "También los retó a pelear por su casa.",
+   "verificar": [
+    {
+     "ref": "10:3",
+     "contiene": [
+      "escoged al mejor y al más recto de los hijos de vuestro señor"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al mejor y más recto",
+    "Al mayor y más fuerte",
+    "Al más joven y valiente",
+    "Al más sabio y rico"
+   ]
+  },
+  {
+   "id": "2R10-D03",
+   "dif": "dificil",
+   "ref": "2 R 10:4",
+   "pregunta": "Según los de Samaria, ¿cuántos reyes no habían podido resistir a Jehú?",
+   "explicacion": "Por eso no se atrevían a enfrentarse a él.",
+   "verificar": [
+    {
+     "ref": "10:4",
+     "contiene": [
+      "dos reyes no pudieron resistirle"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "dos",
+    "2",
+    "dos reyes",
+    "2 reyes"
+   ],
+   "mostrar": "Dos"
+  },
+  {
+   "id": "2R10-D04",
+   "dif": "dificil",
+   "ref": "2 R 10:5",
+   "pregunta": "¿Quién envió la respuesta a Jehú desde Samaria, junto con el gobernador, los ancianos y los ayos?",
+   "explicacion": "Le ofrecieron hacer lo que mandase.",
+   "verificar": [
+    {
+     "ref": "10:5",
+     "contiene": [
+      "Y el mayordomo, el gobernador de la ciudad, los ancianos y los ayos enviaron a decir a Jehú"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El mayordomo",
+    "El sacerdote",
+    "El copero",
+    "El escriba"
+   ]
+  },
+  {
+   "id": "2R10-D05",
+   "dif": "dificil",
+   "ref": "2 R 10:6",
+   "pregunta": "¿Quiénes criaban a los hijos de Acab en Samaria?",
+   "explicacion": "Estaban a su cuidado.",
+   "verificar": [
+    {
+     "ref": "10:6",
+     "contiene": [
+      "estaban con los principales de la ciudad, que los criaban"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los principales de la ciudad",
+    "Los sacerdotes de Baal",
+    "Los capitanes del ejército",
+    "Los pastores del rey"
+   ]
+  },
+  {
+   "id": "2R10-D06",
+   "dif": "dificil",
+   "ref": "2 R 10:9",
+   "pregunta": "¿Cómo dijo Jehú a todo el pueblo que eran ellos, cuando salió por la mañana?",
+   "explicacion": "Reconoció que él había conspirado contra su señor.",
+   "verificar": [
+    {
+     "ref": "10:9",
+     "contiene": [
+      "dijo a todo el pueblo: Vosotros sois justos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Justos",
+    "Rebeldes",
+    "Valientes",
+    "Necios"
+   ]
+  },
+  {
+   "id": "2R10-D07",
+   "dif": "dificil",
+   "ref": "2 R 10:10",
+   "pregunta": "¿Qué dijo Jehú al pueblo que no caería en tierra?",
+   "explicacion": "Dijo que Jehová había hecho lo anunciado por Elías.",
+   "verificar": [
+    {
+     "ref": "10:10",
+     "contiene": [
+      "de la palabra que Jehová habló sobre la casa de Acab, nada caerá en tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Nada de lo que Jehová habló sobre la casa de Acab",
+    "Nada de lo que Jehú prometió a los ancianos",
+    "Nada de lo que Acab edificó en Samaria",
+    "Nada de lo que David dejó a sus hijos"
+   ]
+  },
+  {
+   "id": "2R10-D08",
+   "dif": "dificil",
+   "ref": "2 R 10:12",
+   "pregunta": "¿A qué clase de lugar llegó Jehú cuando iba de camino a Samaria?",
+   "explicacion": "Era de pastores.",
+   "verificar": [
+    {
+     "ref": "10:12",
+     "contiene": [
+      "en el camino llegó a una casa de esquileo de pastores"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A una casa de esquileo",
+    "A una era de trigo",
+    "A un lagar de uvas",
+    "A un horno de ladrillos"
+   ]
+  },
+  {
+   "id": "2R10-D09",
+   "dif": "dificil",
+   "ref": "2 R 10:13",
+   "pregunta": "¿A quiénes iban a saludar los parientes del rey de Judá que Jehú halló de camino a Samaria?",
+   "explicacion": "Así se lo explicaron a Jehú.",
+   "verificar": [
+    {
+     "ref": "10:13",
+     "contiene": [
+      "hemos venido a saludar a los hijos del rey, y a los hijos de la reina"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los hijos del rey y de la reina",
+    "A los ancianos y a los ayos",
+    "A los sacerdotes y a los profetas",
+    "A los capitanes y a los soldados"
+   ]
+  },
+  {
+   "id": "2R10-D10",
+   "dif": "dificil",
+   "ref": "2 R 10:14",
+   "pregunta": "¿Cuántos eran los parientes del rey de Judá que Jehú halló de camino a Samaria?",
+   "explicacion": "Jehú mandó prenderlos a todos.",
+   "verificar": [
+    {
+     "ref": "10:14",
+     "contiene": [
+      "cuarenta y dos varones, sin dejar ninguno de ellos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cuarenta y dos",
+    "42",
+    "cuarenta y dos varones",
+    "42 varones"
+   ],
+   "mostrar": "Cuarenta y dos"
+  },
+  {
+   "id": "2R10-D11",
+   "dif": "dificil",
+   "ref": "2 R 10:15",
+   "pregunta": "¿Qué preguntó Jehú al hijo de Recab después de saludarlo?",
+   "explicacion": "El hijo de Recab le contestó que sí.",
+   "verificar": [
+    {
+     "ref": "10:15",
+     "contiene": [
+      "¿Es recto tu corazón, como el mío es recto con el tuyo?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Si su corazón era recto con él",
+    "Si venía de la ciudad de Samaria",
+    "Si había conocido al rey Acab",
+    "Si sabía manejar la espada"
+   ]
+  },
+  {
+   "id": "2R10-D12",
+   "dif": "dificil",
+   "ref": "2 R 10:19",
+   "pregunta": "¿A quiénes mandó llamar Jehú, además de a los siervos y los sacerdotes de Baal?",
+   "explicacion": "El que faltara no viviría.",
+   "verificar": [
+    {
+     "ref": "10:19",
+     "contiene": [
+      "Llamadme, pues, luego a todos los profetas de Baal"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los profetas de Baal",
+    "A los cantores de Baal",
+    "A los porteros de Baal",
+    "A los escribas de Baal"
+   ]
+  },
+  {
+   "id": "2R10-D13",
+   "dif": "dificil",
+   "ref": "2 R 10:19",
+   "pregunta": "¿Cómo actuaba Jehú al convocar a los que honraban a Baal, según el texto?",
+   "explicacion": "Ocultaba su verdadera intención.",
+   "verificar": [
+    {
+     "ref": "10:19",
+     "contiene": [
+      "Esto hacía Jehú con astucia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con astucia",
+    "Con temor",
+    "Con tristeza",
+    "Con descuido"
+   ]
+  },
+  {
+   "id": "2R10-D14",
+   "dif": "dificil",
+   "ref": "2 R 10:20",
+   "pregunta": "¿Qué mandó Jehú santificar a Baal?",
+   "explicacion": "Se hizo la convocatoria por todo Israel.",
+   "verificar": [
+    {
+     "ref": "10:20",
+     "contiene": [
+      "Santificad un día solemne a Baal"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un día solemne",
+    "Un altar de piedra",
+    "Un becerro gordo",
+    "Un monte alto"
+   ]
+  },
+  {
+   "id": "2R10-D15",
+   "dif": "dificil",
+   "ref": "2 R 10:24",
+   "pregunta": "¿Cuántos hombres puso Jehú fuera del templo de Baal?",
+   "explicacion": "No debían dejar escapar a nadie.",
+   "verificar": [
+    {
+     "ref": "10:24",
+     "contiene": [
+      "Jehú puso fuera a ochenta hombres"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ochenta",
+    "80",
+    "ochenta hombres",
+    "80 hombres"
+   ],
+   "mostrar": "Ochenta"
+  },
+  {
+   "id": "2R10-D16",
+   "dif": "dificil",
+   "ref": "2 R 10:29",
+   "pregunta": "¿De los pecados de qué hijo de Nabat no se apartó Jehú?",
+   "explicacion": "Había hecho pecar a Israel.",
+   "verificar": [
+    {
+     "ref": "10:29",
+     "contiene": [
+      "Jehú no se apartó de los pecados de Jeroboam hijo de Nabat"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jeroboam",
+    "de jeroboam",
+    "jeroboam hijo de nabat"
+   ],
+   "mostrar": "Jeroboam"
+  },
+  {
+   "id": "2R10-D17",
+   "dif": "dificil",
+   "ref": "2 R 10:32",
+   "pregunta": "¿Qué comenzó Jehová a cercenar en los días de Jehú?",
+   "explicacion": "Las derrotas llegaron por todas las fronteras.",
+   "verificar": [
+    {
+     "ref": "10:32",
+     "contiene": [
+      "comenzó Jehová a cercenar el territorio de Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El territorio de Israel",
+    "El ejército de Siria",
+    "El trono de Judá",
+    "El ganado de Samaria"
+   ]
+  },
+  {
+   "id": "2R10-D18",
+   "dif": "dificil",
+   "ref": "2 R 10:32",
+   "pregunta": "¿Quién derrotó a los israelitas por todas las fronteras en los días de Jehú?",
+   "explicacion": "Las tierras afectadas estaban al oriente del Jordán.",
+   "verificar": [
+    {
+     "ref": "10:32",
+     "contiene": [
+      "los derrotó Hazael por todas las fronteras"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "hazael",
+    "el rey hazael",
+    "rey hazael"
+   ],
+   "mostrar": "Hazael"
+  },
+  {
+   "id": "2R10-D19",
+   "dif": "dificil",
+   "ref": "2 R 10:33",
+   "pregunta": "¿Junto a qué arroyo está Aroer?",
+   "explicacion": "Aroer se nombra al describir la tierra que sufrió las derrotas.",
+   "verificar": [
+    {
+     "ref": "10:33",
+     "contiene": [
+      "desde Aroer que está junto al arroyo de Arnón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Arnón",
+    "Cisón",
+    "Querit",
+    "Jaboc"
+   ]
+  }
+ ]
+}

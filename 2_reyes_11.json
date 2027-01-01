@@ -1,0 +1,835 @@
+{
+ "libro": "2 Reyes",
+ "nivel": "2 Reyes 11",
+ "titulo": "El rey escondido",
+ "capitulos": [
+  11
+ ],
+ "preguntas": [
+  {
+   "id": "2R11-F01",
+   "dif": "facil",
+   "ref": "2 R 11:1",
+   "pregunta": "¿Qué hizo Atalía al ver que su hijo había muerto?",
+   "explicacion": "Se levantó contra la familia de su propio hijo.",
+   "verificar": [
+    {
+     "ref": "11:1",
+     "contiene": [
+      "se levantó y destruyó toda la descendencia real"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Destruyó a la descendencia real",
+    "Huyó de Jerusalén con sus siervos",
+    "Repartió el reino entre los jefes",
+    "Pidió ayuda al rey de Siria"
+   ]
+  },
+  {
+   "id": "2R11-F02",
+   "dif": "facil",
+   "ref": "2 R 11:1",
+   "pregunta": "¿De qué rey era madre Atalía?",
+   "explicacion": "Él ya había muerto cuando ella se levantó.",
+   "verificar": [
+    {
+     "ref": "11:1",
+     "contiene": [
+      "Atalía madre de Ocozías"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ocozias",
+    "de ocozias",
+    "el rey ocozias"
+   ],
+   "mostrar": "Ocozías"
+  },
+  {
+   "id": "2R11-F03",
+   "dif": "facil",
+   "ref": "2 R 11:2",
+   "pregunta": "¿Quién sacó furtivamente al niño Joás y lo ocultó?",
+   "explicacion": "Así no lo mataron.",
+   "verificar": [
+    {
+     "ref": "11:2",
+     "contiene": [
+      "Josaba hija del rey Joram",
+      "tomó a Joás hijo de Ocozías y lo sacó furtivamente"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "josaba"
+   ],
+   "mostrar": "Josaba"
+  },
+  {
+   "id": "2R11-F04",
+   "dif": "facil",
+   "ref": "2 R 11:2",
+   "pregunta": "¿Quién fue ocultada junto con el niño Joás?",
+   "explicacion": "Los dos escaparon de la muerte.",
+   "verificar": [
+    {
+     "ref": "11:2",
+     "contiene": [
+      "lo ocultó de Atalía, a él y a su ama"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su ama",
+    "Su madre",
+    "Su hermana",
+    "Su abuela"
+   ]
+  },
+  {
+   "id": "2R11-F05",
+   "dif": "facil",
+   "ref": "2 R 11:3",
+   "pregunta": "¿Dónde estuvo escondido Joás durante varios años?",
+   "explicacion": "Nadie lo mató en todo ese tiempo.",
+   "verificar": [
+    {
+     "ref": "11:3",
+     "contiene": [
+      "estuvo con ella escondido en la casa de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En la casa de Jehová",
+    "En la casa del rey",
+    "En una cueva del desierto",
+    "En una aldea de Samaria"
+   ]
+  },
+  {
+   "id": "2R11-F06",
+   "dif": "facil",
+   "ref": "2 R 11:3",
+   "pregunta": "¿Cuántos años estuvo escondido el niño Joás?",
+   "explicacion": "Después fue mostrado a los jefes de la guardia.",
+   "verificar": [
+    {
+     "ref": "11:3",
+     "contiene": [
+      "escondido en la casa de Jehová seis años"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "6",
+    "seis",
+    "seis anos",
+    "6 anos"
+   ],
+   "mostrar": "Seis años"
+  },
+  {
+   "id": "2R11-F07",
+   "dif": "facil",
+   "ref": "2 R 11:3",
+   "pregunta": "¿Quién reinó sobre el país mientras Joás estaba escondido?",
+   "explicacion": "El niño seguía oculto durante ese tiempo.",
+   "verificar": [
+    {
+     "ref": "11:3",
+     "contiene": [
+      "Atalía fue reina sobre el país"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "atalia",
+    "la reina atalia"
+   ],
+   "mostrar": "Atalía"
+  },
+  {
+   "id": "2R11-F08",
+   "dif": "facil",
+   "ref": "2 R 11:9",
+   "pregunta": "¿Qué era Joiada?",
+   "explicacion": "Los jefes de centenas hicieron todo lo que les mandó.",
+   "verificar": [
+    {
+     "ref": "11:9",
+     "contiene": [
+      "todo como el sacerdote Joiada les mandó"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sacerdote",
+    "Profeta",
+    "Escriba",
+    "Trompetero"
+   ]
+  },
+  {
+   "id": "2R11-F09",
+   "dif": "facil",
+   "ref": "2 R 11:4",
+   "pregunta": "¿A quién mostró Joiada a los jefes de centenas después de juramentarlos?",
+   "explicacion": "Antes había hecho alianza con ellos.",
+   "verificar": [
+    {
+     "ref": "11:4",
+     "contiene": [
+      "y les mostró el hijo del rey"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al hijo del rey",
+    "Al profeta Eliseo",
+    "Al rey de Israel",
+    "Al jefe del ejército"
+   ]
+  },
+  {
+   "id": "2R11-F10",
+   "dif": "facil",
+   "ref": "2 R 11:10",
+   "pregunta": "¿De qué rey habían sido las armas que Joiada dio a los jefes de centenas?",
+   "explicacion": "Se guardaban en la casa de Jehová.",
+   "verificar": [
+    {
+     "ref": "11:10",
+     "contiene": [
+      "las lanzas y los escudos que habían sido del rey David"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "david",
+    "de david",
+    "del rey david",
+    "el rey david"
+   ],
+   "mostrar": "David"
+  },
+  {
+   "id": "2R11-F11",
+   "dif": "facil",
+   "ref": "2 R 11:12",
+   "pregunta": "¿Qué exclamaron al ungir a Joás, batiendo las manos?",
+   "explicacion": "Joiada lo había sacado ante ellos.",
+   "verificar": [
+    {
+     "ref": "11:12",
+     "contiene": [
+      "batiendo las manos dijeron: ¡Viva el rey!"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "¡Viva el rey!",
+    "¡Jehová es Dios!",
+    "¡Paz a Jerusalén!",
+    "¡Victoria a Judá!"
+   ]
+  },
+  {
+   "id": "2R11-F12",
+   "dif": "facil",
+   "ref": "2 R 11:14",
+   "pregunta": "¿Junto a qué estaba el rey Joás cuando Atalía lo vio en el templo?",
+   "explicacion": "Era la costumbre.",
+   "verificar": [
+    {
+     "ref": "11:14",
+     "contiene": [
+      "el rey estaba junto a la columna, conforme a la costumbre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Junto a la columna",
+    "Junto a la puerta",
+    "Junto al arca",
+    "Junto a la fuente"
+   ]
+  },
+  {
+   "id": "2R11-F13",
+   "dif": "facil",
+   "ref": "2 R 11:14",
+   "pregunta": "¿Qué palabra gritó Atalía dos veces en el templo?",
+   "explicacion": "La clamó a voz en cuello.",
+   "verificar": [
+    {
+     "ref": "11:14",
+     "contiene": [
+      "clamó a voz en cuello: ¡Traición, traición!"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "traicion",
+    "traicion traicion"
+   ],
+   "mostrar": "¡Traición!"
+  },
+  {
+   "id": "2R11-F14",
+   "dif": "facil",
+   "ref": "2 R 11:14",
+   "pregunta": "¿Qué hizo Atalía mientras clamaba a voz en cuello?",
+   "explicacion": "Acababa de ver al rey en el templo.",
+   "verificar": [
+    {
+     "ref": "11:14",
+     "contiene": [
+      "Atalía, rasgando sus vestidos, clamó"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Rasgó sus vestidos",
+    "Se cubrió el rostro",
+    "Se arrojó al suelo",
+    "Alzó sus manos al cielo"
+   ]
+  },
+  {
+   "id": "2R11-F15",
+   "dif": "facil",
+   "ref": "2 R 11:17",
+   "pregunta": "Según el pacto que hizo Joiada, ¿qué serían el rey y el pueblo?",
+   "explicacion": "Hizo también pacto entre el rey y el pueblo.",
+   "verificar": [
+    {
+     "ref": "11:17",
+     "contiene": [
+      "que serían pueblo de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Pueblo de Jehová",
+    "Siervos de David",
+    "Guardas del templo",
+    "Aliados de Israel"
+   ]
+  },
+  {
+   "id": "2R11-F16",
+   "dif": "facil",
+   "ref": "2 R 11:18",
+   "pregunta": "¿El templo de qué dios derribó el pueblo de la tierra?",
+   "explicacion": "Entró en él todo el pueblo de la tierra.",
+   "verificar": [
+    {
+     "ref": "11:18",
+     "contiene": [
+      "entró en el templo de Baal, y lo derribaron"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "baal",
+    "de baal",
+    "el de baal"
+   ],
+   "mostrar": "Baal"
+  },
+  {
+   "id": "2R11-F17",
+   "dif": "facil",
+   "ref": "2 R 11:20",
+   "pregunta": "¿Con qué arma fue muerta Atalía?",
+   "explicacion": "Después el pueblo se regocijó.",
+   "verificar": [
+    {
+     "ref": "11:20",
+     "contiene": [
+      "habiendo sido Atalía muerta a espada"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "espada",
+    "a espada",
+    "con espada",
+    "una espada",
+    "la espada",
+    "con una espada"
+   ],
+   "mostrar": "Espada"
+  },
+  {
+   "id": "2R11-F18",
+   "dif": "facil",
+   "ref": "2 R 11:20",
+   "pregunta": "¿Cómo estuvo la ciudad después de la muerte de Atalía?",
+   "explicacion": "El pueblo de la tierra estaba alegre.",
+   "verificar": [
+    {
+     "ref": "11:20",
+     "contiene": [
+      "la ciudad estuvo en reposo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En reposo",
+    "De luto",
+    "En tumulto",
+    "En ruinas"
+   ]
+  },
+  {
+   "id": "2R11-F19",
+   "dif": "facil",
+   "ref": "2 R 11:21",
+   "pregunta": "¿Cuántos años tenía Joás cuando comenzó a reinar?",
+   "explicacion": "Era todavía un niño.",
+   "verificar": [
+    {
+     "ref": "11:21",
+     "contiene": [
+      "Era Joás de siete años cuando comenzó a reinar"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "7",
+    "siete",
+    "siete anos",
+    "7 anos"
+   ],
+   "mostrar": "Siete años"
+  },
+  {
+   "id": "2R11-D01",
+   "dif": "dificil",
+   "ref": "2 R 11:2",
+   "pregunta": "¿De qué rey era hija la mujer que ocultó al niño Joás?",
+   "explicacion": "También era hermana de un rey.",
+   "verificar": [
+    {
+     "ref": "11:2",
+     "contiene": [
+      "Josaba hija del rey Joram"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "joram",
+    "de joram",
+    "del rey joram",
+    "el rey joram"
+   ],
+   "mostrar": "Joram"
+  },
+  {
+   "id": "2R11-D02",
+   "dif": "dificil",
+   "ref": "2 R 11:2",
+   "pregunta": "¿En qué aposento fue ocultado el niño Joás?",
+   "explicacion": "Allí no lo encontraron los que mataban.",
+   "verificar": [
+    {
+     "ref": "11:2",
+     "contiene": [
+      "en la cámara de dormir, y en esta forma no lo mataron"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En la cámara de dormir",
+    "En la sala del trono",
+    "En la cámara del tesoro",
+    "En el aposento de la guardia"
+   ]
+  },
+  {
+   "id": "2R11-D03",
+   "dif": "dificil",
+   "ref": "2 R 11:6",
+   "pregunta": "Una tercera parte de la guardia estaría en la casa del rey y otra en la puerta del postigo. ¿En qué puerta estaría la restante?",
+   "explicacion": "Joiada repartió así a los que entraban el día de reposo.",
+   "verificar": [
+    {
+     "ref": "11:6",
+     "contiene": [
+      "Otra tercera parte estará a la puerta de Shur"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "shur",
+    "en shur",
+    "la puerta de shur",
+    "puerta de shur",
+    "en la puerta de shur",
+    "la de shur",
+    "en la de shur"
+   ],
+   "mostrar": "La puerta de Shur"
+  },
+  {
+   "id": "2R11-D04",
+   "dif": "dificil",
+   "ref": "2 R 11:6",
+   "pregunta": "¿Qué quería evitar Joiada al repartir la guardia en tres partes?",
+   "explicacion": "Cada parte tenía su propio puesto.",
+   "verificar": [
+    {
+     "ref": "11:6",
+     "contiene": [
+      "así guardaréis la casa, para que no sea allanada"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que la casa fuera allanada",
+    "Que la casa fuera incendiada",
+    "Que el pueblo saliera de la ciudad",
+    "Que los jefes huyeran de noche"
+   ]
+  },
+  {
+   "id": "2R11-D05",
+   "dif": "dificil",
+   "ref": "2 R 11:7",
+   "pregunta": "¿Qué debían guardar las dos partes que salían el día de reposo?",
+   "explicacion": "Lo harían junto al rey.",
+   "verificar": [
+    {
+     "ref": "11:7",
+     "contiene": [
+      "las dos partes de vosotros que salen el día de reposo tendréis la guardia de la casa de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La casa de Jehová",
+    "El muro de la ciudad",
+    "La casa del rey",
+    "El sepulcro de David"
+   ]
+  },
+  {
+   "id": "2R11-D06",
+   "dif": "dificil",
+   "ref": "2 R 11:8",
+   "pregunta": "¿Qué le pasaría a quien entrara en las filas de la guardia?",
+   "explicacion": "Cada guarda tendría sus armas en las manos.",
+   "verificar": [
+    {
+     "ref": "11:8",
+     "contiene": [
+      "cualquiera que entrare en las filas, sea muerto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sería muerto",
+    "Sería azotado",
+    "Sería encarcelado",
+    "Sería desterrado"
+   ]
+  },
+  {
+   "id": "2R11-D07",
+   "dif": "dificil",
+   "ref": "2 R 11:8",
+   "pregunta": "¿Cómo debía colocarse la guardia para proteger al rey?",
+   "explicacion": "Iría con él al salir y al entrar.",
+   "verificar": [
+    {
+     "ref": "11:8",
+     "contiene": [
+      "estaréis alrededor del rey por todos lados"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Alrededor de él, por todos lados",
+    "Delante de él, en dos filas",
+    "Detrás de él, a corta distancia",
+    "A su derecha, junto a la puerta"
+   ]
+  },
+  {
+   "id": "2R11-D08",
+   "dif": "dificil",
+   "ref": "2 R 11:10",
+   "pregunta": "¿Qué dos clases de armas dio Joiada a los jefes de centenas?",
+   "explicacion": "Estaban en la casa de Jehová.",
+   "verificar": [
+    {
+     "ref": "11:10",
+     "contiene": [
+      "dio a los jefes de centenas las lanzas y los escudos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "lanzas escudos",
+    "lanzas y escudos",
+    "escudos y lanzas",
+    "las lanzas y los escudos",
+    "los escudos y las lanzas"
+   ],
+   "mostrar": "Lanzas y escudos",
+   "conjunto": true
+  },
+  {
+   "id": "2R11-D09",
+   "dif": "dificil",
+   "ref": "2 R 11:11",
+   "pregunta": "¿Junto a qué, además del templo, se puso en fila la guardia?",
+   "explicacion": "La fila iba de un lado a otro de la casa.",
+   "verificar": [
+    {
+     "ref": "11:11",
+     "contiene": [
+      "junto al altar y el templo, en derredor del rey"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "altar",
+    "el altar",
+    "al altar",
+    "junto al altar"
+   ],
+   "mostrar": "El altar"
+  },
+  {
+   "id": "2R11-D10",
+   "dif": "dificil",
+   "ref": "2 R 11:12",
+   "pregunta": "¿Qué le puso Joiada al hijo del rey, además de la corona?",
+   "explicacion": "Después lo ungieron.",
+   "verificar": [
+    {
+     "ref": "11:12",
+     "contiene": [
+      "le puso la corona y el testimonio"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El testimonio",
+    "El efod",
+    "El escudo",
+    "El cinto"
+   ]
+  },
+  {
+   "id": "2R11-D11",
+   "dif": "dificil",
+   "ref": "2 R 11:13",
+   "pregunta": "¿Qué oyó Atalía antes de entrar en el templo de Jehová?",
+   "explicacion": "Entró adonde estaba el pueblo.",
+   "verificar": [
+    {
+     "ref": "11:13",
+     "contiene": [
+      "Oyendo Atalía el estruendo del pueblo que corría"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El estruendo del pueblo que corría",
+    "El canto de los sacerdotes",
+    "El galope de los caballos",
+    "El clamor de los heridos"
+   ]
+  },
+  {
+   "id": "2R11-D12",
+   "dif": "dificil",
+   "ref": "2 R 11:14",
+   "pregunta": "¿Quiénes estaban junto al rey Joás en el templo, además de los trompeteros?",
+   "explicacion": "El pueblo del país se regocijaba.",
+   "verificar": [
+    {
+     "ref": "11:14",
+     "contiene": [
+      "los príncipes y los trompeteros junto al rey"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los príncipes",
+    "Los profetas",
+    "Los ancianos",
+    "Los cantores"
+   ]
+  },
+  {
+   "id": "2R11-D13",
+   "dif": "dificil",
+   "ref": "2 R 11:15",
+   "pregunta": "¿Dónde no quiso Joiada que mataran a Atalía?",
+   "explicacion": "Mandó que la sacaran fuera del recinto.",
+   "verificar": [
+    {
+     "ref": "11:15",
+     "contiene": [
+      "el sacerdote dijo que no la matasen en el templo de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el templo de Jehová",
+    "En la casa del rey",
+    "En la puerta de la ciudad",
+    "En el camino de Samaria"
+   ]
+  },
+  {
+   "id": "2R11-D14",
+   "dif": "dificil",
+   "ref": "2 R 11:16",
+   "pregunta": "¿Quiénes entraban por el camino donde mataron a Atalía?",
+   "explicacion": "Llevaba a la casa del rey.",
+   "verificar": [
+    {
+     "ref": "11:16",
+     "contiene": [
+      "en el camino por donde entran los de a caballo a la casa del rey"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los de a caballo",
+    "Los que traían ofrendas",
+    "Los mercaderes",
+    "Los mensajeros"
+   ]
+  },
+  {
+   "id": "2R11-D15",
+   "dif": "dificil",
+   "ref": "2 R 11:18",
+   "pregunta": "¿Cómo se llamaba el sacerdote al que el pueblo mató delante de los altares?",
+   "explicacion": "Servía en el templo que fue derribado.",
+   "verificar": [
+    {
+     "ref": "11:18",
+     "contiene": [
+      "mataron a Matán sacerdote de Baal delante de los altares"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "matan",
+    "el sacerdote matan"
+   ],
+   "mostrar": "Matán"
+  },
+  {
+   "id": "2R11-D16",
+   "dif": "dificil",
+   "ref": "2 R 11:18",
+   "pregunta": "¿Qué despedazó el pueblo de la tierra, además de los altares?",
+   "explicacion": "Las despedazaron enteramente.",
+   "verificar": [
+    {
+     "ref": "11:18",
+     "contiene": [
+      "despedazaron enteramente sus altares y sus imágenes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las imágenes",
+    "Las trompetas",
+    "Las lámparas",
+    "Las columnas"
+   ]
+  },
+  {
+   "id": "2R11-D17",
+   "dif": "dificil",
+   "ref": "2 R 11:18",
+   "pregunta": "¿Qué puso Joiada sobre la casa de Jehová tras ser despedazados los altares?",
+   "explicacion": "Lo hizo antes de llevar al rey a su casa.",
+   "verificar": [
+    {
+     "ref": "11:18",
+     "contiene": [
+      "el sacerdote puso guarnición sobre la casa de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Una guarnición",
+    "Un estandarte",
+    "Una cubierta de oro",
+    "Una inscripción"
+   ]
+  },
+  {
+   "id": "2R11-D18",
+   "dif": "dificil",
+   "ref": "2 R 11:19",
+   "pregunta": "¿Por el camino de qué puerta llevaron a Joás a la casa del rey?",
+   "explicacion": "Allí se sentó en el trono de los reyes.",
+   "verificar": [
+    {
+     "ref": "11:19",
+     "contiene": [
+      "vinieron por el camino de la puerta de la guardia a la casa del rey"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La puerta de la guardia",
+    "La puerta del Pescado",
+    "La puerta de las Ovejas",
+    "La puerta del Valle"
+   ]
+  }
+ ]
+}
