@@ -1,0 +1,945 @@
+{
+ "libro": "1 Reyes",
+ "nivel": "1 Reyes 15",
+ "titulo": "Reyes de Judá y reyes de Israel",
+ "capitulos": [
+  15
+ ],
+ "preguntas": [
+  {
+   "id": "1R15-F01",
+   "dif": "facil",
+   "ref": "1 R 15:2",
+   "pregunta": "¿Cuántos años reinó Abiam en Jerusalén? (escribe el número)",
+   "explicacion": "Fue rey de Judá.",
+   "verificar": [
+    {
+     "ref": "15:2",
+     "contiene": [
+      "reinó tres años en Jerusalén"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "3",
+    "tres",
+    "tres anos",
+    "3 anos"
+   ],
+   "mostrar": "Tres"
+  },
+  {
+   "id": "1R15-F02",
+   "dif": "facil",
+   "ref": "1 R 15:3",
+   "pregunta": "¿En qué anduvo Abiam, rey de Judá?",
+   "explicacion": "Su corazón no fue perfecto con Jehová.",
+   "verificar": [
+    {
+     "ref": "15:3",
+     "contiene": [
+      "anduvo en todos los pecados que su padre había cometido"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En los pecados de su padre",
+    "En los consejos de los ancianos",
+    "En los mandamientos de Moisés",
+    "En las costumbres de Siria"
+   ]
+  },
+  {
+   "id": "1R15-F03",
+   "dif": "facil",
+   "ref": "1 R 15:4",
+   "pregunta": "¿Por amor a quién sostuvo Jehová a Jerusalén en tiempos del rey Abiam?",
+   "explicacion": "Levantó además al hijo de Abiam después de él.",
+   "verificar": [
+    {
+     "ref": "15:4",
+     "contiene": [
+      "Mas por amor a David, Jehová su Dios le dio lámpara"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "david",
+    "a david",
+    "por amor a david",
+    "el rey david"
+   ],
+   "mostrar": "A David"
+  },
+  {
+   "id": "1R15-F04",
+   "dif": "facil",
+   "ref": "1 R 15:8",
+   "pregunta": "¿Qué hijo de Abiam reinó en su lugar sobre Judá?",
+   "explicacion": "Abiam fue sepultado en la ciudad de David.",
+   "verificar": [
+    {
+     "ref": "15:8",
+     "contiene": [
+      "reinó Asa su hijo en su lugar"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "asa"
+   ],
+   "mostrar": "Asa"
+  },
+  {
+   "id": "1R15-F05",
+   "dif": "facil",
+   "ref": "1 R 15:10",
+   "pregunta": "¿Cuántos años reinó Asa en Jerusalén? (escribe el número)",
+   "explicacion": "Fue rey de Judá.",
+   "verificar": [
+    {
+     "ref": "15:10",
+     "contiene": [
+      "reinó cuarenta y un años en Jerusalén"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "41",
+    "cuarenta y un anos",
+    "41 anos",
+    "cuarenta y uno",
+    "cuarenta y un"
+   ],
+   "mostrar": "Cuarenta y un años"
+  },
+  {
+   "id": "1R15-F06",
+   "dif": "facil",
+   "ref": "1 R 15:11",
+   "pregunta": "¿Cómo fue la conducta de Asa ante los ojos de Jehová?",
+   "explicacion": "En esto se le compara con David.",
+   "verificar": [
+    {
+     "ref": "15:11",
+     "contiene": [
+      "Asa hizo lo recto ante los ojos de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hizo lo recto",
+    "Hizo lo malo desde joven",
+    "Hizo lo malo en su vejez",
+    "Hizo lo mismo que Jeroboam"
+   ]
+  },
+  {
+   "id": "1R15-F07",
+   "dif": "facil",
+   "ref": "1 R 15:12",
+   "pregunta": "¿Qué quitó Asa que habían hecho sus padres?",
+   "explicacion": "Los quitó todos.",
+   "verificar": [
+    {
+     "ref": "15:12",
+     "contiene": [
+      "quitó todos los ídolos que sus padres habían hecho"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los ídolos",
+    "Los lugares altos",
+    "Los muros",
+    "Los graneros"
+   ]
+  },
+  {
+   "id": "1R15-F08",
+   "dif": "facil",
+   "ref": "1 R 15:13",
+   "pregunta": "¿Por qué privó Asa a su madre de ser reina madre?",
+   "explicacion": "El ídolo lo deshizo el propio Asa.",
+   "verificar": [
+    {
+     "ref": "15:13",
+     "contiene": [
+      "porque había hecho un ídolo de Asera"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque había hecho un ídolo de Asera",
+    "Porque había conspirado contra él",
+    "Porque había tomado los tesoros",
+    "Porque había huido a Siria"
+   ]
+  },
+  {
+   "id": "1R15-F09",
+   "dif": "facil",
+   "ref": "1 R 15:16",
+   "pregunta": "¿Con qué rey de Israel tuvo guerra Asa todo el tiempo de ambos?",
+   "explicacion": "El dato aparece dos veces en el capítulo.",
+   "verificar": [
+    {
+     "ref": "15:16",
+     "contiene": [
+      "Hubo guerra entre Asa y Baasa rey de Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Baasa",
+    "Nadab",
+    "Acab",
+    "Jehú"
+   ]
+  },
+  {
+   "id": "1R15-F10",
+   "dif": "facil",
+   "ref": "1 R 15:17",
+   "pregunta": "¿Qué ciudad edificó el rey de Israel que subió contra Asa, rey de Judá?",
+   "explicacion": "Más tarde dejó de edificarla.",
+   "verificar": [
+    {
+     "ref": "15:17",
+     "contiene": [
+      "subió Baasa rey de Israel contra Judá, y edificó a Ramá"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "rama",
+    "a rama"
+   ],
+   "mostrar": "Ramá"
+  },
+  {
+   "id": "1R15-F11",
+   "dif": "facil",
+   "ref": "1 R 15:18",
+   "pregunta": "¿A qué rey envió Asa plata y oro para hacer alianza?",
+   "explicacion": "Se los envió por medio de sus siervos.",
+   "verificar": [
+    {
+     "ref": "15:18",
+     "contiene": [
+      "los envió el rey Asa a Ben-adad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ben-adad",
+    "Hazael",
+    "Hiram",
+    "Sisac"
+   ]
+  },
+  {
+   "id": "1R15-F12",
+   "dif": "facil",
+   "ref": "1 R 15:18",
+   "pregunta": "¿De qué tierra era el rey al que Asa envió un presente de plata y oro?",
+   "explicacion": "Asa quería su ayuda contra Israel.",
+   "verificar": [
+    {
+     "ref": "15:18",
+     "contiene": [
+      "rey de Siria, el cual residía en Damasco"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "siria",
+    "de siria"
+   ],
+   "mostrar": "De Siria"
+  },
+  {
+   "id": "1R15-F13",
+   "dif": "facil",
+   "ref": "1 R 15:19",
+   "pregunta": "¿Qué pidió Asa al rey al que envió un presente de plata y oro?",
+   "explicacion": "Buscaba que el rey de Israel se apartara de él.",
+   "verificar": [
+    {
+     "ref": "15:19",
+     "contiene": [
+      "rompe tu pacto con Baasa rey de Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que rompiera su pacto con Israel",
+    "Que le vendiera carros y caballos",
+    "Que recibiera a su hijo en su casa",
+    "Que le devolviera unas ciudades"
+   ]
+  },
+  {
+   "id": "1R15-F14",
+   "dif": "facil",
+   "ref": "1 R 15:23",
+   "pregunta": "¿De qué enfermó Asa en su vejez?",
+   "explicacion": "Es lo último que se cuenta de él antes de su muerte.",
+   "verificar": [
+    {
+     "ref": "15:23",
+     "contiene": [
+      "en los días de su vejez enfermó de los pies"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "de los pies",
+    "los pies",
+    "pies",
+    "de sus pies"
+   ],
+   "mostrar": "De los pies"
+  },
+  {
+   "id": "1R15-F15",
+   "dif": "facil",
+   "ref": "1 R 15:24",
+   "pregunta": "¿Qué hijo de Asa reinó en su lugar?",
+   "explicacion": "Asa fue sepultado con sus padres.",
+   "verificar": [
+    {
+     "ref": "15:24",
+     "contiene": [
+      "reinó en su lugar Josafat su hijo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "josafat"
+   ],
+   "mostrar": "Josafat"
+  },
+  {
+   "id": "1R15-F16",
+   "dif": "facil",
+   "ref": "1 R 15:25",
+   "pregunta": "¿Cuántos años reinó Nadab sobre Israel? (escribe el número)",
+   "explicacion": "Era hijo de Jeroboam.",
+   "verificar": [
+    {
+     "ref": "15:25",
+     "contiene": [
+      "reinó sobre Israel dos años"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "2",
+    "dos",
+    "dos anos",
+    "2 anos"
+   ],
+   "mostrar": "Dos"
+  },
+  {
+   "id": "1R15-F17",
+   "dif": "facil",
+   "ref": "1 R 15:27",
+   "pregunta": "¿Quién conspiró contra Nadab, rey de Israel, y lo mató?",
+   "explicacion": "Después reinó en lugar suyo.",
+   "verificar": [
+    {
+     "ref": "15:27",
+     "contiene": [
+      "conspiró contra él, y lo hirió Baasa en Gibetón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "baasa"
+   ],
+   "mostrar": "Baasa"
+  },
+  {
+   "id": "1R15-F18",
+   "dif": "facil",
+   "ref": "1 R 15:27",
+   "pregunta": "¿De qué pueblo era la ciudad que Nadab tenía sitiada cuando lo mataron?",
+   "explicacion": "Todo Israel participaba en el sitio.",
+   "verificar": [
+    {
+     "ref": "15:27",
+     "contiene": [
+      "Gibetón, que era de los filisteos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "filisteos",
+    "de los filisteos",
+    "los filisteos",
+    "filisteo",
+    "filistea"
+   ],
+   "mostrar": "De los filisteos"
+  },
+  {
+   "id": "1R15-F19",
+   "dif": "facil",
+   "ref": "1 R 15:29",
+   "pregunta": "¿A quiénes mató Baasa cuando vino al reino?",
+   "explicacion": "Así se cumplió una palabra de Jehová.",
+   "verificar": [
+    {
+     "ref": "15:29",
+     "contiene": [
+      "mató a toda la casa de Jeroboam"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A toda la casa de Jeroboam",
+    "A todos los profetas de Israel",
+    "A todos los príncipes de Judá",
+    "A todos los sacerdotes de Asera"
+   ]
+  },
+  {
+   "id": "1R15-F20",
+   "dif": "facil",
+   "ref": "1 R 15:33",
+   "pregunta": "¿Cuántos años reinó Baasa sobre Israel? (escribe el número)",
+   "explicacion": "Comenzó en el tercer año de Asa, rey de Judá.",
+   "verificar": [
+    {
+     "ref": "15:33",
+     "contiene": [
+      "reinó veinticuatro años"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "24",
+    "veinticuatro",
+    "veinticuatro anos",
+    "24 anos"
+   ],
+   "mostrar": "Veinticuatro"
+  },
+  {
+   "id": "1R15-F21",
+   "dif": "facil",
+   "ref": "1 R 15:34",
+   "pregunta": "¿En el camino de qué rey anduvo Baasa?",
+   "explicacion": "Hizo lo malo ante los ojos de Jehová.",
+   "verificar": [
+    {
+     "ref": "15:34",
+     "contiene": [
+      "anduvo en el camino de Jeroboam"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Jeroboam",
+    "De David",
+    "De Salomón",
+    "De Asa"
+   ]
+  },
+  {
+   "id": "1R15-D01",
+   "dif": "dificil",
+   "ref": "1 R 15:1",
+   "pregunta": "¿En qué año del rey Jeroboam comenzó a reinar Abiam sobre Judá? (escribe el número)",
+   "explicacion": "Uno reinaba en Israel y el otro en Judá.",
+   "verificar": [
+    {
+     "ref": "15:1",
+     "contiene": [
+      "En el año dieciocho del rey Jeroboam hijo de Nabat"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "18",
+    "dieciocho",
+    "el dieciocho",
+    "ano dieciocho",
+    "en el ano dieciocho",
+    "el ano dieciocho",
+    "ano 18"
+   ],
+   "mostrar": "En el año dieciocho"
+  },
+  {
+   "id": "1R15-D02",
+   "dif": "dificil",
+   "ref": "1 R 15:2",
+   "pregunta": "¿Cómo se llamaba la madre del rey Abiam?",
+   "explicacion": "El capítulo la nombra al empezar el reinado de Abiam.",
+   "verificar": [
+    {
+     "ref": "15:2",
+     "contiene": [
+      "El nombre de su madre fue Maaca"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "maaca"
+   ],
+   "mostrar": "Maaca"
+  },
+  {
+   "id": "1R15-D03",
+   "dif": "dificil",
+   "ref": "1 R 15:2",
+   "pregunta": "¿De quién era hija la madre del rey Abiam?",
+   "explicacion": "Su hija fue madre de un rey de Judá.",
+   "verificar": [
+    {
+     "ref": "15:2",
+     "contiene": [
+      "fue Maaca, hija de Abisalom"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "abisalom",
+    "de abisalom"
+   ],
+   "mostrar": "De Abisalom"
+  },
+  {
+   "id": "1R15-D04",
+   "dif": "dificil",
+   "ref": "1 R 15:4",
+   "pregunta": "¿Qué le dio Jehová a Abiam en Jerusalén?",
+   "explicacion": "Lo hizo a pesar de los pecados del rey.",
+   "verificar": [
+    {
+     "ref": "15:4",
+     "contiene": [
+      "Jehová su Dios le dio lámpara en Jerusalén"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lámpara",
+    "Espada",
+    "Corona",
+    "Descanso"
+   ]
+  },
+  {
+   "id": "1R15-D05",
+   "dif": "dificil",
+   "ref": "1 R 15:5",
+   "pregunta": "¿En lo tocante a quién se había apartado David de lo que Jehová le mandó?",
+   "explicacion": "En lo demás había hecho lo recto.",
+   "verificar": [
+    {
+     "ref": "15:5",
+     "contiene": [
+      "salvo en lo tocante a Urías heteo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "urias",
+    "urias heteo",
+    "a urias",
+    "a urias heteo",
+    "urias el heteo"
+   ],
+   "mostrar": "Urías heteo"
+  },
+  {
+   "id": "1R15-D06",
+   "dif": "dificil",
+   "ref": "1 R 15:7",
+   "pregunta": "¿Con qué rey tuvo guerra Abiam, rey de Judá?",
+   "explicacion": "También la había tenido Roboam, padre de Abiam.",
+   "verificar": [
+    {
+     "ref": "15:7",
+     "contiene": [
+      "Y hubo guerra entre Abiam y Jeroboam"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jeroboam",
+    "con jeroboam",
+    "el rey jeroboam"
+   ],
+   "mostrar": "Con Jeroboam"
+  },
+  {
+   "id": "1R15-D07",
+   "dif": "dificil",
+   "ref": "1 R 15:9",
+   "pregunta": "¿En qué año de Jeroboam, rey de Israel, comenzó a reinar Asa sobre Judá? (escribe el número)",
+   "explicacion": "Asa sucedió a su padre.",
+   "verificar": [
+    {
+     "ref": "15:9",
+     "contiene": [
+      "En el año veinte de Jeroboam rey de Israel, Asa comenzó a reinar"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "20",
+    "veinte",
+    "el veinte",
+    "ano veinte",
+    "en el ano veinte",
+    "el ano veinte",
+    "ano 20"
+   ],
+   "mostrar": "En el año veinte"
+  },
+  {
+   "id": "1R15-D08",
+   "dif": "dificil",
+   "ref": "1 R 15:13",
+   "pregunta": "¿Junto a qué torrente quemó el rey Asa un ídolo que había deshecho?",
+   "explicacion": "Primero lo deshizo y luego lo quemó.",
+   "verificar": [
+    {
+     "ref": "15:13",
+     "contiene": [
+      "lo quemó junto al torrente de Cedrón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cedron",
+    "de cedron",
+    "el cedron",
+    "torrente de cedron",
+    "el torrente de cedron"
+   ],
+   "mostrar": "El torrente de Cedrón"
+  },
+  {
+   "id": "1R15-D09",
+   "dif": "dificil",
+   "ref": "1 R 15:14",
+   "pregunta": "¿Qué no se quitó en el reinado de Asa?",
+   "explicacion": "Otras cosas sí las quitó Asa.",
+   "verificar": [
+    {
+     "ref": "15:14",
+     "contiene": [
+      "los lugares altos no se quitaron"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los lugares altos",
+    "Las imágenes de sus padres",
+    "El ídolo de Asera",
+    "Los altares de Siria"
+   ]
+  },
+  {
+   "id": "1R15-D10",
+   "dif": "dificil",
+   "ref": "1 R 15:15",
+   "pregunta": "Además de lo que él mismo dedicó, ¿qué metió Asa en la casa de Jehová?",
+   "explicacion": "Eran oro, plata y alhajas.",
+   "verificar": [
+    {
+     "ref": "15:15",
+     "contiene": [
+      "metió en la casa de Jehová lo que su padre había dedicado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo que su padre había dedicado",
+    "Lo que tomó de los filisteos",
+    "Lo que le envió el rey de Egipto",
+    "Lo que recogió de todo el pueblo"
+   ]
+  },
+  {
+   "id": "1R15-D11",
+   "dif": "dificil",
+   "ref": "1 R 15:17",
+   "pregunta": "¿Para qué edificó una ciudad el rey de Israel que subió contra Asa, rey de Judá?",
+   "explicacion": "Asa buscó ayuda ante esta amenaza.",
+   "verificar": [
+    {
+     "ref": "15:17",
+     "contiene": [
+      "para no dejar a ninguno salir ni entrar a Asa rey de Judá"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para no dejar a nadie salir ni entrar a Asa",
+    "Para guardar en ella el oro de Judá",
+    "Para dar refugio a los que huían de Asa",
+    "Para poner en ella un altar"
+   ]
+  },
+  {
+   "id": "1R15-D12",
+   "dif": "dificil",
+   "ref": "1 R 15:18",
+   "pregunta": "¿En qué ciudad residía el rey al que Asa envió un presente?",
+   "explicacion": "Hasta allí llegaron los siervos de Asa.",
+   "verificar": [
+    {
+     "ref": "15:18",
+     "contiene": [
+      "rey de Siria, el cual residía en Damasco"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "damasco",
+    "en damasco"
+   ],
+   "mostrar": "Damasco"
+  },
+  {
+   "id": "1R15-D13",
+   "dif": "dificil",
+   "ref": "1 R 15:18",
+   "pregunta": "¿Quién era el padre de Ben-adad?",
+   "explicacion": "El capítulo nombra también a su abuelo.",
+   "verificar": [
+    {
+     "ref": "15:18",
+     "contiene": [
+      "a Ben-adad hijo de Tabrimón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tabrimón",
+    "Hezión",
+    "Abisalom",
+    "Nabat"
+   ]
+  },
+  {
+   "id": "1R15-D14",
+   "dif": "dificil",
+   "ref": "1 R 15:18",
+   "pregunta": "Además de los tesoros de la casa real, ¿cuáles envió Asa fuera de Judá para hacer alianza?",
+   "explicacion": "Era la plata y el oro que había quedado.",
+   "verificar": [
+    {
+     "ref": "15:18",
+     "contiene": [
+      "que había quedado en los tesoros de la casa de Jehová, y los tesoros de la casa real"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los de la casa de Jehová",
+    "Los de la casa de su madre",
+    "Los de la casa de Jeroboam",
+    "Los de las casas de los ancianos"
+   ]
+  },
+  {
+   "id": "1R15-D15",
+   "dif": "dificil",
+   "ref": "1 R 15:20",
+   "pregunta": "¿Toda la tierra de qué tribu de Israel conquistaron los ejércitos aliados de Asa?",
+   "explicacion": "También tomaron varias ciudades de Israel.",
+   "verificar": [
+    {
+     "ref": "15:20",
+     "contiene": [
+      "con toda la tierra de Neftalí"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Neftalí",
+    "Zabulón",
+    "Efraín",
+    "Manasés"
+   ]
+  },
+  {
+   "id": "1R15-D16",
+   "dif": "dificil",
+   "ref": "1 R 15:21",
+   "pregunta": "¿Dónde se quedó el rey de Israel enemigo de Asa cuando dejó de edificar una ciudad contra Judá?",
+   "explicacion": "Lo hizo al oír que atacaban sus ciudades.",
+   "verificar": [
+    {
+     "ref": "15:21",
+     "contiene": [
+      "dejó de edificar a Ramá, y se quedó en Tirsa"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tirsa",
+    "en tirsa"
+   ],
+   "mostrar": "En Tirsa"
+  },
+  {
+   "id": "1R15-D17",
+   "dif": "dificil",
+   "ref": "1 R 15:22",
+   "pregunta": "¿Qué dos materiales quitaron los hombres de Asa de la ciudad que edificaba el rey de Israel?",
+   "explicacion": "Asa los usó para edificar.",
+   "verificar": [
+    {
+     "ref": "15:22",
+     "contiene": [
+      "quitaron de Ramá la piedra y la madera"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "piedra madera",
+    "piedra y madera",
+    "la piedra y la madera",
+    "la piedra la madera",
+    "piedras y madera",
+    "piedras y maderas"
+   ],
+   "mostrar": "Piedra y madera",
+   "conjunto": true
+  },
+  {
+   "id": "1R15-D18",
+   "dif": "dificil",
+   "ref": "1 R 15:22",
+   "pregunta": "¿Qué dos ciudades edificó Asa con los materiales quitados al rey de Israel?",
+   "explicacion": "Para ello había convocado a todo Judá.",
+   "verificar": [
+    {
+     "ref": "15:22",
+     "contiene": [
+      "edificó el rey Asa con ello a Geba de Benjamín, y a Mizpa"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "geba mizpa",
+    "geba y mizpa",
+    "geba de benjamin y mizpa",
+    "geba de benjamin mizpa"
+   ],
+   "mostrar": "Geba y Mizpa",
+   "conjunto": true
+  },
+  {
+   "id": "1R15-D19",
+   "dif": "dificil",
+   "ref": "1 R 15:27",
+   "pregunta": "¿Cómo se llamaba el padre de Baasa?",
+   "explicacion": "Se llamaba igual que el silonita por quien habló Jehová.",
+   "verificar": [
+    {
+     "ref": "15:27",
+     "contiene": [
+      "Y Baasa hijo de Ahías"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ahias"
+   ],
+   "mostrar": "Ahías"
+  },
+  {
+   "id": "1R15-D20",
+   "dif": "dificil",
+   "ref": "1 R 15:27",
+   "pregunta": "¿De la casa de quién era el hombre que mató al rey Nadab?",
+   "explicacion": "Después reinó en lugar de Nadab.",
+   "verificar": [
+    {
+     "ref": "15:27",
+     "contiene": [
+      "el cual era de la casa de Isacar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Isacar",
+    "De Benjamín",
+    "De Efraín",
+    "De Leví"
+   ]
+  },
+  {
+   "id": "1R15-D21",
+   "dif": "dificil",
+   "ref": "1 R 15:27",
+   "pregunta": "¿En qué lugar fue herido de muerte Nadab, rey de Israel?",
+   "explicacion": "Israel tenía sitiado aquel lugar.",
+   "verificar": [
+    {
+     "ref": "15:27",
+     "contiene": [
+      "lo hirió Baasa en Gibetón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "gibeton",
+    "en gibeton"
+   ],
+   "mostrar": "En Gibetón"
+  }
+ ]
+}

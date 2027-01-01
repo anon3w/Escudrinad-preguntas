@@ -1,0 +1,949 @@
+{
+ "libro": "1 Reyes",
+ "nivel": "1 Reyes 18",
+ "titulo": "Elías y los profetas de Baal",
+ "capitulos": [
+  18
+ ],
+ "preguntas": [
+  {
+   "id": "1R18-F01",
+   "dif": "facil",
+   "ref": "1 R 18:1",
+   "pregunta": "¿Qué dijo Jehová que haría cuando Elías se mostrara a Acab?",
+   "explicacion": "Habían pasado muchos días.",
+   "verificar": [
+    {
+     "ref": "18:1",
+     "contiene": [
+      "muéstrate a Acab, y yo haré llover"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hacer llover",
+    "Quitarle el reino",
+    "Enviar langostas",
+    "Darle un hijo"
+   ]
+  },
+  {
+   "id": "1R18-F02",
+   "dif": "facil",
+   "ref": "1 R 18:3",
+   "pregunta": "¿Cómo se llamaba el mayordomo de Acab?",
+   "explicacion": "Era en gran manera temeroso de Jehová.",
+   "verificar": [
+    {
+     "ref": "18:3",
+     "contiene": [
+      "Acab llamó a Abdías su mayordomo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "abdias"
+   ],
+   "mostrar": "Abdías"
+  },
+  {
+   "id": "1R18-F03",
+   "dif": "facil",
+   "ref": "1 R 18:4",
+   "pregunta": "¿Quién destruía a los profetas de Jehová?",
+   "explicacion": "Algunos profetas lograron ocultarse.",
+   "verificar": [
+    {
+     "ref": "18:4",
+     "contiene": [
+      "cuando Jezabel destruía a los profetas de Jehová"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jezabel"
+   ],
+   "mostrar": "Jezabel"
+  },
+  {
+   "id": "1R18-F04",
+   "dif": "facil",
+   "ref": "1 R 18:4",
+   "pregunta": "¿Cuántos profetas de Jehová escondió Abdías?",
+   "explicacion": "También les dio sustento.",
+   "verificar": [
+    {
+     "ref": "18:4",
+     "contiene": [
+      "Abdías tomó a cien profetas y los escondió"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cien",
+    "100",
+    "cien profetas",
+    "100 profetas",
+    "a cien"
+   ],
+   "mostrar": "Cien"
+  },
+  {
+   "id": "1R18-F05",
+   "dif": "facil",
+   "ref": "1 R 18:4",
+   "pregunta": "¿Dónde escondió Abdías a los profetas de Jehová?",
+   "explicacion": "Los repartió en grupos.",
+   "verificar": [
+    {
+     "ref": "18:4",
+     "contiene": [
+      "los escondió de cincuenta en cincuenta en cuevas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En cuevas",
+    "En el templo",
+    "En pozos",
+    "En su casa"
+   ]
+  },
+  {
+   "id": "1R18-F06",
+   "dif": "facil",
+   "ref": "1 R 18:5",
+   "pregunta": "¿Qué esperaba hallar Acab junto a las fuentes y los arroyos?",
+   "explicacion": "Repartió con Abdías el país para recorrerlo.",
+   "verificar": [
+    {
+     "ref": "18:5",
+     "contiene": [
+      "a ver si acaso hallaremos hierba"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hierba",
+    "Trigo",
+    "Miel",
+    "Ovejas perdidas"
+   ]
+  },
+  {
+   "id": "1R18-F07",
+   "dif": "facil",
+   "ref": "1 R 18:12",
+   "pregunta": "¿Qué temía Abdías que le hiciera Acab si no hallaba a Elías?",
+   "explicacion": "Por eso le inquietaba llevar el aviso.",
+   "verificar": [
+    {
+     "ref": "18:12",
+     "contiene": [
+      "al no hallarte él, me matará"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que lo matara",
+    "Que lo desterrara",
+    "Que lo vendiera",
+    "Que lo encarcelara"
+   ]
+  },
+  {
+   "id": "1R18-F08",
+   "dif": "facil",
+   "ref": "1 R 18:17",
+   "pregunta": "¿De qué acusó Acab a Elías al verlo?",
+   "explicacion": "Elías le devolvió la acusación.",
+   "verificar": [
+    {
+     "ref": "18:17",
+     "contiene": [
+      "¿Eres tú el que turbas a Israel?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De turbar a Israel",
+    "De robar al rey",
+    "De huir del país",
+    "De matar a un siervo"
+   ]
+  },
+  {
+   "id": "1R18-F09",
+   "dif": "facil",
+   "ref": "1 R 18:19",
+   "pregunta": "¿En qué monte pidió Elías que se congregara todo Israel?",
+   "explicacion": "Acab convocó allí al pueblo y a los profetas.",
+   "verificar": [
+    {
+     "ref": "18:19",
+     "contiene": [
+      "congrégame a todo Israel en el monte Carmelo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "carmelo",
+    "el carmelo",
+    "en el carmelo",
+    "monte carmelo",
+    "el monte carmelo",
+    "en el monte carmelo"
+   ],
+   "mostrar": "El Carmelo"
+  },
+  {
+   "id": "1R18-F10",
+   "dif": "facil",
+   "ref": "1 R 18:22",
+   "pregunta": "¿Cuántos eran los profetas de Baal?",
+   "explicacion": "Elías comparó su número con el de un solo profeta de Jehová.",
+   "verificar": [
+    {
+     "ref": "18:22",
+     "contiene": [
+      "de los profetas de Baal hay cuatrocientos cincuenta hombres"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cuatrocientos cincuenta",
+    "Ochocientos cincuenta",
+    "Trescientos",
+    "Cien"
+   ]
+  },
+  {
+   "id": "1R18-F11",
+   "dif": "facil",
+   "ref": "1 R 18:23",
+   "pregunta": "¿Cuántos bueyes pidió Elías para la prueba?",
+   "explicacion": "Se cortarían en pedazos y se pondrían sobre leña.",
+   "verificar": [
+    {
+     "ref": "18:23",
+     "contiene": [
+      "Dénsenos, pues, dos bueyes"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "dos",
+    "2",
+    "dos bueyes",
+    "2 bueyes"
+   ],
+   "mostrar": "Dos"
+  },
+  {
+   "id": "1R18-F12",
+   "dif": "facil",
+   "ref": "1 R 18:27",
+   "pregunta": "Al burlarse, ¿qué dijo Elías que tal vez hacía Baal?",
+   "explicacion": "Animó a sus profetas a gritar más.",
+   "verificar": [
+    {
+     "ref": "18:27",
+     "contiene": [
+      "tal vez duerme, y hay que despertarle"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Dormir",
+    "Llorar",
+    "Comer",
+    "Pelear"
+   ]
+  },
+  {
+   "id": "1R18-F13",
+   "dif": "facil",
+   "ref": "1 R 18:30",
+   "pregunta": "¿Qué arregló Elías que estaba arruinado?",
+   "explicacion": "Antes pidió al pueblo que se acercara.",
+   "verificar": [
+    {
+     "ref": "18:30",
+     "contiene": [
+      "arregló el altar de Jehová que estaba arruinado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El altar de Jehová",
+    "La puerta de la ciudad",
+    "El muro de Samaria",
+    "La casa de su padre"
+   ]
+  },
+  {
+   "id": "1R18-F14",
+   "dif": "facil",
+   "ref": "1 R 18:31",
+   "pregunta": "¿Cuántas piedras tomó Elías?",
+   "explicacion": "Correspondían a las tribus de los hijos de Jacob.",
+   "verificar": [
+    {
+     "ref": "18:31",
+     "contiene": [
+      "tomando Elías doce piedras"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "doce",
+    "12",
+    "doce piedras",
+    "12 piedras"
+   ],
+   "mostrar": "Doce"
+  },
+  {
+   "id": "1R18-F15",
+   "dif": "facil",
+   "ref": "1 R 18:34",
+   "pregunta": "¿Cuántos cántaros mandó llenar Elías cada vez?",
+   "explicacion": "El agua se derramó sobre el holocausto y la leña.",
+   "verificar": [
+    {
+     "ref": "18:34",
+     "contiene": [
+      "Llenad cuatro cántaros de agua"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cuatro",
+    "4",
+    "cuatro cantaros",
+    "4 cantaros"
+   ],
+   "mostrar": "Cuatro"
+  },
+  {
+   "id": "1R18-F16",
+   "dif": "facil",
+   "ref": "1 R 18:38",
+   "pregunta": "¿Qué cayó de Jehová después de la oración de Elías?",
+   "explicacion": "Todo el pueblo lo vio.",
+   "verificar": [
+    {
+     "ref": "18:38",
+     "contiene": [
+      "Entonces cayó fuego de Jehová"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "fuego",
+    "el fuego",
+    "fuego de jehova"
+   ],
+   "mostrar": "Fuego"
+  },
+  {
+   "id": "1R18-F17",
+   "dif": "facil",
+   "ref": "1 R 18:39",
+   "pregunta": "¿Qué dijo el pueblo cuando se postró?",
+   "explicacion": "Lo repitieron dos veces.",
+   "verificar": [
+    {
+     "ref": "18:39",
+     "contiene": [
+      "¡Jehová es el Dios, Jehová es el Dios!"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "«¡Jehová es el Dios!»",
+    "«¡Elías es el rey!»",
+    "«¡Ten piedad de nosotros!»",
+    "«¡Viva el rey Acab!»"
+   ]
+  },
+  {
+   "id": "1R18-F18",
+   "dif": "facil",
+   "ref": "1 R 18:43",
+   "pregunta": "¿Hacia dónde mandó Elías que mirara su criado?",
+   "explicacion": "La primera vez el criado no vio nada.",
+   "verificar": [
+    {
+     "ref": "18:43",
+     "contiene": [
+      "Sube ahora, y mira hacia el mar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hacia el mar",
+    "Hacia el desierto",
+    "Hacia la ciudad",
+    "Hacia el Jordán"
+   ]
+  },
+  {
+   "id": "1R18-F19",
+   "dif": "facil",
+   "ref": "1 R 18:43",
+   "pregunta": "¿Cuántas veces dijo Elías a su criado que volviera a mirar?",
+   "explicacion": "Al principio no se veía nada.",
+   "verificar": [
+    {
+     "ref": "18:43",
+     "contiene": [
+      "Vuelve siete veces"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "siete",
+    "7",
+    "siete veces",
+    "7 veces"
+   ],
+   "mostrar": "Siete"
+  },
+  {
+   "id": "1R18-F20",
+   "dif": "facil",
+   "ref": "1 R 18:44",
+   "pregunta": "¿Qué vio por fin el criado de Elías?",
+   "explicacion": "Elías envió entonces un aviso a Acab.",
+   "verificar": [
+    {
+     "ref": "18:44",
+     "contiene": [
+      "Yo veo una pequeña nube"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Una pequeña nube",
+    "Un carro de fuego",
+    "Una bandada de aves",
+    "Una barca grande"
+   ]
+  },
+  {
+   "id": "1R18-F21",
+   "dif": "facil",
+   "ref": "1 R 18:45",
+   "pregunta": "¿A qué lugar fue Acab con su carro al final del relato?",
+   "explicacion": "Elías le había dicho que descendiera.",
+   "verificar": [
+    {
+     "ref": "18:45",
+     "contiene": [
+      "subiendo Acab, vino a Jezreel"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jezreel",
+    "a jezreel"
+   ],
+   "mostrar": "Jezreel"
+  },
+  {
+   "id": "1R18-D01",
+   "dif": "dificil",
+   "ref": "1 R 18:1",
+   "pregunta": "¿En qué año vino palabra de Jehová a Elías para que se mostrara a Acab?",
+   "explicacion": "El texto dice antes que habían pasado muchos días.",
+   "verificar": [
+    {
+     "ref": "18:1",
+     "contiene": [
+      "vino palabra de Jehová a Elías en el tercer año"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el tercero",
+    "En el primero",
+    "En el séptimo",
+    "En el décimo"
+   ]
+  },
+  {
+   "id": "1R18-D02",
+   "dif": "dificil",
+   "ref": "1 R 18:2",
+   "pregunta": "¿Dónde era grave el hambre cuando Elías fue a mostrarse a Acab?",
+   "explicacion": "Acab buscaba cómo conservar sus bestias.",
+   "verificar": [
+    {
+     "ref": "18:2",
+     "contiene": [
+      "el hambre era grave en Samaria"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "samaria",
+    "en samaria"
+   ],
+   "mostrar": "En Samaria"
+  },
+  {
+   "id": "1R18-D03",
+   "dif": "dificil",
+   "ref": "1 R 18:4",
+   "pregunta": "¿En grupos de cuántos escondió Abdías a los profetas de Jehová?",
+   "explicacion": "Más tarde se lo recordó a Elías.",
+   "verificar": [
+    {
+     "ref": "18:4",
+     "contiene": [
+      "los escondió de cincuenta en cincuenta"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cincuenta",
+    "50",
+    "de cincuenta",
+    "de 50",
+    "de cincuenta en cincuenta",
+    "de 50 en 50"
+   ],
+   "mostrar": "De cincuenta"
+  },
+  {
+   "id": "1R18-D04",
+   "dif": "dificil",
+   "ref": "1 R 18:4",
+   "pregunta": "¿Con qué sustentó Abdías a los profetas que escondió?",
+   "explicacion": "Los mantuvo mientras estaban ocultos.",
+   "verificar": [
+    {
+     "ref": "18:4",
+     "contiene": [
+      "los sustentó con pan y agua"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "pan agua",
+    "pan y agua",
+    "con pan y agua"
+   ],
+   "mostrar": "Con pan y agua",
+   "conjunto": true
+  },
+  {
+   "id": "1R18-D05",
+   "dif": "dificil",
+   "ref": "1 R 18:5",
+   "pregunta": "¿A qué animales quería Acab conservar la vida?",
+   "explicacion": "No quería quedarse sin bestias.",
+   "verificar": [
+    {
+     "ref": "18:5",
+     "contiene": [
+      "con que conservemos la vida a los caballos y a las mulas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "caballos mulas",
+    "caballos y mulas",
+    "los caballos y las mulas",
+    "a los caballos y a las mulas",
+    "los caballos las mulas"
+   ],
+   "mostrar": "Caballos y mulas",
+   "conjunto": true
+  },
+  {
+   "id": "1R18-D06",
+   "dif": "dificil",
+   "ref": "1 R 18:7",
+   "pregunta": "¿Qué hizo Abdías al reconocer a Elías en el camino?",
+   "explicacion": "Lo llamó «mi señor Elías».",
+   "verificar": [
+    {
+     "ref": "18:7",
+     "contiene": [
+      "cuando lo reconoció, se postró sobre su rostro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se postró sobre su rostro",
+    "Huyó a avisar a Acab",
+    "Rasgó sus vestidos",
+    "Lo besó en la mejilla"
+   ]
+  },
+  {
+   "id": "1R18-D07",
+   "dif": "dificil",
+   "ref": "1 R 18:12",
+   "pregunta": "¿Quién creía Abdías que llevaría a Elías a un lugar que él no sabría?",
+   "explicacion": "Por eso le preocupaba dar el aviso a Acab.",
+   "verificar": [
+    {
+     "ref": "18:12",
+     "contiene": [
+      "el Espíritu de Jehová te llevará adonde yo no sepa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El Espíritu de Jehová",
+    "El ejército de Acab",
+    "Un profeta escondido",
+    "Un rey vecino"
+   ]
+  },
+  {
+   "id": "1R18-D08",
+   "dif": "dificil",
+   "ref": "1 R 18:12",
+   "pregunta": "¿Desde cuándo temía Abdías a Jehová?",
+   "explicacion": "Lo dijo él mismo a Elías.",
+   "verificar": [
+    {
+     "ref": "18:12",
+     "contiene": [
+      "tu siervo teme a Jehová desde su juventud"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Desde su juventud",
+    "Desde la gran hambre",
+    "Desde que sirvió a Acab",
+    "Desde que conoció a Elías"
+   ]
+  },
+  {
+   "id": "1R18-D09",
+   "dif": "dificil",
+   "ref": "1 R 18:18",
+   "pregunta": "Según Elías, ¿qué habían dejado Acab y la casa de su padre?",
+   "explicacion": "Elías añadió que seguían a los baales.",
+   "verificar": [
+    {
+     "ref": "18:18",
+     "contiene": [
+      "dejando los mandamientos de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los mandamientos de Jehová",
+    "Las tierras de sus padres",
+    "Las guerras contra Siria",
+    "Los consejos de los ancianos"
+   ]
+  },
+  {
+   "id": "1R18-D10",
+   "dif": "dificil",
+   "ref": "1 R 18:19",
+   "pregunta": "¿Cuántos eran los profetas de Asera?",
+   "explicacion": "Comían de la mesa de la mujer de Acab.",
+   "verificar": [
+    {
+     "ref": "18:19",
+     "contiene": [
+      "los cuatrocientos profetas de Asera"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cuatrocientos",
+    "Quinientos",
+    "Doscientos cincuenta",
+    "Setecientos"
+   ]
+  },
+  {
+   "id": "1R18-D11",
+   "dif": "dificil",
+   "ref": "1 R 18:21",
+   "pregunta": "¿Qué respondió el pueblo cuando Elías preguntó hasta cuándo claudicarían?",
+   "explicacion": "Elías les pedía elegir a quién seguir.",
+   "verificar": [
+    {
+     "ref": "18:21",
+     "contiene": [
+      "Y el pueblo no respondió palabra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No respondió palabra",
+    "Que seguiría a Baal",
+    "Que seguiría a Jehová",
+    "Que consultaría al rey"
+   ]
+  },
+  {
+   "id": "1R18-D12",
+   "dif": "dificil",
+   "ref": "1 R 18:24",
+   "pregunta": "¿Qué respondió el pueblo cuando Elías propuso la prueba de los bueyes?",
+   "explicacion": "Todos estuvieron de acuerdo.",
+   "verificar": [
+    {
+     "ref": "18:24",
+     "contiene": [
+      "todo el pueblo respondió, diciendo: Bien dicho"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "«Bien dicho»",
+    "«No lo haremos»",
+    "«Danos más tiempo»",
+    "«Pregunta al rey»"
+   ]
+  },
+  {
+   "id": "1R18-D13",
+   "dif": "dificil",
+   "ref": "1 R 18:26",
+   "pregunta": "¿Qué hacían los profetas de Baal cerca de su altar mientras nadie les respondía?",
+   "explicacion": "Habían empezado a invocar por la mañana.",
+   "verificar": [
+    {
+     "ref": "18:26",
+     "contiene": [
+      "ellos andaban saltando cerca del altar que habían hecho"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Andaban saltando",
+    "Dormían en el suelo",
+    "Tocaban trompetas",
+    "Quemaban incienso"
+   ]
+  },
+  {
+   "id": "1R18-D14",
+   "dif": "dificil",
+   "ref": "1 R 18:28",
+   "pregunta": "¿Con qué se sajaban los profetas de Baal?",
+   "explicacion": "El texto dice que era su costumbre.",
+   "verificar": [
+    {
+     "ref": "18:28",
+     "contiene": [
+      "se sajaban con cuchillos y con lancetas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cuchillos lancetas",
+    "cuchillos y lancetas",
+    "con cuchillos y con lancetas",
+    "con cuchillos y lancetas"
+   ],
+   "mostrar": "Con cuchillos y lancetas",
+   "conjunto": true
+  },
+  {
+   "id": "1R18-D15",
+   "dif": "dificil",
+   "ref": "1 R 18:31",
+   "pregunta": "¿A quién había dicho Jehová: «Israel será tu nombre»?",
+   "explicacion": "El texto lo recuerda al hablar de las tribus.",
+   "verificar": [
+    {
+     "ref": "18:31",
+     "contiene": [
+      "los hijos de Jacob, al cual había sido dada palabra de Jehová diciendo, Israel será tu nombre"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jacob",
+    "a jacob"
+   ],
+   "mostrar": "A Jacob"
+  },
+  {
+   "id": "1R18-D16",
+   "dif": "dificil",
+   "ref": "1 R 18:32",
+   "pregunta": "¿Cuánto grano cabía en la zanja que hizo Elías?",
+   "explicacion": "Más tarde la zanja se llenó de agua.",
+   "verificar": [
+    {
+     "ref": "18:32",
+     "contiene": [
+      "hizo una zanja alrededor del altar, en que cupieran dos medidas de grano"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Dos medidas",
+    "Cinco medidas",
+    "Siete medidas",
+    "Diez medidas"
+   ]
+  },
+  {
+   "id": "1R18-D17",
+   "dif": "dificil",
+   "ref": "1 R 18:34",
+   "pregunta": "¿Cuántas veces en total derramaron agua sobre el holocausto de Elías?",
+   "explicacion": "El agua corría alrededor del altar.",
+   "verificar": [
+    {
+     "ref": "18:34",
+     "contiene": [
+      "Hacedlo la tercera vez; y lo hicieron la tercera vez"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tres",
+    "3",
+    "tres veces",
+    "3 veces"
+   ],
+   "mostrar": "Tres"
+  },
+  {
+   "id": "1R18-D18",
+   "dif": "dificil",
+   "ref": "1 R 18:38",
+   "pregunta": "Además del holocausto y la leña, ¿qué fue consumido en el sacrificio de Elías?",
+   "explicacion": "Tampoco quedó el agua de la zanja.",
+   "verificar": [
+    {
+     "ref": "18:38",
+     "contiene": [
+      "consumió el holocausto, la leña, las piedras y el polvo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las piedras y el polvo",
+    "Los cántaros y la tierra",
+    "Los mantos y las cuerdas",
+    "Los cuchillos y el grano"
+   ]
+  },
+  {
+   "id": "1R18-D19",
+   "dif": "dificil",
+   "ref": "1 R 18:40",
+   "pregunta": "¿A qué arroyo llevó Elías a los profetas de Baal?",
+   "explicacion": "Había mandado que no escapara ninguno.",
+   "verificar": [
+    {
+     "ref": "18:40",
+     "contiene": [
+      "los llevó Elías al arroyo de Cisón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cison",
+    "a cison",
+    "el arroyo de cison",
+    "al arroyo de cison",
+    "arroyo de cison",
+    "arroyo cison"
+   ],
+   "mostrar": "Cisón"
+  },
+  {
+   "id": "1R18-D20",
+   "dif": "dificil",
+   "ref": "1 R 18:42",
+   "pregunta": "¿Dónde puso Elías el rostro al postrarse en la cumbre?",
+   "explicacion": "Acab había subido a comer y a beber.",
+   "verificar": [
+    {
+     "ref": "18:42",
+     "contiene": [
+      "postrándose en tierra, puso su rostro entre las rodillas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Entre las rodillas",
+    "Entre las manos",
+    "Sobre una piedra",
+    "Bajo su manto"
+   ]
+  },
+  {
+   "id": "1R18-D21",
+   "dif": "dificil",
+   "ref": "1 R 18:46",
+   "pregunta": "¿Cómo fue Elías al lugar adonde se dirigía Acab con su carro?",
+   "explicacion": "La mano de Jehová estaba sobre él.",
+   "verificar": [
+    {
+     "ref": "18:46",
+     "contiene": [
+      "corrió delante de Acab hasta llegar a Jezreel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Corriendo delante de él",
+    "Montado en una mula",
+    "Sentado junto a él",
+    "Andando detrás de él"
+   ]
+  }
+ ]
+}

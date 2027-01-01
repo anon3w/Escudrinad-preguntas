@@ -1,0 +1,926 @@
+{
+ "libro": "1 Reyes",
+ "nivel": "1 Reyes 10",
+ "titulo": "La fama de Salomón",
+ "capitulos": [
+  10
+ ],
+ "preguntas": [
+  {
+   "id": "1R10-F01",
+   "dif": "facil",
+   "ref": "1 R 10:1",
+   "pregunta": "¿Para qué fue la reina de Sabá a ver a Salomón con preguntas difíciles?",
+   "explicacion": "Había oído la fama del rey.",
+   "verificar": [
+    {
+     "ref": "10:1",
+     "contiene": [
+      "vino a probarle con preguntas difíciles"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para probarle",
+    "Para avergonzarle",
+    "Para distraerle",
+    "Para consolarle"
+   ]
+  },
+  {
+   "id": "1R10-F02",
+   "dif": "facil",
+   "ref": "1 R 10:2",
+   "pregunta": "¿A qué ciudad llegó la reina de Sabá con su séquito?",
+   "explicacion": "Su séquito era muy grande.",
+   "verificar": [
+    {
+     "ref": "10:2",
+     "contiene": [
+      "Y vino a Jerusalén con un séquito muy grande"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jerusalen",
+    "a jerusalen"
+   ],
+   "mostrar": "Jerusalén"
+  },
+  {
+   "id": "1R10-F03",
+   "dif": "facil",
+   "ref": "1 R 10:2",
+   "pregunta": "¿Qué animales cargados llevaba el séquito de la reina de Sabá?",
+   "explicacion": "Cargaban especias.",
+   "verificar": [
+    {
+     "ref": "10:2",
+     "contiene": [
+      "con camellos cargados de especias"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "camellos",
+    "los camellos",
+    "camello"
+   ],
+   "mostrar": "Camellos"
+  },
+  {
+   "id": "1R10-F04",
+   "dif": "facil",
+   "ref": "1 R 10:3",
+   "pregunta": "¿Qué hizo Salomón con las preguntas de la reina de Sabá?",
+   "explicacion": "Ninguna quedó sin contestar.",
+   "verificar": [
+    {
+     "ref": "10:3",
+     "contiene": [
+      "Y Salomón le contestó todas sus preguntas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las contestó todas",
+    "Contestó la mitad",
+    "Las pasó a sus oficiales",
+    "Pidió tiempo para pensarlas"
+   ]
+  },
+  {
+   "id": "1R10-F05",
+   "dif": "facil",
+   "ref": "1 R 10:5",
+   "pregunta": "¿Cómo se quedó la reina de Sabá al ver la casa, la mesa y los servidores de Salomón?",
+   "explicacion": "También vio los holocaustos que ofrecía el rey.",
+   "verificar": [
+    {
+     "ref": "10:5",
+     "contiene": [
+      "se quedó asombrada"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Asombrada",
+    "Atemorizada",
+    "Entristecida",
+    "Enojada"
+   ]
+  },
+  {
+   "id": "1R10-F06",
+   "dif": "facil",
+   "ref": "1 R 10:7",
+   "pregunta": "¿Qué dijo la reina de Sabá sobre lo que le habían contado de Salomón?",
+   "explicacion": "No lo creyó hasta verlo con sus ojos.",
+   "verificar": [
+    {
+     "ref": "10:7",
+     "contiene": [
+      "que ni aun se me dijo la mitad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que no era ni la mitad",
+    "Que era el doble de lo real",
+    "Que era cosa de otro rey",
+    "Que era un relato antiguo"
+   ]
+  },
+  {
+   "id": "1R10-F07",
+   "dif": "facil",
+   "ref": "1 R 10:9",
+   "pregunta": "¿A quién bendijo la reina de Sabá por haber puesto a Salomón en el trono?",
+   "explicacion": "Dijo que se había agradado de Salomón.",
+   "verificar": [
+    {
+     "ref": "10:9",
+     "contiene": [
+      "Jehová tu Dios sea bendito, que se agradó de ti para ponerte en el trono de Israel"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jehova",
+    "a jehova",
+    "dios",
+    "a dios",
+    "jehova dios",
+    "a jehova dios",
+    "jehova tu dios",
+    "jehova su dios",
+    "el senor",
+    "al senor"
+   ],
+   "mostrar": "A Jehová"
+  },
+  {
+   "id": "1R10-F08",
+   "dif": "facil",
+   "ref": "1 R 10:9",
+   "pregunta": "Según la reina de Sabá, ¿para qué fue puesto Salomón por rey?",
+   "explicacion": "Lo relacionó con el amor de Jehová a Israel.",
+   "verificar": [
+    {
+     "ref": "10:9",
+     "contiene": [
+      "te ha puesto por rey, para que hagas derecho y justicia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para hacer derecho y justicia",
+    "Para juntar oro y plata",
+    "Para edificar casas y ciudades",
+    "Para vencer a otros reyes"
+   ]
+  },
+  {
+   "id": "1R10-F09",
+   "dif": "facil",
+   "ref": "1 R 10:11",
+   "pregunta": "¿De qué lugar había traído oro la flota de Hiram?",
+   "explicacion": "También trajo de allí piedras preciosas.",
+   "verificar": [
+    {
+     "ref": "10:11",
+     "contiene": [
+      "La flota de Hiram que había traído el oro de Ofir"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ofir",
+    "de ofir"
+   ],
+   "mostrar": "De Ofir"
+  },
+  {
+   "id": "1R10-F10",
+   "dif": "facil",
+   "ref": "1 R 10:13",
+   "pregunta": "¿Qué dio Salomón a la reina de Sabá?",
+   "explicacion": "Después ella volvió a su tierra con sus criados.",
+   "verificar": [
+    {
+     "ref": "10:13",
+     "contiene": [
+      "dio a la reina de Sabá todo lo que ella quiso, y todo lo que pidió"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Todo lo que ella quiso y pidió",
+    "La mitad de sus escudos",
+    "Una ciudad junto al mar",
+    "Un trono igual que el suyo"
+   ]
+  },
+  {
+   "id": "1R10-F11",
+   "dif": "facil",
+   "ref": "1 R 10:18",
+   "pregunta": "¿De qué material era el gran trono que Salomón cubrió de oro?",
+   "explicacion": "El oro que lo cubría era purísimo.",
+   "verificar": [
+    {
+     "ref": "10:18",
+     "contiene": [
+      "un gran trono de marfil"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "marfil",
+    "de marfil"
+   ],
+   "mostrar": "De marfil"
+  },
+  {
+   "id": "1R10-F12",
+   "dif": "facil",
+   "ref": "1 R 10:19",
+   "pregunta": "¿Cuántas gradas tenía el trono de Salomón?",
+   "explicacion": "En ningún otro reino se había hecho un trono semejante.",
+   "verificar": [
+    {
+     "ref": "10:19",
+     "contiene": [
+      "Seis gradas tenía el trono"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "seis",
+    "6",
+    "seis gradas",
+    "6 gradas"
+   ],
+   "mostrar": "Seis"
+  },
+  {
+   "id": "1R10-F13",
+   "dif": "facil",
+   "ref": "1 R 10:20",
+   "pregunta": "¿Cuántos leones había sobre las gradas del trono de Salomón?",
+   "explicacion": "Estaban a un lado y a otro.",
+   "verificar": [
+    {
+     "ref": "10:20",
+     "contiene": [
+      "Estaban también doce leones puestos allí sobre las seis gradas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "doce",
+    "12",
+    "doce leones",
+    "12 leones"
+   ],
+   "mostrar": "Doce"
+  },
+  {
+   "id": "1R10-F14",
+   "dif": "facil",
+   "ref": "1 R 10:21",
+   "pregunta": "¿De qué material eran los vasos de beber de Salomón?",
+   "explicacion": "Todos eran del mismo metal.",
+   "verificar": [
+    {
+     "ref": "10:21",
+     "contiene": [
+      "todos los vasos de beber del rey Salomón eran de oro"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "oro",
+    "de oro"
+   ],
+   "mostrar": "De oro"
+  },
+  {
+   "id": "1R10-F15",
+   "dif": "facil",
+   "ref": "1 R 10:21",
+   "pregunta": "¿Por qué no había nada de plata en la vajilla de Salomón?",
+   "explicacion": "Así era en tiempo de Salomón.",
+   "verificar": [
+    {
+     "ref": "10:21",
+     "contiene": [
+      "nada de plata, porque en tiempo de Salomón no era apreciada"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque no era apreciada",
+    "Porque se había agotado",
+    "Porque se guardaba para el templo",
+    "Porque se enviaba a Hiram"
+   ]
+  },
+  {
+   "id": "1R10-F16",
+   "dif": "facil",
+   "ref": "1 R 10:22",
+   "pregunta": "¿Cada cuánto tiempo venía la flota de Tarsis?",
+   "explicacion": "El rey la tenía en el mar con la flota de Hiram.",
+   "verificar": [
+    {
+     "ref": "10:22",
+     "contiene": [
+      "Una vez cada tres años venía la flota de Tarsis"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Una vez cada tres años",
+    "Una vez cada siete años",
+    "Dos veces al año",
+    "Una vez al mes"
+   ]
+  },
+  {
+   "id": "1R10-F17",
+   "dif": "facil",
+   "ref": "1 R 10:22",
+   "pregunta": "¿Qué dos clases de animales traía la flota de Tarsis?",
+   "explicacion": "Llegaban junto con metales y marfil.",
+   "verificar": [
+    {
+     "ref": "10:22",
+     "contiene": [
+      "traía oro, plata, marfil, monos y pavos reales"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "monos pavos reales",
+    "monos y pavos reales",
+    "monos pavos",
+    "monos y pavos"
+   ],
+   "mostrar": "Monos y pavos reales",
+   "conjunto": true
+  },
+  {
+   "id": "1R10-F18",
+   "dif": "facil",
+   "ref": "1 R 10:23",
+   "pregunta": "¿En qué excedía Salomón a todos los reyes de la tierra?",
+   "explicacion": "Ningún otro rey lo igualaba en eso.",
+   "verificar": [
+    {
+     "ref": "10:23",
+     "contiene": [
+      "excedía el rey Salomón a todos los reyes de la tierra en riquezas y en sabiduría"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En riquezas y en sabiduría",
+    "En años y en hijos",
+    "En estatura y en fuerza",
+    "En batallas y en victorias"
+   ]
+  },
+  {
+   "id": "1R10-F19",
+   "dif": "facil",
+   "ref": "1 R 10:24",
+   "pregunta": "¿Para qué procuraba toda la tierra ver la cara de Salomón?",
+   "explicacion": "Dios la había puesto en su corazón.",
+   "verificar": [
+    {
+     "ref": "10:24",
+     "contiene": [
+      "procuraba ver la cara de Salomón, para oír la sabiduría"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para oír su sabiduría",
+    "Para comprar sus caballos",
+    "Para pedirle tierras",
+    "Para conocer su trono"
+   ]
+  },
+  {
+   "id": "1R10-F20",
+   "dif": "facil",
+   "ref": "1 R 10:26",
+   "pregunta": "¿Cuántos carros tenía Salomón?",
+   "explicacion": "Una parte estaba con el rey en Jerusalén.",
+   "verificar": [
+    {
+     "ref": "10:26",
+     "contiene": [
+      "y tenía mil cuatrocientos carros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Mil cuatrocientos",
+    "Novecientos",
+    "Tres mil",
+    "Cuatro mil quinientos"
+   ]
+  },
+  {
+   "id": "1R10-F21",
+   "dif": "facil",
+   "ref": "1 R 10:28",
+   "pregunta": "¿De qué país traían caballos a Salomón?",
+   "explicacion": "Los compraban los mercaderes del rey.",
+   "verificar": [
+    {
+     "ref": "10:28",
+     "contiene": [
+      "Y traían de Egipto caballos y lienzos a Salomón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "egipto",
+    "de egipto"
+   ],
+   "mostrar": "De Egipto"
+  },
+  {
+   "id": "1R10-D01",
+   "dif": "dificil",
+   "ref": "1 R 10:2",
+   "pregunta": "¿Qué expuso la reina de Sabá a Salomón cuando vino a él?",
+   "explicacion": "Salomón supo responderle.",
+   "verificar": [
+    {
+     "ref": "10:2",
+     "contiene": [
+      "le expuso todo lo que en su corazón tenía"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Todo lo que tenía en su corazón",
+    "Las quejas de sus criados",
+    "Los sueños que había tenido",
+    "Las leyes de su tierra"
+   ]
+  },
+  {
+   "id": "1R10-D02",
+   "dif": "dificil",
+   "ref": "1 R 10:8",
+   "pregunta": "¿A quiénes llamó la reina de Sabá bienaventurados y dichosos?",
+   "explicacion": "Estaban continuamente delante del rey.",
+   "verificar": [
+    {
+     "ref": "10:8",
+     "contiene": [
+      "Bienaventurados tus hombres, dichosos estos tus siervos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los hombres y siervos de Salomón",
+    "A los hijos y nietos de Salomón",
+    "A los sacerdotes y levitas",
+    "A los marineros de Hiram"
+   ]
+  },
+  {
+   "id": "1R10-D03",
+   "dif": "dificil",
+   "ref": "1 R 10:10",
+   "pregunta": "¿Cuántos talentos de oro dio la reina de Sabá a Salomón?",
+   "explicacion": "También le dio piedras preciosas.",
+   "verificar": [
+    {
+     "ref": "10:10",
+     "contiene": [
+      "Y dio ella al rey ciento veinte talentos de oro"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ciento veinte",
+    "120",
+    "ciento veinte talentos",
+    "120 talentos"
+   ],
+   "mostrar": "Ciento veinte"
+  },
+  {
+   "id": "1R10-D04",
+   "dif": "dificil",
+   "ref": "1 R 10:10",
+   "pregunta": "¿De qué nunca vino a Salomón tan gran cantidad como la que le dio la reina de Sabá?",
+   "explicacion": "Fue un regalo nunca igualado.",
+   "verificar": [
+    {
+     "ref": "10:10",
+     "contiene": [
+      "nunca vino tan gran cantidad de especias, como la reina de Sabá dio al rey Salomón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De especias",
+    "De marfil",
+    "De lienzos",
+    "De perlas"
+   ]
+  },
+  {
+   "id": "1R10-D05",
+   "dif": "dificil",
+   "ref": "1 R 10:11",
+   "pregunta": "¿Qué madera traía la flota de Hiram?",
+   "explicacion": "La trajo en mucha cantidad.",
+   "verificar": [
+    {
+     "ref": "10:11",
+     "contiene": [
+      "traía también de Ofir mucha madera de sándalo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sandalo",
+    "de sandalo",
+    "madera de sandalo",
+    "el sandalo"
+   ],
+   "mostrar": "Sándalo"
+  },
+  {
+   "id": "1R10-D06",
+   "dif": "dificil",
+   "ref": "1 R 10:12",
+   "pregunta": "¿Qué hizo Salomón para la casa de Jehová con la madera que trajo la flota de Hiram?",
+   "explicacion": "También los hizo para las casas reales.",
+   "verificar": [
+    {
+     "ref": "10:12",
+     "contiene": [
+      "hizo el rey balaustres para la casa de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Balaustres",
+    "Puertas",
+    "Mesas",
+    "Ventanas"
+   ]
+  },
+  {
+   "id": "1R10-D07",
+   "dif": "dificil",
+   "ref": "1 R 10:12",
+   "pregunta": "¿Para quiénes hizo Salomón arpas y salterios?",
+   "explicacion": "Eran de la misma madera que usó en la casa de Jehová.",
+   "verificar": [
+    {
+     "ref": "10:12",
+     "contiene": [
+      "arpas también y salterios para los cantores"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cantores",
+    "los cantores",
+    "para los cantores",
+    "para cantores"
+   ],
+   "mostrar": "Para los cantores"
+  },
+  {
+   "id": "1R10-D08",
+   "dif": "dificil",
+   "ref": "1 R 10:14",
+   "pregunta": "¿Cuántos talentos de oro tenía Salomón de renta cada año?",
+   "explicacion": "No incluía lo que venía de los mercaderes.",
+   "verificar": [
+    {
+     "ref": "10:14",
+     "contiene": [
+      "era seiscientos sesenta y seis talentos de oro"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "seiscientos sesenta y seis",
+    "666",
+    "seiscientos sesenta y seis talentos",
+    "666 talentos"
+   ],
+   "mostrar": "Seiscientos sesenta y seis"
+  },
+  {
+   "id": "1R10-D09",
+   "dif": "dificil",
+   "ref": "1 R 10:15",
+   "pregunta": "¿De qué lugar eran los reyes cuyo oro no se cuenta en la renta anual de Salomón?",
+   "explicacion": "Tampoco cuenta lo de los principales de la tierra.",
+   "verificar": [
+    {
+     "ref": "10:15",
+     "contiene": [
+      "y lo de todos los reyes de Arabia"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "arabia",
+    "de arabia"
+   ],
+   "mostrar": "De Arabia"
+  },
+  {
+   "id": "1R10-D10",
+   "dif": "dificil",
+   "ref": "1 R 10:16",
+   "pregunta": "¿Cuántos escudos grandes de oro batido hizo Salomón?",
+   "explicacion": "Hizo además otros trescientos escudos.",
+   "verificar": [
+    {
+     "ref": "10:16",
+     "contiene": [
+      "Hizo también el rey Salomón doscientos escudos grandes de oro batido"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Doscientos",
+    "Cuatrocientos",
+    "Quinientos",
+    "Mil"
+   ]
+  },
+  {
+   "id": "1R10-D11",
+   "dif": "dificil",
+   "ref": "1 R 10:16",
+   "pregunta": "¿Cuántos siclos de oro gastó Salomón en cada escudo grande?",
+   "explicacion": "Era oro batido.",
+   "verificar": [
+    {
+     "ref": "10:16",
+     "contiene": [
+      "seiscientos siclos de oro gastó en cada escudo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "seiscientos",
+    "600",
+    "seiscientos siclos",
+    "600 siclos"
+   ],
+   "mostrar": "Seiscientos"
+  },
+  {
+   "id": "1R10-D12",
+   "dif": "dificil",
+   "ref": "1 R 10:17",
+   "pregunta": "¿Cuántas libras de oro gastó Salomón en cada uno de los trescientos escudos?",
+   "explicacion": "En los escudos grandes, el oro se cuenta en siclos.",
+   "verificar": [
+    {
+     "ref": "10:17",
+     "contiene": [
+      "en cada uno de los cuales gastó tres libras de oro"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tres",
+    "3",
+    "tres libras",
+    "3 libras"
+   ],
+   "mostrar": "Tres"
+  },
+  {
+   "id": "1R10-D13",
+   "dif": "dificil",
+   "ref": "1 R 10:17",
+   "pregunta": "¿Dónde puso Salomón los trescientos escudos de oro batido?",
+   "explicacion": "Cada uno llevaba tres libras de oro.",
+   "verificar": [
+    {
+     "ref": "10:17",
+     "contiene": [
+      "el rey los puso en la casa del bosque del Líbano"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En la casa del bosque del Líbano",
+    "En la casa de Jehová",
+    "En la casa de la hija de Faraón",
+    "En las ciudades de los carros"
+   ]
+  },
+  {
+   "id": "1R10-D14",
+   "dif": "dificil",
+   "ref": "1 R 10:19",
+   "pregunta": "¿Cómo era la parte alta del trono de Salomón por el respaldo?",
+   "explicacion": "El asiento tenía brazos a uno y otro lado.",
+   "verificar": [
+    {
+     "ref": "10:19",
+     "contiene": [
+      "la parte alta era redonda por el respaldo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Redonda",
+    "Cuadrada",
+    "Plana",
+    "Puntiaguda"
+   ]
+  },
+  {
+   "id": "1R10-D15",
+   "dif": "dificil",
+   "ref": "1 R 10:19",
+   "pregunta": "¿Junto a qué parte del trono de Salomón estaban colocados dos leones?",
+   "explicacion": "Aparte de estos dos, había más leones.",
+   "verificar": [
+    {
+     "ref": "10:19",
+     "contiene": [
+      "tenía brazos cerca del asiento, junto a los cuales estaban colocados dos leones"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Junto a los brazos",
+    "Junto al respaldo",
+    "Junto a la primera grada",
+    "Junto al estrado"
+   ]
+  },
+  {
+   "id": "1R10-D16",
+   "dif": "dificil",
+   "ref": "1 R 10:25",
+   "pregunta": "¿Qué dos clases de animales le llevaban a Salomón cada año como presentes?",
+   "explicacion": "También le llevaban vestidos y armas.",
+   "verificar": [
+    {
+     "ref": "10:25",
+     "contiene": [
+      "especias aromáticas, caballos y mulos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "caballos mulos",
+    "caballos y mulos",
+    "caballos mulas",
+    "caballos y mulas"
+   ],
+   "mostrar": "Caballos y mulos",
+   "conjunto": true
+  },
+  {
+   "id": "1R10-D17",
+   "dif": "dificil",
+   "ref": "1 R 10:27",
+   "pregunta": "¿Como qué llegó a ser la plata en Jerusalén en tiempo de Salomón?",
+   "explicacion": "Así de abundante era.",
+   "verificar": [
+    {
+     "ref": "10:27",
+     "contiene": [
+      "en Jerusalén la plata llegara a ser como piedras"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "piedras",
+    "como piedras",
+    "las piedras",
+    "como las piedras"
+   ],
+   "mostrar": "Como piedras"
+  },
+  {
+   "id": "1R10-D18",
+   "dif": "dificil",
+   "ref": "1 R 10:27",
+   "pregunta": "¿Como qué árboles de la Sefela abundaban los cedros en Jerusalén?",
+   "explicacion": "Fue obra del rey.",
+   "verificar": [
+    {
+     "ref": "10:27",
+     "contiene": [
+      "los cedros como cabrahigos de la Sefela en abundancia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como cabrahigos",
+    "Como olivos",
+    "Como encinas",
+    "Como palmeras"
+   ]
+  },
+  {
+   "id": "1R10-D19",
+   "dif": "dificil",
+   "ref": "1 R 10:28",
+   "pregunta": "¿Qué compraba la compañía de los mercaderes de Salomón, además de caballos?",
+   "explicacion": "Traían ambas cosas para el rey.",
+   "verificar": [
+    {
+     "ref": "10:28",
+     "contiene": [
+      "la compañía de los mercaderes del rey compraba caballos y lienzos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "lienzos",
+    "lienzo",
+    "los lienzos"
+   ],
+   "mostrar": "Lienzos"
+  },
+  {
+   "id": "1R10-D20",
+   "dif": "dificil",
+   "ref": "1 R 10:29",
+   "pregunta": "¿Por cuántas piezas de plata salía cada carro que compraban los mercaderes de Salomón?",
+   "explicacion": "El caballo costaba menos.",
+   "verificar": [
+    {
+     "ref": "10:29",
+     "contiene": [
+      "el carro por seiscientas piezas de plata"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Seiscientas",
+    "Ciento cincuenta",
+    "Trescientas",
+    "Mil"
+   ]
+  }
+ ]
+}

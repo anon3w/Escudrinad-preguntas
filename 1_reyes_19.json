@@ -1,0 +1,939 @@
+{
+ "libro": "1 Reyes",
+ "nivel": "1 Reyes 19",
+ "titulo": "Elías huye para salvar su vida",
+ "capitulos": [
+  19
+ ],
+ "preguntas": [
+  {
+   "id": "1R19-F01",
+   "dif": "facil",
+   "ref": "1 R 19:1",
+   "pregunta": "¿A quién contó Acab todo lo que Elías había hecho?",
+   "explicacion": "Le habló también de la muerte de los profetas.",
+   "verificar": [
+    {
+     "ref": "19:1",
+     "contiene": [
+      "Acab dio a Jezabel la nueva de todo lo que Elías había hecho"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jezabel",
+    "a jezabel"
+   ],
+   "mostrar": "A Jezabel"
+  },
+  {
+   "id": "1R19-F02",
+   "dif": "facil",
+   "ref": "1 R 19:3",
+   "pregunta": "¿A qué ciudad llegó Elías al huir?",
+   "explicacion": "Después siguió solo por el desierto.",
+   "verificar": [
+    {
+     "ref": "19:3",
+     "contiene": [
+      "se fue para salvar su vida, y vino a Beerseba"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "beerseba",
+    "a beerseba"
+   ],
+   "mostrar": "Beerseba"
+  },
+  {
+   "id": "1R19-F03",
+   "dif": "facil",
+   "ref": "1 R 19:3",
+   "pregunta": "¿A quién dejó Elías antes de entrar solo en el desierto?",
+   "explicacion": "Desde allí continuó sin compañía.",
+   "verificar": [
+    {
+     "ref": "19:3",
+     "contiene": [
+      "dejó allí a su criado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A su criado",
+    "A su padre",
+    "A su hermano",
+    "A su hijo"
+   ]
+  },
+  {
+   "id": "1R19-F04",
+   "dif": "facil",
+   "ref": "1 R 19:4",
+   "pregunta": "¿Debajo de qué árbol o arbusto se sentó Elías en el desierto?",
+   "explicacion": "Allí mismo se quedó dormido.",
+   "verificar": [
+    {
+     "ref": "19:4",
+     "contiene": [
+      "vino y se sentó debajo de un enebro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De un enebro",
+    "De una encina",
+    "De una higuera",
+    "De un olivo"
+   ]
+  },
+  {
+   "id": "1R19-F05",
+   "dif": "facil",
+   "ref": "1 R 19:4",
+   "pregunta": "¿Qué pidió Elías a Jehová en el desierto?",
+   "explicacion": "Le dijo: «Basta ya».",
+   "verificar": [
+    {
+     "ref": "19:4",
+     "contiene": [
+      "Basta ya, oh Jehová, quítame la vida"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que le quitara la vida",
+    "Que le mandara agua",
+    "Que castigara a Acab",
+    "Que le mostrara el camino"
+   ]
+  },
+  {
+   "id": "1R19-F06",
+   "dif": "facil",
+   "ref": "1 R 19:5",
+   "pregunta": "¿Quién tocó a Elías mientras dormía en el desierto?",
+   "explicacion": "Le mandó levantarse.",
+   "verificar": [
+    {
+     "ref": "19:5",
+     "contiene": [
+      "un ángel le tocó, y le dijo: Levántate, come"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un ángel",
+    "Un pastor",
+    "Un soldado",
+    "Un profeta"
+   ]
+  },
+  {
+   "id": "1R19-F07",
+   "dif": "facil",
+   "ref": "1 R 19:6",
+   "pregunta": "¿Qué comida halló Elías a su cabecera?",
+   "explicacion": "También tenía algo de beber.",
+   "verificar": [
+    {
+     "ref": "19:6",
+     "contiene": [
+      "a su cabecera una torta cocida sobre las ascuas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Una torta",
+    "Un cordero",
+    "Unos higos",
+    "Un panal de miel"
+   ]
+  },
+  {
+   "id": "1R19-F08",
+   "dif": "facil",
+   "ref": "1 R 19:8",
+   "pregunta": "¿Cuántos días y noches caminó Elías fortalecido con la comida?",
+   "explicacion": "Antes había comido y bebido por segunda vez.",
+   "verificar": [
+    {
+     "ref": "19:8",
+     "contiene": [
+      "caminó cuarenta días y cuarenta noches"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cuarenta",
+    "40",
+    "cuarenta dias",
+    "40 dias",
+    "cuarenta dias y cuarenta noches",
+    "40 dias y 40 noches"
+   ],
+   "mostrar": "Cuarenta"
+  },
+  {
+   "id": "1R19-F09",
+   "dif": "facil",
+   "ref": "1 R 19:8",
+   "pregunta": "¿A qué monte llegó Elías después de caminar muchos días?",
+   "explicacion": "El texto lo llama «el monte de Dios».",
+   "verificar": [
+    {
+     "ref": "19:8",
+     "contiene": [
+      "hasta Horeb, el monte de Dios"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "horeb",
+    "a horeb",
+    "monte horeb",
+    "el monte horeb",
+    "al monte horeb"
+   ],
+   "mostrar": "Horeb"
+  },
+  {
+   "id": "1R19-F10",
+   "dif": "facil",
+   "ref": "1 R 19:9",
+   "pregunta": "¿Dónde pasó la noche Elías al llegar al monte de Dios?",
+   "explicacion": "Allí le vino palabra de Jehová.",
+   "verificar": [
+    {
+     "ref": "19:9",
+     "contiene": [
+      "se metió en una cueva, donde pasó la noche"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En una cueva",
+    "En una tienda",
+    "En un establo",
+    "En una torre"
+   ]
+  },
+  {
+   "id": "1R19-F11",
+   "dif": "facil",
+   "ref": "1 R 19:9",
+   "pregunta": "¿Qué preguntó Jehová a Elías en el monte?",
+   "explicacion": "Elías oyó la misma pregunta dos veces.",
+   "verificar": [
+    {
+     "ref": "19:9",
+     "contiene": [
+      "¿Qué haces aquí, Elías?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "«¿Qué haces aquí?»",
+    "«¿Quién te envió?»",
+    "«¿Por qué lloras?»",
+    "«¿A quién buscas?»"
+   ]
+  },
+  {
+   "id": "1R19-F12",
+   "dif": "facil",
+   "ref": "1 R 19:11",
+   "pregunta": "¿Qué rompía los montes y quebraba las peñas cuando Jehová pasaba?",
+   "explicacion": "El texto lo llama grande y poderoso.",
+   "verificar": [
+    {
+     "ref": "19:11",
+     "contiene": [
+      "un grande y poderoso viento que rompía los montes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un viento",
+    "Un fuego",
+    "Un granizo",
+    "Un rayo"
+   ]
+  },
+  {
+   "id": "1R19-F13",
+   "dif": "facil",
+   "ref": "1 R 19:12",
+   "pregunta": "¿Qué hubo tras el fuego, cuando Elías estaba en el monte?",
+   "explicacion": "Al oírlo, Elías salió.",
+   "verificar": [
+    {
+     "ref": "19:12",
+     "contiene": [
+      "tras el fuego un silbo apacible y delicado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un silbo apacible",
+    "Una lluvia grande",
+    "Un trueno fuerte",
+    "Un sonido de trompeta"
+   ]
+  },
+  {
+   "id": "1R19-F14",
+   "dif": "facil",
+   "ref": "1 R 19:15",
+   "pregunta": "¿A quién debía ungir Elías por rey de Siria?",
+   "explicacion": "Jehová le mandó volver por su camino.",
+   "verificar": [
+    {
+     "ref": "19:15",
+     "contiene": [
+      "ungirás a Hazael por rey de Siria"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "hazael",
+    "a hazael"
+   ],
+   "mostrar": "A Hazael"
+  },
+  {
+   "id": "1R19-F15",
+   "dif": "facil",
+   "ref": "1 R 19:16",
+   "pregunta": "¿A quién debía ungir Elías por rey sobre Israel?",
+   "explicacion": "Fue uno de los tres encargos que recibió.",
+   "verificar": [
+    {
+     "ref": "19:16",
+     "contiene": [
+      "A Jehú hijo de Nimsi ungirás por rey sobre Israel"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jehu",
+    "a jehu",
+    "jehu hijo de nimsi",
+    "a jehu hijo de nimsi"
+   ],
+   "mostrar": "A Jehú"
+  },
+  {
+   "id": "1R19-F16",
+   "dif": "facil",
+   "ref": "1 R 19:16",
+   "pregunta": "¿A quién debía ungir Elías para que fuera profeta en su lugar?",
+   "explicacion": "Elías fue a buscarlo al partir del monte.",
+   "verificar": [
+    {
+     "ref": "19:16",
+     "contiene": [
+      "a Eliseo hijo de Safat, de Abel-mehola, ungirás para que sea profeta en tu lugar"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "eliseo",
+    "a eliseo",
+    "eliseo hijo de safat",
+    "a eliseo hijo de safat"
+   ],
+   "mostrar": "A Eliseo"
+  },
+  {
+   "id": "1R19-F17",
+   "dif": "facil",
+   "ref": "1 R 19:18",
+   "pregunta": "¿Cuántos dijo Jehová que haría quedar en Israel?",
+   "explicacion": "No se habían arrodillado ante Baal.",
+   "verificar": [
+    {
+     "ref": "19:18",
+     "contiene": [
+      "yo haré que queden en Israel siete mil"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "siete mil",
+    "7000",
+    "7 000",
+    "7 mil"
+   ],
+   "mostrar": "Siete mil"
+  },
+  {
+   "id": "1R19-F18",
+   "dif": "facil",
+   "ref": "1 R 19:19",
+   "pregunta": "¿Qué hizo Elías con su manto al pasar por delante de Eliseo?",
+   "explicacion": "Eliseo corrió entonces tras él.",
+   "verificar": [
+    {
+     "ref": "19:19",
+     "contiene": [
+      "echó sobre él su manto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo echó sobre él",
+    "Lo rasgó en dos",
+    "Lo tendió en el suelo",
+    "Lo cambió por el suyo"
+   ]
+  },
+  {
+   "id": "1R19-F19",
+   "dif": "facil",
+   "ref": "1 R 19:19",
+   "pregunta": "¿Con cuántas yuntas araba Eliseo?",
+   "explicacion": "Elías lo halló en pleno trabajo.",
+   "verificar": [
+    {
+     "ref": "19:19",
+     "contiene": [
+      "que araba con doce yuntas delante de sí"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "doce",
+    "12",
+    "doce yuntas",
+    "12 yuntas",
+    "con doce",
+    "con doce yuntas"
+   ],
+   "mostrar": "Doce"
+  },
+  {
+   "id": "1R19-F20",
+   "dif": "facil",
+   "ref": "1 R 19:20",
+   "pregunta": "¿Qué pidió Eliseo que se le dejara hacer antes de seguir a Elías?",
+   "explicacion": "Prometió seguirlo después.",
+   "verificar": [
+    {
+     "ref": "19:20",
+     "contiene": [
+      "Te ruego que me dejes besar a mi padre y a mi madre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Besar a su padre y a su madre",
+    "Terminar de arar el campo",
+    "Vender todos sus bueyes",
+    "Ofrecer un sacrificio a Jehová"
+   ]
+  },
+  {
+   "id": "1R19-F21",
+   "dif": "facil",
+   "ref": "1 R 19:21",
+   "pregunta": "¿Qué hacía Eliseo cuando se fue tras Elías?",
+   "explicacion": "Antes se había despedido con una comida.",
+   "verificar": [
+    {
+     "ref": "19:21",
+     "contiene": [
+      "se levantó y fue tras Elías, y le servía"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Le servía",
+    "Escribía sus palabras",
+    "Guardaba su casa",
+    "Cuidaba su ganado"
+   ]
+  },
+  {
+   "id": "1R19-D01",
+   "dif": "dificil",
+   "ref": "1 R 19:2",
+   "pregunta": "¿Para cuándo amenazaron a Elías con quitarle la vida?",
+   "explicacion": "Un mensajero le llevó la amenaza.",
+   "verificar": [
+    {
+     "ref": "19:2",
+     "contiene": [
+      "si mañana a estas horas yo no he puesto tu persona"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para el día siguiente",
+    "Para la semana siguiente",
+    "Para la luna nueva",
+    "Para aquella misma noche"
+   ]
+  },
+  {
+   "id": "1R19-D02",
+   "dif": "dificil",
+   "ref": "1 R 19:3",
+   "pregunta": "¿En qué territorio estaba la primera ciudad adonde huyó Elías?",
+   "explicacion": "Desde allí siguió hacia el desierto.",
+   "verificar": [
+    {
+     "ref": "19:3",
+     "contiene": [
+      "vino a Beerseba, que está en Judá"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "juda",
+    "en juda"
+   ],
+   "mostrar": "En Judá"
+  },
+  {
+   "id": "1R19-D03",
+   "dif": "dificil",
+   "ref": "1 R 19:4",
+   "pregunta": "¿Cuánto caminó Elías por el desierto antes de sentarse?",
+   "explicacion": "Iba sin compañía.",
+   "verificar": [
+    {
+     "ref": "19:4",
+     "contiene": [
+      "él se fue por el desierto un día de camino"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un día",
+    "Tres días",
+    "Siete días",
+    "Medio día"
+   ]
+  },
+  {
+   "id": "1R19-D04",
+   "dif": "dificil",
+   "ref": "1 R 19:4",
+   "pregunta": "¿Con quiénes se comparó Elías al decir que no era mejor que ellos?",
+   "explicacion": "Lo dijo cuando deseaba morirse.",
+   "verificar": [
+    {
+     "ref": "19:4",
+     "contiene": [
+      "pues no soy yo mejor que mis padres"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con sus padres",
+    "Con sus enemigos",
+    "Con los reyes",
+    "Con los otros profetas"
+   ]
+  },
+  {
+   "id": "1R19-D05",
+   "dif": "dificil",
+   "ref": "1 R 19:6",
+   "pregunta": "¿Sobre qué estaba cocida la comida que Elías halló a su cabecera?",
+   "explicacion": "La vio al despertar.",
+   "verificar": [
+    {
+     "ref": "19:6",
+     "contiene": [
+      "una torta cocida sobre las ascuas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sobre las ascuas",
+    "Sobre una losa",
+    "Sobre la arena",
+    "Sobre una plancha"
+   ]
+  },
+  {
+   "id": "1R19-D06",
+   "dif": "dificil",
+   "ref": "1 R 19:6",
+   "pregunta": "¿Qué había a la cabecera de Elías además de la comida?",
+   "explicacion": "Estaba allí cuando despertó.",
+   "verificar": [
+    {
+     "ref": "19:6",
+     "contiene": [
+      "una torta cocida sobre las ascuas, y una vasija de agua"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Una vasija de agua",
+    "Una copa de vino",
+    "Un odre de leche",
+    "Una lámpara de aceite"
+   ]
+  },
+  {
+   "id": "1R19-D07",
+   "dif": "dificil",
+   "ref": "1 R 19:6",
+   "pregunta": "¿Qué hizo Elías después de comer y beber por primera vez en el desierto?",
+   "explicacion": "Más tarde le mandaron comer otra vez.",
+   "verificar": [
+    {
+     "ref": "19:6",
+     "contiene": [
+      "comió y bebió, y volvió a dormirse"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Volvió a dormirse",
+    "Siguió su camino",
+    "Edificó un altar",
+    "Regresó a la ciudad"
+   ]
+  },
+  {
+   "id": "1R19-D08",
+   "dif": "dificil",
+   "ref": "1 R 19:7",
+   "pregunta": "¿Qué razón le dieron a Elías la segunda vez para que comiera?",
+   "explicacion": "La primera vez solo le mandaron levantarse y comer.",
+   "verificar": [
+    {
+     "ref": "19:7",
+     "contiene": [
+      "Levántate y come, porque largo camino te resta"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que le quedaba largo camino",
+    "Que se acercaba la noche",
+    "Que venían sus enemigos",
+    "Que no hallaría más agua"
+   ]
+  },
+  {
+   "id": "1R19-D09",
+   "dif": "dificil",
+   "ref": "1 R 19:10",
+   "pregunta": "¿Qué dijo Elías que había sentido por Jehová Dios de los ejércitos?",
+   "explicacion": "Lo dijo dos veces en el monte.",
+   "verificar": [
+    {
+     "ref": "19:10",
+     "contiene": [
+      "He sentido un vivo celo por Jehová Dios de los ejércitos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un vivo celo",
+    "Un gran temor",
+    "Una profunda tristeza",
+    "Una larga espera"
+   ]
+  },
+  {
+   "id": "1R19-D10",
+   "dif": "dificil",
+   "ref": "1 R 19:10",
+   "pregunta": "Según Elías, ¿qué habían derribado los hijos de Israel?",
+   "explicacion": "También dijo que habían dejado el pacto.",
+   "verificar": [
+    {
+     "ref": "19:10",
+     "contiene": [
+      "han derribado tus altares"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los altares de Jehová",
+    "Los muros de Samaria",
+    "Las puertas del templo",
+    "Las imágenes de Baal"
+   ]
+  },
+  {
+   "id": "1R19-D11",
+   "dif": "dificil",
+   "ref": "1 R 19:12",
+   "pregunta": "En el monte, ¿qué hubo justo antes del fuego?",
+   "explicacion": "El texto dice que Jehová tampoco estaba en él.",
+   "verificar": [
+    {
+     "ref": "19:12",
+     "contiene": [
+      "tras el terremoto un fuego"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un terremoto",
+    "Un torbellino",
+    "Una gran nube",
+    "Una voz fuerte"
+   ]
+  },
+  {
+   "id": "1R19-D12",
+   "dif": "dificil",
+   "ref": "1 R 19:13",
+   "pregunta": "¿Qué se cubrió Elías con su manto antes de salir a la entrada?",
+   "explicacion": "Después oyó una voz que le preguntaba.",
+   "verificar": [
+    {
+     "ref": "19:13",
+     "contiene": [
+      "cubrió su rostro con su manto, y salió"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "el rostro",
+    "rostro",
+    "su rostro"
+   ],
+   "mostrar": "El rostro"
+  },
+  {
+   "id": "1R19-D13",
+   "dif": "dificil",
+   "ref": "1 R 19:15",
+   "pregunta": "¿Por el desierto de qué lugar debía volver Elías?",
+   "explicacion": "Jehová le dio entonces nuevos encargos.",
+   "verificar": [
+    {
+     "ref": "19:15",
+     "contiene": [
+      "vuélvete por tu camino, por el desierto de Damasco"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "damasco",
+    "de damasco"
+   ],
+   "mostrar": "De Damasco"
+  },
+  {
+   "id": "1R19-D14",
+   "dif": "dificil",
+   "ref": "1 R 19:16",
+   "pregunta": "¿De quién era hijo el que Elías debía ungir por rey sobre Israel?",
+   "explicacion": "El texto lo nombra junto a su hijo.",
+   "verificar": [
+    {
+     "ref": "19:16",
+     "contiene": [
+      "A Jehú hijo de Nimsi ungirás por rey sobre Israel"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "nimsi",
+    "de nimsi"
+   ],
+   "mostrar": "De Nimsi"
+  },
+  {
+   "id": "1R19-D15",
+   "dif": "dificil",
+   "ref": "1 R 19:16",
+   "pregunta": "¿De quién era hijo el que Elías debía ungir por profeta?",
+   "explicacion": "Su nombre se repite cuando Elías halla al hijo.",
+   "verificar": [
+    {
+     "ref": "19:16",
+     "contiene": [
+      "a Eliseo hijo de Safat, de Abel-mehola, ungirás para que sea profeta"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "safat",
+    "de safat"
+   ],
+   "mostrar": "De Safat"
+  },
+  {
+   "id": "1R19-D16",
+   "dif": "dificil",
+   "ref": "1 R 19:16",
+   "pregunta": "¿De qué lugar era el que Elías debía ungir por profeta?",
+   "explicacion": "Jehová se lo indicó a Elías.",
+   "verificar": [
+    {
+     "ref": "19:16",
+     "contiene": [
+      "Eliseo hijo de Safat, de Abel-mehola"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Abel-mehola",
+    "De Ramot de Galaad",
+    "De Gabaa",
+    "De Quiriat-jearim"
+   ]
+  },
+  {
+   "id": "1R19-D17",
+   "dif": "dificil",
+   "ref": "1 R 19:18",
+   "pregunta": "¿Qué no habían hecho las bocas de los que Jehová haría quedar en Israel?",
+   "explicacion": "Tampoco habían doblado las rodillas.",
+   "verificar": [
+    {
+     "ref": "19:18",
+     "contiene": [
+      "cuyas bocas no lo besaron",
+      "cuyas rodillas no se doblaron ante Baal"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Besar a Baal",
+    "Jurar por Baal",
+    "Cantar a Baal",
+    "Invocar a Baal"
+   ]
+  },
+  {
+   "id": "1R19-D18",
+   "dif": "dificil",
+   "ref": "1 R 19:19",
+   "pregunta": "¿Cuál de las yuntas llevaba Eliseo al arar?",
+   "explicacion": "Las demás iban delante.",
+   "verificar": [
+    {
+     "ref": "19:19",
+     "contiene": [
+      "él tenía la última"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La última",
+    "La primera",
+    "La tercera",
+    "La séptima"
+   ]
+  },
+  {
+   "id": "1R19-D19",
+   "dif": "dificil",
+   "ref": "1 R 19:21",
+   "pregunta": "¿Cuántos bueyes mató Eliseo para dar de comer?",
+   "explicacion": "Lo hizo antes de irse con Elías.",
+   "verificar": [
+    {
+     "ref": "19:21",
+     "contiene": [
+      "tomó un par de bueyes y los mató"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un par",
+    "Uno solo",
+    "Siete",
+    "Doce"
+   ]
+  },
+  {
+   "id": "1R19-D20",
+   "dif": "dificil",
+   "ref": "1 R 19:21",
+   "pregunta": "¿Qué usó Eliseo para cocer la carne?",
+   "explicacion": "Era parte de lo que empleaba en su trabajo.",
+   "verificar": [
+    {
+     "ref": "19:21",
+     "contiene": [
+      "con el arado de los bueyes coció la carne"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El arado de los bueyes",
+    "Las ramas de un enebro",
+    "La leña de un altar",
+    "Las vigas de su casa"
+   ]
+  },
+  {
+   "id": "1R19-D21",
+   "dif": "dificil",
+   "ref": "1 R 19:21",
+   "pregunta": "¿A quién dio Eliseo la carne que coció?",
+   "explicacion": "Después se levantó y se fue.",
+   "verificar": [
+    {
+     "ref": "19:21",
+     "contiene": [
+      "la dio al pueblo para que comiesen"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al pueblo",
+    "A los profetas",
+    "A los sacerdotes",
+    "A los pobres"
+   ]
+  }
+ ]
+}

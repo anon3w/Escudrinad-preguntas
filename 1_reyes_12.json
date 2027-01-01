@@ -1,0 +1,972 @@
+{
+ "libro": "1 Reyes",
+ "nivel": "1 Reyes 12",
+ "titulo": "El reino se divide",
+ "capitulos": [
+  12
+ ],
+ "preguntas": [
+  {
+   "id": "1R12-F01",
+   "dif": "facil",
+   "ref": "1 R 12:1",
+   "pregunta": "¿A qué lugar fue Roboam porque todo Israel había ido allí para hacerle rey?",
+   "explicacion": "El pueblo aprovechó para hablar con él.",
+   "verificar": [
+    {
+     "ref": "12:1",
+     "contiene": [
+      "Roboam fue a Siquem, porque todo Israel había venido a Siquem para hacerle rey"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "siquem",
+    "a siquem"
+   ],
+   "mostrar": "A Siquem"
+  },
+  {
+   "id": "1R12-F02",
+   "dif": "facil",
+   "ref": "1 R 12:2",
+   "pregunta": "¿En qué país habitaba Jeroboam cuando oyó que iban a hacer rey a Roboam?",
+   "explicacion": "Había huido de Salomón.",
+   "verificar": [
+    {
+     "ref": "12:2",
+     "contiene": [
+      "había huido de delante del rey Salomón, y habitaba en Egipto"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "egipto",
+    "en egipto"
+   ],
+   "mostrar": "En Egipto"
+  },
+  {
+   "id": "1R12-F03",
+   "dif": "facil",
+   "ref": "1 R 12:4",
+   "pregunta": "¿Qué pidió la congregación de Israel a Roboam?",
+   "explicacion": "Hablaban de una dura servidumbre.",
+   "verificar": [
+    {
+     "ref": "12:4",
+     "contiene": [
+      "ahora disminuye tú algo de la dura servidumbre de tu padre, y del yugo pesado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que aliviara el yugo de su padre",
+    "Que edificara otro templo",
+    "Que repartiera las tierras",
+    "Que nombrara nuevos jueces"
+   ]
+  },
+  {
+   "id": "1R12-F04",
+   "dif": "facil",
+   "ref": "1 R 12:5",
+   "pregunta": "¿Al cabo de cuántos días mandó Roboam al pueblo que volviera por la respuesta?",
+   "explicacion": "Mientras tanto pidió consejo.",
+   "verificar": [
+    {
+     "ref": "12:5",
+     "contiene": [
+      "Idos, y de aquí a tres días volved a mí"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tres",
+    "3",
+    "tres dias",
+    "3 dias",
+    "a los tres dias"
+   ],
+   "mostrar": "Tres"
+  },
+  {
+   "id": "1R12-F05",
+   "dif": "facil",
+   "ref": "1 R 12:7",
+   "pregunta": "¿Qué aconsejaron los ancianos a Roboam?",
+   "explicacion": "Roboam dejó aquel consejo.",
+   "verificar": [
+    {
+     "ref": "12:7",
+     "contiene": [
+      "respondiéndoles buenas palabras les hablares"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Servir al pueblo y hablarle bien",
+    "Repartir plata entre el pueblo",
+    "Consultar antes a un profeta",
+    "Enviar regalos a Jeroboam"
+   ]
+  },
+  {
+   "id": "1R12-F06",
+   "dif": "facil",
+   "ref": "1 R 12:14",
+   "pregunta": "¿Qué consejo siguió Roboam al responder al pueblo?",
+   "explicacion": "Había pedido consejo a dos grupos.",
+   "verificar": [
+    {
+     "ref": "12:14",
+     "contiene": [
+      "y les habló conforme al consejo de los jóvenes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El de los jóvenes",
+    "El de los ancianos",
+    "El de los sacerdotes",
+    "El de los profetas"
+   ]
+  },
+  {
+   "id": "1R12-F07",
+   "dif": "facil",
+   "ref": "1 R 12:13",
+   "pregunta": "¿Cómo respondió Roboam al pueblo?",
+   "explicacion": "No escuchó lo que le pedían.",
+   "verificar": [
+    {
+     "ref": "12:13",
+     "contiene": [
+      "Y el rey respondió al pueblo duramente"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Duramente",
+    "Con ruegos",
+    "Con regalos",
+    "Con lágrimas"
+   ]
+  },
+  {
+   "id": "1R12-F08",
+   "dif": "facil",
+   "ref": "1 R 12:14",
+   "pregunta": "¿Con qué dijo Roboam que castigaría al pueblo?",
+   "explicacion": "Se comparó con lo que había hecho su padre.",
+   "verificar": [
+    {
+     "ref": "12:14",
+     "contiene": [
+      "mas yo os castigaré con escorpiones"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "escorpiones",
+    "con escorpiones"
+   ],
+   "mostrar": "Con escorpiones"
+  },
+  {
+   "id": "1R12-F09",
+   "dif": "facil",
+   "ref": "1 R 12:16",
+   "pregunta": "¿Adónde se fue Israel tras oír la respuesta de Roboam?",
+   "explicacion": "Dijeron que no tenían parte con David.",
+   "verificar": [
+    {
+     "ref": "12:16",
+     "contiene": [
+      "Entonces Israel se fue a sus tiendas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A sus tiendas",
+    "A la casa de Jehová",
+    "Al monte de los Olivos",
+    "A la tierra de Moab"
+   ]
+  },
+  {
+   "id": "1R12-F10",
+   "dif": "facil",
+   "ref": "1 R 12:18",
+   "pregunta": "¿Cómo murió Adoram, el enviado de Roboam?",
+   "explicacion": "Lo hizo todo Israel.",
+   "verificar": [
+    {
+     "ref": "12:18",
+     "contiene": [
+      "pero lo apedreó todo Israel, y murió"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Apedreado",
+    "A espada",
+    "Ahorcado",
+    "Quemado"
+   ]
+  },
+  {
+   "id": "1R12-F11",
+   "dif": "facil",
+   "ref": "1 R 12:20",
+   "pregunta": "Tras apartarse de Roboam, ¿a quién hizo rey todo Israel?",
+   "explicacion": "Lo llamaron a la congregación.",
+   "verificar": [
+    {
+     "ref": "12:20",
+     "contiene": [
+      "oyendo todo Israel que Jeroboam había vuelto, enviaron a llamarle a la congregación, y le hicieron rey"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jeroboam",
+    "a jeroboam",
+    "jeroboam hijo de nabat",
+    "a jeroboam hijo de nabat"
+   ],
+   "mostrar": "A Jeroboam"
+  },
+  {
+   "id": "1R12-F12",
+   "dif": "facil",
+   "ref": "1 R 12:20",
+   "pregunta": "¿Cuál fue la única tribu que siguió a la casa de David cuando Israel hizo su propio rey?",
+   "explicacion": "Las demás siguieron al nuevo rey.",
+   "verificar": [
+    {
+     "ref": "12:20",
+     "contiene": [
+      "sino sólo la tribu de Judá"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "juda",
+    "la de juda",
+    "la tribu de juda",
+    "tribu de juda"
+   ],
+   "mostrar": "Judá"
+  },
+  {
+   "id": "1R12-F13",
+   "dif": "facil",
+   "ref": "1 R 12:21",
+   "pregunta": "¿Contra quién quiso Roboam hacer guerra para recuperar el reino?",
+   "explicacion": "Reunió para ello guerreros escogidos.",
+   "verificar": [
+    {
+     "ref": "12:21",
+     "contiene": [
+      "con el fin de hacer guerra a la casa de Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Contra la casa de Israel",
+    "Contra los filisteos",
+    "Contra el rey de Egipto",
+    "Contra el rey de Siria"
+   ]
+  },
+  {
+   "id": "1R12-F14",
+   "dif": "facil",
+   "ref": "1 R 12:22",
+   "pregunta": "¿Qué varón de Dios recibió palabra de Jehová para Roboam?",
+   "explicacion": "Debía hablar también al resto del pueblo.",
+   "verificar": [
+    {
+     "ref": "12:22",
+     "contiene": [
+      "vino palabra de Jehová a Semaías varón de Dios"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "semaias"
+   ],
+   "mostrar": "Semaías"
+  },
+  {
+   "id": "1R12-F15",
+   "dif": "facil",
+   "ref": "1 R 12:24",
+   "pregunta": "¿Qué mandó Jehová a Roboam y a los guerreros que había reunido?",
+   "explicacion": "Ellos oyeron la palabra y se volvieron.",
+   "verificar": [
+    {
+     "ref": "12:24",
+     "contiene": [
+      "No vayáis, ni peleéis contra vuestros hermanos los hijos de Israel; volveos cada uno a su casa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Volver a casa sin pelear",
+    "Pelear al tercer día",
+    "Reunir más guerreros",
+    "Cercar la ciudad de noche"
+   ]
+  },
+  {
+   "id": "1R12-F16",
+   "dif": "facil",
+   "ref": "1 R 12:27",
+   "pregunta": "¿A qué ciudad temía Jeroboam que subiera el pueblo a ofrecer sacrificios?",
+   "explicacion": "Allí estaba la casa de Jehová.",
+   "verificar": [
+    {
+     "ref": "12:27",
+     "contiene": [
+      "si este pueblo subiere a ofrecer sacrificios en la casa de Jehová en Jerusalén"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jerusalen",
+    "a jerusalen",
+    "en jerusalen"
+   ],
+   "mostrar": "A Jerusalén"
+  },
+  {
+   "id": "1R12-F17",
+   "dif": "facil",
+   "ref": "1 R 12:27",
+   "pregunta": "¿Qué temía Jeroboam que le hicieran si el pueblo se volvía a Roboam?",
+   "explicacion": "Lo pensó en su corazón.",
+   "verificar": [
+    {
+     "ref": "12:27",
+     "contiene": [
+      "y me matarán a mí, y se volverán a Roboam rey de Judá"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que lo mataran",
+    "Que lo azotaran",
+    "Que lo encarcelaran",
+    "Que lo desterraran"
+   ]
+  },
+  {
+   "id": "1R12-F18",
+   "dif": "facil",
+   "ref": "1 R 12:28",
+   "pregunta": "¿De qué material eran los becerros que hizo Jeroboam?",
+   "explicacion": "Los presentó al pueblo.",
+   "verificar": [
+    {
+     "ref": "12:28",
+     "contiene": [
+      "hizo el rey dos becerros de oro"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "oro",
+    "de oro"
+   ],
+   "mostrar": "De oro"
+  },
+  {
+   "id": "1R12-F19",
+   "dif": "facil",
+   "ref": "1 R 12:29",
+   "pregunta": "¿En qué lugares puso Jeroboam los becerros?",
+   "explicacion": "Puso uno en cada lugar.",
+   "verificar": [
+    {
+     "ref": "12:29",
+     "contiene": [
+      "Y puso uno en Bet-el, y el otro en Dan"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "bet el dan",
+    "betel dan",
+    "bet el dan",
+    "bet el y dan",
+    "betel y dan",
+    "bet el y dan",
+    "en bet el y en dan",
+    "en betel y en dan",
+    "en bet el y dan",
+    "en betel y dan"
+   ],
+   "mostrar": "En Bet-el y en Dan",
+   "conjunto": true
+  },
+  {
+   "id": "1R12-F20",
+   "dif": "facil",
+   "ref": "1 R 12:30",
+   "pregunta": "¿De qué fueron causa los becerros que hizo Jeroboam?",
+   "explicacion": "El pueblo iba a adorar delante de uno de ellos.",
+   "verificar": [
+    {
+     "ref": "12:30",
+     "contiene": [
+      "Y esto fue causa de pecado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De pecado",
+    "De guerra",
+    "De hambre",
+    "De pestilencia"
+   ]
+  },
+  {
+   "id": "1R12-F21",
+   "dif": "facil",
+   "ref": "1 R 12:33",
+   "pregunta": "¿Qué fue a quemar Jeroboam cuando subió al altar que había hecho?",
+   "explicacion": "Hacía fiesta a los hijos de Israel.",
+   "verificar": [
+    {
+     "ref": "12:33",
+     "contiene": [
+      "y subió al altar para quemar incienso"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "incienso",
+    "el incienso"
+   ],
+   "mostrar": "Incienso"
+  },
+  {
+   "id": "1R12-D01",
+   "dif": "dificil",
+   "ref": "1 R 12:4",
+   "pregunta": "¿Qué prometió el pueblo a Roboam si atendía su petición?",
+   "explicacion": "Jeroboam estaba con la congregación.",
+   "verificar": [
+    {
+     "ref": "12:4",
+     "contiene": [
+      "y del yugo pesado que puso sobre nosotros, y te serviremos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Servirle",
+    "Edificarle una casa",
+    "Pagarle más tributo",
+    "Darle guerreros"
+   ]
+  },
+  {
+   "id": "1R12-D02",
+   "dif": "dificil",
+   "ref": "1 R 12:6",
+   "pregunta": "¿Delante de quién habían estado los ancianos que aconsejaron a Roboam?",
+   "explicacion": "Fue mientras él vivía.",
+   "verificar": [
+    {
+     "ref": "12:6",
+     "contiene": [
+      "los ancianos que habían estado delante de Salomón su padre"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "salomon",
+    "de salomon",
+    "delante de salomon",
+    "el rey salomon",
+    "del rey salomon",
+    "su padre",
+    "de su padre",
+    "su padre salomon",
+    "salomon su padre"
+   ],
+   "mostrar": "De Salomón"
+  },
+  {
+   "id": "1R12-D03",
+   "dif": "dificil",
+   "ref": "1 R 12:7",
+   "pregunta": "¿Por cuánto tiempo tendría Roboam a su lado al pueblo si seguía el consejo de los ancianos?",
+   "explicacion": "Roboam no lo siguió.",
+   "verificar": [
+    {
+     "ref": "12:7",
+     "contiene": [
+      "ellos te servirán para siempre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para siempre",
+    "Por cuarenta años",
+    "Hasta su vejez",
+    "Por siete años"
+   ]
+  },
+  {
+   "id": "1R12-D04",
+   "dif": "dificil",
+   "ref": "1 R 12:10",
+   "pregunta": "Según los jóvenes, ¿qué parte de Roboam era más gruesa que los lomos de su padre?",
+   "explicacion": "Así debía hablar Roboam al pueblo.",
+   "verificar": [
+    {
+     "ref": "12:10",
+     "contiene": [
+      "El menor dedo de los míos es más grueso que los lomos de mi padre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su menor dedo",
+    "Su brazo derecho",
+    "Su mano izquierda",
+    "Su cuello"
+   ]
+  },
+  {
+   "id": "1R12-D05",
+   "dif": "dificil",
+   "ref": "1 R 12:14",
+   "pregunta": "¿Con qué había castigado Salomón al pueblo, según dijo Roboam?",
+   "explicacion": "Roboam anunció un castigo distinto.",
+   "verificar": [
+    {
+     "ref": "12:14",
+     "contiene": [
+      "mi padre os castigó con azotes"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "azotes",
+    "con azotes"
+   ],
+   "mostrar": "Con azotes"
+  },
+  {
+   "id": "1R12-D06",
+   "dif": "dificil",
+   "ref": "1 R 12:15",
+   "pregunta": "¿De quién era designio que Roboam no oyera al pueblo?",
+   "explicacion": "Así se confirmaba lo dicho por Ahías silonita.",
+   "verificar": [
+    {
+     "ref": "12:15",
+     "contiene": [
+      "porque era designio de Jehová para confirmar la palabra"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jehova",
+    "de jehova",
+    "dios",
+    "de dios",
+    "jehova dios",
+    "de jehova dios",
+    "el senor",
+    "del senor"
+   ],
+   "mostrar": "De Jehová"
+  },
+  {
+   "id": "1R12-D07",
+   "dif": "dificil",
+   "ref": "1 R 12:16",
+   "pregunta": "¿En el hijo de quién dijo Israel que no tenía heredad?",
+   "explicacion": "Fue la respuesta del pueblo a Roboam.",
+   "verificar": [
+    {
+     "ref": "12:16",
+     "contiene": [
+      "No tenemos heredad en el hijo de Isaí"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "isai",
+    "de isai",
+    "en el hijo de isai",
+    "el hijo de isai"
+   ],
+   "mostrar": "De Isaí"
+  },
+  {
+   "id": "1R12-D08",
+   "dif": "dificil",
+   "ref": "1 R 12:18",
+   "pregunta": "¿Sobre qué estaba Adoram, al que envió Roboam?",
+   "explicacion": "El rey lo envió a Israel.",
+   "verificar": [
+    {
+     "ref": "12:18",
+     "contiene": [
+      "envió a Adoram, que estaba sobre los tributos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sobre los tributos",
+    "Sobre el ejército",
+    "Sobre los caballos",
+    "Sobre los escribas"
+   ]
+  },
+  {
+   "id": "1R12-D09",
+   "dif": "dificil",
+   "ref": "1 R 12:18",
+   "pregunta": "¿En qué se subió Roboam para huir de Israel?",
+   "explicacion": "Se apresuró a hacerlo.",
+   "verificar": [
+    {
+     "ref": "12:18",
+     "contiene": [
+      "se apresuró a subirse en un carro y huir"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "carro",
+    "un carro",
+    "en un carro",
+    "en carro",
+    "el carro",
+    "en su carro"
+   ],
+   "mostrar": "En un carro"
+  },
+  {
+   "id": "1R12-D10",
+   "dif": "dificil",
+   "ref": "1 R 12:21",
+   "pregunta": "¿Cuántos guerreros escogidos reunió Roboam?",
+   "explicacion": "Entre ellos estaba la tribu de Benjamín.",
+   "verificar": [
+    {
+     "ref": "12:21",
+     "contiene": [
+      "ciento ochenta mil hombres, guerreros escogidos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ciento ochenta mil",
+    "Ciento veinte mil",
+    "Trescientos mil",
+    "Ochenta mil"
+   ]
+  },
+  {
+   "id": "1R12-D11",
+   "dif": "dificil",
+   "ref": "1 R 12:24",
+   "pregunta": "¿Cómo llamó Jehová a los hijos de Israel al hablar a Roboam y a los suyos?",
+   "explicacion": "Dijo que aquello lo había hecho él.",
+   "verificar": [
+    {
+     "ref": "12:24",
+     "contiene": [
+      "contra vuestros hermanos los hijos de Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Vuestros hermanos",
+    "Vuestros siervos",
+    "Vuestros vecinos",
+    "Vuestros enemigos"
+   ]
+  },
+  {
+   "id": "1R12-D12",
+   "dif": "dificil",
+   "ref": "1 R 12:25",
+   "pregunta": "¿En qué monte reedificó Jeroboam a Siquem?",
+   "explicacion": "Habitó en ella.",
+   "verificar": [
+    {
+     "ref": "12:25",
+     "contiene": [
+      "reedificó Jeroboam a Siquem en el monte de Efraín"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "efrain",
+    "de efrain",
+    "en efrain",
+    "monte de efrain",
+    "el monte de efrain",
+    "en el monte de efrain"
+   ],
+   "mostrar": "En el monte de Efraín"
+  },
+  {
+   "id": "1R12-D13",
+   "dif": "dificil",
+   "ref": "1 R 12:25",
+   "pregunta": "¿Qué lugar reedificó Jeroboam después de salir de Siquem?",
+   "explicacion": "Antes había habitado en Siquem.",
+   "verificar": [
+    {
+     "ref": "12:25",
+     "contiene": [
+      "y saliendo de allí, reedificó a Penuel"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "penuel",
+    "a penuel"
+   ],
+   "mostrar": "Penuel"
+  },
+  {
+   "id": "1R12-D14",
+   "dif": "dificil",
+   "ref": "1 R 12:26",
+   "pregunta": "¿A la casa de quién temía Jeroboam que se volviera el reino?",
+   "explicacion": "Lo dijo en su corazón.",
+   "verificar": [
+    {
+     "ref": "12:26",
+     "contiene": [
+      "Ahora se volverá el reino a la casa de David"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "david",
+    "de david",
+    "a la de david",
+    "la casa de david",
+    "a la casa de david"
+   ],
+   "mostrar": "De David"
+  },
+  {
+   "id": "1R12-D15",
+   "dif": "dificil",
+   "ref": "1 R 12:28",
+   "pregunta": "¿Qué hizo Jeroboam antes de fabricar los becerros?",
+   "explicacion": "Después habló al pueblo.",
+   "verificar": [
+    {
+     "ref": "12:28",
+     "contiene": [
+      "Y habiendo tenido consejo, hizo el rey dos becerros de oro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tuvo consejo",
+    "Ayunó tres días",
+    "Hizo un censo",
+    "Juró ante el altar"
+   ]
+  },
+  {
+   "id": "1R12-D16",
+   "dif": "dificil",
+   "ref": "1 R 12:31",
+   "pregunta": "¿Sobre qué lugares hizo casas Jeroboam?",
+   "explicacion": "También nombró sacerdotes.",
+   "verificar": [
+    {
+     "ref": "12:31",
+     "contiene": [
+      "Hizo también casas sobre los lugares altos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sobre los lugares altos",
+    "Sobre los sepulcros",
+    "Sobre los muros",
+    "Sobre las eras"
+   ]
+  },
+  {
+   "id": "1R12-D17",
+   "dif": "dificil",
+   "ref": "1 R 12:31",
+   "pregunta": "¿De los hijos de quién no eran los sacerdotes que hizo Jeroboam?",
+   "explicacion": "Los tomó de entre el pueblo.",
+   "verificar": [
+    {
+     "ref": "12:31",
+     "contiene": [
+      "hizo sacerdotes de entre el pueblo, que no eran de los hijos de Leví"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "levi",
+    "de levi",
+    "de los hijos de levi",
+    "los hijos de levi"
+   ],
+   "mostrar": "De Leví"
+  },
+  {
+   "id": "1R12-D18",
+   "dif": "dificil",
+   "ref": "1 R 12:32",
+   "pregunta": "¿En qué mes instituyó Jeroboam una fiesta solemne?",
+   "explicacion": "Ofreció sacrificios en ella.",
+   "verificar": [
+    {
+     "ref": "12:32",
+     "contiene": [
+      "instituyó Jeroboam fiesta solemne en el mes octavo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "octavo",
+    "el octavo",
+    "en el octavo",
+    "mes octavo",
+    "octavo mes",
+    "el mes octavo",
+    "en el mes octavo",
+    "el octavo mes",
+    "en el octavo mes",
+    "8",
+    "el 8"
+   ],
+   "mostrar": "En el octavo"
+  },
+  {
+   "id": "1R12-D19",
+   "dif": "dificil",
+   "ref": "1 R 12:32",
+   "pregunta": "¿Qué día del mes era la fiesta solemne que instituyó Jeroboam?",
+   "explicacion": "Ese día sacrificó en Bet-el.",
+   "verificar": [
+    {
+     "ref": "12:32",
+     "contiene": [
+      "a los quince días del mes"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "quince",
+    "15",
+    "el quince",
+    "el 15",
+    "dia quince",
+    "el dia quince",
+    "dia 15",
+    "el dia 15",
+    "a los quince dias"
+   ],
+   "mostrar": "El quince"
+  },
+  {
+   "id": "1R12-D20",
+   "dif": "dificil",
+   "ref": "1 R 12:32",
+   "pregunta": "La fiesta que instituyó Jeroboam era conforme a la que se celebraba, ¿en qué lugar?",
+   "explicacion": "También tuvo un altar y sacerdotes.",
+   "verificar": [
+    {
+     "ref": "12:32",
+     "contiene": [
+      "conforme a la fiesta solemne que se celebraba en Judá"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En Judá",
+    "En Egipto",
+    "En Edom",
+    "En Sidón"
+   ]
+  },
+  {
+   "id": "1R12-D21",
+   "dif": "dificil",
+   "ref": "1 R 12:33",
+   "pregunta": "¿De dónde había inventado Jeroboam el mes de su fiesta?",
+   "explicacion": "Hizo fiesta a los hijos de Israel.",
+   "verificar": [
+    {
+     "ref": "12:33",
+     "contiene": [
+      "el mes que él había inventado de su propio corazón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De su propio corazón",
+    "De un sueño que tuvo",
+    "De las palabras de un profeta",
+    "De la costumbre de Egipto"
+   ]
+  }
+ ]
+}

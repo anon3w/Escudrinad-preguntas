@@ -1,0 +1,827 @@
+{
+ "libro": "1 Reyes",
+ "nivel": "1 Reyes 17",
+ "titulo": "El sustento de Elías",
+ "capitulos": [
+  17
+ ],
+ "preguntas": [
+  {
+   "id": "1R17-F01",
+   "dif": "facil",
+   "ref": "1 R 17:1",
+   "pregunta": "¿A qué rey dijo Elías: «Vive Jehová Dios de Israel, en cuya presencia estoy»?",
+   "explicacion": "Le anunció años muy duros para la tierra.",
+   "verificar": [
+    {
+     "ref": "17:1",
+     "contiene": [
+      "dijo a Acab: Vive Jehová Dios de Israel, en cuya presencia estoy"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "acab",
+    "a acab",
+    "al rey acab"
+   ],
+   "mostrar": "A Acab"
+  },
+  {
+   "id": "1R17-F02",
+   "dif": "facil",
+   "ref": "1 R 17:3",
+   "pregunta": "¿En qué arroyo mandó Jehová a Elías que se escondiera?",
+   "explicacion": "Elías obedeció y vivió allí.",
+   "verificar": [
+    {
+     "ref": "17:3",
+     "contiene": [
+      "escóndete en el arroyo de Querit"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "querit",
+    "en querit",
+    "el arroyo de querit",
+    "en el arroyo de querit",
+    "arroyo de querit"
+   ],
+   "mostrar": "Querit"
+  },
+  {
+   "id": "1R17-F03",
+   "dif": "facil",
+   "ref": "1 R 17:4",
+   "pregunta": "¿A quiénes mandó Jehová que diesen de comer a Elías junto al arroyo?",
+   "explicacion": "Jehová se lo dijo antes de que Elías fuera allí.",
+   "verificar": [
+    {
+     "ref": "17:4",
+     "contiene": [
+      "yo he mandado a los cuervos que te den allí de comer"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los cuervos",
+    "A los pastores",
+    "A los ángeles",
+    "A los pescadores"
+   ]
+  },
+  {
+   "id": "1R17-F04",
+   "dif": "facil",
+   "ref": "1 R 17:6",
+   "pregunta": "¿Qué dos alimentos recibía Elías mientras vivía junto al arroyo?",
+   "explicacion": "Para beber tenía el agua del arroyo.",
+   "verificar": [
+    {
+     "ref": "17:6",
+     "contiene": [
+      "le traían pan y carne por la mañana"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "pan carne",
+    "pan y carne"
+   ],
+   "mostrar": "Pan y carne",
+   "conjunto": true
+  },
+  {
+   "id": "1R17-F05",
+   "dif": "facil",
+   "ref": "1 R 17:7",
+   "pregunta": "¿Qué pasó con el arroyo después de algunos días?",
+   "explicacion": "Jehová envió entonces a Elías a otro lugar.",
+   "verificar": [
+    {
+     "ref": "17:7",
+     "contiene": [
+      "Pasados algunos días, se secó el arroyo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se secó",
+    "Se desbordó",
+    "Se volvió amargo",
+    "Se llenó de sangre"
+   ]
+  },
+  {
+   "id": "1R17-F06",
+   "dif": "facil",
+   "ref": "1 R 17:9",
+   "pregunta": "¿A qué ciudad mandó Jehová a Elías después de vivir junto al arroyo?",
+   "explicacion": "Allí lo sustentaría una viuda.",
+   "verificar": [
+    {
+     "ref": "17:9",
+     "contiene": [
+      "Levántate, vete a Sarepta"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sarepta",
+    "a sarepta",
+    "sarepta de sidon",
+    "a sarepta de sidon"
+   ],
+   "mostrar": "Sarepta"
+  },
+  {
+   "id": "1R17-F07",
+   "dif": "facil",
+   "ref": "1 R 17:10",
+   "pregunta": "¿Qué recogía la viuda cuando Elías la encontró?",
+   "explicacion": "La necesitaba para preparar su comida.",
+   "verificar": [
+    {
+     "ref": "17:10",
+     "contiene": [
+      "una mujer viuda que estaba allí recogiendo leña"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "lena"
+   ],
+   "mostrar": "Leña"
+  },
+  {
+   "id": "1R17-F08",
+   "dif": "facil",
+   "ref": "1 R 17:10",
+   "pregunta": "¿Qué fue lo primero que pidió Elías a la viuda?",
+   "explicacion": "Ella fue a traérselo.",
+   "verificar": [
+    {
+     "ref": "17:10",
+     "contiene": [
+      "Te ruego que me traigas un poco de agua en un vaso"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un poco de agua",
+    "Un poco de leche",
+    "Una cama",
+    "Un manto"
+   ]
+  },
+  {
+   "id": "1R17-F09",
+   "dif": "facil",
+   "ref": "1 R 17:12",
+   "pregunta": "¿Qué dos cosas le quedaban a la viuda para preparar comida?",
+   "explicacion": "Tenía muy poca cantidad de cada una.",
+   "verificar": [
+    {
+     "ref": "17:12",
+     "contiene": [
+      "un puñado de harina tengo en la tinaja, y un poco de aceite en una vasija"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "harina aceite",
+    "harina y aceite",
+    "la harina y el aceite",
+    "la harina el aceite"
+   ],
+   "mostrar": "Harina y aceite",
+   "conjunto": true
+  },
+  {
+   "id": "1R17-F10",
+   "dif": "facil",
+   "ref": "1 R 17:12",
+   "pregunta": "¿Qué pensaba la viuda que les ocurriría a ella y a su hijo después de comer lo que quedaba?",
+   "explicacion": "No tenía pan cocido.",
+   "verificar": [
+    {
+     "ref": "17:12",
+     "contiene": [
+      "para que lo comamos, y nos dejemos morir"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que se dejarían morir",
+    "Que saldrían a mendigar",
+    "Que se irían de la ciudad",
+    "Que se venderían como siervos"
+   ]
+  },
+  {
+   "id": "1R17-F11",
+   "dif": "facil",
+   "ref": "1 R 17:13",
+   "pregunta": "¿Qué dijo Elías a la viuda que le hiciera primero a él?",
+   "explicacion": "Después haría comida para ella y su hijo.",
+   "verificar": [
+    {
+     "ref": "17:13",
+     "contiene": [
+      "hazme a mí primero de ello una pequeña torta"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Una torta pequeña",
+    "Un guiso de lentejas",
+    "Un cabrito asado",
+    "Un plato de higos"
+   ]
+  },
+  {
+   "id": "1R17-F12",
+   "dif": "facil",
+   "ref": "1 R 17:13",
+   "pregunta": "¿Con qué palabras animó Elías a la viuda que solo tenía comida para una vez?",
+   "explicacion": "Luego le dio una promesa de Jehová.",
+   "verificar": [
+    {
+     "ref": "17:13",
+     "contiene": [
+      "Elías le dijo: No tengas temor"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "«No tengas temor»",
+    "«No llores más»",
+    "«No mires atrás»",
+    "«No te apartes de mí»"
+   ]
+  },
+  {
+   "id": "1R17-F13",
+   "dif": "facil",
+   "ref": "1 R 17:17",
+   "pregunta": "¿Qué le pasó al hijo de la viuda en cuya casa estaba Elías?",
+   "explicacion": "Sucedió después de comer todos muchos días.",
+   "verificar": [
+    {
+     "ref": "17:17",
+     "contiene": [
+      "cayó enfermo el hijo del ama de la casa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cayó enfermo",
+    "Se perdió en el campo",
+    "Fue llevado cautivo",
+    "Se cayó del terrado"
+   ]
+  },
+  {
+   "id": "1R17-F14",
+   "dif": "facil",
+   "ref": "1 R 17:18",
+   "pregunta": "¿Cómo llamó la viuda a Elías al reclamarle por su hijo?",
+   "explicacion": "Le preguntó a qué había venido.",
+   "verificar": [
+    {
+     "ref": "17:18",
+     "contiene": [
+      "¿Qué tengo yo contigo, varón de Dios?"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "varon de dios"
+   ],
+   "mostrar": "Varón de Dios"
+  },
+  {
+   "id": "1R17-F15",
+   "dif": "facil",
+   "ref": "1 R 17:19",
+   "pregunta": "¿Dónde puso Elías al hijo de la viuda al llevarlo a su aposento?",
+   "explicacion": "Era la cama del propio Elías.",
+   "verificar": [
+    {
+     "ref": "17:19",
+     "contiene": [
+      "lo llevó al aposento donde él estaba, y lo puso sobre su cama"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sobre su cama",
+    "Sobre una mesa",
+    "Sobre su manto",
+    "Sobre una estera"
+   ]
+  },
+  {
+   "id": "1R17-F16",
+   "dif": "facil",
+   "ref": "1 R 17:21",
+   "pregunta": "¿Cuántas veces se tendió Elías sobre el niño?",
+   "explicacion": "Mientras tanto clamaba a Jehová.",
+   "verificar": [
+    {
+     "ref": "17:21",
+     "contiene": [
+      "se tendió sobre el niño tres veces"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tres",
+    "3",
+    "tres veces",
+    "3 veces"
+   ],
+   "mostrar": "Tres"
+  },
+  {
+   "id": "1R17-F17",
+   "dif": "facil",
+   "ref": "1 R 17:22",
+   "pregunta": "¿Qué sucedió cuando Jehová oyó la voz de Elías en casa de la viuda?",
+   "explicacion": "Elías había clamado por él en su aposento.",
+   "verificar": [
+    {
+     "ref": "17:22",
+     "contiene": [
+      "el alma del niño volvió a él, y revivió"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El niño revivió",
+    "Comenzó a llover",
+    "Cayó fuego del cielo",
+    "La casa tembló"
+   ]
+  },
+  {
+   "id": "1R17-F18",
+   "dif": "facil",
+   "ref": "1 R 17:24",
+   "pregunta": "Según la viuda, ¿qué era verdad en la boca de Elías?",
+   "explicacion": "Lo dijo al recibir a su hijo.",
+   "verificar": [
+    {
+     "ref": "17:24",
+     "contiene": [
+      "la palabra de Jehová es verdad en tu boca"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La palabra de Jehová",
+    "La ley de Moisés",
+    "La promesa de Acab",
+    "El canto de los salmos"
+   ]
+  },
+  {
+   "id": "1R17-D01",
+   "dif": "dificil",
+   "ref": "1 R 17:1",
+   "pregunta": "¿De los moradores de qué región era Elías?",
+   "explicacion": "El dato aparece al presentarlo por primera vez.",
+   "verificar": [
+    {
+     "ref": "17:1",
+     "contiene": [
+      "Elías tisbita, que era de los moradores de Galaad"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "galaad",
+    "de galaad"
+   ],
+   "mostrar": "De Galaad"
+  },
+  {
+   "id": "1R17-D02",
+   "dif": "dificil",
+   "ref": "1 R 17:1",
+   "pregunta": "¿Qué sobrenombre de origen acompaña al nombre de Elías?",
+   "explicacion": "Así se le presenta cuando habla al rey.",
+   "verificar": [
+    {
+     "ref": "17:1",
+     "contiene": [
+      "Entonces Elías tisbita"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tisbita",
+    "Gabaonita",
+    "Efrateo",
+    "Silonita"
+   ]
+  },
+  {
+   "id": "1R17-D03",
+   "dif": "dificil",
+   "ref": "1 R 17:1",
+   "pregunta": "Además de lluvia, ¿qué anunció Elías que no habría en aquellos años?",
+   "explicacion": "Lo afirmó jurando por Jehová.",
+   "verificar": [
+    {
+     "ref": "17:1",
+     "contiene": [
+      "no habrá lluvia ni rocío en estos años"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "rocio",
+    "el rocio"
+   ],
+   "mostrar": "Rocío"
+  },
+  {
+   "id": "1R17-D04",
+   "dif": "dificil",
+   "ref": "1 R 17:1",
+   "pregunta": "¿Por medio de qué dijo Elías que volvería la lluvia?",
+   "explicacion": "Lo dijo delante del rey.",
+   "verificar": [
+    {
+     "ref": "17:1",
+     "contiene": [
+      "no habrá lluvia ni rocío en estos años, sino por mi palabra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por su palabra",
+    "Por un ayuno del pueblo",
+    "Por un viento del mar",
+    "Por un sacrificio del rey"
+   ]
+  },
+  {
+   "id": "1R17-D05",
+   "dif": "dificil",
+   "ref": "1 R 17:3",
+   "pregunta": "¿Hacia dónde dijo Jehová a Elías que se volviera para ir a esconderse?",
+   "explicacion": "Debía apartarse del lugar donde estaba.",
+   "verificar": [
+    {
+     "ref": "17:3",
+     "contiene": [
+      "Apártate de aquí, y vuélvete al oriente"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al oriente",
+    "Al occidente",
+    "Al norte",
+    "Al sur"
+   ]
+  },
+  {
+   "id": "1R17-D06",
+   "dif": "dificil",
+   "ref": "1 R 17:3",
+   "pregunta": "¿Frente a qué río estaba el arroyo donde se escondió Elías?",
+   "explicacion": "El texto repite el dato cuando Elías llega.",
+   "verificar": [
+    {
+     "ref": "17:3",
+     "contiene": [
+      "que está frente al Jordán"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jordan",
+    "el jordan",
+    "al jordan",
+    "frente al jordan",
+    "el rio jordan",
+    "rio jordan"
+   ],
+   "mostrar": "El Jordán"
+  },
+  {
+   "id": "1R17-D07",
+   "dif": "dificil",
+   "ref": "1 R 17:6",
+   "pregunta": "¿Cuándo le traían comida a Elías junto al arroyo?",
+   "explicacion": "Cada vez recibía los mismos alimentos.",
+   "verificar": [
+    {
+     "ref": "17:6",
+     "contiene": [
+      "pan y carne por la mañana, y pan y carne por la tarde"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por la mañana y por la tarde",
+    "Solo al mediodía",
+    "Solo al caer la noche",
+    "Cada tres días"
+   ]
+  },
+  {
+   "id": "1R17-D08",
+   "dif": "dificil",
+   "ref": "1 R 17:9",
+   "pregunta": "¿De dónde era la ciudad de la viuda que sustentó a Elías?",
+   "explicacion": "Jehová se lo indicó al enviarlo.",
+   "verificar": [
+    {
+     "ref": "17:9",
+     "contiene": [
+      "vete a Sarepta de Sidón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Sidón",
+    "De Moab",
+    "De Judá",
+    "De Damasco"
+   ]
+  },
+  {
+   "id": "1R17-D09",
+   "dif": "dificil",
+   "ref": "1 R 17:10",
+   "pregunta": "¿En qué lugar de la ciudad encontró Elías a la viuda?",
+   "explicacion": "La vio nada más llegar.",
+   "verificar": [
+    {
+     "ref": "17:10",
+     "contiene": [
+      "cuando llegó a la puerta de la ciudad, he aquí una mujer viuda"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A la puerta",
+    "En la plaza",
+    "Junto al pozo",
+    "En el mercado"
+   ]
+  },
+  {
+   "id": "1R17-D10",
+   "dif": "dificil",
+   "ref": "1 R 17:11",
+   "pregunta": "¿Qué más pidió Elías a la viuda cuando ella ya iba a traerle lo primero?",
+   "explicacion": "Tuvo que volver a llamarla.",
+   "verificar": [
+    {
+     "ref": "17:11",
+     "contiene": [
+      "Te ruego que me traigas también un bocado de pan en tu mano"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un bocado de pan",
+    "Un racimo de uvas",
+    "Un poco de miel",
+    "Un haz de leña"
+   ]
+  },
+  {
+   "id": "1R17-D11",
+   "dif": "dificil",
+   "ref": "1 R 17:13",
+   "pregunta": "¿Dónde debía cocerse lo que Elías pidió a la viuda que le hiciera primero?",
+   "explicacion": "Era comida hecha con lo poco que ella tenía.",
+   "verificar": [
+    {
+     "ref": "17:13",
+     "contiene": [
+      "una pequeña torta cocida debajo de la ceniza"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Debajo de la ceniza",
+    "En un horno de barro",
+    "Sobre una piedra",
+    "Dentro de una olla"
+   ]
+  },
+  {
+   "id": "1R17-D12",
+   "dif": "dificil",
+   "ref": "1 R 17:14",
+   "pregunta": "¿Hasta cuándo prometió Jehová que no faltarían las provisiones de la viuda?",
+   "explicacion": "Elías le dio la promesa en nombre de Jehová.",
+   "verificar": [
+    {
+     "ref": "17:14",
+     "contiene": [
+      "hasta el día en que Jehová haga llover"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hasta que él hiciera llover",
+    "Hasta la siguiente siega",
+    "Hasta que muriese Acab",
+    "Hasta que se marchase Elías"
+   ]
+  },
+  {
+   "id": "1R17-D13",
+   "dif": "dificil",
+   "ref": "1 R 17:15",
+   "pregunta": "¿Cuánto tiempo comieron Elías, la viuda y su casa de aquellas provisiones?",
+   "explicacion": "La viuda había hecho lo que Elías le dijo.",
+   "verificar": [
+    {
+     "ref": "17:15",
+     "contiene": [
+      "comió él, y ella, y su casa, muchos días"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Muchos días",
+    "Siete días",
+    "Cuarenta días",
+    "Tres días"
+   ]
+  },
+  {
+   "id": "1R17-D14",
+   "dif": "dificil",
+   "ref": "1 R 17:17",
+   "pregunta": "¿Qué no quedó en el hijo de la viuda antes de que Elías lo tomara?",
+   "explicacion": "Así muestra el texto la gravedad de su estado.",
+   "verificar": [
+    {
+     "ref": "17:17",
+     "contiene": [
+      "la enfermedad fue tan grave que no quedó en él aliento"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Aliento",
+    "Apetito",
+    "Memoria",
+    "Color"
+   ]
+  },
+  {
+   "id": "1R17-D15",
+   "dif": "dificil",
+   "ref": "1 R 17:18",
+   "pregunta": "¿Qué temía la viuda que Elías hubiera venido a traer a memoria?",
+   "explicacion": "Lo dijo al ver el estado de su hijo.",
+   "verificar": [
+    {
+     "ref": "17:18",
+     "contiene": [
+      "para traer a memoria mis iniquidades"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sus iniquidades",
+    "Sus deudas",
+    "Sus votos",
+    "Sus antepasados"
+   ]
+  },
+  {
+   "id": "1R17-D16",
+   "dif": "dificil",
+   "ref": "1 R 17:19",
+   "pregunta": "¿De dónde tomó Elías al niño cuando lo pidió a su madre?",
+   "explicacion": "Después lo llevó a su propio aposento.",
+   "verificar": [
+    {
+     "ref": "17:19",
+     "contiene": [
+      "él lo tomó de su regazo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De su regazo",
+    "De su cama",
+    "Del suelo",
+    "De la puerta"
+   ]
+  },
+  {
+   "id": "1R17-D17",
+   "dif": "dificil",
+   "ref": "1 R 17:20",
+   "pregunta": "¿Qué preguntó Elías a Jehová al clamar en su aposento?",
+   "explicacion": "Le recordó que se hospedaba en casa de ella.",
+   "verificar": [
+    {
+     "ref": "17:20",
+     "contiene": [
+      "¿aun a la viuda en cuya casa estoy hospedado has afligido"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Si aun a la viuda había afligido",
+    "Si debía volver al arroyo",
+    "Si él mismo iba a morir",
+    "Si Acab lo había hallado"
+   ]
+  },
+  {
+   "id": "1R17-D18",
+   "dif": "dificil",
+   "ref": "1 R 17:21",
+   "pregunta": "¿Qué rogó Elías a Jehová tras tenderse sobre el niño?",
+   "explicacion": "Lo llamó «Jehová Dios mío».",
+   "verificar": [
+    {
+     "ref": "17:21",
+     "contiene": [
+      "te ruego que hagas volver el alma de este niño a él"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que hiciera volver su alma a él",
+    "Que perdonara a su madre",
+    "Que le diera larga vida",
+    "Que lo hiciera profeta"
+   ]
+  },
+  {
+   "id": "1R17-D19",
+   "dif": "dificil",
+   "ref": "1 R 17:23",
+   "pregunta": "¿Qué dijo Elías a la viuda al darle al niño?",
+   "explicacion": "Lo había traído del aposento a la casa.",
+   "verificar": [
+    {
+     "ref": "17:23",
+     "contiene": [
+      "le dijo Elías: Mira, tu hijo vive"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "«Mira, tu hijo vive»",
+    "«Vete en paz»",
+    "«Da gracias a Jehová»",
+    "«Tu fe lo ha salvado»"
+   ]
+  }
+ ]
+}

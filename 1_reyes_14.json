@@ -1,0 +1,936 @@
+{
+ "libro": "1 Reyes",
+ "nivel": "1 Reyes 14",
+ "titulo": "Palabra contra la casa de Jeroboam",
+ "capitulos": [
+  14
+ ],
+ "preguntas": [
+  {
+   "id": "1R14-F01",
+   "dif": "facil",
+   "ref": "1 R 14:1",
+   "pregunta": "¿Qué hijo de Jeroboam cayó enfermo?",
+   "explicacion": "Su padre quiso saber qué sería de él.",
+   "verificar": [
+    {
+     "ref": "14:1",
+     "contiene": [
+      "Abías hijo de Jeroboam cayó enfermo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "abias"
+   ],
+   "mostrar": "Abías"
+  },
+  {
+   "id": "1R14-F02",
+   "dif": "facil",
+   "ref": "1 R 14:2",
+   "pregunta": "¿Cómo debía ir la mujer de Jeroboam a ver al profeta Ahías, por orden de su marido?",
+   "explicacion": "Jeroboam no quería que supieran quién era.",
+   "verificar": [
+    {
+     "ref": "14:2",
+     "contiene": [
+      "Levántate ahora y disfrázate"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Disfrazada",
+    "De noche",
+    "Con una escolta",
+    "Con el niño en brazos"
+   ]
+  },
+  {
+   "id": "1R14-F03",
+   "dif": "facil",
+   "ref": "1 R 14:2",
+   "pregunta": "¿A qué ciudad envió Jeroboam a su mujer para ver al profeta Ahías?",
+   "explicacion": "Allí tenía su casa el profeta.",
+   "verificar": [
+    {
+     "ref": "14:2",
+     "contiene": [
+      "ve a Silo; porque allá está el profeta Ahías"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "silo",
+    "a silo"
+   ],
+   "mostrar": "Silo"
+  },
+  {
+   "id": "1R14-F04",
+   "dif": "facil",
+   "ref": "1 R 14:2",
+   "pregunta": "¿Qué le había dicho antes el profeta Ahías a Jeroboam?",
+   "explicacion": "Jeroboam lo recordó al enviar a su mujer.",
+   "verificar": [
+    {
+     "ref": "14:2",
+     "contiene": [
+      "el que me dijo que yo había de ser rey sobre este pueblo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que había de ser rey",
+    "Que tendría muchos hijos",
+    "Que vencería a Egipto",
+    "Que moriría en la guerra"
+   ]
+  },
+  {
+   "id": "1R14-F05",
+   "dif": "facil",
+   "ref": "1 R 14:3",
+   "pregunta": "¿Para qué envió Jeroboam a su mujer al profeta Ahías?",
+   "explicacion": "El niño estaba enfermo.",
+   "verificar": [
+    {
+     "ref": "14:3",
+     "contiene": [
+      "para que te declare lo que ha de ser de este niño"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para saber qué sería del niño",
+    "Para que ungiera al niño",
+    "Para pedir consejo sobre la guerra",
+    "Para hacer las paces con él"
+   ]
+  },
+  {
+   "id": "1R14-F06",
+   "dif": "facil",
+   "ref": "1 R 14:4",
+   "pregunta": "¿Qué le pasaba al profeta Ahías cuando lo visitó la mujer de Jeroboam?",
+   "explicacion": "Era a causa de su vejez.",
+   "verificar": [
+    {
+     "ref": "14:4",
+     "contiene": [
+      "ya no podía ver Ahías, porque sus ojos se habían oscurecido"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ya no podía ver",
+    "Ya no podía andar",
+    "Ya no podía oír",
+    "Ya no podía hablar"
+   ]
+  },
+  {
+   "id": "1R14-F07",
+   "dif": "facil",
+   "ref": "1 R 14:5",
+   "pregunta": "¿Quién avisó a Ahías de que la mujer de Jeroboam vendría a consultarle?",
+   "explicacion": "También le indicó qué debía responder.",
+   "verificar": [
+    {
+     "ref": "14:5",
+     "contiene": [
+      "Mas Jehová había dicho a Ahías"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jehova",
+    "dios",
+    "jehova dios",
+    "el senor"
+   ],
+   "mostrar": "Jehová"
+  },
+  {
+   "id": "1R14-F08",
+   "dif": "facil",
+   "ref": "1 R 14:8",
+   "pregunta": "¿Con qué siervo de Jehová fue comparado Jeroboam, que no había sido como él?",
+   "explicacion": "Aquel siervo guardó los mandamientos de Jehová.",
+   "verificar": [
+    {
+     "ref": "14:8",
+     "contiene": [
+      "tú no has sido como David mi siervo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "david",
+    "con david",
+    "el rey david"
+   ],
+   "mostrar": "David"
+  },
+  {
+   "id": "1R14-F09",
+   "dif": "facil",
+   "ref": "1 R 14:11",
+   "pregunta": "¿Qué animales comerían a los de Jeroboam que murieran en la ciudad?",
+   "explicacion": "Lo anunció Ahías de parte de Jehová.",
+   "verificar": [
+    {
+     "ref": "14:11",
+     "contiene": [
+      "El que muera de los de Jeroboam en la ciudad, lo comerán los perros"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "perros",
+    "los perros"
+   ],
+   "mostrar": "Los perros"
+  },
+  {
+   "id": "1R14-F10",
+   "dif": "facil",
+   "ref": "1 R 14:12",
+   "pregunta": "¿Cuándo moriría el niño, según dijo Ahías a la mujer de Jeroboam?",
+   "explicacion": "Le dijo que se levantara y volviera a su casa.",
+   "verificar": [
+    {
+     "ref": "14:12",
+     "contiene": [
+      "al poner tu pie en la ciudad, morirá el niño"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al poner ella el pie en la ciudad",
+    "Al ponerse el sol aquel día",
+    "Al cabo de siete días",
+    "Al salir ella de casa del profeta"
+   ]
+  },
+  {
+   "id": "1R14-F11",
+   "dif": "facil",
+   "ref": "1 R 14:13",
+   "pregunta": "¿Por qué sería el niño el único de los de Jeroboam en ser sepultado?",
+   "explicacion": "Todo Israel lo endecharía.",
+   "verificar": [
+    {
+     "ref": "14:13",
+     "contiene": [
+      "por cuanto se ha hallado en él alguna cosa buena"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque se halló en él alguna cosa buena",
+    "Porque su madre lo pidió a Jehová",
+    "Porque era el hijo primogénito",
+    "Porque aún no sabía hablar"
+   ]
+  },
+  {
+   "id": "1R14-F12",
+   "dif": "facil",
+   "ref": "1 R 14:14",
+   "pregunta": "¿Qué haría el rey que Jehová levantaría sobre Israel, según Ahías?",
+   "explicacion": "Ahías se lo anunció a la mujer de Jeroboam.",
+   "verificar": [
+    {
+     "ref": "14:14",
+     "contiene": [
+      "un rey sobre Israel, el cual destruirá la casa de Jeroboam"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Destruir la casa de Jeroboam",
+    "Unir de nuevo a Israel y Judá",
+    "Derribar los muros de Jerusalén",
+    "Traer de vuelta los tesoros"
+   ]
+  },
+  {
+   "id": "1R14-F13",
+   "dif": "facil",
+   "ref": "1 R 14:20",
+   "pregunta": "¿Cuántos años reinó Jeroboam? (escribe el número)",
+   "explicacion": "Después durmió con sus padres.",
+   "verificar": [
+    {
+     "ref": "14:20",
+     "contiene": [
+      "El tiempo que reinó Jeroboam fue de veintidós años"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "22",
+    "veintidos",
+    "veintidos anos",
+    "22 anos"
+   ],
+   "mostrar": "Veintidós"
+  },
+  {
+   "id": "1R14-F14",
+   "dif": "facil",
+   "ref": "1 R 14:20",
+   "pregunta": "¿Qué hijo de Jeroboam reinó en su lugar?",
+   "explicacion": "Subió al trono a la muerte de su padre.",
+   "verificar": [
+    {
+     "ref": "14:20",
+     "contiene": [
+      "reinó en su lugar Nadab su hijo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "nadab"
+   ],
+   "mostrar": "Nadab"
+  },
+  {
+   "id": "1R14-F15",
+   "dif": "facil",
+   "ref": "1 R 14:21",
+   "pregunta": "¿Para qué eligió Jehová la ciudad de Jerusalén?",
+   "explicacion": "La eligió de todas las tribus de Israel.",
+   "verificar": [
+    {
+     "ref": "14:21",
+     "contiene": [
+      "ciudad que Jehová eligió de todas las tribus de Israel, para poner allí su nombre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para poner allí su nombre",
+    "Para juzgar allí a las naciones",
+    "Para guardar allí sus tesoros",
+    "Para reunir allí a los profetas"
+   ]
+  },
+  {
+   "id": "1R14-F16",
+   "dif": "facil",
+   "ref": "1 R 14:25",
+   "pregunta": "¿Qué rey de Egipto subió contra Jerusalén en tiempos de Roboam?",
+   "explicacion": "Saqueó los tesoros de la ciudad.",
+   "verificar": [
+    {
+     "ref": "14:25",
+     "contiene": [
+      "subió Sisac rey de Egipto contra Jerusalén"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sisac",
+    "Necao",
+    "Tirhaca",
+    "Hofra"
+   ]
+  },
+  {
+   "id": "1R14-F17",
+   "dif": "facil",
+   "ref": "1 R 14:26",
+   "pregunta": "¿De qué eran los escudos que se llevó de Jerusalén el rey de Egipto?",
+   "explicacion": "Se los llevó todos.",
+   "verificar": [
+    {
+     "ref": "14:26",
+     "contiene": [
+      "se llevó todos los escudos de oro"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "oro",
+    "de oro"
+   ],
+   "mostrar": "De oro"
+  },
+  {
+   "id": "1R14-F18",
+   "dif": "facil",
+   "ref": "1 R 14:27",
+   "pregunta": "¿De qué hizo Roboam los escudos que reemplazaron a los que se llevó el rey de Egipto?",
+   "explicacion": "Ocuparon el lugar de los saqueados.",
+   "verificar": [
+    {
+     "ref": "14:27",
+     "contiene": [
+      "en lugar de ellos hizo el rey Roboam escudos de bronce"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "bronce",
+    "de bronce"
+   ],
+   "mostrar": "De bronce"
+  },
+  {
+   "id": "1R14-F19",
+   "dif": "facil",
+   "ref": "1 R 14:30",
+   "pregunta": "¿Con quién tuvo guerra Roboam todos los días?",
+   "explicacion": "Uno reinaba en Judá y el otro en Israel.",
+   "verificar": [
+    {
+     "ref": "14:30",
+     "contiene": [
+      "hubo guerra entre Roboam y Jeroboam todos los días"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jeroboam",
+    "con jeroboam",
+    "el rey jeroboam"
+   ],
+   "mostrar": "Con Jeroboam"
+  },
+  {
+   "id": "1R14-F20",
+   "dif": "facil",
+   "ref": "1 R 14:31",
+   "pregunta": "¿Dónde fue sepultado Roboam, rey de Judá?",
+   "explicacion": "Lo sepultaron con sus padres.",
+   "verificar": [
+    {
+     "ref": "14:31",
+     "contiene": [
+      "fue sepultado con sus padres en la ciudad de David"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En la ciudad de David",
+    "En la ciudad de Hebrón",
+    "En la ciudad de Siquem",
+    "En la ciudad de Belén"
+   ]
+  },
+  {
+   "id": "1R14-F21",
+   "dif": "facil",
+   "ref": "1 R 14:31",
+   "pregunta": "¿Qué hijo de Roboam reinó en su lugar sobre Judá?",
+   "explicacion": "Comenzó a reinar a la muerte de su padre.",
+   "verificar": [
+    {
+     "ref": "14:31",
+     "contiene": [
+      "reinó en su lugar Abiam su hijo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Abiam",
+    "Asa",
+    "Josafat",
+    "Joram"
+   ]
+  },
+  {
+   "id": "1R14-D01",
+   "dif": "dificil",
+   "ref": "1 R 14:3",
+   "pregunta": "¿Cuántos panes debía llevar la mujer de Jeroboam al profeta Ahías? (escribe el número)",
+   "explicacion": "Llevaría también tortas.",
+   "verificar": [
+    {
+     "ref": "14:3",
+     "contiene": [
+      "toma en tu mano diez panes"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "10",
+    "diez",
+    "diez panes",
+    "10 panes"
+   ],
+   "mostrar": "Diez"
+  },
+  {
+   "id": "1R14-D02",
+   "dif": "dificil",
+   "ref": "1 R 14:3",
+   "pregunta": "¿Qué contenía la vasija que la mujer de Jeroboam debía llevar al profeta Ahías?",
+   "explicacion": "La llevaría junto con los panes y las tortas.",
+   "verificar": [
+    {
+     "ref": "14:3",
+     "contiene": [
+      "y una vasija de miel"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "miel",
+    "de miel"
+   ],
+   "mostrar": "Miel"
+  },
+  {
+   "id": "1R14-D03",
+   "dif": "dificil",
+   "ref": "1 R 14:6",
+   "pregunta": "¿Qué oyó Ahías cuando la mujer de Jeroboam entraba por la puerta?",
+   "explicacion": "Enseguida la llamó mujer de Jeroboam.",
+   "verificar": [
+    {
+     "ref": "14:6",
+     "contiene": [
+      "Cuando Ahías oyó el sonido de sus pies"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El sonido de sus pies",
+    "El llanto de la mujer",
+    "El ruido de los asnos",
+    "La voz de un siervo"
+   ]
+  },
+  {
+   "id": "1R14-D04",
+   "dif": "dificil",
+   "ref": "1 R 14:6",
+   "pregunta": "¿Cómo era la revelación con la que Ahías fue enviado a la mujer de Jeroboam?",
+   "explicacion": "Se lo dijo cuando ella entraba por la puerta.",
+   "verificar": [
+    {
+     "ref": "14:6",
+     "contiene": [
+      "yo soy enviado a ti con revelación dura"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Dura",
+    "Breve",
+    "Secreta",
+    "Gozosa"
+   ]
+  },
+  {
+   "id": "1R14-D05",
+   "dif": "dificil",
+   "ref": "1 R 14:7",
+   "pregunta": "¿De dónde había levantado Jehová a Jeroboam para hacerlo príncipe?",
+   "explicacion": "Lo puso sobre su pueblo Israel.",
+   "verificar": [
+    {
+     "ref": "14:7",
+     "contiene": [
+      "yo te levanté de en medio del pueblo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De en medio del pueblo",
+    "De detrás de las ovejas",
+    "De entre los sacerdotes",
+    "De la tierra de Egipto"
+   ]
+  },
+  {
+   "id": "1R14-D06",
+   "dif": "dificil",
+   "ref": "1 R 14:9",
+   "pregunta": "¿De qué clase eran las imágenes que se hizo Jeroboam, según la palabra dada a Ahías?",
+   "explicacion": "Con ellas enojó a Jehová.",
+   "verificar": [
+    {
+     "ref": "14:9",
+     "contiene": [
+      "te hiciste dioses ajenos e imágenes de fundición"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De fundición",
+    "De madera",
+    "De barro",
+    "De piedra"
+   ]
+  },
+  {
+   "id": "1R14-D07",
+   "dif": "dificil",
+   "ref": "1 R 14:9",
+   "pregunta": "¿Dónde había echado Jeroboam a Jehová, según la palabra dada a Ahías?",
+   "explicacion": "Es uno de los reproches contra el rey de Israel.",
+   "verificar": [
+    {
+     "ref": "14:9",
+     "contiene": [
+      "a mí me echaste tras tus espaldas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tras sus espaldas",
+    "Debajo de sus pies",
+    "Fuera de la ciudad",
+    "Al fondo de las aguas"
+   ]
+  },
+  {
+   "id": "1R14-D08",
+   "dif": "dificil",
+   "ref": "1 R 14:10",
+   "pregunta": "¿Como qué sería barrida la posteridad de la casa de Jeroboam?",
+   "explicacion": "Sería barrida hasta quedar acabada.",
+   "verificar": [
+    {
+     "ref": "14:10",
+     "contiene": [
+      "como se barre el estiércol, hasta que sea acabada"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como el estiércol",
+    "Como la ceniza",
+    "Como la paja",
+    "Como el polvo"
+   ]
+  },
+  {
+   "id": "1R14-D09",
+   "dif": "dificil",
+   "ref": "1 R 14:11",
+   "pregunta": "¿Quiénes comerían a los de Jeroboam que murieran en el campo?",
+   "explicacion": "Para los que murieran en la ciudad se anunció otra cosa.",
+   "verificar": [
+    {
+     "ref": "14:11",
+     "contiene": [
+      "el que muera en el campo, lo comerán las aves del cielo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las aves del cielo",
+    "Las bestias de la tierra",
+    "Los leones",
+    "Los lobos"
+   ]
+  },
+  {
+   "id": "1R14-D10",
+   "dif": "dificil",
+   "ref": "1 R 14:15",
+   "pregunta": "¿Cómo sacudiría Jehová a Israel, según anunció Ahías?",
+   "explicacion": "También lo arrancaría de la buena tierra.",
+   "verificar": [
+    {
+     "ref": "14:15",
+     "contiene": [
+      "al modo que la caña se agita en las aguas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como la caña en las aguas",
+    "Como la hoja en el viento",
+    "Como el trigo en la criba",
+    "Como la nave en el mar"
+   ]
+  },
+  {
+   "id": "1R14-D11",
+   "dif": "dificil",
+   "ref": "1 R 14:15",
+   "pregunta": "¿Más allá de qué río esparciría Jehová a Israel?",
+   "explicacion": "Antes los arrancaría de la tierra dada a sus padres.",
+   "verificar": [
+    {
+     "ref": "14:15",
+     "contiene": [
+      "los esparcirá más allá del Eufrates"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "eufrates",
+    "el eufrates",
+    "del eufrates",
+    "rio eufrates",
+    "el rio eufrates"
+   ],
+   "mostrar": "El Eufrates"
+  },
+  {
+   "id": "1R14-D12",
+   "dif": "dificil",
+   "ref": "1 R 14:17",
+   "pregunta": "¿A qué ciudad vino la mujer de Jeroboam después de hablar con Ahías?",
+   "explicacion": "Era el regreso a su casa.",
+   "verificar": [
+    {
+     "ref": "14:17",
+     "contiene": [
+      "se levantó y se marchó, y vino a Tirsa"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tirsa",
+    "a tirsa"
+   ],
+   "mostrar": "Tirsa"
+  },
+  {
+   "id": "1R14-D13",
+   "dif": "dificil",
+   "ref": "1 R 14:17",
+   "pregunta": "¿Qué hacía la mujer de Jeroboam en el momento en que murió el niño?",
+   "explicacion": "Se cumplió así lo dicho por Ahías.",
+   "verificar": [
+    {
+     "ref": "14:17",
+     "contiene": [
+      "entrando ella por el umbral de la casa, el niño murió"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Entraba por el umbral de la casa",
+    "Salía de la casa de Ahías",
+    "Preparaba la comida del niño",
+    "Contaba a Jeroboam lo sucedido"
+   ]
+  },
+  {
+   "id": "1R14-D14",
+   "dif": "dificil",
+   "ref": "1 R 14:21",
+   "pregunta": "¿Qué edad tenía Roboam cuando comenzó a reinar en Judá? (escribe el número)",
+   "explicacion": "Era hijo de Salomón.",
+   "verificar": [
+    {
+     "ref": "14:21",
+     "contiene": [
+      "De cuarenta y un años era Roboam cuando comenzó a reinar"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "41",
+    "cuarenta y un anos",
+    "41 anos",
+    "cuarenta y uno",
+    "cuarenta y un"
+   ],
+   "mostrar": "Cuarenta y un años"
+  },
+  {
+   "id": "1R14-D15",
+   "dif": "dificil",
+   "ref": "1 R 14:21",
+   "pregunta": "¿Cuántos años reinó Roboam en Jerusalén? (escribe el número)",
+   "explicacion": "Su reinado fue sobre Judá.",
+   "verificar": [
+    {
+     "ref": "14:21",
+     "contiene": [
+      "diecisiete años reinó en Jerusalén"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "17",
+    "diecisiete",
+    "diecisiete anos",
+    "17 anos"
+   ],
+   "mostrar": "Diecisiete"
+  },
+  {
+   "id": "1R14-D16",
+   "dif": "dificil",
+   "ref": "1 R 14:21",
+   "pregunta": "¿Cómo se llamaba la madre del rey Roboam?",
+   "explicacion": "El capítulo da su nombre dos veces.",
+   "verificar": [
+    {
+     "ref": "14:21",
+     "contiene": [
+      "El nombre de su madre fue Naama"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "naama"
+   ],
+   "mostrar": "Naama"
+  },
+  {
+   "id": "1R14-D17",
+   "dif": "dificil",
+   "ref": "1 R 14:23",
+   "pregunta": "Además de en todo collado alto, ¿dónde puso Judá estatuas e imágenes de Asera en tiempos de Roboam?",
+   "explicacion": "También se edificaron lugares altos.",
+   "verificar": [
+    {
+     "ref": "14:23",
+     "contiene": [
+      "en todo collado alto y debajo de todo árbol frondoso"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Debajo de todo árbol frondoso",
+    "A la puerta de toda ciudad",
+    "Junto a todo pozo de agua",
+    "A la orilla de todo camino"
+   ]
+  },
+  {
+   "id": "1R14-D18",
+   "dif": "dificil",
+   "ref": "1 R 14:25",
+   "pregunta": "¿En qué año del reinado de Roboam fue atacada Jerusalén por el rey de Egipto? (escribe el número)",
+   "explicacion": "El rey de Egipto lo saqueó todo.",
+   "verificar": [
+    {
+     "ref": "14:25",
+     "contiene": [
+      "Al quinto año del rey Roboam subió Sisac"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "5",
+    "quinto",
+    "el quinto",
+    "quinto ano",
+    "al quinto ano",
+    "el quinto ano",
+    "cinco",
+    "en el quinto",
+    "en el quinto ano",
+    "ano 5"
+   ],
+   "mostrar": "En el quinto año"
+  },
+  {
+   "id": "1R14-D19",
+   "dif": "dificil",
+   "ref": "1 R 14:26",
+   "pregunta": "¿Quién había hecho los escudos que se llevó de Jerusalén el rey de Egipto?",
+   "explicacion": "Estaban en Jerusalén cuando la ciudad fue saqueada.",
+   "verificar": [
+    {
+     "ref": "14:26",
+     "contiene": [
+      "todos los escudos de oro que Salomón había hecho"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "salomon",
+    "el rey salomon"
+   ],
+   "mostrar": "Salomón"
+  },
+  {
+   "id": "1R14-D20",
+   "dif": "dificil",
+   "ref": "1 R 14:27",
+   "pregunta": "¿A quiénes dio Roboam los escudos que mandó hacer?",
+   "explicacion": "Ellos custodiaban la puerta de la casa real.",
+   "verificar": [
+    {
+     "ref": "14:27",
+     "contiene": [
+      "los dio a los capitanes de los de la guardia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los capitanes de la guardia",
+    "A los sacerdotes de Jerusalén",
+    "A los príncipes de las tribus",
+    "A los hijos de los nobles"
+   ]
+  },
+  {
+   "id": "1R14-D21",
+   "dif": "dificil",
+   "ref": "1 R 14:28",
+   "pregunta": "¿Cuándo se llevaban los escudos que hizo Roboam?",
+   "explicacion": "Después volvían a guardarse en una cámara.",
+   "verificar": [
+    {
+     "ref": "14:28",
+     "contiene": [
+      "Cuando el rey entraba en la casa de Jehová, los de la guardia los llevaban"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cuando el rey entraba en la casa de Jehová",
+    "Cuando el rey salía a la guerra",
+    "Cuando el rey recibía a los embajadores",
+    "Cuando el rey juzgaba al pueblo"
+   ]
+  }
+ ]
+}

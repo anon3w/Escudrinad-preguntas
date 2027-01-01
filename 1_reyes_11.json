@@ -1,0 +1,932 @@
+{
+ "libro": "1 Reyes",
+ "nivel": "1 Reyes 11",
+ "titulo": "Los últimos años de Salomón",
+ "capitulos": [
+  11
+ ],
+ "preguntas": [
+  {
+   "id": "1R11-F01",
+   "dif": "facil",
+   "ref": "1 R 11:3",
+   "pregunta": "¿Cuántas mujeres reinas tuvo Salomón?",
+   "explicacion": "Las concubinas se cuentan aparte.",
+   "verificar": [
+    {
+     "ref": "11:3",
+     "contiene": [
+      "Y tuvo setecientas mujeres reinas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "setecientas",
+    "700",
+    "setecientas mujeres",
+    "setecientas reinas",
+    "700 reinas"
+   ],
+   "mostrar": "Setecientas"
+  },
+  {
+   "id": "1R11-F02",
+   "dif": "facil",
+   "ref": "1 R 11:4",
+   "pregunta": "¿Cuándo inclinaron sus mujeres el corazón de Salomón tras dioses ajenos?",
+   "explicacion": "Su corazón ya no era perfecto con Jehová.",
+   "verificar": [
+    {
+     "ref": "11:4",
+     "contiene": [
+      "cuando Salomón era ya viejo, sus mujeres inclinaron su corazón tras dioses ajenos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cuando era ya viejo",
+    "Cuando comenzó a reinar",
+    "Cuando edificaba el templo",
+    "Cuando era muchacho"
+   ]
+  },
+  {
+   "id": "1R11-F03",
+   "dif": "facil",
+   "ref": "1 R 11:7",
+   "pregunta": "¿Qué edificó Salomón a Quemos en un monte?",
+   "explicacion": "Hizo lo mismo para Moloc.",
+   "verificar": [
+    {
+     "ref": "11:7",
+     "contiene": [
+      "Entonces edificó Salomón un lugar alto a Quemos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un lugar alto",
+    "Una ciudad",
+    "Una torre",
+    "Un palacio"
+   ]
+  },
+  {
+   "id": "1R11-F04",
+   "dif": "facil",
+   "ref": "1 R 11:8",
+   "pregunta": "¿Qué quemaban a sus dioses las mujeres extranjeras de Salomón?",
+   "explicacion": "También les ofrecían sacrificios.",
+   "verificar": [
+    {
+     "ref": "11:8",
+     "contiene": [
+      "las cuales quemaban incienso y ofrecían sacrificios a sus dioses"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "incienso",
+    "el incienso"
+   ],
+   "mostrar": "Incienso"
+  },
+  {
+   "id": "1R11-F05",
+   "dif": "facil",
+   "ref": "1 R 11:9",
+   "pregunta": "¿Por qué se enojó Jehová contra Salomón?",
+   "explicacion": "Jehová le había mandado no seguir a otros dioses.",
+   "verificar": [
+    {
+     "ref": "11:9",
+     "contiene": [
+      "por cuanto su corazón se había apartado de Jehová Dios de Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque su corazón se apartó de él",
+    "Porque mandó hacer un censo",
+    "Porque perdonó a sus adversarios",
+    "Porque no acabó el templo"
+   ]
+  },
+  {
+   "id": "1R11-F06",
+   "dif": "facil",
+   "ref": "1 R 11:9",
+   "pregunta": "¿Cuántas veces se había aparecido Jehová a Salomón?",
+   "explicacion": "Aun así, el rey no guardó lo mandado.",
+   "verificar": [
+    {
+     "ref": "11:9",
+     "contiene": [
+      "que se le había aparecido dos veces"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "dos",
+    "2",
+    "dos veces",
+    "2 veces"
+   ],
+   "mostrar": "Dos"
+  },
+  {
+   "id": "1R11-F07",
+   "dif": "facil",
+   "ref": "1 R 11:11",
+   "pregunta": "¿A quién dijo Jehová que entregaría el reino que rompería de Salomón?",
+   "explicacion": "Salomón no había guardado su pacto.",
+   "verificar": [
+    {
+     "ref": "11:11",
+     "contiene": [
+      "romperé de ti el reino, y lo entregaré a tu siervo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A un siervo de Salomón",
+    "A un hermano de Salomón",
+    "Al rey de Egipto",
+    "Al rey de Edom"
+   ]
+  },
+  {
+   "id": "1R11-F08",
+   "dif": "facil",
+   "ref": "1 R 11:12",
+   "pregunta": "¿Por amor a quién no rompería Jehová el reino en los días de Salomón?",
+   "explicacion": "Lo rompería de la mano de su hijo.",
+   "verificar": [
+    {
+     "ref": "11:12",
+     "contiene": [
+      "no lo haré en tus días, por amor a David tu padre"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "david",
+    "a david",
+    "por amor a david",
+    "david su padre",
+    "a david su padre",
+    "su padre david"
+   ],
+   "mostrar": "A David"
+  },
+  {
+   "id": "1R11-F09",
+   "dif": "facil",
+   "ref": "1 R 11:14",
+   "pregunta": "¿De qué pueblo era Hadad, adversario de Salomón?",
+   "explicacion": "Era de sangre real.",
+   "verificar": [
+    {
+     "ref": "11:14",
+     "contiene": [
+      "Hadad edomita, de sangre real"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "edomita",
+    "edom",
+    "de edom",
+    "los edomitas",
+    "de los edomitas",
+    "edomitas",
+    "era edomita"
+   ],
+   "mostrar": "Edomita"
+  },
+  {
+   "id": "1R11-F10",
+   "dif": "facil",
+   "ref": "1 R 11:17",
+   "pregunta": "¿Qué era Hadad cuando huyó de su tierra?",
+   "explicacion": "Con él huyeron algunos siervos de su padre.",
+   "verificar": [
+    {
+     "ref": "11:17",
+     "contiene": [
+      "era entonces Hadad muchacho pequeño"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un muchacho pequeño",
+    "Un hombre anciano",
+    "Un general del ejército",
+    "Un rey recién coronado"
+   ]
+  },
+  {
+   "id": "1R11-F11",
+   "dif": "facil",
+   "ref": "1 R 11:18",
+   "pregunta": "¿Quién dio a Hadad casa, alimentos y tierra?",
+   "explicacion": "Hadad halló gran favor delante de él.",
+   "verificar": [
+    {
+     "ref": "11:18",
+     "contiene": [
+      "a Faraón rey de Egipto, el cual les dio casa y les señaló alimentos, y aun les dio tierra"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "faraon",
+    "el faraon",
+    "faraon rey de egipto",
+    "el rey de egipto",
+    "rey de egipto"
+   ],
+   "mostrar": "Faraón"
+  },
+  {
+   "id": "1R11-F12",
+   "dif": "facil",
+   "ref": "1 R 11:24",
+   "pregunta": "¿En qué ciudad hicieron rey a Rezón?",
+   "explicacion": "Antes había sido capitán de una compañía.",
+   "verificar": [
+    {
+     "ref": "11:24",
+     "contiene": [
+      "y le hicieron rey en Damasco"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "damasco",
+    "en damasco"
+   ],
+   "mostrar": "En Damasco"
+  },
+  {
+   "id": "1R11-F13",
+   "dif": "facil",
+   "ref": "1 R 11:26",
+   "pregunta": "¿De quién era hijo Jeroboam?",
+   "explicacion": "Era efrateo, de Sereda.",
+   "verificar": [
+    {
+     "ref": "11:26",
+     "contiene": [
+      "También Jeroboam hijo de Nabat"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "nabat",
+    "de nabat"
+   ],
+   "mostrar": "De Nabat"
+  },
+  {
+   "id": "1R11-F14",
+   "dif": "facil",
+   "ref": "1 R 11:28",
+   "pregunta": "¿Cómo era Jeroboam, a quien Salomón dio un cargo?",
+   "explicacion": "Salomón vio que era un hombre activo.",
+   "verificar": [
+    {
+     "ref": "11:28",
+     "contiene": [
+      "este varón Jeroboam era valiente y esforzado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Valiente y esforzado",
+    "Rico y poderoso",
+    "Manso y callado",
+    "Anciano y prudente"
+   ]
+  },
+  {
+   "id": "1R11-F15",
+   "dif": "facil",
+   "ref": "1 R 11:29",
+   "pregunta": "¿Qué profeta encontró a Jeroboam en el camino?",
+   "explicacion": "Jeroboam salía de Jerusalén.",
+   "verificar": [
+    {
+     "ref": "11:29",
+     "contiene": [
+      "le encontró en el camino el profeta Ahías silonita"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ahias",
+    "ahias silonita",
+    "ahias el silonita",
+    "el profeta ahias"
+   ],
+   "mostrar": "Ahías"
+  },
+  {
+   "id": "1R11-F16",
+   "dif": "facil",
+   "ref": "1 R 11:30",
+   "pregunta": "¿Qué rompió el profeta en presencia de Jeroboam?",
+   "explicacion": "Estaban los dos solos.",
+   "verificar": [
+    {
+     "ref": "11:30",
+     "contiene": [
+      "tomando Ahías la capa nueva que tenía sobre sí, la rompió"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su capa nueva",
+    "Una vasija de barro",
+    "Un rollo escrito",
+    "Su vara de madera"
+   ]
+  },
+  {
+   "id": "1R11-F17",
+   "dif": "facil",
+   "ref": "1 R 11:31",
+   "pregunta": "¿Cuántas tribus dijo Jehová que daría a Jeroboam?",
+   "explicacion": "Se lo anunció por medio de un profeta.",
+   "verificar": [
+    {
+     "ref": "11:31",
+     "contiene": [
+      "y a ti te daré diez tribus"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "diez",
+    "10",
+    "diez tribus",
+    "10 tribus"
+   ],
+   "mostrar": "Diez"
+  },
+  {
+   "id": "1R11-F18",
+   "dif": "facil",
+   "ref": "1 R 11:36",
+   "pregunta": "¿Cuántas tribus daría Jehová al hijo de Salomón?",
+   "explicacion": "No perdería todo el reino.",
+   "verificar": [
+    {
+     "ref": "11:36",
+     "contiene": [
+      "Y a su hijo daré una tribu"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "una",
+    "1",
+    "una tribu",
+    "1 tribu",
+    "una sola",
+    "una sola tribu"
+   ],
+   "mostrar": "Una"
+  },
+  {
+   "id": "1R11-F19",
+   "dif": "facil",
+   "ref": "1 R 11:40",
+   "pregunta": "¿Qué procuró hacer Salomón con Jeroboam?",
+   "explicacion": "Jeroboam se levantó y huyó.",
+   "verificar": [
+    {
+     "ref": "11:40",
+     "contiene": [
+      "Por esto Salomón procuró matar a Jeroboam"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Matarlo",
+    "Casarlo con su hija",
+    "Enviarlo a la guerra",
+    "Nombrarlo general"
+   ]
+  },
+  {
+   "id": "1R11-F20",
+   "dif": "facil",
+   "ref": "1 R 11:42",
+   "pregunta": "¿Cuántos años reinó Salomón sobre todo Israel?",
+   "explicacion": "Reinó en Jerusalén.",
+   "verificar": [
+    {
+     "ref": "11:42",
+     "contiene": [
+      "Los días que Salomón reinó en Jerusalén sobre todo Israel fueron cuarenta años"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cuarenta",
+    "40",
+    "cuarenta anos",
+    "40 anos"
+   ],
+   "mostrar": "Cuarenta"
+  },
+  {
+   "id": "1R11-F21",
+   "dif": "facil",
+   "ref": "1 R 11:43",
+   "pregunta": "¿Quién reinó en lugar de Salomón cuando él murió?",
+   "explicacion": "Era su hijo.",
+   "verificar": [
+    {
+     "ref": "11:43",
+     "contiene": [
+      "y reinó en su lugar Roboam su hijo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "roboam",
+    "su hijo roboam",
+    "roboam su hijo"
+   ],
+   "mostrar": "Roboam"
+  },
+  {
+   "id": "1R11-D01",
+   "dif": "dificil",
+   "ref": "1 R 11:1",
+   "pregunta": "Además de las de Moab, Amón, Edom y Sidón, ¿a qué mujeres extranjeras amó Salomón?",
+   "explicacion": "Jehová había mandado a Israel no llegarse a esas gentes.",
+   "verificar": [
+    {
+     "ref": "11:1",
+     "contiene": [
+      "a las de Sidón, y a las heteas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A las heteas",
+    "A las filisteas",
+    "A las asirias",
+    "A las persas"
+   ]
+  },
+  {
+   "id": "1R11-D02",
+   "dif": "dificil",
+   "ref": "1 R 11:3",
+   "pregunta": "¿Cuántas concubinas tuvo Salomón?",
+   "explicacion": "Eran menos que las reinas.",
+   "verificar": [
+    {
+     "ref": "11:3",
+     "contiene": [
+      "y trescientas concubinas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "trescientas",
+    "300",
+    "trescientas concubinas",
+    "300 concubinas"
+   ],
+   "mostrar": "Trescientas"
+  },
+  {
+   "id": "1R11-D03",
+   "dif": "dificil",
+   "ref": "1 R 11:5",
+   "pregunta": "¿De qué pueblo era diosa Astoret, a la que siguió Salomón?",
+   "explicacion": "Salomón no siguió cumplidamente a Jehová.",
+   "verificar": [
+    {
+     "ref": "11:5",
+     "contiene": [
+      "Salomón siguió a Astoret, diosa de los sidonios"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sidonios",
+    "los sidonios",
+    "de los sidonios",
+    "sidon",
+    "de sidon"
+   ],
+   "mostrar": "De los sidonios"
+  },
+  {
+   "id": "1R11-D04",
+   "dif": "dificil",
+   "ref": "1 R 11:7",
+   "pregunta": "¿De qué pueblo era ídolo Quemos?",
+   "explicacion": "El texto lo llama abominable.",
+   "verificar": [
+    {
+     "ref": "11:7",
+     "contiene": [
+      "Quemos, ídolo abominable de Moab"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "moab",
+    "de moab",
+    "moabitas",
+    "los moabitas",
+    "de los moabitas"
+   ],
+   "mostrar": "De Moab"
+  },
+  {
+   "id": "1R11-D05",
+   "dif": "dificil",
+   "ref": "1 R 11:15",
+   "pregunta": "¿Qué general del ejército de David mató a los varones de Edom?",
+   "explicacion": "Había subido a enterrar los muertos.",
+   "verificar": [
+    {
+     "ref": "11:15",
+     "contiene": [
+      "subió Joab el general del ejército a enterrar los muertos, y mató a todos los varones de Edom"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "joab",
+    "el general joab"
+   ],
+   "mostrar": "Joab"
+  },
+  {
+   "id": "1R11-D06",
+   "dif": "dificil",
+   "ref": "1 R 11:16",
+   "pregunta": "¿Cuántos meses habitó todo Israel en Edom en tiempos de David?",
+   "explicacion": "Estaban allí con el general del ejército.",
+   "verificar": [
+    {
+     "ref": "11:16",
+     "contiene": [
+      "porque seis meses habitó allí Joab, y todo Israel"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "seis",
+    "6",
+    "seis meses",
+    "6 meses"
+   ],
+   "mostrar": "Seis"
+  },
+  {
+   "id": "1R11-D07",
+   "dif": "dificil",
+   "ref": "1 R 11:18",
+   "pregunta": "¿De qué lugar tomaron consigo hombres Hadad y los suyos en su huida?",
+   "explicacion": "Llegaron allí desde Madián.",
+   "verificar": [
+    {
+     "ref": "11:18",
+     "contiene": [
+      "y tomando consigo hombres de Parán"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "paran",
+    "de paran"
+   ],
+   "mostrar": "De Parán"
+  },
+  {
+   "id": "1R11-D08",
+   "dif": "dificil",
+   "ref": "1 R 11:19",
+   "pregunta": "¿Quién era la mujer que recibió Hadad por esposa?",
+   "explicacion": "Hadad había hallado gran favor.",
+   "verificar": [
+    {
+     "ref": "11:19",
+     "contiene": [
+      "le dio por mujer la hermana de su esposa, la hermana de la reina Tahpenes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La hermana de la reina Tahpenes",
+    "La hija de la reina Tahpenes",
+    "La criada de la reina Tahpenes",
+    "La nieta de la reina Tahpenes"
+   ]
+  },
+  {
+   "id": "1R11-D09",
+   "dif": "dificil",
+   "ref": "1 R 11:20",
+   "pregunta": "¿Cómo se llamaba el hijo de Hadad?",
+   "explicacion": "Estaba en casa de Faraón, entre los hijos de este.",
+   "verificar": [
+    {
+     "ref": "11:20",
+     "contiene": [
+      "le dio a luz su hijo Genubat"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "genubat"
+   ],
+   "mostrar": "Genubat"
+  },
+  {
+   "id": "1R11-D10",
+   "dif": "dificil",
+   "ref": "1 R 11:21",
+   "pregunta": "¿Qué noticia oyó Hadad antes de pedir que le dejaran ir a su tierra?",
+   "explicacion": "Le preguntaron qué le faltaba allí.",
+   "verificar": [
+    {
+     "ref": "11:21",
+     "contiene": [
+      "David había dormido con sus padres, y que era muerto Joab general del ejército"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que David y Joab habían muerto",
+    "Que Salomón y Roboam habían muerto",
+    "Que Israel había perdido una guerra",
+    "Que su padre había vuelto a reinar"
+   ]
+  },
+  {
+   "id": "1R11-D11",
+   "dif": "dificil",
+   "ref": "1 R 11:23",
+   "pregunta": "¿Qué adversario de Salomón había huido de su amo Hadad-ezer?",
+   "explicacion": "Era hijo de Eliada.",
+   "verificar": [
+    {
+     "ref": "11:23",
+     "contiene": [
+      "Rezón hijo de Eliada, el cual había huido de su amo Hadad-ezer"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "rezon",
+    "rezon hijo de eliada"
+   ],
+   "mostrar": "Rezón"
+  },
+  {
+   "id": "1R11-D12",
+   "dif": "dificil",
+   "ref": "1 R 11:26",
+   "pregunta": "¿Cómo se llamaba la madre de Jeroboam?",
+   "explicacion": "Era viuda.",
+   "verificar": [
+    {
+     "ref": "11:26",
+     "contiene": [
+      "cuya madre se llamaba Zerúa"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "zerua"
+   ],
+   "mostrar": "Zerúa"
+  },
+  {
+   "id": "1R11-D13",
+   "dif": "dificil",
+   "ref": "1 R 11:27",
+   "pregunta": "¿Qué edificaba Salomón cuando cerró el portillo de la ciudad de David?",
+   "explicacion": "Esto se relaciona con el alzamiento de Jeroboam.",
+   "verificar": [
+    {
+     "ref": "11:27",
+     "contiene": [
+      "Salomón, edificando a Milo, cerró el portillo de la ciudad de David"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "milo",
+    "a milo"
+   ],
+   "mostrar": "Milo"
+  },
+  {
+   "id": "1R11-D14",
+   "dif": "dificil",
+   "ref": "1 R 11:28",
+   "pregunta": "¿El cargo de qué casa encomendó Salomón a Jeroboam?",
+   "explicacion": "Había visto que era hombre activo.",
+   "verificar": [
+    {
+     "ref": "11:28",
+     "contiene": [
+      "le encomendó todo el cargo de la casa de José"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jose",
+    "de jose",
+    "la de jose",
+    "casa de jose",
+    "la casa de jose",
+    "de la casa de jose"
+   ],
+   "mostrar": "De la casa de José"
+  },
+  {
+   "id": "1R11-D15",
+   "dif": "dificil",
+   "ref": "1 R 11:30",
+   "pregunta": "¿En cuántos pedazos quedó lo que rompió el profeta ante Jeroboam?",
+   "explicacion": "A Jeroboam le dijo que tomara una parte de ellos.",
+   "verificar": [
+    {
+     "ref": "11:30",
+     "contiene": [
+      "la rompió en doce pedazos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "doce",
+    "12",
+    "doce pedazos",
+    "12 pedazos",
+    "en doce",
+    "en doce pedazos"
+   ],
+   "mostrar": "En doce"
+  },
+  {
+   "id": "1R11-D16",
+   "dif": "dificil",
+   "ref": "1 R 11:36",
+   "pregunta": "¿Qué tendría David todos los días delante de Jehová en Jerusalén?",
+   "explicacion": "Jehová eligió esa ciudad para poner en ella su nombre.",
+   "verificar": [
+    {
+     "ref": "11:36",
+     "contiene": [
+      "para que mi siervo David tenga lámpara todos los días delante de mí en Jerusalén"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Una lámpara",
+    "Una ofrenda",
+    "Un cantor",
+    "Un escudo"
+   ]
+  },
+  {
+   "id": "1R11-D17",
+   "dif": "dificil",
+   "ref": "1 R 11:38",
+   "pregunta": "¿Qué edificaría Jehová a Jeroboam si guardaba sus mandamientos?",
+   "explicacion": "Como había hecho con David.",
+   "verificar": [
+    {
+     "ref": "11:38",
+     "contiene": [
+      "yo estaré contigo y te edificaré casa firme"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Una casa firme",
+    "Una ciudad fuerte",
+    "Un altar de piedra",
+    "Un trono de oro"
+   ]
+  },
+  {
+   "id": "1R11-D18",
+   "dif": "dificil",
+   "ref": "1 R 11:39",
+   "pregunta": "¿A quiénes dijo Jehová que afligiría, mas no para siempre?",
+   "explicacion": "La aflicción tendría un final.",
+   "verificar": [
+    {
+     "ref": "11:39",
+     "contiene": [
+      "Y yo afligiré a la descendencia de David a causa de esto, mas no para siempre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A la descendencia de David",
+    "A la casa de José",
+    "A los hijos de Amón",
+    "A los siervos de Faraón"
+   ]
+  },
+  {
+   "id": "1R11-D19",
+   "dif": "dificil",
+   "ref": "1 R 11:40",
+   "pregunta": "¿Cómo se llamaba el rey de Egipto al que huyó Jeroboam?",
+   "explicacion": "Se quedó en aquel país hasta la muerte de Salomón.",
+   "verificar": [
+    {
+     "ref": "11:40",
+     "contiene": [
+      "huyó a Egipto, a Sisac rey de Egipto"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sisac",
+    "a sisac",
+    "sisac rey de egipto",
+    "a sisac rey de egipto"
+   ],
+   "mostrar": "A Sisac"
+  },
+  {
+   "id": "1R11-D20",
+   "dif": "dificil",
+   "ref": "1 R 11:41",
+   "pregunta": "¿En qué libro estaban escritos los demás hechos y la sabiduría de Salomón?",
+   "explicacion": "El texto remite a él para lo que no cuenta.",
+   "verificar": [
+    {
+     "ref": "11:41",
+     "contiene": [
+      "¿no está escrito en el libro de los hechos de Salomón?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el de los hechos de Salomón",
+    "En el de las batallas de Jehová",
+    "En el de Jaser",
+    "En el de las crónicas de los reyes de Judá"
+   ]
+  }
+ ]
+}
