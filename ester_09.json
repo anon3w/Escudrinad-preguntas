@@ -1,0 +1,619 @@
+{
+ "libro": "Ester",
+ "nivel": "Ester 9",
+ "titulo": "Los días de Purim",
+ "capitulos": [
+  9
+ ],
+ "preguntas": [
+  {
+   "id": "EST09-F01",
+   "dif": "facil",
+   "ref": "Est 9:1",
+   "pregunta": "¿Qué sucedió el día en que los enemigos de los judíos esperaban dominarlos?",
+   "explicacion": "Pasó lo contrario de lo que esperaban.",
+   "verificar": [
+    {
+     "ref": "9:1",
+     "contiene": [
+      "los judíos se enseñorearon de los que los aborrecían"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los judíos se enseñorearon de ellos",
+    "Los judíos huyeron de las ciudades",
+    "El rey Asuero retiró su mandamiento",
+    "Los dos bandos hicieron un pacto"
+   ]
+  },
+  {
+   "id": "EST09-F02",
+   "dif": "facil",
+   "ref": "Est 9:4",
+   "pregunta": "Mardoqueo era grande en la casa del rey Asuero; ¿qué iba por todas las provincias?",
+   "explicacion": "Mardoqueo se engrandecía más y más.",
+   "verificar": [
+    {
+     "ref": "9:4",
+     "contiene": [
+      "su fama iba por todas las provincias"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "su fama",
+    "fama",
+    "la fama",
+    "la fama de mardoqueo"
+   ],
+   "mostrar": "Su fama"
+  },
+  {
+   "id": "EST09-F03",
+   "dif": "facil",
+   "ref": "Est 9:10",
+   "pregunta": "¿Cuántos hijos de Amán se nombran en el libro de Ester? (escribe el número)",
+   "explicacion": "La lista da el nombre de cada uno.",
+   "verificar": [
+    {
+     "ref": "9:10",
+     "contiene": [
+      "diez hijos de Amán hijo de Hamedata"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "diez",
+    "10",
+    "diez hijos",
+    "10 hijos"
+   ],
+   "mostrar": "Diez"
+  },
+  {
+   "id": "EST09-F04",
+   "dif": "facil",
+   "ref": "Est 9:16",
+   "pregunta": "¿Qué no tocaron los judíos al vencer a sus enemigos en las provincias del rey Asuero?",
+   "explicacion": "Se habían juntado en defensa de su vida.",
+   "verificar": [
+    {
+     "ref": "9:16",
+     "contiene": [
+      "pero no tocaron sus bienes"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sus bienes",
+    "bienes",
+    "los bienes",
+    "los bienes de sus enemigos"
+   ],
+   "mostrar": "Sus bienes"
+  },
+  {
+   "id": "EST09-F05",
+   "dif": "facil",
+   "ref": "Est 9:17",
+   "pregunta": "¿Qué día del mes reposaron los judíos de las provincias tras defenderse de sus enemigos?",
+   "explicacion": "Los judíos de Susa reposaron otro día.",
+   "verificar": [
+    {
+     "ref": "9:17",
+     "contiene": [
+      "reposaron en el día catorce del mismo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El catorce",
+    "El trece",
+    "El quince",
+    "El dieciséis"
+   ]
+  },
+  {
+   "id": "EST09-F06",
+   "dif": "facil",
+   "ref": "Est 9:19",
+   "pregunta": "¿Qué enviaban los judíos aldeanos a sus vecinos en el día de alegría?",
+   "explicacion": "Lo hacían con regocijo.",
+   "verificar": [
+    {
+     "ref": "9:19",
+     "contiene": [
+      "para enviar porciones cada uno a su vecino"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porciones",
+    "Coronas",
+    "Vestidos",
+    "Cartas"
+   ]
+  },
+  {
+   "id": "EST09-F07",
+   "dif": "facil",
+   "ref": "Est 9:21",
+   "pregunta": "¿Cada cuánto tiempo ordenó Mardoqueo celebrar los días de Purim?",
+   "explicacion": "Lo ordenó por medio de cartas.",
+   "verificar": [
+    {
+     "ref": "9:21",
+     "contiene": [
+      "el decimoquinto del mismo, cada año"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cada ano",
+    "todos los anos",
+    "una vez al ano",
+    "anualmente",
+    "cada un ano"
+   ],
+   "mostrar": "Cada año"
+  },
+  {
+   "id": "EST09-F08",
+   "dif": "facil",
+   "ref": "Est 9:22",
+   "pregunta": "¿Qué recordaban los días que Mardoqueo mandó celebrar a los judíos?",
+   "explicacion": "Debían celebrarlos todos los judíos del reino.",
+   "verificar": [
+    {
+     "ref": "9:22",
+     "contiene": [
+      "como días en que los judíos tuvieron paz de sus enemigos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La paz que tuvieron de sus enemigos",
+    "La coronación de la reina Ester",
+    "La salida de la tierra de Egipto",
+    "La subida al trono del rey Asuero"
+   ]
+  },
+  {
+   "id": "EST09-F09",
+   "dif": "facil",
+   "ref": "Est 9:22",
+   "pregunta": "¿Cómo mandó Mardoqueo que fueran los días de Purim?",
+   "explicacion": "Así lo escribió a los judíos.",
+   "verificar": [
+    {
+     "ref": "9:22",
+     "contiene": [
+      "que los hiciesen días de banquete y de gozo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De banquete y de gozo",
+    "De ayuno y de silencio",
+    "De reposo y de lectura",
+    "De ofrenda y de sacrificio"
+   ]
+  },
+  {
+   "id": "EST09-F10",
+   "dif": "facil",
+   "ref": "Est 9:22",
+   "pregunta": "¿A quiénes mandó Mardoqueo que se dieran dádivas en los días de Purim?",
+   "explicacion": "Los vecinos también recibían algo.",
+   "verificar": [
+    {
+     "ref": "9:22",
+     "contiene": [
+      "dádivas a los pobres"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "a los pobres",
+    "los pobres",
+    "pobres"
+   ],
+   "mostrar": "A los pobres"
+  },
+  {
+   "id": "EST09-F11",
+   "dif": "facil",
+   "ref": "Est 9:26",
+   "pregunta": "¿Por qué se llamaron Purim los días que celebraron los judíos?",
+   "explicacion": "El nombre viene de Pur.",
+   "verificar": [
+    {
+     "ref": "9:24",
+     "contiene": [
+      "había echado Pur"
+     ]
+    },
+    {
+     "ref": "9:26",
+     "contiene": [
+      "llamaron a estos días Purim, por el nombre Pur"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por la suerte que había echado Amán",
+    "Por la ciudad donde reposaron",
+    "Por el mes en que cayeron",
+    "Por un príncipe de Persia"
+   ]
+  },
+  {
+   "id": "EST09-F12",
+   "dif": "facil",
+   "ref": "Est 9:27",
+   "pregunta": "¿Cuántos días son los de Purim que los judíos se comprometieron a celebrar? (escribe el número)",
+   "explicacion": "Se comprometieron a no dejar de celebrarlos.",
+   "verificar": [
+    {
+     "ref": "9:27",
+     "contiene": [
+      "no dejarían de celebrar estos dos días"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "dos",
+    "2",
+    "dos dias",
+    "2 dias"
+   ],
+   "mostrar": "Dos"
+  },
+  {
+   "id": "EST09-F13",
+   "dif": "facil",
+   "ref": "Est 9:28",
+   "pregunta": "¿Cuántas generaciones recordarían los días de Purim, según lo establecido por los judíos?",
+   "explicacion": "También las familias, provincias y ciudades.",
+   "verificar": [
+    {
+     "ref": "9:28",
+     "contiene": [
+      "recordados y celebrados por todas las generaciones"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Todas",
+    "Tres",
+    "Siete",
+    "Diez"
+   ]
+  },
+  {
+   "id": "EST09-F14",
+   "dif": "facil",
+   "ref": "Est 9:32",
+   "pregunta": "¿Dónde se registró lo que mandó Ester acerca de Purim?",
+   "explicacion": "Su mandamiento confirmó las celebraciones.",
+   "verificar": [
+    {
+     "ref": "9:32",
+     "contiene": [
+      "esto fue registrado en un libro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En un libro",
+    "En tablas de piedra",
+    "En el muro del palacio",
+    "En una columna"
+   ]
+  },
+  {
+   "id": "EST09-D01",
+   "dif": "dificil",
+   "ref": "Est 9:2",
+   "pregunta": "¿Dónde se reunieron los judíos de las provincias para hacer frente a los que procuraban su mal?",
+   "explicacion": "Nadie los pudo resistir.",
+   "verificar": [
+    {
+     "ref": "9:2",
+     "contiene": [
+      "Los judíos se reunieron en sus ciudades"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En sus ciudades",
+    "En los montes",
+    "En el palacio real",
+    "En los caminos"
+   ]
+  },
+  {
+   "id": "EST09-D02",
+   "dif": "dificil",
+   "ref": "Est 9:3",
+   "pregunta": "¿Quién inspiraba temor a los príncipes, sátrapas y capitanes que apoyaban a los judíos?",
+   "explicacion": "También los oficiales del rey los apoyaban.",
+   "verificar": [
+    {
+     "ref": "9:3",
+     "contiene": [
+      "apoyaban a los judíos; porque el temor de Mardoqueo había caído sobre ellos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Mardoqueo",
+    "Harbona",
+    "La reina Ester",
+    "El rey Asuero"
+   ]
+  },
+  {
+   "id": "EST09-D03",
+   "dif": "dificil",
+   "ref": "Est 9:9-10",
+   "pregunta": "¿Cuál de estos hombres era hijo de Amán?",
+   "explicacion": "Su nombre aparece en una lista de hermanos.",
+   "verificar": [
+    {
+     "ref": "9:9-10",
+     "contiene": [
+      "Parmasta, Arisai, Aridai y Vaizata",
+      "hijos de Amán hijo de Hamedata"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Vaizata",
+    "Hatac",
+    "Teres",
+    "Memucán"
+   ]
+  },
+  {
+   "id": "EST09-D04",
+   "dif": "dificil",
+   "ref": "Est 9:13",
+   "pregunta": "¿Qué pidió Ester al rey Asuero para los judíos de Susa tras el primer día de lucha?",
+   "explicacion": "El rey mandó que se hiciese así.",
+   "verificar": [
+    {
+     "ref": "9:13",
+     "contiene": [
+      "concédase también mañana a los judíos en Susa, que hagan conforme a la ley de hoy"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hacer lo mismo al día siguiente",
+    "Salir de la ciudad al amanecer",
+    "Repartirse las casas vacías",
+    "Recibir guardias del palacio"
+   ]
+  },
+  {
+   "id": "EST09-D05",
+   "dif": "dificil",
+   "ref": "Est 9:18",
+   "pregunta": "¿Qué día del mes reposaron los judíos de Susa tras defenderse de sus enemigos?",
+   "explicacion": "Se habían juntado los dos días anteriores.",
+   "verificar": [
+    {
+     "ref": "9:18",
+     "contiene": [
+      "el quince del mismo reposaron"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El quince",
+    "El trece",
+    "El catorce",
+    "El dieciséis"
+   ]
+  },
+  {
+   "id": "EST09-D06",
+   "dif": "dificil",
+   "ref": "Est 9:19",
+   "pregunta": "¿Cómo eran las villas donde habitaban los judíos aldeanos en tiempos de Ester?",
+   "explicacion": "Tenían su propio día de regocijo.",
+   "verificar": [
+    {
+     "ref": "9:19",
+     "contiene": [
+      "los judíos aldeanos que habitan en las villas sin muro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sin muro",
+    "Sin pozo",
+    "Con torres",
+    "Con dos puertas"
+   ]
+  },
+  {
+   "id": "EST09-D07",
+   "dif": "dificil",
+   "ref": "Est 9:20",
+   "pregunta": "¿A qué judíos envió Mardoqueo las cartas sobre los días de Purim?",
+   "explicacion": "Vivían en todas las provincias del rey Asuero.",
+   "verificar": [
+    {
+     "ref": "9:20",
+     "contiene": [
+      "a todos los judíos que estaban en todas las provincias del rey Asuero, cercanos y distantes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los cercanos y distantes",
+    "Solo a los que vivían en Susa",
+    "Solo a los ancianos y jefes",
+    "A los que habían luchado"
+   ]
+  },
+  {
+   "id": "EST09-D08",
+   "dif": "dificil",
+   "ref": "Est 9:22",
+   "pregunta": "¿En qué se les cambió el luto a los judíos, según escribió Mardoqueo?",
+   "explicacion": "Lo escribió al hablar del mes de la celebración.",
+   "verificar": [
+    {
+     "ref": "9:22",
+     "contiene": [
+      "de luto en día bueno"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En día bueno",
+    "En año de gracia",
+    "En noche de canto",
+    "En tiempo de siega"
+   ]
+  },
+  {
+   "id": "EST09-D09",
+   "dif": "dificil",
+   "ref": "Est 9:25",
+   "pregunta": "¿Cómo ordenó el rey Asuero que el designio de Amán recayera sobre su propia cabeza?",
+   "explicacion": "Ester había venido a su presencia.",
+   "verificar": [
+    {
+     "ref": "9:25",
+     "contiene": [
+      "él ordenó por carta que el perverso designio"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por carta",
+    "De viva voz",
+    "Por un pregón",
+    "Con una señal"
+   ]
+  },
+  {
+   "id": "EST09-D10",
+   "dif": "dificil",
+   "ref": "Est 9:27",
+   "pregunta": "¿Por quiénes se comprometieron los judíos a celebrar Purim, además de por sí y su descendencia?",
+   "explicacion": "Lo harían conforme a lo escrito.",
+   "verificar": [
+    {
+     "ref": "9:27",
+     "contiene": [
+      "sobre su descendencia y sobre todos los allegados a ellos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por todos sus allegados",
+    "Por todos sus siervos",
+    "Por los reyes de Persia",
+    "Por los pueblos vencidos"
+   ]
+  },
+  {
+   "id": "EST09-D11",
+   "dif": "dificil",
+   "ref": "Est 9:29",
+   "pregunta": "¿Qué dos personas suscribieron la segunda carta referente a Purim?",
+   "explicacion": "Lo hicieron con plena autoridad.",
+   "verificar": [
+    {
+     "ref": "9:29",
+     "contiene": [
+      "la reina Ester hija de Abihail, y Mardoqueo el judío, suscribieron con plena autoridad esta segunda carta"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ester mardoqueo",
+    "ester y mardoqueo",
+    "la reina ester y mardoqueo",
+    "la reina ester y mardoqueo el judio"
+   ],
+   "mostrar": "Ester y Mardoqueo",
+   "conjunto": true
+  },
+  {
+   "id": "EST09-D12",
+   "dif": "dificil",
+   "ref": "Est 9:30",
+   "pregunta": "¿Con qué palabras se enviaron las cartas que confirmaban los días de Purim?",
+   "explicacion": "Llegaron a todas las provincias del rey Asuero.",
+   "verificar": [
+    {
+     "ref": "9:30",
+     "contiene": [
+      "con palabras de paz y de verdad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De paz y de verdad",
+    "De gozo y de gracia",
+    "De honra y de gloria",
+    "De ley y de justicia"
+   ]
+  },
+  {
+   "id": "EST09-D13",
+   "dif": "dificil",
+   "ref": "Est 9:31",
+   "pregunta": "Además del fin de los ayunos, ¿qué otro fin conmemoraban los judíos en Purim?",
+   "explicacion": "Lo habían tomado sobre sí y sobre su descendencia.",
+   "verificar": [
+    {
+     "ref": "9:31",
+     "contiene": [
+      "para conmemorar el fin de los ayunos y de su clamor"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El de su clamor",
+    "El de su viaje",
+    "El de sus deudas",
+    "El de su ejército"
+   ]
+  }
+ ]
+}

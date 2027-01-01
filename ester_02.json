@@ -1,0 +1,669 @@
+{
+ "libro": "Ester",
+ "nivel": "Ester 2",
+ "titulo": "Ester y Mardoqueo",
+ "capitulos": [
+  2
+ ],
+ "preguntas": [
+  {
+   "id": "EST02-F01",
+   "dif": "facil",
+   "ref": "Est 2:5",
+   "pregunta": "¿De qué linaje era Mardoqueo?",
+   "explicacion": "Vivía en Susa, residencia real.",
+   "verificar": [
+    {
+     "ref": "2:5",
+     "contiene": [
+      "hijo de Cis, del linaje de Benjamín"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "benjamin",
+    "de benjamin",
+    "el de benjamin",
+    "del linaje de benjamin",
+    "linaje de benjamin"
+   ],
+   "mostrar": "De Benjamín"
+  },
+  {
+   "id": "EST02-F02",
+   "dif": "facil",
+   "ref": "Est 2:6",
+   "pregunta": "¿Qué rey hizo transportar de Jerusalén a los cautivos entre los que se nombra a Mardoqueo?",
+   "explicacion": "Era rey de Babilonia.",
+   "verificar": [
+    {
+     "ref": "2:6",
+     "contiene": [
+      "a quien hizo transportar Nabucodonosor rey de Babilonia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Nabucodonosor",
+    "Senaquerib",
+    "Salmanasar",
+    "Faraón Necao"
+   ]
+  },
+  {
+   "id": "EST02-F03",
+   "dif": "facil",
+   "ref": "Est 2:7",
+   "pregunta": "¿Qué otro nombre tenía Ester?",
+   "explicacion": "Mardoqueo la había criado.",
+   "verificar": [
+    {
+     "ref": "2:7",
+     "contiene": [
+      "había criado a Hadasa, es decir, Ester"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "hadasa",
+    "hadassa",
+    "adasa"
+   ],
+   "mostrar": "Hadasa"
+  },
+  {
+   "id": "EST02-F04",
+   "dif": "facil",
+   "ref": "Est 2:7",
+   "pregunta": "¿Por qué había criado Mardoqueo a Ester?",
+   "explicacion": "La tomó como hija suya.",
+   "verificar": [
+    {
+     "ref": "2:7",
+     "contiene": [
+      "porque era huérfana"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque era huérfana",
+    "Porque era cautiva",
+    "Porque estaba enferma",
+    "Porque él no tenía hijos"
+   ]
+  },
+  {
+   "id": "EST02-F05",
+   "dif": "facil",
+   "ref": "Est 2:7",
+   "pregunta": "¿Qué parentesco tenía el padre de Ester con Mardoqueo?",
+   "explicacion": "Ester y Mardoqueo eran de la misma familia.",
+   "verificar": [
+    {
+     "ref": "2:7",
+     "contiene": [
+      "Ester, hija de su tío"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Era su tío",
+    "Era su hermano",
+    "Era su abuelo",
+    "Era su suegro"
+   ]
+  },
+  {
+   "id": "EST02-F06",
+   "dif": "facil",
+   "ref": "Est 2:8",
+   "pregunta": "¿Qué eunuco del rey cuidaba de las doncellas llevadas a Susa?",
+   "explicacion": "También Ester quedó a su cuidado.",
+   "verificar": [
+    {
+     "ref": "2:8",
+     "contiene": [
+      "a cargo de Hegai, Ester también fue llevada"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hegai",
+    "Harbona",
+    "Zetar",
+    "Aspenaz"
+   ]
+  },
+  {
+   "id": "EST02-F07",
+   "dif": "facil",
+   "ref": "Est 2:9",
+   "pregunta": "¿Cuántas doncellas especiales de la casa del rey le dieron a Ester?",
+   "explicacion": "Ester había hallado gracia ante el guarda de las mujeres.",
+   "verificar": [
+    {
+     "ref": "2:9",
+     "contiene": [
+      "le dio también siete doncellas especiales de la casa del rey"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "siete",
+    "7",
+    "siete doncellas",
+    "7 doncellas"
+   ],
+   "mostrar": "Siete"
+  },
+  {
+   "id": "EST02-F08",
+   "dif": "facil",
+   "ref": "Est 2:10",
+   "pregunta": "¿Qué no declaró Ester, por mandato de Mardoqueo?",
+   "explicacion": "Ella obedeció a quien la había criado.",
+   "verificar": [
+    {
+     "ref": "2:10",
+     "contiene": [
+      "Ester no declaró cuál era su pueblo ni su parentela"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su pueblo ni su parentela",
+    "Su edad ni su salud",
+    "Su tristeza ni su temor",
+    "Su deseo ni su voto"
+   ]
+  },
+  {
+   "id": "EST02-F09",
+   "dif": "facil",
+   "ref": "Est 2:11",
+   "pregunta": "¿Qué quería saber Mardoqueo en sus paseos de cada día?",
+   "explicacion": "También quería saber cómo la trataban.",
+   "verificar": [
+    {
+     "ref": "2:11",
+     "contiene": [
+      "para saber cómo le iba a Ester"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cómo le iba a Ester",
+    "Cuándo saldría el rey",
+    "Quién llegaba a Susa",
+    "Qué tramaban los príncipes"
+   ]
+  },
+  {
+   "id": "EST02-F10",
+   "dif": "facil",
+   "ref": "Est 2:12",
+   "pregunta": "¿Cuántos meses se preparaban las doncellas antes de ser presentadas al rey Asuero?",
+   "explicacion": "Así lo establecía la ley.",
+   "verificar": [
+    {
+     "ref": "2:12",
+     "contiene": [
+      "después de haber estado doce meses conforme a la ley"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "doce",
+    "12",
+    "doce meses",
+    "12 meses"
+   ],
+   "mostrar": "Doce"
+  },
+  {
+   "id": "EST02-F11",
+   "dif": "facil",
+   "ref": "Est 2:17",
+   "pregunta": "¿Qué puso el rey Asuero en la cabeza de Ester?",
+   "explicacion": "La hizo reina en lugar de Vasti.",
+   "verificar": [
+    {
+     "ref": "2:17",
+     "contiene": [
+      "puso la corona real en su cabeza"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "la corona real",
+    "corona real",
+    "corona",
+    "la corona",
+    "una corona",
+    "una corona real"
+   ],
+   "mostrar": "La corona real"
+  },
+  {
+   "id": "EST02-F12",
+   "dif": "facil",
+   "ref": "Est 2:18",
+   "pregunta": "¿Qué hizo el rey Asuero con los tributos de las provincias cuando Ester fue hecha reina?",
+   "explicacion": "También dio mercedes.",
+   "verificar": [
+    {
+     "ref": "2:18",
+     "contiene": [
+      "disminuyó tributos a las provincias"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los disminuyó",
+    "Los duplicó",
+    "Los dio a Ester",
+    "Los repartió en Susa"
+   ]
+  },
+  {
+   "id": "EST02-F13",
+   "dif": "facil",
+   "ref": "Est 2:21",
+   "pregunta": "¿Dónde estaba sentado Mardoqueo cuando se enojaron Bigtán y Teres?",
+   "explicacion": "Eran dos eunucos del rey.",
+   "verificar": [
+    {
+     "ref": "2:21",
+     "contiene": [
+      "estando Mardoqueo sentado a la puerta del rey"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A la puerta del rey",
+    "Junto al pozo del huerto",
+    "En la plaza de la ciudad",
+    "Al pie del trono real"
+   ]
+  },
+  {
+   "id": "EST02-F14",
+   "dif": "facil",
+   "ref": "Est 2:21",
+   "pregunta": "¿Qué procuraban hacer Bigtán y Teres?",
+   "explicacion": "Eran dos eunucos que se habían enojado.",
+   "verificar": [
+    {
+     "ref": "2:21",
+     "contiene": [
+      "procuraban poner mano en el rey Asuero"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Poner mano en el rey Asuero",
+    "Robar los tesoros de Susa",
+    "Huir a la tierra de Judá",
+    "Echar a Ester del palacio"
+   ]
+  },
+  {
+   "id": "EST02-F15",
+   "dif": "facil",
+   "ref": "Est 2:22",
+   "pregunta": "¿A quién denunció Mardoqueo lo que entendió de Bigtán y Teres?",
+   "explicacion": "El aviso llegó después al rey.",
+   "verificar": [
+    {
+     "ref": "2:22",
+     "contiene": [
+      "lo denunció a la reina Ester"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ester",
+    "a ester",
+    "la reina ester",
+    "a la reina ester",
+    "la reina",
+    "a la reina"
+   ],
+   "mostrar": "A la reina Ester"
+  },
+  {
+   "id": "EST02-D01",
+   "dif": "dificil",
+   "ref": "Est 2:2",
+   "pregunta": "¿Quiénes propusieron al rey Asuero que se buscasen doncellas por todas las provincias?",
+   "explicacion": "Al rey le agradó la propuesta.",
+   "verificar": [
+    {
+     "ref": "2:2",
+     "contiene": [
+      "dijeron los criados del rey, sus cortesanos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sus criados y cortesanos",
+    "Sus sabios y escribanos",
+    "Sus capitanes y gobernadores",
+    "Sus hijos y hermanos"
+   ]
+  },
+  {
+   "id": "EST02-D02",
+   "dif": "dificil",
+   "ref": "Est 2:5",
+   "pregunta": "¿Cómo se llamaba el padre de Mardoqueo?",
+   "explicacion": "El texto nombra también a otros antepasados suyos.",
+   "verificar": [
+    {
+     "ref": "2:5",
+     "contiene": [
+      "cuyo nombre era Mardoqueo hijo de Jair"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jair"
+   ],
+   "mostrar": "Jair"
+  },
+  {
+   "id": "EST02-D03",
+   "dif": "dificil",
+   "ref": "Est 2:6",
+   "pregunta": "¿Con qué rey de Judá fueron llevados los cautivos entre los que se nombra a Mardoqueo?",
+   "explicacion": "Salieron de Jerusalén.",
+   "verificar": [
+    {
+     "ref": "2:6",
+     "contiene": [
+      "con los cautivos que fueron llevados con Jeconías rey de Judá"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Jeconías",
+    "Ezequías",
+    "Josías",
+    "Sedequías"
+   ]
+  },
+  {
+   "id": "EST02-D04",
+   "dif": "dificil",
+   "ref": "Est 2:9",
+   "pregunta": "¿Qué hizo dar prontamente a Ester el guarda de las mujeres?",
+   "explicacion": "La joven había hallado gracia delante de él.",
+   "verificar": [
+    {
+     "ref": "2:9",
+     "contiene": [
+      "hizo darle prontamente atavíos y alimentos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Atavíos y alimentos",
+    "Oro y piedras preciosas",
+    "Lino y púrpura",
+    "Casa y heredad"
+   ]
+  },
+  {
+   "id": "EST02-D05",
+   "dif": "dificil",
+   "ref": "Est 2:11",
+   "pregunta": "¿Por dónde se paseaba Mardoqueo cada día?",
+   "explicacion": "Lo hacía por Ester, a quien había criado.",
+   "verificar": [
+    {
+     "ref": "2:11",
+     "contiene": [
+      "Mardoqueo se paseaba delante del patio de la casa de las mujeres"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Delante del patio de la casa de las mujeres",
+    "Delante del huerto de la casa del rey",
+    "Alrededor del muro de la ciudad de Susa",
+    "Junto a la casa de los tesoros del rey"
+   ]
+  },
+  {
+   "id": "EST02-D06",
+   "dif": "dificil",
+   "ref": "Est 2:12",
+   "pregunta": "¿De qué era el óleo con que se preparaban las doncellas llevadas a Susa?",
+   "explicacion": "Lo usaban durante seis meses.",
+   "verificar": [
+    {
+     "ref": "2:12",
+     "contiene": [
+      "seis meses con óleo de mirra"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "mirra",
+    "de mirra",
+    "la mirra"
+   ],
+   "mostrar": "De mirra"
+  },
+  {
+   "id": "EST02-D07",
+   "dif": "dificil",
+   "ref": "Est 2:12",
+   "pregunta": "¿Qué usaban en su preparación las doncellas llevadas a Susa, además del óleo?",
+   "explicacion": "Se usaban durante la otra mitad del tiempo.",
+   "verificar": [
+    {
+     "ref": "2:12",
+     "contiene": [
+      "seis meses con perfumes aromáticos y afeites de mujeres"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Perfumes aromáticos y afeites",
+    "Leche de cabras y miel",
+    "Agua de rosas y sal",
+    "Vino mezclado y especias"
+   ]
+  },
+  {
+   "id": "EST02-D08",
+   "dif": "dificil",
+   "ref": "Est 2:15",
+   "pregunta": "¿Cómo se llamaba el padre de Ester?",
+   "explicacion": "Mardoqueo había tomado a Ester por hija.",
+   "verificar": [
+    {
+     "ref": "2:15",
+     "contiene": [
+      "Ester, hija de Abihail"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "abihail",
+    "abijail",
+    "abihail"
+   ],
+   "mostrar": "Abihail"
+  },
+  {
+   "id": "EST02-D09",
+   "dif": "dificil",
+   "ref": "Est 2:15",
+   "pregunta": "¿Qué procuró Ester cuando le llegó el tiempo de ser presentada al rey Asuero?",
+   "explicacion": "Ester ganaba el favor de quienes la veían.",
+   "verificar": [
+    {
+     "ref": "2:15",
+     "contiene": [
+      "ninguna cosa procuró sino lo que dijo Hegai eunuco del rey, guarda de las mujeres"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Solo lo que dijo el guarda de las mujeres",
+    "Solo lo que le aconsejó Mardoqueo",
+    "Solo lo que había usado la reina Vasti",
+    "Solo lo que trajo de la casa de su padre"
+   ]
+  },
+  {
+   "id": "EST02-D10",
+   "dif": "dificil",
+   "ref": "Est 2:16",
+   "pregunta": "¿Cómo se llama el mes décimo, en el que Ester fue llevada al rey Asuero?",
+   "explicacion": "Fue llevada a la casa real.",
+   "verificar": [
+    {
+     "ref": "2:16",
+     "contiene": [
+      "en el mes décimo, que es el mes de Tebet"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tebet",
+    "tebeth",
+    "mes de tebet",
+    "el mes de tebet"
+   ],
+   "mostrar": "Tebet"
+  },
+  {
+   "id": "EST02-D11",
+   "dif": "dificil",
+   "ref": "Est 2:16",
+   "pregunta": "¿En qué año del reinado de Asuero fue llevada Ester a la casa real?",
+   "explicacion": "Ocurrió en el mes décimo.",
+   "verificar": [
+    {
+     "ref": "2:16",
+     "contiene": [
+      "en el año séptimo de su reinado"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "septimo",
+    "el septimo",
+    "en el septimo",
+    "ano septimo",
+    "el ano septimo",
+    "en el ano septimo",
+    "septimo ano",
+    "el septimo ano",
+    "en el septimo ano",
+    "7",
+    "siete",
+    "ano 7",
+    "ano siete",
+    "el ano siete",
+    "el ano 7"
+   ],
+   "mostrar": "En el año séptimo"
+  },
+  {
+   "id": "EST02-D12",
+   "dif": "dificil",
+   "ref": "Est 2:17",
+   "pregunta": "¿Qué halló Ester delante del rey Asuero más que las demás doncellas?",
+   "explicacion": "El rey la amó más que a las otras.",
+   "verificar": [
+    {
+     "ref": "2:17",
+     "contiene": [
+      "halló ella gracia y benevolencia delante de él"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Gracia y benevolencia",
+    "Honra y riquezas",
+    "Paz y descanso",
+    "Justicia y amparo"
+   ]
+  },
+  {
+   "id": "EST02-D13",
+   "dif": "dificil",
+   "ref": "Est 2:21",
+   "pregunta": "¿A qué guardia pertenecían los eunucos Bigtán y Teres?",
+   "explicacion": "Servían al rey Asuero.",
+   "verificar": [
+    {
+     "ref": "2:21",
+     "contiene": [
+      "dos eunucos del rey, de la guardia de la puerta"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A la de la puerta",
+    "A la del tesoro",
+    "A la del huerto",
+    "A la de la cárcel"
+   ]
+  },
+  {
+   "id": "EST02-D14",
+   "dif": "dificil",
+   "ref": "Est 2:23",
+   "pregunta": "¿Dónde fue escrito el caso de Bigtán y Teres?",
+   "explicacion": "Antes se había investigado el asunto.",
+   "verificar": [
+    {
+     "ref": "2:23",
+     "contiene": [
+      "fue escrito el caso en el libro de las crónicas del rey"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el libro de las crónicas del rey",
+    "En el libro de la ley de los medos",
+    "En una columna del palacio real",
+    "En una tabla de bronce del templo"
+   ]
+  }
+ ]
+}

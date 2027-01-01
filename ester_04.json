@@ -1,0 +1,554 @@
+{
+ "libro": "Ester",
+ "nivel": "Ester 4",
+ "titulo": "Mensajes entre Mardoqueo y Ester",
+ "capitulos": [
+  4
+ ],
+ "preguntas": [
+  {
+   "id": "EST04-F01",
+   "dif": "facil",
+   "ref": "Est 4:1",
+   "pregunta": "¿Qué hizo Mardoqueo con sus vestidos al saber lo que se había decretado contra los judíos?",
+   "explicacion": "Después salió por la ciudad clamando.",
+   "verificar": [
+    {
+     "ref": "4:1",
+     "contiene": [
+      "rasgó sus vestidos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "los rasgo",
+    "rasgo sus vestidos",
+    "rasgo",
+    "rasgarlos",
+    "rasgarselos",
+    "se los rasgo",
+    "rasgar",
+    "rasgar sus vestidos"
+   ],
+   "mostrar": "Los rasgó"
+  },
+  {
+   "id": "EST04-F02",
+   "dif": "facil",
+   "ref": "Est 4:1",
+   "pregunta": "¿De qué dos cosas se vistió Mardoqueo en señal de duelo por su pueblo?",
+   "explicacion": "Así se fue por la ciudad, clamando con amargura.",
+   "verificar": [
+    {
+     "ref": "4:1",
+     "contiene": [
+      "se vistió de cilicio y de ceniza"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cilicio ceniza",
+    "cilicio y ceniza",
+    "de cilicio y de ceniza",
+    "de cilicio y ceniza",
+    "cilicio y de ceniza"
+   ],
+   "mostrar": "De cilicio y de ceniza",
+   "conjunto": true
+  },
+  {
+   "id": "EST04-F03",
+   "dif": "facil",
+   "ref": "Est 4:2",
+   "pregunta": "¿Hasta dónde llegó Mardoqueo cuando iba clamando por la ciudad?",
+   "explicacion": "No era lícito pasar adentro vestido como iba.",
+   "verificar": [
+    {
+     "ref": "4:2",
+     "contiene": [
+      "Y vino hasta delante de la puerta del rey"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hasta delante de la puerta del rey",
+    "Hasta el patio interior del rey",
+    "Hasta la casa de Amán",
+    "Hasta el aposento de Ester"
+   ]
+  },
+  {
+   "id": "EST04-F04",
+   "dif": "facil",
+   "ref": "Est 4:4",
+   "pregunta": "¿Qué envió la reina Ester a Mardoqueo cuando supo cómo estaba?",
+   "explicacion": "La reina había sentido gran dolor.",
+   "verificar": [
+    {
+     "ref": "4:4",
+     "contiene": [
+      "envió vestidos para hacer vestir a Mardoqueo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "vestidos",
+    "unos vestidos",
+    "ropa",
+    "ropas",
+    "vestido",
+    "un vestido"
+   ],
+   "mostrar": "Vestidos"
+  },
+  {
+   "id": "EST04-F05",
+   "dif": "facil",
+   "ref": "Est 4:5",
+   "pregunta": "¿Cómo se llamaba el eunuco que llevaba los mensajes entre Ester y Mardoqueo?",
+   "explicacion": "El rey lo había puesto al servicio de Ester.",
+   "verificar": [
+    {
+     "ref": "4:5",
+     "contiene": [
+      "Entonces Ester llamó a Hatac, uno de los eunucos del rey"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "hatac"
+   ],
+   "mostrar": "Hatac"
+  },
+  {
+   "id": "EST04-F06",
+   "dif": "facil",
+   "ref": "Est 4:8",
+   "pregunta": "¿Qué entregó Mardoqueo al enviado de Ester para que se lo mostrase a ella?",
+   "explicacion": "El documento había sido dado en Susa.",
+   "verificar": [
+    {
+     "ref": "4:8",
+     "contiene": [
+      "Le dio también la copia del decreto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La copia del decreto",
+    "El anillo del rey",
+    "Una carta de Amán",
+    "El libro de las crónicas"
+   ]
+  },
+  {
+   "id": "EST04-F07",
+   "dif": "facil",
+   "ref": "Est 4:8",
+   "pregunta": "¿Para qué debía ir Ester ante el rey, según el encargo de Mardoqueo?",
+   "explicacion": "El encargo le llegó por medio de un eunuco.",
+   "verificar": [
+    {
+     "ref": "4:8",
+     "contiene": [
+      "interceder delante de él por su pueblo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para interceder por su pueblo",
+    "Para pedir la muerte de Amán",
+    "Para avisarle de un complot",
+    "Para renunciar a la corona"
+   ]
+  },
+  {
+   "id": "EST04-F08",
+   "dif": "facil",
+   "ref": "Est 4:11",
+   "pregunta": "¿Qué debía extender el rey para que viviera quien entraba a verlo sin ser llamado?",
+   "explicacion": "Ester recordó esta ley a Mardoqueo.",
+   "verificar": [
+    {
+     "ref": "4:11",
+     "contiene": [
+      "salvo aquel a quien el rey extendiere el cetro de oro"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "el cetro de oro",
+    "cetro de oro",
+    "el cetro",
+    "cetro",
+    "su cetro",
+    "su cetro de oro"
+   ],
+   "mostrar": "El cetro de oro"
+  },
+  {
+   "id": "EST04-F09",
+   "dif": "facil",
+   "ref": "Est 4:16",
+   "pregunta": "¿Cuántos días debían ayunar los judíos por Ester, según pidió ella a Mardoqueo?",
+   "explicacion": "No debían comer ni beber, ni de noche ni de día.",
+   "verificar": [
+    {
+     "ref": "4:16",
+     "contiene": [
+      "no comáis ni bebáis en tres días, noche y día"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tres",
+    "3",
+    "tres dias",
+    "3 dias"
+   ],
+   "mostrar": "Tres días"
+  },
+  {
+   "id": "EST04-F10",
+   "dif": "facil",
+   "ref": "Est 4:16",
+   "pregunta": "¿Con qué palabras terminó Ester su último mensaje a Mardoqueo?",
+   "explicacion": "Estaba decidida a entrar a ver al rey.",
+   "verificar": [
+    {
+     "ref": "4:16",
+     "contiene": [
+      "y si perezco, que perezca"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "«Si perezco, que perezca»",
+    "«El rey me oirá»",
+    "«Ruega tú por el rey»",
+    "«No temas a Amán»"
+   ]
+  },
+  {
+   "id": "EST04-F11",
+   "dif": "facil",
+   "ref": "Est 4:17",
+   "pregunta": "¿Qué hizo Mardoqueo al recibir el último mensaje de Ester?",
+   "explicacion": "Antes había sido él quien le hacía el encargo a ella.",
+   "verificar": [
+    {
+     "ref": "4:17",
+     "contiene": [
+      "hizo conforme a todo lo que le mandó Ester"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Todo lo que ella le mandó",
+    "Fue él mismo a ver al rey",
+    "Le envió otra advertencia",
+    "Salió a hablar con Amán"
+   ]
+  },
+  {
+   "id": "EST04-D01",
+   "dif": "dificil",
+   "ref": "Est 4:3",
+   "pregunta": "¿Qué hubo entre los judíos en cada provincia adonde llegaba el decreto del rey contra ellos?",
+   "explicacion": "La noticia alcanzó a todas las provincias.",
+   "verificar": [
+    {
+     "ref": "4:3",
+     "contiene": [
+      "tenían los judíos gran luto, ayuno, lloro y lamentación"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Gran luto, ayuno y lloro",
+    "Gran huida a los montes",
+    "Reuniones para tomar armas",
+    "Ofrendas de plata para el rey"
+   ]
+  },
+  {
+   "id": "EST04-D02",
+   "dif": "dificil",
+   "ref": "Est 4:4",
+   "pregunta": "¿Quiénes contaron a la reina Ester cómo estaba Mardoqueo?",
+   "explicacion": "Al oírlos, la reina tuvo gran dolor.",
+   "verificar": [
+    {
+     "ref": "4:4",
+     "contiene": [
+      "vinieron las doncellas de Ester, y sus eunucos, y se lo dijeron"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sus doncellas y sus eunucos",
+    "Los príncipes y los sabios",
+    "Los guardas de la puerta",
+    "Los ancianos de los judíos"
+   ]
+  },
+  {
+   "id": "EST04-D03",
+   "dif": "dificil",
+   "ref": "Est 4:4",
+   "pregunta": "¿Qué hizo Mardoqueo con lo que la reina Ester le envió cuando supo cómo estaba?",
+   "explicacion": "Ella mandó entonces a un eunuco a hablar con él.",
+   "verificar": [
+    {
+     "ref": "4:4",
+     "contiene": [
+      "mas él no los aceptó"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No lo aceptó",
+    "Lo repartió entre los pobres",
+    "Lo guardó en su casa",
+    "Lo llevó a la puerta del rey"
+   ]
+  },
+  {
+   "id": "EST04-D04",
+   "dif": "dificil",
+   "ref": "Est 4:5",
+   "pregunta": "¿Qué orden dio Ester al eunuco la primera vez que lo mandó a Mardoqueo?",
+   "explicacion": "La reina quería conocer la causa.",
+   "verificar": [
+    {
+     "ref": "4:5",
+     "contiene": [
+      "con orden de saber qué sucedía, y por qué estaba así"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Saber qué sucedía y por qué estaba así",
+    "Traerlo en secreto a su aposento",
+    "Pedirle que se marchara de la ciudad",
+    "Prometerle la ayuda del rey"
+   ]
+  },
+  {
+   "id": "EST04-D05",
+   "dif": "dificil",
+   "ref": "Est 4:6",
+   "pregunta": "¿Dónde habló con Mardoqueo el eunuco enviado por Ester?",
+   "explicacion": "Era un lugar situado delante de la puerta del rey.",
+   "verificar": [
+    {
+     "ref": "4:6",
+     "contiene": [
+      "a la plaza de la ciudad, que estaba delante de la puerta del rey"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En la plaza de la ciudad",
+    "En la casa de Mardoqueo",
+    "En el patio interior",
+    "En la casa de las mujeres"
+   ]
+  },
+  {
+   "id": "EST04-D06",
+   "dif": "dificil",
+   "ref": "Est 4:7",
+   "pregunta": "Además de lo que le había acontecido, ¿de qué dio noticia Mardoqueo al enviado de Ester?",
+   "explicacion": "Amán la había ofrecido a cambio de destruir a los judíos.",
+   "verificar": [
+    {
+     "ref": "4:7",
+     "contiene": [
+      "le dio noticia de la plata que Amán había dicho que pesaría"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De la plata ofrecida por Amán",
+    "Del lugar donde se escondía",
+    "De la respuesta de las provincias",
+    "De los nombres de los escribanos"
+   ]
+  },
+  {
+   "id": "EST04-D07",
+   "dif": "dificil",
+   "ref": "Est 4:11",
+   "pregunta": "¿Cuántos días hacía que Ester no era llamada para ver al rey, según dijo a Mardoqueo?",
+   "explicacion": "Lo dijo al explicarle el peligro de presentarse.",
+   "verificar": [
+    {
+     "ref": "4:11",
+     "contiene": [
+      "no he sido llamada para ver al rey estos treinta días"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "treinta",
+    "30",
+    "treinta dias",
+    "30 dias"
+   ],
+   "mostrar": "Treinta días"
+  },
+  {
+   "id": "EST04-D08",
+   "dif": "dificil",
+   "ref": "Est 4:13",
+   "pregunta": "¿Qué advirtió Mardoqueo a Ester acerca de estar en la casa del rey?",
+   "explicacion": "Fue su respuesta al oír los reparos de ella.",
+   "verificar": [
+    {
+     "ref": "4:13",
+     "contiene": [
+      "No pienses que escaparás en la casa del rey más que cualquier otro judío"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que no escaparía más que otro judío",
+    "Que Amán la tenía vigilada allí",
+    "Que el rey la echaría pronto de allí",
+    "Que otra reina ocuparía su lugar"
+   ]
+  },
+  {
+   "id": "EST04-D09",
+   "dif": "dificil",
+   "ref": "Est 4:14",
+   "pregunta": "¿Qué vendría de otra parte para los judíos si Ester callaba, según Mardoqueo?",
+   "explicacion": "Mardoqueo la apremiaba a no callar en aquel tiempo.",
+   "verificar": [
+    {
+     "ref": "4:14",
+     "contiene": [
+      "respiro y liberación vendrá de alguna otra parte para los judíos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Respiro y liberación",
+    "Hambre y espada",
+    "Plata y vestidos",
+    "Cartas y mensajeros"
+   ]
+  },
+  {
+   "id": "EST04-D10",
+   "dif": "dificil",
+   "ref": "Est 4:14",
+   "pregunta": "¿Quiénes perecerían si Ester callaba, según le mandó decir Mardoqueo?",
+   "explicacion": "Se lo dijo para animarla a hablar.",
+   "verificar": [
+    {
+     "ref": "4:14",
+     "contiene": [
+      "mas tú y la casa de tu padre pereceréis"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ella y la casa de su padre",
+    "Ella y sus doncellas",
+    "Mardoqueo y sus hijos",
+    "El rey y toda su casa"
+   ]
+  },
+  {
+   "id": "EST04-D11",
+   "dif": "dificil",
+   "ref": "Est 4:14",
+   "pregunta": "¿Para qué había llegado quizá Ester al reino, según dijo Mardoqueo?",
+   "explicacion": "Se lo planteó en forma de pregunta.",
+   "verificar": [
+    {
+     "ref": "4:14",
+     "contiene": [
+      "¿Y quién sabe si para esta hora has llegado al reino?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para aquella hora",
+    "Para dar un heredero al rey",
+    "Para ocupar la silla de Amán",
+    "Para enseñar la ley al rey"
+   ]
+  },
+  {
+   "id": "EST04-D12",
+   "dif": "dificil",
+   "ref": "Est 4:16",
+   "pregunta": "¿A quiénes debía reunir Mardoqueo para ayunar, según le pidió Ester?",
+   "explicacion": "Ester pidió que ayunasen por ella.",
+   "verificar": [
+    {
+     "ref": "4:16",
+     "contiene": [
+      "reúne a todos los judíos que se hallan en Susa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los judíos que estaban en Susa",
+    "A los judíos de las provincias",
+    "A los ancianos de los judíos",
+    "A los judíos que servían al rey"
+   ]
+  },
+  {
+   "id": "EST04-D13",
+   "dif": "dificil",
+   "ref": "Est 4:16",
+   "pregunta": "¿Quiénes ayunarían junto a la reina Ester, según prometió ella a Mardoqueo?",
+   "explicacion": "Ester haría lo mismo que pedía a los demás.",
+   "verificar": [
+    {
+     "ref": "4:16",
+     "contiene": [
+      "yo también con mis doncellas ayunaré igualmente"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sus doncellas",
+    "doncellas",
+    "las doncellas",
+    "con sus doncellas",
+    "las doncellas de ester"
+   ],
+   "mostrar": "Sus doncellas"
+  }
+ ]
+}

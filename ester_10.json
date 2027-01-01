@@ -1,0 +1,240 @@
+{
+ "libro": "Ester",
+ "nivel": "Ester 10",
+ "titulo": "El relato de un reinado",
+ "capitulos": [
+  10
+ ],
+ "preguntas": [
+  {
+   "id": "EST10-F01",
+   "dif": "facil",
+   "ref": "Est 10:1",
+   "pregunta": "¿Qué impuso el rey Asuero sobre la tierra?",
+   "explicacion": "Así comienza el final del libro de Ester.",
+   "verificar": [
+    {
+     "ref": "10:1",
+     "contiene": [
+      "El rey Asuero impuso tributo sobre la tierra"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tributo",
+    "un tributo",
+    "el tributo",
+    "tributos"
+   ],
+   "mostrar": "Tributo"
+  },
+  {
+   "id": "EST10-F02",
+   "dif": "facil",
+   "ref": "Est 10:2",
+   "pregunta": "¿Quién engrandeció a Mardoqueo?",
+   "explicacion": "También se habla del poder del propio rey.",
+   "verificar": [
+    {
+     "ref": "10:2",
+     "contiene": [
+      "la grandeza de Mardoqueo, con que el rey le engrandeció"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El rey Asuero",
+    "El eunuco Harbona",
+    "El príncipe Memucán",
+    "El eunuco Hegai"
+   ]
+  },
+  {
+   "id": "EST10-F03",
+   "dif": "facil",
+   "ref": "Est 10:3",
+   "pregunta": "¿Qué lugar llegó a ocupar Mardoqueo en el reino de Asuero?",
+   "explicacion": "Solo el rey estaba por delante de él.",
+   "verificar": [
+    {
+     "ref": "10:3",
+     "contiene": [
+      "Mardoqueo el judío fue el segundo después del rey Asuero"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El segundo después del rey",
+    "El tercero después del rey",
+    "El séptimo entre los príncipes",
+    "El primero de los escribanos"
+   ]
+  },
+  {
+   "id": "EST10-F04",
+   "dif": "facil",
+   "ref": "Est 10:3",
+   "pregunta": "¿Entre quiénes fue grande Mardoqueo, además de tener un alto lugar junto al rey Asuero?",
+   "explicacion": "Lo apreciaban por lo que hacía.",
+   "verificar": [
+    {
+     "ref": "10:3",
+     "contiene": [
+      "grande entre los judíos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "entre los judios",
+    "los judios",
+    "judios",
+    "entre judios",
+    "entre su pueblo",
+    "su pueblo",
+    "entre sus hermanos",
+    "sus hermanos"
+   ],
+   "mostrar": "Entre los judíos"
+  },
+  {
+   "id": "EST10-F05",
+   "dif": "facil",
+   "ref": "Est 10:3",
+   "pregunta": "¿Qué procuró Mardoqueo para su pueblo en los días del rey Asuero?",
+   "explicacion": "Usó su posición en favor de los suyos.",
+   "verificar": [
+    {
+     "ref": "10:3",
+     "contiene": [
+      "procuró el bienestar de su pueblo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su bienestar",
+    "Su regreso",
+    "Un rey propio",
+    "Un ejército"
+   ]
+  },
+  {
+   "id": "EST10-D01",
+   "dif": "dificil",
+   "ref": "Est 10:1",
+   "pregunta": "¿Hasta dónde llegó lo que el rey Asuero impuso sobre la tierra?",
+   "explicacion": "No se limitó a tierra adentro.",
+   "verificar": [
+    {
+     "ref": "10:1",
+     "contiene": [
+      "sobre la tierra y hasta las costas del mar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hasta las costas del mar",
+    "Hasta los montes de Media",
+    "Hasta las puertas de Susa",
+    "Hasta el gran desierto"
+   ]
+  },
+  {
+   "id": "EST10-D02",
+   "dif": "dificil",
+   "ref": "Est 10:2",
+   "pregunta": "Además del poder de Asuero, ¿qué se cuenta en el libro de las crónicas de los reyes?",
+   "explicacion": "Allí están también los hechos del rey.",
+   "verificar": [
+    {
+     "ref": "10:2",
+     "contiene": [
+      "el relato sobre la grandeza de Mardoqueo",
+      "escrito en el libro de las crónicas de los reyes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La grandeza de Mardoqueo",
+    "La hermosura de Ester",
+    "La caída de Vasti",
+    "La riqueza de Amán"
+   ]
+  },
+  {
+   "id": "EST10-D03",
+   "dif": "dificil",
+   "ref": "Est 10:2",
+   "pregunta": "¿De qué dos lugares eran los reyes de las crónicas donde están escritos los hechos de Asuero?",
+   "explicacion": "Allí quedó el relato de su poder y autoridad.",
+   "verificar": [
+    {
+     "ref": "10:2",
+     "contiene": [
+      "crónicas de los reyes de Media y de Persia"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "media persia",
+    "media y persia",
+    "media y de persia",
+    "de media y persia",
+    "de media y de persia"
+   ],
+   "mostrar": "Media y Persia",
+   "conjunto": true
+  },
+  {
+   "id": "EST10-D04",
+   "dif": "dificil",
+   "ref": "Est 10:3",
+   "pregunta": "¿Quiénes estimaban a Mardoqueo en los días del rey Asuero?",
+   "explicacion": "Él buscaba el bien de ellos.",
+   "verificar": [
+    {
+     "ref": "10:3",
+     "contiene": [
+      "estimado por la multitud de sus hermanos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La multitud de sus hermanos",
+    "Los reyes de otras tierras",
+    "Los sabios de Persia",
+    "Los parientes de Amán"
+   ]
+  },
+  {
+   "id": "EST10-D05",
+   "dif": "dificil",
+   "ref": "Est 10:3",
+   "pregunta": "¿Para quién habló paz Mardoqueo?",
+   "explicacion": "Fue estimado entre los suyos.",
+   "verificar": [
+    {
+     "ref": "10:3",
+     "contiene": [
+      "habló paz para todo su linaje"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para todo su linaje",
+    "Para los hijos de Amán",
+    "Para los reyes vecinos",
+    "Para los siervos del palacio"
+   ]
+  }
+ ]
+}

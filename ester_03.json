@@ -1,0 +1,626 @@
+{
+ "libro": "Ester",
+ "nivel": "Ester 3",
+ "titulo": "Amán y Mardoqueo",
+ "capitulos": [
+  3
+ ],
+ "preguntas": [
+  {
+   "id": "EST03-F01",
+   "dif": "facil",
+   "ref": "Est 3:1",
+   "pregunta": "¿Sobre quiénes puso el rey Asuero la silla de Amán?",
+   "explicacion": "El rey lo engrandeció y lo honró.",
+   "verificar": [
+    {
+     "ref": "3:1",
+     "contiene": [
+      "puso su silla sobre todos los príncipes que estaban con él"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sobre todos los príncipes",
+    "Sobre todos los escribanos",
+    "Sobre todos los eunucos",
+    "Sobre todos los sacerdotes"
+   ]
+  },
+  {
+   "id": "EST03-F02",
+   "dif": "facil",
+   "ref": "Est 3:2",
+   "pregunta": "¿Qué no hacía Mardoqueo delante de Amán?",
+   "explicacion": "Los demás siervos del rey sí lo hacían.",
+   "verificar": [
+    {
+     "ref": "3:2",
+     "contiene": [
+      "Mardoqueo ni se arrodillaba ni se humillaba"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Arrodillarse ni humillarse",
+    "Hablar ni responder",
+    "Comer ni beber",
+    "Sentarse ni descansar"
+   ]
+  },
+  {
+   "id": "EST03-F03",
+   "dif": "facil",
+   "ref": "Est 3:4",
+   "pregunta": "¿Qué había declarado Mardoqueo a los siervos del rey?",
+   "explicacion": "Los siervos lo denunciaron a Amán.",
+   "verificar": [
+    {
+     "ref": "3:4",
+     "contiene": [
+      "ya él les había declarado que era judío"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que era judío",
+    "Que era levita",
+    "Que era profeta",
+    "Que era sacerdote"
+   ]
+  },
+  {
+   "id": "EST03-F04",
+   "dif": "facil",
+   "ref": "Est 3:5",
+   "pregunta": "¿De qué se llenó Amán al ver cómo se portaba Mardoqueo delante de él?",
+   "explicacion": "Mardoqueo no obraba como los demás siervos.",
+   "verificar": [
+    {
+     "ref": "3:5",
+     "contiene": [
+      "y se llenó de ira"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ira",
+    "de ira",
+    "la ira"
+   ],
+   "mostrar": "De ira"
+  },
+  {
+   "id": "EST03-F05",
+   "dif": "facil",
+   "ref": "Est 3:6",
+   "pregunta": "¿A quiénes procuró destruir Amán, por no bastarle con Mardoqueo?",
+   "explicacion": "Ya le habían dicho cuál era el pueblo de Mardoqueo.",
+   "verificar": [
+    {
+     "ref": "3:6",
+     "contiene": [
+      "procuró Amán destruir a todos los judíos que había en el reino"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A todos los judíos del reino",
+    "A todos los siervos de la puerta",
+    "A todos los ancianos de Susa",
+    "A todos los eunucos del palacio"
+   ]
+  },
+  {
+   "id": "EST03-F06",
+   "dif": "facil",
+   "ref": "Est 3:7",
+   "pregunta": "¿Qué significa Pur, lo que fue echado delante de Amán?",
+   "explicacion": "Se echó para cada día y cada mes del año.",
+   "verificar": [
+    {
+     "ref": "3:7",
+     "contiene": [
+      "fue echada Pur, esto es, la suerte, delante de Amán"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "suerte",
+    "la suerte",
+    "suertes",
+    "las suertes"
+   ],
+   "mostrar": "La suerte"
+  },
+  {
+   "id": "EST03-F07",
+   "dif": "facil",
+   "ref": "Est 3:8",
+   "pregunta": "¿Cómo dijo Amán al rey Asuero que estaba cierto pueblo en las provincias de su reino?",
+   "explicacion": "Así empezó a hablarle de ese pueblo.",
+   "verificar": [
+    {
+     "ref": "3:8",
+     "contiene": [
+      "Hay un pueblo esparcido y distribuido entre los pueblos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Esparcido y distribuido",
+    "Reunido y armado",
+    "Escondido y temeroso",
+    "Enriquecido y aumentado"
+   ]
+  },
+  {
+   "id": "EST03-F08",
+   "dif": "facil",
+   "ref": "Est 3:9",
+   "pregunta": "¿Cuántos talentos de plata ofreció pesar Amán?",
+   "explicacion": "Lo ofreció si el rey daba el decreto.",
+   "verificar": [
+    {
+     "ref": "3:9",
+     "contiene": [
+      "yo pesaré diez mil talentos de plata"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "diez mil",
+    "10000",
+    "10 mil",
+    "diez mil talentos",
+    "10000 talentos",
+    "10 mil talentos"
+   ],
+   "mostrar": "Diez mil"
+  },
+  {
+   "id": "EST03-F09",
+   "dif": "facil",
+   "ref": "Est 3:10",
+   "pregunta": "¿Qué se quitó el rey Asuero de la mano para dárselo a Amán?",
+   "explicacion": "Lo hizo después de oír la petición de Amán.",
+   "verificar": [
+    {
+     "ref": "3:10",
+     "contiene": [
+      "el rey quitó el anillo de su mano, y lo dio a Amán"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "el anillo",
+    "anillo",
+    "su anillo",
+    "un anillo"
+   ],
+   "mostrar": "El anillo"
+  },
+  {
+   "id": "EST03-F10",
+   "dif": "facil",
+   "ref": "Est 3:11",
+   "pregunta": "¿Qué respondió el rey Asuero sobre la plata que ofreció Amán?",
+   "explicacion": "También dejó el pueblo en manos de Amán.",
+   "verificar": [
+    {
+     "ref": "3:11",
+     "contiene": [
+      "La plata que ofreces sea para ti"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que fuese para Amán",
+    "Que fuese para los pobres",
+    "Que fuese para los siervos",
+    "Que fuese para la reina"
+   ]
+  },
+  {
+   "id": "EST03-F11",
+   "dif": "facil",
+   "ref": "Est 3:13",
+   "pregunta": "¿Por medio de quiénes se envió a las provincias lo que mandó escribir Amán?",
+   "explicacion": "Salieron prontamente por mandato del rey.",
+   "verificar": [
+    {
+     "ref": "3:13",
+     "contiene": [
+      "fueron enviadas cartas por medio de correos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "correos",
+    "los correos",
+    "de correos",
+    "de los correos",
+    "por medio de correos"
+   ],
+   "mostrar": "Correos"
+  },
+  {
+   "id": "EST03-F12",
+   "dif": "facil",
+   "ref": "Est 3:13",
+   "pregunta": "¿Para qué día del mes se fijó la orden que mandó escribir Amán?",
+   "explicacion": "Había de cumplirse en un mismo día.",
+   "verificar": [
+    {
+     "ref": "3:13",
+     "contiene": [
+      "en un mismo día, en el día trece del mes duodécimo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "trece",
+    "13",
+    "el trece",
+    "el 13",
+    "dia trece",
+    "el dia trece",
+    "dia 13",
+    "el dia 13"
+   ],
+   "mostrar": "El día trece"
+  },
+  {
+   "id": "EST03-F13",
+   "dif": "facil",
+   "ref": "Est 3:15",
+   "pregunta": "¿Qué hicieron el rey Asuero y Amán después de darse el edicto en Susa?",
+   "explicacion": "El edicto ya había salido hacia las provincias.",
+   "verificar": [
+    {
+     "ref": "3:15",
+     "contiene": [
+      "el rey y Amán se sentaron a beber"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se sentaron a beber",
+    "Salieron de la ciudad",
+    "Subieron a la azotea",
+    "Pasearon por el huerto"
+   ]
+  },
+  {
+   "id": "EST03-F14",
+   "dif": "facil",
+   "ref": "Est 3:15",
+   "pregunta": "¿Cómo estaba la ciudad de Susa después de darse el edicto de Amán?",
+   "explicacion": "Susa era la capital del reino.",
+   "verificar": [
+    {
+     "ref": "3:15",
+     "contiene": [
+      "la ciudad de Susa estaba conmovida"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Conmovida",
+    "Cercada",
+    "Desierta",
+    "Dormida"
+   ]
+  },
+  {
+   "id": "EST03-D01",
+   "dif": "dificil",
+   "ref": "Est 3:1",
+   "pregunta": "¿Cómo se llamaba el padre de Amán?",
+   "explicacion": "Amán fue honrado por el rey Asuero.",
+   "verificar": [
+    {
+     "ref": "3:1",
+     "contiene": [
+      "engrandeció a Amán hijo de Hamedata"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "hamedata",
+    "amedata",
+    "hammedata"
+   ],
+   "mostrar": "Hamedata"
+  },
+  {
+   "id": "EST03-D02",
+   "dif": "dificil",
+   "ref": "Est 3:1",
+   "pregunta": "¿Con qué gentilicio se nombra a Amán?",
+   "explicacion": "El rey lo puso por encima de otros.",
+   "verificar": [
+    {
+     "ref": "3:1",
+     "contiene": [
+      "Amán hijo de Hamedata agagueo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Agagueo",
+    "Horonita",
+    "Amonita",
+    "Temanita"
+   ]
+  },
+  {
+   "id": "EST03-D03",
+   "dif": "dificil",
+   "ref": "Est 3:3",
+   "pregunta": "¿Qué preguntaron a Mardoqueo los siervos del rey al ver cómo se portaba ante Amán?",
+   "explicacion": "Mardoqueo no los escuchaba.",
+   "verificar": [
+    {
+     "ref": "3:3",
+     "contiene": [
+      "¿Por qué traspasas el mandamiento del rey?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por qué traspasaba el mandamiento del rey",
+    "Por qué no servía en la casa del rey",
+    "Por qué no volvía a la tierra de Judá",
+    "Por qué no hablaba con la reina Ester"
+   ]
+  },
+  {
+   "id": "EST03-D04",
+   "dif": "dificil",
+   "ref": "Est 3:4",
+   "pregunta": "¿Con qué frecuencia hablaban los siervos del rey a Mardoqueo sobre su trato a Amán?",
+   "explicacion": "Él no les hacía caso.",
+   "verificar": [
+    {
+     "ref": "3:4",
+     "contiene": [
+      "hablándole cada día de esta manera, y no escuchándolos él"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cada día",
+    "Cada sábado",
+    "Cada luna nueva",
+    "Cada año"
+   ]
+  },
+  {
+   "id": "EST03-D05",
+   "dif": "dificil",
+   "ref": "Est 3:4",
+   "pregunta": "¿Para qué denunciaron los siervos del rey a Mardoqueo ante Amán?",
+   "explicacion": "Mardoqueo les había hablado de su origen.",
+   "verificar": [
+    {
+     "ref": "3:4",
+     "contiene": [
+      "para ver si Mardoqueo se mantendría firme en su dicho"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para ver si se mantendría firme",
+    "Para recibir una recompensa",
+    "Para ocupar su lugar",
+    "Para librarse de un castigo"
+   ]
+  },
+  {
+   "id": "EST03-D06",
+   "dif": "dificil",
+   "ref": "Est 3:7",
+   "pregunta": "¿Cómo se llama el mes primero, en el que se echó Pur delante de Amán?",
+   "explicacion": "Se echó para cada día y cada mes.",
+   "verificar": [
+    {
+     "ref": "3:7",
+     "contiene": [
+      "En el mes primero, que es el mes de Nisán"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "nisan",
+    "mes de nisan",
+    "el mes de nisan"
+   ],
+   "mostrar": "Nisán"
+  },
+  {
+   "id": "EST03-D07",
+   "dif": "dificil",
+   "ref": "Est 3:7",
+   "pregunta": "¿En qué año del rey Asuero se echó Pur delante de Amán?",
+   "explicacion": "Amán ya había sido engrandecido.",
+   "verificar": [
+    {
+     "ref": "3:7",
+     "contiene": [
+      "en el año duodécimo del rey Asuero, fue echada Pur"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el duodécimo",
+    "En el noveno",
+    "En el décimo",
+    "En el vigésimo"
+   ]
+  },
+  {
+   "id": "EST03-D08",
+   "dif": "dificil",
+   "ref": "Est 3:7",
+   "pregunta": "¿Qué mes salió cuando se echó Pur delante de Amán?",
+   "explicacion": "Es el mes duodécimo.",
+   "verificar": [
+    {
+     "ref": "3:7",
+     "contiene": [
+      "salió el mes duodécimo, que es el mes de Adar"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "adar",
+    "mes de adar",
+    "el mes de adar",
+    "el de adar",
+    "duodecimo",
+    "el duodecimo",
+    "mes duodecimo",
+    "el mes duodecimo",
+    "el mes 12",
+    "mes 12",
+    "12",
+    "doce",
+    "el doce"
+   ],
+   "mostrar": "Adar"
+  },
+  {
+   "id": "EST03-D09",
+   "dif": "dificil",
+   "ref": "Est 3:8",
+   "pregunta": "¿Cómo dijo Amán que eran las leyes del pueblo del que habló al rey Asuero?",
+   "explicacion": "Lo dijo para pedir un decreto.",
+   "verificar": [
+    {
+     "ref": "3:8",
+     "contiene": [
+      "sus leyes son diferentes de las de todo pueblo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Diferentes de las de todo pueblo",
+    "Más antiguas que las de Persia",
+    "Más duras que las de los medos",
+    "Semejantes a las de Babilonia"
+   ]
+  },
+  {
+   "id": "EST03-D10",
+   "dif": "dificil",
+   "ref": "Est 3:9",
+   "pregunta": "¿A quiénes dijo Amán que pesaría la plata?",
+   "explicacion": "Sería traída a los tesoros del rey.",
+   "verificar": [
+    {
+     "ref": "3:9",
+     "contiene": [
+      "a los que manejan la hacienda"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los que manejan la hacienda",
+    "A los que guardan la puerta",
+    "A los que escriben las crónicas",
+    "A los que gobiernan las provincias"
+   ]
+  },
+  {
+   "id": "EST03-D11",
+   "dif": "dificil",
+   "ref": "Est 3:12",
+   "pregunta": "¿En nombre de quién fue escrito lo que mandó Amán?",
+   "explicacion": "Se escribió a cada pueblo según su lengua.",
+   "verificar": [
+    {
+     "ref": "3:12",
+     "contiene": [
+      "en nombre del rey Asuero fue escrito"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En nombre del rey Asuero",
+    "En nombre del propio Amán",
+    "En nombre de los príncipes de Persia",
+    "En nombre de los siervos del rey"
+   ]
+  },
+  {
+   "id": "EST03-D12",
+   "dif": "dificil",
+   "ref": "Est 3:12",
+   "pregunta": "¿A quiénes se escribió lo que mandó Amán, además de a los sátrapas y a los capitanes?",
+   "explicacion": "Cada provincia lo recibió según su escritura.",
+   "verificar": [
+    {
+     "ref": "3:12",
+     "contiene": [
+      "y a los príncipes de cada pueblo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los príncipes de cada pueblo",
+    "A los sacerdotes de cada templo",
+    "A los jueces de cada ciudad",
+    "A los mercaderes de cada puerto"
+   ]
+  },
+  {
+   "id": "EST03-D13",
+   "dif": "dificil",
+   "ref": "Est 3:14",
+   "pregunta": "¿Para qué se publicó a todos los pueblos la copia del edicto de Amán?",
+   "explicacion": "Se dio por mandamiento en cada provincia.",
+   "verificar": [
+    {
+     "ref": "3:14",
+     "contiene": [
+      "a fin de que estuviesen listos para aquel día"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para que estuviesen listos",
+    "Para que pagasen tributo",
+    "Para que enviasen soldados",
+    "Para que subiesen a Susa"
+   ]
+  }
+ ]
+}

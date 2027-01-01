@@ -1,0 +1,414 @@
+{
+ "libro": "Ester",
+ "nivel": "Ester 6",
+ "titulo": "La noche del rey Asuero",
+ "capitulos": [
+  6
+ ],
+ "preguntas": [
+  {
+   "id": "EST06-F01",
+   "dif": "facil",
+   "ref": "Est 6:1",
+   "pregunta": "¿Qué mandó traer el rey Asuero la noche en que se le fue el sueño?",
+   "explicacion": "Lo que trajeron fue leído en su presencia.",
+   "verificar": [
+    {
+     "ref": "6:1",
+     "contiene": [
+      "dijo que le trajesen el libro de las memorias y crónicas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El libro de las memorias y crónicas",
+    "El decreto escrito contra los judíos",
+    "El vino de la casa real",
+    "Los instrumentos de los músicos"
+   ]
+  },
+  {
+   "id": "EST06-F02",
+   "dif": "facil",
+   "ref": "Est 6:3",
+   "pregunta": "¿Qué honra se había hecho a Mardoqueo por denunciar el complot contra el rey?",
+   "explicacion": "El rey lo supo al preguntar aquella noche.",
+   "verificar": [
+    {
+     "ref": "6:3",
+     "contiene": [
+      "¿Qué honra o qué distinción se hizo a Mardoqueo por esto?",
+      "Nada se ha hecho con él"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ninguna",
+    "Un cargo entre los príncipes",
+    "Un anillo del rey",
+    "Una suma de plata"
+   ]
+  },
+  {
+   "id": "EST06-F03",
+   "dif": "facil",
+   "ref": "Est 6:4",
+   "pregunta": "¿Para qué había ido Amán a hablar al rey cuando este preguntó quién estaba en el patio?",
+   "explicacion": "No llegó a decírselo: el rey habló primero.",
+   "verificar": [
+    {
+     "ref": "6:4",
+     "contiene": [
+      "para hablarle al rey para que hiciese colgar a Mardoqueo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para pedir la muerte de Mardoqueo",
+    "Para acompañarlo al banquete de Ester",
+    "Para pedir un cargo para sus hijos",
+    "Para contarle un sueño de su mujer"
+   ]
+  },
+  {
+   "id": "EST06-F04",
+   "dif": "facil",
+   "ref": "Est 6:6",
+   "pregunta": "¿A quién creyó Amán que el rey deseaba honrar?",
+   "explicacion": "Lo pensó en su corazón, antes de responder.",
+   "verificar": [
+    {
+     "ref": "6:6",
+     "contiene": [
+      "¿A quién deseará el rey honrar más que a mí?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A él mismo",
+    "A la reina Ester",
+    "A uno de sus hijos",
+    "A un príncipe noble"
+   ]
+  },
+  {
+   "id": "EST06-F05",
+   "dif": "facil",
+   "ref": "Est 6:8",
+   "pregunta": "¿Qué vestido propuso Amán para el varón a quien el rey deseaba honrar?",
+   "explicacion": "Creía estar hablando de su propia honra.",
+   "verificar": [
+    {
+     "ref": "6:8",
+     "contiene": [
+      "traigan el vestido real de que el rey se viste"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El que usaba el propio rey",
+    "Uno nuevo de lino fino",
+    "El de uno de los sacerdotes",
+    "Uno de púrpura de Amán"
+   ]
+  },
+  {
+   "id": "EST06-F06",
+   "dif": "facil",
+   "ref": "Est 6:9",
+   "pregunta": "¿Por dónde debían llevar al varón a quien el rey deseaba honrar, según propuso Amán?",
+   "explicacion": "Irían pregonando delante de él.",
+   "verificar": [
+    {
+     "ref": "6:9",
+     "contiene": [
+      "llévenlo en el caballo por la plaza de la ciudad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por la plaza de la ciudad",
+    "Por los patios del palacio",
+    "Por el camino de las provincias",
+    "Por el huerto del rey"
+   ]
+  },
+  {
+   "id": "EST06-F07",
+   "dif": "facil",
+   "ref": "Est 6:10",
+   "pregunta": "¿Con quién mandó el rey a Amán hacer todo lo que él había propuesto para honrar a un varón?",
+   "explicacion": "Amán tuvo que cumplirlo él mismo.",
+   "verificar": [
+    {
+     "ref": "6:10",
+     "contiene": [
+      "hazlo así con el judío Mardoqueo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "mardoqueo",
+    "con mardoqueo",
+    "con el judio mardoqueo",
+    "el judio mardoqueo"
+   ],
+   "mostrar": "Con Mardoqueo"
+  },
+  {
+   "id": "EST06-F08",
+   "dif": "facil",
+   "ref": "Est 6:12",
+   "pregunta": "Cuando Amán se fue a su casa tras cumplir la orden del rey, ¿adónde volvió Mardoqueo?",
+   "explicacion": "Regresó al lugar donde solía sentarse.",
+   "verificar": [
+    {
+     "ref": "6:12",
+     "contiene": [
+      "Después de esto Mardoqueo volvió a la puerta real"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A la puerta real",
+    "A su propia casa",
+    "Al aposento de Ester",
+    "Al patio interior"
+   ]
+  },
+  {
+   "id": "EST06-F09",
+   "dif": "facil",
+   "ref": "Est 6:12",
+   "pregunta": "¿Cómo se fue Amán a su casa después de cumplir lo que el rey le mandó?",
+   "explicacion": "Además, se dio prisa en llegar.",
+   "verificar": [
+    {
+     "ref": "6:12",
+     "contiene": [
+      "Amán se dio prisa para irse a su casa, apesadumbrado y cubierta su cabeza"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Apesadumbrado y con la cabeza cubierta",
+    "Airado y con los vestidos rasgados",
+    "Alegre y acompañado de sus amigos",
+    "Callado y montado en su caballo"
+   ]
+  },
+  {
+   "id": "EST06-F10",
+   "dif": "facil",
+   "ref": "Est 6:13",
+   "pregunta": "¿Qué le dijeron a Amán en su casa que le pasaría con Mardoqueo, si este era judío?",
+   "explicacion": "Amán acababa de contarles lo ocurrido.",
+   "verificar": [
+    {
+     "ref": "6:13",
+     "contiene": [
+      "no lo vencerás, sino que caerás por cierto delante de él"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que caería delante de él",
+    "Que lo vencería con el tiempo",
+    "Que llegaría a ser su amigo",
+    "Que lo perdería de vista"
+   ]
+  },
+  {
+   "id": "EST06-D01",
+   "dif": "dificil",
+   "ref": "Est 6:3",
+   "pregunta": "¿Quiénes respondieron al rey cuando preguntó qué distinción se había hecho a Mardoqueo?",
+   "explicacion": "Estaban con él aquella noche.",
+   "verificar": [
+    {
+     "ref": "6:3",
+     "contiene": [
+      "respondieron los servidores del rey, sus oficiales"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sus servidores",
+    "Sus sabios",
+    "Los siete príncipes",
+    "Los parientes de Mardoqueo"
+   ]
+  },
+  {
+   "id": "EST06-D02",
+   "dif": "dificil",
+   "ref": "Est 6:4",
+   "pregunta": "¿En qué lugar de la casa real estaba Amán cuando el rey preguntó quién había allí?",
+   "explicacion": "El rey mandó que entrase.",
+   "verificar": [
+    {
+     "ref": "6:4",
+     "contiene": [
+      "Amán había venido al patio exterior de la casa real"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el patio exterior",
+    "En el patio interior",
+    "En la casa de las mujeres",
+    "En el huerto del palacio"
+   ]
+  },
+  {
+   "id": "EST06-D03",
+   "dif": "dificil",
+   "ref": "Est 6:8",
+   "pregunta": "Además del vestido y del caballo, ¿qué propuso Amán traer para el varón a quien el rey deseaba honrar?",
+   "explicacion": "Era la que el rey llevaba en la cabeza.",
+   "verificar": [
+    {
+     "ref": "6:8",
+     "contiene": [
+      "la corona real que está puesta en su cabeza"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "la corona real",
+    "corona real",
+    "corona",
+    "la corona",
+    "la corona del rey",
+    "corona del rey"
+   ],
+   "mostrar": "La corona real"
+  },
+  {
+   "id": "EST06-D04",
+   "dif": "dificil",
+   "ref": "Est 6:9",
+   "pregunta": "¿Quién debía vestir al varón a quien el rey deseaba honrar, según propuso Amán?",
+   "explicacion": "También recibiría el caballo en su mano.",
+   "verificar": [
+    {
+     "ref": "6:9",
+     "contiene": [
+      "en mano de alguno de los príncipes más nobles del rey, y vistan a aquel varón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Uno de los príncipes más nobles",
+    "Uno de los eunucos de la puerta",
+    "Uno de los sabios más ancianos",
+    "Uno de los escribanos del rey"
+   ]
+  },
+  {
+   "id": "EST06-D05",
+   "dif": "dificil",
+   "ref": "Est 6:10",
+   "pregunta": "¿Qué advirtió el rey a Amán al mandarle tomar el vestido y el caballo?",
+   "explicacion": "Además, le mandó darse prisa.",
+   "verificar": [
+    {
+     "ref": "6:10",
+     "contiene": [
+      "no omitas nada de todo lo que has dicho"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que no omitiera nada de lo dicho",
+    "Que no hablara con nadie de ello",
+    "Que no volviera antes de la noche",
+    "Que no lo supiera la reina Ester"
+   ]
+  },
+  {
+   "id": "EST06-D06",
+   "dif": "dificil",
+   "ref": "Est 6:13",
+   "pregunta": "¿Quiénes, junto con su mujer, dijeron a Amán lo que le pasaría con Mardoqueo?",
+   "explicacion": "Hablaron tras oír lo que le había acontecido.",
+   "verificar": [
+    {
+     "ref": "6:13",
+     "contiene": [
+      "Entonces le dijeron sus sabios, y Zeres su mujer"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sus sabios",
+    "Sus hijos",
+    "Sus siervos",
+    "Sus hermanos"
+   ]
+  },
+  {
+   "id": "EST06-D07",
+   "dif": "dificil",
+   "ref": "Est 6:14",
+   "pregunta": "¿Quiénes llegaron apresurados para llevar a Amán al banquete que Ester había dispuesto?",
+   "explicacion": "Amán estaba convidado junto con el rey.",
+   "verificar": [
+    {
+     "ref": "6:14",
+     "contiene": [
+      "los eunucos del rey llegaron apresurados"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "los eunucos del rey",
+    "eunucos del rey",
+    "los eunucos",
+    "eunucos",
+    "unos eunucos",
+    "eunucos reales"
+   ],
+   "mostrar": "Los eunucos del rey"
+  },
+  {
+   "id": "EST06-D08",
+   "dif": "dificil",
+   "ref": "Est 6:14",
+   "pregunta": "¿En qué momento llegaron a buscar a Amán para llevarlo al banquete de Ester?",
+   "explicacion": "Los suyos le estaban respondiendo.",
+   "verificar": [
+    {
+     "ref": "6:14",
+     "contiene": [
+      "Aún estaban ellos hablando con él"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Mientras aún hablaban con él en su casa",
+    "Cuando ya iba de camino al palacio",
+    "Mientras dormía al final de la noche",
+    "Cuando estaba solo en el patio del rey"
+   ]
+  }
+ ]
+}

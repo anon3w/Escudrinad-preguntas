@@ -1,0 +1,477 @@
+{
+ "libro": "Ester",
+ "nivel": "Ester 5",
+ "titulo": "Ester ante el rey Asuero",
+ "capitulos": [
+  5
+ ],
+ "preguntas": [
+  {
+   "id": "EST05-F01",
+   "dif": "facil",
+   "ref": "Est 5:1",
+   "pregunta": "¿Cómo se vistió Ester para entrar a ver al rey Asuero sin haber sido llamada?",
+   "explicacion": "Así entró en el patio de la casa del rey.",
+   "verificar": [
+    {
+     "ref": "5:1",
+     "contiene": [
+      "se vistió Ester su vestido real"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con su vestido real",
+    "Con vestido de luto",
+    "Con un velo de las doncellas",
+    "Con un manto de Mardoqueo"
+   ]
+  },
+  {
+   "id": "EST05-F02",
+   "dif": "facil",
+   "ref": "Est 5:2",
+   "pregunta": "¿Qué obtuvo la reina Ester ante los ojos del rey cuando él la vio en el patio?",
+   "explicacion": "El rey la recibió.",
+   "verificar": [
+    {
+     "ref": "5:2",
+     "contiene": [
+      "ella obtuvo gracia ante sus ojos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "gracia",
+    "la gracia",
+    "su gracia"
+   ],
+   "mostrar": "Gracia"
+  },
+  {
+   "id": "EST05-F03",
+   "dif": "facil",
+   "ref": "Est 5:3",
+   "pregunta": "¿Hasta qué parte de su reino ofreció el rey Asuero a la reina Ester?",
+   "explicacion": "Se lo dijo al preguntarle por su petición.",
+   "verificar": [
+    {
+     "ref": "5:3",
+     "contiene": [
+      "Hasta la mitad del reino se te dará"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "la mitad",
+    "mitad",
+    "la mitad del reino",
+    "mitad del reino",
+    "hasta la mitad",
+    "hasta la mitad del reino",
+    "1 2"
+   ],
+   "mostrar": "Hasta la mitad"
+  },
+  {
+   "id": "EST05-F04",
+   "dif": "facil",
+   "ref": "Est 5:4",
+   "pregunta": "Cuando Ester entró a ver al rey, ¿para cuándo los invitó a él y a Amán al banquete ya preparado?",
+   "explicacion": "El rey aceptó y fue con Amán.",
+   "verificar": [
+    {
+     "ref": "5:4",
+     "contiene": [
+      "vengan hoy el rey y Amán al banquete que he preparado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para aquel mismo día",
+    "Para el séptimo día",
+    "Para el mes siguiente",
+    "Para la luna nueva"
+   ]
+  },
+  {
+   "id": "EST05-F05",
+   "dif": "facil",
+   "ref": "Est 5:8",
+   "pregunta": "¿Qué respondió Ester cuando el rey le preguntó en el banquete cuál era su petición?",
+   "explicacion": "Pidió al rey que volviera a ser su invitado.",
+   "verificar": [
+    {
+     "ref": "5:8",
+     "contiene": [
+      "que venga el rey con Amán a otro banquete que les prepararé"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que viniera con Amán a otro banquete",
+    "Que honrara a Mardoqueo por su lealtad",
+    "Que quitara a Amán de su presencia",
+    "Que enviara nuevas cartas a los judíos"
+   ]
+  },
+  {
+   "id": "EST05-F06",
+   "dif": "facil",
+   "ref": "Est 5:9",
+   "pregunta": "¿Cómo salió Amán del banquete de Ester, antes de ver a Mardoqueo?",
+   "explicacion": "Su ánimo cambió poco después.",
+   "verificar": [
+    {
+     "ref": "5:9",
+     "contiene": [
+      "salió Amán aquel día contento y alegre de corazón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Contento y alegre de corazón",
+    "Triste y con la cabeza baja",
+    "Turbado y lleno de temor",
+    "Cansado y con mucho sueño"
+   ]
+  },
+  {
+   "id": "EST05-F07",
+   "dif": "facil",
+   "ref": "Est 5:9",
+   "pregunta": "¿Qué vio Amán en Mardoqueo, al salir del banquete de Ester, que lo llenó de ira?",
+   "explicacion": "Hasta ese momento iba de otro ánimo.",
+   "verificar": [
+    {
+     "ref": "5:9",
+     "contiene": [
+      "no se levantaba ni se movía de su lugar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que no se levantaba ni se movía",
+    "Que hablaba mal de él al pueblo",
+    "Que llevaba un vestido del rey",
+    "Que entraba a ver a la reina"
+   ]
+  },
+  {
+   "id": "EST05-F08",
+   "dif": "facil",
+   "ref": "Est 5:10",
+   "pregunta": "¿Cómo se llamaba la mujer de Amán?",
+   "explicacion": "Amán la mandó llamar al llegar a su casa.",
+   "verificar": [
+    {
+     "ref": "5:10",
+     "contiene": [
+      "mandó llamar a sus amigos y a Zeres su mujer"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "zeres"
+   ],
+   "mostrar": "Zeres"
+  },
+  {
+   "id": "EST05-F09",
+   "dif": "facil",
+   "ref": "Est 5:13",
+   "pregunta": "¿Qué hacía que a Amán de nada le sirvieran sus riquezas y honores, según dijo en su casa?",
+   "explicacion": "Lo dijo después de contar sus glorias.",
+   "verificar": [
+    {
+     "ref": "5:13",
+     "contiene": [
+      "de nada me sirve cada vez que veo al judío Mardoqueo sentado a la puerta del rey"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ver a Mardoqueo sentado a la puerta",
+    "Oír a Mardoqueo clamar por la ciudad",
+    "Saber que Mardoqueo era rico",
+    "Encontrar a Mardoqueo en el banquete"
+   ]
+  },
+  {
+   "id": "EST05-F10",
+   "dif": "facil",
+   "ref": "Est 5:14",
+   "pregunta": "¿Cuántos codos de altura debía tener la horca que aconsejaron hacer a Amán?",
+   "explicacion": "La querían para Mardoqueo.",
+   "verificar": [
+    {
+     "ref": "5:14",
+     "contiene": [
+      "Hagan una horca de cincuenta codos de altura"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cincuenta",
+    "50",
+    "cincuenta codos",
+    "50 codos"
+   ],
+   "mostrar": "Cincuenta codos"
+  },
+  {
+   "id": "EST05-F11",
+   "dif": "facil",
+   "ref": "Est 5:14",
+   "pregunta": "¿Cómo recibió Amán el consejo que le dieron en su casa contra Mardoqueo?",
+   "explicacion": "Mandó hacer los preparativos.",
+   "verificar": [
+    {
+     "ref": "5:14",
+     "contiene": [
+      "agradó esto a los ojos de Amán, e hizo preparar la horca"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Le agradó y lo puso por obra",
+    "Le pareció mal y lo desechó",
+    "Lo consultó antes con la reina",
+    "Lo dejó para el mes siguiente"
+   ]
+  },
+  {
+   "id": "EST05-D01",
+   "dif": "dificil",
+   "ref": "Est 5:1",
+   "pregunta": "¿Enfrente de qué lugar estaba Ester cuando entró en el patio de la casa del rey?",
+   "explicacion": "Había entrado hasta el patio interior.",
+   "verificar": [
+    {
+     "ref": "5:1",
+     "contiene": [
+      "entró en el patio interior de la casa del rey, enfrente del aposento del rey"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Del aposento del rey",
+    "Del huerto del palacio",
+    "De la casa de las mujeres",
+    "De la puerta de la ciudad"
+   ]
+  },
+  {
+   "id": "EST05-D02",
+   "dif": "dificil",
+   "ref": "Est 5:1",
+   "pregunta": "¿Cómo estaba el rey Asuero cuando la reina Ester entró en el patio a verlo?",
+   "explicacion": "Desde allí vio a la reina.",
+   "verificar": [
+    {
+     "ref": "5:1",
+     "contiene": [
+      "estaba el rey sentado en su trono en el aposento real"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sentado en su trono",
+    "Reclinado a la mesa",
+    "De pie junto a la puerta",
+    "Acostado en su lecho"
+   ]
+  },
+  {
+   "id": "EST05-D03",
+   "dif": "dificil",
+   "ref": "Est 5:3",
+   "pregunta": "¿Qué fue lo primero que preguntó el rey a Ester cuando ella entró a verlo sin ser llamada?",
+   "explicacion": "También quiso saber su petición.",
+   "verificar": [
+    {
+     "ref": "5:3",
+     "contiene": [
+      "¿Qué tienes, reina Ester, y cuál es tu petición?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "«¿Qué tienes?»",
+    "«¿Quién te ha enviado?»",
+    "«¿De dónde vienes?»",
+    "«¿Por qué no avisaste?»"
+   ]
+  },
+  {
+   "id": "EST05-D04",
+   "dif": "dificil",
+   "ref": "Est 5:5",
+   "pregunta": "¿Cómo mandó el rey llamar a Amán para el banquete que Ester ya tenía preparado?",
+   "explicacion": "Quería que se hiciera lo que Ester había dicho.",
+   "verificar": [
+    {
+     "ref": "5:5",
+     "contiene": [
+      "Daos prisa, llamad a Amán"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con prisa",
+    "En secreto",
+    "Por escrito",
+    "A son de trompeta"
+   ]
+  },
+  {
+   "id": "EST05-D05",
+   "dif": "dificil",
+   "ref": "Est 5:10",
+   "pregunta": "¿Qué hizo Amán después de llenarse de ira contra Mardoqueo al salir del banquete de Ester?",
+   "explicacion": "Allí reunió a los suyos.",
+   "verificar": [
+    {
+     "ref": "5:10",
+     "contiene": [
+      "se refrenó Amán y vino a su casa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se refrenó y fue a su casa",
+    "Volvió a quejarse a la reina",
+    "Mandó a los guardas prenderlo",
+    "Lo reprendió ante los siervos"
+   ]
+  },
+  {
+   "id": "EST05-D06",
+   "dif": "dificil",
+   "ref": "Est 5:10",
+   "pregunta": "Al llegar del banquete de Ester, ¿a quiénes mandó llamar Amán además de a su mujer?",
+   "explicacion": "Quería contarles sus glorias.",
+   "verificar": [
+    {
+     "ref": "5:10",
+     "contiene": [
+      "mandó llamar a sus amigos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "a sus amigos",
+    "sus amigos",
+    "amigos",
+    "los amigos",
+    "a los amigos"
+   ],
+   "mostrar": "A sus amigos"
+  },
+  {
+   "id": "EST05-D07",
+   "dif": "dificil",
+   "ref": "Est 5:11",
+   "pregunta": "Además de sus riquezas y de los honores del rey, ¿de qué multitud habló Amán en su casa?",
+   "explicacion": "La mencionó entre sus motivos de gloria.",
+   "verificar": [
+    {
+     "ref": "5:11",
+     "contiene": [
+      "la gloria de sus riquezas, y la multitud de sus hijos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De sus hijos",
+    "De sus siervos",
+    "De sus ganados",
+    "De sus caballos"
+   ]
+  },
+  {
+   "id": "EST05-D08",
+   "dif": "dificil",
+   "ref": "Est 5:11",
+   "pregunta": "¿Sobre quiénes contó Amán en su casa que el rey lo había honrado?",
+   "explicacion": "Presumía de lo que el rey había hecho por él.",
+   "verificar": [
+    {
+     "ref": "5:11",
+     "contiene": [
+      "le había honrado sobre los príncipes y siervos del rey"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sobre los príncipes y siervos del rey",
+    "Sobre los sabios y parientes del rey",
+    "Sobre los jueces y ancianos del pueblo",
+    "Sobre los escribanos y correos del rey"
+   ]
+  },
+  {
+   "id": "EST05-D09",
+   "dif": "dificil",
+   "ref": "Est 5:12",
+   "pregunta": "¿De qué presumió Amán en su casa acerca de la reina Ester?",
+   "explicacion": "Se refería al banquete del que acababa de volver.",
+   "verificar": [
+    {
+     "ref": "5:12",
+     "contiene": [
+      "a ninguno hizo venir con el rey al banquete que ella dispuso, sino a mí"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De ser el único invitado con el rey",
+    "De haberse sentado a su derecha",
+    "De haber recibido de ella un regalo",
+    "De que ella le pidiera consejo"
+   ]
+  },
+  {
+   "id": "EST05-D10",
+   "dif": "dificil",
+   "ref": "Est 5:14",
+   "pregunta": "¿Cuándo debía Amán hablar al rey contra Mardoqueo, según el consejo que le dieron en su casa?",
+   "explicacion": "Debía hacerlo y luego ir al banquete.",
+   "verificar": [
+    {
+     "ref": "5:14",
+     "contiene": [
+      "mañana di al rey que cuelguen a Mardoqueo en ella"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al día siguiente",
+    "Aquella misma noche",
+    "Después de tres días",
+    "Al acabar el mes"
+   ]
+  }
+ ]
+}

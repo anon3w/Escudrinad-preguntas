@@ -1,0 +1,611 @@
+{
+ "libro": "Ester",
+ "nivel": "Ester 8",
+ "titulo": "Nuevas cartas a las provincias",
+ "capitulos": [
+  8
+ ],
+ "preguntas": [
+  {
+   "id": "EST08-F01",
+   "dif": "facil",
+   "ref": "Est 8:1",
+   "pregunta": "¿Qué dio el rey Asuero a la reina Ester el mismo día en que colgaron a Amán?",
+   "explicacion": "Amán había sido enemigo de los judíos.",
+   "verificar": [
+    {
+     "ref": "8:1",
+     "contiene": [
+      "el rey Asuero dio a la reina Ester la casa de Amán"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La casa de Amán",
+    "El anillo de Amán",
+    "La plata de Amán",
+    "El caballo de Amán"
+   ]
+  },
+  {
+   "id": "EST08-F02",
+   "dif": "facil",
+   "ref": "Est 8:2",
+   "pregunta": "¿A quién dio el rey Asuero el anillo que recogió de Amán?",
+   "explicacion": "El rey se lo quitó para entregárselo.",
+   "verificar": [
+    {
+     "ref": "8:2",
+     "contiene": [
+      "se quitó el rey el anillo que recogió de Amán, y lo dio a Mardoqueo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "mardoqueo",
+    "a mardoqueo"
+   ],
+   "mostrar": "A Mardoqueo"
+  },
+  {
+   "id": "EST08-F03",
+   "dif": "facil",
+   "ref": "Est 8:3",
+   "pregunta": "¿Qué hizo Ester al rogar al rey Asuero contra el designio de Amán ya muerto?",
+   "explicacion": "Le hablaba llorando.",
+   "verificar": [
+    {
+     "ref": "8:3",
+     "contiene": [
+      "se echó a sus pies, llorando y rogándole"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se echó a sus pies",
+    "Rasgó sus vestidos",
+    "Se cubrió de ceniza",
+    "Se quitó la corona"
+   ]
+  },
+  {
+   "id": "EST08-F04",
+   "dif": "facil",
+   "ref": "Est 8:5",
+   "pregunta": "¿Qué pidió Ester que se revocara por orden escrita?",
+   "explicacion": "Afectaban a los judíos de todas las provincias.",
+   "verificar": [
+    {
+     "ref": "8:5",
+     "contiene": [
+      "que se dé orden escrita para revocar las cartas que autorizan la trama de Amán"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las cartas de Amán",
+    "El tributo de las provincias",
+    "El castigo de la reina Vasti",
+    "La ley sobre el patio del rey"
+   ]
+  },
+  {
+   "id": "EST08-F05",
+   "dif": "facil",
+   "ref": "Est 8:6",
+   "pregunta": "¿Qué dijo Ester al rey Asuero que no podría ver?",
+   "explicacion": "Habló también del mal que alcanzaría a su pueblo.",
+   "verificar": [
+    {
+     "ref": "8:6",
+     "contiene": [
+      "¿Cómo podré yo ver la destrucción de mi nación?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La destrucción de su nación",
+    "La tristeza de Mardoqueo",
+    "La ruina del palacio real",
+    "La pobreza de las provincias"
+   ]
+  },
+  {
+   "id": "EST08-F06",
+   "dif": "facil",
+   "ref": "Est 8:7",
+   "pregunta": "¿Por qué dijo el rey Asuero que habían colgado a Amán?",
+   "explicacion": "Lo dijo a Ester y a Mardoqueo.",
+   "verificar": [
+    {
+     "ref": "8:7",
+     "contiene": [
+      "a él han colgado en la horca, por cuanto extendió su mano contra los judíos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por extender su mano contra los judíos",
+    "Por tomar plata de los tesoros reales",
+    "Por entrar en el patio sin permiso",
+    "Por desobedecer a los príncipes de Persia"
+   ]
+  },
+  {
+   "id": "EST08-F07",
+   "dif": "facil",
+   "ref": "Est 8:8",
+   "pregunta": "¿Con qué mandó el rey Asuero sellar lo que se escribiera a los judíos en su nombre?",
+   "explicacion": "Así se hizo con las cartas.",
+   "verificar": [
+    {
+     "ref": "8:8",
+     "contiene": [
+      "en nombre del rey, y selladlo con el anillo del rey"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "con el anillo del rey",
+    "el anillo del rey",
+    "anillo del rey",
+    "con su anillo",
+    "su anillo",
+    "con el anillo",
+    "el anillo",
+    "anillo",
+    "con el anillo real",
+    "el anillo real",
+    "anillo real"
+   ],
+   "mostrar": "Con el anillo del rey"
+  },
+  {
+   "id": "EST08-F08",
+   "dif": "facil",
+   "ref": "Est 8:10",
+   "pregunta": "¿En qué iban montados los correos que llevaron las cartas de Mardoqueo?",
+   "explicacion": "Llevaban cartas selladas en nombre del rey.",
+   "verificar": [
+    {
+     "ref": "8:10",
+     "contiene": [
+      "cartas por medio de correos montados en caballos veloces"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "en caballos",
+    "caballos",
+    "en caballos veloces",
+    "caballos veloces",
+    "a caballo",
+    "caballo"
+   ],
+   "mostrar": "En caballos veloces"
+  },
+  {
+   "id": "EST08-F09",
+   "dif": "facil",
+   "ref": "Est 8:11",
+   "pregunta": "¿Qué permitió el rey Asuero a los judíos en las cartas que escribió Mardoqueo?",
+   "explicacion": "Valía para los judíos de todas las ciudades.",
+   "verificar": [
+    {
+     "ref": "8:11",
+     "contiene": [
+      "para que se reuniesen y estuviesen a la defensa de su vida"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Reunirse y defender su vida",
+    "Salir del reino con sus bienes",
+    "Vivir sin pagar tributo",
+    "Elegir su propio gobernador"
+   ]
+  },
+  {
+   "id": "EST08-F10",
+   "dif": "facil",
+   "ref": "Est 8:13",
+   "pregunta": "Según la copia del edicto de Mardoqueo, ¿cómo debían estar los judíos para el día señalado?",
+   "explicacion": "El edicto debía darse por decreto en cada provincia.",
+   "verificar": [
+    {
+     "ref": "8:13",
+     "contiene": [
+      "que los judíos estuviesen preparados para aquel día"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Preparados",
+    "Escondidos",
+    "En ayunas",
+    "De luto"
+   ]
+  },
+  {
+   "id": "EST08-F11",
+   "dif": "facil",
+   "ref": "Est 8:14",
+   "pregunta": "¿Cómo salieron los correos con el edicto de Mardoqueo?",
+   "explicacion": "Cumplían la orden del rey.",
+   "verificar": [
+    {
+     "ref": "8:14",
+     "contiene": [
+      "salieron a toda prisa por la orden del rey"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A toda prisa",
+    "En secreto",
+    "De noche",
+    "A pie"
+   ]
+  },
+  {
+   "id": "EST08-F12",
+   "dif": "facil",
+   "ref": "Est 8:15",
+   "pregunta": "¿De qué era la gran corona con la que Mardoqueo salió de delante del rey Asuero?",
+   "explicacion": "Salió vestido con ropa real.",
+   "verificar": [
+    {
+     "ref": "8:15",
+     "contiene": [
+      "una gran corona de oro"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "de oro",
+    "oro"
+   ],
+   "mostrar": "De oro"
+  },
+  {
+   "id": "EST08-F13",
+   "dif": "facil",
+   "ref": "Est 8:15",
+   "pregunta": "¿Qué hizo la ciudad de Susa cuando Mardoqueo salió con vestido real?",
+   "explicacion": "Mardoqueo venía de estar delante del rey.",
+   "verificar": [
+    {
+     "ref": "8:15",
+     "contiene": [
+      "La ciudad de Susa entonces se alegró y regocijó"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se alegró y regocijó",
+    "Se turbó y guardó silencio",
+    "Se reunió para ayunar",
+    "Se postró delante de él"
+   ]
+  },
+  {
+   "id": "EST08-F14",
+   "dif": "facil",
+   "ref": "Est 8:17",
+   "pregunta": "¿Qué tuvieron los judíos en cada ciudad adonde llegó el mandamiento del rey escrito por Mardoqueo?",
+   "explicacion": "Pasó en todas las provincias.",
+   "verificar": [
+    {
+     "ref": "8:17",
+     "contiene": [
+      "los judíos tuvieron alegría y gozo, banquete y día de placer"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Banquete y día de placer",
+    "Ayuno y día de clamor",
+    "Mercado y día de feria",
+    "Asamblea y día de juicio"
+   ]
+  },
+  {
+   "id": "EST08-D01",
+   "dif": "dificil",
+   "ref": "Est 8:1",
+   "pregunta": "¿Por qué vino Mardoqueo delante del rey Asuero el día en que colgaron a Amán?",
+   "explicacion": "El rey supo entonces qué los unía.",
+   "verificar": [
+    {
+     "ref": "8:1",
+     "contiene": [
+      "Mardoqueo vino delante del rey, porque Ester le declaró lo que él era respecto de ella"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ester declaró qué era él respecto de ella",
+    "Los escribanos lo mandaron llamar",
+    "Harbona pidió un premio para él",
+    "Los judíos de Susa lo enviaron"
+   ]
+  },
+  {
+   "id": "EST08-D02",
+   "dif": "dificil",
+   "ref": "Est 8:4",
+   "pregunta": "¿Qué hizo Ester cuando el rey Asuero le extendió el cetro mientras ella lloraba?",
+   "explicacion": "Después le presentó su petición.",
+   "verificar": [
+    {
+     "ref": "8:4",
+     "contiene": [
+      "Ester se levantó, y se puso en pie delante del rey"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se puso en pie",
+    "Besó el cetro",
+    "Inclinó el rostro",
+    "Llamó a Mardoqueo"
+   ]
+  },
+  {
+   "id": "EST08-D03",
+   "dif": "dificil",
+   "ref": "Est 8:7-8",
+   "pregunta": "¿A qué dos personas mandó el rey Asuero escribir a los judíos como bien les pareciera?",
+   "explicacion": "Podían hacerlo en nombre del rey.",
+   "verificar": [
+    {
+     "ref": "8:7-8",
+     "contiene": [
+      "a la reina Ester y a Mardoqueo el judío",
+      "Escribid, pues, vosotros a los judíos como bien os pareciere"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ester mardoqueo",
+    "ester y mardoqueo",
+    "la reina ester y mardoqueo",
+    "la reina ester y mardoqueo el judio"
+   ],
+   "mostrar": "Ester y Mardoqueo",
+   "conjunto": true
+  },
+  {
+   "id": "EST08-D04",
+   "dif": "dificil",
+   "ref": "Est 8:8",
+   "pregunta": "¿Qué dijo el rey Asuero de un edicto escrito en su nombre y sellado?",
+   "explicacion": "Lo explicó al mandar que se escribiera otro.",
+   "verificar": [
+    {
+     "ref": "8:8",
+     "contiene": [
+      "se sella con el anillo del rey, no puede ser revocado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que no puede ser revocado",
+    "Que vale por un solo año",
+    "Que solo obliga a los príncipes",
+    "Que debe leerse en cada plaza"
+   ]
+  },
+  {
+   "id": "EST08-D05",
+   "dif": "dificil",
+   "ref": "Est 8:9",
+   "pregunta": "¿En qué mes llamaron a los escribanos para escribir lo que mandó Mardoqueo?",
+   "explicacion": "Era el mes tercero.",
+   "verificar": [
+    {
+     "ref": "8:9",
+     "contiene": [
+      "en el mes tercero, que es Siván"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sivan",
+    "en sivan",
+    "mes de sivan",
+    "el mes de sivan",
+    "en el mes de sivan",
+    "tercero",
+    "el tercero",
+    "en el tercero",
+    "tercer mes",
+    "el tercer mes",
+    "mes tercero",
+    "el mes tercero",
+    "en el mes tercero",
+    "en el tercer mes"
+   ],
+   "mostrar": "Siván"
+  },
+  {
+   "id": "EST08-D06",
+   "dif": "dificil",
+   "ref": "Est 8:9",
+   "pregunta": "¿Qué día del mes llamaron a los escribanos para escribir lo que mandó Mardoqueo? (escribe el número)",
+   "explicacion": "Se escribió a judíos y a gobernantes de las provincias.",
+   "verificar": [
+    {
+     "ref": "8:9",
+     "contiene": [
+      "a los veintitrés días de ese mes"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "veintitres",
+    "23",
+    "el veintitres",
+    "el 23",
+    "dia veintitres",
+    "dia 23",
+    "el dia veintitres",
+    "el dia 23"
+   ],
+   "mostrar": "Veintitrés"
+  },
+  {
+   "id": "EST08-D07",
+   "dif": "dificil",
+   "ref": "Est 8:10",
+   "pregunta": "¿De dónde procedían los animales que montaban los correos de Mardoqueo?",
+   "explicacion": "Llevaban cartas a las provincias.",
+   "verificar": [
+    {
+     "ref": "8:10",
+     "contiene": [
+      "caballos veloces procedentes de los repastos reales"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De los repastos reales",
+    "De la casa de Amán",
+    "De las villas judías",
+    "De la tierra de Etiopía"
+   ]
+  },
+  {
+   "id": "EST08-D08",
+   "dif": "dificil",
+   "ref": "Est 8:11",
+   "pregunta": "¿Contra quiénes autorizaba a los judíos a luchar el edicto de Mardoqueo?",
+   "explicacion": "Valía en todas las provincias del rey.",
+   "verificar": [
+    {
+     "ref": "8:11",
+     "contiene": [
+      "con toda fuerza armada del pueblo o provincia que viniese contra ellos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Contra la fuerza armada que los atacara",
+    "Contra los príncipes que no pagaran",
+    "Contra los amigos que visitaron a Amán",
+    "Contra los pueblos de fuera del reino"
+   ]
+  },
+  {
+   "id": "EST08-D09",
+   "dif": "dificil",
+   "ref": "Est 8:15",
+   "pregunta": "¿De qué dos colores era el vestido real con que Mardoqueo salió de delante del rey Asuero?",
+   "explicacion": "Lo llevaba al salir de delante del rey.",
+   "verificar": [
+    {
+     "ref": "8:15",
+     "contiene": [
+      "con vestido real de azul y blanco"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "azul blanco",
+    "azul y blanco",
+    "de azul y blanco"
+   ],
+   "mostrar": "Azul y blanco",
+   "conjunto": true
+  },
+  {
+   "id": "EST08-D10",
+   "dif": "dificil",
+   "ref": "Est 8:15",
+   "pregunta": "¿De qué era el manto con que Mardoqueo salió de delante del rey Asuero?",
+   "explicacion": "Lo llevaba junto con el vestido real.",
+   "verificar": [
+    {
+     "ref": "8:15",
+     "contiene": [
+      "un manto de lino y púrpura"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De lino y púrpura",
+    "De lana y grana",
+    "De seda y plata",
+    "De piel y carmesí"
+   ]
+  },
+  {
+   "id": "EST08-D11",
+   "dif": "dificil",
+   "ref": "Est 8:16",
+   "pregunta": "¿Qué tuvieron los judíos, además de alegría, gozo y honra, tras salir Mardoqueo con vestido real?",
+   "explicacion": "Ocurrió tras darse el nuevo edicto.",
+   "verificar": [
+    {
+     "ref": "8:16",
+     "contiene": [
+      "los judíos tuvieron luz y alegría, y gozo y honra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Luz",
+    "Paz",
+    "Riqueza",
+    "Descanso"
+   ]
+  },
+  {
+   "id": "EST08-D12",
+   "dif": "dificil",
+   "ref": "Est 8:17",
+   "pregunta": "¿Por qué muchos de los pueblos de la tierra se hacían judíos tras el edicto de Mardoqueo?",
+   "explicacion": "Fueron muchos de entre aquellos pueblos.",
+   "verificar": [
+    {
+     "ref": "8:17",
+     "contiene": [
+      "se hacían judíos, porque el temor de los judíos había caído sobre ellos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por temor a los judíos",
+    "Por mandato de Asuero",
+    "Por amor a la reina",
+    "Por promesa de tierras"
+   ]
+  }
+ ]
+}
