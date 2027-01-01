@@ -1,0 +1,682 @@
+{
+ "libro": "Miqueas",
+ "nivel": "Miqueas 6",
+ "titulo": "El pleito de Jehová",
+ "capitulos": [
+  6
+ ],
+ "preguntas": [
+  {
+   "id": "MI06-F01",
+   "dif": "facil",
+   "ref": "Mi 6:4",
+   "pregunta": "En Miqueas, ¿de qué tierra recuerda Jehová que hizo subir a su pueblo?",
+   "explicacion": "Lo dice después de preguntarle qué le ha hecho.",
+   "verificar": [
+    {
+     "ref": "6:4",
+     "contiene": [
+      "yo te hice subir de la tierra de Egipto"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "egipto",
+    "de egipto",
+    "la tierra de egipto",
+    "de la tierra de egipto"
+   ],
+   "mostrar": "De Egipto"
+  },
+  {
+   "id": "MI06-F02",
+   "dif": "facil",
+   "ref": "Mi 6:4",
+   "pregunta": "En Miqueas, ¿a qué tres personas dice Jehová que envió delante de su pueblo?",
+   "explicacion": "Lo cuenta al recordar lo que hizo por su pueblo.",
+   "verificar": [
+    {
+     "ref": "6:4",
+     "contiene": [
+      "envié delante de ti a Moisés, a Aarón y a María"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "moises aaron maria",
+    "moises aaron y maria",
+    "moises a aaron y a maria",
+    "a moises a aaron y a maria"
+   ],
+   "mostrar": "Moisés, Aarón y María",
+   "conjunto": true
+  },
+  {
+   "id": "MI06-F03",
+   "dif": "facil",
+   "ref": "Mi 6:5",
+   "pregunta": "En Miqueas, ¿de dónde era rey Balac?",
+   "explicacion": "Jehová pide a su pueblo que recuerde lo que aconsejó.",
+   "verificar": [
+    {
+     "ref": "6:5",
+     "contiene": [
+      "qué aconsejó Balac rey de Moab"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "moab",
+    "de moab"
+   ],
+   "mostrar": "De Moab"
+  },
+  {
+   "id": "MI06-F04",
+   "dif": "facil",
+   "ref": "Mi 6:5",
+   "pregunta": "En Miqueas, ¿qué hijo de Beor respondió a Balac?",
+   "explicacion": "Jehová pide a su pueblo que se acuerde de aquella respuesta.",
+   "verificar": [
+    {
+     "ref": "6:5",
+     "contiene": [
+      "qué le respondió Balaam hijo de Beor"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "balaam"
+   ],
+   "mostrar": "Balaam"
+  },
+  {
+   "id": "MI06-F05",
+   "dif": "facil",
+   "ref": "Mi 6:6",
+   "pregunta": "En Miqueas, quien pregunta con qué se presentará ante Jehová menciona unos animales de un año. ¿Cuáles?",
+   "explicacion": "Los nombra junto con los holocaustos.",
+   "verificar": [
+    {
+     "ref": "6:6",
+     "contiene": [
+      "con becerros de un año"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "becerros",
+    "los becerros",
+    "con becerros"
+   ],
+   "mostrar": "Becerros"
+  },
+  {
+   "id": "MI06-F06",
+   "dif": "facil",
+   "ref": "Mi 6:7",
+   "pregunta": "En Miqueas, ¿cuántos arroyos de aceite menciona quien pregunta qué agradará a Jehová? (escribe el número)",
+   "explicacion": "Aparecen en una pregunta, no en un mandato.",
+   "verificar": [
+    {
+     "ref": "6:7",
+     "contiene": [
+      "de diez mil arroyos de aceite"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "diez mil",
+    "10000",
+    "10 000",
+    "10 000",
+    "diez mil arroyos"
+   ],
+   "mostrar": "Diez mil"
+  },
+  {
+   "id": "MI06-F07",
+   "dif": "facil",
+   "ref": "Mi 6:8",
+   "pregunta": "En Miqueas, ¿qué se dice que pide Jehová del hombre?",
+   "explicacion": "La respuesta empieza con «Oh hombre».",
+   "verificar": [
+    {
+     "ref": "6:8",
+     "contiene": [
+      "qué pide Jehová de ti",
+      "hacer justicia, y amar misericordia, y humillarte ante tu Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hacer justicia, amar misericordia y humillarse",
+    "Guardar las fiestas, ayunar y ofrecer incienso",
+    "Edificar altares, dar diezmos y cantar",
+    "Levantarse de noche, velar y vestirse de cilicio"
+   ]
+  },
+  {
+   "id": "MI06-F08",
+   "dif": "facil",
+   "ref": "Mi 6:9",
+   "pregunta": "En Miqueas, ¿a quién clama la voz de Jehová?",
+   "explicacion": "Después se pide atención al castigo.",
+   "verificar": [
+    {
+     "ref": "6:9",
+     "contiene": [
+      "La voz de Jehová clama a la ciudad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A la ciudad",
+    "Al desierto",
+    "Al mar",
+    "Al santuario"
+   ]
+  },
+  {
+   "id": "MI06-F09",
+   "dif": "facil",
+   "ref": "Mi 6:10",
+   "pregunta": "En Miqueas, ¿qué clase de medida se llama «detestable»?",
+   "explicacion": "Se pregunta si aún la hay en casa del impío.",
+   "verificar": [
+    {
+     "ref": "6:10",
+     "contiene": [
+      "medida escasa que es detestable"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La escasa",
+    "La colmada",
+    "La prestada",
+    "La extranjera"
+   ]
+  },
+  {
+   "id": "MI06-F10",
+   "dif": "facil",
+   "ref": "Mi 6:12",
+   "pregunta": "En Miqueas, ¿de qué se colmaron los ricos de la ciudad?",
+   "explicacion": "Luego se habla de lo que hacen los moradores.",
+   "verificar": [
+    {
+     "ref": "6:12",
+     "contiene": [
+      "Sus ricos se colmaron de rapiña"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De rapiña",
+    "De vino",
+    "De soberbia",
+    "De idolatría"
+   ]
+  },
+  {
+   "id": "MI06-F11",
+   "dif": "facil",
+   "ref": "Mi 6:14",
+   "pregunta": "En Miqueas se anuncia como castigo: «Comerás, y…». ¿Cómo sigue la frase?",
+   "explicacion": "Es el primero de varios anuncios parecidos.",
+   "verificar": [
+    {
+     "ref": "6:14",
+     "contiene": [
+      "Comerás, y no te saciarás"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No te saciarás",
+    "No darás gracias",
+    "No hallarás sabor",
+    "No tendrás compañía"
+   ]
+  },
+  {
+   "id": "MI06-F12",
+   "dif": "facil",
+   "ref": "Mi 6:14",
+   "pregunta": "En Miqueas, ¿a qué dice Jehová que entregará lo que se logre salvar?",
+   "explicacion": "Lo anuncia a quienes recogerán sin salvar.",
+   "verificar": [
+    {
+     "ref": "6:14",
+     "contiene": [
+      "lo que salvares, lo entregaré yo a la espada"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A la espada",
+    "Al fuego",
+    "A la langosta",
+    "Al mar"
+   ]
+  },
+  {
+   "id": "MI06-F13",
+   "dif": "facil",
+   "ref": "Mi 6:15",
+   "pregunta": "En Miqueas se anuncia como castigo: «Sembrarás, mas no…». ¿Qué palabra sigue?",
+   "explicacion": "Después se habla de las aceitunas y del mosto.",
+   "verificar": [
+    {
+     "ref": "6:15",
+     "contiene": [
+      "Sembrarás, mas no segarás"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "segaras",
+    "no segaras",
+    "mas no segaras",
+    "cosecharas",
+    "no cosecharas"
+   ],
+   "mostrar": "Segarás"
+  },
+  {
+   "id": "MI06-D01",
+   "dif": "dificil",
+   "ref": "Mi 6:1",
+   "pregunta": "En Miqueas, Jehová manda levantarse y contender. ¿Quiénes han de oír la voz del que contiende?",
+   "explicacion": "Es la orden con la que empieza el capítulo.",
+   "verificar": [
+    {
+     "ref": "6:1",
+     "contiene": [
+      "Levántate, contiende",
+      "oigan los collados tu voz"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los collados",
+    "Los cielos",
+    "Las islas",
+    "Los desiertos"
+   ]
+  },
+  {
+   "id": "MI06-D02",
+   "dif": "dificil",
+   "ref": "Mi 6:2",
+   "pregunta": "En Miqueas, ¿qué parte de la tierra es llamada a oír el pleito de Jehová?",
+   "explicacion": "El texto dice que Jehová altercará con Israel.",
+   "verificar": [
+    {
+     "ref": "6:2",
+     "contiene": [
+      "fuertes cimientos de la tierra, el pleito de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sus fuertes cimientos",
+    "Sus anchos mares",
+    "Sus verdes campos",
+    "Sus grandes ríos"
+   ]
+  },
+  {
+   "id": "MI06-D03",
+   "dif": "dificil",
+   "ref": "Mi 6:3",
+   "pregunta": "En Miqueas, Jehová pregunta a su pueblo: «¿qué te he hecho, o en qué te he…?». ¿Qué palabra completa la pregunta?",
+   "explicacion": "Después le pide que responda.",
+   "verificar": [
+    {
+     "ref": "6:3",
+     "contiene": [
+      "¿qué te he hecho, o en qué te he molestado?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Molestado",
+    "Engañado",
+    "Empobrecido",
+    "Avergonzado"
+   ]
+  },
+  {
+   "id": "MI06-D04",
+   "dif": "dificil",
+   "ref": "Mi 6:4",
+   "pregunta": "En Miqueas, ¿de qué casa dice Jehová que redimió a su pueblo?",
+   "explicacion": "Lo recuerda antes de nombrar a quienes envió delante.",
+   "verificar": [
+    {
+     "ref": "6:4",
+     "contiene": [
+      "de la casa de servidumbre te redimí"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De la casa de servidumbre",
+    "De la casa de Labán",
+    "De la casa de Saúl",
+    "De la casa de los extraños"
+   ]
+  },
+  {
+   "id": "MI06-D05",
+   "dif": "dificil",
+   "ref": "Mi 6:5",
+   "pregunta": "En Miqueas, al pedir a su pueblo que recuerde lo que aconsejó Balac, ¿qué recorrido nombra Jehová?",
+   "explicacion": "Los dos lugares cierran ese recuerdo.",
+   "verificar": [
+    {
+     "ref": "6:5",
+     "contiene": [
+      "desde Sitim hasta Gilgal"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Desde Sitim hasta Gilgal",
+    "Desde Dan hasta Beerseba",
+    "Desde Jericó hasta Hai",
+    "Desde Siquem hasta Silo"
+   ]
+  },
+  {
+   "id": "MI06-D06",
+   "dif": "dificil",
+   "ref": "Mi 6:5",
+   "pregunta": "En Miqueas, ¿para qué debe acordarse el pueblo de lo que aconsejó Balac?",
+   "explicacion": "Se lo pide llamándolo «Pueblo mío».",
+   "verificar": [
+    {
+     "ref": "6:5",
+     "contiene": [
+      "para que conozcas las justicias de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para que conozca las justicias de Jehová",
+    "Para que huya de la ira de Jehová",
+    "Para que cante las alabanzas de Jehová",
+    "Para que vuelva al templo de Jehová"
+   ]
+  },
+  {
+   "id": "MI06-D07",
+   "dif": "dificil",
+   "ref": "Mi 6:6",
+   "pregunta": "En Miqueas, quien pregunta con qué se presentará ante Jehová, ¿cómo llama al Dios al que adorará?",
+   "explicacion": "Se pregunta qué debe llevar ante él.",
+   "verificar": [
+    {
+     "ref": "6:6",
+     "contiene": [
+      "y adoraré al Dios Altísimo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Dios Altísimo",
+    "Dios Todopoderoso",
+    "Dios de Jacob",
+    "Dios de los ejércitos"
+   ]
+  },
+  {
+   "id": "MI06-D08",
+   "dif": "dificil",
+   "ref": "Mi 6:7",
+   "pregunta": "En Miqueas, ¿de qué animales menciona «millares» quien pregunta qué agradará a Jehová?",
+   "explicacion": "Los nombra junto a los arroyos de aceite.",
+   "verificar": [
+    {
+     "ref": "6:7",
+     "contiene": [
+      "¿Se agradará Jehová de millares de carneros"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "carneros",
+    "de carneros",
+    "los carneros"
+   ],
+   "mostrar": "De carneros"
+  },
+  {
+   "id": "MI06-D09",
+   "dif": "dificil",
+   "ref": "Mi 6:8",
+   "pregunta": "En Miqueas, antes de decir qué pide Jehová, ¿qué se dice que le ha sido declarado al hombre?",
+   "explicacion": "La frase empieza con «Oh hombre».",
+   "verificar": [
+    {
+     "ref": "6:8",
+     "contiene": [
+      "él te ha declarado lo que es bueno"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo que es bueno",
+    "Lo que es oculto",
+    "Lo que es eterno",
+    "Lo que es vano"
+   ]
+  },
+  {
+   "id": "MI06-D10",
+   "dif": "dificil",
+   "ref": "Mi 6:9",
+   "pregunta": "En Miqueas, cuando clama la voz de Jehová, ¿a qué se manda prestar atención, además de «a quien lo establece»?",
+   "explicacion": "También se dice que es sabio temer su nombre.",
+   "verificar": [
+    {
+     "ref": "6:9",
+     "contiene": [
+      "Prestad atención al castigo, y a quien lo establece"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al castigo",
+    "Al pacto",
+    "Al ayuno",
+    "Al reino"
+   ]
+  },
+  {
+   "id": "MI06-D11",
+   "dif": "dificil",
+   "ref": "Mi 6:11",
+   "pregunta": "En Miqueas se pregunta: «¿Daré por inocente al que tiene balanza falsa y…?». ¿Qué más tiene?",
+   "explicacion": "La pregunta queda sin respuesta expresa en el texto.",
+   "verificar": [
+    {
+     "ref": "6:11",
+     "contiene": [
+      "balanza falsa y bolsa de pesas engañosas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Bolsa de pesas engañosas",
+    "Cántaro de vino aguado",
+    "Vara de medir quebrada",
+    "Lámpara de aceite robado"
+   ]
+  },
+  {
+   "id": "MI06-D12",
+   "dif": "dificil",
+   "ref": "Mi 6:12",
+   "pregunta": "En Miqueas, ¿qué hablaron los moradores de la ciudad a la que clama Jehová?",
+   "explicacion": "Se añade que su lengua es engañosa.",
+   "verificar": [
+    {
+     "ref": "6:12",
+     "contiene": [
+      "sus moradores hablaron mentira"
+     ]
+    },
+    {
+     "ref": "6:9",
+     "contiene": [
+      "La voz de Jehová clama a la ciudad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Mentira",
+    "Blasfemia",
+    "Necedad",
+    "Maldición"
+   ]
+  },
+  {
+   "id": "MI06-D13",
+   "dif": "dificil",
+   "ref": "Mi 6:13",
+   "pregunta": "En Miqueas, ¿qué dice Jehová que hizo al herir y asolar «por tus pecados»?",
+   "explicacion": "Lo dice tras hablar de los ricos y los moradores.",
+   "verificar": [
+    {
+     "ref": "6:13",
+     "contiene": [
+      "te hice enflaquecer hiriéndote, asolándote por tus pecados"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Te hice enflaquecer",
+    "Te hice enmudecer",
+    "Te hice extraviar",
+    "Te hice envejecer"
+   ]
+  },
+  {
+   "id": "MI06-D14",
+   "dif": "dificil",
+   "ref": "Mi 6:15",
+   "pregunta": "En Miqueas se anuncia como castigo que pisarán aceitunas. ¿Qué no harán con el aceite?",
+   "explicacion": "Algo parecido se dice del mosto y el vino.",
+   "verificar": [
+    {
+     "ref": "6:15",
+     "contiene": [
+      "pisarás aceitunas, mas no te ungirás con el aceite"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ungirse",
+    "Venderlo",
+    "Ofrecerlo",
+    "Encender lámparas"
+   ]
+  },
+  {
+   "id": "MI06-D15",
+   "dif": "dificil",
+   "ref": "Mi 6:16",
+   "pregunta": "En Miqueas, ¿los mandamientos de qué hombre se reprocha haber guardado?",
+   "explicacion": "El reproche continúa con las obras de una casa.",
+   "verificar": [
+    {
+     "ref": "6:16",
+     "contiene": [
+      "los mandamientos de Omri se han guardado"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "omri",
+    "de omri",
+    "los de omri"
+   ],
+   "mostrar": "De Omri"
+  },
+  {
+   "id": "MI06-D16",
+   "dif": "dificil",
+   "ref": "Mi 6:16",
+   "pregunta": "En Miqueas se reprocha haber guardado «toda obra de la casa de…». ¿De quién?",
+   "explicacion": "También se les reprocha andar en los consejos de ellos.",
+   "verificar": [
+    {
+     "ref": "6:16",
+     "contiene": [
+      "toda obra de la casa de Acab"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "acab",
+    "de acab",
+    "la casa de acab"
+   ],
+   "mostrar": "De Acab"
+  },
+  {
+   "id": "MI06-D17",
+   "dif": "dificil",
+   "ref": "Mi 6:16",
+   "pregunta": "En Miqueas, cuando Jehová anuncia que pondrá a su pueblo en asolamiento, ¿para qué dice que pondrá a sus moradores?",
+   "explicacion": "También anuncia que llevarán oprobio.",
+   "verificar": [
+    {
+     "ref": "6:16",
+     "contiene": [
+      "y tus moradores para burla"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para burla",
+    "Para rescate",
+    "Para servidumbre",
+    "Para testimonio"
+   ]
+  }
+ ]
+}

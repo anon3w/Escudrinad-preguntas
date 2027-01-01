@@ -1,0 +1,653 @@
+{
+ "libro": "Miqueas",
+ "nivel": "Miqueas 5",
+ "titulo": "El que será Señor en Israel",
+ "capitulos": [
+  5
+ ],
+ "preguntas": [
+  {
+   "id": "MI05-F01",
+   "dif": "facil",
+   "ref": "Mi 5:1",
+   "pregunta": "En Miqueas, ¿a quién se dice que herirán con vara en la mejilla?",
+   "explicacion": "Se dice en medio de un sitio.",
+   "verificar": [
+    {
+     "ref": "5:1",
+     "contiene": [
+      "con vara herirán en la mejilla al juez de Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al juez de Israel",
+    "Al rey de Judá",
+    "Al profeta de Jehová",
+    "Al sumo sacerdote"
+   ]
+  },
+  {
+   "id": "MI05-F02",
+   "dif": "facil",
+   "ref": "Mi 5:2",
+   "pregunta": "En Miqueas, ¿a qué población se le dice «de ti me saldrá el que será Señor en Israel»?",
+   "explicacion": "El texto le habla directamente, de tú.",
+   "verificar": [
+    {
+     "ref": "5:2",
+     "contiene": [
+      "Pero tú, Belén Efrata",
+      "de ti me saldrá el que será Señor en Israel"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "belen efrata",
+    "belen",
+    "a belen",
+    "a belen efrata",
+    "belen de efrata",
+    "efrata"
+   ],
+   "mostrar": "Belén Efrata"
+  },
+  {
+   "id": "MI05-F03",
+   "dif": "facil",
+   "ref": "Mi 5:4",
+   "pregunta": "En Miqueas, ¿qué hará con poder de Jehová el que será Señor en Israel?",
+   "explicacion": "También con grandeza del nombre de Jehová su Dios.",
+   "verificar": [
+    {
+     "ref": "5:4",
+     "contiene": [
+      "apacentará con poder de Jehová"
+     ]
+    },
+    {
+     "ref": "5:2",
+     "contiene": [
+      "el que será Señor en Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Apacentar",
+    "Edificar",
+    "Sembrar",
+    "Navegar"
+   ]
+  },
+  {
+   "id": "MI05-F04",
+   "dif": "facil",
+   "ref": "Mi 5:4",
+   "pregunta": "En Miqueas, ¿hasta dónde será engrandecido el que será Señor en Israel?",
+   "explicacion": "En el mismo versículo se dice que morarán seguros.",
+   "verificar": [
+    {
+     "ref": "5:4",
+     "contiene": [
+      "será engrandecido hasta los fines de la tierra"
+     ]
+    },
+    {
+     "ref": "5:2",
+     "contiene": [
+      "el que será Señor en Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hasta los fines de la tierra",
+    "Hasta el monte Líbano",
+    "Hasta el río de Egipto",
+    "Hasta las puertas de Damasco"
+   ]
+  },
+  {
+   "id": "MI05-F05",
+   "dif": "facil",
+   "ref": "Mi 5:5",
+   "pregunta": "En Miqueas se lee: «Y éste será nuestra…». ¿Qué palabra completa la frase?",
+   "explicacion": "Justo después se habla de la llegada del asirio.",
+   "verificar": [
+    {
+     "ref": "5:5",
+     "contiene": [
+      "Y éste será nuestra paz"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "paz",
+    "la paz",
+    "nuestra paz"
+   ],
+   "mostrar": "Paz"
+  },
+  {
+   "id": "MI05-F06",
+   "dif": "facil",
+   "ref": "Mi 5:5",
+   "pregunta": "En Miqueas, ¿cuántos pastores se levantarán contra el asirio? (escribe el número)",
+   "explicacion": "Será cuando venga a la tierra.",
+   "verificar": [
+    {
+     "ref": "5:5",
+     "contiene": [
+      "levantaremos contra él siete pastores"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "siete",
+    "7",
+    "siete pastores",
+    "7 pastores"
+   ],
+   "mostrar": "Siete"
+  },
+  {
+   "id": "MI05-F07",
+   "dif": "facil",
+   "ref": "Mi 5:7",
+   "pregunta": "En Miqueas, el remanente de Jacob será en medio de muchos pueblos «como el … de Jehová». ¿Qué palabra falta?",
+   "explicacion": "También se le compara con las lluvias.",
+   "verificar": [
+    {
+     "ref": "5:7",
+     "contiene": [
+      "como el rocío de Jehová"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "rocio",
+    "el rocio"
+   ],
+   "mostrar": "Rocío"
+  },
+  {
+   "id": "MI05-F08",
+   "dif": "facil",
+   "ref": "Mi 5:8",
+   "pregunta": "En Miqueas, ¿con qué fiera se compara al remanente de Jacob entre las naciones?",
+   "explicacion": "La comparación lo sitúa entre las bestias de la selva.",
+   "verificar": [
+    {
+     "ref": "5:8",
+     "contiene": [
+      "como el león entre las bestias de la selva"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "leon",
+    "el leon",
+    "un leon",
+    "con el leon",
+    "con un leon",
+    "cachorro del leon",
+    "el cachorro del leon",
+    "cachorro de leon",
+    "un cachorro de leon"
+   ],
+   "mostrar": "El león"
+  },
+  {
+   "id": "MI05-F09",
+   "dif": "facil",
+   "ref": "Mi 5:9",
+   "pregunta": "En Miqueas, ¿qué se anuncia para «todos tus adversarios»?",
+   "explicacion": "Antes se dice que la mano se alzará sobre los enemigos.",
+   "verificar": [
+    {
+     "ref": "5:9",
+     "contiene": [
+      "todos tus adversarios serán destruidos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Serán destruidos",
+    "Pagarán tributo",
+    "Huirán al desierto",
+    "Serán perdonados"
+   ]
+  },
+  {
+   "id": "MI05-F10",
+   "dif": "facil",
+   "ref": "Mi 5:10",
+   "pregunta": "En Miqueas, ¿qué animales dice Jehová que hará matar «de en medio de ti»?",
+   "explicacion": "Es lo primero que anuncia para aquel día.",
+   "verificar": [
+    {
+     "ref": "5:10",
+     "contiene": [
+      "haré matar tus caballos de en medio de ti"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "caballos",
+    "los caballos",
+    "tus caballos"
+   ],
+   "mostrar": "Los caballos"
+  },
+  {
+   "id": "MI05-F11",
+   "dif": "facil",
+   "ref": "Mi 5:10",
+   "pregunta": "En Miqueas, ¿cuál de estas cosas anuncia Jehová que hará destruir «en aquel día»?",
+   "explicacion": "Forma parte de una lista de cosas que Jehová quitará.",
+   "verificar": [
+    {
+     "ref": "5:10",
+     "contiene": [
+      "y haré destruir tus carros",
+      "Acontecerá en aquel día"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los carros",
+    "Las naves",
+    "Los molinos",
+    "Los graneros"
+   ]
+  },
+  {
+   "id": "MI05-F12",
+   "dif": "facil",
+   "ref": "Mi 5:12",
+   "pregunta": "En Miqueas, ¿quiénes dice Jehová que ya no se hallarán «en ti»?",
+   "explicacion": "Es uno de los anuncios de Jehová para aquel día.",
+   "verificar": [
+    {
+     "ref": "5:12",
+     "contiene": [
+      "no se hallarán en ti agoreros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Agoreros",
+    "Escribas",
+    "Mercaderes",
+    "Cantores"
+   ]
+  },
+  {
+   "id": "MI05-F13",
+   "dif": "facil",
+   "ref": "Mi 5:14",
+   "pregunta": "En Miqueas, ¿de quién son las imágenes que Jehová dice que arrancará?",
+   "explicacion": "En el mismo versículo anuncia que destruirá ciudades.",
+   "verificar": [
+    {
+     "ref": "5:14",
+     "contiene": [
+      "Arrancaré tus imágenes de Asera"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "asera",
+    "de asera",
+    "la diosa asera"
+   ],
+   "mostrar": "De Asera"
+  },
+  {
+   "id": "MI05-D01",
+   "dif": "dificil",
+   "ref": "Mi 5:1",
+   "pregunta": "En Miqueas se ordena: «Rodéate ahora de muros». ¿Cómo se llama a quien recibe esa orden?",
+   "explicacion": "El texto añade: «nos han sitiado».",
+   "verificar": [
+    {
+     "ref": "5:1",
+     "contiene": [
+      "Rodéate ahora de muros, hija de guerreros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hija de guerreros",
+    "Hija de Sion",
+    "Hija de extranjeros",
+    "Hija de reyes"
+   ]
+  },
+  {
+   "id": "MI05-D02",
+   "dif": "dificil",
+   "ref": "Mi 5:2",
+   "pregunta": "En Miqueas, ¿cómo se describe el lugar del que saldrá el que será Señor en Israel?",
+   "explicacion": "Se lo dice al propio lugar, hablándole de tú.",
+   "verificar": [
+    {
+     "ref": "5:2",
+     "contiene": [
+      "pequeña para estar entre las familias de Judá"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Pequeño para estar entre las familias de Judá",
+    "Fuerte para defender las puertas de Judá",
+    "Rico para dar tributo a los reyes de Judá",
+    "Lejano para subir a las fiestas de Judá"
+   ]
+  },
+  {
+   "id": "MI05-D03",
+   "dif": "dificil",
+   "ref": "Mi 5:2",
+   "pregunta": "En Miqueas, ¿desde cuándo son las salidas del que será Señor en Israel?",
+   "explicacion": "El texto añade «desde los días de la eternidad».",
+   "verificar": [
+    {
+     "ref": "5:2",
+     "contiene": [
+      "sus salidas son desde el principio"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Desde el principio",
+    "Desde el diluvio",
+    "Desde los días de Moisés",
+    "Desde los días de David"
+   ]
+  },
+  {
+   "id": "MI05-D04",
+   "dif": "dificil",
+   "ref": "Mi 5:3",
+   "pregunta": "En Miqueas, tras anunciar al que será Señor en Israel, ¿hasta qué tiempo se dice que «los dejará»?",
+   "explicacion": "Luego se habla del resto de sus hermanos.",
+   "verificar": [
+    {
+     "ref": "5:3",
+     "contiene": [
+      "los dejará hasta el tiempo que dé a luz la que ha de dar a luz"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hasta que dé a luz la que ha de dar a luz",
+    "Hasta que se seque el río que riega la tierra",
+    "Hasta que muera el rey que los ha sitiado",
+    "Hasta que vuelva el profeta que ha de volver"
+   ]
+  },
+  {
+   "id": "MI05-D05",
+   "dif": "dificil",
+   "ref": "Mi 5:3",
+   "pregunta": "En Miqueas, ¿con quiénes se volverá «el resto de sus hermanos»?",
+   "explicacion": "Será después del tiempo en que «los dejará».",
+   "verificar": [
+    {
+     "ref": "5:3",
+     "contiene": [
+      "el resto de sus hermanos se volverá con los hijos de Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con los hijos de Israel",
+    "Con los hijos de Leví",
+    "Con los hijos de Efraín",
+    "Con los hijos de Benjamín"
+   ]
+  },
+  {
+   "id": "MI05-D06",
+   "dif": "dificil",
+   "ref": "Mi 5:5",
+   "pregunta": "En Miqueas, ¿cuántos hombres principales se levantarán contra el asirio, además de los pastores? (escribe el número)",
+   "explicacion": "Se levantarán junto con los pastores.",
+   "verificar": [
+    {
+     "ref": "5:5",
+     "contiene": [
+      "y ocho hombres principales"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ocho",
+    "8",
+    "ocho hombres",
+    "ocho hombres principales",
+    "8 hombres principales"
+   ],
+   "mostrar": "Ocho"
+  },
+  {
+   "id": "MI05-D07",
+   "dif": "dificil",
+   "ref": "Mi 5:5",
+   "pregunta": "En Miqueas, además de los confines, ¿qué se dice que hollará el asirio cuando venga?",
+   "explicacion": "Entonces se levantarán contra él.",
+   "verificar": [
+    {
+     "ref": "5:5",
+     "contiene": [
+      "cuando hollare nuestros palacios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los palacios",
+    "Los sembrados",
+    "Los altares",
+    "Los sepulcros"
+   ]
+  },
+  {
+   "id": "MI05-D08",
+   "dif": "dificil",
+   "ref": "Mi 5:6",
+   "pregunta": "En Miqueas, además de la tierra de Asiria, ¿la tierra de quién será devastada con espadas?",
+   "explicacion": "Las dos tierras se nombran en el mismo versículo.",
+   "verificar": [
+    {
+     "ref": "5:6",
+     "contiene": [
+      "con sus espadas la tierra de Nimrod"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "nimrod",
+    "de nimrod",
+    "la de nimrod",
+    "la tierra de nimrod"
+   ],
+   "mostrar": "De Nimrod"
+  },
+  {
+   "id": "MI05-D09",
+   "dif": "dificil",
+   "ref": "Mi 5:7",
+   "pregunta": "En Miqueas, el remanente de Jacob será como las lluvias. ¿Sobre qué caen esas lluvias?",
+   "explicacion": "La comparación lo sitúa en medio de muchos pueblos.",
+   "verificar": [
+    {
+     "ref": "5:7",
+     "contiene": [
+      "como las lluvias sobre la hierba"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sobre la hierba",
+    "Sobre la viña",
+    "Sobre los montes",
+    "Sobre el trigo"
+   ]
+  },
+  {
+   "id": "MI05-D10",
+   "dif": "dificil",
+   "ref": "Mi 5:7",
+   "pregunta": "En Miqueas, ¿a quiénes no esperan las lluvias con las que se compara al remanente de Jacob?",
+   "explicacion": "Así termina esta comparación.",
+   "verificar": [
+    {
+     "ref": "5:7",
+     "contiene": [
+      "las cuales no esperan a varón, ni aguardan a hijos de hombres"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ni a varón ni a hijos de hombres",
+    "Ni al pastor ni a su rebaño",
+    "Ni al rey ni a sus príncipes",
+    "Ni al sembrador ni a sus siervos"
+   ]
+  },
+  {
+   "id": "MI05-D11",
+   "dif": "dificil",
+   "ref": "Mi 5:8",
+   "pregunta": "En Miqueas, el remanente de Jacob se compara con una fiera entre las bestias de la selva y entre manadas. ¿De qué animales son esas manadas?",
+   "explicacion": "El texto dice que no hay quien escape.",
+   "verificar": [
+    {
+     "ref": "5:8",
+     "contiene": [
+      "entre las manadas de las ovejas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ovejas",
+    "de ovejas",
+    "las ovejas",
+    "de las ovejas"
+   ],
+   "mostrar": "De ovejas"
+  },
+  {
+   "id": "MI05-D12",
+   "dif": "dificil",
+   "ref": "Mi 5:11",
+   "pregunta": "En Miqueas, además de destruir las ciudades de la tierra, ¿qué dice Jehová que arruinará?",
+   "explicacion": "Las dos cosas se anuncian en el mismo versículo.",
+   "verificar": [
+    {
+     "ref": "5:11",
+     "contiene": [
+      "arruinaré todas tus fortalezas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Todas las fortalezas",
+    "Todos los caminos",
+    "Todos los pozos",
+    "Todas las viñas"
+   ]
+  },
+  {
+   "id": "MI05-D13",
+   "dif": "dificil",
+   "ref": "Mi 5:12",
+   "pregunta": "En Miqueas, ¿qué dice Jehová que destruirá «de tu mano»?",
+   "explicacion": "Es uno de los anuncios de Jehová para aquel día.",
+   "verificar": [
+    {
+     "ref": "5:12",
+     "contiene": [
+      "destruiré de tu mano las hechicerías"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las hechicerías",
+    "Las espadas",
+    "Las ganancias",
+    "Las cadenas"
+   ]
+  },
+  {
+   "id": "MI05-D14",
+   "dif": "dificil",
+   "ref": "Mi 5:13",
+   "pregunta": "En Miqueas, Jehová dice: «nunca más te inclinarás…». ¿A qué?",
+   "explicacion": "Lo dice al anunciar que destruirá esculturas e imágenes.",
+   "verificar": [
+    {
+     "ref": "5:13",
+     "contiene": [
+      "nunca más te inclinarás a la obra de tus manos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A la obra de tus manos",
+    "Al rey de Asiria",
+    "Al ejército del cielo",
+    "A los dioses de Egipto"
+   ]
+  },
+  {
+   "id": "MI05-D15",
+   "dif": "dificil",
+   "ref": "Mi 5:15",
+   "pregunta": "En Miqueas, ¿en quiénes hará venganza Jehová con ira y con furor?",
+   "explicacion": "Con este anuncio se cierra el capítulo.",
+   "verificar": [
+    {
+     "ref": "5:15",
+     "contiene": [
+      "haré venganza en las naciones que no obedecieron"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En las naciones que no obedecieron",
+    "En los reyes que no pagaron",
+    "En los profetas que mintieron",
+    "En los guerreros que huyeron"
+   ]
+  }
+ ]
+}

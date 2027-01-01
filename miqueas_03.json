@@ -1,0 +1,472 @@
+{
+ "libro": "Miqueas",
+ "nivel": "Miqueas 3",
+ "titulo": "Oíd ahora esto",
+ "capitulos": [
+  3
+ ],
+ "preguntas": [
+  {
+   "id": "MI03-F01",
+   "dif": "facil",
+   "ref": "Mi 3:1",
+   "pregunta": "En Miqueas, ¿qué se pregunta a los príncipes de Jacob si no les concierne saber?",
+   "explicacion": "Antes se les pide que oigan.",
+   "verificar": [
+    {
+     "ref": "3:1",
+     "contiene": [
+      "¿No concierne a vosotros saber lo que es justo?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo que es justo",
+    "Lo que es antiguo",
+    "Lo que está escrito",
+    "Lo que está oculto"
+   ]
+  },
+  {
+   "id": "MI03-F02",
+   "dif": "facil",
+   "ref": "Mi 3:2",
+   "pregunta": "En Miqueas, ¿qué aman los príncipes y jefes a quienes se manda oír?",
+   "explicacion": "Se les acusa por el daño que hacen al pueblo.",
+   "verificar": [
+    {
+     "ref": "3:2",
+     "contiene": [
+      "aborrecéis lo bueno y amáis lo malo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "lo malo",
+    "malo",
+    "el mal",
+    "mal"
+   ],
+   "mostrar": "Lo malo"
+  },
+  {
+   "id": "MI03-F03",
+   "dif": "facil",
+   "ref": "Mi 3:4",
+   "pregunta": "En Miqueas, ¿qué pasará cuando clamen a Jehová los que hicieron malvadas obras?",
+   "explicacion": "Es la consecuencia de lo que hicieron.",
+   "verificar": [
+    {
+     "ref": "3:4",
+     "contiene": [
+      "clamaréis a Jehová, y no os responderá"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No les responderá",
+    "Los enviará a Egipto",
+    "Les dará otro rey",
+    "Los librará al tercer día"
+   ]
+  },
+  {
+   "id": "MI03-F04",
+   "dif": "facil",
+   "ref": "Mi 3:5",
+   "pregunta": "En Miqueas, ¿qué claman los profetas que hacen errar al pueblo cuando tienen algo que comer?",
+   "explicacion": "Jehová habla acerca de ellos.",
+   "verificar": [
+    {
+     "ref": "3:5",
+     "contiene": [
+      "claman: Paz, cuando tienen algo que comer"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "paz",
+    "la paz"
+   ],
+   "mostrar": "Paz"
+  },
+  {
+   "id": "MI03-F05",
+   "dif": "facil",
+   "ref": "Mi 3:6",
+   "pregunta": "En Miqueas, ¿qué astro se pondrá sobre los profetas que hacen errar al pueblo, al anunciarles oscuridad?",
+   "explicacion": "También el día se entenebrecerá sobre ellos.",
+   "verificar": [
+    {
+     "ref": "3:6",
+     "contiene": [
+      "sobre los profetas se pondrá el sol"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El sol",
+    "La luna",
+    "El lucero",
+    "La última estrella"
+   ]
+  },
+  {
+   "id": "MI03-F06",
+   "dif": "facil",
+   "ref": "Mi 3:8",
+   "pregunta": "En Miqueas, ¿de qué dice estar lleno el que denuncia el pecado de Israel?",
+   "explicacion": "Habla tras el anuncio sobre los profetas.",
+   "verificar": [
+    {
+     "ref": "3:8",
+     "contiene": [
+      "yo estoy lleno de poder del Espíritu de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Del poder del Espíritu de Jehová",
+    "De la sabiduría de los ancianos",
+    "Del temor de los pueblos",
+    "De la ira de los reyes"
+   ]
+  },
+  {
+   "id": "MI03-F07",
+   "dif": "facil",
+   "ref": "Mi 3:9",
+   "pregunta": "En Miqueas, ¿qué abominan los jefes de la casa de Jacob?",
+   "explicacion": "Se les manda oír por segunda vez.",
+   "verificar": [
+    {
+     "ref": "3:9",
+     "contiene": [
+      "jefes de la casa de Jacob, y capitanes de la casa de Israel, que abomináis el juicio"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El juicio",
+    "El ayuno",
+    "La guerra",
+    "El trabajo"
+   ]
+  },
+  {
+   "id": "MI03-F08",
+   "dif": "facil",
+   "ref": "Mi 3:10",
+   "pregunta": "En Miqueas, ¿con qué edifican a Sion los jefes y capitanes?",
+   "explicacion": "Es una de las acusaciones contra ellos.",
+   "verificar": [
+    {
+     "ref": "3:10",
+     "contiene": [
+      "que edificáis a Sion con sangre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con sangre",
+    "Con oro",
+    "Con tributos",
+    "Con cedro"
+   ]
+  },
+  {
+   "id": "MI03-F09",
+   "dif": "facil",
+   "ref": "Mi 3:11",
+   "pregunta": "En Miqueas, ¿por qué adivinan los profetas de Jerusalén?",
+   "explicacion": "Se les acusa junto a jefes y sacerdotes.",
+   "verificar": [
+    {
+     "ref": "3:11",
+     "contiene": [
+      "sus profetas adivinan por dinero"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por dinero",
+    "Por temor",
+    "Por envidia",
+    "Por costumbre"
+   ]
+  },
+  {
+   "id": "MI03-F10",
+   "dif": "facil",
+   "ref": "Mi 3:11",
+   "pregunta": "En Miqueas, ¿qué aseguran los jefes, sacerdotes y profetas que se apoyan en Jehová?",
+   "explicacion": "Dicen que Jehová está entre ellos.",
+   "verificar": [
+    {
+     "ref": "3:11",
+     "contiene": [
+      "No vendrá mal sobre nosotros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que no vendrá mal sobre ellos",
+    "Que el rey los premiará",
+    "Que no faltará pan en sus casas",
+    "Que todos los pueblos los servirán"
+   ]
+  },
+  {
+   "id": "MI03-F11",
+   "dif": "facil",
+   "ref": "Mi 3:12",
+   "pregunta": "En Miqueas, ¿qué lugar será arado como campo?",
+   "explicacion": "Se dice que será a causa de los jefes y capitanes.",
+   "verificar": [
+    {
+     "ref": "3:12",
+     "contiene": [
+      "a causa de vosotros Sion será arada como campo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sion",
+    "Hebrón",
+    "Belén",
+    "Siquem"
+   ]
+  },
+  {
+   "id": "MI03-F12",
+   "dif": "facil",
+   "ref": "Mi 3:12",
+   "pregunta": "En Miqueas, ¿qué vendrá a ser Jerusalén a causa de sus jefes?",
+   "explicacion": "El anuncio incluye también el monte de la casa.",
+   "verificar": [
+    {
+     "ref": "3:12",
+     "contiene": [
+      "Jerusalén vendrá a ser montones de ruinas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Montones de ruinas",
+    "Cueva de ladrones",
+    "Lugar de pastos",
+    "Valle de sepulcros"
+   ]
+  },
+  {
+   "id": "MI03-D01",
+   "dif": "dificil",
+   "ref": "Mi 3:4",
+   "pregunta": "En Miqueas, ¿qué esconderá Jehová de los príncipes y jefes por sus malvadas obras?",
+   "explicacion": "Será en el tiempo en que clamen a él.",
+   "verificar": [
+    {
+     "ref": "3:4",
+     "contiene": [
+      "antes esconderá de vosotros su rostro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su rostro",
+    "Su nombre",
+    "Su ley",
+    "Su mano"
+   ]
+  },
+  {
+   "id": "MI03-D02",
+   "dif": "dificil",
+   "ref": "Mi 3:7",
+   "pregunta": "En Miqueas, los profetas serán avergonzados. ¿Quiénes se confundirán?",
+   "explicacion": "Unos y otros quedarán callados.",
+   "verificar": [
+    {
+     "ref": "3:7",
+     "contiene": [
+      "serán avergonzados los profetas, y se confundirán los adivinos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los adivinos",
+    "Los sacerdotes",
+    "Los escribas",
+    "Los mercaderes"
+   ]
+  },
+  {
+   "id": "MI03-D03",
+   "dif": "dificil",
+   "ref": "Mi 3:7",
+   "pregunta": "En Miqueas, ¿por qué cerrarán sus labios los profetas avergonzados?",
+   "explicacion": "No serán los únicos en callar.",
+   "verificar": [
+    {
+     "ref": "3:7",
+     "contiene": [
+      "cerrarán sus labios, porque no hay respuesta de Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque no hay respuesta de Dios",
+    "Porque el rey se lo prohíbe",
+    "Porque nadie les paga",
+    "Porque temen al pueblo"
+   ]
+  },
+  {
+   "id": "MI03-D04",
+   "dif": "dificil",
+   "ref": "Mi 3:8",
+   "pregunta": "En Miqueas, ¿qué denuncia a Jacob el que está lleno de juicio y de fuerza?",
+   "explicacion": "A Israel le denuncia su pecado.",
+   "verificar": [
+    {
+     "ref": "3:8",
+     "contiene": [
+      "para denunciar a Jacob su rebelión"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su rebelión",
+    "Su pobreza",
+    "Su tristeza",
+    "Su silencio"
+   ]
+  },
+  {
+   "id": "MI03-D05",
+   "dif": "dificil",
+   "ref": "Mi 3:9",
+   "pregunta": "En Miqueas, ¿qué pervierten los jefes y capitanes a quienes se manda oír?",
+   "explicacion": "Son de la casa de Jacob y de la casa de Israel.",
+   "verificar": [
+    {
+     "ref": "3:9",
+     "contiene": [
+      "pervertís todo el derecho"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Todo el derecho",
+    "Todo el culto",
+    "Todo el comercio",
+    "Todo el ejército"
+   ]
+  },
+  {
+   "id": "MI03-D06",
+   "dif": "dificil",
+   "ref": "Mi 3:10",
+   "pregunta": "En Miqueas, ¿con qué edifican a Jerusalén los jefes y capitanes?",
+   "explicacion": "Es una de las acusaciones contra ellos.",
+   "verificar": [
+    {
+     "ref": "3:10",
+     "contiene": [
+      "a Jerusalén con injusticia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con injusticia",
+    "Con soberbia",
+    "Con piedra labrada",
+    "Con plata ajena"
+   ]
+  },
+  {
+   "id": "MI03-D07",
+   "dif": "dificil",
+   "ref": "Mi 3:11",
+   "pregunta": "En Miqueas, ¿quiénes juzgan por cohecho?",
+   "explicacion": "Se dice al hablar de Sion y Jerusalén.",
+   "verificar": [
+    {
+     "ref": "3:11",
+     "contiene": [
+      "Sus jefes juzgan por cohecho"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los jefes",
+    "Los sacerdotes",
+    "Los profetas",
+    "Los adivinos"
+   ]
+  },
+  {
+   "id": "MI03-D08",
+   "dif": "dificil",
+   "ref": "Mi 3:11",
+   "pregunta": "En Miqueas, ¿qué hacen por precio los sacerdotes de Jerusalén?",
+   "explicacion": "Aun así se apoyan en Jehová.",
+   "verificar": [
+    {
+     "ref": "3:11",
+     "contiene": [
+      "sus sacerdotes enseñan por precio"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Enseñan",
+    "Cantan",
+    "Ayunan",
+    "Bendicen"
+   ]
+  },
+  {
+   "id": "MI03-D09",
+   "dif": "dificil",
+   "ref": "Mi 3:12",
+   "pregunta": "En Miqueas, ¿como qué vendrá a ser el monte de la casa a causa de los jefes?",
+   "explicacion": "Se anuncia junto a lo que pasará con la ciudad.",
+   "verificar": [
+    {
+     "ref": "3:12",
+     "contiene": [
+      "el monte de la casa como cumbres de bosque"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como cumbres de bosque",
+    "Como peña desnuda",
+    "Como tierra de sal",
+    "Como era vacía"
+   ]
+  }
+ ]
+}

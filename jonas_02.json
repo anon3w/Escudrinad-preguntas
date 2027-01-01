@@ -1,0 +1,397 @@
+{
+ "libro": "Jonás",
+ "nivel": "Jonás 2",
+ "titulo": "La oración de Jonás",
+ "capitulos": [
+  2
+ ],
+ "preguntas": [
+  {
+   "id": "JON02-F01",
+   "dif": "facil",
+   "ref": "Jon 2:2",
+   "pregunta": "En su oración, ¿en qué estado dice Jonás que invocó a Jehová?",
+   "explicacion": "Dice también que Jehová lo oyó.",
+   "verificar": [
+    {
+     "ref": "2:2",
+     "contiene": [
+      "Invoqué en mi angustia a Jehová, y él me oyó"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En su angustia",
+    "En su vejez",
+    "En su enfermedad",
+    "En su pobreza"
+   ]
+  },
+  {
+   "id": "JON02-F02",
+   "dif": "facil",
+   "ref": "Jon 2:3",
+   "pregunta": "En la oración de Jonás, ¿qué dos cosas de Jehová pasaron sobre él?",
+   "explicacion": "Jonás dice que pasaron todas.",
+   "verificar": [
+    {
+     "ref": "2:3",
+     "contiene": [
+      "Todas tus ondas y tus olas pasaron sobre mí"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ondas olas",
+    "ondas y olas",
+    "tus ondas y tus olas",
+    "sus ondas y sus olas",
+    "las ondas y las olas"
+   ],
+   "mostrar": "Sus ondas y sus olas",
+   "conjunto": true
+  },
+  {
+   "id": "JON02-F03",
+   "dif": "facil",
+   "ref": "Jon 2:4",
+   "pregunta": "¿Qué dijo Jonás en su oración que aún vería?",
+   "explicacion": "Lo dijo aunque se sentía desechado.",
+   "verificar": [
+    {
+     "ref": "2:4",
+     "contiene": [
+      "Mas aún veré tu santo templo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El santo templo de Jehová",
+    "La casa de su padre",
+    "La luz del sol",
+    "La tierra de los hebreos"
+   ]
+  },
+  {
+   "id": "JON02-F04",
+   "dif": "facil",
+   "ref": "Jon 2:5",
+   "pregunta": "¿Qué se enredó a la cabeza de Jonás, según su oración?",
+   "explicacion": "Jonás describe cómo lo rodeaban las aguas.",
+   "verificar": [
+    {
+     "ref": "2:5",
+     "contiene": [
+      "El alga se enredó a mi cabeza"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "alga",
+    "el alga",
+    "un alga",
+    "algas",
+    "las algas",
+    "unas algas"
+   ],
+   "mostrar": "El alga"
+  },
+  {
+   "id": "JON02-F05",
+   "dif": "facil",
+   "ref": "Jon 2:6",
+   "pregunta": "¿De dónde dice Jonás que Jehová sacó su vida?",
+   "explicacion": "Al decirlo lo llama «Jehová Dios mío».",
+   "verificar": [
+    {
+     "ref": "2:6",
+     "contiene": [
+      "Mas tú sacaste mi vida de la sepultura"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sepultura",
+    "la sepultura",
+    "de la sepultura",
+    "sepulcro",
+    "del sepulcro",
+    "el sepulcro"
+   ],
+   "mostrar": "De la sepultura"
+  },
+  {
+   "id": "JON02-F06",
+   "dif": "facil",
+   "ref": "Jon 2:7",
+   "pregunta": "¿Qué hizo Jonás cuando su alma desfallecía en él?",
+   "explicacion": "Dice que su oración llegó hasta Jehová.",
+   "verificar": [
+    {
+     "ref": "2:7",
+     "contiene": [
+      "Cuando mi alma desfallecía en mí, me acordé de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se acordó de Jehová",
+    "Se acordó de su tierra",
+    "Lloró por sus pecados",
+    "Pidió la muerte"
+   ]
+  },
+  {
+   "id": "JON02-F07",
+   "dif": "facil",
+   "ref": "Jon 2:9",
+   "pregunta": "¿Con qué voz dijo Jonás que ofrecería sacrificios a Jehová?",
+   "explicacion": "Lo dice casi al final de su oración.",
+   "verificar": [
+    {
+     "ref": "2:9",
+     "contiene": [
+      "Mas yo con voz de alabanza te ofreceré sacrificios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con voz de alabanza",
+    "Con voz de lamento",
+    "Con voz de trompeta",
+    "Con voz de ruego"
+   ]
+  },
+  {
+   "id": "JON02-F08",
+   "dif": "facil",
+   "ref": "Jon 2:9",
+   "pregunta": "¿Qué dijo Jonás al final de su oración que es de Jehová?",
+   "explicacion": "Con esa frase termina de orar.",
+   "verificar": [
+    {
+     "ref": "2:9",
+     "contiene": [
+      "La salvación es de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La salvación",
+    "La venganza",
+    "La sabiduría",
+    "La tierra"
+   ]
+  },
+  {
+   "id": "JON02-F09",
+   "dif": "facil",
+   "ref": "Jon 2:10",
+   "pregunta": "¿Qué hizo el pez con Jonás cuando Jehová se lo mandó?",
+   "explicacion": "Sucedió después de la oración de Jonás.",
+   "verificar": [
+    {
+     "ref": "2:10",
+     "contiene": [
+      "mandó Jehová al pez, y vomitó a Jonás en tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo vomitó en tierra",
+    "Lo soltó en alta mar",
+    "Lo dejó junto a la nave",
+    "Lo llevó a una isla"
+   ]
+  },
+  {
+   "id": "JON02-D01",
+   "dif": "dificil",
+   "ref": "Jon 2:2",
+   "pregunta": "¿Desde el seno de qué lugar dice Jonás que clamó?",
+   "explicacion": "Dice que Jehová oyó su voz.",
+   "verificar": [
+    {
+     "ref": "2:2",
+     "contiene": [
+      "Desde el seno del Seol clamé"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "seol",
+    "el seol",
+    "del seol",
+    "desde el seol",
+    "desde el seno del seol",
+    "seno del seol",
+    "el seno del seol"
+   ],
+   "mostrar": "Del Seol"
+  },
+  {
+   "id": "JON02-D02",
+   "dif": "dificil",
+   "ref": "Jon 2:3",
+   "pregunta": "Cuando fue echado a lo profundo, en medio de los mares, ¿qué dice Jonás que lo rodeó?",
+   "explicacion": "Así describe a Jehová lo que pasó en el mar.",
+   "verificar": [
+    {
+     "ref": "2:3",
+     "contiene": [
+      "en medio de los mares, Y me rodeó la corriente"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La corriente",
+    "La oscuridad",
+    "La niebla",
+    "La arena"
+   ]
+  },
+  {
+   "id": "JON02-D03",
+   "dif": "dificil",
+   "ref": "Jon 2:4",
+   "pregunta": "¿De dónde dijo Jonás que había sido desechado?",
+   "explicacion": "Lo dijo mientras oraba.",
+   "verificar": [
+    {
+     "ref": "2:4",
+     "contiene": [
+      "Desechado soy de delante de tus ojos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De delante de los ojos de Jehová",
+    "De en medio de la tierra de los vivos",
+    "De entre los hijos de su pueblo",
+    "De la casa de los profetas"
+   ]
+  },
+  {
+   "id": "JON02-D04",
+   "dif": "dificil",
+   "ref": "Jon 2:5",
+   "pregunta": "¿Hasta dónde rodearon las aguas a Jonás, según su oración?",
+   "explicacion": "Dice que también lo rodeó el abismo.",
+   "verificar": [
+    {
+     "ref": "2:5",
+     "contiene": [
+      "Las aguas me rodearon hasta el alma"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hasta el alma",
+    "Hasta los lomos",
+    "Hasta el cuello",
+    "Hasta las rodillas"
+   ]
+  },
+  {
+   "id": "JON02-D05",
+   "dif": "dificil",
+   "ref": "Jon 2:6",
+   "pregunta": "¿Adónde dice Jonás que descendió?",
+   "explicacion": "Lo cuenta a Jehová en su oración.",
+   "verificar": [
+    {
+     "ref": "2:6",
+     "contiene": [
+      "Descendí a los cimientos de los montes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los cimientos de los montes",
+    "A las puertas de la muerte",
+    "A las cuevas de los mares",
+    "A los manantiales de la tierra"
+   ]
+  },
+  {
+   "id": "JON02-D06",
+   "dif": "dificil",
+   "ref": "Jon 2:6",
+   "pregunta": "En su oración, ¿qué dice Jonás que la tierra echó sobre él?",
+   "explicacion": "Añade «para siempre».",
+   "verificar": [
+    {
+     "ref": "2:6",
+     "contiene": [
+      "La tierra echó sus cerrojos sobre mí para siempre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sus cerrojos",
+    "Sus piedras",
+    "Su polvo",
+    "Sus espinos"
+   ]
+  },
+  {
+   "id": "JON02-D07",
+   "dif": "dificil",
+   "ref": "Jon 2:8",
+   "pregunta": "Según la oración de Jonás, ¿qué abandonan los que siguen vanidades ilusorias?",
+   "explicacion": "Jonás dice a continuación lo que él hará.",
+   "verificar": [
+    {
+     "ref": "2:8",
+     "contiene": [
+      "Los que siguen vanidades ilusorias, Su misericordia abandonan"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su misericordia",
+    "Su heredad",
+    "Su descanso",
+    "Su entendimiento"
+   ]
+  },
+  {
+   "id": "JON02-D08",
+   "dif": "dificil",
+   "ref": "Jon 2:9",
+   "pregunta": "¿Qué dijo Jonás en su oración que pagaría?",
+   "explicacion": "Lo dijo junto con su intención de ofrecer sacrificios.",
+   "verificar": [
+    {
+     "ref": "2:9",
+     "contiene": [
+      "Pagaré lo que prometí"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo que prometió",
+    "Lo que robó",
+    "El diezmo de todo",
+    "El precio de su rescate"
+   ]
+  }
+ ]
+}

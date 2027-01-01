@@ -1,0 +1,525 @@
+{
+ "libro": "Miqueas",
+ "nivel": "Miqueas 1",
+ "titulo": "Lo que vio Miqueas",
+ "capitulos": [
+  1
+ ],
+ "preguntas": [
+  {
+   "id": "MI01-F01",
+   "dif": "facil",
+   "ref": "Mi 1:1",
+   "pregunta": "¿De qué lugar era el profeta Miqueas, según el comienzo de su libro?",
+   "explicacion": "A él vino palabra de Jehová.",
+   "verificar": [
+    {
+     "ref": "1:1",
+     "contiene": [
+      "Palabra de Jehová que vino a Miqueas de Moreset"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Moreset",
+    "Anatot",
+    "Tecoa",
+    "Silo"
+   ]
+  },
+  {
+   "id": "MI01-F02",
+   "dif": "facil",
+   "ref": "Mi 1:1",
+   "pregunta": "Además de Jotam y Acaz, ¿en días de qué rey de Judá vino palabra de Jehová a Miqueas?",
+   "explicacion": "El libro nombra a tres reyes de Judá.",
+   "verificar": [
+    {
+     "ref": "1:1",
+     "contiene": [
+      "en días de Jotam, Acaz y Ezequías, reyes de Judá"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ezequias",
+    "de ezequias",
+    "el rey ezequias",
+    "rey ezequias",
+    "del rey ezequias"
+   ],
+   "mostrar": "Ezequías"
+  },
+  {
+   "id": "MI01-F03",
+   "dif": "facil",
+   "ref": "Mi 1:1",
+   "pregunta": "¿Sobre qué dos ciudades trata lo que vio Miqueas, según el comienzo de su libro?",
+   "explicacion": "Las dos se nombran al presentar el libro.",
+   "verificar": [
+    {
+     "ref": "1:1",
+     "contiene": [
+      "lo que vio sobre Samaria y Jerusalén"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "samaria jerusalen",
+    "samaria y jerusalen",
+    "sobre samaria y jerusalen",
+    "sobre samaria y sobre jerusalen"
+   ],
+   "mostrar": "Samaria y Jerusalén",
+   "conjunto": true
+  },
+  {
+   "id": "MI01-F04",
+   "dif": "facil",
+   "ref": "Mi 1:3",
+   "pregunta": "En Miqueas, ¿qué hollará Jehová cuando salga de su lugar y descienda?",
+   "explicacion": "Se anuncia a todos los pueblos.",
+   "verificar": [
+    {
+     "ref": "1:3",
+     "contiene": [
+      "descenderá y hollará las alturas de la tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las alturas de la tierra",
+    "Los lagares de Judá",
+    "Los campos de Edom",
+    "Las riberas del Jordán"
+   ]
+  },
+  {
+   "id": "MI01-F05",
+   "dif": "facil",
+   "ref": "Mi 1:4",
+   "pregunta": "En Miqueas, ¿qué se derretirá debajo de Jehová cuando descienda?",
+   "explicacion": "Es uno de los efectos de su venida.",
+   "verificar": [
+    {
+     "ref": "1:4",
+     "contiene": [
+      "se derretirán los montes debajo de él"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los montes",
+    "Los muros",
+    "Los carros",
+    "Los altares"
+   ]
+  },
+  {
+   "id": "MI01-F06",
+   "dif": "facil",
+   "ref": "Mi 1:8",
+   "pregunta": "En Miqueas, el que lamenta dice que hará aullido. ¿Como de qué animales?",
+   "explicacion": "También dice que andará despojado.",
+   "verificar": [
+    {
+     "ref": "1:8",
+     "contiene": [
+      "haré aullido como de chacales"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Chacales",
+    "Leones",
+    "Lobos",
+    "Osos"
+   ]
+  },
+  {
+   "id": "MI01-F07",
+   "dif": "facil",
+   "ref": "Mi 1:9",
+   "pregunta": "En Miqueas, ¿qué se dice que llegó hasta Judá?",
+   "explicacion": "Llegó hasta la puerta del pueblo.",
+   "verificar": [
+    {
+     "ref": "1:9",
+     "contiene": [
+      "su llaga es dolorosa, y llegó hasta Judá"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Una llaga dolorosa",
+    "Un hambre grande",
+    "Un ejército numeroso",
+    "Un viento fuerte"
+   ]
+  },
+  {
+   "id": "MI01-F08",
+   "dif": "facil",
+   "ref": "Mi 1:10",
+   "pregunta": "En Miqueas, ¿en qué se manda revolcarse en Bet-le-afra?",
+   "explicacion": "Bet-le-afra es uno de los lugares que se nombran.",
+   "verificar": [
+    {
+     "ref": "1:10",
+     "contiene": [
+      "revuélcate en el polvo de Bet-le-afra"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "polvo",
+    "en polvo",
+    "el polvo",
+    "en el polvo"
+   ],
+   "mostrar": "En el polvo"
+  },
+  {
+   "id": "MI01-F09",
+   "dif": "facil",
+   "ref": "Mi 1:13",
+   "pregunta": "En Miqueas, ¿qué se manda uncir al carro a los moradores de Laquis?",
+   "explicacion": "En ellos se hallaron las rebeliones de Israel.",
+   "verificar": [
+    {
+     "ref": "1:13",
+     "contiene": [
+      "Uncid al carro bestias veloces, oh moradores de Laquis"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Bestias veloces",
+    "Bueyes mansos",
+    "Vacas paridas",
+    "Asnos cargados"
+   ]
+  },
+  {
+   "id": "MI01-F10",
+   "dif": "facil",
+   "ref": "Mi 1:16",
+   "pregunta": "En Miqueas se manda a alguien raerse y hacerse calvo. ¿Como qué ave?",
+   "explicacion": "Es por los hijos de sus delicias.",
+   "verificar": [
+    {
+     "ref": "1:16",
+     "contiene": [
+      "hazte calvo como águila"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "aguila",
+    "un aguila",
+    "el aguila",
+    "como aguila",
+    "como un aguila",
+    "como el aguila"
+   ],
+   "mostrar": "Águila"
+  },
+  {
+   "id": "MI01-F11",
+   "dif": "facil",
+   "ref": "Mi 1:16",
+   "pregunta": "En Miqueas, ¿cómo se fueron los hijos por los que se manda raerse y trasquilarse?",
+   "explicacion": "Se les llama hijos de las delicias.",
+   "verificar": [
+    {
+     "ref": "1:16",
+     "contiene": [
+      "porque en cautiverio se fueron de ti"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En cautiverio",
+    "En secreto",
+    "En naves",
+    "En paz"
+   ]
+  },
+  {
+   "id": "MI01-D01",
+   "dif": "dificil",
+   "ref": "Mi 1:2",
+   "pregunta": "En Miqueas, ¿desde dónde se pide que Jehová el Señor sea testigo contra los pueblos?",
+   "explicacion": "Se llama a oír a todos los pueblos.",
+   "verificar": [
+    {
+     "ref": "1:2",
+     "contiene": [
+      "el Señor desde su santo templo, sea testigo contra vosotros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Desde su santo templo",
+    "Desde el monte Sinaí",
+    "Desde la orilla del mar",
+    "Desde el torbellino"
+   ]
+  },
+  {
+   "id": "MI01-D02",
+   "dif": "dificil",
+   "ref": "Mi 1:4",
+   "pregunta": "En Miqueas, los valles se hendirán como las aguas que corren por un precipicio y también como otra cosa. ¿Cuál?",
+   "explicacion": "Ocurre cuando Jehová sale de su lugar.",
+   "verificar": [
+    {
+     "ref": "1:4",
+     "contiene": [
+      "los valles se hendirán como la cera delante del fuego"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La cera delante del fuego",
+    "La paja delante del viento",
+    "La nieve delante del sol",
+    "La hierba delante de la hoz"
+   ]
+  },
+  {
+   "id": "MI01-D03",
+   "dif": "dificil",
+   "ref": "Mi 1:5",
+   "pregunta": "En Miqueas, ¿qué se responde a la pregunta «¿Cuál es la rebelión de Jacob?»?",
+   "explicacion": "La respuesta se da con otra pregunta.",
+   "verificar": [
+    {
+     "ref": "1:5",
+     "contiene": [
+      "¿Cuál es la rebelión de Jacob? ¿No es Samaria?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Samaria",
+    "Bet-el",
+    "Gilgal",
+    "Siquem"
+   ]
+  },
+  {
+   "id": "MI01-D04",
+   "dif": "dificil",
+   "ref": "Mi 1:6",
+   "pregunta": "En Miqueas, ¿para plantar qué quedará la tierra de Samaria?",
+   "explicacion": "El anuncio habla también de las piedras de la ciudad.",
+   "verificar": [
+    {
+     "ref": "1:6",
+     "contiene": [
+      "Haré, pues, de Samaria montones de ruinas, y tierra para plantar viñas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "vinas",
+    "vina",
+    "las vinas",
+    "una vina"
+   ],
+   "mostrar": "Viñas"
+  },
+  {
+   "id": "MI01-D05",
+   "dif": "dificil",
+   "ref": "Mi 1:6",
+   "pregunta": "En Miqueas, ¿por dónde serán derramadas las piedras de Samaria?",
+   "explicacion": "Forma parte del anuncio contra esa ciudad.",
+   "verificar": [
+    {
+     "ref": "1:6",
+     "contiene": [
+      "derramaré sus piedras por el valle"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por el valle",
+    "Por el desierto",
+    "Por el camino",
+    "Por el río"
+   ]
+  },
+  {
+   "id": "MI01-D06",
+   "dif": "dificil",
+   "ref": "Mi 1:6",
+   "pregunta": "En Miqueas, ¿qué quedará descubierto de Samaria?",
+   "explicacion": "Forma parte del anuncio contra esa ciudad.",
+   "verificar": [
+    {
+     "ref": "1:6",
+     "contiene": [
+      "descubriré sus cimientos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sus cimientos",
+    "Sus tesoros",
+    "Sus sepulcros",
+    "Sus pozos"
+   ]
+  },
+  {
+   "id": "MI01-D07",
+   "dif": "dificil",
+   "ref": "Mi 1:7",
+   "pregunta": "En Miqueas, ¿qué les pasará a las estatuas de Samaria?",
+   "explicacion": "También se anuncia que los ídolos serán asolados.",
+   "verificar": [
+    {
+     "ref": "1:7",
+     "contiene": [
+      "todas sus estatuas serán despedazadas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Serán despedazadas",
+    "Serán enterradas",
+    "Serán vendidas",
+    "Serán escondidas"
+   ]
+  },
+  {
+   "id": "MI01-D08",
+   "dif": "dificil",
+   "ref": "Mi 1:8",
+   "pregunta": "En Miqueas, el que anda despojado y desnudo hace un lamento. ¿Como de qué aves?",
+   "explicacion": "El lamento va unido a un aullido.",
+   "verificar": [
+    {
+     "ref": "1:8",
+     "contiene": [
+      "lamento como de avestruces"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Avestruces",
+    "Palomas",
+    "Cuervos",
+    "Golondrinas"
+   ]
+  },
+  {
+   "id": "MI01-D09",
+   "dif": "dificil",
+   "ref": "Mi 1:10",
+   "pregunta": "En Miqueas, ¿en qué lugar se pide que no se diga lo ocurrido?",
+   "explicacion": "Se pide también no llorar mucho.",
+   "verificar": [
+    {
+     "ref": "1:10",
+     "contiene": [
+      "No lo digáis en Gat"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Gat",
+    "Asdod",
+    "Ecrón",
+    "Gaza"
+   ]
+  },
+  {
+   "id": "MI01-D10",
+   "dif": "dificil",
+   "ref": "Mi 1:12",
+   "pregunta": "En Miqueas, ¿hasta dónde había descendido el mal de parte de Jehová?",
+   "explicacion": "Se dice al hablar de los moradores de Marot.",
+   "verificar": [
+    {
+     "ref": "1:12",
+     "contiene": [
+      "el mal había descendido hasta la puerta de Jerusalén"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hasta la puerta de Jerusalén",
+    "Hasta el valle de Hebrón",
+    "Hasta el pozo de Beerseba",
+    "Hasta los vados del Jordán"
+   ]
+  },
+  {
+   "id": "MI01-D11",
+   "dif": "dificil",
+   "ref": "Mi 1:15",
+   "pregunta": "En Miqueas, ¿qué se anuncia que se traerá a los moradores de Maresa?",
+   "explicacion": "El anuncio se dirige a ellos directamente.",
+   "verificar": [
+    {
+     "ref": "1:15",
+     "contiene": [
+      "Aun os traeré nuevo poseedor, oh moradores de Maresa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un nuevo poseedor",
+    "Un nuevo profeta",
+    "Un nuevo sacerdote",
+    "Un nuevo mensajero"
+   ]
+  },
+  {
+   "id": "MI01-D12",
+   "dif": "dificil",
+   "ref": "Mi 1:15",
+   "pregunta": "En Miqueas, ¿hasta dónde huirá la flor de Israel?",
+   "explicacion": "Se dice junto al anuncio a los moradores de Maresa.",
+   "verificar": [
+    {
+     "ref": "1:15",
+     "contiene": [
+      "la flor de Israel huirá hasta Adulam"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "adulam",
+    "hasta adulam",
+    "a adulam"
+   ],
+   "mostrar": "Adulam"
+  }
+ ]
+}

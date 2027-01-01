@@ -1,0 +1,548 @@
+{
+ "libro": "Jonás",
+ "nivel": "Jonás 1",
+ "titulo": "La huida de Jonás",
+ "capitulos": [
+  1
+ ],
+ "preguntas": [
+  {
+   "id": "JON01-F01",
+   "dif": "facil",
+   "ref": "Jon 1:2",
+   "pregunta": "¿A qué ciudad mandó Jehová a Jonás para pregonar contra ella?",
+   "explicacion": "Jehová la llama «aquella gran ciudad».",
+   "verificar": [
+    {
+     "ref": "1:2",
+     "contiene": [
+      "Levántate y ve a Nínive, aquella gran ciudad"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ninive",
+    "a ninive"
+   ],
+   "mostrar": "Nínive"
+  },
+  {
+   "id": "JON01-F02",
+   "dif": "facil",
+   "ref": "Jon 1:2",
+   "pregunta": "¿Por qué mandó Jehová a Jonás pregonar contra la ciudad adonde lo enviaba?",
+   "explicacion": "Es la razón que Jehová da al enviarlo.",
+   "verificar": [
+    {
+     "ref": "1:2",
+     "contiene": [
+      "porque ha subido su maldad delante de mí"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque había subido su maldad delante de él",
+    "Porque había roto un pacto con sus vecinos",
+    "Porque había derribado uno de sus altares",
+    "Porque había echado fuera a sus profetas"
+   ]
+  },
+  {
+   "id": "JON01-F03",
+   "dif": "facil",
+   "ref": "Jon 1:3",
+   "pregunta": "¿Adónde quiso huir Jonás de la presencia de Jehová?",
+   "explicacion": "Embarcó con los que iban allá.",
+   "verificar": [
+    {
+     "ref": "1:3",
+     "contiene": [
+      "para huir de la presencia de Jehová a Tarsis"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tarsis",
+    "a tarsis",
+    "hacia tarsis"
+   ],
+   "mostrar": "A Tarsis"
+  },
+  {
+   "id": "JON01-F04",
+   "dif": "facil",
+   "ref": "Jon 1:4",
+   "pregunta": "¿Qué hizo levantar Jehová en el mar cuando Jonás iba en la nave?",
+   "explicacion": "La nave quedó en medio de una tempestad.",
+   "verificar": [
+    {
+     "ref": "1:4",
+     "contiene": [
+      "Jehová hizo levantar un gran viento en el mar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un gran viento",
+    "Una espesa niebla",
+    "Una nube de langostas",
+    "Una columna de fuego"
+   ]
+  },
+  {
+   "id": "JON01-F05",
+   "dif": "facil",
+   "ref": "Jon 1:5",
+   "pregunta": "¿Qué echaron primero al mar los marineros de la nave en que iba Jonás?",
+   "explicacion": "Querían aligerar la nave.",
+   "verificar": [
+    {
+     "ref": "1:5",
+     "contiene": [
+      "echaron al mar los enseres que había en la nave"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los enseres de la nave",
+    "Las anclas de la nave",
+    "Los remos de la nave",
+    "Las velas de la nave"
+   ]
+  },
+  {
+   "id": "JON01-F06",
+   "dif": "facil",
+   "ref": "Jon 1:5",
+   "pregunta": "¿Qué hacía Jonás en la nave mientras los marineros tenían miedo?",
+   "explicacion": "No estaba con los demás.",
+   "verificar": [
+    {
+     "ref": "1:5",
+     "contiene": [
+      "y se había echado a dormir"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Dormía",
+    "Oraba",
+    "Lloraba",
+    "Remaba"
+   ]
+  },
+  {
+   "id": "JON01-F07",
+   "dif": "facil",
+   "ref": "Jon 1:6",
+   "pregunta": "¿Quién se acercó a Jonás en la nave y le dijo que se levantara?",
+   "explicacion": "También le preguntó qué tenía.",
+   "verificar": [
+    {
+     "ref": "1:6",
+     "contiene": [
+      "Y el patrón de la nave se le acercó"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "patron",
+    "el patron",
+    "patron de la nave",
+    "el patron de la nave",
+    "capitan",
+    "el capitan",
+    "el capitan de la nave"
+   ],
+   "mostrar": "El patrón de la nave"
+  },
+  {
+   "id": "JON01-F08",
+   "dif": "facil",
+   "ref": "Jon 1:7",
+   "pregunta": "¿Cómo averiguaron los marineros por causa de quién les había venido aquel mal?",
+   "explicacion": "El resultado señaló a Jonás.",
+   "verificar": [
+    {
+     "ref": "1:7",
+     "contiene": [
+      "Y echaron suertes, y la suerte cayó sobre Jonás"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Echaron suertes",
+    "Consultaron a un adivino",
+    "Interrogaron a cada pasajero",
+    "Registraron la carga"
+   ]
+  },
+  {
+   "id": "JON01-F09",
+   "dif": "facil",
+   "ref": "Jon 1:9",
+   "pregunta": "¿De qué pueblo dijo Jonás a los marineros que era?",
+   "explicacion": "Añadió que temía a Jehová.",
+   "verificar": [
+    {
+     "ref": "1:9",
+     "contiene": [
+      "Soy hebreo, y temo a Jehová"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "hebreo",
+    "hebrea",
+    "del hebreo",
+    "del pueblo hebreo",
+    "pueblo hebreo",
+    "de los hebreos",
+    "los hebreos",
+    "soy hebreo"
+   ],
+   "mostrar": "Hebreo"
+  },
+  {
+   "id": "JON01-F10",
+   "dif": "facil",
+   "ref": "Jon 1:12",
+   "pregunta": "¿Qué dijo Jonás a los marineros que hicieran con él para que el mar se aquietara?",
+   "explicacion": "Reconoció que la tempestad había venido por su causa.",
+   "verificar": [
+    {
+     "ref": "1:12",
+     "contiene": [
+      "Tomadme y echadme al mar, y el mar se os aquietará"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que lo echaran al mar",
+    "Que lo ataran al mástil",
+    "Que lo devolvieran a su tierra",
+    "Que lo dejaran en una isla"
+   ]
+  },
+  {
+   "id": "JON01-F11",
+   "dif": "facil",
+   "ref": "Jon 1:17",
+   "pregunta": "¿Qué tenía preparado Jehová para que tragase a Jonás?",
+   "explicacion": "Jonás quedó en su vientre.",
+   "verificar": [
+    {
+     "ref": "1:17",
+     "contiene": [
+      "Jehová tenía preparado un gran pez que tragase a Jonás"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "pez",
+    "un pez",
+    "gran pez",
+    "un gran pez",
+    "el pez",
+    "el gran pez"
+   ],
+   "mostrar": "Un gran pez"
+  },
+  {
+   "id": "JON01-F12",
+   "dif": "facil",
+   "ref": "Jon 1:17",
+   "pregunta": "¿Cuánto tiempo estuvo Jonás en el vientre del animal que lo tragó?",
+   "explicacion": "El texto cuenta tanto los días como las noches.",
+   "verificar": [
+    {
+     "ref": "1:17",
+     "contiene": [
+      "en el vientre del pez tres días y tres noches"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tres días y tres noches",
+    "Un día y una noche",
+    "Siete días y siete noches",
+    "Dos días y dos noches"
+   ]
+  },
+  {
+   "id": "JON01-D01",
+   "dif": "dificil",
+   "ref": "Jon 1:1",
+   "pregunta": "¿Cómo se llamaba el padre de Jonás?",
+   "explicacion": "Se le nombra al presentar a Jonás.",
+   "verificar": [
+    {
+     "ref": "1:1",
+     "contiene": [
+      "Jonás hijo de Amitai"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "amitai"
+   ],
+   "mostrar": "Amitai"
+  },
+  {
+   "id": "JON01-D02",
+   "dif": "dificil",
+   "ref": "Jon 1:3",
+   "pregunta": "¿En qué lugar halló Jonás la nave en que huyó?",
+   "explicacion": "Descendió allí y embarcó.",
+   "verificar": [
+    {
+     "ref": "1:3",
+     "contiene": [
+      "descendió a Jope, y halló una nave"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jope",
+    "en jope"
+   ],
+   "mostrar": "En Jope"
+  },
+  {
+   "id": "JON01-D03",
+   "dif": "dificil",
+   "ref": "Jon 1:3",
+   "pregunta": "¿Cómo consiguió Jonás viajar en la nave que halló?",
+   "explicacion": "Después entró en ella con los demás.",
+   "verificar": [
+    {
+     "ref": "1:3",
+     "contiene": [
+      "pagando su pasaje, entró en ella"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Pagó su pasaje",
+    "Se escondió entre la carga",
+    "Se ofreció como remero",
+    "Rogó a los marineros"
+   ]
+  },
+  {
+   "id": "JON01-D04",
+   "dif": "dificil",
+   "ref": "Jon 1:4",
+   "pregunta": "¿Qué se pensó que le pasaría a la nave en que iba Jonás por la tempestad?",
+   "explicacion": "Así de grande era la tempestad.",
+   "verificar": [
+    {
+     "ref": "1:4",
+     "contiene": [
+      "una tempestad tan grande que se pensó que se partiría la nave"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que se partiría",
+    "Que encallaría",
+    "Que se volcaría",
+    "Que perdería el rumbo"
+   ]
+  },
+  {
+   "id": "JON01-D05",
+   "dif": "dificil",
+   "ref": "Jon 1:5",
+   "pregunta": "¿A quién clamaba cada marinero cuando empezó la tempestad?",
+   "explicacion": "Lo hacían llenos de miedo.",
+   "verificar": [
+    {
+     "ref": "1:5",
+     "contiene": [
+      "cada uno clamaba a su dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A su dios",
+    "A Jehová",
+    "Al dios del mar",
+    "Al rey de su tierra"
+   ]
+  },
+  {
+   "id": "JON01-D06",
+   "dif": "dificil",
+   "ref": "Jon 1:5",
+   "pregunta": "¿En qué parte de la nave estaba Jonás cuando los marineros tuvieron miedo?",
+   "explicacion": "Había bajado allí.",
+   "verificar": [
+    {
+     "ref": "1:5",
+     "contiene": [
+      "Jonás había bajado al interior de la nave"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el interior",
+    "En la proa",
+    "En la popa",
+    "Junto al timón"
+   ]
+  },
+  {
+   "id": "JON01-D07",
+   "dif": "dificil",
+   "ref": "Jon 1:8",
+   "pregunta": "¿Cuál de estas preguntas hicieron los marineros a Jonás?",
+   "explicacion": "Le hicieron varias preguntas seguidas.",
+   "verificar": [
+    {
+     "ref": "1:8",
+     "contiene": [
+      "¿Qué oficio tienes, y de dónde vienes?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "¿Qué oficio tienes?",
+    "¿Cómo se llama tu padre?",
+    "¿Cuántos años tienes?",
+    "¿Cuánto oro llevas?"
+   ]
+  },
+  {
+   "id": "JON01-D08",
+   "dif": "dificil",
+   "ref": "Jon 1:9",
+   "pregunta": "Según dijo Jonás a los marineros, ¿qué dos cosas hizo Jehová, Dios de los cielos?",
+   "explicacion": "Jonás lo declaró al hablar de su temor a Jehová.",
+   "verificar": [
+    {
+     "ref": "1:9",
+     "contiene": [
+      "Dios de los cielos, que hizo el mar y la tierra"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "mar tierra",
+    "mar y tierra",
+    "el mar y la tierra",
+    "el mar la tierra"
+   ],
+   "mostrar": "El mar y la tierra",
+   "conjunto": true
+  },
+  {
+   "id": "JON01-D09",
+   "dif": "dificil",
+   "ref": "Jon 1:10",
+   "pregunta": "¿Cómo sabían los marineros que Jonás huía de la presencia de Jehová?",
+   "explicacion": "Al saberlo le preguntaron por qué lo había hecho.",
+   "verificar": [
+    {
+     "ref": "1:10",
+     "contiene": [
+      "pues él se lo había declarado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Él mismo se lo había declarado",
+    "Lo habían oído en el puerto",
+    "Lo había soñado uno de ellos",
+    "Lo decía una carta que llevaba"
+   ]
+  },
+  {
+   "id": "JON01-D10",
+   "dif": "dificil",
+   "ref": "Jon 1:13",
+   "pregunta": "¿Qué intentaron sin éxito los marineros mientras el mar se embravecía contra ellos?",
+   "explicacion": "Trabajaron en ello, pero el mar se lo impidió.",
+   "verificar": [
+    {
+     "ref": "1:13",
+     "contiene": [
+      "trabajaron para hacer volver la nave a tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hacer volver la nave a tierra",
+    "Sacar el agua de la nave",
+    "Bajar las velas de la nave",
+    "Atar la nave con cuerdas"
+   ]
+  },
+  {
+   "id": "JON01-D11",
+   "dif": "dificil",
+   "ref": "Jon 1:14",
+   "pregunta": "¿Qué rogaron los marineros a Jehová que no pusiera sobre ellos?",
+   "explicacion": "También le rogaron no perecer.",
+   "verificar": [
+    {
+     "ref": "1:14",
+     "contiene": [
+      "ni pongas sobre nosotros la sangre inocente"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La sangre inocente",
+    "El pecado de sus padres",
+    "La maldición del mar",
+    "El castigo de su rey"
+   ]
+  },
+  {
+   "id": "JON01-D12",
+   "dif": "dificil",
+   "ref": "Jon 1:16",
+   "pregunta": "¿Qué hicieron los marineros, además de ofrecer sacrificio a Jehová?",
+   "explicacion": "Temieron a Jehová con gran temor.",
+   "verificar": [
+    {
+     "ref": "1:16",
+     "contiene": [
+      "ofrecieron sacrificio a Jehová, e hicieron votos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hicieron votos",
+    "Proclamaron ayuno",
+    "Quemaron incienso",
+    "Rasgaron sus vestidos"
+   ]
+  }
+ ]
+}

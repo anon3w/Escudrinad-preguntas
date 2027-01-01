@@ -1,0 +1,582 @@
+{
+ "libro": "Miqueas",
+ "nivel": "Miqueas 4",
+ "titulo": "El monte de la casa de Jehová",
+ "capitulos": [
+  4
+ ],
+ "preguntas": [
+  {
+   "id": "MI04-F01",
+   "dif": "facil",
+   "ref": "Mi 4:1",
+   "pregunta": "En Miqueas, ¿cuándo se dice que los pueblos correrán al monte de la casa de Jehová?",
+   "explicacion": "Así empieza el anuncio sobre ese monte.",
+   "verificar": [
+    {
+     "ref": "4:1",
+     "contiene": [
+      "Acontecerá en los postreros tiempos",
+      "correrán a él los pueblos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En los postreros tiempos",
+    "En el año del jubileo",
+    "En los días de Ezequías",
+    "En el mes de la siega"
+   ]
+  },
+  {
+   "id": "MI04-F02",
+   "dif": "facil",
+   "ref": "Mi 4:2",
+   "pregunta": "En Miqueas, ¿a la casa del Dios de quién dicen muchas naciones que subirán?",
+   "explicacion": "Se animan unas a otras a subir.",
+   "verificar": [
+    {
+     "ref": "4:2",
+     "contiene": [
+      "subamos al monte de Jehová, y a la casa del Dios de Jacob"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jacob",
+    "de jacob",
+    "del dios de jacob",
+    "dios de jacob",
+    "a la casa del dios de jacob"
+   ],
+   "mostrar": "De Jacob"
+  },
+  {
+   "id": "MI04-F03",
+   "dif": "facil",
+   "ref": "Mi 4:2",
+   "pregunta": "En Miqueas, ¿qué saldrá de Sion?",
+   "explicacion": "Se dice al hablar de subir al monte de Jehová.",
+   "verificar": [
+    {
+     "ref": "4:2",
+     "contiene": [
+      "de Sion saldrá la ley"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La ley",
+    "El fuego",
+    "El arca",
+    "El trigo"
+   ]
+  },
+  {
+   "id": "MI04-F04",
+   "dif": "facil",
+   "ref": "Mi 4:3",
+   "pregunta": "En Miqueas, ¿en qué convertirán las naciones sus espadas al martillarlas?",
+   "explicacion": "También harán algo parecido con otra arma.",
+   "verificar": [
+    {
+     "ref": "4:3",
+     "contiene": [
+      "martillarán sus espadas para azadones"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Azadones",
+    "Escudos",
+    "Campanas",
+    "Cadenas"
+   ]
+  },
+  {
+   "id": "MI04-F05",
+   "dif": "facil",
+   "ref": "Mi 4:3",
+   "pregunta": "En Miqueas, ¿para qué no se ensayarán más las naciones?",
+   "explicacion": "Jehová juzgará entre muchos pueblos.",
+   "verificar": [
+    {
+     "ref": "4:3",
+     "contiene": [
+      "ni se ensayarán más para la guerra"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "guerra",
+    "la guerra",
+    "para la guerra",
+    "para guerra",
+    "para la batalla",
+    "la batalla",
+    "batalla"
+   ],
+   "mostrar": "Para la guerra"
+  },
+  {
+   "id": "MI04-F06",
+   "dif": "facil",
+   "ref": "Mi 4:4",
+   "pregunta": "En Miqueas, ¿debajo de qué dos plantas suyas se sentará cada uno?",
+   "explicacion": "Nadie los amedrentará.",
+   "verificar": [
+    {
+     "ref": "4:4",
+     "contiene": [
+      "se sentará cada uno debajo de su vid y debajo de su higuera"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "vid higuera",
+    "vid y higuera",
+    "vid e higuera",
+    "la vid y la higuera",
+    "su vid y su higuera",
+    "su vid y higuera",
+    "su vid e higuera",
+    "de su vid y de su higuera",
+    "debajo de su vid y debajo de su higuera"
+   ],
+   "mostrar": "Su vid y su higuera",
+   "conjunto": true
+  },
+  {
+   "id": "MI04-F07",
+   "dif": "facil",
+   "ref": "Mi 4:5",
+   "pregunta": "En Miqueas, ¿en el nombre de quién se dice que anda cada uno de los pueblos?",
+   "explicacion": "Los que hablan dicen que andarán en el nombre de Jehová.",
+   "verificar": [
+    {
+     "ref": "4:5",
+     "contiene": [
+      "todos los pueblos anden cada uno en el nombre de su dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De su dios",
+    "De su rey",
+    "De su padre",
+    "De su ciudad"
+   ]
+  },
+  {
+   "id": "MI04-F08",
+   "dif": "facil",
+   "ref": "Mi 4:7",
+   "pregunta": "En Miqueas, ¿en qué monte reinará Jehová sobre los que junte?",
+   "explicacion": "Será desde ahora y para siempre.",
+   "verificar": [
+    {
+     "ref": "4:7",
+     "contiene": [
+      "Jehová reinará sobre ellos en el monte de Sion"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sion",
+    "en sion",
+    "monte de sion",
+    "monte sion",
+    "el monte de sion",
+    "el monte sion",
+    "en el monte de sion",
+    "en el monte sion",
+    "de sion"
+   ],
+   "mostrar": "El monte de Sion"
+  },
+  {
+   "id": "MI04-F09",
+   "dif": "facil",
+   "ref": "Mi 4:9",
+   "pregunta": "En Miqueas se pregunta a la que grita por el dolor que la ha tomado. ¿Como el de quién es?",
+   "explicacion": "Se le pregunta por qué grita tanto.",
+   "verificar": [
+    {
+     "ref": "4:9",
+     "contiene": [
+      "te ha tomado dolor como de mujer de parto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como el de una mujer de parto",
+    "Como el de una viuda sin hijos",
+    "Como el de un herido en batalla",
+    "Como el de un siervo azotado"
+   ]
+  },
+  {
+   "id": "MI04-F10",
+   "dif": "facil",
+   "ref": "Mi 4:10",
+   "pregunta": "En Miqueas, ¿hasta qué lugar llegará la hija de Sion y será allí librada?",
+   "explicacion": "Jehová la redimirá de la mano de sus enemigos.",
+   "verificar": [
+    {
+     "ref": "4:10",
+     "contiene": [
+      "llegarás hasta Babilonia; allí serás librada"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "babilonia",
+    "hasta babilonia",
+    "a babilonia"
+   ],
+   "mostrar": "Babilonia"
+  },
+  {
+   "id": "MI04-F11",
+   "dif": "facil",
+   "ref": "Mi 4:13",
+   "pregunta": "En Miqueas, ¿como de qué metal se hará el cuerno de la hija de Sion?",
+   "explicacion": "Se le manda levantarse y trillar.",
+   "verificar": [
+    {
+     "ref": "4:13",
+     "contiene": [
+      "haré tu cuerno como de hierro"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "hierro",
+    "de hierro",
+    "como de hierro",
+    "el hierro"
+   ],
+   "mostrar": "Hierro"
+  },
+  {
+   "id": "MI04-D01",
+   "dif": "dificil",
+   "ref": "Mi 4:1",
+   "pregunta": "En Miqueas, ¿más alto que qué será el monte de la casa de Jehová?",
+   "explicacion": "A él correrán los pueblos.",
+   "verificar": [
+    {
+     "ref": "4:1",
+     "contiene": [
+      "más alto que los collados"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los collados",
+    "Los cedros",
+    "Las torres",
+    "Las nubes"
+   ]
+  },
+  {
+   "id": "MI04-D02",
+   "dif": "dificil",
+   "ref": "Mi 4:2",
+   "pregunta": "En Miqueas, ¿por dónde dicen muchas naciones que andarán cuando Dios les enseñe?",
+   "explicacion": "Lo dicen al proponer subir al monte de Jehová.",
+   "verificar": [
+    {
+     "ref": "4:2",
+     "contiene": [
+      "andaremos por sus veredas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por sus veredas",
+    "Por sus atrios",
+    "Por sus viñas",
+    "Por sus murallas"
+   ]
+  },
+  {
+   "id": "MI04-D03",
+   "dif": "dificil",
+   "ref": "Mi 4:2",
+   "pregunta": "En Miqueas, ¿de dónde saldrá la palabra de Jehová?",
+   "explicacion": "Se dice al hablar de subir al monte de Jehová.",
+   "verificar": [
+    {
+     "ref": "4:2",
+     "contiene": [
+      "de Jerusalén la palabra de Jehová"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jerusalen",
+    "de jerusalen"
+   ],
+   "mostrar": "De Jerusalén"
+  },
+  {
+   "id": "MI04-D04",
+   "dif": "dificil",
+   "ref": "Mi 4:3",
+   "pregunta": "En Miqueas, ¿qué arma convertirán las naciones en hoces?",
+   "explicacion": "Ocurrirá cuando Jehová juzgue entre muchos pueblos.",
+   "verificar": [
+    {
+     "ref": "4:3",
+     "contiene": [
+      "sus lanzas para hoces"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "lanzas",
+    "sus lanzas",
+    "las lanzas",
+    "lanza",
+    "la lanza"
+   ],
+   "mostrar": "Lanzas"
+  },
+  {
+   "id": "MI04-D05",
+   "dif": "dificil",
+   "ref": "Mi 4:4",
+   "pregunta": "En Miqueas, cuando cada uno se siente en lo suyo, ¿quién se dice que no habrá?",
+   "explicacion": "Lo ha hablado la boca de Jehová de los ejércitos.",
+   "verificar": [
+    {
+     "ref": "4:4",
+     "contiene": [
+      "no habrá quien los amedrente"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Quien los amedrente",
+    "Quien los sirva",
+    "Quien les enseñe",
+    "Quien los cuente"
+   ]
+  },
+  {
+   "id": "MI04-D06",
+   "dif": "dificil",
+   "ref": "Mi 4:7",
+   "pregunta": "En Miqueas, ¿como qué pondrá Jehová a la coja?",
+   "explicacion": "Lo dice sobre aquel día.",
+   "verificar": [
+    {
+     "ref": "4:7",
+     "contiene": [
+      "pondré a la coja como remanente"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como remanente",
+    "Como fortaleza",
+    "Como reina",
+    "Como testigo"
+   ]
+  },
+  {
+   "id": "MI04-D07",
+   "dif": "dificil",
+   "ref": "Mi 4:7",
+   "pregunta": "En Miqueas, ¿como qué pondrá Jehová a la descarriada?",
+   "explicacion": "Lo dice sobre aquel día.",
+   "verificar": [
+    {
+     "ref": "4:7",
+     "contiene": [
+      "a la descarriada como nación robusta"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como nación robusta",
+    "Como viña escogida",
+    "Como ciudad amurallada",
+    "Como hija amada"
+   ]
+  },
+  {
+   "id": "MI04-D08",
+   "dif": "dificil",
+   "ref": "Mi 4:8",
+   "pregunta": "En Miqueas, ¿qué nombre se da a la fortaleza de la hija de Sion?",
+   "explicacion": "A ella vendrá el señorío primero.",
+   "verificar": [
+    {
+     "ref": "4:8",
+     "contiene": [
+      "oh torre del rebaño, fortaleza de la hija de Sion"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Torre del rebaño",
+    "Torre de David",
+    "Torre de los Hornos",
+    "Torre de Siquem"
+   ]
+  },
+  {
+   "id": "MI04-D09",
+   "dif": "dificil",
+   "ref": "Mi 4:9",
+   "pregunta": "En Miqueas, ¿de quién se pregunta si pereció, al oír gritar a la hija de Sion?",
+   "explicacion": "También se le pregunta si no hay rey en ella.",
+   "verificar": [
+    {
+     "ref": "4:9",
+     "contiene": [
+      "¿Pereció tu consejero"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De su consejero",
+    "De su profeta",
+    "De su sacerdote",
+    "De su pastor"
+   ]
+  },
+  {
+   "id": "MI04-D10",
+   "dif": "dificil",
+   "ref": "Mi 4:10",
+   "pregunta": "En Miqueas, ¿dónde morará la hija de Sion al salir de la ciudad?",
+   "explicacion": "Se le dice que gima.",
+   "verificar": [
+    {
+     "ref": "4:10",
+     "contiene": [
+      "saldrás de la ciudad y morarás en el campo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el campo",
+    "En las cuevas",
+    "En los montes",
+    "En las tiendas"
+   ]
+  },
+  {
+   "id": "MI04-D11",
+   "dif": "dificil",
+   "ref": "Mi 4:11",
+   "pregunta": "En Miqueas, ¿qué dicen de Sion los que se han juntado contra ella?",
+   "explicacion": "No conocieron los pensamientos de Jehová.",
+   "verificar": [
+    {
+     "ref": "4:11",
+     "contiene": [
+      "Sea profanada, y vean nuestros ojos su deseo en Sion"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "«Sea profanada»",
+    "«Sea repartida»",
+    "«Sea olvidada»",
+    "«Sea vendida»"
+   ]
+  },
+  {
+   "id": "MI04-D12",
+   "dif": "dificil",
+   "ref": "Mi 4:12",
+   "pregunta": "En Miqueas, ¿como qué juntó Jehová a los que no entendieron su consejo?",
+   "explicacion": "Se habían juntado contra Sion.",
+   "verificar": [
+    {
+     "ref": "4:12",
+     "contiene": [
+      "los juntó como gavillas en la era"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como gavillas en la era",
+    "Como peces en la red",
+    "Como uvas en el lagar",
+    "Como leña en el horno"
+   ]
+  },
+  {
+   "id": "MI04-D13",
+   "dif": "dificil",
+   "ref": "Mi 4:13",
+   "pregunta": "En Miqueas, ¿de qué metal se harán las uñas de la hija de Sion?",
+   "explicacion": "Desmenuzará a muchos pueblos.",
+   "verificar": [
+    {
+     "ref": "4:13",
+     "contiene": [
+      "tus uñas de bronce"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "bronce",
+    "de bronce",
+    "el bronce"
+   ],
+   "mostrar": "Bronce"
+  },
+  {
+   "id": "MI04-D14",
+   "dif": "dificil",
+   "ref": "Mi 4:13",
+   "pregunta": "En Miqueas, ¿qué consagrará a Jehová la hija de Sion de los pueblos que desmenuce?",
+   "explicacion": "Las riquezas serán para el Señor de toda la tierra.",
+   "verificar": [
+    {
+     "ref": "4:13",
+     "contiene": [
+      "consagrarás a Jehová su botín"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El botín",
+    "Los hijos",
+    "Los altares",
+    "Las ciudades"
+   ]
+  }
+ ]
+}

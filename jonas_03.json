@@ -1,0 +1,375 @@
+{
+ "libro": "Jonás",
+ "nivel": "Jonás 3",
+ "titulo": "Jonás en Nínive",
+ "capitulos": [
+  3
+ ],
+ "preguntas": [
+  {
+   "id": "JON03-F01",
+   "dif": "facil",
+   "ref": "Jon 3:1",
+   "pregunta": "Antes de que Jonás se levantara y fuera a Nínive, ¿por qué vez vino a él palabra de Jehová?",
+   "explicacion": "Esta vez Jonás fue a la ciudad.",
+   "verificar": [
+    {
+     "ref": "3:1",
+     "contiene": [
+      "Vino palabra de Jehová por segunda vez a Jonás"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por segunda vez",
+    "Por tercera vez",
+    "Por cuarta vez",
+    "Por séptima vez"
+   ]
+  },
+  {
+   "id": "JON03-F02",
+   "dif": "facil",
+   "ref": "Jon 3:3",
+   "pregunta": "¿De cuántos días de camino era la ciudad de Nínive?",
+   "explicacion": "El texto la llama grande en extremo.",
+   "verificar": [
+    {
+     "ref": "3:3",
+     "contiene": [
+      "ciudad grande en extremo, de tres días de camino"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tres",
+    "3",
+    "tres dias",
+    "3 dias",
+    "de tres dias",
+    "de tres",
+    "tres dias de camino",
+    "de tres dias de camino"
+   ],
+   "mostrar": "Tres"
+  },
+  {
+   "id": "JON03-F03",
+   "dif": "facil",
+   "ref": "Jon 3:4",
+   "pregunta": "¿Dentro de cuántos días sería destruida Nínive, según predicaba Jonás?",
+   "explicacion": "Lo anunciaba mientras entraba por la ciudad.",
+   "verificar": [
+    {
+     "ref": "3:4",
+     "contiene": [
+      "De aquí a cuarenta días Nínive será destruida"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cuarenta",
+    "40",
+    "cuarenta dias",
+    "40 dias",
+    "en cuarenta dias",
+    "de cuarenta dias"
+   ],
+   "mostrar": "Cuarenta"
+  },
+  {
+   "id": "JON03-F04",
+   "dif": "facil",
+   "ref": "Jon 3:5",
+   "pregunta": "¿Qué proclamaron los hombres de Nínive tras la predicación de Jonás?",
+   "explicacion": "El texto dice que creyeron a Dios.",
+   "verificar": [
+    {
+     "ref": "3:5",
+     "contiene": [
+      "creyeron a Dios, y proclamaron ayuno"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ayuno",
+    "un ayuno",
+    "el ayuno"
+   ],
+   "mostrar": "Ayuno"
+  },
+  {
+   "id": "JON03-F05",
+   "dif": "facil",
+   "ref": "Jon 3:5",
+   "pregunta": "¿De qué se vistieron los hombres de Nínive desde el mayor hasta el menor?",
+   "explicacion": "Todos hicieron lo mismo.",
+   "verificar": [
+    {
+     "ref": "3:5",
+     "contiene": [
+      "se vistieron de cilicio desde el mayor hasta el menor de ellos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cilicio",
+    "de cilicio"
+   ],
+   "mostrar": "De cilicio"
+  },
+  {
+   "id": "JON03-F06",
+   "dif": "facil",
+   "ref": "Jon 3:6",
+   "pregunta": "¿Sobre qué se sentó el rey de Nínive al llegarle la noticia?",
+   "explicacion": "Después hizo proclamar un mandato en la ciudad.",
+   "verificar": [
+    {
+     "ref": "3:6",
+     "contiene": [
+      "se cubrió de cilicio y se sentó sobre ceniza"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ceniza",
+    "la ceniza",
+    "sobre ceniza",
+    "cenizas",
+    "sobre la ceniza",
+    "las cenizas",
+    "sobre cenizas"
+   ],
+   "mostrar": "Sobre ceniza"
+  },
+  {
+   "id": "JON03-F07",
+   "dif": "facil",
+   "ref": "Jon 3:10",
+   "pregunta": "¿Qué vio Dios que hicieron los de Nínive?",
+   "explicacion": "Fue después del mandato del rey.",
+   "verificar": [
+    {
+     "ref": "3:10",
+     "contiene": [
+      "vio Dios lo que hicieron, que se convirtieron de su mal camino"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que se convirtieron de su mal camino",
+    "Que derribaron los altares de sus dioses",
+    "Que le ofrecieron bueyes en holocausto",
+    "Que salieron de la ciudad con su rey"
+   ]
+  },
+  {
+   "id": "JON03-F08",
+   "dif": "facil",
+   "ref": "Jon 3:10",
+   "pregunta": "¿Qué hizo Dios con el mal que había dicho que haría a los de Nínive?",
+   "explicacion": "Nínive no recibió aquel mal.",
+   "verificar": [
+    {
+     "ref": "3:10",
+     "contiene": [
+      "se arrepintió del mal que había dicho que les haría, y no lo hizo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se arrepintió y no lo hizo",
+    "Lo dejó para sus hijos",
+    "Lo hizo solo con el rey",
+    "Lo envió a otra ciudad"
+   ]
+  },
+  {
+   "id": "JON03-D01",
+   "dif": "dificil",
+   "ref": "Jon 3:2",
+   "pregunta": "¿Qué mensaje mandó Jehová a Jonás proclamar en Nínive?",
+   "explicacion": "Jehová le mandó levantarse e ir.",
+   "verificar": [
+    {
+     "ref": "3:2",
+     "contiene": [
+      "proclama en ella el mensaje que yo te diré"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El que Jehová le diría",
+    "El que estaba escrito en la ley",
+    "El que había dado su padre",
+    "El que oyera en sueños"
+   ]
+  },
+  {
+   "id": "JON03-D02",
+   "dif": "dificil",
+   "ref": "Jon 3:4",
+   "pregunta": "Cuando comenzó a entrar por Nínive predicando, ¿cuánto camino recorrió Jonás?",
+   "explicacion": "Iba anunciando la destrucción de la ciudad.",
+   "verificar": [
+    {
+     "ref": "3:4",
+     "contiene": [
+      "comenzó Jonás a entrar por la ciudad, camino de un día"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Camino de un día",
+    "Camino de medio día",
+    "Camino de dos días",
+    "Camino de siete días"
+   ]
+  },
+  {
+   "id": "JON03-D03",
+   "dif": "dificil",
+   "ref": "Jon 3:6",
+   "pregunta": "¿De dónde se levantó el rey de Nínive cuando le llegó la noticia?",
+   "explicacion": "Es lo primero que hizo.",
+   "verificar": [
+    {
+     "ref": "3:6",
+     "contiene": [
+      "llegó la noticia hasta el rey de Nínive, y se levantó de su silla"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De su silla",
+    "De su cama",
+    "De su mesa",
+    "De su carro"
+   ]
+  },
+  {
+   "id": "JON03-D04",
+   "dif": "dificil",
+   "ref": "Jon 3:6",
+   "pregunta": "¿De qué se despojó el rey de Nínive cuando le llegó la noticia?",
+   "explicacion": "Luego se cubrió de otra manera.",
+   "verificar": [
+    {
+     "ref": "3:6",
+     "contiene": [
+      "se despojó de su vestido"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De su vestido",
+    "De su corona",
+    "De su anillo",
+    "De su espada"
+   ]
+  },
+  {
+   "id": "JON03-D05",
+   "dif": "dificil",
+   "ref": "Jon 3:7",
+   "pregunta": "Además del rey, ¿de quiénes era el mandato que se proclamó en Nínive?",
+   "explicacion": "Se anunció por toda la ciudad.",
+   "verificar": [
+    {
+     "ref": "3:7",
+     "contiene": [
+      "por mandato del rey y de sus grandes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De sus grandes",
+    "De sus sacerdotes",
+    "De sus hijos",
+    "De sus jueces"
+   ]
+  },
+  {
+   "id": "JON03-D06",
+   "dif": "dificil",
+   "ref": "Jon 3:7",
+   "pregunta": "¿Qué dos clases de animales nombra el mandato del rey de Nínive?",
+   "explicacion": "El mandato alcanzaba también a los animales.",
+   "verificar": [
+    {
+     "ref": "3:7",
+     "contiene": [
+      "Hombres y animales, bueyes y ovejas, no gusten cosa alguna"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "bueyes ovejas",
+    "bueyes y ovejas",
+    "los bueyes y las ovejas",
+    "buey oveja"
+   ],
+   "mostrar": "Bueyes y ovejas",
+   "conjunto": true
+  },
+  {
+   "id": "JON03-D07",
+   "dif": "dificil",
+   "ref": "Jon 3:8",
+   "pregunta": "¿Cómo mandó el rey de Nínive que se clamara a Dios?",
+   "explicacion": "Lo ordenó a toda la ciudad.",
+   "verificar": [
+    {
+     "ref": "3:8",
+     "contiene": [
+      "y clamen a Dios fuertemente"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Fuertemente",
+    "Postrados en tierra",
+    "En voz baja",
+    "Tres veces al día"
+   ]
+  },
+  {
+   "id": "JON03-D08",
+   "dif": "dificil",
+   "ref": "Jon 3:8",
+   "pregunta": "¿Qué había en las manos de los de Nínive, según el mandato de su rey?",
+   "explicacion": "El rey mandó que cada uno se convirtiese de ella.",
+   "verificar": [
+    {
+     "ref": "3:8",
+     "contiene": [
+      "de la rapiña que hay en sus manos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Rapiña",
+    "Sangre",
+    "Soborno",
+    "Ídolos"
+   ]
+  }
+ ]
+}

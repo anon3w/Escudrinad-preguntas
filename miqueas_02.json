@@ -1,0 +1,572 @@
+{
+ "libro": "Miqueas",
+ "nivel": "Miqueas 2",
+ "titulo": "El mal que maquinan",
+ "capitulos": [
+  2
+ ],
+ "preguntas": [
+  {
+   "id": "MI02-F01",
+   "dif": "facil",
+   "ref": "Mi 2:1",
+   "pregunta": "En Miqueas, ¿dónde piensan iniquidad aquellos sobre los que se dice «¡Ay!»?",
+   "explicacion": "Allí maquinan el mal.",
+   "verificar": [
+    {
+     "ref": "2:1",
+     "contiene": [
+      "en sus camas piensan iniquidad"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "en sus camas",
+    "en la cama",
+    "sus camas",
+    "camas",
+    "cama",
+    "en camas",
+    "la cama",
+    "en su cama",
+    "las camas",
+    "en las camas"
+   ],
+   "mostrar": "En sus camas"
+  },
+  {
+   "id": "MI02-F02",
+   "dif": "facil",
+   "ref": "Mi 2:1",
+   "pregunta": "En Miqueas, ¿cuándo ejecutan el mal los que lo han maquinado?",
+   "explicacion": "Primero lo piensan y después lo hacen.",
+   "verificar": [
+    {
+     "ref": "2:1",
+     "contiene": [
+      "cuando llega la mañana lo ejecutan"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cuando llega la mañana",
+    "Cuando llega la siega",
+    "Cuando acaba la fiesta",
+    "Cuando se va el rey"
+   ]
+  },
+  {
+   "id": "MI02-F03",
+   "dif": "facil",
+   "ref": "Mi 2:2",
+   "pregunta": "En Miqueas, ¿qué codician y roban los que maquinan el mal?",
+   "explicacion": "También oprimen al hombre y a su casa.",
+   "verificar": [
+    {
+     "ref": "2:2",
+     "contiene": [
+      "Codician las heredades, y las roban"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las heredades",
+    "Los rebaños",
+    "Los vasos de oro",
+    "Los caballos"
+   ]
+  },
+  {
+   "id": "MI02-F04",
+   "dif": "facil",
+   "ref": "Mi 2:4",
+   "pregunta": "En la endecha de lamentación de Miqueas, ¿qué lamentan que les fue quitado?",
+   "explicacion": "Se lamentan de que los repartió a otros.",
+   "verificar": [
+    {
+     "ref": "2:4",
+     "contiene": [
+      "¡Cómo nos quitó nuestros campos!"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sus campos",
+    "Sus armas",
+    "Sus ganados",
+    "Sus pozos"
+   ]
+  },
+  {
+   "id": "MI02-F05",
+   "dif": "facil",
+   "ref": "Mi 2:6",
+   "pregunta": "En Miqueas, ¿qué les dicen a los que profetizan?",
+   "explicacion": "Hay quien no quiere oírlos.",
+   "verificar": [
+    {
+     "ref": "2:6",
+     "contiene": [
+      "No profeticéis, dicen a los que profetizan"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "«No profeticéis»",
+    "«Profetizad mañana»",
+    "«Profetizad más alto»",
+    "«Escribid la profecía»"
+   ]
+  },
+  {
+   "id": "MI02-F06",
+   "dif": "facil",
+   "ref": "Mi 2:7",
+   "pregunta": "En una pregunta a la casa de Jacob en Miqueas, ¿a quién hacen bien «mis palabras»?",
+   "explicacion": "Es una de las preguntas que se le hacen.",
+   "verificar": [
+    {
+     "ref": "2:7",
+     "contiene": [
+      "¿No hacen mis palabras bien al que camina rectamente?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al que camina rectamente",
+    "Al que ayuna en secreto",
+    "Al que trae ofrendas",
+    "Al que guarda silencio"
+   ]
+  },
+  {
+   "id": "MI02-F07",
+   "dif": "facil",
+   "ref": "Mi 2:8",
+   "pregunta": "En Miqueas, ¿como qué se ha levantado «el que ayer era mi pueblo»?",
+   "explicacion": "Se le reprocha lo que hizo a los que pasaban.",
+   "verificar": [
+    {
+     "ref": "2:8",
+     "contiene": [
+      "El que ayer era mi pueblo, se ha levantado como enemigo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como enemigo",
+    "Como juez",
+    "Como maestro",
+    "Como testigo"
+   ]
+  },
+  {
+   "id": "MI02-F08",
+   "dif": "facil",
+   "ref": "Mi 2:9",
+   "pregunta": "En Miqueas, ¿a quiénes echaron de las casas que eran su delicia?",
+   "explicacion": "Es uno de los reproches que se hacen.",
+   "verificar": [
+    {
+     "ref": "2:9",
+     "contiene": [
+      "A las mujeres de mi pueblo echasteis fuera de las casas que eran su delicia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A las mujeres",
+    "A los ancianos",
+    "A los levitas",
+    "A los extranjeros"
+   ]
+  },
+  {
+   "id": "MI02-F09",
+   "dif": "facil",
+   "ref": "Mi 2:10",
+   "pregunta": "En Miqueas, ¿por qué se les dice «Levantaos y andad»?",
+   "explicacion": "Se dice que está contaminado.",
+   "verificar": [
+    {
+     "ref": "2:10",
+     "contiene": [
+      "Levantaos y andad, porque no es este el lugar de reposo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque no es ese el lugar de reposo",
+    "Porque se acerca la fiesta",
+    "Porque falta el agua en los pozos",
+    "Porque los llama el rey"
+   ]
+  },
+  {
+   "id": "MI02-F10",
+   "dif": "facil",
+   "ref": "Mi 2:12",
+   "pregunta": "En Miqueas, al prometer a Jacob que será juntado, ¿a quién se dice que se recogerá?",
+   "explicacion": "Serán una multitud.",
+   "verificar": [
+    {
+     "ref": "2:12",
+     "contiene": [
+      "recogeré ciertamente el resto de Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al resto de Israel",
+    "A los hijos de Edom",
+    "A los reyes de Judá",
+    "A los pobres de Egipto"
+   ]
+  },
+  {
+   "id": "MI02-F11",
+   "dif": "facil",
+   "ref": "Mi 2:13",
+   "pregunta": "En Miqueas, ¿quién subirá delante de los que son reunidos?",
+   "explicacion": "Ellos saldrán detrás.",
+   "verificar": [
+    {
+     "ref": "2:13",
+     "contiene": [
+      "Subirá el que abre caminos delante de ellos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El que abre caminos",
+    "El que toca la trompeta",
+    "El que lleva el arca",
+    "El que guarda la ciudad"
+   ]
+  },
+  {
+   "id": "MI02-F12",
+   "dif": "facil",
+   "ref": "Mi 2:13",
+   "pregunta": "En Miqueas, el rey de los que son reunidos pasará delante de ellos. ¿Quién irá a la cabeza?",
+   "explicacion": "Así termina la promesa a Jacob.",
+   "verificar": [
+    {
+     "ref": "2:13",
+     "contiene": [
+      "su rey pasará delante de ellos, y a la cabeza de ellos Jehová"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jehova",
+    "dios",
+    "jehova dios",
+    "el senor",
+    "senor"
+   ],
+   "mostrar": "Jehová"
+  },
+  {
+   "id": "MI02-D01",
+   "dif": "dificil",
+   "ref": "Mi 2:1",
+   "pregunta": "En Miqueas, ¿por qué ejecutan el mal los que lo maquinan?",
+   "explicacion": "Sobre ellos se dice «¡Ay!».",
+   "verificar": [
+    {
+     "ref": "2:1",
+     "contiene": [
+      "lo ejecutan, porque tienen en su mano el poder"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque tienen en su mano el poder",
+    "Porque nadie los ha visto",
+    "Porque el rey se lo manda",
+    "Porque han pasado hambre"
+   ]
+  },
+  {
+   "id": "MI02-D02",
+   "dif": "dificil",
+   "ref": "Mi 2:3",
+   "pregunta": "En Miqueas, ¿qué no podrán sacar del mal que Jehová piensa contra «esta familia»?",
+   "explicacion": "Jehová dice que el tiempo será malo.",
+   "verificar": [
+    {
+     "ref": "2:3",
+     "contiene": [
+      "un mal del cual no sacaréis vuestros cuellos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sus cuellos",
+    "Sus pies",
+    "Sus manos",
+    "Sus carros"
+   ]
+  },
+  {
+   "id": "MI02-D03",
+   "dif": "dificil",
+   "ref": "Mi 2:3",
+   "pregunta": "En Miqueas, por el mal que Jehová piensa contra «esta familia», ¿cómo no andarán?",
+   "explicacion": "Jehová dice que el tiempo será malo.",
+   "verificar": [
+    {
+     "ref": "2:3",
+     "contiene": [
+      "ni andaréis erguidos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Erguidos",
+    "Descalzos",
+    "Armados",
+    "Juntos"
+   ]
+  },
+  {
+   "id": "MI02-D04",
+   "dif": "dificil",
+   "ref": "Mi 2:4",
+   "pregunta": "En la endecha de Miqueas, ¿qué dicen que fueron «del todo»?",
+   "explicacion": "Es una lamentación por lo perdido.",
+   "verificar": [
+    {
+     "ref": "2:4",
+     "contiene": [
+      "Del todo fuimos destruidos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Destruidos",
+    "Olvidados",
+    "Engañados",
+    "Vendidos"
+   ]
+  },
+  {
+   "id": "MI02-D05",
+   "dif": "dificil",
+   "ref": "Mi 2:5",
+   "pregunta": "En Miqueas, ¿quién se anuncia que no habrá en la congregación de Jehová?",
+   "explicacion": "Se dice después de la endecha de lamentación.",
+   "verificar": [
+    {
+     "ref": "2:5",
+     "contiene": [
+      "no habrá quien a suerte reparta heredades en la congregación de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Quien reparta a suerte",
+    "Quien toque trompeta",
+    "Quien encienda lámparas",
+    "Quien cante salmos"
+   ]
+  },
+  {
+   "id": "MI02-D06",
+   "dif": "dificil",
+   "ref": "Mi 2:6",
+   "pregunta": "En Miqueas, en lo que se dice a los que profetizan, ¿qué es lo que «no les alcanzará»?",
+   "explicacion": "Es la razón que se da al hablarles.",
+   "verificar": [
+    {
+     "ref": "2:6",
+     "contiene": [
+      "porque no les alcanzará vergüenza"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Vergüenza",
+    "Hambre",
+    "Espada",
+    "Enfermedad"
+   ]
+  },
+  {
+   "id": "MI02-D07",
+   "dif": "dificil",
+   "ref": "Mi 2:7",
+   "pregunta": "En Miqueas, ¿qué se pregunta a la casa de Jacob sobre el Espíritu de Jehová?",
+   "explicacion": "Se le hacen varias preguntas seguidas.",
+   "verificar": [
+    {
+     "ref": "2:7",
+     "contiene": [
+      "¿se ha acortado el Espíritu de Jehová?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Si se ha acortado",
+    "Si se ha cansado",
+    "Si se ha dormido",
+    "Si se ha escondido"
+   ]
+  },
+  {
+   "id": "MI02-D08",
+   "dif": "dificil",
+   "ref": "Mi 2:8",
+   "pregunta": "En Miqueas, ¿qué quitaron atrevidamente a los que pasaban?",
+   "explicacion": "Actuaron como adversarios de guerra.",
+   "verificar": [
+    {
+     "ref": "2:8",
+     "contiene": [
+      "quitasteis las capas atrevidamente a los que pasaban"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las capas",
+    "Las sandalias",
+    "Los anillos",
+    "Las bolsas"
+   ]
+  },
+  {
+   "id": "MI02-D09",
+   "dif": "dificil",
+   "ref": "Mi 2:9",
+   "pregunta": "En Miqueas, ¿qué se reprocha que quitaron a los niños?",
+   "explicacion": "Es uno de los reproches que se hacen.",
+   "verificar": [
+    {
+     "ref": "2:9",
+     "contiene": [
+      "a sus niños quitasteis mi perpetua alabanza"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "«Mi perpetua alabanza»",
+    "«Mi santo nombre»",
+    "«Mi pan de cada día»",
+    "«Mi pacto de paz»"
+   ]
+  },
+  {
+   "id": "MI02-D10",
+   "dif": "dificil",
+   "ref": "Mi 2:11",
+   "pregunta": "En Miqueas, ¿de qué dos cosas dice que profetizará el que miente con espíritu de falsedad?",
+   "explicacion": "Se dice que ese sería el profeta de este pueblo.",
+   "verificar": [
+    {
+     "ref": "2:11",
+     "contiene": [
+      "Yo te profetizaré de vino y de sidra"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "vino sidra",
+    "vino y sidra",
+    "de vino y sidra",
+    "de vino y de sidra",
+    "el vino y la sidra"
+   ],
+   "mostrar": "Vino y sidra",
+   "conjunto": true
+  },
+  {
+   "id": "MI02-D11",
+   "dif": "dificil",
+   "ref": "Mi 2:12",
+   "pregunta": "En Miqueas, ¿de dónde son las ovejas con las que se compara al pueblo reunido?",
+   "explicacion": "También se le compara con un rebaño en su aprisco.",
+   "verificar": [
+    {
+     "ref": "2:12",
+     "contiene": [
+      "lo reuniré como ovejas de Bosra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Bosra",
+    "De Galaad",
+    "De Sarón",
+    "De Hebrón"
+   ]
+  },
+  {
+   "id": "MI02-D12",
+   "dif": "dificil",
+   "ref": "Mi 2:12",
+   "pregunta": "En Miqueas, ¿por qué harán estruendo los que sean reunidos como rebaño?",
+   "explicacion": "Se dice en la promesa a Jacob.",
+   "verificar": [
+    {
+     "ref": "2:12",
+     "contiene": [
+      "harán estruendo por la multitud de hombres"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por la multitud de hombres",
+    "Por el ruido de los carros",
+    "Por el sonido de las trompetas",
+    "Por los cantos de victoria"
+   ]
+  },
+  {
+   "id": "MI02-D13",
+   "dif": "dificil",
+   "ref": "Mi 2:13",
+   "pregunta": "En Miqueas, ¿por dónde saldrán los que son reunidos?",
+   "explicacion": "Van detrás del que los guía.",
+   "verificar": [
+    {
+     "ref": "2:13",
+     "contiene": [
+      "pasarán la puerta, y saldrán por ella"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "por la puerta",
+    "la puerta",
+    "puerta"
+   ],
+   "mostrar": "Por la puerta"
+  }
+ ]
+}
