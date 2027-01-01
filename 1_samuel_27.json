@@ -1,0 +1,573 @@
+{
+ "libro": "1 Samuel",
+ "nivel": "1 Samuel 27",
+ "titulo": "Lejos de Saúl",
+ "capitulos": [
+  27
+ ],
+ "preguntas": [
+  {
+   "id": "1S27-F01",
+   "dif": "facil",
+   "ref": "1 S 27:1",
+   "pregunta": "¿A la tierra de quiénes decidió fugarse David?",
+   "explicacion": "Pensó que allí no seguirían buscándolo.",
+   "verificar": [
+    {
+     "ref": "27:1",
+     "contiene": [
+      "fugarme a la tierra de los filisteos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "filisteos",
+    "los filisteos",
+    "de los filisteos",
+    "a la de los filisteos",
+    "tierra de los filisteos",
+    "la tierra de los filisteos",
+    "a la tierra de los filisteos"
+   ],
+   "mostrar": "De los filisteos"
+  },
+  {
+   "id": "1S27-F02",
+   "dif": "facil",
+   "ref": "1 S 27:1",
+   "pregunta": "¿Qué pensó David en su corazón que le pasaría algún día?",
+   "explicacion": "Por eso buscó un lugar donde escapar.",
+   "verificar": [
+    {
+     "ref": "27:1",
+     "contiene": [
+      "Al fin seré muerto algún día por la mano de Saúl"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que moriría por mano de Saúl",
+    "Que lo abandonarían sus hombres",
+    "Que lo entregaría Aquis",
+    "Que reinaría en lugar de Saúl"
+   ]
+  },
+  {
+   "id": "1S27-F03",
+   "dif": "facil",
+   "ref": "1 S 27:2",
+   "pregunta": "¿Cuántos hombres tenía David consigo cuando se pasó a Aquis?",
+   "explicacion": "Moraron con él en la ciudad del rey.",
+   "verificar": [
+    {
+     "ref": "27:2",
+     "contiene": [
+      "con los seiscientos hombres que tenía consigo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "seiscientos",
+    "600",
+    "seiscientos hombres",
+    "600 hombres"
+   ],
+   "mostrar": "Seiscientos"
+  },
+  {
+   "id": "1S27-F04",
+   "dif": "facil",
+   "ref": "1 S 27:2",
+   "pregunta": "¿De qué ciudad era rey Aquis?",
+   "explicacion": "David moró allí un tiempo.",
+   "verificar": [
+    {
+     "ref": "27:2",
+     "contiene": [
+      "Aquis hijo de Maoc, rey de Gat"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "gat",
+    "de gat"
+   ],
+   "mostrar": "De Gat"
+  },
+  {
+   "id": "1S27-F05",
+   "dif": "facil",
+   "ref": "1 S 27:3",
+   "pregunta": "¿Con quién estaba cada uno de los hombres de David mientras moraban con Aquis?",
+   "explicacion": "David también tenía allí a los suyos.",
+   "verificar": [
+    {
+     "ref": "27:3",
+     "contiene": [
+      "él y sus hombres, cada uno con su familia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con su familia",
+    "Con un guarda",
+    "Con un siervo de Aquis",
+    "Con un escudero"
+   ]
+  },
+  {
+   "id": "1S27-F06",
+   "dif": "facil",
+   "ref": "1 S 27:4",
+   "pregunta": "¿Qué hizo Saúl al saber adónde había huido David?",
+   "explicacion": "Ocurrió lo que David esperaba.",
+   "verificar": [
+    {
+     "ref": "27:4",
+     "contiene": [
+      "David había huido a Gat, y no lo buscó más"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No lo buscó más",
+    "Envió mensajeros a Aquis",
+    "Salió tras él con su ejército",
+    "Apresó a sus parientes"
+   ]
+  },
+  {
+   "id": "1S27-F07",
+   "dif": "facil",
+   "ref": "1 S 27:5",
+   "pregunta": "¿Qué pidió David a Aquis?",
+   "explicacion": "No quería seguir en la misma ciudad que el rey.",
+   "verificar": [
+    {
+     "ref": "27:5",
+     "contiene": [
+      "séame dado lugar en alguna de las aldeas para que habite allí"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un lugar donde habitar en una aldea",
+    "Un lugar al frente de su ejército",
+    "Un lugar en la mesa del rey",
+    "Un lugar donde guardar sus armas"
+   ]
+  },
+  {
+   "id": "1S27-F08",
+   "dif": "facil",
+   "ref": "1 S 27:6",
+   "pregunta": "¿Qué lugar le dio Aquis a David?",
+   "explicacion": "Se lo dio el mismo día.",
+   "verificar": [
+    {
+     "ref": "27:6",
+     "contiene": [
+      "Aquis le dio aquel día a Siclag"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "siclag",
+    "a siclag"
+   ],
+   "mostrar": "Siclag"
+  },
+  {
+   "id": "1S27-F09",
+   "dif": "facil",
+   "ref": "1 S 27:8",
+   "pregunta": "¿Contra cuál de estos pueblos hacía David incursiones mientras vivía en la tierra de Aquis?",
+   "explicacion": "También atacaba a los gesuritas y a los gezritas.",
+   "verificar": [
+    {
+     "ref": "27:8",
+     "contiene": [
+      "hacían incursiones contra los gesuritas, los gezritas y los amalecitas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los amalecitas",
+    "Los ceneos",
+    "Los moabitas",
+    "Los amonitas"
+   ]
+  },
+  {
+   "id": "1S27-F10",
+   "dif": "facil",
+   "ref": "1 S 27:9",
+   "pregunta": "¿Qué hacía David con los hombres y mujeres del país que asolaba?",
+   "explicacion": "En cambio, se llevaba los animales.",
+   "verificar": [
+    {
+     "ref": "27:9",
+     "contiene": [
+      "no dejaba con vida hombre ni mujer"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No dejaba a ninguno con vida",
+    "Los llevaba cautivos a Aquis",
+    "Los hacía siervos de sus hombres",
+    "Los dejaba huir al desierto"
+   ]
+  },
+  {
+   "id": "1S27-F11",
+   "dif": "facil",
+   "ref": "1 S 27:10",
+   "pregunta": "¿Qué preguntaba Aquis a David cuando regresaba de sus incursiones?",
+   "explicacion": "David le nombraba distintos lugares del Neguev.",
+   "verificar": [
+    {
+     "ref": "27:10",
+     "contiene": [
+      "Y decía Aquis: ¿Dónde habéis merodeado hoy?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Dónde había merodeado",
+    "Cuántos hombres había perdido",
+    "Cuándo volvería a salir",
+    "Con quién había hecho alianza"
+   ]
+  },
+  {
+   "id": "1S27-F12",
+   "dif": "facil",
+   "ref": "1 S 27:12",
+   "pregunta": "¿Cómo recibía Aquis lo que David le contaba?",
+   "explicacion": "Estaba convencido de que David había roto con Israel.",
+   "verificar": [
+    {
+     "ref": "27:12",
+     "contiene": [
+      "Y Aquis creía a David"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Le creía",
+    "Sospechaba de él",
+    "Se burlaba de él",
+    "Se enojaba con él"
+   ]
+  },
+  {
+   "id": "1S27-F13",
+   "dif": "facil",
+   "ref": "1 S 27:12",
+   "pregunta": "¿Qué decía Aquis que sería David para siempre?",
+   "explicacion": "Se fiaba de las palabras de David.",
+   "verificar": [
+    {
+     "ref": "27:12",
+     "contiene": [
+      "y será siempre mi siervo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "su siervo",
+    "siervo",
+    "siervo suyo",
+    "siervo de aquis",
+    "un siervo",
+    "mi siervo"
+   ],
+   "mostrar": "Su siervo"
+  },
+  {
+   "id": "1S27-D01",
+   "dif": "dificil",
+   "ref": "1 S 27:2",
+   "pregunta": "¿De quién era hijo el rey Aquis?",
+   "explicacion": "David se pasó a él con sus hombres.",
+   "verificar": [
+    {
+     "ref": "27:2",
+     "contiene": [
+      "Aquis hijo de Maoc"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "maoc",
+    "de maoc"
+   ],
+   "mostrar": "De Maoc"
+  },
+  {
+   "id": "1S27-D02",
+   "dif": "dificil",
+   "ref": "1 S 27:3",
+   "pregunta": "¿Cómo se llamaban las dos mujeres que David tenía consigo cuando moraba con Aquis?",
+   "explicacion": "Una era jezreelita y la otra había sido mujer de Nabal.",
+   "verificar": [
+    {
+     "ref": "27:3",
+     "contiene": [
+      "David con sus dos mujeres, Ahinoam jezreelita y Abigail"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ahinoam abigail",
+    "ahinoam y abigail"
+   ],
+   "mostrar": "Ahinoam y Abigail",
+   "conjunto": true
+  },
+  {
+   "id": "1S27-D03",
+   "dif": "dificil",
+   "ref": "1 S 27:5",
+   "pregunta": "¿Cómo llamó David a la ciudad donde vivía Aquis?",
+   "explicacion": "Le preguntó por qué había de morar allí con él.",
+   "verificar": [
+    {
+     "ref": "27:5",
+     "contiene": [
+      "¿por qué ha de morar tu siervo contigo en la ciudad real?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La ciudad real",
+    "La ciudad fuerte",
+    "La ciudad santa",
+    "La ciudad antigua"
+   ]
+  },
+  {
+   "id": "1S27-D04",
+   "dif": "dificil",
+   "ref": "1 S 27:6",
+   "pregunta": "¿De quiénes vino a ser el lugar que Aquis dio a David?",
+   "explicacion": "El texto dice que seguía siendo así hasta entonces.",
+   "verificar": [
+    {
+     "ref": "27:6",
+     "contiene": [
+      "Siclag vino a ser de los reyes de Judá hasta hoy"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De los reyes de Judá",
+    "De los hijos de Benjamín",
+    "De los ancianos de Israel",
+    "De los sacerdotes de Nob"
+   ]
+  },
+  {
+   "id": "1S27-D05",
+   "dif": "dificil",
+   "ref": "1 S 27:7",
+   "pregunta": "¿Cuánto tiempo habitó David en la tierra de Aquis?",
+   "explicacion": "Durante ese tiempo salía a hacer incursiones.",
+   "verificar": [
+    {
+     "ref": "27:7",
+     "contiene": [
+      "un año y cuatro meses"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un año y cuatro meses",
+    "Dos años y seis meses",
+    "Tres años y dos meses",
+    "Siete años y seis meses"
+   ]
+  },
+  {
+   "id": "1S27-D06",
+   "dif": "dificil",
+   "ref": "1 S 27:8",
+   "pregunta": "¿Desde cuándo habitaban la tierra los pueblos que David atacaba cuando vivía con Aquis?",
+   "explicacion": "Estaban en la región que va hacia Shur.",
+   "verificar": [
+    {
+     "ref": "27:8",
+     "contiene": [
+      "porque éstos habitaban de largo tiempo la tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Desde hacía largo tiempo",
+    "Desde el año anterior",
+    "Desde que Saúl reinaba",
+    "Desde la muerte de Samuel"
+   ]
+  },
+  {
+   "id": "1S27-D07",
+   "dif": "dificil",
+   "ref": "1 S 27:8",
+   "pregunta": "¿Hasta qué tierra llegaba, yendo hacia Shur, la región de los pueblos que David atacaba?",
+   "explicacion": "David subía allí con sus hombres.",
+   "verificar": [
+    {
+     "ref": "27:8",
+     "contiene": [
+      "como quien va a Shur hasta la tierra de Egipto"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "egipto",
+    "hasta egipto",
+    "la tierra de egipto",
+    "tierra de egipto",
+    "hasta la tierra de egipto",
+    "la de egipto"
+   ],
+   "mostrar": "Hasta Egipto"
+  },
+  {
+   "id": "1S27-D08",
+   "dif": "dificil",
+   "ref": "1 S 27:9",
+   "pregunta": "Además de ovejas, vacas y asnos, ¿qué animales se llevaba David de sus incursiones?",
+   "explicacion": "Después regresaba a Aquis.",
+   "verificar": [
+    {
+     "ref": "27:9",
+     "contiene": [
+      "las ovejas, las vacas, los asnos, los camellos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "camellos",
+    "los camellos"
+   ],
+   "mostrar": "Camellos"
+  },
+  {
+   "id": "1S27-D09",
+   "dif": "dificil",
+   "ref": "1 S 27:9",
+   "pregunta": "Además de los animales, ¿qué se llevaba David del país que asolaba?",
+   "explicacion": "Volvía con todo ello junto a Aquis.",
+   "verificar": [
+    {
+     "ref": "27:9",
+     "contiene": [
+      "los camellos y las ropas, y regresaba a Aquis"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ropas",
+    "las ropas",
+    "ropa",
+    "la ropa",
+    "vestidos"
+   ],
+   "mostrar": "Las ropas"
+  },
+  {
+   "id": "1S27-D10",
+   "dif": "dificil",
+   "ref": "1 S 27:10",
+   "pregunta": "¿El Neguev de qué tribu de Israel nombraba David a Aquis al hablarle de sus incursiones?",
+   "explicacion": "No eran esos los pueblos que había atacado.",
+   "verificar": [
+    {
+     "ref": "27:10",
+     "contiene": [
+      "Y David decía: En el Neguev de Judá"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "juda",
+    "de juda",
+    "la de juda",
+    "la tribu de juda",
+    "tribu de juda",
+    "neguev de juda",
+    "el neguev de juda"
+   ],
+   "mostrar": "Judá"
+  },
+  {
+   "id": "1S27-D11",
+   "dif": "dificil",
+   "ref": "1 S 27:11",
+   "pregunta": "¿Qué temía David que dijeran de él si alguien llegaba a la ciudad de Aquis a dar aviso?",
+   "explicacion": "Por eso actuaba así en todas sus incursiones.",
+   "verificar": [
+    {
+     "ref": "27:11",
+     "contiene": [
+      "No sea que den aviso de nosotros y digan: Esto hizo David"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Esto hizo David",
+    "David huyó de Saúl",
+    "David mató a Goliat",
+    "David quiere ser rey"
+   ]
+  },
+  {
+   "id": "1S27-D12",
+   "dif": "dificil",
+   "ref": "1 S 27:12",
+   "pregunta": "¿Ante quién creía Aquis que David se había hecho abominable?",
+   "explicacion": "Por eso confiaba en conservarlo a su lado.",
+   "verificar": [
+    {
+     "ref": "27:12",
+     "contiene": [
+      "El se ha hecho abominable a su pueblo de Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ante su pueblo de Israel",
+    "Ante sus propios hombres",
+    "Ante la casa de su padre",
+    "Ante los pueblos vecinos"
+   ]
+  }
+ ]
+}

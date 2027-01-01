@@ -1,0 +1,953 @@
+{
+ "libro": "2 Samuel",
+ "nivel": "2 Samuel 2",
+ "titulo": "Dos reinos en guerra",
+ "capitulos": [
+  2
+ ],
+ "preguntas": [
+  {
+   "id": "2S02-F01",
+   "dif": "facil",
+   "ref": "2 S 2:1",
+   "pregunta": "¿A quién consultó David para saber si debía subir a alguna ciudad de Judá?",
+   "explicacion": "Preguntó dos veces y recibió respuesta las dos.",
+   "verificar": [
+    {
+     "ref": "2:1",
+     "contiene": [
+      "David consultó a Jehová"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jehova",
+    "a jehova",
+    "dios",
+    "a dios",
+    "jehova dios",
+    "a jehova dios",
+    "el senor",
+    "al senor"
+   ],
+   "mostrar": "A Jehová"
+  },
+  {
+   "id": "2S02-F02",
+   "dif": "facil",
+   "ref": "2 S 2:1",
+   "pregunta": "¿A qué ciudad de Judá subió David con los suyos después de la muerte de Saúl?",
+   "explicacion": "Allí lo ungieron por rey.",
+   "verificar": [
+    {
+     "ref": "2:1",
+     "contiene": [
+      "¿A dónde subiré? Y él le dijo: A Hebrón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "hebron",
+    "a hebron"
+   ],
+   "mostrar": "Hebrón"
+  },
+  {
+   "id": "2S02-F03",
+   "dif": "facil",
+   "ref": "2 S 2:3",
+   "pregunta": "Cuando David subió a una ciudad de Judá, ¿cómo fueron los hombres que lo acompañaban?",
+   "explicacion": "Se quedaron a morar en aquella región.",
+   "verificar": [
+    {
+     "ref": "2:3",
+     "contiene": [
+      "cada uno con su familia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cada uno con su familia",
+    "Cada uno con su carro",
+    "Cada uno con su escudero",
+    "Cada uno con su ganado"
+   ]
+  },
+  {
+   "id": "2S02-F04",
+   "dif": "facil",
+   "ref": "2 S 2:4",
+   "pregunta": "¿Quiénes ungieron a David por rey poco después de la muerte de Saúl?",
+   "explicacion": "El resto de Israel tuvo entonces otro rey.",
+   "verificar": [
+    {
+     "ref": "2:4",
+     "contiene": [
+      "vinieron los varones de Judá y ungieron allí a David por rey"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los varones de Judá",
+    "Los varones de Efraín",
+    "Los varones de Galaad",
+    "Los varones de Benjamín"
+   ]
+  },
+  {
+   "id": "2S02-F05",
+   "dif": "facil",
+   "ref": "2 S 2:4",
+   "pregunta": "¿Quiénes sepultaron a Saúl, según el aviso que recibió David?",
+   "explicacion": "David los bendijo por ello.",
+   "verificar": [
+    {
+     "ref": "2:4",
+     "contiene": [
+      "Los de Jabes de Galaad son los que sepultaron a Saúl"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los de Jabes de Galaad",
+    "Los de Belén de Judá",
+    "Los de Gabaón",
+    "Los de Carmel"
+   ]
+  },
+  {
+   "id": "2S02-F06",
+   "dif": "facil",
+   "ref": "2 S 2:5",
+   "pregunta": "¿Qué hizo David al saber quiénes habían sepultado a Saúl?",
+   "explicacion": "Les prometió hacerles bien.",
+   "verificar": [
+    {
+     "ref": "2:5",
+     "contiene": [
+      "Entonces envió David mensajeros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Les envió mensajeros",
+    "Les pidió tributo",
+    "Les declaró la guerra",
+    "Les mandó volver a Judá"
+   ]
+  },
+  {
+   "id": "2S02-F07",
+   "dif": "facil",
+   "ref": "2 S 2:8",
+   "pregunta": "¿Cómo se llamaba el general del ejército de Saúl?",
+   "explicacion": "Era hijo de Ner.",
+   "verificar": [
+    {
+     "ref": "2:8",
+     "contiene": [
+      "Abner hijo de Ner, general del ejército de Saúl"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "abner",
+    "abner hijo de ner"
+   ],
+   "mostrar": "Abner"
+  },
+  {
+   "id": "2S02-F08",
+   "dif": "facil",
+   "ref": "2 S 2:8",
+   "pregunta": "¿De quién era hijo Is-boset, a quien Abner hizo rey?",
+   "explicacion": "Su reinado abarcó varios territorios.",
+   "verificar": [
+    {
+     "ref": "2:8",
+     "contiene": [
+      "tomó a Is-boset hijo de Saúl"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "saul",
+    "de saul",
+    "del rey saul",
+    "rey saul",
+    "el rey saul"
+   ],
+   "mostrar": "De Saúl"
+  },
+  {
+   "id": "2S02-F09",
+   "dif": "facil",
+   "ref": "2 S 2:8",
+   "pregunta": "¿A qué lugar llevó Abner a Is-boset para hacerlo rey?",
+   "explicacion": "De allí salió más tarde Abner con sus hombres.",
+   "verificar": [
+    {
+     "ref": "2:8",
+     "contiene": [
+      "lo llevó a Mahanaim"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Mahanaim",
+    "Siquem",
+    "Betel",
+    "Ramá"
+   ]
+  },
+  {
+   "id": "2S02-F10",
+   "dif": "facil",
+   "ref": "2 S 2:10",
+   "pregunta": "¿Cuántos años reinó Is-boset sobre Israel?",
+   "explicacion": "La casa de Judá seguía mientras a David.",
+   "verificar": [
+    {
+     "ref": "2:10",
+     "contiene": [
+      "comenzó a reinar sobre Israel, y reinó dos años"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "2",
+    "dos",
+    "2 anos",
+    "dos anos"
+   ],
+   "mostrar": "Dos años"
+  },
+  {
+   "id": "2S02-F11",
+   "dif": "facil",
+   "ref": "2 S 2:11",
+   "pregunta": "¿Cuánto tiempo reinó David cuando aún no era rey de todo Israel?",
+   "explicacion": "Fue más tiempo del que reinó Is-boset.",
+   "verificar": [
+    {
+     "ref": "2:11",
+     "contiene": [
+      "siete años y seis meses"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Siete años y seis meses",
+    "Tres años y tres meses",
+    "Doce años y seis meses",
+    "Cuatro años y dos meses"
+   ]
+  },
+  {
+   "id": "2S02-F12",
+   "dif": "facil",
+   "ref": "2 S 2:13",
+   "pregunta": "¿Junto a qué se encontraron los siervos de David y los de Is-boset?",
+   "explicacion": "Cada bando se quedó a un lado.",
+   "verificar": [
+    {
+     "ref": "2:13",
+     "contiene": [
+      "los encontraron junto al estanque de Gabaón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Junto a un estanque",
+    "Junto a una viña",
+    "Junto a una torre",
+    "Junto a un altar"
+   ]
+  },
+  {
+   "id": "2S02-F13",
+   "dif": "facil",
+   "ref": "2 S 2:15",
+   "pregunta": "¿Cuántos jóvenes pasaron a maniobrar por cada bando?",
+   "explicacion": "Los dos grupos tenían el mismo número.",
+   "verificar": [
+    {
+     "ref": "2:15",
+     "contiene": [
+      "doce de Benjamín por parte de Is-boset hijo de Saúl, y doce de los siervos de David"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "12",
+    "doce",
+    "doce jovenes",
+    "12 jovenes"
+   ],
+   "mostrar": "Doce"
+  },
+  {
+   "id": "2S02-F14",
+   "dif": "facil",
+   "ref": "2 S 2:17",
+   "pregunta": "¿Quiénes vencieron en la batalla entre los hombres de Abner y los de Joab?",
+   "explicacion": "La batalla fue muy reñida.",
+   "verificar": [
+    {
+     "ref": "2:17",
+     "contiene": [
+      "Abner y los hombres de Israel fueron vencidos por los siervos de David"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los siervos de David",
+    "Los hombres de Israel",
+    "Los filisteos",
+    "Ninguno de los dos bandos"
+   ]
+  },
+  {
+   "id": "2S02-F15",
+   "dif": "facil",
+   "ref": "2 S 2:18",
+   "pregunta": "¿Con qué animal se compara a Asael por ser ligero de pies?",
+   "explicacion": "Era hermano de Joab.",
+   "verificar": [
+    {
+     "ref": "2:18",
+     "contiene": [
+      "ligero de pies como una gacela del campo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "gacela",
+    "con una gacela",
+    "una gacela",
+    "con una gacela del campo",
+    "la gacela",
+    "gacela del campo",
+    "una gacela del campo"
+   ],
+   "mostrar": "Con una gacela"
+  },
+  {
+   "id": "2S02-F16",
+   "dif": "facil",
+   "ref": "2 S 2:21",
+   "pregunta": "¿Qué hizo Asael cuando Abner le dijo que se apartara de él?",
+   "explicacion": "Abner se lo repitió otra vez.",
+   "verificar": [
+    {
+     "ref": "2:21",
+     "contiene": [
+      "Asael no quiso apartarse de en pos de él"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No quiso apartarse",
+    "Se volvió con Joab",
+    "Le pidió perdón",
+    "Se fue tras otro hombre"
+   ]
+  },
+  {
+   "id": "2S02-F17",
+   "dif": "facil",
+   "ref": "2 S 2:23",
+   "pregunta": "¿Con qué fue herido de muerte Asael?",
+   "explicacion": "Murió en aquel mismo sitio.",
+   "verificar": [
+    {
+     "ref": "2:23",
+     "contiene": [
+      "lo hirió Abner con el regatón de la lanza"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con el regatón de una lanza",
+    "Con el filo de una espada",
+    "Con una piedra de honda",
+    "Con una flecha"
+   ]
+  },
+  {
+   "id": "2S02-F18",
+   "dif": "facil",
+   "ref": "2 S 2:23",
+   "pregunta": "¿Qué hacían los que llegaban al lugar donde Asael había caído muerto?",
+   "explicacion": "La persecución, sin embargo, siguió.",
+   "verificar": [
+    {
+     "ref": "2:23",
+     "contiene": [
+      "donde Asael había caído y estaba muerto, se detenían"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se detenían",
+    "Se rendían",
+    "Rasgaban sus vestidos",
+    "Tocaban el cuerno"
+   ]
+  },
+  {
+   "id": "2S02-F19",
+   "dif": "facil",
+   "ref": "2 S 2:28",
+   "pregunta": "¿Qué tocó Joab para que el pueblo dejara de perseguir a los de Israel?",
+   "explicacion": "Con eso terminó la pelea.",
+   "verificar": [
+    {
+     "ref": "2:28",
+     "contiene": [
+      "Joab tocó el cuerno, y todo el pueblo se detuvo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cuerno",
+    "el cuerno",
+    "un cuerno"
+   ],
+   "mostrar": "El cuerno"
+  },
+  {
+   "id": "2S02-F20",
+   "dif": "facil",
+   "ref": "2 S 2:29",
+   "pregunta": "¿Qué río pasaron Abner y los suyos al retirarse después de la batalla?",
+   "explicacion": "Habían caminado durante toda la noche.",
+   "verificar": [
+    {
+     "ref": "2:29",
+     "contiene": [
+      "pasando el Jordán cruzaron por todo Bitrón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jordan",
+    "el jordan",
+    "rio jordan",
+    "el rio jordan"
+   ],
+   "mostrar": "El Jordán"
+  },
+  {
+   "id": "2S02-F21",
+   "dif": "facil",
+   "ref": "2 S 2:32",
+   "pregunta": "¿En qué ciudad sepultaron a Asael?",
+   "explicacion": "Después, Joab y sus hombres caminaron toda la noche.",
+   "verificar": [
+    {
+     "ref": "2:32",
+     "contiene": [
+      "lo sepultaron en el sepulcro de su padre en Belén"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "belen",
+    "en belen",
+    "belen de juda"
+   ],
+   "mostrar": "Belén"
+  },
+  {
+   "id": "2S02-D01",
+   "dif": "dificil",
+   "ref": "2 S 2:2",
+   "pregunta": "¿Qué mujer de David era jezreelita?",
+   "explicacion": "David subió con sus dos mujeres.",
+   "verificar": [
+    {
+     "ref": "2:2",
+     "contiene": [
+      "sus dos mujeres, Ahinoam jezreelita"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ahinoam",
+    "ahinoam jezreelita"
+   ],
+   "mostrar": "Ahinoam"
+  },
+  {
+   "id": "2S02-D02",
+   "dif": "dificil",
+   "ref": "2 S 2:2",
+   "pregunta": "¿De quién había sido mujer Abigail antes de serlo de David?",
+   "explicacion": "Aquel hombre era de Carmel.",
+   "verificar": [
+    {
+     "ref": "2:2",
+     "contiene": [
+      "Abigail, la que fue mujer de Nabal el de Carmel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Nabal",
+    "De Joab",
+    "De Jonatán",
+    "De Asael"
+   ]
+  },
+  {
+   "id": "2S02-D03",
+   "dif": "dificil",
+   "ref": "2 S 2:6",
+   "pregunta": "¿Qué deseó David que Jehová hiciera con los que habían sepultado a Saúl?",
+   "explicacion": "David prometió hacerles bien también él.",
+   "verificar": [
+    {
+     "ref": "2:6",
+     "contiene": [
+      "Jehová haga con vosotros misericordia y verdad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Misericordia y verdad",
+    "Justicia y juicio",
+    "Paz y abundancia",
+    "Gracia y perdón"
+   ]
+  },
+  {
+   "id": "2S02-D04",
+   "dif": "dificil",
+   "ref": "2 S 2:9",
+   "pregunta": "¿Sobre cuál de estos lugares hizo Abner rey a Is-boset?",
+   "explicacion": "Forma parte de una lista de varios territorios.",
+   "verificar": [
+    {
+     "ref": "2:9",
+     "contiene": [
+      "lo hizo rey sobre Galaad, sobre Gesuri"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Gesuri",
+    "Moab",
+    "Edom",
+    "Amalec"
+   ]
+  },
+  {
+   "id": "2S02-D05",
+   "dif": "dificil",
+   "ref": "2 S 2:10",
+   "pregunta": "¿Qué edad tenía Is-boset cuando comenzó a reinar?",
+   "explicacion": "Su reinado fue corto.",
+   "verificar": [
+    {
+     "ref": "2:10",
+     "contiene": [
+      "De cuarenta años era Is-boset"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "40",
+    "cuarenta",
+    "40 anos",
+    "cuarenta anos"
+   ],
+   "mostrar": "Cuarenta años"
+  },
+  {
+   "id": "2S02-D06",
+   "dif": "dificil",
+   "ref": "2 S 2:12",
+   "pregunta": "¿A qué lugar salió Abner con los siervos de Is-boset y se encontró con Joab?",
+   "explicacion": "Allí se pararon los dos bandos, uno frente al otro.",
+   "verificar": [
+    {
+     "ref": "2:12",
+     "contiene": [
+      "salió de Mahanaim a Gabaón con los siervos de Is-boset"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "gabaon",
+    "a gabaon",
+    "en gabaon"
+   ],
+   "mostrar": "Gabaón"
+  },
+  {
+   "id": "2S02-D07",
+   "dif": "dificil",
+   "ref": "2 S 2:14",
+   "pregunta": "¿Quién propuso que los jóvenes de los dos bandos se levantaran a maniobrar?",
+   "explicacion": "El otro bando aceptó enseguida.",
+   "verificar": [
+    {
+     "ref": "2:14",
+     "contiene": [
+      "dijo Abner a Joab: Levántense ahora los jóvenes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Abner",
+    "Joab",
+    "Abisai",
+    "Asael"
+   ]
+  },
+  {
+   "id": "2S02-D08",
+   "dif": "dificil",
+   "ref": "2 S 2:15",
+   "pregunta": "¿De qué tribu eran los jóvenes que maniobraron por parte de Is-boset?",
+   "explicacion": "Se enfrentaron a otros tantos siervos de David.",
+   "verificar": [
+    {
+     "ref": "2:15",
+     "contiene": [
+      "doce de Benjamín por parte de Is-boset"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "benjamin",
+    "de benjamin",
+    "la de benjamin",
+    "tribu de benjamin",
+    "la tribu de benjamin",
+    "de la tribu de benjamin"
+   ],
+   "mostrar": "De Benjamín"
+  },
+  {
+   "id": "2S02-D09",
+   "dif": "dificil",
+   "ref": "2 S 2:16",
+   "pregunta": "¿Dónde metió cada joven la espada a su adversario?",
+   "explicacion": "Todos cayeron a una.",
+   "verificar": [
+    {
+     "ref": "2:16",
+     "contiene": [
+      "metió su espada en el costado de su adversario"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el costado",
+    "En el cuello",
+    "En la espalda",
+    "En el muslo"
+   ]
+  },
+  {
+   "id": "2S02-D10",
+   "dif": "dificil",
+   "ref": "2 S 2:16",
+   "pregunta": "¿Cómo fue llamado el lugar donde los jóvenes de ambos bandos cayeron a una?",
+   "explicacion": "El nombre se debe a lo que ocurrió entre ellos.",
+   "verificar": [
+    {
+     "ref": "2:16",
+     "contiene": [
+      "fue llamado aquel lugar, Helcat-hazurim"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Helcat-hazurim",
+    "Baal-perazim",
+    "Eben-ezer",
+    "Quiriat-jearim"
+   ]
+  },
+  {
+   "id": "2S02-D11",
+   "dif": "dificil",
+   "ref": "2 S 2:18",
+   "pregunta": "¿De quién era hijo Joab, el que iba con los siervos de David?",
+   "explicacion": "Tenía allí a sus dos hermanos.",
+   "verificar": [
+    {
+     "ref": "2:18",
+     "contiene": [
+      "los tres hijos de Sarvia: Joab, Abisai y Asael"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sarvia",
+    "de sarvia"
+   ],
+   "mostrar": "De Sarvia"
+  },
+  {
+   "id": "2S02-D12",
+   "dif": "dificil",
+   "ref": "2 S 2:22",
+   "pregunta": "¿Delante de quién no podría Abner levantar el rostro si hería a Asael?",
+   "explicacion": "Abner lo dijo para que Asael dejara de seguirlo.",
+   "verificar": [
+    {
+     "ref": "2:22",
+     "contiene": [
+      "levantaría yo entonces mi rostro delante de Joab tu hermano"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Delante de Joab",
+    "Delante de David",
+    "Delante de Is-boset",
+    "Delante de Abisai"
+   ]
+  },
+  {
+   "id": "2S02-D13",
+   "dif": "dificil",
+   "ref": "2 S 2:23",
+   "pregunta": "¿Por qué costilla hirió Abner a Asael?",
+   "explicacion": "El arma le salió por la espalda.",
+   "verificar": [
+    {
+     "ref": "2:23",
+     "contiene": [
+      "por la quinta costilla, y le salió la lanza por la espalda"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "quinta",
+    "la quinta",
+    "por la quinta",
+    "quinta costilla",
+    "la quinta costilla",
+    "por la quinta costilla",
+    "5",
+    "la 5"
+   ],
+   "mostrar": "Por la quinta"
+  },
+  {
+   "id": "2S02-D14",
+   "dif": "dificil",
+   "ref": "2 S 2:24",
+   "pregunta": "Además de Joab, ¿quién siguió a Abner hasta la puesta del sol?",
+   "explicacion": "Era hermano de Joab.",
+   "verificar": [
+    {
+     "ref": "2:24",
+     "contiene": [
+      "Joab y Abisai siguieron a Abner"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "abisai"
+   ],
+   "mostrar": "Abisai"
+  },
+  {
+   "id": "2S02-D15",
+   "dif": "dificil",
+   "ref": "2 S 2:24",
+   "pregunta": "¿A qué collado llegaron los que seguían a Abner cuando se puso el sol?",
+   "explicacion": "Estaba delante de Gía, junto al camino del desierto.",
+   "verificar": [
+    {
+     "ref": "2:24",
+     "contiene": [
+      "se puso el sol cuando llegaron al collado de Amma"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al de Amma",
+    "Al de Mizar",
+    "Al de More",
+    "Al de Haquila"
+   ]
+  },
+  {
+   "id": "2S02-D16",
+   "dif": "dificil",
+   "ref": "2 S 2:26",
+   "pregunta": "¿Qué dijo Abner a Joab que sería el final si seguía la lucha?",
+   "explicacion": "Le pidió que dejaran de perseguir a sus hermanos.",
+   "verificar": [
+    {
+     "ref": "2:26",
+     "contiene": [
+      "¿No sabes tú que el final será amargura?"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "amargura",
+    "la amargura",
+    "una amargura"
+   ],
+   "mostrar": "Amargura"
+  },
+  {
+   "id": "2S02-D17",
+   "dif": "dificil",
+   "ref": "2 S 2:27",
+   "pregunta": "Según Joab, ¿desde cuándo habría dejado el pueblo de seguir a sus hermanos si Abner no hubiese hablado?",
+   "explicacion": "Joab lo afirmó jurando por Dios.",
+   "verificar": [
+    {
+     "ref": "2:27",
+     "contiene": [
+      "el pueblo hubiera dejado de seguir a sus hermanos desde esta mañana"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Desde aquella mañana",
+    "Desde la noche anterior",
+    "Desde el mediodía",
+    "Desde el día anterior"
+   ]
+  },
+  {
+   "id": "2S02-D18",
+   "dif": "dificil",
+   "ref": "2 S 2:29",
+   "pregunta": "¿Por dónde caminaron Abner y los suyos toda la noche después de la batalla?",
+   "explicacion": "Después cruzaron por todo Bitrón.",
+   "verificar": [
+    {
+     "ref": "2:29",
+     "contiene": [
+      "caminaron por el Arabá toda aquella noche"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por el Arabá",
+    "Por el Neguev",
+    "Por el valle de Elá",
+    "Por el monte Carmel"
+   ]
+  },
+  {
+   "id": "2S02-D19",
+   "dif": "dificil",
+   "ref": "2 S 2:30",
+   "pregunta": "Sin contar a Asael, ¿cuántos hombres de los siervos de David faltaron tras la batalla?",
+   "explicacion": "Joab lo supo al juntar a todo el pueblo.",
+   "verificar": [
+    {
+     "ref": "2:30",
+     "contiene": [
+      "faltaron de los siervos de David diecinueve hombres y Asael"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "19",
+    "diecinueve",
+    "diez y nueve",
+    "diecinueve hombres",
+    "19 hombres"
+   ],
+   "mostrar": "Diecinueve"
+  },
+  {
+   "id": "2S02-D20",
+   "dif": "dificil",
+   "ref": "2 S 2:31",
+   "pregunta": "¿Cuántos hombres murieron del bando de Abner?",
+   "explicacion": "Sus pérdidas fueron mucho mayores que las del otro bando.",
+   "verificar": [
+    {
+     "ref": "2:31",
+     "contiene": [
+      "a trescientos sesenta hombres, los cuales murieron"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Trescientos sesenta",
+    "Ciento ochenta",
+    "Doscientos cuarenta",
+    "Seiscientos"
+   ]
+  },
+  {
+   "id": "2S02-D21",
+   "dif": "dificil",
+   "ref": "2 S 2:32",
+   "pregunta": "¿De quién era el sepulcro donde pusieron a Asael?",
+   "explicacion": "Lo llevaron allí después de la batalla.",
+   "verificar": [
+    {
+     "ref": "2:32",
+     "contiene": [
+      "lo sepultaron en el sepulcro de su padre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De su padre",
+    "De su hermano",
+    "De su abuelo",
+    "De su rey"
+   ]
+  }
+ ]
+}

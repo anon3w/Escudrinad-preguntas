@@ -1,0 +1,939 @@
+{
+ "libro": "1 Samuel",
+ "nivel": "1 Samuel 25",
+ "titulo": "La afrenta y el presente",
+ "capitulos": [
+  25
+ ],
+ "preguntas": [
+  {
+   "id": "1S25-F01",
+   "dif": "facil",
+   "ref": "1 S 25:1",
+   "pregunta": "¿En qué ciudad sepultaron a Samuel?",
+   "explicacion": "Lo sepultaron en su casa, después de llorarlo todo Israel.",
+   "verificar": [
+    {
+     "ref": "25:1",
+     "contiene": [
+      "lo sepultaron en su casa en Ramá"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "rama",
+    "en rama"
+   ],
+   "mostrar": "Ramá"
+  },
+  {
+   "id": "1S25-F02",
+   "dif": "facil",
+   "ref": "1 S 25:2",
+   "pregunta": "¿Qué estaba haciendo Nabal con sus ovejas en Carmel?",
+   "explicacion": "David lo oyó estando en el desierto.",
+   "verificar": [
+    {
+     "ref": "25:2",
+     "contiene": [
+      "estaba esquilando sus ovejas en Carmel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las esquilaba",
+    "Las contaba",
+    "Las vendía",
+    "Las marcaba"
+   ]
+  },
+  {
+   "id": "1S25-F03",
+   "dif": "facil",
+   "ref": "1 S 25:3",
+   "pregunta": "¿Cómo era Abigail, la mujer de Nabal?",
+   "explicacion": "Su marido era muy distinto de ella.",
+   "verificar": [
+    {
+     "ref": "25:3",
+     "contiene": [
+      "mujer de buen entendimiento y de hermosa apariencia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De buen entendimiento y hermosa apariencia",
+    "De pocas palabras y manos hábiles",
+    "De carácter alegre y voz agradable",
+    "De mucha edad y larga experiencia"
+   ]
+  },
+  {
+   "id": "1S25-F04",
+   "dif": "facil",
+   "ref": "1 S 25:3",
+   "pregunta": "¿Cómo era Nabal, el marido de Abigail?",
+   "explicacion": "También era un hombre muy rico.",
+   "verificar": [
+    {
+     "ref": "25:3",
+     "contiene": [
+      "el hombre era duro y de malas obras"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Duro y de malas obras",
+    "Manso y de pocas palabras",
+    "Anciano y de poca vista",
+    "Temeroso y de poco ánimo"
+   ]
+  },
+  {
+   "id": "1S25-F05",
+   "dif": "facil",
+   "ref": "1 S 25:5",
+   "pregunta": "¿Cuántos jóvenes envió David a saludar a Nabal en su nombre?",
+   "explicacion": "Debían subir a Carmel.",
+   "verificar": [
+    {
+     "ref": "25:5",
+     "contiene": [
+      "Entonces envió David diez jóvenes"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "diez",
+    "10",
+    "diez jovenes",
+    "10 jovenes"
+   ],
+   "mostrar": "Diez"
+  },
+  {
+   "id": "1S25-F06",
+   "dif": "facil",
+   "ref": "1 S 25:8",
+   "pregunta": "¿Qué pidió David a Nabal por medio de los jóvenes que le envió?",
+   "explicacion": "Los jóvenes hablaron en nombre de David y callaron.",
+   "verificar": [
+    {
+     "ref": "25:8",
+     "contiene": [
+      "te ruego que des lo que tuvieres a mano a tus siervos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que diera lo que tuviera a mano",
+    "Que le vendiera parte de sus tierras",
+    "Que se uniera a él contra Saúl",
+    "Que le dejara apacentar sus ovejas"
+   ]
+  },
+  {
+   "id": "1S25-F07",
+   "dif": "facil",
+   "ref": "1 S 25:10",
+   "pregunta": "¿Qué preguntó Nabal a los jóvenes que le envió David?",
+   "explicacion": "No quiso atender la petición.",
+   "verificar": [
+    {
+     "ref": "25:10",
+     "contiene": [
+      "¿Quién es David, y quién es el hijo de Isaí?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "¿Quién es David?",
+    "¿Dónde está Saúl?",
+    "¿Cuántos hombres sois?",
+    "¿Por qué no vino David?"
+   ]
+  },
+  {
+   "id": "1S25-F08",
+   "dif": "facil",
+   "ref": "1 S 25:13",
+   "pregunta": "¿Qué mandó David ceñirse a sus hombres al conocer la respuesta de Nabal?",
+   "explicacion": "David también se la ciñó.",
+   "verificar": [
+    {
+     "ref": "25:13",
+     "contiene": [
+      "Cíñase cada uno su espada"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "espada",
+    "la espada",
+    "su espada",
+    "una espada",
+    "espadas",
+    "las espadas",
+    "sus espadas"
+   ],
+   "mostrar": "La espada"
+  },
+  {
+   "id": "1S25-F09",
+   "dif": "facil",
+   "ref": "1 S 25:14",
+   "pregunta": "¿Quién avisó a Abigail de que Nabal había zaherido a los mensajeros de David?",
+   "explicacion": "Le pidió que reflexionara sobre lo que debía hacer.",
+   "verificar": [
+    {
+     "ref": "25:14",
+     "contiene": [
+      "Pero uno de los criados dio aviso a Abigail mujer de Nabal"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Uno de los criados",
+    "Una de sus doncellas",
+    "Uno de los mensajeros",
+    "Un anciano de la ciudad"
+   ]
+  },
+  {
+   "id": "1S25-F10",
+   "dif": "facil",
+   "ref": "1 S 25:18",
+   "pregunta": "¿En qué animales cargó Abigail los víveres para David y sus hombres?",
+   "explicacion": "Llevaba pan, vino, carne, grano y fruta seca.",
+   "verificar": [
+    {
+     "ref": "25:18",
+     "contiene": [
+      "y lo cargó todo en asnos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "asnos",
+    "en asnos",
+    "los asnos",
+    "en los asnos",
+    "asno",
+    "burros",
+    "en burros"
+   ],
+   "mostrar": "Asnos"
+  },
+  {
+   "id": "1S25-F11",
+   "dif": "facil",
+   "ref": "1 S 25:19",
+   "pregunta": "¿Qué hizo Abigail con su marido antes de salir al encuentro de David?",
+   "explicacion": "Solo habló con sus criados y los envió delante.",
+   "verificar": [
+    {
+     "ref": "25:19",
+     "contiene": [
+      "y nada declaró a su marido Nabal"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No le declaró nada",
+    "Le pidió permiso",
+    "Le rogó que la acompañara",
+    "Le reprochó su conducta"
+   ]
+  },
+  {
+   "id": "1S25-F12",
+   "dif": "facil",
+   "ref": "1 S 25:23",
+   "pregunta": "¿Qué hizo Abigail al llegar ante David?",
+   "explicacion": "Luego le rogó que la escuchara.",
+   "verificar": [
+    {
+     "ref": "25:23",
+     "contiene": [
+      "postrándose sobre su rostro delante de David, se inclinó a tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se postró sobre su rostro",
+    "Le besó las manos",
+    "Rasgó sus vestidos",
+    "Alzó la voz y lloró"
+   ]
+  },
+  {
+   "id": "1S25-F13",
+   "dif": "facil",
+   "ref": "1 S 25:25",
+   "pregunta": "Según dijo Abigail a David, ¿qué estaba con Nabal, conforme a su nombre?",
+   "explicacion": "Abigail le pidió que no hiciera caso de él.",
+   "verificar": [
+    {
+     "ref": "25:25",
+     "contiene": [
+      "El se llama Nabal, y la insensatez está con él"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La insensatez",
+    "La codicia",
+    "La soberbia",
+    "La mentira"
+   ]
+  },
+  {
+   "id": "1S25-F14",
+   "dif": "facil",
+   "ref": "1 S 25:32",
+   "pregunta": "¿A quién bendijo David por haber enviado a Abigail a su encuentro?",
+   "explicacion": "Después bendijo también el razonamiento de Abigail.",
+   "verificar": [
+    {
+     "ref": "25:32",
+     "contiene": [
+      "Bendito sea Jehová Dios de Israel, que te envió"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jehova",
+    "a jehova",
+    "dios",
+    "a dios",
+    "jehova dios",
+    "a jehova dios",
+    "jehova dios de israel",
+    "a jehova dios de israel",
+    "el senor",
+    "al senor"
+   ],
+   "mostrar": "A Jehová"
+  },
+  {
+   "id": "1S25-F15",
+   "dif": "facil",
+   "ref": "1 S 25:33",
+   "pregunta": "¿Qué le había estorbado Abigail a David, según reconoció él mismo?",
+   "explicacion": "Por eso la llamó bendita.",
+   "verificar": [
+    {
+     "ref": "25:33",
+     "contiene": [
+      "que me has estorbado hoy de ir a derramar sangre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ir a derramar sangre",
+    "Volver al lado de Saúl",
+    "Huir a otro desierto",
+    "Repartir un botín"
+   ]
+  },
+  {
+   "id": "1S25-F16",
+   "dif": "facil",
+   "ref": "1 S 25:35",
+   "pregunta": "¿Cómo dijo David a Abigail que subiera a su casa, después de recibir lo que ella traía?",
+   "explicacion": "Le aseguró que había oído su voz.",
+   "verificar": [
+    {
+     "ref": "25:35",
+     "contiene": [
+      "Sube en paz a tu casa"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "en paz",
+    "paz",
+    "con paz"
+   ],
+   "mostrar": "En paz"
+  },
+  {
+   "id": "1S25-F17",
+   "dif": "facil",
+   "ref": "1 S 25:36",
+   "pregunta": "¿En qué estado encontró Abigail a Nabal al volver de hablar con David?",
+   "explicacion": "Ella esperó al día siguiente para hablarle.",
+   "verificar": [
+    {
+     "ref": "25:36",
+     "contiene": [
+      "y estaba completamente ebrio"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Completamente ebrio",
+    "Gravemente enfermo",
+    "Profundamente dormido",
+    "Muy enojado con ella"
+   ]
+  },
+  {
+   "id": "1S25-F18",
+   "dif": "facil",
+   "ref": "1 S 25:38",
+   "pregunta": "¿Quién hirió a Nabal, de modo que murió?",
+   "explicacion": "David dijo después que así se juzgó la causa de su afrenta.",
+   "verificar": [
+    {
+     "ref": "25:38",
+     "contiene": [
+      "Jehová hirió a Nabal, y murió"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jehova",
+    "dios",
+    "jehova dios",
+    "el senor"
+   ],
+   "mostrar": "Jehová"
+  },
+  {
+   "id": "1S25-F19",
+   "dif": "facil",
+   "ref": "1 S 25:39",
+   "pregunta": "¿Para qué envió David a hablar con Abigail después de morir Nabal?",
+   "explicacion": "Ella siguió a los mensajeros.",
+   "verificar": [
+    {
+     "ref": "25:39",
+     "contiene": [
+      "envió David a hablar con Abigail, para tomarla por su mujer"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para tomarla por mujer",
+    "Para pedirle más víveres",
+    "Para comprarle la hacienda",
+    "Para devolverle el presente"
+   ]
+  },
+  {
+   "id": "1S25-F20",
+   "dif": "facil",
+   "ref": "1 S 25:42",
+   "pregunta": "¿Cuántas doncellas iban con Abigail cuando siguió a los mensajeros de David?",
+   "explicacion": "Las doncellas le servían.",
+   "verificar": [
+    {
+     "ref": "25:42",
+     "contiene": [
+      "Abigail con cinco doncellas que le servían"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cinco",
+    "5",
+    "cinco doncellas",
+    "5 doncellas"
+   ],
+   "mostrar": "Cinco"
+  },
+  {
+   "id": "1S25-D01",
+   "dif": "dificil",
+   "ref": "1 S 25:1",
+   "pregunta": "¿A qué desierto se fue David después de la muerte de Samuel?",
+   "explicacion": "Todo Israel se había juntado para llorar a Samuel.",
+   "verificar": [
+    {
+     "ref": "25:1",
+     "contiene": [
+      "se levantó David y se fue al desierto de Parán"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "paran",
+    "a paran",
+    "desierto de paran",
+    "el desierto de paran",
+    "al desierto de paran"
+   ],
+   "mostrar": "Parán"
+  },
+  {
+   "id": "1S25-D02",
+   "dif": "dificil",
+   "ref": "1 S 25:2",
+   "pregunta": "¿Cuántas cabras tenía Nabal, además de sus tres mil ovejas?",
+   "explicacion": "El capítulo lo presenta como un hombre muy rico.",
+   "verificar": [
+    {
+     "ref": "25:2",
+     "contiene": [
+      "tenía tres mil ovejas y mil cabras"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "mil",
+    "1000",
+    "mil cabras",
+    "1000 cabras"
+   ],
+   "mostrar": "Mil"
+  },
+  {
+   "id": "1S25-D03",
+   "dif": "dificil",
+   "ref": "1 S 25:2",
+   "pregunta": "¿En qué lugar había un hombre muy rico que tenía su hacienda en Carmel?",
+   "explicacion": "Ese hombre era Nabal.",
+   "verificar": [
+    {
+     "ref": "25:2",
+     "contiene": [
+      "en Maón había un hombre que tenía su hacienda en Carmel"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "maon",
+    "en maon"
+   ],
+   "mostrar": "Maón"
+  },
+  {
+   "id": "1S25-D04",
+   "dif": "dificil",
+   "ref": "1 S 25:3",
+   "pregunta": "¿De qué linaje era Nabal?",
+   "explicacion": "El dato aparece al presentar a Nabal y a su mujer.",
+   "verificar": [
+    {
+     "ref": "25:3",
+     "contiene": [
+      "y era del linaje de Caleb"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "caleb",
+    "de caleb",
+    "del linaje de caleb",
+    "linaje de caleb",
+    "el de caleb"
+   ],
+   "mostrar": "De Caleb"
+  },
+  {
+   "id": "1S25-D05",
+   "dif": "dificil",
+   "ref": "1 S 25:10",
+   "pregunta": "¿Qué dijo Nabal a los enviados de David que hacían entonces muchos siervos?",
+   "explicacion": "Así respondió a la petición de David.",
+   "verificar": [
+    {
+     "ref": "25:10",
+     "contiene": [
+      "Muchos siervos hay hoy que huyen de sus señores"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Huir de sus señores",
+    "Robar a sus amos",
+    "Pedir más salario",
+    "Negarse a trabajar"
+   ]
+  },
+  {
+   "id": "1S25-D06",
+   "dif": "dificil",
+   "ref": "1 S 25:11",
+   "pregunta": "Además del agua y la carne, ¿qué se negó Nabal a dar a los hombres de David?",
+   "explicacion": "Dijo que no sabía de dónde eran aquellos hombres.",
+   "verificar": [
+    {
+     "ref": "25:11",
+     "contiene": [
+      "¿He de tomar yo ahora mi pan, mi agua, y la carne"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "pan",
+    "el pan",
+    "su pan"
+   ],
+   "mostrar": "Su pan"
+  },
+  {
+   "id": "1S25-D07",
+   "dif": "dificil",
+   "ref": "1 S 25:13",
+   "pregunta": "¿Cuántos hombres se quedaron con el bagaje cuando David subió contra Nabal?",
+   "explicacion": "Con David subieron unos cuatrocientos.",
+   "verificar": [
+    {
+     "ref": "25:13",
+     "contiene": [
+      "y dejaron doscientos con el bagaje"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "doscientos",
+    "200",
+    "doscientos hombres",
+    "200 hombres"
+   ],
+   "mostrar": "Doscientos"
+  },
+  {
+   "id": "1S25-D08",
+   "dif": "dificil",
+   "ref": "1 S 25:16",
+   "pregunta": "Según le contaron a Abigail, ¿qué habían sido los hombres de David para los pastores de Nabal, de día y de noche?",
+   "explicacion": "Mientras estuvieron con ellos no les faltó nada.",
+   "verificar": [
+    {
+     "ref": "25:16",
+     "contiene": [
+      "Muro fueron para nosotros de día y de noche"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "muro",
+    "un muro",
+    "el muro",
+    "como un muro"
+   ],
+   "mostrar": "Un muro"
+  },
+  {
+   "id": "1S25-D09",
+   "dif": "dificil",
+   "ref": "1 S 25:18",
+   "pregunta": "¿Cuántos racimos de uvas pasas llevó Abigail para David y sus hombres?",
+   "explicacion": "Formaban parte de una gran cantidad de víveres.",
+   "verificar": [
+    {
+     "ref": "25:18",
+     "contiene": [
+      "cien racimos de uvas pasas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cien",
+    "100",
+    "cien racimos",
+    "100 racimos",
+    "ciento"
+   ],
+   "mostrar": "Cien"
+  },
+  {
+   "id": "1S25-D10",
+   "dif": "dificil",
+   "ref": "1 S 25:20",
+   "pregunta": "¿Por dónde descendió Abigail cuando iba al encuentro de David?",
+   "explicacion": "David y sus hombres venían frente a ella.",
+   "verificar": [
+    {
+     "ref": "25:20",
+     "contiene": [
+      "descendió por una parte secreta del monte"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por una parte secreta del monte",
+    "Por el camino principal de Carmel",
+    "Por la orilla de un arroyo",
+    "Por un valle junto a Maón"
+   ]
+  },
+  {
+   "id": "1S25-D11",
+   "dif": "dificil",
+   "ref": "1 S 25:21",
+   "pregunta": "¿Qué se quejó David de haber hecho en vano?",
+   "explicacion": "Dijo que Nabal le había vuelto mal por bien.",
+   "verificar": [
+    {
+     "ref": "25:21",
+     "contiene": [
+      "en vano he guardado todo lo que éste tiene en el desierto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Guardar lo que Nabal tenía",
+    "Perdonar la vida a Saúl",
+    "Esperar el regreso de sus enviados",
+    "Salir del desierto de Parán"
+   ]
+  },
+  {
+   "id": "1S25-D12",
+   "dif": "dificil",
+   "ref": "1 S 25:24",
+   "pregunta": "¿Qué dijo Abigail a David que fuera sobre ella?",
+   "explicacion": "Pidió además permiso para hablarle.",
+   "verificar": [
+    {
+     "ref": "25:24",
+     "contiene": [
+      "Señor mío, sobre mí sea el pecado"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "el pecado",
+    "pecado"
+   ],
+   "mostrar": "El pecado"
+  },
+  {
+   "id": "1S25-D13",
+   "dif": "dificil",
+   "ref": "1 S 25:27",
+   "pregunta": "¿A quiénes pidió Abigail que se diera el presente que había traído?",
+   "explicacion": "Hizo la petición hablando con David.",
+   "verificar": [
+    {
+     "ref": "25:27",
+     "contiene": [
+      "sea dado a los hombres que siguen a mi señor"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los hombres que seguían a David",
+    "A los pobres que había en Carmel",
+    "A los sacerdotes que servían a Jehová",
+    "A los parientes que tenía David"
+   ]
+  },
+  {
+   "id": "1S25-D14",
+   "dif": "dificil",
+   "ref": "1 S 25:28",
+   "pregunta": "Según Abigail, ¿por qué haría Jehová casa estable a David?",
+   "explicacion": "También le dijo que no se había hallado mal en él.",
+   "verificar": [
+    {
+     "ref": "25:28",
+     "contiene": [
+      "por cuanto mi señor pelea las batallas de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque peleaba las batallas de Jehová",
+    "Porque había respetado a Samuel",
+    "Porque era el menor de sus hermanos",
+    "Porque había ayudado a los pobres"
+   ]
+  },
+  {
+   "id": "1S25-D15",
+   "dif": "dificil",
+   "ref": "1 S 25:29",
+   "pregunta": "Según Abigail, ¿dónde sería ligada la vida de David delante de Jehová?",
+   "explicacion": "Se lo dijo pensando en quien quisiera atentar contra él.",
+   "verificar": [
+    {
+     "ref": "25:29",
+     "contiene": [
+      "será ligada en el haz de los que viven delante de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el haz de los que viven",
+    "En el libro de los justos",
+    "En el pacto de los padres",
+    "En la casa de los profetas"
+   ]
+  },
+  {
+   "id": "1S25-D16",
+   "dif": "dificil",
+   "ref": "1 S 25:29",
+   "pregunta": "Según Abigail, Jehová arrojaría la vida de los enemigos de David como quien la lanza ¿con qué arma?",
+   "explicacion": "Es una comparación de Abigail al hablar con David.",
+   "verificar": [
+    {
+     "ref": "25:29",
+     "contiene": [
+      "como de en medio de la palma de una honda"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "honda",
+    "una honda",
+    "de una honda",
+    "la honda"
+   ],
+   "mostrar": "Una honda"
+  },
+  {
+   "id": "1S25-D17",
+   "dif": "dificil",
+   "ref": "1 S 25:37",
+   "pregunta": "¿Como qué se quedó Nabal cuando Abigail le contó lo sucedido con David?",
+   "explicacion": "Ya se le habían pasado los efectos del vino.",
+   "verificar": [
+    {
+     "ref": "25:37",
+     "contiene": [
+      "desmayó su corazón en él, y se quedó como una piedra"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "una piedra",
+    "piedra",
+    "como una piedra",
+    "como piedra"
+   ],
+   "mostrar": "Como una piedra"
+  },
+  {
+   "id": "1S25-D18",
+   "dif": "dificil",
+   "ref": "1 S 25:38",
+   "pregunta": "¿Cuántos días después de que Abigail le contara lo sucedido murió Nabal?",
+   "explicacion": "David bendijo a Jehová al oír la noticia.",
+   "verificar": [
+    {
+     "ref": "25:38",
+     "contiene": [
+      "Y diez días después, Jehová hirió a Nabal, y murió"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "diez",
+    "10",
+    "diez dias",
+    "10 dias"
+   ],
+   "mostrar": "Diez"
+  },
+  {
+   "id": "1S25-D19",
+   "dif": "dificil",
+   "ref": "1 S 25:41",
+   "pregunta": "¿Qué se ofreció a lavar Abigail cuando le hablaron los siervos de David?",
+   "explicacion": "Lo dijo con el rostro inclinado a tierra.",
+   "verificar": [
+    {
+     "ref": "25:41",
+     "contiene": [
+      "una sierva para lavar los pies de los siervos de mi señor"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los pies de los siervos de David",
+    "Las manos de los hijos de David",
+    "Las ropas de los hombres de David",
+    "Las heridas de los jóvenes de David"
+   ]
+  },
+  {
+   "id": "1S25-D20",
+   "dif": "dificil",
+   "ref": "1 S 25:43",
+   "pregunta": "¿De qué lugar era Ahinoam, a quien David tomó por mujer?",
+   "explicacion": "No fue la única mujer de David.",
+   "verificar": [
+    {
+     "ref": "25:43",
+     "contiene": [
+      "También tomó David a Ahinoam de Jezreel"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jezreel",
+    "de jezreel"
+   ],
+   "mostrar": "De Jezreel"
+  },
+  {
+   "id": "1S25-D21",
+   "dif": "dificil",
+   "ref": "1 S 25:44",
+   "pregunta": "¿A quién había dado Saúl a su hija Mical, mujer de David?",
+   "explicacion": "Era hijo de Lais, de Galim.",
+   "verificar": [
+    {
+     "ref": "25:44",
+     "contiene": [
+      "Saúl había dado a su hija Mical mujer de David a Palti"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "palti",
+    "a palti",
+    "palti hijo de lais",
+    "a palti hijo de lais"
+   ],
+   "mostrar": "A Palti"
+  }
+ ]
+}

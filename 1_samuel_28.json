@@ -1,0 +1,920 @@
+{
+ "libro": "1 Samuel",
+ "nivel": "1 Samuel 28",
+ "titulo": "Saúl busca una respuesta",
+ "capitulos": [
+  28
+ ],
+ "preguntas": [
+  {
+   "id": "1S28-F01",
+   "dif": "facil",
+   "ref": "1 S 28:1",
+   "pregunta": "¿Qué avisó Aquis a David que tendrían que hacer él y sus hombres?",
+   "explicacion": "Los filisteos se preparaban para pelear contra Israel.",
+   "verificar": [
+    {
+     "ref": "28:1",
+     "contiene": [
+      "has de salir conmigo a campaña, tú y tus hombres"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Salir con él a campaña",
+    "Quedarse a guardar la ciudad",
+    "Volver a la tierra de Judá",
+    "Llevar un mensaje a Saúl"
+   ]
+  },
+  {
+   "id": "1S28-F02",
+   "dif": "facil",
+   "ref": "1 S 28:3",
+   "pregunta": "¿A quiénes había arrojado Saúl de la tierra?",
+   "explicacion": "Lo había hecho antes de esta guerra con los filisteos.",
+   "verificar": [
+    {
+     "ref": "28:3",
+     "contiene": [
+      "Saúl había arrojado de la tierra a los encantadores y adivinos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los encantadores y adivinos",
+    "A los sacerdotes y levitas",
+    "A los extranjeros y mercaderes",
+    "A los profetas y cantores"
+   ]
+  },
+  {
+   "id": "1S28-F03",
+   "dif": "facil",
+   "ref": "1 S 28:5",
+   "pregunta": "¿Qué sintió Saúl al ver el campamento de los filisteos?",
+   "explicacion": "Su corazón se turbó en gran manera.",
+   "verificar": [
+    {
+     "ref": "28:5",
+     "contiene": [
+      "cuando vio Saúl el campamento de los filisteos, tuvo miedo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "miedo",
+    "tuvo miedo",
+    "mucho miedo",
+    "temor",
+    "gran temor"
+   ],
+   "mostrar": "Miedo"
+  },
+  {
+   "id": "1S28-F04",
+   "dif": "facil",
+   "ref": "1 S 28:6",
+   "pregunta": "¿Qué ocurrió cuando Saúl consultó a Jehová antes de la batalla?",
+   "explicacion": "Saúl buscó entonces otra manera de preguntar.",
+   "verificar": [
+    {
+     "ref": "28:6",
+     "contiene": [
+      "consultó Saúl a Jehová; pero Jehová no le respondió"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Jehová no le respondió",
+    "Jehová le prometió la victoria",
+    "Jehová le mandó retirarse",
+    "Jehová le envió un profeta"
+   ]
+  },
+  {
+   "id": "1S28-F05",
+   "dif": "facil",
+   "ref": "1 S 28:7",
+   "pregunta": "¿A quién mandó Saúl a sus criados que le buscaran?",
+   "explicacion": "Quería preguntar por medio de ella.",
+   "verificar": [
+    {
+     "ref": "28:7",
+     "contiene": [
+      "Buscadme una mujer que tenga espíritu de adivinación"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A una mujer con espíritu de adivinación",
+    "A una profetisa que orase por Israel",
+    "A una viuda que conociera a David",
+    "A una sierva que preparase la comida"
+   ]
+  },
+  {
+   "id": "1S28-F06",
+   "dif": "facil",
+   "ref": "1 S 28:7",
+   "pregunta": "¿En qué lugar estaba la mujer de la que hablaron a Saúl sus criados?",
+   "explicacion": "Los criados ya sabían de ella.",
+   "verificar": [
+    {
+     "ref": "28:7",
+     "contiene": [
+      "hay una mujer en Endor que tiene espíritu de adivinación"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "endor",
+    "en endor"
+   ],
+   "mostrar": "Endor"
+  },
+  {
+   "id": "1S28-F07",
+   "dif": "facil",
+   "ref": "1 S 28:8",
+   "pregunta": "¿Qué hizo Saúl antes de ir a ver a la mujer que le indicaron sus criados?",
+   "explicacion": "Iba disfrazado.",
+   "verificar": [
+    {
+     "ref": "28:8",
+     "contiene": [
+      "se disfrazó Saúl, y se puso otros vestidos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se puso otros vestidos",
+    "Se ciñó la espada",
+    "Se ungió con aceite",
+    "Se echó ceniza en la cabeza"
+   ]
+  },
+  {
+   "id": "1S28-F08",
+   "dif": "facil",
+   "ref": "1 S 28:8",
+   "pregunta": "¿En qué momento llegó Saúl a casa de la mujer que buscaba?",
+   "explicacion": "No fue solo a verla.",
+   "verificar": [
+    {
+     "ref": "28:8",
+     "contiene": [
+      "vinieron a aquella mujer de noche"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De noche",
+    "Al amanecer",
+    "A mediodía",
+    "Al caer la tarde"
+   ]
+  },
+  {
+   "id": "1S28-F09",
+   "dif": "facil",
+   "ref": "1 S 28:10",
+   "pregunta": "¿Por quién juró Saúl a la mujer que había ido a consultar?",
+   "explicacion": "Quería que ella perdiera el temor.",
+   "verificar": [
+    {
+     "ref": "28:10",
+     "contiene": [
+      "Entonces Saúl le juró por Jehová"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jehova",
+    "por jehova",
+    "dios",
+    "por dios",
+    "jehova dios",
+    "el senor",
+    "por el senor"
+   ],
+   "mostrar": "Jehová"
+  },
+  {
+   "id": "1S28-F10",
+   "dif": "facil",
+   "ref": "1 S 28:12",
+   "pregunta": "¿Qué hizo la mujer al ver a Samuel?",
+   "explicacion": "Después habló a Saúl.",
+   "verificar": [
+    {
+     "ref": "28:12",
+     "contiene": [
+      "viendo la mujer a Samuel, clamó en alta voz"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Clamó en alta voz",
+    "Huyó de la casa",
+    "Se cubrió el rostro",
+    "Se quedó callada"
+   ]
+  },
+  {
+   "id": "1S28-F11",
+   "dif": "facil",
+   "ref": "1 S 28:14",
+   "pregunta": "Según la mujer, ¿de qué venía cubierto el hombre anciano?",
+   "explicacion": "Saúl le había preguntado por su forma.",
+   "verificar": [
+    {
+     "ref": "28:14",
+     "contiene": [
+      "Un hombre anciano viene, cubierto de un manto"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "de un manto",
+    "un manto",
+    "manto",
+    "con un manto"
+   ],
+   "mostrar": "De un manto"
+  },
+  {
+   "id": "1S28-F12",
+   "dif": "facil",
+   "ref": "1 S 28:15",
+   "pregunta": "¿Cómo dijo Saúl a Samuel que se encontraba?",
+   "explicacion": "Los filisteos peleaban contra él.",
+   "verificar": [
+    {
+     "ref": "28:15",
+     "contiene": [
+      "Saúl respondió: Estoy muy angustiado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Muy angustiado",
+    "Muy enfermo",
+    "Muy enojado",
+    "Muy anciano"
+   ]
+  },
+  {
+   "id": "1S28-F13",
+   "dif": "facil",
+   "ref": "1 S 28:17",
+   "pregunta": "Según Samuel, ¿a quién había dado Jehová el reino de Saúl?",
+   "explicacion": "Samuel lo llama compañero de Saúl.",
+   "verificar": [
+    {
+     "ref": "28:17",
+     "contiene": [
+      "lo ha dado a tu compañero, David"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "david",
+    "a david"
+   ],
+   "mostrar": "A David"
+  },
+  {
+   "id": "1S28-F14",
+   "dif": "facil",
+   "ref": "1 S 28:18",
+   "pregunta": "¿Qué motivo dio Samuel a Saúl para que Jehová le quitara el reino?",
+   "explicacion": "Samuel ya se lo había anunciado de parte de Jehová.",
+   "verificar": [
+    {
+     "ref": "28:17",
+     "contiene": [
+      "Jehová ha quitado el reino de tu mano"
+     ]
+    },
+    {
+     "ref": "28:18",
+     "contiene": [
+      "Como tú no obedeciste a la voz de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No obedeció a su voz",
+    "No edificó un altar",
+    "Dio muerte a los sacerdotes",
+    "Hizo pacto con los filisteos"
+   ]
+  },
+  {
+   "id": "1S28-F15",
+   "dif": "facil",
+   "ref": "1 S 28:19",
+   "pregunta": "¿Cuándo dijo Samuel que Saúl y sus hijos estarían con él?",
+   "explicacion": "También anunció que los filisteos vencerían a Israel.",
+   "verificar": [
+    {
+     "ref": "28:19",
+     "contiene": [
+      "mañana estaréis conmigo, tú y tus hijos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al día siguiente",
+    "Al tercer día",
+    "Al cabo de siete días",
+    "Al cabo de un mes"
+   ]
+  },
+  {
+   "id": "1S28-F16",
+   "dif": "facil",
+   "ref": "1 S 28:20",
+   "pregunta": "¿Qué le pasó a Saúl al oír las palabras de Samuel?",
+   "explicacion": "Tuvo gran temor.",
+   "verificar": [
+    {
+     "ref": "28:20",
+     "contiene": [
+      "Entonces Saúl cayó en tierra cuan grande era"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cayó en tierra cuan grande era",
+    "Salió de la casa dando voces",
+    "Rasgó los vestidos que llevaba",
+    "Quedó mudo hasta la mañana"
+   ]
+  },
+  {
+   "id": "1S28-F17",
+   "dif": "facil",
+   "ref": "1 S 28:22",
+   "pregunta": "¿Qué dijo la mujer a Saúl que pondría delante de él?",
+   "explicacion": "Después le preparó bastante más.",
+   "verificar": [
+    {
+     "ref": "28:22",
+     "contiene": [
+      "pondré yo delante de ti un bocado de pan"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un bocado de pan",
+    "Un vaso de leche",
+    "Un racimo de pasas",
+    "Un plato de lentejas"
+   ]
+  },
+  {
+   "id": "1S28-F18",
+   "dif": "facil",
+   "ref": "1 S 28:23",
+   "pregunta": "¿Qué respondió Saúl al principio cuando la mujer le ofreció comida?",
+   "explicacion": "Luego cambió de parecer.",
+   "verificar": [
+    {
+     "ref": "28:23",
+     "contiene": [
+      "él rehusó diciendo: No comeré"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que no comería",
+    "Que comería por la mañana",
+    "Que solo bebería agua",
+    "Que pagaría lo que comiera"
+   ]
+  },
+  {
+   "id": "1S28-F19",
+   "dif": "facil",
+   "ref": "1 S 28:24",
+   "pregunta": "¿Qué animal mató la mujer para dar de comer a Saúl?",
+   "explicacion": "Lo tenía engordado en su casa.",
+   "verificar": [
+    {
+     "ref": "28:24",
+     "contiene": [
+      "tenía en su casa un ternero engordado, el cual mató luego"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ternero",
+    "un ternero",
+    "ternero engordado",
+    "un ternero engordado",
+    "el ternero",
+    "becerro",
+    "un becerro"
+   ],
+   "mostrar": "Un ternero"
+  },
+  {
+   "id": "1S28-F20",
+   "dif": "facil",
+   "ref": "1 S 28:25",
+   "pregunta": "¿Qué hicieron Saúl y sus siervos después de comer en casa de la mujer?",
+   "explicacion": "No esperaron al día siguiente.",
+   "verificar": [
+    {
+     "ref": "28:25",
+     "contiene": [
+      "después de haber comido, se levantaron, y se fueron"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se levantaron y se fueron",
+    "Se acostaron a dormir",
+    "Ofrecieron un sacrificio",
+    "Consultaron otra vez a la mujer"
+   ]
+  },
+  {
+   "id": "1S28-D01",
+   "dif": "dificil",
+   "ref": "1 S 28:2",
+   "pregunta": "¿Para qué dijo Aquis que constituiría a David durante toda su vida?",
+   "explicacion": "Fue su respuesta cuando David se mostró dispuesto.",
+   "verificar": [
+    {
+     "ref": "28:2",
+     "contiene": [
+      "yo te constituiré guarda de mi persona durante toda mi vida"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para guarda de su persona",
+    "Para capitán de sus carros",
+    "Para juez de sus ciudades",
+    "Para maestro de sus hijos"
+   ]
+  },
+  {
+   "id": "1S28-D02",
+   "dif": "dificil",
+   "ref": "1 S 28:3",
+   "pregunta": "¿Quién había lamentado la muerte de Samuel?",
+   "explicacion": "El capítulo lo recuerda antes de contar lo que hizo Saúl.",
+   "verificar": [
+    {
+     "ref": "28:3",
+     "contiene": [
+      "Ya Samuel había muerto, y todo Israel lo había lamentado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Todo Israel",
+    "Solo su familia",
+    "Solo los profetas",
+    "Solo la tribu de Judá"
+   ]
+  },
+  {
+   "id": "1S28-D03",
+   "dif": "dificil",
+   "ref": "1 S 28:4",
+   "pregunta": "¿Dónde acamparon los filisteos mientras Saúl juntaba a todo Israel?",
+   "explicacion": "Los dos ejércitos se preparaban para la batalla.",
+   "verificar": [
+    {
+     "ref": "28:4",
+     "contiene": [
+      "los filisteos, y vinieron y acamparon en Sunem"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sunem",
+    "en sunem"
+   ],
+   "mostrar": "Sunem"
+  },
+  {
+   "id": "1S28-D04",
+   "dif": "dificil",
+   "ref": "1 S 28:4",
+   "pregunta": "¿Dónde acampó Saúl con todo Israel para enfrentarse a los filisteos?",
+   "explicacion": "Desde allí vio el campamento enemigo.",
+   "verificar": [
+    {
+     "ref": "28:4",
+     "contiene": [
+      "Saúl juntó a todo Israel, y acamparon en Gilboa"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "gilboa",
+    "en gilboa",
+    "monte gilboa",
+    "el monte gilboa",
+    "monte de gilboa",
+    "el monte de gilboa"
+   ],
+   "mostrar": "Gilboa"
+  },
+  {
+   "id": "1S28-D05",
+   "dif": "dificil",
+   "ref": "1 S 28:6",
+   "pregunta": "Además de los sueños y los profetas, ¿qué otro medio se nombra al contar que Saúl consultó a Jehová?",
+   "explicacion": "Son los tres medios que nombra el versículo.",
+   "verificar": [
+    {
+     "ref": "28:6",
+     "contiene": [
+      "no le respondió ni por sueños, ni por Urim, ni por profetas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "urim",
+    "por urim",
+    "el urim",
+    "por el urim"
+   ],
+   "mostrar": "Por Urim"
+  },
+  {
+   "id": "1S28-D06",
+   "dif": "dificil",
+   "ref": "1 S 28:8",
+   "pregunta": "¿Cuántos hombres acompañaron a Saúl a casa de la mujer?",
+   "explicacion": "El texto no da sus nombres.",
+   "verificar": [
+    {
+     "ref": "28:8",
+     "contiene": [
+      "se fue con dos hombres, y vinieron a aquella mujer"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "dos",
+    "2",
+    "dos hombres",
+    "2 hombres"
+   ],
+   "mostrar": "Dos"
+  },
+  {
+   "id": "1S28-D07",
+   "dif": "dificil",
+   "ref": "1 S 28:9",
+   "pregunta": "¿Qué creía la mujer que podía causarle aquel visitante, antes de saber que era Saúl?",
+   "explicacion": "Le recordó lo que el rey había hecho con los adivinos.",
+   "verificar": [
+    {
+     "ref": "28:9",
+     "contiene": [
+      "pones tropiezo a mi vida, para hacerme morir"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La muerte",
+    "El destierro",
+    "La pobreza",
+    "La enfermedad"
+   ]
+  },
+  {
+   "id": "1S28-D08",
+   "dif": "dificil",
+   "ref": "1 S 28:10",
+   "pregunta": "¿Qué aseguró Saúl con juramento a la mujer?",
+   "explicacion": "Ella temía las consecuencias de hacer lo que él pedía.",
+   "verificar": [
+    {
+     "ref": "28:10",
+     "contiene": [
+      "ningún mal te vendrá por esto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que ningún mal le vendría",
+    "Que tendría parte del botín",
+    "Que nadie sabría su nombre",
+    "Que viviría en casa del rey"
+   ]
+  },
+  {
+   "id": "1S28-D09",
+   "dif": "dificil",
+   "ref": "1 S 28:13",
+   "pregunta": "¿Qué reprochó la mujer a Saúl al darse cuenta de quién era?",
+   "explicacion": "El rey le contestó que no temiera.",
+   "verificar": [
+    {
+     "ref": "28:13",
+     "contiene": [
+      "¿Por qué me has engañado? pues tú eres Saúl"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que la había engañado",
+    "Que la había perseguido",
+    "Que la había despertado",
+    "Que la había olvidado"
+   ]
+  },
+  {
+   "id": "1S28-D10",
+   "dif": "dificil",
+   "ref": "1 S 28:13",
+   "pregunta": "¿Qué respondió la mujer cuando Saúl le preguntó qué había visto?",
+   "explicacion": "Saúl le preguntó después por la forma.",
+   "verificar": [
+    {
+     "ref": "28:13",
+     "contiene": [
+      "He visto dioses que suben de la tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Dioses que subían de la tierra",
+    "Ángeles que bajaban del cielo",
+    "Un ejército que cubría el valle",
+    "Un fuego que salía de la peña"
+   ]
+  },
+  {
+   "id": "1S28-D11",
+   "dif": "dificil",
+   "ref": "1 S 28:14",
+   "pregunta": "¿Qué hizo Saúl al entender que era Samuel?",
+   "explicacion": "Humilló el rostro a tierra.",
+   "verificar": [
+    {
+     "ref": "28:14",
+     "contiene": [
+      "humillando el rostro a tierra, hizo gran reverencia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hizo gran reverencia",
+    "Lloró amargamente",
+    "Edificó un altar",
+    "Mandó salir a la mujer"
+   ]
+  },
+  {
+   "id": "1S28-D12",
+   "dif": "dificil",
+   "ref": "1 S 28:15",
+   "pregunta": "¿Qué reprochó Samuel a Saúl en sus primeras palabras?",
+   "explicacion": "Se lo dijo en forma de pregunta.",
+   "verificar": [
+    {
+     "ref": "28:15",
+     "contiene": [
+      "¿Por qué me has inquietado haciéndome venir?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Haberlo inquietado",
+    "Haberlo olvidado",
+    "Haberlo desterrado",
+    "Haberlo calumniado"
+   ]
+  },
+  {
+   "id": "1S28-D13",
+   "dif": "dificil",
+   "ref": "1 S 28:15",
+   "pregunta": "¿Qué quería Saúl que Samuel le declarase?",
+   "explicacion": "Dijo que Dios ya no le respondía.",
+   "verificar": [
+    {
+     "ref": "28:15",
+     "contiene": [
+      "para que me declares lo que tengo que hacer"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo que tenía que hacer",
+    "El lugar donde estaba David",
+    "El número de los filisteos",
+    "El nombre del próximo rey"
+   ]
+  },
+  {
+   "id": "1S28-D14",
+   "dif": "dificil",
+   "ref": "1 S 28:16",
+   "pregunta": "Según Samuel, ¿qué era ahora Jehová para Saúl, después de apartarse de él?",
+   "explicacion": "Por eso Samuel le pregunta para qué lo consulta.",
+   "verificar": [
+    {
+     "ref": "28:16",
+     "contiene": [
+      "si Jehová se ha apartado de ti y es tu enemigo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "su enemigo",
+    "enemigo",
+    "un enemigo",
+    "enemigo suyo"
+   ],
+   "mostrar": "Su enemigo"
+  },
+  {
+   "id": "1S28-D15",
+   "dif": "dificil",
+   "ref": "1 S 28:18",
+   "pregunta": "¿Contra qué pueblo no cumplió Saúl el ardor de la ira de Jehová?",
+   "explicacion": "Samuel se lo recordó a Saúl.",
+   "verificar": [
+    {
+     "ref": "28:18",
+     "contiene": [
+      "ni cumpliste el ardor de su ira contra Amalec"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "amalec",
+    "contra amalec",
+    "los amalecitas",
+    "amalecitas",
+    "contra los amalecitas",
+    "el pueblo de amalec"
+   ],
+   "mostrar": "Amalec"
+  },
+  {
+   "id": "1S28-D16",
+   "dif": "dificil",
+   "ref": "1 S 28:20",
+   "pregunta": "Además del temor, ¿por qué estaba Saúl sin fuerzas?",
+   "explicacion": "Llevaba así todo aquel día y aquella noche.",
+   "verificar": [
+    {
+     "ref": "28:20",
+     "contiene": [
+      "estaba sin fuerzas, porque en todo aquel día y aquella noche no había comido pan"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque no había comido",
+    "Porque no había dormido",
+    "Porque estaba herido",
+    "Porque estaba enfermo"
+   ]
+  },
+  {
+   "id": "1S28-D17",
+   "dif": "dificil",
+   "ref": "1 S 28:21",
+   "pregunta": "¿Qué dijo la mujer que había arriesgado por obedecer a Saúl?",
+   "explicacion": "Se lo dijo al verlo muy turbado.",
+   "verificar": [
+    {
+     "ref": "28:21",
+     "contiene": [
+      "he arriesgado mi vida"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "su vida",
+    "la vida",
+    "vida"
+   ],
+   "mostrar": "Su vida"
+  },
+  {
+   "id": "1S28-D18",
+   "dif": "dificil",
+   "ref": "1 S 28:23",
+   "pregunta": "¿Quiénes porfiaron con Saúl, junto con la mujer, hasta que él les obedeció?",
+   "explicacion": "Saúl acabó por hacerles caso.",
+   "verificar": [
+    {
+     "ref": "28:23",
+     "contiene": [
+      "porfiaron con él sus siervos juntamente con la mujer"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sus siervos",
+    "siervos",
+    "los siervos",
+    "los siervos de saul",
+    "sus criados",
+    "criados",
+    "los criados"
+   ],
+   "mostrar": "Sus siervos"
+  },
+  {
+   "id": "1S28-D19",
+   "dif": "dificil",
+   "ref": "1 S 28:23",
+   "pregunta": "¿Dónde se sentó Saúl en casa de la mujer, antes de comer?",
+   "explicacion": "Antes había caído en tierra.",
+   "verificar": [
+    {
+     "ref": "28:23",
+     "contiene": [
+      "Se levantó, pues, del suelo, y se sentó sobre una cama"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sobre una cama",
+    "una cama",
+    "cama",
+    "en una cama",
+    "la cama",
+    "en la cama"
+   ],
+   "mostrar": "Sobre una cama"
+  },
+  {
+   "id": "1S28-D20",
+   "dif": "dificil",
+   "ref": "1 S 28:24",
+   "pregunta": "¿Cómo eran los panes que la mujer coció para Saúl?",
+   "explicacion": "Ella misma tomó la harina y la amasó.",
+   "verificar": [
+    {
+     "ref": "28:24",
+     "contiene": [
+      "coció de ella panes sin levadura"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sin levadura",
+    "De cebada",
+    "Con aceite",
+    "Con miel"
+   ]
+  }
+ ]
+}

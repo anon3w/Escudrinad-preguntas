@@ -1,0 +1,932 @@
+{
+ "libro": "2 Samuel",
+ "nivel": "2 Samuel 1",
+ "titulo": "Noticias de la batalla",
+ "capitulos": [
+  1
+ ],
+ "preguntas": [
+  {
+   "id": "2S01-F01",
+   "dif": "facil",
+   "ref": "2 S 1:1",
+   "pregunta": "¿En qué lugar se quedó David al volver de la derrota de los amalecitas?",
+   "explicacion": "Allí recibió las nuevas de la batalla.",
+   "verificar": [
+    {
+     "ref": "1:1",
+     "contiene": [
+      "estuvo dos días en Siclag"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "siclag",
+    "en siclag"
+   ],
+   "mostrar": "Siclag"
+  },
+  {
+   "id": "2S01-F02",
+   "dif": "facil",
+   "ref": "2 S 1:2",
+   "pregunta": "¿Cómo venía el hombre que llegó a David con noticias de la batalla?",
+   "explicacion": "Su aspecto ya anunciaba malas noticias.",
+   "verificar": [
+    {
+     "ref": "1:2",
+     "contiene": [
+      "rotos sus vestidos, y tierra sobre su cabeza"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con los vestidos rotos y tierra en la cabeza",
+    "Con los pies descalzos y ceniza en la frente",
+    "Con las manos atadas y sangre en el rostro",
+    "Con armadura puesta y una lanza en la mano"
+   ]
+  },
+  {
+   "id": "2S01-F03",
+   "dif": "facil",
+   "ref": "2 S 1:3",
+   "pregunta": "¿De dónde dijo a David que se había escapado el joven que traía las nuevas?",
+   "explicacion": "Fue su respuesta a la primera pregunta de David.",
+   "verificar": [
+    {
+     "ref": "1:3",
+     "contiene": [
+      "Me he escapado del campamento de Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Del campamento de Israel",
+    "Del campamento de los filisteos",
+    "De la cárcel de Ecrón",
+    "De la ciudad de Jerusalén"
+   ]
+  },
+  {
+   "id": "2S01-F04",
+   "dif": "facil",
+   "ref": "2 S 1:4",
+   "pregunta": "Según el joven que llegó a David, ¿qué hizo el pueblo en la batalla?",
+   "explicacion": "Añadió que muchos habían caído muertos.",
+   "verificar": [
+    {
+     "ref": "1:4",
+     "contiene": [
+      "El pueblo huyó de la batalla"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Huyó",
+    "Se rindió",
+    "Venció",
+    "Pidió tregua"
+   ]
+  },
+  {
+   "id": "2S01-F05",
+   "dif": "facil",
+   "ref": "2 S 1:6",
+   "pregunta": "Según el joven amalecita, ¿en qué monte halló a Saúl?",
+   "explicacion": "Dijo que había llegado allí por casualidad.",
+   "verificar": [
+    {
+     "ref": "1:6",
+     "contiene": [
+      "Casualmente vine al monte de Gilboa"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "gilboa",
+    "en gilboa",
+    "monte de gilboa",
+    "el monte de gilboa",
+    "monte gilboa",
+    "en el monte de gilboa",
+    "el monte gilboa",
+    "en el monte gilboa"
+   ],
+   "mostrar": "Gilboa"
+  },
+  {
+   "id": "2S01-F06",
+   "dif": "facil",
+   "ref": "2 S 1:6",
+   "pregunta": "Según el joven amalecita, ¿sobre qué se apoyaba Saúl cuando lo halló?",
+   "explicacion": "Es parte del relato que el joven hizo a David.",
+   "verificar": [
+    {
+     "ref": "1:6",
+     "contiene": [
+      "hallé a Saúl que se apoyaba sobre su lanza"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sobre su lanza",
+    "Sobre su escudo",
+    "Sobre una piedra",
+    "Sobre su caballo"
+   ]
+  },
+  {
+   "id": "2S01-F07",
+   "dif": "facil",
+   "ref": "2 S 1:9",
+   "pregunta": "Según el joven amalecita, ¿qué le rogó Saúl?",
+   "explicacion": "Así lo contó el joven a David.",
+   "verificar": [
+    {
+     "ref": "1:9",
+     "contiene": [
+      "Te ruego que te pongas sobre mí y me mates"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que lo matara",
+    "Que lo escondiera",
+    "Que le diera agua",
+    "Que avisara a David"
+   ]
+  },
+  {
+   "id": "2S01-F08",
+   "dif": "facil",
+   "ref": "2 S 1:10",
+   "pregunta": "¿Qué dijo el joven amalecita que había tomado de la cabeza de Saúl?",
+   "explicacion": "Se la llevó a David.",
+   "verificar": [
+    {
+     "ref": "1:10",
+     "contiene": [
+      "tomé la corona que tenía en su cabeza"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "corona",
+    "la corona",
+    "su corona",
+    "una corona"
+   ],
+   "mostrar": "La corona"
+  },
+  {
+   "id": "2S01-F09",
+   "dif": "facil",
+   "ref": "2 S 1:11",
+   "pregunta": "¿Qué hizo David con sus propios vestidos al oír la noticia de las muertes?",
+   "explicacion": "Los hombres que estaban con él hicieron lo mismo.",
+   "verificar": [
+    {
+     "ref": "1:11",
+     "contiene": [
+      "David, asiendo de sus vestidos, los rasgó"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los rasgó",
+    "Los quemó",
+    "Los lavó",
+    "Los regaló"
+   ]
+  },
+  {
+   "id": "2S01-F10",
+   "dif": "facil",
+   "ref": "2 S 1:12",
+   "pregunta": "¿Hasta cuándo ayunaron David y sus hombres por Saúl y Jonatán?",
+   "explicacion": "También lloraron y lamentaron.",
+   "verificar": [
+    {
+     "ref": "1:12",
+     "contiene": [
+      "lloraron y lamentaron y ayunaron hasta la noche"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hasta la noche",
+    "Hasta el tercer día",
+    "Hasta la mañana siguiente",
+    "Hasta el séptimo día"
+   ]
+  },
+  {
+   "id": "2S01-F11",
+   "dif": "facil",
+   "ref": "2 S 1:14",
+   "pregunta": "¿Cómo llamó David a Saúl al reprender al joven amalecita?",
+   "explicacion": "Le reprochó no haber tenido temor.",
+   "verificar": [
+    {
+     "ref": "1:14",
+     "contiene": [
+      "matar al ungido de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El ungido de Jehová",
+    "El pastor de Israel",
+    "El escogido de Judá",
+    "El siervo de Dios"
+   ]
+  },
+  {
+   "id": "2S01-F12",
+   "dif": "facil",
+   "ref": "2 S 1:15",
+   "pregunta": "¿Qué mandó David a uno de sus hombres que hiciera con el joven amalecita?",
+   "explicacion": "El hombre cumplió la orden.",
+   "verificar": [
+    {
+     "ref": "1:15",
+     "contiene": [
+      "Ve y mátalo. Y él lo hirió, y murió"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que lo matara",
+    "Que lo encerrara",
+    "Que lo desterrara",
+    "Que lo alimentara"
+   ]
+  },
+  {
+   "id": "2S01-F13",
+   "dif": "facil",
+   "ref": "2 S 1:18",
+   "pregunta": "¿A quiénes dijo David que debía enseñarse su endecha?",
+   "explicacion": "La endecha era por Saúl y Jonatán.",
+   "verificar": [
+    {
+     "ref": "1:18",
+     "contiene": [
+      "dijo que debía enseñarse a los hijos de Judá"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los hijos de Judá",
+    "A los hijos de Leví",
+    "A los hijos de Efraín",
+    "A los hijos de Benjamín"
+   ]
+  },
+  {
+   "id": "2S01-F14",
+   "dif": "facil",
+   "ref": "2 S 1:20",
+   "pregunta": "Según la endecha de David, ¿en qué ciudad no debía anunciarse lo sucedido?",
+   "explicacion": "Tampoco quería que se supiera en las plazas de otra ciudad.",
+   "verificar": [
+    {
+     "ref": "1:20",
+     "contiene": [
+      "No lo anunciéis en Gat"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "gat",
+    "en gat"
+   ],
+   "mostrar": "Gat"
+  },
+  {
+   "id": "2S01-F15",
+   "dif": "facil",
+   "ref": "2 S 1:20",
+   "pregunta": "En su endecha, ¿qué quería evitar David que hicieran las hijas de los filisteos?",
+   "explicacion": "Por eso pidió que no se dieran allí las nuevas.",
+   "verificar": [
+    {
+     "ref": "1:20",
+     "contiene": [
+      "Para que no se alegren las hijas de los filisteos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que se alegraran",
+    "Que huyeran",
+    "Que lloraran",
+    "Que se burlaran de Judá"
+   ]
+  },
+  {
+   "id": "2S01-F16",
+   "dif": "facil",
+   "ref": "2 S 1:21",
+   "pregunta": "¿Qué dos cosas pidió David en su endecha que no cayeran sobre los montes?",
+   "explicacion": "También pidió que no fueran tierras de ofrendas.",
+   "verificar": [
+    {
+     "ref": "1:21",
+     "contiene": [
+      "Ni rocío ni lluvia caiga sobre vosotros"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "rocio lluvia",
+    "rocio y lluvia",
+    "rocio ni lluvia",
+    "ni rocio ni lluvia",
+    "el rocio y la lluvia"
+   ],
+   "mostrar": "Rocío y lluvia",
+   "conjunto": true
+  },
+  {
+   "id": "2S01-F17",
+   "dif": "facil",
+   "ref": "2 S 1:22",
+   "pregunta": "Según la endecha de David, ¿qué arma de Jonatán no volvía atrás?",
+   "explicacion": "La endecha recuerda a Jonatán como guerrero.",
+   "verificar": [
+    {
+     "ref": "1:22",
+     "contiene": [
+      "El arco de Jonatán no volvía atrás"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "arco",
+    "el arco",
+    "su arco"
+   ],
+   "mostrar": "El arco"
+  },
+  {
+   "id": "2S01-F18",
+   "dif": "facil",
+   "ref": "2 S 1:23",
+   "pregunta": "En la endecha de David, ¿más ligeros que qué animales eran Saúl y Jonatán?",
+   "explicacion": "David alaba así a los dos.",
+   "verificar": [
+    {
+     "ref": "1:23",
+     "contiene": [
+      "Más ligeros eran que águilas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "aguilas",
+    "las aguilas",
+    "que aguilas",
+    "que las aguilas"
+   ],
+   "mostrar": "Águilas"
+  },
+  {
+   "id": "2S01-F19",
+   "dif": "facil",
+   "ref": "2 S 1:24",
+   "pregunta": "¿A quiénes manda David en su endecha que lloren por Saúl?",
+   "explicacion": "Les recuerda lo que Saúl les daba.",
+   "verificar": [
+    {
+     "ref": "1:24",
+     "contiene": [
+      "Hijas de Israel, llorad por Saúl"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A las hijas de Israel",
+    "A los ancianos de Judá",
+    "A los sacerdotes de Jehová",
+    "A las viudas de Siclag"
+   ]
+  },
+  {
+   "id": "2S01-F20",
+   "dif": "facil",
+   "ref": "2 S 1:26",
+   "pregunta": "¿Cómo llama David a Jonatán al decir que tiene angustia por él?",
+   "explicacion": "Dice además que le fue muy dulce.",
+   "verificar": [
+    {
+     "ref": "1:26",
+     "contiene": [
+      "Angustia tengo por ti, hermano mío Jonatán"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hermano mío",
+    "Hijo mío",
+    "Señor mío",
+    "Siervo mío"
+   ]
+  },
+  {
+   "id": "2S01-D01",
+   "dif": "dificil",
+   "ref": "2 S 1:2",
+   "pregunta": "¿Qué día, después de volver David, llegó el joven que traía las nuevas de la batalla?",
+   "explicacion": "David acababa de regresar de otra batalla.",
+   "verificar": [
+    {
+     "ref": "1:2",
+     "contiene": [
+      "Al tercer día, sucedió que vino uno del campamento de Saúl"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tercero",
+    "el tercero",
+    "tercer dia",
+    "el tercer dia",
+    "al tercer dia",
+    "3",
+    "dia 3",
+    "el dia 3"
+   ],
+   "mostrar": "El tercer día"
+  },
+  {
+   "id": "2S01-D02",
+   "dif": "dificil",
+   "ref": "2 S 1:2",
+   "pregunta": "¿Qué hizo ante David, al llegar, el joven que traía las nuevas de la batalla?",
+   "explicacion": "Así le mostró reverencia.",
+   "verificar": [
+    {
+     "ref": "1:2",
+     "contiene": [
+      "llegando a David, se postró en tierra e hizo reverencia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se postró en tierra",
+    "Le besó la mano",
+    "Le pidió pan",
+    "Le entregó una carta"
+   ]
+  },
+  {
+   "id": "2S01-D03",
+   "dif": "dificil",
+   "ref": "2 S 1:6",
+   "pregunta": "Según el joven amalecita, ¿quiénes venían tras Saúl?",
+   "explicacion": "Lo contó al explicar cómo sabía de su muerte.",
+   "verificar": [
+    {
+     "ref": "1:6",
+     "contiene": [
+      "venían tras él carros y gente de a caballo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Carros y gente de a caballo",
+    "Arqueros y honderos",
+    "Siervos y gente de a pie",
+    "Hombres con antorchas"
+   ]
+  },
+  {
+   "id": "2S01-D04",
+   "dif": "dificil",
+   "ref": "2 S 1:9",
+   "pregunta": "Según el joven amalecita, ¿qué dijo Saúl que se había apoderado de él?",
+   "explicacion": "Saúl le habría dicho que aún tenía toda su vida en él.",
+   "verificar": [
+    {
+     "ref": "1:9",
+     "contiene": [
+      "se ha apoderado de mí la angustia"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "angustia",
+    "la angustia",
+    "una angustia"
+   ],
+   "mostrar": "La angustia"
+  },
+  {
+   "id": "2S01-D05",
+   "dif": "dificil",
+   "ref": "2 S 1:10",
+   "pregunta": "¿Qué dijo saber el joven amalecita acerca de Saúl después de su caída?",
+   "explicacion": "Con eso justificó ante David lo que hizo.",
+   "verificar": [
+    {
+     "ref": "1:10",
+     "contiene": [
+      "sabía que no podía vivir después de su caída"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que no podía vivir",
+    "Que no quería huir",
+    "Que no tenía armas",
+    "Que no lo buscaban"
+   ]
+  },
+  {
+   "id": "2S01-D06",
+   "dif": "dificil",
+   "ref": "2 S 1:10",
+   "pregunta": "¿Dónde llevaba Saúl la argolla que el joven amalecita trajo a David?",
+   "explicacion": "No fue lo único que el joven trajo de Saúl.",
+   "verificar": [
+    {
+     "ref": "1:10",
+     "contiene": [
+      "la argolla que traía en su brazo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el brazo",
+    "En el cuello",
+    "En la oreja",
+    "En el tobillo"
+   ]
+  },
+  {
+   "id": "2S01-D07",
+   "dif": "dificil",
+   "ref": "2 S 1:12",
+   "pregunta": "Además de Saúl y Jonatán, ¿por quiénes lloraron David y sus hombres?",
+   "explicacion": "El duelo no fue solo por el rey y su hijo.",
+   "verificar": [
+    {
+     "ref": "1:12",
+     "contiene": [
+      "por el pueblo de Jehová y por la casa de Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por el pueblo de Jehová y la casa de Israel",
+    "Por los sacerdotes y los hijos de Leví",
+    "Por los ancianos de Judá y sus familias",
+    "Por los hijos de David y sus siervos"
+   ]
+  },
+  {
+   "id": "2S01-D08",
+   "dif": "dificil",
+   "ref": "2 S 1:12",
+   "pregunta": "¿Cómo habían caído aquellos por quienes lloraron David y sus hombres?",
+   "explicacion": "Por ellos hubo llanto y ayuno.",
+   "verificar": [
+    {
+     "ref": "1:12",
+     "contiene": [
+      "porque habían caído a filo de espada"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A filo de espada",
+    "Por una pestilencia",
+    "Bajo una lluvia de piedras",
+    "Por hambre"
+   ]
+  },
+  {
+   "id": "2S01-D09",
+   "dif": "dificil",
+   "ref": "2 S 1:13",
+   "pregunta": "¿De quién dijo ser hijo el joven amalecita cuando David le preguntó de dónde era?",
+   "explicacion": "David se lo preguntó después del ayuno.",
+   "verificar": [
+    {
+     "ref": "1:13",
+     "contiene": [
+      "Yo soy hijo de un extranjero, amalecita"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De un extranjero",
+    "De un escudero",
+    "De un siervo de Saúl",
+    "De un sacerdote"
+   ]
+  },
+  {
+   "id": "2S01-D10",
+   "dif": "dificil",
+   "ref": "2 S 1:16",
+   "pregunta": "Según David, ¿qué parte del cuerpo del joven amalecita atestiguó contra él?",
+   "explicacion": "Sus propias palabras lo declararon culpable.",
+   "verificar": [
+    {
+     "ref": "1:16",
+     "contiene": [
+      "tu misma boca atestiguó contra ti"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "boca",
+    "la boca",
+    "su boca",
+    "su misma boca",
+    "su propia boca"
+   ],
+   "mostrar": "Su boca"
+  },
+  {
+   "id": "2S01-D11",
+   "dif": "dificil",
+   "ref": "2 S 1:18",
+   "pregunta": "¿En qué libro está escrita la endecha de David por Saúl y Jonatán?",
+   "explicacion": "El capítulo lo menciona antes de citar la endecha.",
+   "verificar": [
+    {
+     "ref": "1:18",
+     "contiene": [
+      "está escrito en el libro de Jaser"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jaser",
+    "de jaser",
+    "el de jaser",
+    "libro de jaser",
+    "el libro de jaser",
+    "en el libro de jaser"
+   ],
+   "mostrar": "El libro de Jaser"
+  },
+  {
+   "id": "2S01-D12",
+   "dif": "dificil",
+   "ref": "2 S 1:19",
+   "pregunta": "Al empezar la endecha, ¿qué dice David que ha perecido sobre las alturas?",
+   "explicacion": "Enseguida lamenta la caída de los valientes.",
+   "verificar": [
+    {
+     "ref": "1:19",
+     "contiene": [
+      "Ha perecido la gloria de Israel sobre tus alturas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La gloria de Israel",
+    "El trono de Judá",
+    "La esperanza del pueblo",
+    "El nombre de Saúl"
+   ]
+  },
+  {
+   "id": "2S01-D13",
+   "dif": "dificil",
+   "ref": "2 S 1:20",
+   "pregunta": "En su endecha, ¿en las plazas de qué ciudad pide David que no se den las nuevas?",
+   "explicacion": "David nombra dos ciudades en ese ruego.",
+   "verificar": [
+    {
+     "ref": "1:20",
+     "contiene": [
+      "Ni deis las nuevas en las plazas de Ascalón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ascalón",
+    "Ecrón",
+    "Asdod",
+    "Gaza"
+   ]
+  },
+  {
+   "id": "2S01-D14",
+   "dif": "dificil",
+   "ref": "2 S 1:21",
+   "pregunta": "Según la endecha de David, ¿qué objeto de Saúl fue desechado en los montes?",
+   "explicacion": "David habla de él como si no hubiera sido ungido con aceite.",
+   "verificar": [
+    {
+     "ref": "1:21",
+     "contiene": [
+      "El escudo de Saúl, como si no hubiera sido ungido con aceite"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "escudo",
+    "el escudo",
+    "su escudo",
+    "el escudo de saul"
+   ],
+   "mostrar": "El escudo"
+  },
+  {
+   "id": "2S01-D15",
+   "dif": "dificil",
+   "ref": "2 S 1:22",
+   "pregunta": "¿Qué dice la endecha de David sobre la espada de Saúl?",
+   "explicacion": "David recuerda el valor de Saúl en la guerra.",
+   "verificar": [
+    {
+     "ref": "1:22",
+     "contiene": [
+      "Ni la espada de Saúl volvió vacía"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que no volvió vacía",
+    "Que no fue hallada",
+    "Que se quebró en la batalla",
+    "Que la tomó el enemigo"
+   ]
+  },
+  {
+   "id": "2S01-D16",
+   "dif": "dificil",
+   "ref": "2 S 1:23",
+   "pregunta": "En la endecha de David, ¿más fuertes que qué animales eran Saúl y Jonatán?",
+   "explicacion": "David compara a los dos con animales.",
+   "verificar": [
+    {
+     "ref": "1:23",
+     "contiene": [
+      "Más fuertes que leones"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "leones",
+    "los leones",
+    "que leones",
+    "que los leones"
+   ],
+   "mostrar": "Leones"
+  },
+  {
+   "id": "2S01-D17",
+   "dif": "dificil",
+   "ref": "2 S 1:23",
+   "pregunta": "¿Cómo dice David que fueron Saúl y Jonatán en su vida?",
+   "explicacion": "Añade que la muerte no cambió eso.",
+   "verificar": [
+    {
+     "ref": "1:23",
+     "contiene": [
+      "Inseparables en su vida, tampoco en su muerte fueron separados"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Inseparables",
+    "Invencibles",
+    "Irreprensibles",
+    "Incansables"
+   ]
+  },
+  {
+   "id": "2S01-D18",
+   "dif": "dificil",
+   "ref": "2 S 1:24",
+   "pregunta": "Según la endecha de David, ¿de qué color vestía Saúl a las que debían llorar por él?",
+   "explicacion": "David recuerda los bienes que recibieron de Saúl.",
+   "verificar": [
+    {
+     "ref": "1:24",
+     "contiene": [
+      "Quien os vestía de escarlata con deleites"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "escarlata",
+    "de escarlata",
+    "la escarlata"
+   ],
+   "mostrar": "De escarlata"
+  },
+  {
+   "id": "2S01-D19",
+   "dif": "dificil",
+   "ref": "2 S 1:24",
+   "pregunta": "Según la endecha, ¿de qué material eran los ornamentos con que Saúl adornaba las ropas?",
+   "explicacion": "Es uno de los recuerdos de Saúl que evoca David.",
+   "verificar": [
+    {
+     "ref": "1:24",
+     "contiene": [
+      "adornaba vuestras ropas con ornamentos de oro"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "oro",
+    "de oro",
+    "el oro"
+   ],
+   "mostrar": "De oro"
+  },
+  {
+   "id": "2S01-D20",
+   "dif": "dificil",
+   "ref": "2 S 1:26",
+   "pregunta": "Según la endecha de David, ¿qué amor fue para él menos maravilloso que el de Jonatán?",
+   "explicacion": "David lo dice al expresar su angustia.",
+   "verificar": [
+    {
+     "ref": "1:26",
+     "contiene": [
+      "Más maravilloso me fue tu amor Que el amor de las mujeres"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El amor de las mujeres",
+    "El amor de los hermanos",
+    "El amor de los padres",
+    "El amor de los hijos"
+   ]
+  },
+  {
+   "id": "2S01-D21",
+   "dif": "dificil",
+   "ref": "2 S 1:27",
+   "pregunta": "¿Qué dice David que ha perecido en la última frase de la endecha?",
+   "explicacion": "Cierra la endecha junto al lamento por los valientes.",
+   "verificar": [
+    {
+     "ref": "1:27",
+     "contiene": [
+      "Han perecido las armas de guerra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las armas de guerra",
+    "Los carros del rey",
+    "Los príncipes del pueblo",
+    "Las ciudades de Judá"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,835 @@
+{
+ "libro": "1 Samuel",
+ "nivel": "1 Samuel 30",
+ "titulo": "Días de angustia para David",
+ "capitulos": [
+  30
+ ],
+ "preguntas": [
+  {
+   "id": "1S30-F01",
+   "dif": "facil",
+   "ref": "1 S 30:1",
+   "pregunta": "¿A qué ciudad llegaron David y sus hombres al tercer día?",
+   "explicacion": "La encontraron asolada.",
+   "verificar": [
+    {
+     "ref": "30:1",
+     "contiene": [
+      "Cuando David y sus hombres vinieron a Siclag al tercer día"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "siclag",
+    "a siclag"
+   ],
+   "mostrar": "Siclag"
+  },
+  {
+   "id": "1S30-F02",
+   "dif": "facil",
+   "ref": "1 S 30:1",
+   "pregunta": "¿Quiénes habían invadido el Neguev antes de que llegara David?",
+   "explicacion": "También atacaron la ciudad de David y sus hombres.",
+   "verificar": [
+    {
+     "ref": "30:1",
+     "contiene": [
+      "los de Amalec habían invadido el Neguev"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "los de amalec",
+    "amalec",
+    "los amalecitas",
+    "amalecitas"
+   ],
+   "mostrar": "Los de Amalec"
+  },
+  {
+   "id": "1S30-F03",
+   "dif": "facil",
+   "ref": "1 S 30:1",
+   "pregunta": "¿Cómo habían dejado los invasores la ciudad adonde volvía David?",
+   "explicacion": "La habían asolado.",
+   "verificar": [
+    {
+     "ref": "30:1",
+     "contiene": [
+      "habían asolado a Siclag y le habían prendido fuego"
+     ]
+    },
+    {
+     "ref": "30:3",
+     "contiene": [
+      "he aquí que estaba quemada"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Quemada",
+    "Inundada",
+    "Amurallada",
+    "Repoblada"
+   ]
+  },
+  {
+   "id": "1S30-F04",
+   "dif": "facil",
+   "ref": "1 S 30:2",
+   "pregunta": "¿Qué hicieron los invasores con las mujeres que estaban en la ciudad de David?",
+   "explicacion": "Hicieron lo mismo con todos los que estaban allí.",
+   "verificar": [
+    {
+     "ref": "30:2",
+     "contiene": [
+      "se habían llevado cautivas a las mujeres"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se las llevaron cautivas",
+    "Les dieron muerte",
+    "Las dejaron en libertad",
+    "Las enviaron a Judá"
+   ]
+  },
+  {
+   "id": "1S30-F05",
+   "dif": "facil",
+   "ref": "1 S 30:4",
+   "pregunta": "¿Qué hicieron David y su gente al ver lo ocurrido en su ciudad?",
+   "explicacion": "Sus familias no estaban allí.",
+   "verificar": [
+    {
+     "ref": "30:4",
+     "contiene": [
+      "lloraron, hasta que les faltaron las fuerzas para llorar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lloraron hasta quedar sin fuerzas",
+    "Ayunaron hasta el día siguiente",
+    "Rasgaron todos sus vestidos",
+    "Se sentaron en tierra callados"
+   ]
+  },
+  {
+   "id": "1S30-F06",
+   "dif": "facil",
+   "ref": "1 S 30:6",
+   "pregunta": "¿Qué hablaba el pueblo de hacer con David?",
+   "explicacion": "David se angustió mucho.",
+   "verificar": [
+    {
+     "ref": "30:6",
+     "contiene": [
+      "el pueblo hablaba de apedrearlo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "apedrearlo",
+    "apedrearle",
+    "apedrear",
+    "apedrear a david"
+   ],
+   "mostrar": "Apedrearlo"
+  },
+  {
+   "id": "1S30-F07",
+   "dif": "facil",
+   "ref": "1 S 30:6",
+   "pregunta": "¿En quién se fortaleció David cuando estaba tan angustiado?",
+   "explicacion": "Todo el pueblo estaba en amargura de alma.",
+   "verificar": [
+    {
+     "ref": "30:6",
+     "contiene": [
+      "David se fortaleció en Jehová su Dios"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "en jehova",
+    "jehova",
+    "en jehova su dios",
+    "jehova su dios",
+    "dios",
+    "en dios",
+    "su dios",
+    "en su dios",
+    "jehova dios",
+    "el senor",
+    "en el senor"
+   ],
+   "mostrar": "En Jehová"
+  },
+  {
+   "id": "1S30-F08",
+   "dif": "facil",
+   "ref": "1 S 30:8",
+   "pregunta": "¿Qué respondió Jehová cuando David preguntó por los merodeadores?",
+   "explicacion": "Le aseguró además que los alcanzaría.",
+   "verificar": [
+    {
+     "ref": "30:8",
+     "contiene": [
+      "él le dijo: Síguelos, porque ciertamente los alcanzarás"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que los siguiera",
+    "Que los dejara ir",
+    "Que esperase siete días",
+    "Que les enviara mensajeros"
+   ]
+  },
+  {
+   "id": "1S30-F09",
+   "dif": "facil",
+   "ref": "1 S 30:9",
+   "pregunta": "¿Con cuántos hombres partió David hacia el torrente, antes de que algunos se quedaran atrás?",
+   "explicacion": "No todos llegaron hasta el final.",
+   "verificar": [
+    {
+     "ref": "30:9",
+     "contiene": [
+      "Partió, pues, David, él y los seiscientos hombres"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "seiscientos",
+    "600",
+    "seiscientos hombres",
+    "600 hombres",
+    "con seiscientos",
+    "con seiscientos hombres"
+   ],
+   "mostrar": "Seiscientos"
+  },
+  {
+   "id": "1S30-F10",
+   "dif": "facil",
+   "ref": "1 S 30:10",
+   "pregunta": "¿Por qué no pasaron el torrente algunos hombres de David?",
+   "explicacion": "David siguió adelante con los demás.",
+   "verificar": [
+    {
+     "ref": "30:10",
+     "contiene": [
+      "que cansados no pudieron pasar el torrente"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque estaban cansados",
+    "Porque estaban heridos",
+    "Porque tenían miedo",
+    "Porque venía muy crecido"
+   ]
+  },
+  {
+   "id": "1S30-F11",
+   "dif": "facil",
+   "ref": "1 S 30:11",
+   "pregunta": "¿De qué pueblo era el hombre que los de David hallaron en el campo?",
+   "explicacion": "Lo llevaron ante David.",
+   "verificar": [
+    {
+     "ref": "30:11",
+     "contiene": [
+      "hallaron en el campo a un hombre egipcio"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "egipcio",
+    "egipto",
+    "de egipto",
+    "era egipcio",
+    "los egipcios",
+    "de los egipcios",
+    "egipcios"
+   ],
+   "mostrar": "Egipcio"
+  },
+  {
+   "id": "1S30-F12",
+   "dif": "facil",
+   "ref": "1 S 30:13",
+   "pregunta": "¿Por qué había dejado su amo al joven que hallaron en el campo?",
+   "explicacion": "Lo contó cuando David le preguntó de quién era.",
+   "verificar": [
+    {
+     "ref": "30:13",
+     "contiene": [
+      "me dejó mi amo hoy hace tres días, porque estaba yo enfermo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque estaba enfermo",
+    "Porque le había robado",
+    "Porque no sabía pelear",
+    "Porque quiso escapar"
+   ]
+  },
+  {
+   "id": "1S30-F13",
+   "dif": "facil",
+   "ref": "1 S 30:15",
+   "pregunta": "¿Qué pidió David al joven que hallaron en el campo?",
+   "explicacion": "El joven puso condiciones antes de aceptar.",
+   "verificar": [
+    {
+     "ref": "30:15",
+     "contiene": [
+      "¿Me llevarás tú a esa tropa?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que lo llevara a los merodeadores",
+    "Que peleara junto a sus hombres",
+    "Que cuidara del bagaje",
+    "Que avisara a los de Judá"
+   ]
+  },
+  {
+   "id": "1S30-F14",
+   "dif": "facil",
+   "ref": "1 S 30:16",
+   "pregunta": "¿Qué hacían los merodeadores cuando David llegó hasta ellos?",
+   "explicacion": "Celebraban el gran botín que habían tomado.",
+   "verificar": [
+    {
+     "ref": "30:16",
+     "contiene": [
+      "comiendo y bebiendo y haciendo fiesta"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Comían, bebían y hacían fiesta",
+    "Dormían dentro de sus tiendas",
+    "Repartían a los cautivos",
+    "Afilaban sus espadas"
+   ]
+  },
+  {
+   "id": "1S30-F15",
+   "dif": "facil",
+   "ref": "1 S 30:17",
+   "pregunta": "¿En qué animales montaron los jóvenes que escaparon de David?",
+   "explicacion": "Fueron los únicos que se libraron.",
+   "verificar": [
+    {
+     "ref": "30:17",
+     "contiene": [
+      "jóvenes que montaron sobre los camellos y huyeron"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "camellos",
+    "en camellos",
+    "los camellos",
+    "sobre camellos",
+    "sobre los camellos",
+    "en los camellos"
+   ],
+   "mostrar": "Camellos"
+  },
+  {
+   "id": "1S30-F16",
+   "dif": "facil",
+   "ref": "1 S 30:19",
+   "pregunta": "¿Cuánto recuperó David de lo que habían robado los merodeadores?",
+   "explicacion": "No les faltó cosa chica ni grande.",
+   "verificar": [
+    {
+     "ref": "30:19",
+     "contiene": [
+      "todo lo recuperó David"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Todo",
+    "La mitad",
+    "Solo el ganado",
+    "Solo las personas"
+   ]
+  },
+  {
+   "id": "1S30-F17",
+   "dif": "facil",
+   "ref": "1 S 30:21",
+   "pregunta": "¿Quiénes salieron a recibir a David cuando volvió de vencer a los merodeadores?",
+   "explicacion": "No habían podido seguir con él.",
+   "verificar": [
+    {
+     "ref": "30:21",
+     "contiene": [
+      "a los cuales habían hecho quedar en el torrente de Besor; y ellos salieron a recibir a David"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los que se quedaron en el torrente",
+    "Los ancianos de Israel",
+    "Los sacerdotes con el arca",
+    "Los príncipes de los filisteos"
+   ]
+  },
+  {
+   "id": "1S30-F18",
+   "dif": "facil",
+   "ref": "1 S 30:24",
+   "pregunta": "Según David, ¿qué parte del botín tocaría al que se queda con el bagaje?",
+   "explicacion": "Algunos de sus hombres no querían repartirlo así.",
+   "verificar": [
+    {
+     "ref": "30:24",
+     "contiene": [
+      "así ha de ser la parte del que queda con el bagaje; les tocará parte igual"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La misma que al que va a la batalla",
+    "La mitad que al que va a la batalla",
+    "La décima parte de las ovejas",
+    "Lo que sobrara a los demás"
+   ]
+  },
+  {
+   "id": "1S30-F19",
+   "dif": "facil",
+   "ref": "1 S 30:26",
+   "pregunta": "¿A quiénes envió David un presente del botín?",
+   "explicacion": "Eran amigos suyos.",
+   "verificar": [
+    {
+     "ref": "30:26",
+     "contiene": [
+      "envió del botín a los ancianos de Judá, sus amigos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los ancianos de Judá",
+    "A los siervos de Saúl",
+    "A los príncipes filisteos",
+    "A los hijos de Samuel"
+   ]
+  },
+  {
+   "id": "1S30-D01",
+   "dif": "dificil",
+   "ref": "1 S 30:6",
+   "pregunta": "¿Por quiénes estaba en amargura de alma el pueblo que iba con David?",
+   "explicacion": "No los encontraron al volver a la ciudad.",
+   "verificar": [
+    {
+     "ref": "30:6",
+     "contiene": [
+      "en amargura de alma, cada uno por sus hijos y por sus hijas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por sus hijos y sus hijas",
+    "Por sus padres ancianos",
+    "Por los muertos en batalla",
+    "Por sus siervos perdidos"
+   ]
+  },
+  {
+   "id": "1S30-D02",
+   "dif": "dificil",
+   "ref": "1 S 30:7",
+   "pregunta": "¿Qué pidió David al sacerdote Abiatar que le acercara?",
+   "explicacion": "Después consultó a Jehová.",
+   "verificar": [
+    {
+     "ref": "30:7",
+     "contiene": [
+      "Yo te ruego que me acerques el efod"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "el efod",
+    "efod",
+    "un efod"
+   ],
+   "mostrar": "El efod"
+  },
+  {
+   "id": "1S30-D03",
+   "dif": "dificil",
+   "ref": "1 S 30:7",
+   "pregunta": "¿De quién era hijo el sacerdote Abiatar?",
+   "explicacion": "Abiatar estaba con David en aquel momento.",
+   "verificar": [
+    {
+     "ref": "30:7",
+     "contiene": [
+      "al sacerdote Abiatar hijo de Ahimelec"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ahimelec",
+    "de ahimelec"
+   ],
+   "mostrar": "De Ahimelec"
+  },
+  {
+   "id": "1S30-D04",
+   "dif": "dificil",
+   "ref": "1 S 30:9",
+   "pregunta": "¿Cómo se llamaba el torrente donde se quedaron algunos hombres de David?",
+   "explicacion": "David los encontró allí al regresar.",
+   "verificar": [
+    {
+     "ref": "30:9",
+     "contiene": [
+      "llegaron hasta el torrente de Besor"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "besor",
+    "torrente de besor",
+    "el torrente de besor",
+    "de besor"
+   ],
+   "mostrar": "Besor"
+  },
+  {
+   "id": "1S30-D05",
+   "dif": "dificil",
+   "ref": "1 S 30:10",
+   "pregunta": "¿Cuántos hombres de David se quedaron atrás sin pasar el torrente?",
+   "explicacion": "Los demás continuaron con David.",
+   "verificar": [
+    {
+     "ref": "30:10",
+     "contiene": [
+      "se quedaron atrás doscientos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "doscientos",
+    "200",
+    "doscientos hombres",
+    "200 hombres"
+   ],
+   "mostrar": "Doscientos"
+  },
+  {
+   "id": "1S30-D06",
+   "dif": "dificil",
+   "ref": "1 S 30:12",
+   "pregunta": "¿Qué dieron de comer al hombre hallado en el campo, además de pan?",
+   "explicacion": "Después de comer recobró el ánimo.",
+   "verificar": [
+    {
+     "ref": "30:12",
+     "contiene": [
+      "un pedazo de masa de higos secos y dos racimos de pasas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Higos secos y pasas",
+    "Dátiles y nueces",
+    "Lentejas y habas",
+    "Queso y miel"
+   ]
+  },
+  {
+   "id": "1S30-D07",
+   "dif": "dificil",
+   "ref": "1 S 30:12",
+   "pregunta": "¿Cuántos días llevaba sin comer ni beber el hombre hallado en el campo?",
+   "explicacion": "Los hombres de David le dieron de comer y de beber.",
+   "verificar": [
+    {
+     "ref": "30:12",
+     "contiene": [
+      "no había comido pan ni bebido agua en tres días y tres noches"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tres",
+    "3",
+    "tres dias",
+    "3 dias",
+    "tres dias y tres noches",
+    "3 dias y 3 noches"
+   ],
+   "mostrar": "Tres días"
+  },
+  {
+   "id": "1S30-D08",
+   "dif": "dificil",
+   "ref": "1 S 30:14",
+   "pregunta": "Además de la parte de los cereteos y de Judá, ¿al Neguev de quién habían hecho incursión, según el joven hallado en el campo?",
+   "explicacion": "Lo contó al responder a David.",
+   "verificar": [
+    {
+     "ref": "30:14",
+     "contiene": [
+      "y de Judá, y al Neguev de Caleb"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "caleb",
+    "de caleb",
+    "al de caleb",
+    "neguev de caleb",
+    "el neguev de caleb",
+    "al neguev de caleb"
+   ],
+   "mostrar": "De Caleb"
+  },
+  {
+   "id": "1S30-D09",
+   "dif": "dificil",
+   "ref": "1 S 30:15",
+   "pregunta": "¿Qué pidió a David que le jurara el joven del campo, además de no entregarlo a su amo?",
+   "explicacion": "Con esa condición aceptó guiarlo.",
+   "verificar": [
+    {
+     "ref": "30:15",
+     "contiene": [
+      "Júrame por Dios que no me matarás"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que no lo mataría",
+    "Que le daría ovejas",
+    "Que lo llevaría a su tierra",
+    "Que le daría una espada"
+   ]
+  },
+  {
+   "id": "1S30-D10",
+   "dif": "dificil",
+   "ref": "1 S 30:16",
+   "pregunta": "¿De qué tierras habían tomado los merodeadores su gran botín?",
+   "explicacion": "Estaban desparramados por el campo cuando llegó David.",
+   "verificar": [
+    {
+     "ref": "30:16",
+     "contiene": [
+      "que habían tomado de la tierra de los filisteos y de la tierra de Judá"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De la de los filisteos y la de Judá",
+    "De la de Moab y la de Edom",
+    "De la de Egipto y la de Madián",
+    "De la de Benjamín y la de Efraín"
+   ]
+  },
+  {
+   "id": "1S30-D11",
+   "dif": "dificil",
+   "ref": "1 S 30:17",
+   "pregunta": "¿Hasta cuándo hirió David a los merodeadores, desde que empezó por la mañana?",
+   "explicacion": "Fue un combate largo.",
+   "verificar": [
+    {
+     "ref": "30:17",
+     "contiene": [
+      "desde aquella mañana hasta la tarde del día siguiente"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hasta la tarde del día siguiente",
+    "Hasta el mediodía de ese día",
+    "Hasta la mañana del tercer día",
+    "Hasta la noche del séptimo día"
+   ]
+  },
+  {
+   "id": "1S30-D12",
+   "dif": "dificil",
+   "ref": "1 S 30:17",
+   "pregunta": "¿Cuántos jóvenes de los merodeadores lograron huir de David?",
+   "explicacion": "Ningún otro de ellos escapó.",
+   "verificar": [
+    {
+     "ref": "30:17",
+     "contiene": [
+      "no escapó de ellos ninguno, sino cuatrocientos jóvenes"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cuatrocientos",
+    "400",
+    "cuatrocientos jovenes",
+    "400 jovenes"
+   ],
+   "mostrar": "Cuatrocientos"
+  },
+  {
+   "id": "1S30-D13",
+   "dif": "dificil",
+   "ref": "1 S 30:20",
+   "pregunta": "¿Qué decían los que llevaban delante las ovejas y el ganado mayor que tomó David?",
+   "explicacion": "Volvían después de la victoria.",
+   "verificar": [
+    {
+     "ref": "30:20",
+     "contiene": [
+      "decían: Este es el botín de David"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que era el botín de David",
+    "Que era la ofrenda de Jehová",
+    "Que era el presente del rey",
+    "Que era la paga de los soldados"
+   ]
+  },
+  {
+   "id": "1S30-D14",
+   "dif": "dificil",
+   "ref": "1 S 30:21",
+   "pregunta": "¿Cómo saludó David a los hombres que se habían quedado en el torrente?",
+   "explicacion": "Ellos habían salido a su encuentro.",
+   "verificar": [
+    {
+     "ref": "30:21",
+     "contiene": [
+      "cuando David llegó a la gente, les saludó con paz"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con paz",
+    "Con enojo",
+    "Con lágrimas",
+    "Con cánticos"
+   ]
+  },
+  {
+   "id": "1S30-D15",
+   "dif": "dificil",
+   "ref": "1 S 30:22",
+   "pregunta": "¿Qué querían los malos y perversos que recibieran los que no fueron con ellos a la batalla?",
+   "explicacion": "David no se lo permitió.",
+   "verificar": [
+    {
+     "ref": "30:22",
+     "contiene": [
+      "no les daremos del botín que hemos quitado, sino a cada uno su mujer y sus hijos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Solo su mujer y sus hijos",
+    "Solo sus armas y vestidos",
+    "Solo una parte del ganado",
+    "Solo pan para el camino"
+   ]
+  },
+  {
+   "id": "1S30-D16",
+   "dif": "dificil",
+   "ref": "1 S 30:23",
+   "pregunta": "¿Cómo llamó David a los que no querían repartir el botín, al decirles que no lo hicieran?",
+   "explicacion": "Les recordó que todo se lo había dado Jehová.",
+   "verificar": [
+    {
+     "ref": "30:23",
+     "contiene": [
+      "No hagáis eso, hermanos míos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "hermanos mios",
+    "hermanos",
+    "mis hermanos"
+   ],
+   "mostrar": "Hermanos míos"
+  },
+  {
+   "id": "1S30-D17",
+   "dif": "dificil",
+   "ref": "1 S 30:25",
+   "pregunta": "¿Qué llegó a ser en Israel, desde aquel día, el reparto que decidió David?",
+   "explicacion": "Seguía así cuando se escribió el relato.",
+   "verificar": [
+    {
+     "ref": "30:25",
+     "contiene": [
+      "fue esto por ley y ordenanza en Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ley y ordenanza",
+    "Motivo de fiesta",
+    "Señal de un pacto",
+    "Causa de pleitos"
+   ]
+  }
+ ]
+}

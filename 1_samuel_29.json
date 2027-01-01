@@ -1,0 +1,526 @@
+{
+ "libro": "1 Samuel",
+ "nivel": "1 Samuel 29",
+ "titulo": "David entre los filisteos",
+ "capitulos": [
+  29
+ ],
+ "preguntas": [
+  {
+   "id": "1S29-F01",
+   "dif": "facil",
+   "ref": "1 S 29:1",
+   "pregunta": "¿Junto a qué acampó Israel cuando los filisteos juntaron sus fuerzas?",
+   "explicacion": "Los dos ejércitos se acercaban a la batalla.",
+   "verificar": [
+    {
+     "ref": "29:1",
+     "contiene": [
+      "Israel acampó junto a la fuente"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Junto a una fuente",
+    "Junto a un altar",
+    "Junto a una cueva",
+    "Junto a un encinar"
+   ]
+  },
+  {
+   "id": "1S29-F02",
+   "dif": "facil",
+   "ref": "1 S 29:3",
+   "pregunta": "¿Con qué nombre se refirieron los príncipes de los filisteos a David y sus hombres?",
+   "explicacion": "Preguntaron qué hacían allí.",
+   "verificar": [
+    {
+     "ref": "29:3",
+     "contiene": [
+      "¿Qué hacen aquí estos hebreos?"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "hebreos",
+    "los hebreos",
+    "estos hebreos"
+   ],
+   "mostrar": "Hebreos"
+  },
+  {
+   "id": "1S29-F03",
+   "dif": "facil",
+   "ref": "1 S 29:3",
+   "pregunta": "¿Qué dijo Aquis a los príncipes que no había hallado en David?",
+   "explicacion": "Hablaba de todo el tiempo que David llevaba con él.",
+   "verificar": [
+    {
+     "ref": "29:3",
+     "contiene": [
+      "no he hallado falta en él"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Falta",
+    "Temor",
+    "Fuerza",
+    "Sabiduría"
+   ]
+  },
+  {
+   "id": "1S29-F04",
+   "dif": "facil",
+   "ref": "1 S 29:4",
+   "pregunta": "¿Cómo reaccionaron los príncipes de los filisteos cuando Aquis defendió a David?",
+   "explicacion": "No les convenció su respuesta.",
+   "verificar": [
+    {
+     "ref": "29:4",
+     "contiene": [
+      "los príncipes de los filisteos se enojaron contra él"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se enojaron",
+    "Se alegraron",
+    "Se avergonzaron",
+    "Se callaron"
+   ]
+  },
+  {
+   "id": "1S29-F05",
+   "dif": "facil",
+   "ref": "1 S 29:4",
+   "pregunta": "¿Qué temían los príncipes de los filisteos que hiciera David en la batalla?",
+   "explicacion": "Conocían su relación anterior con Saúl.",
+   "verificar": [
+    {
+     "ref": "29:4",
+     "contiene": [
+      "no sea que en la batalla se nos vuelva enemigo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que se volviera enemigo de ellos",
+    "Que huyera al ver a Israel",
+    "Que tomara todo el botín",
+    "Que quisiera mandar el ejército"
+   ]
+  },
+  {
+   "id": "1S29-F06",
+   "dif": "facil",
+   "ref": "1 S 29:5",
+   "pregunta": "En el cántico que recordaron los príncipes, ¿a cuántos hirió David?",
+   "explicacion": "El cántico lo comparaba con Saúl.",
+   "verificar": [
+    {
+     "ref": "29:5",
+     "contiene": [
+      "Y David a sus diez miles"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A sus diez miles",
+    "A sus miles",
+    "A sus cientos",
+    "A sus veinte miles"
+   ]
+  },
+  {
+   "id": "1S29-F07",
+   "dif": "facil",
+   "ref": "1 S 29:7",
+   "pregunta": "¿Cómo mandó Aquis a David que se fuera?",
+   "explicacion": "No quería desagradar a los príncipes.",
+   "verificar": [
+    {
+     "ref": "29:7",
+     "contiene": [
+      "Vuélvete, pues, y vete en paz"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En paz",
+    "En secreto",
+    "Sin sus hombres",
+    "Sin sus armas"
+   ]
+  },
+  {
+   "id": "1S29-F08",
+   "dif": "facil",
+   "ref": "1 S 29:8",
+   "pregunta": "¿Qué preguntó David a Aquis cuando este le mandó volverse?",
+   "explicacion": "David quería ir a pelear.",
+   "verificar": [
+    {
+     "ref": "29:8",
+     "contiene": [
+      "David respondió a Aquis: ¿Qué he hecho?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Qué había hecho",
+    "Quién lo había acusado",
+    "Cuándo podría regresar",
+    "Dónde estaba Saúl"
+   ]
+  },
+  {
+   "id": "1S29-F09",
+   "dif": "facil",
+   "ref": "1 S 29:9",
+   "pregunta": "¿Con quién comparó Aquis a David para decirle que era bueno ante sus ojos?",
+   "explicacion": "Aun así, no podía llevarlo a la batalla.",
+   "verificar": [
+    {
+     "ref": "29:9",
+     "contiene": [
+      "eres bueno ante mis ojos, como un ángel de Dios"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "un angel de dios",
+    "angel de dios",
+    "con un angel de dios",
+    "un angel",
+    "angel",
+    "con un angel"
+   ],
+   "mostrar": "Con un ángel de Dios"
+  },
+  {
+   "id": "1S29-F10",
+   "dif": "facil",
+   "ref": "1 S 29:10",
+   "pregunta": "¿Cuándo debían marchar David y los suyos, según les mandó Aquis?",
+   "explicacion": "David cumplió la orden.",
+   "verificar": [
+    {
+     "ref": "29:10",
+     "contiene": [
+      "levantándoos al amanecer, marchad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al amanecer",
+    "Al mediodía",
+    "Al anochecer",
+    "A medianoche"
+   ]
+  },
+  {
+   "id": "1S29-F11",
+   "dif": "facil",
+   "ref": "1 S 29:11",
+   "pregunta": "¿A qué tierra volvió David con sus hombres?",
+   "explicacion": "No participó en aquella batalla.",
+   "verificar": [
+    {
+     "ref": "29:11",
+     "contiene": [
+      "volver a la tierra de los filisteos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A la de los filisteos",
+    "A la de Judá",
+    "A la de Moab",
+    "A la de Egipto"
+   ]
+  },
+  {
+   "id": "1S29-D01",
+   "dif": "dificil",
+   "ref": "1 S 29:1",
+   "pregunta": "¿Dónde juntaron los filisteos todas sus fuerzas?",
+   "explicacion": "Israel estaba acampado en otro lugar.",
+   "verificar": [
+    {
+     "ref": "29:1",
+     "contiene": [
+      "Los filisteos juntaron todas sus fuerzas en Afec"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "afec",
+    "en afec"
+   ],
+   "mostrar": "Afec"
+  },
+  {
+   "id": "1S29-D02",
+   "dif": "dificil",
+   "ref": "1 S 29:2",
+   "pregunta": "¿De cuántos hombres eran las compañías que revisaban los príncipes de los filisteos?",
+   "explicacion": "David también iba con aquel ejército.",
+   "verificar": [
+    {
+     "ref": "29:2",
+     "contiene": [
+      "sus compañías de a ciento y de a mil hombres"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De a ciento y de a mil",
+    "De a diez y de a cincuenta",
+    "De a cincuenta y de a ciento",
+    "De a mil y de a diez mil"
+   ]
+  },
+  {
+   "id": "1S29-D03",
+   "dif": "dificil",
+   "ref": "1 S 29:2",
+   "pregunta": "¿En qué parte del ejército filisteo iban David y sus hombres con Aquis?",
+   "explicacion": "Allí los vieron los príncipes.",
+   "verificar": [
+    {
+     "ref": "29:2",
+     "contiene": [
+      "David y sus hombres iban en la retaguardia con Aquis"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "en la retaguardia",
+    "retaguardia",
+    "la retaguardia",
+    "a la retaguardia"
+   ],
+   "mostrar": "En la retaguardia"
+  },
+  {
+   "id": "1S29-D04",
+   "dif": "dificil",
+   "ref": "1 S 29:3",
+   "pregunta": "Al presentar a David a los príncipes, ¿de quién dijo Aquis que era siervo?",
+   "explicacion": "Añadió que David se había pasado a él.",
+   "verificar": [
+    {
+     "ref": "29:3",
+     "contiene": [
+      "¿No es éste David, el siervo de Saúl rey de Israel"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "saul",
+    "de saul",
+    "del rey saul",
+    "el rey saul",
+    "rey saul",
+    "saul rey de israel",
+    "de saul rey de israel"
+   ],
+   "mostrar": "De Saúl"
+  },
+  {
+   "id": "1S29-D05",
+   "dif": "dificil",
+   "ref": "1 S 29:3",
+   "pregunta": "¿Cuánto tiempo dijo Aquis que David había estado con él?",
+   "explicacion": "Lo dijo para defenderlo ante los príncipes.",
+   "verificar": [
+    {
+     "ref": "29:3",
+     "contiene": [
+      "que ha estado conmigo por días y años"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Días y años",
+    "Siete semanas",
+    "Cuarenta días",
+    "Tres meses"
+   ]
+  },
+  {
+   "id": "1S29-D06",
+   "dif": "dificil",
+   "ref": "1 S 29:4",
+   "pregunta": "¿Adónde querían los príncipes de los filisteos que volviera David?",
+   "explicacion": "No lo querían con ellos en la batalla.",
+   "verificar": [
+    {
+     "ref": "29:4",
+     "contiene": [
+      "para que se vuelva al lugar que le señalaste"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al lugar que Aquis le señaló",
+    "A la casa del rey Saúl",
+    "A la ciudad de su padre",
+    "Al desierto donde se escondía"
+   ]
+  },
+  {
+   "id": "1S29-D07",
+   "dif": "dificil",
+   "ref": "1 S 29:4",
+   "pregunta": "Según los príncipes, ¿con qué volvería mejor David a la gracia de su señor?",
+   "explicacion": "Por eso no se fiaban de él.",
+   "verificar": [
+    {
+     "ref": "29:4",
+     "contiene": [
+      "que con las cabezas de estos hombres"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con cabezas de hombres",
+    "Con carros y caballos",
+    "Con oro y plata",
+    "Con ovejas y vacas"
+   ]
+  },
+  {
+   "id": "1S29-D08",
+   "dif": "dificil",
+   "ref": "1 S 29:5",
+   "pregunta": "¿En qué ocasión se cantaba sobre Saúl y David, según los príncipes de los filisteos?",
+   "explicacion": "Era un cántico conocido también por los filisteos.",
+   "verificar": [
+    {
+     "ref": "29:5",
+     "contiene": [
+      "de quien cantaban en las danzas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En las danzas",
+    "En los sacrificios",
+    "En las bodas",
+    "En las siegas"
+   ]
+  },
+  {
+   "id": "1S29-D09",
+   "dif": "dificil",
+   "ref": "1 S 29:6",
+   "pregunta": "¿Por quién juró Aquis al hablar con David?",
+   "explicacion": "Lo hizo al decirle que no tenía queja de él.",
+   "verificar": [
+    {
+     "ref": "29:6",
+     "contiene": [
+      "le dijo: Vive Jehová"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jehova",
+    "por jehova",
+    "dios",
+    "por dios",
+    "jehova dios",
+    "el senor",
+    "por el senor"
+   ],
+   "mostrar": "Jehová"
+  },
+  {
+   "id": "1S29-D10",
+   "dif": "dificil",
+   "ref": "1 S 29:6",
+   "pregunta": "¿Qué dijo Aquis a David que había sido?",
+   "explicacion": "Le había parecido bien su salida y su entrada en el campamento.",
+   "verificar": [
+    {
+     "ref": "29:6",
+     "contiene": [
+      "que tú has sido recto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Recto",
+    "Valiente",
+    "Prudente",
+    "Humilde"
+   ]
+  },
+  {
+   "id": "1S29-D11",
+   "dif": "dificil",
+   "ref": "1 S 29:8",
+   "pregunta": "¿Contra quiénes dijo David a Aquis que quería pelear?",
+   "explicacion": "Preguntó por qué no podía ir.",
+   "verificar": [
+    {
+     "ref": "29:8",
+     "contiene": [
+      "pelee contra los enemigos de mi señor el rey"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Contra los enemigos de su señor el rey",
+    "Contra los que invadieron su ciudad",
+    "Contra los siervos del rey de Israel",
+    "Contra los príncipes de los filisteos"
+   ]
+  },
+  {
+   "id": "1S29-D12",
+   "dif": "dificil",
+   "ref": "1 S 29:11",
+   "pregunta": "¿Adónde fueron los filisteos cuando David se volvió con sus hombres?",
+   "explicacion": "David y el ejército filisteo tomaron caminos distintos.",
+   "verificar": [
+    {
+     "ref": "29:11",
+     "contiene": [
+      "los filisteos fueron a Jezreel"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jezreel",
+    "a jezreel"
+   ],
+   "mostrar": "A Jezreel"
+  }
+ ]
+}
