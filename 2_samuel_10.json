@@ -1,0 +1,729 @@
+{
+ "libro": "2 Samuel",
+ "nivel": "2 Samuel 10",
+ "titulo": "Guerra contra amonitas y sirios",
+ "capitulos": [
+  10
+ ],
+ "preguntas": [
+  {
+   "id": "2S10-F01",
+   "dif": "facil",
+   "ref": "2 S 10:1",
+   "pregunta": "¿Cómo se llamaba el hijo que reinó al morir el rey de los hijos de Amón?",
+   "explicacion": "Ocupó el lugar de su padre.",
+   "verificar": [
+    {
+     "ref": "10:1",
+     "contiene": [
+      "reinó en lugar suyo Hanún su hijo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "hanun"
+   ],
+   "mostrar": "Hanún"
+  },
+  {
+   "id": "2S10-F02",
+   "dif": "facil",
+   "ref": "2 S 10:2",
+   "pregunta": "¿Para qué envió David sus siervos a Hanún?",
+   "explicacion": "El padre de Hanún acababa de morir.",
+   "verificar": [
+    {
+     "ref": "10:2",
+     "contiene": [
+      "envió David sus siervos para consolarlo por su padre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para consolarlo por su padre",
+    "Para pedirle tributo",
+    "Para declararle la guerra",
+    "Para comprarle caballos"
+   ]
+  },
+  {
+   "id": "2S10-F03",
+   "dif": "facil",
+   "ref": "2 S 10:3",
+   "pregunta": "¿Para qué creían los príncipes de Amón que habían llegado los siervos de David?",
+   "explicacion": "Dijeron a Hanún que David quería destruirla.",
+   "verificar": [
+    {
+     "ref": "10:3",
+     "contiene": [
+      "para reconocer e inspeccionar la ciudad, para destruirla"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para inspeccionar la ciudad",
+    "Para comprar trigo",
+    "Para pedir una esposa",
+    "Para buscar a un fugitivo"
+   ]
+  },
+  {
+   "id": "2S10-F04",
+   "dif": "facil",
+   "ref": "2 S 10:4",
+   "pregunta": "¿Qué rapó Hanún a los siervos de David?",
+   "explicacion": "Después los despidió.",
+   "verificar": [
+    {
+     "ref": "10:4",
+     "contiene": [
+      "les rapó la mitad de la barba"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La mitad de la barba",
+    "Toda la cabeza",
+    "Las cejas",
+    "La mitad del cabello"
+   ]
+  },
+  {
+   "id": "2S10-F05",
+   "dif": "facil",
+   "ref": "2 S 10:5",
+   "pregunta": "¿Cómo se sentían los siervos de David tras lo que les hizo Hanún?",
+   "explicacion": "David envió a encontrarles.",
+   "verificar": [
+    {
+     "ref": "10:5",
+     "contiene": [
+      "porque ellos estaban en extremo avergonzados"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Muy avergonzados",
+    "Muy agradecidos",
+    "Muy orgullosos",
+    "Muy tranquilos"
+   ]
+  },
+  {
+   "id": "2S10-F06",
+   "dif": "facil",
+   "ref": "2 S 10:5",
+   "pregunta": "¿En qué ciudad mandó David que se quedaran los siervos que Hanún despidió?",
+   "explicacion": "Debían esperar allí un tiempo antes de volver.",
+   "verificar": [
+    {
+     "ref": "10:5",
+     "contiene": [
+      "Quedaos en Jericó"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jerico",
+    "en jerico"
+   ],
+   "mostrar": "En Jericó"
+  },
+  {
+   "id": "2S10-F07",
+   "dif": "facil",
+   "ref": "2 S 10:6",
+   "pregunta": "¿A quiénes tomaron a sueldo los hijos de Amón para la guerra?",
+   "explicacion": "Sabían que se habían hecho odiosos a David.",
+   "verificar": [
+    {
+     "ref": "10:6",
+     "contiene": [
+      "tomaron a sueldo a los sirios de Bet-rehob y a los sirios de Soba"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los sirios",
+    "A los filisteos",
+    "A los edomitas",
+    "A los egipcios"
+   ]
+  },
+  {
+   "id": "2S10-F08",
+   "dif": "facil",
+   "ref": "2 S 10:7",
+   "pregunta": "¿A quién envió David con todo el ejército de los valientes?",
+   "explicacion": "David lo envió al oír lo que preparaban los amonitas.",
+   "verificar": [
+    {
+     "ref": "10:7",
+     "contiene": [
+      "envió a Joab con todo el ejército de los valientes"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "joab",
+    "a joab"
+   ],
+   "mostrar": "A Joab"
+  },
+  {
+   "id": "2S10-F09",
+   "dif": "facil",
+   "ref": "2 S 10:10",
+   "pregunta": "¿Qué parentesco tenía Abisai con Joab?",
+   "explicacion": "Los dos pelearon en la misma batalla.",
+   "verificar": [
+    {
+     "ref": "10:10",
+     "contiene": [
+      "en mano de Abisai su hermano"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Era su hermano",
+    "Era su hijo",
+    "Era su padre",
+    "Era su suegro"
+   ]
+  },
+  {
+   "id": "2S10-F10",
+   "dif": "facil",
+   "ref": "2 S 10:11",
+   "pregunta": "¿Qué acordó Joab con Abisai antes de la batalla?",
+   "explicacion": "Cada uno tenía delante a un enemigo distinto.",
+   "verificar": [
+    {
+     "ref": "10:11",
+     "contiene": [
+      "tú me ayudarás; y si los hijos de Amón pudieren más que tú, yo te daré ayuda"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ayudarse el uno al otro",
+    "Repartirse el botín",
+    "Atacar solo de noche",
+    "Retirarse a Jerusalén"
+   ]
+  },
+  {
+   "id": "2S10-F11",
+   "dif": "facil",
+   "ref": "2 S 10:12",
+   "pregunta": "¿Qué dice Joab que haga Jehová en la batalla?",
+   "explicacion": "Antes anima a esforzarse.",
+   "verificar": [
+    {
+     "ref": "10:12",
+     "contiene": [
+      "haga Jehová lo que bien le pareciere"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo que bien le pareciere",
+    "Lo que pida el rey",
+    "Lo que hizo en Egipto",
+    "Lo que anunció el profeta"
+   ]
+  },
+  {
+   "id": "2S10-F12",
+   "dif": "facil",
+   "ref": "2 S 10:13",
+   "pregunta": "¿Qué hicieron los sirios cuando Joab se acercó a pelear?",
+   "explicacion": "No resistieron el ataque.",
+   "verificar": [
+    {
+     "ref": "10:13",
+     "contiene": [
+      "para pelear contra los sirios; mas ellos huyeron delante de él"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Huyeron",
+    "Se rindieron",
+    "Lo rodearon",
+    "Pidieron paz"
+   ]
+  },
+  {
+   "id": "2S10-F13",
+   "dif": "facil",
+   "ref": "2 S 10:14",
+   "pregunta": "¿Dónde se refugiaron los hijos de Amón?",
+   "explicacion": "Lo hicieron al ver lo ocurrido a sus aliados.",
+   "verificar": [
+    {
+     "ref": "10:14",
+     "contiene": [
+      "huyeron también ellos delante de Abisai, y se refugiaron en la ciudad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En la ciudad",
+    "En una cueva",
+    "En el bosque",
+    "En el desierto"
+   ]
+  },
+  {
+   "id": "2S10-F14",
+   "dif": "facil",
+   "ref": "2 S 10:14",
+   "pregunta": "¿A qué ciudad vino Joab después de luchar contra los hijos de Amón?",
+   "explicacion": "Terminaba así la primera batalla.",
+   "verificar": [
+    {
+     "ref": "10:14",
+     "contiene": [
+      "Se volvió, pues, Joab de luchar contra los hijos de Amón, y vino a Jerusalén"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jerusalen",
+    "a jerusalen"
+   ],
+   "mostrar": "A Jerusalén"
+  },
+  {
+   "id": "2S10-F15",
+   "dif": "facil",
+   "ref": "2 S 10:17",
+   "pregunta": "¿Qué río pasó David con todo Israel para ir contra los sirios?",
+   "explicacion": "Esta vez fue el rey en persona.",
+   "verificar": [
+    {
+     "ref": "10:17",
+     "contiene": [
+      "reunió a todo Israel, y pasando el Jordán"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jordan",
+    "el jordan",
+    "rio jordan",
+    "el rio jordan"
+   ],
+   "mostrar": "El Jordán"
+  },
+  {
+   "id": "2S10-F16",
+   "dif": "facil",
+   "ref": "2 S 10:19",
+   "pregunta": "¿Qué hicieron al final los reyes que ayudaban a Hadad-ezer?",
+   "explicacion": "Además sirvieron a Israel.",
+   "verificar": [
+    {
+     "ref": "10:19",
+     "contiene": [
+      "hicieron paz con Israel y le sirvieron"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Paz con Israel",
+    "Alianza con los filisteos",
+    "Otra guerra contra David",
+    "Un pacto con Egipto"
+   ]
+  },
+  {
+   "id": "2S10-D01",
+   "dif": "dificil",
+   "ref": "2 S 10:2",
+   "pregunta": "¿De quién era hijo Hanún?",
+   "explicacion": "David guardaba buen recuerdo de su padre.",
+   "verificar": [
+    {
+     "ref": "10:2",
+     "contiene": [
+      "misericordia con Hanún hijo de Nahas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "nahas",
+    "de nahas"
+   ],
+   "mostrar": "De Nahas"
+  },
+  {
+   "id": "2S10-D02",
+   "dif": "dificil",
+   "ref": "2 S 10:2",
+   "pregunta": "¿Por qué quería David hacer misericordia con Hanún?",
+   "explicacion": "Quería corresponder a aquel trato.",
+   "verificar": [
+    {
+     "ref": "10:2",
+     "contiene": [
+      "como su padre la hizo conmigo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque su padre la hizo con David",
+    "Porque era pariente de David",
+    "Porque se lo pidió un profeta",
+    "Porque le había enviado presentes"
+   ]
+  },
+  {
+   "id": "2S10-D03",
+   "dif": "dificil",
+   "ref": "2 S 10:4",
+   "pregunta": "¿Qué hizo Hanún con los vestidos de los siervos de David?",
+   "explicacion": "Así los despidió de su tierra.",
+   "verificar": [
+    {
+     "ref": "10:4",
+     "contiene": [
+      "les cortó los vestidos por la mitad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los cortó por la mitad",
+    "Los quemó en el fuego",
+    "Los repartió a sus príncipes",
+    "Los cambió por cilicio"
+   ]
+  },
+  {
+   "id": "2S10-D04",
+   "dif": "dificil",
+   "ref": "2 S 10:6",
+   "pregunta": "¿Cuántos hombres de a pie sumaban los sirios de Bet-rehob y de Soba?",
+   "explicacion": "Era el grupo más numeroso de los contratados.",
+   "verificar": [
+    {
+     "ref": "10:6",
+     "contiene": [
+      "a los sirios de Bet-rehob y a los sirios de Soba, veinte mil hombres de a pie"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Veinte mil",
+    "Doce mil",
+    "Treinta mil",
+    "Cuarenta mil"
+   ]
+  },
+  {
+   "id": "2S10-D05",
+   "dif": "dificil",
+   "ref": "2 S 10:6",
+   "pregunta": "¿Cuántos hombres vinieron del rey de Maaca?",
+   "explicacion": "Era el grupo más pequeño.",
+   "verificar": [
+    {
+     "ref": "10:6",
+     "contiene": [
+      "del rey de Maaca mil hombres"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "mil",
+    "1000",
+    "1 000",
+    "mil hombres"
+   ],
+   "mostrar": "Mil"
+  },
+  {
+   "id": "2S10-D06",
+   "dif": "dificil",
+   "ref": "2 S 10:8",
+   "pregunta": "¿Dónde se pusieron en orden de batalla los hijos de Amón frente a Joab?",
+   "explicacion": "No estaban en el mismo sitio que los sirios.",
+   "verificar": [
+    {
+     "ref": "10:8",
+     "contiene": [
+      "se pusieron en orden de batalla a la entrada de la puerta"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A la entrada de la puerta",
+    "A la orilla del río",
+    "En la cumbre del monte",
+    "Alrededor del pozo"
+   ]
+  },
+  {
+   "id": "2S10-D07",
+   "dif": "dificil",
+   "ref": "2 S 10:8",
+   "pregunta": "¿Dónde estaban las tropas a sueldo mientras los hijos de Amón se ponían en orden de batalla?",
+   "explicacion": "Eran los de Soba, Rehob, Is-tob y Maaca.",
+   "verificar": [
+    {
+     "ref": "10:8",
+     "contiene": [
+      "estaban aparte en el campo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Aparte en el campo",
+    "Dentro de la ciudad",
+    "Sobre el muro",
+    "Al pie de la torre"
+   ]
+  },
+  {
+   "id": "2S10-D08",
+   "dif": "dificil",
+   "ref": "2 S 10:9",
+   "pregunta": "¿Por dónde vio Joab que se le presentaba la batalla?",
+   "explicacion": "Por eso dividió el ejército.",
+   "verificar": [
+    {
+     "ref": "10:9",
+     "contiene": [
+      "se le presentaba la batalla de frente y a la retaguardia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De frente y a la retaguardia",
+    "Solo de frente",
+    "Solo a la retaguardia",
+    "Por la derecha y la izquierda"
+   ]
+  },
+  {
+   "id": "2S10-D09",
+   "dif": "dificil",
+   "ref": "2 S 10:10",
+   "pregunta": "¿En mano de quién entregó Joab el resto del ejército?",
+   "explicacion": "Joab se quedó con los escogidos.",
+   "verificar": [
+    {
+     "ref": "10:10",
+     "contiene": [
+      "Entregó luego el resto del ejército en mano de Abisai"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "abisai",
+    "de abisai",
+    "en mano de abisai"
+   ],
+   "mostrar": "De Abisai"
+  },
+  {
+   "id": "2S10-D10",
+   "dif": "dificil",
+   "ref": "2 S 10:12",
+   "pregunta": "¿Por qué causa pide Joab que se esfuercen?",
+   "explicacion": "Son sus palabras antes del combate.",
+   "verificar": [
+    {
+     "ref": "10:12",
+     "contiene": [
+      "esforcémonos por nuestro pueblo, y por las ciudades de nuestro Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por su pueblo y las ciudades de Dios",
+    "Por el rey y su trono",
+    "Por el botín y los cautivos",
+    "Por sus mujeres y sus hijos"
+   ]
+  },
+  {
+   "id": "2S10-D11",
+   "dif": "dificil",
+   "ref": "2 S 10:15",
+   "pregunta": "¿Qué hicieron los sirios después de su primera derrota ante Israel?",
+   "explicacion": "Todavía habría otra batalla.",
+   "verificar": [
+    {
+     "ref": "10:15",
+     "contiene": [
+      "viendo que habían sido derrotados por Israel, se volvieron a reunir"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se volvieron a reunir",
+    "Pagaron tributo a Joab",
+    "Se refugiaron en Egipto",
+    "Entregaron sus armas"
+   ]
+  },
+  {
+   "id": "2S10-D12",
+   "dif": "dificil",
+   "ref": "2 S 10:16",
+   "pregunta": "¿Quién hizo salir a los sirios que estaban al otro lado del Eufrates?",
+   "explicacion": "Buscaba refuerzos contra Israel.",
+   "verificar": [
+    {
+     "ref": "10:16",
+     "contiene": [
+      "envió Hadad-ezer e hizo salir a los sirios que estaban al otro lado del Eufrates"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "hadad ezer",
+    "hadad ezer",
+    "hadadezer"
+   ],
+   "mostrar": "Hadad-ezer"
+  },
+  {
+   "id": "2S10-D13",
+   "dif": "dificil",
+   "ref": "2 S 10:16",
+   "pregunta": "¿Quién era el general del ejército de Hadad-ezer?",
+   "explicacion": "Murió en la batalla contra David.",
+   "verificar": [
+    {
+     "ref": "10:16",
+     "contiene": [
+      "Sobac, general del ejército de Hadad-ezer"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sobac"
+   ],
+   "mostrar": "Sobac"
+  },
+  {
+   "id": "2S10-D14",
+   "dif": "dificil",
+   "ref": "2 S 10:17",
+   "pregunta": "¿En qué lugar pelearon los sirios contra David?",
+   "explicacion": "David llegó allí con todo Israel.",
+   "verificar": [
+    {
+     "ref": "10:17",
+     "contiene": [
+      "vino a Helam; y los sirios se pusieron en orden de batalla contra David y pelearon contra él"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "helam",
+    "en helam"
+   ],
+   "mostrar": "En Helam"
+  },
+  {
+   "id": "2S10-D15",
+   "dif": "dificil",
+   "ref": "2 S 10:18",
+   "pregunta": "¿De cuántos carros de los sirios mató David a la gente?",
+   "explicacion": "También cayó gente de a caballo.",
+   "verificar": [
+    {
+     "ref": "10:18",
+     "contiene": [
+      "mató de los sirios a la gente de setecientos carros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De setecientos",
+    "De trescientos",
+    "De novecientos",
+    "De mil"
+   ]
+  },
+  {
+   "id": "2S10-D16",
+   "dif": "dificil",
+   "ref": "2 S 10:18",
+   "pregunta": "¿Cuántos hombres de a caballo de los sirios mató David?",
+   "explicacion": "Fue una gran derrota para los sirios.",
+   "verificar": [
+    {
+     "ref": "10:18",
+     "contiene": [
+      "y cuarenta mil hombres de a caballo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cuarenta mil",
+    "Veinte mil",
+    "Doce mil",
+    "Siete mil"
+   ]
+  },
+  {
+   "id": "2S10-D17",
+   "dif": "dificil",
+   "ref": "2 S 10:19",
+   "pregunta": "¿Qué temieron hacer los sirios de allí en adelante?",
+   "explicacion": "La derrota les sirvió de escarmiento.",
+   "verificar": [
+    {
+     "ref": "10:19",
+     "contiene": [
+      "los sirios temieron ayudar más a los hijos de Amón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ayudar más a los hijos de Amón",
+    "Pasar otra vez el Eufrates",
+    "Comerciar con los filisteos",
+    "Entrar en la tierra de Moab"
+   ]
+  }
+ ]
+}

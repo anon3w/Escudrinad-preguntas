@@ -1,0 +1,952 @@
+{
+ "libro": "2 Samuel",
+ "nivel": "2 Samuel 12",
+ "titulo": "La reprensión a David",
+ "capitulos": [
+  12
+ ],
+ "preguntas": [
+  {
+   "id": "2S12-F01",
+   "dif": "facil",
+   "ref": "2 S 12:2",
+   "pregunta": "En la historia que Natán contó a David, ¿qué tenía en gran número el hombre rico?",
+   "explicacion": "El otro hombre de la historia era pobre.",
+   "verificar": [
+    {
+     "ref": "12:2",
+     "contiene": [
+      "El rico tenía numerosas ovejas y vacas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ovejas y vacas",
+    "Camellos y asnos",
+    "Viñas y olivares",
+    "Siervos y siervas"
+   ]
+  },
+  {
+   "id": "2S12-F02",
+   "dif": "facil",
+   "ref": "2 S 12:3",
+   "pregunta": "En la historia de Natán, ¿qué animal era lo único que tenía el hombre pobre?",
+   "explicacion": "Había crecido con él y con sus hijos.",
+   "verificar": [
+    {
+     "ref": "12:3",
+     "contiene": [
+      "el pobre no tenía más que una sola corderita"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "corderita",
+    "una corderita",
+    "la corderita",
+    "una sola corderita",
+    "cordera",
+    "una cordera",
+    "la cordera",
+    "oveja",
+    "una oveja",
+    "la oveja",
+    "cordero",
+    "un cordero"
+   ],
+   "mostrar": "Una corderita"
+  },
+  {
+   "id": "2S12-F03",
+   "dif": "facil",
+   "ref": "2 S 12:3",
+   "pregunta": "En la historia de Natán, ¿como a quién tenía el pobre a su único animal?",
+   "explicacion": "Lo había criado en su propia casa.",
+   "verificar": [
+    {
+     "ref": "12:3",
+     "contiene": [
+      "y la tenía como a una hija"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como a una hija",
+    "Como a una sierva",
+    "Como a una hermana",
+    "Como a una madre"
+   ]
+  },
+  {
+   "id": "2S12-F04",
+   "dif": "facil",
+   "ref": "2 S 12:4",
+   "pregunta": "En la historia de Natán, ¿para quién preparó el rico el animal del pobre?",
+   "explicacion": "No quiso usar ninguno de los suyos.",
+   "verificar": [
+    {
+     "ref": "12:4",
+     "contiene": [
+      "para guisar para el caminante que había venido a él"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para un caminante",
+    "Para sus propios hijos",
+    "Para un sacerdote",
+    "Para el rey de la ciudad"
+   ]
+  },
+  {
+   "id": "2S12-F05",
+   "dif": "facil",
+   "ref": "2 S 12:5",
+   "pregunta": "¿De qué dijo David que era digno el rico de la historia de Natán?",
+   "explicacion": "Su furor se encendió contra él.",
+   "verificar": [
+    {
+     "ref": "12:5",
+     "contiene": [
+      "el que tal hizo es digno de muerte"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "de muerte",
+    "muerte",
+    "la muerte",
+    "de la muerte",
+    "de morir",
+    "morir"
+   ],
+   "mostrar": "De muerte"
+  },
+  {
+   "id": "2S12-F06",
+   "dif": "facil",
+   "ref": "2 S 12:6",
+   "pregunta": "Según David, ¿con cuántos tantos debía pagar el rico el animal que tomó?",
+   "explicacion": "David dictó esta sentencia al oír la historia.",
+   "verificar": [
+    {
+     "ref": "12:6",
+     "contiene": [
+      "debe pagar la cordera con cuatro tantos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cuatro",
+    "con cuatro",
+    "cuatro tantos",
+    "con cuatro tantos",
+    "4",
+    "4 tantos"
+   ],
+   "mostrar": "Con cuatro tantos"
+  },
+  {
+   "id": "2S12-F07",
+   "dif": "facil",
+   "ref": "2 S 12:7",
+   "pregunta": "¿Qué dijo Natán a David cuando éste condenó al rico de la historia?",
+   "explicacion": "La historia hablaba del propio rey.",
+   "verificar": [
+    {
+     "ref": "12:7",
+     "contiene": [
+      "Entonces dijo Natán a David: Tú eres aquel hombre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tú eres aquel hombre",
+    "Aquel hombre es Joab",
+    "Has juzgado con justicia",
+    "Aquel hombre ya murió"
+   ]
+  },
+  {
+   "id": "2S12-F08",
+   "dif": "facil",
+   "ref": "2 S 12:7",
+   "pregunta": "¿De la mano de quién recordó Jehová a David que lo había librado?",
+   "explicacion": "También le recordó que lo ungió por rey.",
+   "verificar": [
+    {
+     "ref": "12:7",
+     "contiene": [
+      "y te libré de la mano de Saúl"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "de saul",
+    "saul",
+    "de la mano de saul",
+    "del rey saul",
+    "el rey saul",
+    "rey saul"
+   ],
+   "mostrar": "De Saúl"
+  },
+  {
+   "id": "2S12-F09",
+   "dif": "facil",
+   "ref": "2 S 12:10",
+   "pregunta": "¿Qué dijo Jehová que no se apartaría jamás de la casa de David?",
+   "explicacion": "Lo anunció por medio de Natán.",
+   "verificar": [
+    {
+     "ref": "12:10",
+     "contiene": [
+      "no se apartará jamás de tu casa la espada"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "la espada",
+    "espada"
+   ],
+   "mostrar": "La espada"
+  },
+  {
+   "id": "2S12-F10",
+   "dif": "facil",
+   "ref": "2 S 12:12",
+   "pregunta": "Según Jehová, ¿cómo había hecho David lo malo?",
+   "explicacion": "Jehová, en cambio, obraría a pleno sol.",
+   "verificar": [
+    {
+     "ref": "12:12",
+     "contiene": [
+      "Porque tú lo hiciste en secreto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En secreto",
+    "Por consejo de Joab",
+    "Por temor al pueblo",
+    "Con engaño de otros"
+   ]
+  },
+  {
+   "id": "2S12-F11",
+   "dif": "facil",
+   "ref": "2 S 12:13",
+   "pregunta": "¿Qué confesó David a Natán después de oír la palabra de Jehová?",
+   "explicacion": "Lo reconoció ante el mismo que lo reprendió.",
+   "verificar": [
+    {
+     "ref": "12:13",
+     "contiene": [
+      "Entonces dijo David a Natán: Pequé contra Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Pequé contra Jehová",
+    "Pequé contra mi pueblo",
+    "Pequé contra mi casa",
+    "Pequé contra los ancianos"
+   ]
+  },
+  {
+   "id": "2S12-F12",
+   "dif": "facil",
+   "ref": "2 S 12:13",
+   "pregunta": "¿Qué anunció Natán a David cuando éste confesó su falta?",
+   "explicacion": "Le dijo además que no moriría.",
+   "verificar": [
+    {
+     "ref": "12:13",
+     "contiene": [
+      "También Jehová ha remitido tu pecado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que Jehová había remitido su pecado",
+    "Que Jehová le quitaría el reino",
+    "Que Jehová lo enviaría al destierro",
+    "Que Jehová no le hablaría más"
+   ]
+  },
+  {
+   "id": "2S12-F13",
+   "dif": "facil",
+   "ref": "2 S 12:16",
+   "pregunta": "¿Qué hizo David cuando enfermó el niño que le había nacido?",
+   "explicacion": "Pasó así los días de la enfermedad.",
+   "verificar": [
+    {
+     "ref": "12:16",
+     "contiene": [
+      "Entonces David rogó a Dios por el niño; y ayunó David"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Rogó a Dios y ayunó",
+    "Ofreció un carnero y cantó",
+    "Hizo voto y salió a la guerra",
+    "Consultó al sacerdote y esperó"
+   ]
+  },
+  {
+   "id": "2S12-F14",
+   "dif": "facil",
+   "ref": "2 S 12:18",
+   "pregunta": "¿Qué día murió el niño que había enfermado?",
+   "explicacion": "Había enfermado gravemente.",
+   "verificar": [
+    {
+     "ref": "12:18",
+     "contiene": [
+      "Y al séptimo día murió el niño"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "septimo",
+    "el septimo",
+    "al septimo",
+    "septimo dia",
+    "el septimo dia",
+    "al septimo dia",
+    "7",
+    "el 7",
+    "dia 7",
+    "el dia 7",
+    "el dia septimo",
+    "dia septimo"
+   ],
+   "mostrar": "Al séptimo día"
+  },
+  {
+   "id": "2S12-F15",
+   "dif": "facil",
+   "ref": "2 S 12:20",
+   "pregunta": "¿Dónde entró David a adorar después de saber que el niño había muerto?",
+   "explicacion": "Antes se lavó y cambió sus ropas.",
+   "verificar": [
+    {
+     "ref": "12:20",
+     "contiene": [
+      "y entró a la casa de Jehová, y adoró"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En la casa de Jehová",
+    "En el aposento alto",
+    "En la casa de Natán",
+    "En la cueva de Adulam"
+   ]
+  },
+  {
+   "id": "2S12-F16",
+   "dif": "facil",
+   "ref": "2 S 12:20",
+   "pregunta": "Muerto el niño, ¿qué hizo David al volver a su casa después de adorar?",
+   "explicacion": "A sus siervos les extrañó.",
+   "verificar": [
+    {
+     "ref": "12:20",
+     "contiene": [
+      "Después vino a su casa, y pidió, y le pusieron pan, y comió"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Pidió pan y comió",
+    "Cerró la puerta y lloró",
+    "Llamó a Natán y habló",
+    "Tomó su arpa y cantó"
+   ]
+  },
+  {
+   "id": "2S12-F17",
+   "dif": "facil",
+   "ref": "2 S 12:24",
+   "pregunta": "¿A qué mujer suya consoló David después de la muerte del niño?",
+   "explicacion": "Ella tuvo después otro hijo.",
+   "verificar": [
+    {
+     "ref": "12:24",
+     "contiene": [
+      "Y consoló David a Betsabé su mujer"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "betsabe",
+    "a betsabe"
+   ],
+   "mostrar": "A Betsabé"
+  },
+  {
+   "id": "2S12-F18",
+   "dif": "facil",
+   "ref": "2 S 12:24",
+   "pregunta": "¿Cómo se llamó el hijo que David tuvo con su mujer después de consolarla?",
+   "explicacion": "Jehová amó a este hijo.",
+   "verificar": [
+    {
+     "ref": "12:24",
+     "contiene": [
+      "le dio a luz un hijo, y llamó su nombre Salomón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Salomón",
+    "Adonías",
+    "Absalón",
+    "Amnón"
+   ]
+  },
+  {
+   "id": "2S12-F19",
+   "dif": "facil",
+   "ref": "2 S 12:26",
+   "pregunta": "¿Contra qué ciudad peleaba Joab?",
+   "explicacion": "Desde allí envió mensajeros a David.",
+   "verificar": [
+    {
+     "ref": "12:26",
+     "contiene": [
+      "Joab peleaba contra Rabá de los hijos de Amón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "raba",
+    "contra raba",
+    "la ciudad de raba",
+    "raba de los hijos de amon",
+    "raba de amon"
+   ],
+   "mostrar": "Rabá"
+  },
+  {
+   "id": "2S12-F20",
+   "dif": "facil",
+   "ref": "2 S 12:30",
+   "pregunta": "¿De quién era la corona que fue puesta sobre la cabeza de David?",
+   "explicacion": "David la obtuvo al tomar la ciudad.",
+   "verificar": [
+    {
+     "ref": "12:30",
+     "contiene": [
+      "quitó la corona de la cabeza de su rey",
+      "fue puesta sobre la cabeza de David"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Del rey de la ciudad vencida",
+    "Del rey Saúl, su señor",
+    "Del capitán de su ejército",
+    "Del rey de Tiro, su amigo"
+   ]
+  },
+  {
+   "id": "2S12-F21",
+   "dif": "facil",
+   "ref": "2 S 12:31",
+   "pregunta": "¿A qué ciudad volvió David con todo el pueblo al acabar la guerra?",
+   "explicacion": "Había ido a la batalla a petición de Joab.",
+   "verificar": [
+    {
+     "ref": "12:31",
+     "contiene": [
+      "Y volvió David con todo el pueblo a Jerusalén"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jerusalen",
+    "a jerusalen"
+   ],
+   "mostrar": "A Jerusalén"
+  },
+  {
+   "id": "2S12-D01",
+   "dif": "dificil",
+   "ref": "2 S 12:3",
+   "pregunta": "En la historia de Natán, ¿de dónde bebía el animal del hombre pobre?",
+   "explicacion": "También comía de su bocado.",
+   "verificar": [
+    {
+     "ref": "12:3",
+     "contiene": [
+      "comiendo de su bocado y bebiendo de su vaso"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "de su vaso",
+    "su vaso",
+    "vaso",
+    "del vaso",
+    "el vaso",
+    "un vaso",
+    "de un vaso",
+    "del vaso del pobre",
+    "del vaso de su dueno"
+   ],
+   "mostrar": "De su vaso"
+  },
+  {
+   "id": "2S12-D02",
+   "dif": "dificil",
+   "ref": "2 S 12:3",
+   "pregunta": "En la historia de Natán, ¿dónde dormía el animal del hombre pobre?",
+   "explicacion": "Su dueño lo cuidaba con cariño.",
+   "verificar": [
+    {
+     "ref": "12:3",
+     "contiene": [
+      "y durmiendo en su seno"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el seno de su dueño",
+    "En el lecho de los hijos",
+    "Junto a la puerta",
+    "Al lado del fuego"
+   ]
+  },
+  {
+   "id": "2S12-D03",
+   "dif": "dificil",
+   "ref": "2 S 12:6",
+   "pregunta": "Según David, ¿qué le faltó al rico de la historia al hacer tal cosa?",
+   "explicacion": "Por eso debía pagar por lo que tomó.",
+   "verificar": [
+    {
+     "ref": "12:6",
+     "contiene": [
+      "porque hizo tal cosa, y no tuvo misericordia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Misericordia",
+    "Sabiduría",
+    "Obediencia",
+    "Paciencia"
+   ]
+  },
+  {
+   "id": "2S12-D04",
+   "dif": "dificil",
+   "ref": "2 S 12:8",
+   "pregunta": "Además de la casa de su señor, ¿la casa de qué dos pueblos dijo Jehová haber dado a David?",
+   "explicacion": "Y si fuera poco, le habría añadido más.",
+   "verificar": [
+    {
+     "ref": "12:8",
+     "contiene": [
+      "además te di la casa de Israel y de Judá"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "israel juda",
+    "israel y juda",
+    "israel y de juda",
+    "de israel y de juda",
+    "la casa de israel y de juda",
+    "la casa de israel y juda"
+   ],
+   "mostrar": "Israel y Judá",
+   "conjunto": true
+  },
+  {
+   "id": "2S12-D05",
+   "dif": "dificil",
+   "ref": "2 S 12:9",
+   "pregunta": "¿Qué dijo Jehová que David había tenido en poco?",
+   "explicacion": "Hizo lo malo delante de los ojos de Jehová.",
+   "verificar": [
+    {
+     "ref": "12:9",
+     "contiene": [
+      "tuviste en poco la palabra de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La palabra de Jehová",
+    "El arca de Jehová",
+    "La unción de Samuel",
+    "El consejo de los ancianos"
+   ]
+  },
+  {
+   "id": "2S12-D06",
+   "dif": "dificil",
+   "ref": "2 S 12:9",
+   "pregunta": "¿Con la espada de quiénes dijo Jehová que David había matado a Urías?",
+   "explicacion": "Jehová consideró a David responsable de esa muerte.",
+   "verificar": [
+    {
+     "ref": "12:9",
+     "contiene": [
+      "a él lo mataste con la espada de los hijos de Amón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De los hijos de Amón",
+    "De los filisteos",
+    "De los hijos de Moab",
+    "De los amalecitas"
+   ]
+  },
+  {
+   "id": "2S12-D07",
+   "dif": "dificil",
+   "ref": "2 S 12:11",
+   "pregunta": "¿De dónde dijo Jehová que haría levantar el mal sobre David?",
+   "explicacion": "Fue parte del mensaje que llevó Natán.",
+   "verificar": [
+    {
+     "ref": "12:11",
+     "contiene": [
+      "haré levantar el mal sobre ti de tu misma casa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De su misma casa",
+    "De la casa de Saúl",
+    "De los pueblos vecinos",
+    "De la tierra de Egipto"
+   ]
+  },
+  {
+   "id": "2S12-D08",
+   "dif": "dificil",
+   "ref": "2 S 12:12",
+   "pregunta": "¿Delante de quiénes dijo Jehová que cumpliría el mal anunciado a David?",
+   "explicacion": "Dijo también que sería a pleno sol.",
+   "verificar": [
+    {
+     "ref": "12:12",
+     "contiene": [
+      "yo haré esto delante de todo Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De todo Israel",
+    "De todos los sacerdotes",
+    "De los reyes vecinos",
+    "De los hijos de Saúl"
+   ]
+  },
+  {
+   "id": "2S12-D09",
+   "dif": "dificil",
+   "ref": "2 S 12:14",
+   "pregunta": "Según Natán, ¿a quiénes hizo blasfemar David con aquel asunto?",
+   "explicacion": "Natán se lo dijo al anunciar la muerte del hijo.",
+   "verificar": [
+    {
+     "ref": "12:14",
+     "contiene": [
+      "hiciste blasfemar a los enemigos de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los enemigos de Jehová",
+    "A los siervos de su casa",
+    "A los hijos de Israel",
+    "A los ancianos de Judá"
+   ]
+  },
+  {
+   "id": "2S12-D10",
+   "dif": "dificil",
+   "ref": "2 S 12:16",
+   "pregunta": "¿Cómo pasó David la noche cuando el niño estaba enfermo?",
+   "explicacion": "No quiso levantarse cuando se lo pidieron.",
+   "verificar": [
+    {
+     "ref": "12:16",
+     "contiene": [
+      "y pasó la noche acostado en tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Acostado en tierra",
+    "De pie junto al niño",
+    "Sentado a la puerta",
+    "Velando en la azotea"
+   ]
+  },
+  {
+   "id": "2S12-D11",
+   "dif": "dificil",
+   "ref": "2 S 12:17",
+   "pregunta": "¿Quiénes fueron a David para hacerlo levantar cuando el niño estaba enfermo?",
+   "explicacion": "David no quiso, ni comió con ellos.",
+   "verificar": [
+    {
+     "ref": "12:17",
+     "contiene": [
+      "se levantaron los ancianos de su casa, y fueron a él para hacerlo levantar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los ancianos de su casa",
+    "Los capitanes de su ejército",
+    "Los sacerdotes de Jehová",
+    "Los hijos de Joab"
+   ]
+  },
+  {
+   "id": "2S12-D12",
+   "dif": "dificil",
+   "ref": "2 S 12:18",
+   "pregunta": "¿Por qué temían los siervos de David hacerle saber la muerte del niño?",
+   "explicacion": "Mientras el niño vivía, tampoco quería oírlos.",
+   "verificar": [
+    {
+     "ref": "12:18",
+     "contiene": [
+      "¿cuánto más se afligirá si le decimos que el niño ha muerto?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque se afligiría aun más",
+    "Porque los castigaría",
+    "Porque dejaría el reino",
+    "Porque culparía a Natán"
+   ]
+  },
+  {
+   "id": "2S12-D13",
+   "dif": "dificil",
+   "ref": "2 S 12:19",
+   "pregunta": "¿Cómo entendió David que el niño había muerto, antes de preguntarlo?",
+   "explicacion": "Ellos se lo confirmaron cuando preguntó.",
+   "verificar": [
+    {
+     "ref": "12:19",
+     "contiene": [
+      "viendo a sus siervos hablar entre sí, entendió que el niño había muerto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al ver a sus siervos hablar entre sí",
+    "Al oír llorar a la madre del niño",
+    "Al ver llegar a Natán a su casa",
+    "Al oír el lamento de los ancianos"
+   ]
+  },
+  {
+   "id": "2S12-D14",
+   "dif": "dificil",
+   "ref": "2 S 12:22",
+   "pregunta": "¿Qué esperaba David que Dios tuviera de él mientras vivía el niño?",
+   "explicacion": "Así explicó a sus siervos por qué había llorado.",
+   "verificar": [
+    {
+     "ref": "12:22",
+     "contiene": [
+      "¿Quién sabe si Dios tendrá compasión de mí"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "compasion",
+    "tuviera compasion",
+    "que tuviera compasion"
+   ],
+   "mostrar": "Compasión"
+  },
+  {
+   "id": "2S12-D15",
+   "dif": "dificil",
+   "ref": "2 S 12:23",
+   "pregunta": "¿Qué dijo David a sus siervos acerca del niño que había muerto?",
+   "explicacion": "Sabía que no podía hacerlo volver.",
+   "verificar": [
+    {
+     "ref": "12:23",
+     "contiene": [
+      "Yo voy a él, mas él no volverá a mí"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que él iría al niño",
+    "Que el niño volvería a él",
+    "Que pronto lo olvidaría",
+    "Que lo lloraría cada año"
+   ]
+  },
+  {
+   "id": "2S12-D16",
+   "dif": "dificil",
+   "ref": "2 S 12:25",
+   "pregunta": "¿Qué nombre recibió, por el mensaje enviado por medio de Natán, el hijo al que Jehová amó?",
+   "explicacion": "Se le llamó así a causa de Jehová.",
+   "verificar": [
+    {
+     "ref": "12:25",
+     "contiene": [
+      "así llamó su nombre Jedidías, a causa de Jehová"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jedidias"
+   ],
+   "mostrar": "Jedidías"
+  },
+  {
+   "id": "2S12-D17",
+   "dif": "dificil",
+   "ref": "2 S 12:27",
+   "pregunta": "¿Qué dijo Joab a David, por medio de mensajeros, que había tomado?",
+   "explicacion": "También le dijo que había puesto sitio a la ciudad.",
+   "verificar": [
+    {
+     "ref": "12:27",
+     "contiene": [
+      "he tomado la ciudad de las aguas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La ciudad de las aguas",
+    "La ciudad de las palmeras",
+    "La fortaleza de Sion",
+    "La torre del rebaño"
+   ]
+  },
+  {
+   "id": "2S12-D18",
+   "dif": "dificil",
+   "ref": "2 S 12:28",
+   "pregunta": "¿Qué quería evitar Joab al pedir a David que viniera a tomar la ciudad?",
+   "explicacion": "David reunió al pueblo y fue.",
+   "verificar": [
+    {
+     "ref": "12:28",
+     "contiene": [
+      "no sea que tome yo la ciudad y sea llamada de mi nombre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que la ciudad llevara el nombre de Joab",
+    "Que el rey de la ciudad huyera de noche",
+    "Que el pueblo se volviera a sus casas",
+    "Que otro pueblo ayudara a la ciudad"
+   ]
+  },
+  {
+   "id": "2S12-D19",
+   "dif": "dificil",
+   "ref": "2 S 12:30",
+   "pregunta": "¿Cuánto pesaba la corona que fue puesta sobre la cabeza de David?",
+   "explicacion": "Tenía además piedras preciosas.",
+   "verificar": [
+    {
+     "ref": "12:30",
+     "contiene": [
+      "la cual pesaba un talento de oro"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "un talento de oro",
+    "un talento",
+    "talento",
+    "1 talento",
+    "1 talento de oro",
+    "talento de oro"
+   ],
+   "mostrar": "Un talento de oro"
+  },
+  {
+   "id": "2S12-D20",
+   "dif": "dificil",
+   "ref": "2 S 12:31",
+   "pregunta": "Además de trillos y hachas de hierro, ¿con qué herramientas puso David a trabajar a la gente de la ciudad vencida?",
+   "explicacion": "También los hizo trabajar en los hornos de ladrillos.",
+   "verificar": [
+    {
+     "ref": "12:31",
+     "contiene": [
+      "los puso a trabajar con sierras, con trillos de hierro y hachas de hierro"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sierras",
+    "con sierras",
+    "las sierras",
+    "sierra",
+    "con las sierras"
+   ],
+   "mostrar": "Con sierras"
+  }
+ ]
+}

@@ -1,0 +1,934 @@
+{
+ "libro": "2 Samuel",
+ "nivel": "2 Samuel 13",
+ "titulo": "Dolor en la casa de David",
+ "capitulos": [
+  13
+ ],
+ "preguntas": [
+  {
+   "id": "2S13-F01",
+   "dif": "facil",
+   "ref": "2 S 13:3",
+   "pregunta": "¿Cómo se llamaba el amigo que aconsejó a Amnón?",
+   "explicacion": "Era además pariente suyo.",
+   "verificar": [
+    {
+     "ref": "13:3",
+     "contiene": [
+      "Amnón tenía un amigo que se llamaba Jonadab"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jonadab"
+   ],
+   "mostrar": "Jonadab"
+  },
+  {
+   "id": "2S13-F02",
+   "dif": "facil",
+   "ref": "2 S 13:5",
+   "pregunta": "¿Qué aconsejó a Amnón su amigo que fingiera?",
+   "explicacion": "Debía acostarse en su cama.",
+   "verificar": [
+    {
+     "ref": "13:5",
+     "contiene": [
+      "Acuéstate en tu cama, y finge que estás enfermo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Estar enfermo",
+    "Estar dormido",
+    "Salir de viaje",
+    "Estar de luto"
+   ]
+  },
+  {
+   "id": "2S13-F03",
+   "dif": "facil",
+   "ref": "2 S 13:6",
+   "pregunta": "¿Quién fue a visitar a Amnón cuando estaba en cama?",
+   "explicacion": "Amnón aprovechó la visita para hacerle una petición.",
+   "verificar": [
+    {
+     "ref": "13:6",
+     "contiene": [
+      "y vino el rey a visitarle"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su padre David",
+    "Su hermano Absalón",
+    "El profeta Natán",
+    "El sacerdote Sadoc"
+   ]
+  },
+  {
+   "id": "2S13-F04",
+   "dif": "facil",
+   "ref": "2 S 13:6",
+   "pregunta": "¿Qué pidió Amnón al rey que Tamar preparara delante de él?",
+   "explicacion": "Dijo que quería comer de su mano.",
+   "verificar": [
+    {
+     "ref": "13:6",
+     "contiene": [
+      "haga delante de mí dos hojuelas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "hojuelas",
+    "dos hojuelas",
+    "unas hojuelas",
+    "las hojuelas",
+    "2 hojuelas"
+   ],
+   "mostrar": "Dos hojuelas"
+  },
+  {
+   "id": "2S13-F05",
+   "dif": "facil",
+   "ref": "2 S 13:9",
+   "pregunta": "¿Qué hizo Amnón cuando Tamar le sirvió lo que había cocinado?",
+   "explicacion": "Él mismo había pedido aquella comida.",
+   "verificar": [
+    {
+     "ref": "13:9",
+     "contiene": [
+      "las sacó delante de él; mas él no quiso comer"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No quiso comer",
+    "Comió y se durmió",
+    "Lo dio a sus criados",
+    "Lo mandó llevar al rey"
+   ]
+  },
+  {
+   "id": "2S13-F06",
+   "dif": "facil",
+   "ref": "2 S 13:18",
+   "pregunta": "¿Cómo era el vestido que llevaba Tamar?",
+   "explicacion": "Lo rasgó después en su dolor.",
+   "verificar": [
+    {
+     "ref": "13:18",
+     "contiene": [
+      "llevaba ella un vestido de diversos colores"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De diversos colores",
+    "De lino blanco",
+    "De pelo de camello",
+    "De púrpura y oro"
+   ]
+  },
+  {
+   "id": "2S13-F07",
+   "dif": "facil",
+   "ref": "2 S 13:19",
+   "pregunta": "¿Qué esparció Tamar sobre su cabeza en señal de dolor?",
+   "explicacion": "También rasgó la ropa que vestía.",
+   "verificar": [
+    {
+     "ref": "13:19",
+     "contiene": [
+      "Entonces Tamar tomó ceniza y la esparció sobre su cabeza"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ceniza",
+    "cenizas",
+    "la ceniza"
+   ],
+   "mostrar": "Ceniza"
+  },
+  {
+   "id": "2S13-F08",
+   "dif": "facil",
+   "ref": "2 S 13:20",
+   "pregunta": "¿En casa de quién se quedó Tamar después de su desgracia?",
+   "explicacion": "Él era su hermano.",
+   "verificar": [
+    {
+     "ref": "13:20",
+     "contiene": [
+      "se quedó Tamar desconsolada en casa de Absalón su hermano"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "absalon",
+    "de absalon",
+    "en casa de absalon",
+    "la de absalon",
+    "en la de absalon",
+    "su hermano absalon",
+    "de su hermano absalon",
+    "en casa de su hermano absalon"
+   ],
+   "mostrar": "En casa de Absalón"
+  },
+  {
+   "id": "2S13-F09",
+   "dif": "facil",
+   "ref": "2 S 13:21",
+   "pregunta": "¿Cómo reaccionó el rey David al oír lo sucedido a Tamar?",
+   "explicacion": "El texto no cuenta que dijera nada a Amnón.",
+   "verificar": [
+    {
+     "ref": "13:21",
+     "contiene": [
+      "luego que el rey David oyó todo esto, se enojó mucho"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se enojó mucho",
+    "No quiso creerlo",
+    "Guardó ayuno",
+    "Salió a buscarla"
+   ]
+  },
+  {
+   "id": "2S13-F10",
+   "dif": "facil",
+   "ref": "2 S 13:23",
+   "pregunta": "¿Cuántos años después de lo sucedido a Tamar hizo Absalón su convite?",
+   "explicacion": "Convidó a todos los hijos del rey.",
+   "verificar": [
+    {
+     "ref": "13:23",
+     "contiene": [
+      "Aconteció pasados dos años",
+      "y convidó Absalón a todos los hijos del rey"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "dos",
+    "dos anos",
+    "2",
+    "2 anos"
+   ],
+   "mostrar": "Dos años"
+  },
+  {
+   "id": "2S13-F11",
+   "dif": "facil",
+   "ref": "2 S 13:24",
+   "pregunta": "¿Qué trabajadores tenía Absalón cuando invitó al rey?",
+   "explicacion": "Absalón se lo dijo al rey al invitarlo.",
+   "verificar": [
+    {
+     "ref": "13:24",
+     "contiene": [
+      "tu siervo tiene ahora esquiladores"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Esquiladores",
+    "Segadores",
+    "Canteros",
+    "Viñadores"
+   ]
+  },
+  {
+   "id": "2S13-F12",
+   "dif": "facil",
+   "ref": "2 S 13:28",
+   "pregunta": "¿A quiénes dio Absalón la orden de matar a Amnón?",
+   "explicacion": "Debían esperar a que él diera la señal.",
+   "verificar": [
+    {
+     "ref": "13:28",
+     "contiene": [
+      "Y Absalón había dado orden a sus criados"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "a sus criados",
+    "sus criados",
+    "criados",
+    "a los criados",
+    "los criados",
+    "los criados de absalon",
+    "a los criados de absalon",
+    "sus siervos",
+    "a sus siervos",
+    "siervos"
+   ],
+   "mostrar": "A sus criados"
+  },
+  {
+   "id": "2S13-F13",
+   "dif": "facil",
+   "ref": "2 S 13:28",
+   "pregunta": "¿Por qué estaría alegre el corazón de Amnón cuando debían herirlo?",
+   "explicacion": "Ese sería el momento, según la orden de Absalón.",
+   "verificar": [
+    {
+     "ref": "13:28",
+     "contiene": [
+      "cuando el corazón de Amnón esté alegre por el vino"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "por el vino",
+    "el vino",
+    "vino",
+    "del vino"
+   ],
+   "mostrar": "Por el vino"
+  },
+  {
+   "id": "2S13-F14",
+   "dif": "facil",
+   "ref": "2 S 13:29",
+   "pregunta": "¿En qué animales huyeron los hijos del rey tras la muerte de Amnón?",
+   "explicacion": "Cada uno montó en la suya.",
+   "verificar": [
+    {
+     "ref": "13:29",
+     "contiene": [
+      "montaron cada uno en su mula, y huyeron"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "en mulas",
+    "mulas",
+    "mula",
+    "en mula",
+    "en sus mulas",
+    "sus mulas",
+    "en su mula",
+    "las mulas"
+   ],
+   "mostrar": "En mulas"
+  },
+  {
+   "id": "2S13-F15",
+   "dif": "facil",
+   "ref": "2 S 13:30",
+   "pregunta": "¿Qué rumor llegó a David mientras sus hijos iban por el camino?",
+   "explicacion": "La noticia no era cierta.",
+   "verificar": [
+    {
+     "ref": "13:30",
+     "contiene": [
+      "Absalón ha dado muerte a todos los hijos del rey"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que Absalón los había matado a todos",
+    "Que Absalón los había hecho presos",
+    "Que Absalón se había proclamado rey",
+    "Que Absalón había muerto con Amnón"
+   ]
+  },
+  {
+   "id": "2S13-F16",
+   "dif": "facil",
+   "ref": "2 S 13:36",
+   "pregunta": "¿Qué hicieron los hijos del rey cuando llegaron ante David?",
+   "explicacion": "El rey y todos sus siervos hicieron lo mismo.",
+   "verificar": [
+    {
+     "ref": "13:36",
+     "contiene": [
+      "los hijos del rey que vinieron, y alzando su voz lloraron"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Alzaron la voz y lloraron",
+    "Callaron y se postraron",
+    "Pidieron venganza y juraron",
+    "Rieron y lo abrazaron"
+   ]
+  },
+  {
+   "id": "2S13-F17",
+   "dif": "facil",
+   "ref": "2 S 13:37",
+   "pregunta": "¿Cada cuánto lloraba David por su hijo?",
+   "explicacion": "Así se cuenta tras la huida de Absalón.",
+   "verificar": [
+    {
+     "ref": "13:37",
+     "contiene": [
+      "Y David lloraba por su hijo todos los días"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Todos los días",
+    "Cada luna nueva",
+    "Una vez al año",
+    "Cada séptimo día"
+   ]
+  },
+  {
+   "id": "2S13-F18",
+   "dif": "facil",
+   "ref": "2 S 13:38",
+   "pregunta": "¿A qué tierra huyó Absalón?",
+   "explicacion": "Se fue allí después de la muerte de Amnón.",
+   "verificar": [
+    {
+     "ref": "13:38",
+     "contiene": [
+      "Así huyó Absalón y se fue a Gesur"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "gesur",
+    "a gesur",
+    "la tierra de gesur",
+    "a la tierra de gesur"
+   ],
+   "mostrar": "A Gesur"
+  },
+  {
+   "id": "2S13-F19",
+   "dif": "facil",
+   "ref": "2 S 13:38",
+   "pregunta": "¿Cuántos años estuvo Absalón en la tierra adonde huyó?",
+   "explicacion": "Durante ese tiempo vivió lejos de David.",
+   "verificar": [
+    {
+     "ref": "13:38",
+     "contiene": [
+      "y estuvo allá tres años"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tres",
+    "tres anos",
+    "3",
+    "3 anos"
+   ],
+   "mostrar": "Tres años"
+  },
+  {
+   "id": "2S13-F20",
+   "dif": "facil",
+   "ref": "2 S 13:39",
+   "pregunta": "¿A quién deseaba ver David, ya consolado acerca de Amnón?",
+   "explicacion": "Seguía lejos de él.",
+   "verificar": [
+    {
+     "ref": "13:39",
+     "contiene": [
+      "Y el rey David deseaba ver a Absalón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "absalon",
+    "a absalon",
+    "a su hijo absalon",
+    "su hijo absalon"
+   ],
+   "mostrar": "A Absalón"
+  },
+  {
+   "id": "2S13-D01",
+   "dif": "dificil",
+   "ref": "2 S 13:3",
+   "pregunta": "¿Qué hermano de David era el padre del amigo de Amnón?",
+   "explicacion": "El amigo de Amnón era, pues, sobrino de David.",
+   "verificar": [
+    {
+     "ref": "13:3",
+     "contiene": [
+      "hijo de Simea, hermano de David"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "simea"
+   ],
+   "mostrar": "Simea"
+  },
+  {
+   "id": "2S13-D02",
+   "dif": "dificil",
+   "ref": "2 S 13:3",
+   "pregunta": "¿Cómo era el amigo de Amnón, según el texto?",
+   "explicacion": "Él ideó lo que Amnón debía decir a su padre.",
+   "verificar": [
+    {
+     "ref": "13:3",
+     "contiene": [
+      "era hombre muy astuto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Muy astuto",
+    "Muy valiente",
+    "Muy piadoso",
+    "Muy rico"
+   ]
+  },
+  {
+   "id": "2S13-D03",
+   "dif": "dificil",
+   "ref": "2 S 13:4",
+   "pregunta": "¿Qué notó en Amnón su amigo al hablar con él?",
+   "explicacion": "Le preguntó la causa.",
+   "verificar": [
+    {
+     "ref": "13:4",
+     "contiene": [
+      "¿por qué de día en día vas enflaqueciendo así?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que iba enflaqueciendo",
+    "Que iba armado",
+    "Que no dormía",
+    "Que hablaba solo"
+   ]
+  },
+  {
+   "id": "2S13-D04",
+   "dif": "dificil",
+   "ref": "2 S 13:8",
+   "pregunta": "¿Qué tomó Tamar para amasar en casa de Amnón?",
+   "explicacion": "Preparó la comida delante de él.",
+   "verificar": [
+    {
+     "ref": "13:8",
+     "contiene": [
+      "y tomó harina, y amasó"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "harina",
+    "la harina"
+   ],
+   "mostrar": "Harina"
+  },
+  {
+   "id": "2S13-D05",
+   "dif": "dificil",
+   "ref": "2 S 13:9",
+   "pregunta": "¿Qué utensilio tomó Tamar para servir lo que había cocinado?",
+   "explicacion": "Estaba en casa de su hermano Amnón.",
+   "verificar": [
+    {
+     "ref": "13:9",
+     "contiene": [
+      "Tomó luego la sartén, y las sacó delante de él"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "la sarten",
+    "sarten",
+    "una sarten"
+   ],
+   "mostrar": "La sartén"
+  },
+  {
+   "id": "2S13-D06",
+   "dif": "dificil",
+   "ref": "2 S 13:12",
+   "pregunta": "¿Qué dijo Tamar a Amnón al negarse a lo que él quería?",
+   "explicacion": "Él no la quiso oír.",
+   "verificar": [
+    {
+     "ref": "13:12",
+     "contiene": [
+      "no se debe hacer así en Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que no se debía hacer así en Israel",
+    "Que Absalón la estaba esperando",
+    "Que su padre estaba en la puerta",
+    "Que los criados lo contarían al rey"
+   ]
+  },
+  {
+   "id": "2S13-D07",
+   "dif": "dificil",
+   "ref": "2 S 13:18",
+   "pregunta": "¿Quiénes vestían un traje como el que llevaba Tamar?",
+   "explicacion": "Ella lo rasgó después en señal de dolor.",
+   "verificar": [
+    {
+     "ref": "13:18",
+     "contiene": [
+      "traje que vestían las hijas vírgenes de los reyes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las hijas vírgenes de los reyes",
+    "Las mujeres de los sacerdotes",
+    "Las siervas de la casa real",
+    "Las viudas de los príncipes"
+   ]
+  },
+  {
+   "id": "2S13-D08",
+   "dif": "dificil",
+   "ref": "2 S 13:20",
+   "pregunta": "¿Qué aconsejó Absalón a Tamar al hablar con ella?",
+   "explicacion": "Le dijo que no se angustiara su corazón.",
+   "verificar": [
+    {
+     "ref": "13:20",
+     "contiene": [
+      "Pues calla ahora, hermana mía"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que callara",
+    "Que huyera",
+    "Que ayunara",
+    "Que volviera con Amnón"
+   ]
+  },
+  {
+   "id": "2S13-D09",
+   "dif": "dificil",
+   "ref": "2 S 13:20",
+   "pregunta": "¿Cómo se quedó Tamar después de hablar con su hermano Absalón?",
+   "explicacion": "Él había intentado calmarla.",
+   "verificar": [
+    {
+     "ref": "13:20",
+     "contiene": [
+      "Y se quedó Tamar desconsolada"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Desconsolada",
+    "Esperanzada",
+    "Enferma",
+    "Airada"
+   ]
+  },
+  {
+   "id": "2S13-D10",
+   "dif": "dificil",
+   "ref": "2 S 13:22",
+   "pregunta": "¿Qué habló Absalón con Amnón cuando supo lo de Tamar?",
+   "explicacion": "En su interior lo aborrecía.",
+   "verificar": [
+    {
+     "ref": "13:22",
+     "contiene": [
+      "Mas Absalón no habló con Amnón ni malo ni bueno"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ni malo ni bueno",
+    "Palabras de amenaza",
+    "Palabras de perdón",
+    "Sólo lo que mandó el rey"
+   ]
+  },
+  {
+   "id": "2S13-D11",
+   "dif": "dificil",
+   "ref": "2 S 13:23",
+   "pregunta": "¿En qué lugar, junto a Efraín, hizo Absalón su convite?",
+   "explicacion": "Allí trabajaban hombres suyos.",
+   "verificar": [
+    {
+     "ref": "13:23",
+     "contiene": [
+      "en Baal-hazor, que está junto a Efraín"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "baal hazor",
+    "en baal hazor",
+    "baalhazor",
+    "en baalhazor"
+   ],
+   "mostrar": "Baal-hazor"
+  },
+  {
+   "id": "2S13-D12",
+   "dif": "dificil",
+   "ref": "2 S 13:25",
+   "pregunta": "¿Qué razón dio David a Absalón para no ir todos con él?",
+   "explicacion": "Absalón porfió con él.",
+   "verificar": [
+    {
+     "ref": "13:25",
+     "contiene": [
+      "no vamos todos, para que no te seamos gravosos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No serle gravosos",
+    "No dejar sola la ciudad",
+    "No enojar a Amnón",
+    "No faltar al sacrificio"
+   ]
+  },
+  {
+   "id": "2S13-D13",
+   "dif": "dificil",
+   "ref": "2 S 13:25",
+   "pregunta": "¿Qué hizo David con Absalón, aunque no quiso ir con él?",
+   "explicacion": "Absalón había porfiado para que fuera.",
+   "verificar": [
+    {
+     "ref": "13:25",
+     "contiene": [
+      "no quiso ir, mas le bendijo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo bendijo",
+    "Lo reprendió",
+    "Le dio presentes",
+    "Lo acompañó hasta la puerta"
+   ]
+  },
+  {
+   "id": "2S13-D14",
+   "dif": "dificil",
+   "ref": "2 S 13:27",
+   "pregunta": "¿Por qué dejó David al fin que sus hijos fueran con Absalón?",
+   "explicacion": "Al principio había puesto reparos.",
+   "verificar": [
+    {
+     "ref": "13:27",
+     "contiene": [
+      "como Absalón le importunaba, dejó ir con él a Amnón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque Absalón le importunaba",
+    "Porque Amnón se lo pidió",
+    "Porque Natán se lo aconsejó",
+    "Porque Absalón le juró lealtad"
+   ]
+  },
+  {
+   "id": "2S13-D15",
+   "dif": "dificil",
+   "ref": "2 S 13:28",
+   "pregunta": "¿Por qué no debían temer los que iban a matar a Amnón, según Absalón?",
+   "explicacion": "Les pidió que se esforzaran y fueran valientes.",
+   "verificar": [
+    {
+     "ref": "13:28",
+     "contiene": [
+      "no temáis, pues yo os lo he mandado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque él se lo había mandado",
+    "Porque Amnón estaría solo",
+    "Porque David lo aprobaba",
+    "Porque nadie lo sabría"
+   ]
+  },
+  {
+   "id": "2S13-D16",
+   "dif": "dificil",
+   "ref": "2 S 13:31",
+   "pregunta": "¿Qué hizo David al oír el rumor, además de rasgar sus vestidos?",
+   "explicacion": "Sus criados también rasgaron sus vestidos.",
+   "verificar": [
+    {
+     "ref": "13:31",
+     "contiene": [
+      "rasgó sus vestidos, y se echó en tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se echó en tierra",
+    "Se cubrió de ceniza",
+    "Salió al camino",
+    "Rapó su cabeza"
+   ]
+  },
+  {
+   "id": "2S13-D17",
+   "dif": "dificil",
+   "ref": "2 S 13:32",
+   "pregunta": "¿Desde cuándo estaba determinada la muerte de Amnón, según se dijo a David?",
+   "explicacion": "Era por mandato de Absalón.",
+   "verificar": [
+    {
+     "ref": "13:32",
+     "contiene": [
+      "esto había sido determinado desde el día en que Amnón forzó a Tamar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Desde el día de la violencia contra Tamar",
+    "Desde el día en que David no quiso ir",
+    "Desde el día en que Amnón cayó en cama",
+    "Desde el día en que llegó Amnón al convite"
+   ]
+  },
+  {
+   "id": "2S13-D18",
+   "dif": "dificil",
+   "ref": "2 S 13:34",
+   "pregunta": "¿Quién vio que venía mucha gente por el camino después de la muerte de Amnón?",
+   "explicacion": "Alzó sus ojos y miró.",
+   "verificar": [
+    {
+     "ref": "13:34",
+     "contiene": [
+      "alzando sus ojos el joven que estaba de atalaya, miró"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El joven que estaba de atalaya",
+    "El portero de la casa del rey",
+    "El capitán de la guardia real",
+    "El criado que traía las nuevas"
+   ]
+  },
+  {
+   "id": "2S13-D19",
+   "dif": "dificil",
+   "ref": "2 S 13:34",
+   "pregunta": "¿De qué lado venía la mucha gente que se vio por el camino?",
+   "explicacion": "Eran los hijos del rey, que regresaban.",
+   "verificar": [
+    {
+     "ref": "13:34",
+     "contiene": [
+      "mucha gente que venía por el camino a sus espaldas, del lado del monte"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Del lado del monte",
+    "Del lado del mar",
+    "Del lado del desierto",
+    "Del lado del río"
+   ]
+  },
+  {
+   "id": "2S13-D20",
+   "dif": "dificil",
+   "ref": "2 S 13:37",
+   "pregunta": "¿Cómo se llamaba el rey con quien se fue Absalón al huir?",
+   "explicacion": "Gobernaba fuera de Israel.",
+   "verificar": [
+    {
+     "ref": "13:37",
+     "contiene": [
+      "Absalón huyó y se fue a Talmai"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "talmai",
+    "a talmai",
+    "con talmai",
+    "el rey talmai"
+   ],
+   "mostrar": "Talmai"
+  },
+  {
+   "id": "2S13-D21",
+   "dif": "dificil",
+   "ref": "2 S 13:37",
+   "pregunta": "¿De quién era hijo el rey con quien se fue Absalón al huir?",
+   "explicacion": "Absalón pasó años en su tierra.",
+   "verificar": [
+    {
+     "ref": "13:37",
+     "contiene": [
+      "hijo de Amiud, rey de Gesur"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Amiud",
+    "De Nahas",
+    "De Maoc",
+    "De Hiram"
+   ]
+  }
+ ]
+}

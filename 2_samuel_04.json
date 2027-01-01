@@ -1,0 +1,655 @@
+{
+ "libro": "2 Samuel",
+ "nivel": "2 Samuel 4",
+ "titulo": "Un crimen castigado",
+ "capitulos": [
+  4
+ ],
+ "preguntas": [
+  {
+   "id": "2S04-F01",
+   "dif": "facil",
+   "ref": "2 S 4:1",
+   "pregunta": "¿Qué se le debilitó a Is-boset al oír que Abner había sido muerto?",
+   "explicacion": "La noticia afectó también a todo el pueblo.",
+   "verificar": [
+    {
+     "ref": "4:1",
+     "contiene": [
+      "las manos se le debilitaron"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las manos",
+    "Las rodillas",
+    "Los ojos",
+    "Los pies"
+   ]
+  },
+  {
+   "id": "2S04-F02",
+   "dif": "facil",
+   "ref": "2 S 4:4",
+   "pregunta": "¿Cómo se llamaba el hijo de Jonatán, nieto de Saúl?",
+   "explicacion": "Era muy pequeño cuando murió su padre.",
+   "verificar": [
+    {
+     "ref": "4:4",
+     "contiene": [
+      "Su nombre era Mefi-boset"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "mefi boset",
+    "mefi boset",
+    "mefiboset"
+   ],
+   "mostrar": "Mefi-boset"
+  },
+  {
+   "id": "2S04-F03",
+   "dif": "facil",
+   "ref": "2 S 4:4",
+   "pregunta": "¿Cuántos años tenía el hijo de Jonatán cuando llegó la noticia de la muerte de su padre?",
+   "explicacion": "La misma noticia hablaba de su abuelo Saúl.",
+   "verificar": [
+    {
+     "ref": "4:4",
+     "contiene": [
+      "Tenía cinco años de edad cuando llegó de Jezreel la noticia"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "5",
+    "cinco",
+    "cinco anos",
+    "5 anos"
+   ],
+   "mostrar": "Cinco años"
+  },
+  {
+   "id": "2S04-F04",
+   "dif": "facil",
+   "ref": "2 S 4:4",
+   "pregunta": "¿Quién tomó al hijo pequeño de Jonatán y huyó con él?",
+   "explicacion": "Huía apresuradamente.",
+   "verificar": [
+    {
+     "ref": "4:4",
+     "contiene": [
+      "su nodriza le tomó y huyó"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su nodriza",
+    "Su madre",
+    "Su abuela",
+    "Su hermana"
+   ]
+  },
+  {
+   "id": "2S04-F05",
+   "dif": "facil",
+   "ref": "2 S 4:4",
+   "pregunta": "¿Qué le pasó al hijo pequeño de Jonatán mientras huían con él?",
+   "explicacion": "Ocurrió por la prisa de la huida.",
+   "verificar": [
+    {
+     "ref": "4:4",
+     "contiene": [
+      "se le cayó el niño y quedó cojo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se cayó y quedó cojo",
+    "Enfermó y quedó ciego",
+    "Se perdió en el camino",
+    "Fue herido con una espada"
+   ]
+  },
+  {
+   "id": "2S04-F06",
+   "dif": "facil",
+   "ref": "2 S 4:5",
+   "pregunta": "¿Qué estaba haciendo Is-boset cuando Recab y Baana entraron en su casa?",
+   "explicacion": "No pudo defenderse.",
+   "verificar": [
+    {
+     "ref": "4:5",
+     "contiene": [
+      "el cual estaba durmiendo la siesta en su cámara"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Durmiendo en su cámara",
+    "Comiendo con sus siervos",
+    "Orando en el terrado",
+    "Hablando con la portera"
+   ]
+  },
+  {
+   "id": "2S04-F07",
+   "dif": "facil",
+   "ref": "2 S 4:6",
+   "pregunta": "¿Qué le pasó a la portera de la casa de Is-boset antes de que entraran Recab y Baana?",
+   "explicacion": "Así pudieron introducirse los dos hermanos.",
+   "verificar": [
+    {
+     "ref": "4:6",
+     "contiene": [
+      "limpiando trigo, pero se durmió"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se durmió",
+    "Salió al campo",
+    "Fue atada",
+    "Huyó de la casa"
+   ]
+  },
+  {
+   "id": "2S04-F08",
+   "dif": "facil",
+   "ref": "2 S 4:8",
+   "pregunta": "¿En qué ciudad estaba David cuando Recab y Baana se presentaron ante él?",
+   "explicacion": "Los dos esperaban agradar al rey.",
+   "verificar": [
+    {
+     "ref": "4:8",
+     "contiene": [
+      "trajeron la cabeza de Is-boset a David en Hebrón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "hebron",
+    "en hebron"
+   ],
+   "mostrar": "Hebrón"
+  },
+  {
+   "id": "2S04-F09",
+   "dif": "facil",
+   "ref": "2 S 4:8",
+   "pregunta": "Según dijeron Recab y Baana a David, ¿qué procuraba hacer Is-boset?",
+   "explicacion": "Lo llamaron enemigo del rey.",
+   "verificar": [
+    {
+     "ref": "4:8",
+     "contiene": [
+      "tu enemigo, que procuraba matarte"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Matar a David",
+    "Huir a Egipto",
+    "Hacer pacto con David",
+    "Vengar a Abner"
+   ]
+  },
+  {
+   "id": "2S04-F10",
+   "dif": "facil",
+   "ref": "2 S 4:10",
+   "pregunta": "¿Qué se imaginaba traer el hombre que anunció a David la muerte de Saúl?",
+   "explicacion": "David recordó aquel caso ante Recab y Baana.",
+   "verificar": [
+    {
+     "ref": "4:10",
+     "contiene": [
+      "imaginándose que traía buenas nuevas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Buenas nuevas",
+    "Un rico presente",
+    "Un mensaje de paz",
+    "Palabra de Jehová"
+   ]
+  },
+  {
+   "id": "2S04-F11",
+   "dif": "facil",
+   "ref": "2 S 4:11",
+   "pregunta": "¿Cómo llamó David a Is-boset al responder a Recab y Baana?",
+   "explicacion": "David condenó que lo mataran en su propia casa.",
+   "verificar": [
+    {
+     "ref": "4:11",
+     "contiene": [
+      "mataron a un hombre justo en su casa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hombre justo",
+    "Hombre valiente",
+    "Hombre sabio",
+    "Hombre perverso"
+   ]
+  },
+  {
+   "id": "2S04-F12",
+   "dif": "facil",
+   "ref": "2 S 4:12",
+   "pregunta": "¿Qué les cortaron los servidores de David a Recab y Baana?",
+   "explicacion": "Cumplían una orden del rey.",
+   "verificar": [
+    {
+     "ref": "4:12",
+     "contiene": [
+      "les cortaron las manos y los pies"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las manos y los pies",
+    "Las orejas y la nariz",
+    "La barba y los vestidos",
+    "La lengua y los dedos"
+   ]
+  },
+  {
+   "id": "2S04-F13",
+   "dif": "facil",
+   "ref": "2 S 4:12",
+   "pregunta": "¿En el sepulcro de quién enterraron la cabeza de Is-boset?",
+   "explicacion": "David no dejó sin sepultura aquella cabeza.",
+   "verificar": [
+    {
+     "ref": "4:12",
+     "contiene": [
+      "la enterraron en el sepulcro de Abner"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "abner",
+    "de abner",
+    "en el de abner",
+    "en el sepulcro de abner",
+    "el de abner"
+   ],
+   "mostrar": "De Abner"
+  },
+  {
+   "id": "2S04-D01",
+   "dif": "dificil",
+   "ref": "2 S 4:1",
+   "pregunta": "¿Cómo quedó todo Israel cuando se supo que Abner había sido muerto?",
+   "explicacion": "También Is-boset perdió el ánimo.",
+   "verificar": [
+    {
+     "ref": "4:1",
+     "contiene": [
+      "fue atemorizado todo Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Atemorizado",
+    "Dividido",
+    "Airado",
+    "Aliviado"
+   ]
+  },
+  {
+   "id": "2S04-D02",
+   "dif": "dificil",
+   "ref": "2 S 4:2",
+   "pregunta": "¿Qué eran Recab y Baana al servicio de Is-boset?",
+   "explicacion": "Tenían gente armada a su mando.",
+   "verificar": [
+    {
+     "ref": "4:2",
+     "contiene": [
+      "dos hombres, capitanes de bandas de merodeadores"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Capitanes de bandas de merodeadores",
+    "Guardas de las puertas del palacio",
+    "Mensajeros entre las tribus",
+    "Encargados de los rebaños del rey"
+   ]
+  },
+  {
+   "id": "2S04-D03",
+   "dif": "dificil",
+   "ref": "2 S 4:2",
+   "pregunta": "¿Cómo se llamaba el padre de Recab y Baana?",
+   "explicacion": "Era beerotita.",
+   "verificar": [
+    {
+     "ref": "4:2",
+     "contiene": [
+      "Recab, hijos de Rimón beerotita"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "rimon"
+   ],
+   "mostrar": "Rimón"
+  },
+  {
+   "id": "2S04-D04",
+   "dif": "dificil",
+   "ref": "2 S 4:2",
+   "pregunta": "¿Con qué tribu era contada la ciudad de Beerot?",
+   "explicacion": "De allí venía la familia de Recab y Baana.",
+   "verificar": [
+    {
+     "ref": "4:2",
+     "contiene": [
+      "Beerot era también contado con Benjamín"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "benjamin",
+    "con benjamin",
+    "la de benjamin",
+    "tribu de benjamin",
+    "la tribu de benjamin",
+    "con la tribu de benjamin",
+    "con la de benjamin"
+   ],
+   "mostrar": "Con Benjamín"
+  },
+  {
+   "id": "2S04-D05",
+   "dif": "dificil",
+   "ref": "2 S 4:3",
+   "pregunta": "¿Adónde habían huido los beerotitas?",
+   "explicacion": "Seguían viviendo allí cuando se escribió el relato.",
+   "verificar": [
+    {
+     "ref": "4:3",
+     "contiene": [
+      "los beerotitas habían huido a Gitaim"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A Gitaim",
+    "A Gabaón",
+    "A Mahanaim",
+    "A Jabes de Galaad"
+   ]
+  },
+  {
+   "id": "2S04-D06",
+   "dif": "dificil",
+   "ref": "2 S 4:3",
+   "pregunta": "¿Como qué moraban los beerotitas en el lugar al que habían huido?",
+   "explicacion": "No estaban en su propia tierra.",
+   "verificar": [
+    {
+     "ref": "4:3",
+     "contiene": [
+      "moran allí como forasteros hasta hoy"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como forasteros",
+    "Como esclavos",
+    "Como sacerdotes",
+    "Como soldados"
+   ]
+  },
+  {
+   "id": "2S04-D07",
+   "dif": "dificil",
+   "ref": "2 S 4:4",
+   "pregunta": "¿De dónde llegó la noticia de la muerte de Saúl y de Jonatán?",
+   "explicacion": "Provocó la huida con el hijo de Jonatán.",
+   "verificar": [
+    {
+     "ref": "4:4",
+     "contiene": [
+      "llegó de Jezreel la noticia de la muerte de Saúl"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jezreel",
+    "de jezreel"
+   ],
+   "mostrar": "De Jezreel"
+  },
+  {
+   "id": "2S04-D08",
+   "dif": "dificil",
+   "ref": "2 S 4:5",
+   "pregunta": "¿En qué momento entraron Recab y Baana en casa de Is-boset?",
+   "explicacion": "La casa estaba tranquila a esa hora.",
+   "verificar": [
+    {
+     "ref": "4:5",
+     "contiene": [
+      "entraron en el mayor calor del día en casa de Is-boset"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el mayor calor del día",
+    "Antes de salir el sol",
+    "Al ponerse el sol",
+    "En mitad de la noche"
+   ]
+  },
+  {
+   "id": "2S04-D09",
+   "dif": "dificil",
+   "ref": "2 S 4:6",
+   "pregunta": "¿Qué había estado limpiando la portera de la casa de Is-boset?",
+   "explicacion": "Había dejado de vigilar la entrada.",
+   "verificar": [
+    {
+     "ref": "4:6",
+     "contiene": [
+      "la portera de la casa había estado limpiando trigo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "trigo",
+    "el trigo"
+   ],
+   "mostrar": "Trigo"
+  },
+  {
+   "id": "2S04-D10",
+   "dif": "dificil",
+   "ref": "2 S 4:7",
+   "pregunta": "¿Cuánto tiempo caminaron Recab y Baana después de matar a Is-boset?",
+   "explicacion": "Iban a presentarse ante David.",
+   "verificar": [
+    {
+     "ref": "4:7",
+     "contiene": [
+      "caminaron toda la noche"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Toda la noche",
+    "Tres días",
+    "Medio día",
+    "Una semana"
+   ]
+  },
+  {
+   "id": "2S04-D11",
+   "dif": "dificil",
+   "ref": "2 S 4:7",
+   "pregunta": "¿Por qué camino fueron Recab y Baana después de matar a Is-boset?",
+   "explicacion": "Se alejaban de la casa de Is-boset.",
+   "verificar": [
+    {
+     "ref": "4:7",
+     "contiene": [
+      "por el camino del Arabá"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "araba",
+    "el araba",
+    "del araba",
+    "el del araba",
+    "por el araba",
+    "por el del araba",
+    "camino del araba",
+    "el camino del araba",
+    "por el camino del araba"
+   ],
+   "mostrar": "El camino del Arabá"
+  },
+  {
+   "id": "2S04-D12",
+   "dif": "dificil",
+   "ref": "2 S 4:8",
+   "pregunta": "Según Recab y Baana, ¿de quién había vengado Jehová a David?",
+   "explicacion": "Presentaron su crimen como obra de Jehová.",
+   "verificar": [
+    {
+     "ref": "4:8",
+     "contiene": [
+      "Jehová ha vengado hoy a mi señor el rey, de Saúl y de su linaje"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Saúl y de su linaje",
+    "De Abner y de sus hombres",
+    "De los filisteos y sus reyes",
+    "De Joab y de su casa"
+   ]
+  },
+  {
+   "id": "2S04-D13",
+   "dif": "dificil",
+   "ref": "2 S 4:9",
+   "pregunta": "¿De qué dijo David que Jehová había redimido su alma?",
+   "explicacion": "Lo dijo al jurar por Jehová.",
+   "verificar": [
+    {
+     "ref": "4:9",
+     "contiene": [
+      "Jehová que ha redimido mi alma de toda angustia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De toda angustia",
+    "De toda mentira",
+    "De la pobreza",
+    "Del olvido"
+   ]
+  },
+  {
+   "id": "2S04-D14",
+   "dif": "dificil",
+   "ref": "2 S 4:10",
+   "pregunta": "¿En qué lugar mató David al que le anunció la muerte de Saúl?",
+   "explicacion": "Aquel hombre esperaba una reacción muy distinta.",
+   "verificar": [
+    {
+     "ref": "4:10",
+     "contiene": [
+      "le maté en Siclag en pago de la nueva"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "siclag",
+    "en siclag"
+   ],
+   "mostrar": "Siclag"
+  },
+  {
+   "id": "2S04-D15",
+   "dif": "dificil",
+   "ref": "2 S 4:11",
+   "pregunta": "¿Cómo llamó David a los que mataron a Is-boset?",
+   "explicacion": "Les demandó la sangre derramada.",
+   "verificar": [
+    {
+     "ref": "4:11",
+     "contiene": [
+      "a los malos hombres que mataron"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Malos hombres",
+    "Siervos inútiles",
+    "Hijos ingratos",
+    "Falsos profetas"
+   ]
+  },
+  {
+   "id": "2S04-D16",
+   "dif": "dificil",
+   "ref": "2 S 4:12",
+   "pregunta": "¿Dónde colgaron los servidores de David a Recab y Baana?",
+   "explicacion": "Fue después de darles muerte.",
+   "verificar": [
+    {
+     "ref": "4:12",
+     "contiene": [
+      "los colgaron sobre el estanque"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sobre el estanque",
+    "Sobre el muro",
+    "En una encina",
+    "En la puerta de la ciudad"
+   ]
+  }
+ ]
+}

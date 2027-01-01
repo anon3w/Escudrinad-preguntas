@@ -1,0 +1,510 @@
+{
+ "libro": "2 Samuel",
+ "nivel": "2 Samuel 9",
+ "titulo": "A la mesa del rey",
+ "capitulos": [
+  9
+ ],
+ "preguntas": [
+  {
+   "id": "2S09-F01",
+   "dif": "facil",
+   "ref": "2 S 9:1",
+   "pregunta": "¿Por amor de quién pregunta David si ha quedado alguno de la casa de Saúl?",
+   "explicacion": "Era hijo de Saúl.",
+   "verificar": [
+    {
+     "ref": "9:1",
+     "contiene": [
+      "a quien haga yo misericordia por amor de Jonatán"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jonatan",
+    "de jonatan",
+    "por jonatan",
+    "por amor de jonatan"
+   ],
+   "mostrar": "De Jonatán"
+  },
+  {
+   "id": "2S09-F02",
+   "dif": "facil",
+   "ref": "2 S 9:3",
+   "pregunta": "¿Qué quiere hacer David a quien haya quedado de la casa de Saúl?",
+   "explicacion": "La llama «misericordia de Dios».",
+   "verificar": [
+    {
+     "ref": "9:3",
+     "contiene": [
+      "a quien haga yo misericordia de Dios"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "misericordia",
+    "hacerle misericordia",
+    "hacer misericordia",
+    "misericordia de dios"
+   ],
+   "mostrar": "Misericordia"
+  },
+  {
+   "id": "2S09-F03",
+   "dif": "facil",
+   "ref": "2 S 9:2",
+   "pregunta": "¿Cómo se llamaba el siervo de la casa de Saúl que llamaron para que viniese a David?",
+   "explicacion": "El rey le preguntó por la familia de Saúl.",
+   "verificar": [
+    {
+     "ref": "9:2",
+     "contiene": [
+      "un siervo de la casa de Saúl, que se llamaba Siba"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "siba"
+   ],
+   "mostrar": "Siba"
+  },
+  {
+   "id": "2S09-F04",
+   "dif": "facil",
+   "ref": "2 S 9:6",
+   "pregunta": "¿Cómo se llamaba el nieto de Saúl que David hizo traer?",
+   "explicacion": "David lo llamó por su nombre al verlo.",
+   "verificar": [
+    {
+     "ref": "9:6",
+     "contiene": [
+      "vino Mefi-boset, hijo de Jonatán hijo de Saúl, a David"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "mefi boset",
+    "mefi boset",
+    "mefiboset"
+   ],
+   "mostrar": "Mefi-boset"
+  },
+  {
+   "id": "2S09-F05",
+   "dif": "facil",
+   "ref": "2 S 9:13",
+   "pregunta": "¿De qué estaba lisiado Mefi-boset?",
+   "explicacion": "Se cuenta al principio y al final del capítulo.",
+   "verificar": [
+    {
+     "ref": "9:13",
+     "contiene": [
+      "estaba lisiado de ambos pies"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De los pies",
+    "De las manos",
+    "De los ojos",
+    "De un brazo"
+   ]
+  },
+  {
+   "id": "2S09-F06",
+   "dif": "facil",
+   "ref": "2 S 9:6",
+   "pregunta": "¿Qué hizo Mefi-boset al llegar ante David?",
+   "explicacion": "Así mostró reverencia al rey.",
+   "verificar": [
+    {
+     "ref": "9:6",
+     "contiene": [
+      "se postró sobre su rostro e hizo reverencia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se postró sobre su rostro",
+    "Le entregó un presente",
+    "Le besó las manos",
+    "Rasgó sus vestidos"
+   ]
+  },
+  {
+   "id": "2S09-F07",
+   "dif": "facil",
+   "ref": "2 S 9:7",
+   "pregunta": "¿Qué le dice David a Mefi-boset que no tenga?",
+   "explicacion": "Enseguida le explica sus buenas intenciones.",
+   "verificar": [
+    {
+     "ref": "9:7",
+     "contiene": [
+      "No tengas temor, porque yo a la verdad haré contigo misericordia"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "temor",
+    "miedo"
+   ],
+   "mostrar": "Temor"
+  },
+  {
+   "id": "2S09-F08",
+   "dif": "facil",
+   "ref": "2 S 9:7",
+   "pregunta": "¿Qué promete David devolver a Mefi-boset?",
+   "explicacion": "Se las devuelve todas.",
+   "verificar": [
+    {
+     "ref": "9:7",
+     "contiene": [
+      "te devolveré todas las tierras de Saúl tu padre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las tierras de Saúl",
+    "La corona de Saúl",
+    "Las armas de Saúl",
+    "Los caballos de Saúl"
+   ]
+  },
+  {
+   "id": "2S09-F09",
+   "dif": "facil",
+   "ref": "2 S 9:7",
+   "pregunta": "¿Dónde comería siempre Mefi-boset?",
+   "explicacion": "El rey lo repite varias veces.",
+   "verificar": [
+    {
+     "ref": "9:7",
+     "contiene": [
+      "tú comerás siempre a mi mesa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A la mesa de David",
+    "A la puerta del palacio",
+    "En la casa de Siba",
+    "En la casa de su padre"
+   ]
+  },
+  {
+   "id": "2S09-F10",
+   "dif": "facil",
+   "ref": "2 S 9:11",
+   "pregunta": "¿Qué respondió Siba a las órdenes del rey?",
+   "explicacion": "No puso ninguna objeción.",
+   "verificar": [
+    {
+     "ref": "9:11",
+     "contiene": [
+      "Conforme a todo lo que ha mandado mi señor el rey a su siervo, así lo hará tu siervo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que haría todo lo mandado",
+    "Que necesitaba más siervos",
+    "Que era demasiado anciano",
+    "Que lo haría al año siguiente"
+   ]
+  },
+  {
+   "id": "2S09-F11",
+   "dif": "facil",
+   "ref": "2 S 9:12",
+   "pregunta": "¿Cómo se llamaba el hijo pequeño de Mefi-boset?",
+   "explicacion": "Es el único hijo suyo que se nombra aquí.",
+   "verificar": [
+    {
+     "ref": "9:12",
+     "contiene": [
+      "tenía Mefi-boset un hijo pequeño, que se llamaba Micaía"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "micaia"
+   ],
+   "mostrar": "Micaía"
+  },
+  {
+   "id": "2S09-F12",
+   "dif": "facil",
+   "ref": "2 S 9:12",
+   "pregunta": "¿De quién eran siervos todos los de la casa de Siba?",
+   "explicacion": "Era toda la familia.",
+   "verificar": [
+    {
+     "ref": "9:12",
+     "contiene": [
+      "toda la familia de la casa de Siba eran siervos de Mefi-boset"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Mefi-boset",
+    "De Joab",
+    "De Absalón",
+    "De Abiatar"
+   ]
+  },
+  {
+   "id": "2S09-F13",
+   "dif": "facil",
+   "ref": "2 S 9:13",
+   "pregunta": "¿En qué ciudad moraba Mefi-boset después de presentarse ante David?",
+   "explicacion": "Así estaba cerca del rey.",
+   "verificar": [
+    {
+     "ref": "9:13",
+     "contiene": [
+      "moraba Mefi-boset en Jerusalén"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jerusalen",
+    "en jerusalen"
+   ],
+   "mostrar": "En Jerusalén"
+  },
+  {
+   "id": "2S09-D01",
+   "dif": "dificil",
+   "ref": "2 S 9:4",
+   "pregunta": "¿En casa de quién estaba Mefi-boset cuando David preguntó por él?",
+   "explicacion": "David envió a traerlo de allí.",
+   "verificar": [
+    {
+     "ref": "9:4",
+     "contiene": [
+      "está en casa de Maquir hijo de Amiel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En casa de Maquir",
+    "En casa de Abiatar",
+    "En casa de Joab",
+    "En casa de Barzilai"
+   ]
+  },
+  {
+   "id": "2S09-D02",
+   "dif": "dificil",
+   "ref": "2 S 9:4",
+   "pregunta": "¿De quién era hijo Maquir?",
+   "explicacion": "Siba dio este dato al rey.",
+   "verificar": [
+    {
+     "ref": "9:4",
+     "contiene": [
+      "en casa de Maquir hijo de Amiel"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "amiel",
+    "de amiel"
+   ],
+   "mostrar": "De Amiel"
+  },
+  {
+   "id": "2S09-D03",
+   "dif": "dificil",
+   "ref": "2 S 9:5",
+   "pregunta": "¿De qué lugar hizo traer David al hijo lisiado de Jonatán?",
+   "explicacion": "Siba le había dicho dónde encontrarlo.",
+   "verificar": [
+    {
+     "ref": "9:5",
+     "contiene": [
+      "le trajo de la casa de Maquir hijo de Amiel, de Lodebar"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "lodebar",
+    "de lodebar"
+   ],
+   "mostrar": "De Lodebar"
+  },
+  {
+   "id": "2S09-D04",
+   "dif": "dificil",
+   "ref": "2 S 9:6",
+   "pregunta": "¿Qué respondió Mefi-boset cuando David lo llamó por su nombre?",
+   "explicacion": "Habla con humildad ante el rey.",
+   "verificar": [
+    {
+     "ref": "9:6",
+     "contiene": [
+      "Y dijo David: Mefi-boset. Y él respondió: He aquí tu siervo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "«He aquí tu siervo»",
+    "«Habla, señor mío»",
+    "«¿Quién me llama?»",
+    "«Viva el rey»"
+   ]
+  },
+  {
+   "id": "2S09-D05",
+   "dif": "dificil",
+   "ref": "2 S 9:8",
+   "pregunta": "¿Con qué se compara Mefi-boset al hablar con David?",
+   "explicacion": "Se extraña de que el rey se fije en él.",
+   "verificar": [
+    {
+     "ref": "9:8",
+     "contiene": [
+      "para que mires a un perro muerto como yo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con un perro muerto",
+    "Con una oveja perdida",
+    "Con una caña quebrada",
+    "Con un vaso roto"
+   ]
+  },
+  {
+   "id": "2S09-D06",
+   "dif": "dificil",
+   "ref": "2 S 9:9",
+   "pregunta": "¿Cómo llama David a Mefi-boset al hablar con Siba?",
+   "explicacion": "Siba había servido a la casa de Saúl.",
+   "verificar": [
+    {
+     "ref": "9:9",
+     "contiene": [
+      "yo lo he dado al hijo de tu señor"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El hijo de tu señor",
+    "El siervo de tu casa",
+    "El menor de tus hermanos",
+    "El príncipe de Israel"
+   ]
+  },
+  {
+   "id": "2S09-D07",
+   "dif": "dificil",
+   "ref": "2 S 9:10",
+   "pregunta": "¿Para qué debía Siba almacenar los frutos?",
+   "explicacion": "Es un encargo directo del rey.",
+   "verificar": [
+    {
+     "ref": "9:10",
+     "contiene": [
+      "almacenarás los frutos, para que el hijo de tu señor tenga pan para comer"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para que Mefi-boset tuviera pan",
+    "Para pagar tributo al rey",
+    "Para venderlos en la ciudad",
+    "Para alimentar al ejército"
+   ]
+  },
+  {
+   "id": "2S09-D08",
+   "dif": "dificil",
+   "ref": "2 S 9:10",
+   "pregunta": "¿Cuántos hijos tenía Siba?",
+   "explicacion": "Su familia era numerosa.",
+   "verificar": [
+    {
+     "ref": "9:10",
+     "contiene": [
+      "tenía Siba quince hijos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "quince",
+    "15",
+    "quince hijos"
+   ],
+   "mostrar": "Quince"
+  },
+  {
+   "id": "2S09-D09",
+   "dif": "dificil",
+   "ref": "2 S 9:10",
+   "pregunta": "¿Cuántos siervos tenía Siba?",
+   "explicacion": "Eran más que sus hijos.",
+   "verificar": [
+    {
+     "ref": "9:10",
+     "contiene": [
+      "quince hijos y veinte siervos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "veinte",
+    "20",
+    "veinte siervos"
+   ],
+   "mostrar": "Veinte"
+  },
+  {
+   "id": "2S09-D10",
+   "dif": "dificil",
+   "ref": "2 S 9:11",
+   "pregunta": "¿Como quién comería Mefi-boset, según dijo el rey?",
+   "explicacion": "David le da un trato familiar.",
+   "verificar": [
+    {
+     "ref": "9:11",
+     "contiene": [
+      "comerá a mi mesa, como uno de los hijos del rey"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como uno de los hijos del rey",
+    "Como uno de los siervos del rey",
+    "Como uno de los valientes del rey",
+    "Como uno de los sacerdotes"
+   ]
+  }
+ ]
+}

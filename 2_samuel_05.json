@@ -1,0 +1,840 @@
+{
+ "libro": "2 Samuel",
+ "nivel": "2 Samuel 5",
+ "titulo": "David afirma su reino",
+ "capitulos": [
+  5
+ ],
+ "preguntas": [
+  {
+   "id": "2S05-F01",
+   "dif": "facil",
+   "ref": "2 S 5:1",
+   "pregunta": "¿Qué dijeron las tribus de Israel que eran de David?",
+   "explicacion": "Así expresaron su parentesco con él.",
+   "verificar": [
+    {
+     "ref": "5:1",
+     "contiene": [
+      "hueso tuyo y carne tuya somos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hueso y carne suya",
+    "Siervos y esclavos suyos",
+    "Ovejas de su redil",
+    "Huéspedes de su casa"
+   ]
+  },
+  {
+   "id": "2S05-F02",
+   "dif": "facil",
+   "ref": "2 S 5:2",
+   "pregunta": "Según las tribus de Israel, ¿qué hacía David cuando Saúl reinaba?",
+   "explicacion": "También lo volvía a traer.",
+   "verificar": [
+    {
+     "ref": "5:2",
+     "contiene": [
+      "eras tú quien sacabas a Israel a la guerra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sacaba a Israel a la guerra",
+    "Juzgaba los pleitos del pueblo",
+    "Guardaba los tesoros del rey",
+    "Enseñaba la ley a las tribus"
+   ]
+  },
+  {
+   "id": "2S05-F03",
+   "dif": "facil",
+   "ref": "2 S 5:3",
+   "pregunta": "¿En qué ciudad ungieron los ancianos de Israel a David por rey sobre Israel?",
+   "explicacion": "Todos los ancianos acudieron allí.",
+   "verificar": [
+    {
+     "ref": "5:3",
+     "contiene": [
+      "David hizo pacto con ellos en Hebrón delante de Jehová; y ungieron a David"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "hebron",
+    "en hebron"
+   ],
+   "mostrar": "Hebrón"
+  },
+  {
+   "id": "2S05-F04",
+   "dif": "facil",
+   "ref": "2 S 5:4",
+   "pregunta": "¿Cuántos años tenía David cuando comenzó a reinar?",
+   "explicacion": "Le esperaba un largo reinado.",
+   "verificar": [
+    {
+     "ref": "5:4",
+     "contiene": [
+      "Era David de treinta años cuando comenzó a reinar"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "30",
+    "treinta",
+    "treinta anos",
+    "30 anos"
+   ],
+   "mostrar": "Treinta años"
+  },
+  {
+   "id": "2S05-F05",
+   "dif": "facil",
+   "ref": "2 S 5:4",
+   "pregunta": "¿Cuántos años reinó David en total?",
+   "explicacion": "Se cuentan juntas las dos etapas de su reinado.",
+   "verificar": [
+    {
+     "ref": "5:4",
+     "contiene": [
+      "y reinó cuarenta años"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "40",
+    "cuarenta",
+    "cuarenta anos",
+    "40 anos"
+   ],
+   "mostrar": "Cuarenta años"
+  },
+  {
+   "id": "2S05-F06",
+   "dif": "facil",
+   "ref": "2 S 5:6",
+   "pregunta": "¿Qué pueblo moraba en Jerusalén cuando David marchó contra ella?",
+   "explicacion": "Creían que David no podría entrar.",
+   "verificar": [
+    {
+     "ref": "5:6",
+     "contiene": [
+      "a Jerusalén contra los jebuseos que moraban en aquella tierra"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jebuseos",
+    "los jebuseos",
+    "jebuseo",
+    "el jebuseo"
+   ],
+   "mostrar": "Los jebuseos"
+  },
+  {
+   "id": "2S05-F07",
+   "dif": "facil",
+   "ref": "2 S 5:6",
+   "pregunta": "Según los habitantes de Jerusalén, ¿quiénes bastarían para echar a David?",
+   "explicacion": "Se sentían seguros en su ciudad.",
+   "verificar": [
+    {
+     "ref": "5:6",
+     "contiene": [
+      "aun los ciegos y los cojos te echarán"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los ciegos y los cojos",
+    "Las mujeres y los niños",
+    "Los ancianos y los viudos",
+    "Los pastores y los labradores"
+   ]
+  },
+  {
+   "id": "2S05-F08",
+   "dif": "facil",
+   "ref": "2 S 5:7",
+   "pregunta": "¿Qué fortaleza tomó David en Jerusalén?",
+   "explicacion": "La tomó pese a las burlas de sus defensores.",
+   "verificar": [
+    {
+     "ref": "5:7",
+     "contiene": [
+      "David tomó la fortaleza de Sion"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sion",
+    "la de sion",
+    "de sion",
+    "fortaleza de sion",
+    "la fortaleza de sion"
+   ],
+   "mostrar": "La fortaleza de Sion"
+  },
+  {
+   "id": "2S05-F09",
+   "dif": "facil",
+   "ref": "2 S 5:9",
+   "pregunta": "¿Qué nombre puso David a la fortaleza en la que moró?",
+   "explicacion": "También edificó alrededor.",
+   "verificar": [
+    {
+     "ref": "5:9",
+     "contiene": [
+      "le puso por nombre la Ciudad de David"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ciudad de david",
+    "la ciudad de david"
+   ],
+   "mostrar": "Ciudad de David"
+  },
+  {
+   "id": "2S05-F10",
+   "dif": "facil",
+   "ref": "2 S 5:10",
+   "pregunta": "¿Quién estaba con David mientras se iba engrandeciendo?",
+   "explicacion": "David iba adelantando cada vez más.",
+   "verificar": [
+    {
+     "ref": "5:10",
+     "contiene": [
+      "Jehová Dios de los ejércitos estaba con él"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jehova",
+    "dios",
+    "jehova dios",
+    "el senor",
+    "jehova dios de los ejercitos",
+    "jehova de los ejercitos",
+    "dios de los ejercitos"
+   ],
+   "mostrar": "Jehová Dios de los ejércitos"
+  },
+  {
+   "id": "2S05-F11",
+   "dif": "facil",
+   "ref": "2 S 5:11",
+   "pregunta": "¿Cómo se llamaba el rey que envió embajadores a David?",
+   "explicacion": "También le mandó materiales y artesanos.",
+   "verificar": [
+    {
+     "ref": "5:11",
+     "contiene": [
+      "Hiram rey de Tiro envió embajadores a David"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "hiram",
+    "rey hiram",
+    "el rey hiram"
+   ],
+   "mostrar": "Hiram"
+  },
+  {
+   "id": "2S05-F12",
+   "dif": "facil",
+   "ref": "2 S 5:11",
+   "pregunta": "¿Qué edificaron los carpinteros que un rey extranjero envió a David?",
+   "explicacion": "Trabajaron con materiales llegados de fuera.",
+   "verificar": [
+    {
+     "ref": "5:11",
+     "contiene": [
+      "los cuales edificaron la casa de David"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su casa",
+    "El templo",
+    "Un altar",
+    "Una torre"
+   ]
+  },
+  {
+   "id": "2S05-F13",
+   "dif": "facil",
+   "ref": "2 S 5:12",
+   "pregunta": "¿Qué entendió David que Jehová había hecho con él?",
+   "explicacion": "David vio la mano de Jehová en su reino.",
+   "verificar": [
+    {
+     "ref": "5:12",
+     "contiene": [
+      "entendió David que Jehová le había confirmado por rey sobre Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Confirmarlo por rey sobre Israel",
+    "Librarlo de toda enfermedad",
+    "Perdonarle todas sus deudas",
+    "Nombrarlo juez de las naciones"
+   ]
+  },
+  {
+   "id": "2S05-F14",
+   "dif": "facil",
+   "ref": "2 S 5:14",
+   "pregunta": "¿Cuál de estos hijos le nació a David en Jerusalén?",
+   "explicacion": "Está en una lista de once nombres.",
+   "verificar": [
+    {
+     "ref": "5:14",
+     "contiene": [
+      "Samúa, Sobab, Natán, Salomón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Salomón",
+    "Amnón",
+    "Absalón",
+    "Adonías"
+   ]
+  },
+  {
+   "id": "2S05-F15",
+   "dif": "facil",
+   "ref": "2 S 5:19",
+   "pregunta": "¿Qué hizo David antes de ir a la primera batalla contra los filisteos?",
+   "explicacion": "Quería saber si debía ir contra ellos.",
+   "verificar": [
+    {
+     "ref": "5:19",
+     "contiene": [
+      "Entonces consultó David a Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Consultó a Jehová",
+    "Envió espías",
+    "Ofreció holocaustos",
+    "Reunió a los ancianos"
+   ]
+  },
+  {
+   "id": "2S05-F16",
+   "dif": "facil",
+   "ref": "2 S 5:18",
+   "pregunta": "¿En qué valle se extendieron los filisteos las dos veces que subieron contra David?",
+   "explicacion": "Volvieron al mismo sitio tras ser vencidos.",
+   "verificar": [
+    {
+     "ref": "5:18",
+     "contiene": [
+      "se extendieron por el valle de Refaim"
+     ]
+    },
+    {
+     "ref": "5:22",
+     "contiene": [
+      "se extendieron en el valle de Refaim"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el de Refaim",
+    "En el de Ela",
+    "En el de Jezreel",
+    "En el de Sidim"
+   ]
+  },
+  {
+   "id": "2S05-F17",
+   "dif": "facil",
+   "ref": "2 S 5:21",
+   "pregunta": "¿Qué dejaron los filisteos en el lugar de la primera batalla?",
+   "explicacion": "Quedaron en poder de David y sus hombres.",
+   "verificar": [
+    {
+     "ref": "5:21",
+     "contiene": [
+      "dejaron allí sus ídolos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sus ídolos",
+    "Sus carros",
+    "Sus tiendas",
+    "Sus escudos"
+   ]
+  },
+  {
+   "id": "2S05-F18",
+   "dif": "facil",
+   "ref": "2 S 5:23",
+   "pregunta": "En la segunda batalla contra los filisteos, ¿qué mandó Jehová a David en lugar de subir?",
+   "explicacion": "Esta vez la instrucción fue distinta.",
+   "verificar": [
+    {
+     "ref": "5:23",
+     "contiene": [
+      "No subas, sino rodéalos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que los rodeara",
+    "Que los esperara",
+    "Que les pidiera paz",
+    "Que huyera de ellos"
+   ]
+  },
+  {
+   "id": "2S05-F19",
+   "dif": "facil",
+   "ref": "2 S 5:24",
+   "pregunta": "En la segunda batalla contra los filisteos, ¿qué debía oír David antes de moverse?",
+   "explicacion": "Era la señal acordada por Jehová.",
+   "verificar": [
+    {
+     "ref": "5:24",
+     "contiene": [
+      "cuando oigas ruido como de marcha"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ruido como de marcha",
+    "Toques de trompeta",
+    "Una voz desde el cielo",
+    "Gritos de los filisteos"
+   ]
+  },
+  {
+   "id": "2S05-D01",
+   "dif": "dificil",
+   "ref": "2 S 5:2",
+   "pregunta": "¿Qué haría David con el pueblo de Israel, según la palabra de Jehová que recuerdan las tribus?",
+   "explicacion": "Es una imagen tomada del trabajo del pastor.",
+   "verificar": [
+    {
+     "ref": "5:2",
+     "contiene": [
+      "Tú apacentarás a mi pueblo Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Apacentarlo",
+    "Contarlo",
+    "Repartirlo",
+    "Castigarlo"
+   ]
+  },
+  {
+   "id": "2S05-D02",
+   "dif": "dificil",
+   "ref": "2 S 5:2",
+   "pregunta": "¿Qué sería David sobre Israel, según la palabra de Jehová que recuerdan las tribus?",
+   "explicacion": "Las tribus conocían esa palabra de Jehová.",
+   "verificar": [
+    {
+     "ref": "5:2",
+     "contiene": [
+      "tú serás príncipe sobre Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Príncipe",
+    "Sacerdote",
+    "Juez",
+    "Profeta"
+   ]
+  },
+  {
+   "id": "2S05-D03",
+   "dif": "dificil",
+   "ref": "2 S 5:3",
+   "pregunta": "¿Qué hizo David con los ancianos de Israel delante de Jehová, antes de ser ungido?",
+   "explicacion": "Representaban a todo Israel.",
+   "verificar": [
+    {
+     "ref": "5:3",
+     "contiene": [
+      "el rey David hizo pacto con ellos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "pacto",
+    "un pacto",
+    "hizo pacto",
+    "hizo un pacto",
+    "hacer pacto"
+   ],
+   "mostrar": "Hizo pacto"
+  },
+  {
+   "id": "2S05-D04",
+   "dif": "dificil",
+   "ref": "2 S 5:5",
+   "pregunta": "¿Cuántos años reinó David en Jerusalén?",
+   "explicacion": "Allí reinó sobre todo Israel y Judá.",
+   "verificar": [
+    {
+     "ref": "5:5",
+     "contiene": [
+      "en Jerusalén reinó treinta y tres años"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "33",
+    "treinta y tres",
+    "treinta y tres anos",
+    "33 anos"
+   ],
+   "mostrar": "Treinta y tres años"
+  },
+  {
+   "id": "2S05-D05",
+   "dif": "dificil",
+   "ref": "2 S 5:8",
+   "pregunta": "¿Por dónde dijo David que debía subir quien atacara a los defensores de Jerusalén?",
+   "explicacion": "Dio la orden el día del ataque.",
+   "verificar": [
+    {
+     "ref": "5:8",
+     "contiene": [
+      "suba por el canal"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "canal",
+    "el canal",
+    "por el canal"
+   ],
+   "mostrar": "Por el canal"
+  },
+  {
+   "id": "2S05-D06",
+   "dif": "dificil",
+   "ref": "2 S 5:9",
+   "pregunta": "¿Desde qué lugar edificó David alrededor, hacia adentro?",
+   "explicacion": "Amplió el sitio donde moraba.",
+   "verificar": [
+    {
+     "ref": "5:9",
+     "contiene": [
+      "edificó alrededor desde Milo hacia adentro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Desde Milo",
+    "Desde Gabaón",
+    "Desde Siloé",
+    "Desde Ofel"
+   ]
+  },
+  {
+   "id": "2S05-D07",
+   "dif": "dificil",
+   "ref": "2 S 5:11",
+   "pregunta": "¿De qué ciudad era rey el que envió carpinteros a David?",
+   "explicacion": "Mantuvo trato amistoso con David.",
+   "verificar": [
+    {
+     "ref": "5:11",
+     "contiene": [
+      "rey de Tiro envió embajadores a David"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tiro",
+    "de tiro"
+   ],
+   "mostrar": "De Tiro"
+  },
+  {
+   "id": "2S05-D08",
+   "dif": "dificil",
+   "ref": "2 S 5:11",
+   "pregunta": "¿Qué madera recibió David de un rey extranjero?",
+   "explicacion": "Llegó junto con los que sabían trabajarla.",
+   "verificar": [
+    {
+     "ref": "5:11",
+     "contiene": [
+      "envió embajadores a David, y madera de cedro"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cedro",
+    "de cedro",
+    "madera de cedro",
+    "el cedro"
+   ],
+   "mostrar": "De cedro"
+  },
+  {
+   "id": "2S05-D09",
+   "dif": "dificil",
+   "ref": "2 S 5:11",
+   "pregunta": "¿Qué artesanos envió un rey extranjero a David, además de carpinteros?",
+   "explicacion": "Trabajaron en los muros.",
+   "verificar": [
+    {
+     "ref": "5:11",
+     "contiene": [
+      "carpinteros, y canteros para los muros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Canteros",
+    "Herreros",
+    "Alfareros",
+    "Tejedores"
+   ]
+  },
+  {
+   "id": "2S05-D10",
+   "dif": "dificil",
+   "ref": "2 S 5:12",
+   "pregunta": "¿Por amor de quién había engrandecido Jehová el reino de David?",
+   "explicacion": "David mismo lo entendió así.",
+   "verificar": [
+    {
+     "ref": "5:12",
+     "contiene": [
+      "había engrandecido su reino por amor de su pueblo Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De su pueblo Israel",
+    "De los ancianos de Judá",
+    "De los hijos de David",
+    "De la casa de Saúl"
+   ]
+  },
+  {
+   "id": "2S05-D11",
+   "dif": "dificil",
+   "ref": "2 S 5:17",
+   "pregunta": "¿Adónde descendió David al oír que los filisteos subían a buscarlo?",
+   "explicacion": "Los filisteos sabían que ya era rey.",
+   "verificar": [
+    {
+     "ref": "5:17",
+     "contiene": [
+      "cuando David lo oyó, descendió a la fortaleza"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A la fortaleza",
+    "Al desierto",
+    "Al río Jordán",
+    "A la casa de Saúl"
+   ]
+  },
+  {
+   "id": "2S05-D12",
+   "dif": "dificil",
+   "ref": "2 S 5:19",
+   "pregunta": "¿Qué aseguró Jehová a David antes de la primera batalla contra los filisteos?",
+   "explicacion": "David había preguntado precisamente eso.",
+   "verificar": [
+    {
+     "ref": "5:19",
+     "contiene": [
+      "ciertamente entregaré a los filisteos en tu mano"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que los entregaría en su mano",
+    "Que huirían a Egipto",
+    "Que le servirían siempre",
+    "Que morirían de peste"
+   ]
+  },
+  {
+   "id": "2S05-D13",
+   "dif": "dificil",
+   "ref": "2 S 5:20",
+   "pregunta": "¿Cómo llamó David al lugar donde venció a los filisteos en la primera batalla?",
+   "explicacion": "El nombre recuerda cómo fueron quebrantados.",
+   "verificar": [
+    {
+     "ref": "5:20",
+     "contiene": [
+      "llamó el nombre de aquel lugar Baal-perazim"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "baal perazim",
+    "baal perazim",
+    "baalperazim"
+   ],
+   "mostrar": "Baal-perazim"
+  },
+  {
+   "id": "2S05-D14",
+   "dif": "dificil",
+   "ref": "2 S 5:20",
+   "pregunta": "¿Como qué quebrantó Jehová a los enemigos de David en la primera batalla contra los filisteos?",
+   "explicacion": "Son palabras de David tras la victoria.",
+   "verificar": [
+    {
+     "ref": "5:20",
+     "contiene": [
+      "Quebrantó Jehová a mis enemigos delante de mí, como corriente impetuosa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como corriente impetuosa",
+    "Como fuego consumidor",
+    "Como viento del desierto",
+    "Como vaso de alfarero"
+   ]
+  },
+  {
+   "id": "2S05-D15",
+   "dif": "dificil",
+   "ref": "2 S 5:21",
+   "pregunta": "¿Qué hicieron David y sus hombres con lo que los filisteos abandonaron en la primera batalla?",
+   "explicacion": "No se lo quedaron como botín.",
+   "verificar": [
+    {
+     "ref": "5:21",
+     "contiene": [
+      "David y sus hombres los quemaron"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo quemaron",
+    "Lo enterraron",
+    "Lo vendieron",
+    "Lo repartieron"
+   ]
+  },
+  {
+   "id": "2S05-D16",
+   "dif": "dificil",
+   "ref": "2 S 5:23",
+   "pregunta": "¿Enfrente de qué árboles debía llegar David en la segunda batalla contra los filisteos?",
+   "explicacion": "Así se lo indicó Jehová.",
+   "verificar": [
+    {
+     "ref": "5:23",
+     "contiene": [
+      "vendrás a ellos enfrente de las balsameras"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "balsameras",
+    "las balsameras",
+    "de las balsameras"
+   ],
+   "mostrar": "Las balsameras"
+  },
+  {
+   "id": "2S05-D17",
+   "dif": "dificil",
+   "ref": "2 S 5:24",
+   "pregunta": "¿Para qué saldría Jehová delante de David en la segunda batalla contra los filisteos?",
+   "explicacion": "David debía esperar la señal.",
+   "verificar": [
+    {
+     "ref": "5:24",
+     "contiene": [
+      "Jehová saldrá delante de ti a herir el campamento de los filisteos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para herir su campamento",
+    "Para abrirles el río",
+    "Para cerrar el valle",
+    "Para hablar con sus reyes"
+   ]
+  },
+  {
+   "id": "2S05-D18",
+   "dif": "dificil",
+   "ref": "2 S 5:25",
+   "pregunta": "En la segunda batalla, David hirió a los filisteos desde Geba. ¿Hasta dónde llegó?",
+   "explicacion": "David hizo lo que Jehová le había mandado.",
+   "verificar": [
+    {
+     "ref": "5:25",
+     "contiene": [
+      "desde Geba hasta llegar a Gezer"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "gezer",
+    "hasta gezer",
+    "a gezer"
+   ],
+   "mostrar": "Hasta Gezer"
+  }
+ ]
+}
