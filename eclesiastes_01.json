@@ -1,0 +1,475 @@
+{
+ "libro": "Eclesiastés",
+ "nivel": "Eclesiastés 1",
+ "titulo": "Palabras del Predicador",
+ "capitulos": [
+  1
+ ],
+ "preguntas": [
+  {
+   "id": "EC01-F01",
+   "dif": "facil",
+   "ref": "Ec 1:1",
+   "pregunta": "¿De quién es hijo el Predicador, según el comienzo de Eclesiastés?",
+   "explicacion": "Así se presenta al abrir el libro.",
+   "verificar": [
+    {
+     "ref": "1:1",
+     "contiene": [
+      "Palabras del Predicador, hijo de David"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "david",
+    "de david",
+    "el rey david",
+    "del rey david"
+   ],
+   "mostrar": "David"
+  },
+  {
+   "id": "EC01-F02",
+   "dif": "facil",
+   "ref": "Ec 1:2",
+   "pregunta": "En Eclesiastés, ¿qué dice el Predicador que es todo?",
+   "explicacion": "Lo dice nada más empezar.",
+   "verificar": [
+    {
+     "ref": "1:2",
+     "contiene": [
+      "vanidad de vanidades, todo es vanidad"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "vanidad",
+    "es vanidad",
+    "vanidad de vanidades"
+   ],
+   "mostrar": "Vanidad"
+  },
+  {
+   "id": "EC01-F03",
+   "dif": "facil",
+   "ref": "Ec 1:4",
+   "pregunta": "Según el Predicador, ¿qué permanece siempre mientras las generaciones van y vienen?",
+   "explicacion": "Una generación va y otra viene.",
+   "verificar": [
+    {
+     "ref": "1:4",
+     "contiene": [
+      "mas la tierra siempre permanece"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La tierra",
+    "El mar",
+    "El sol",
+    "El cielo"
+   ]
+  },
+  {
+   "id": "EC01-F04",
+   "dif": "facil",
+   "ref": "Ec 1:5",
+   "pregunta": "En Eclesiastés, ¿adónde se apresura a volver el sol después de ponerse?",
+   "explicacion": "El sol sale, se pone y vuelve.",
+   "verificar": [
+    {
+     "ref": "1:5",
+     "contiene": [
+      "se apresura a volver al lugar de donde se levanta"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al lugar de donde se levanta",
+    "Al monte donde se oculta",
+    "A la tienda donde reposa",
+    "Al extremo norte de la tierra"
+   ]
+  },
+  {
+   "id": "EC01-F05",
+   "dif": "facil",
+   "ref": "Ec 1:7",
+   "pregunta": "Según el Predicador, ¿qué ocurre con el mar, aunque todos los ríos van a él?",
+   "explicacion": "Los ríos vuelven luego a correr.",
+   "verificar": [
+    {
+     "ref": "1:7",
+     "contiene": [
+      "Los ríos todos van al mar, y el mar no se llena"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No se llena",
+    "Se desborda",
+    "Se enturbia",
+    "No se calma"
+   ]
+  },
+  {
+   "id": "EC01-F06",
+   "dif": "facil",
+   "ref": "Ec 1:8",
+   "pregunta": "Según el Predicador, ¿qué parte del cuerpo nunca se sacia, además del oído?",
+   "explicacion": "No se sacia de ver.",
+   "verificar": [
+    {
+     "ref": "1:8",
+     "contiene": [
+      "nunca se sacia el ojo de ver, ni el oído de oír"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ojo",
+    "el ojo",
+    "los ojos",
+    "ojos"
+   ],
+   "mostrar": "El ojo"
+  },
+  {
+   "id": "EC01-F07",
+   "dif": "facil",
+   "ref": "Ec 1:9",
+   "pregunta": "En Eclesiastés, ¿qué dice el Predicador que no hay debajo del sol?",
+   "explicacion": "Lo que se ha hecho es lo mismo que se hará.",
+   "verificar": [
+    {
+     "ref": "1:9",
+     "contiene": [
+      "nada hay nuevo debajo del sol"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Nada nuevo",
+    "Nada escondido",
+    "Nada perfecto",
+    "Nada seguro"
+   ]
+  },
+  {
+   "id": "EC01-F08",
+   "dif": "facil",
+   "ref": "Ec 1:12",
+   "pregunta": "¿En qué ciudad fue rey el Predicador?",
+   "explicacion": "Él mismo lo cuenta.",
+   "verificar": [
+    {
+     "ref": "1:12",
+     "contiene": [
+      "Yo el Predicador fui rey sobre Israel en Jerusalén"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jerusalen",
+    "en jerusalen"
+   ],
+   "mostrar": "Jerusalén"
+  },
+  {
+   "id": "EC01-F09",
+   "dif": "facil",
+   "ref": "Ec 1:15",
+   "pregunta": "¿Qué dice el Predicador de lo torcido?",
+   "explicacion": "En la misma frase habla de lo que no puede contarse.",
+   "verificar": [
+    {
+     "ref": "1:15",
+     "contiene": [
+      "Lo torcido no se puede enderezar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que no se puede enderezar",
+    "Que pronto será quebrado",
+    "Que engaña a quien lo mira",
+    "Que solo sirve para el fuego"
+   ]
+  },
+  {
+   "id": "EC01-F10",
+   "dif": "facil",
+   "ref": "Ec 1:16",
+   "pregunta": "¿En qué dice el Predicador que creció sobre todos los que fueron antes de él en Jerusalén?",
+   "explicacion": "Se lo dijo a sí mismo en su corazón.",
+   "verificar": [
+    {
+     "ref": "1:16",
+     "contiene": [
+      "he crecido en sabiduría sobre todos los que fueron antes de mí"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En sabiduría",
+    "En valentía",
+    "En descendencia",
+    "En paciencia"
+   ]
+  },
+  {
+   "id": "EC01-F11",
+   "dif": "facil",
+   "ref": "Ec 1:18",
+   "pregunta": "Según el Predicador, ¿qué añade quien añade ciencia?",
+   "explicacion": "Es la frase que cierra el primer capítulo.",
+   "verificar": [
+    {
+     "ref": "1:18",
+     "contiene": [
+      "quien añade ciencia, añade dolor"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "dolor",
+    "anade dolor",
+    "el dolor"
+   ],
+   "mostrar": "Dolor"
+  },
+  {
+   "id": "EC01-D01",
+   "dif": "dificil",
+   "ref": "Ec 1:3",
+   "pregunta": "En Eclesiastés, ¿qué pregunta el Predicador sobre el trabajo con que se afana el hombre?",
+   "explicacion": "Es la primera pregunta del libro.",
+   "verificar": [
+    {
+     "ref": "1:3",
+     "contiene": [
+      "¿Qué provecho tiene el hombre de todo su trabajo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Qué provecho tiene de él",
+    "Quién se lo ha mandado",
+    "Cuándo podrá dejarlo",
+    "Cuánto tiempo le ocupa"
+   ]
+  },
+  {
+   "id": "EC01-D02",
+   "dif": "dificil",
+   "ref": "Ec 1:6",
+   "pregunta": "En Eclesiastés, el viento tira hacia un punto cardinal y rodea a otro. ¿Cuáles son?",
+   "explicacion": "Después vuelve de nuevo a sus giros.",
+   "verificar": [
+    {
+     "ref": "1:6",
+     "contiene": [
+      "El viento tira hacia el sur, y rodea al norte"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sur norte",
+    "sur y norte",
+    "el sur y el norte",
+    "al sur y al norte"
+   ],
+   "mostrar": "Sur y norte",
+   "conjunto": true
+  },
+  {
+   "id": "EC01-D03",
+   "dif": "dificil",
+   "ref": "Ec 1:7",
+   "pregunta": "Según el Predicador, ¿para qué vuelven los ríos al lugar de donde vinieron?",
+   "explicacion": "Habla de todos los ríos.",
+   "verificar": [
+    {
+     "ref": "1:7",
+     "contiene": [
+      "allí vuelven para correr de nuevo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para correr de nuevo",
+    "Para regar los campos",
+    "Para llenar las fuentes",
+    "Para limpiar sus aguas"
+   ]
+  },
+  {
+   "id": "EC01-D04",
+   "dif": "dificil",
+   "ref": "Ec 1:8",
+   "pregunta": "¿Cómo son todas las cosas, más de lo que el hombre puede expresar, según el Predicador?",
+   "explicacion": "El hombre no alcanza a expresarlo.",
+   "verificar": [
+    {
+     "ref": "1:8",
+     "contiene": [
+      "Todas las cosas son fatigosas más de lo que el hombre puede expresar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Fatigosas",
+    "Admirables",
+    "Oscuras",
+    "Frágiles"
+   ]
+  },
+  {
+   "id": "EC01-D05",
+   "dif": "dificil",
+   "ref": "Ec 1:11",
+   "pregunta": "¿Qué dice el Predicador de lo que precedió?",
+   "explicacion": "Dice lo mismo de lo que sucederá.",
+   "verificar": [
+    {
+     "ref": "1:11",
+     "contiene": [
+      "No hay memoria de lo que precedió"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que no hay memoria de ello",
+    "Que fue mejor que lo presente",
+    "Que está escrito en un libro",
+    "Que solo lo saben los ancianos"
+   ]
+  },
+  {
+   "id": "EC01-D06",
+   "dif": "dificil",
+   "ref": "Ec 1:13",
+   "pregunta": "¿Sobre qué dio su corazón a inquirir el Predicador?",
+   "explicacion": "Quiso buscarlo con sabiduría.",
+   "verificar": [
+    {
+     "ref": "1:13",
+     "contiene": [
+      "buscar con sabiduría sobre todo lo que se hace debajo del cielo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sobre todo lo que se hace debajo del cielo",
+    "Sobre todos los reyes que hubo antes de él",
+    "Sobre las costumbres de los pueblos lejanos",
+    "Sobre el número de los días del hombre"
+   ]
+  },
+  {
+   "id": "EC01-D07",
+   "dif": "dificil",
+   "ref": "Ec 1:13",
+   "pregunta": "¿Cómo llama el Predicador al trabajo que Dios dio a los hijos de los hombres para que se ocupen en él?",
+   "explicacion": "Lo dice al contar su propia búsqueda.",
+   "verificar": [
+    {
+     "ref": "1:13",
+     "contiene": [
+      "este penoso trabajo dio Dios a los hijos de los hombres"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Penoso",
+    "Honroso",
+    "Ligero",
+    "Secreto"
+   ]
+  },
+  {
+   "id": "EC01-D08",
+   "dif": "dificil",
+   "ref": "Ec 1:15",
+   "pregunta": "Según el Predicador, ¿qué es lo que no puede contarse?",
+   "explicacion": "Lo dice junto a una frase sobre lo torcido.",
+   "verificar": [
+    {
+     "ref": "1:15",
+     "contiene": [
+      "lo incompleto no puede contarse"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo incompleto",
+    "Lo escondido",
+    "Lo antiguo",
+    "Lo prestado"
+   ]
+  },
+  {
+   "id": "EC01-D09",
+   "dif": "dificil",
+   "ref": "Ec 1:17",
+   "pregunta": "Además de conocer la sabiduría, ¿qué se dedicó a entender el Predicador?",
+   "explicacion": "Dedicó a ello su corazón.",
+   "verificar": [
+    {
+     "ref": "1:17",
+     "contiene": [
+      "también a entender las locuras y los desvaríos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las locuras y los desvaríos",
+    "Los sueños y las visiones",
+    "Las leyes y los juicios",
+    "Los cantos y los proverbios"
+   ]
+  },
+  {
+   "id": "EC01-D10",
+   "dif": "dificil",
+   "ref": "Ec 1:18",
+   "pregunta": "Según el Predicador, ¿qué hay en la mucha sabiduría?",
+   "explicacion": "En la misma frase habla de la ciencia.",
+   "verificar": [
+    {
+     "ref": "1:18",
+     "contiene": [
+      "en la mucha sabiduría hay mucha molestia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Mucha molestia",
+    "Mucho orgullo",
+    "Mucha honra",
+    "Mucho silencio"
+   ]
+  }
+ ]
+}

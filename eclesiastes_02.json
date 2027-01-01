@@ -1,0 +1,545 @@
+{
+ "libro": "Eclesiastés",
+ "nivel": "Eclesiastés 2",
+ "titulo": "Las obras del Predicador",
+ "capitulos": [
+  2
+ ],
+ "preguntas": [
+  {
+   "id": "EC02-F01",
+   "dif": "facil",
+   "ref": "Ec 2:1",
+   "pregunta": "En Eclesiastés, ¿con qué quiso probar el Predicador su corazón?",
+   "explicacion": "Se lo propuso hablando consigo mismo.",
+   "verificar": [
+    {
+     "ref": "2:1",
+     "contiene": [
+      "Ven ahora, te probaré con alegría"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con alegría",
+    "Con ayuno",
+    "Con pobreza",
+    "Con soledad"
+   ]
+  },
+  {
+   "id": "EC02-F02",
+   "dif": "facil",
+   "ref": "Ec 2:2",
+   "pregunta": "¿Qué le dijo el Predicador a la risa?",
+   "explicacion": "También le habló al placer.",
+   "verificar": [
+    {
+     "ref": "2:2",
+     "contiene": [
+      "A la risa dije: Enloqueces"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Enloqueces",
+    "Permaneces",
+    "Consuelas",
+    "Envejeces"
+   ]
+  },
+  {
+   "id": "EC02-F03",
+   "dif": "facil",
+   "ref": "Ec 2:3",
+   "pregunta": "¿Con qué se propuso el Predicador agasajar su carne?",
+   "explicacion": "Quería que su corazón anduviese a la vez en sabiduría.",
+   "verificar": [
+    {
+     "ref": "2:3",
+     "contiene": [
+      "agasajar mi carne con vino"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "vino",
+    "con vino",
+    "el vino",
+    "con el vino"
+   ],
+   "mostrar": "Con vino"
+  },
+  {
+   "id": "EC02-F04",
+   "dif": "facil",
+   "ref": "Ec 2:4",
+   "pregunta": "Al engrandecer sus obras, ¿qué edificó para sí el Predicador?",
+   "explicacion": "Es la primera de las obras que enumera.",
+   "verificar": [
+    {
+     "ref": "2:4",
+     "contiene": [
+      "edifiqué para mí casas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Casas",
+    "Torres",
+    "Altares",
+    "Murallas"
+   ]
+  },
+  {
+   "id": "EC02-F05",
+   "dif": "facil",
+   "ref": "Ec 2:6",
+   "pregunta": "¿Qué se hizo el Predicador para regar el bosque?",
+   "explicacion": "Lo cuenta entre sus grandes obras.",
+   "verificar": [
+    {
+     "ref": "2:6",
+     "contiene": [
+      "Me hice estanques de aguas, para regar de ellos el bosque"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Estanques de aguas",
+    "Pozos en el campo",
+    "Canales desde el río",
+    "Ruedas de molino"
+   ]
+  },
+  {
+   "id": "EC02-F06",
+   "dif": "facil",
+   "ref": "Ec 2:8",
+   "pregunta": "En Eclesiastés, ¿qué dos metales amontonó el Predicador?",
+   "explicacion": "También reunió tesoros preciados.",
+   "verificar": [
+    {
+     "ref": "2:8",
+     "contiene": [
+      "Me amontoné también plata y oro"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "plata oro",
+    "plata y oro",
+    "la plata y el oro"
+   ],
+   "mostrar": "Plata y oro",
+   "conjunto": true
+  },
+  {
+   "id": "EC02-F07",
+   "dif": "facil",
+   "ref": "Ec 2:8",
+   "pregunta": "¿De quiénes se hizo el Predicador, además de toda clase de instrumentos de música?",
+   "explicacion": "Lo cuenta después de hablar de sus tesoros.",
+   "verificar": [
+    {
+     "ref": "2:8",
+     "contiene": [
+      "me hice de cantores y cantoras"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De cantores y cantoras",
+    "De jinetes y arqueros",
+    "De poetas y escribas",
+    "De médicos y adivinos"
+   ]
+  },
+  {
+   "id": "EC02-F08",
+   "dif": "facil",
+   "ref": "Ec 2:9",
+   "pregunta": "¿Qué conservó consigo el Predicador al ser engrandecido y aumentado?",
+   "explicacion": "Fue engrandecido más que todos los que fueron antes de él en Jerusalén.",
+   "verificar": [
+    {
+     "ref": "2:9",
+     "contiene": [
+      "a más de esto, conservé conmigo mi sabiduría"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su sabiduría",
+    "Su humildad",
+    "Su juventud",
+    "Su espada"
+   ]
+  },
+  {
+   "id": "EC02-F09",
+   "dif": "facil",
+   "ref": "Ec 2:13",
+   "pregunta": "La sabiduría sobrepasa a la necedad. ¿Con qué lo compara el Predicador?",
+   "explicacion": "Dice que él mismo lo ha visto.",
+   "verificar": [
+    {
+     "ref": "2:13",
+     "contiene": [
+      "la sabiduría sobrepasa a la necedad, como la luz a las tinieblas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con la luz y las tinieblas",
+    "Con la miel y la hiel",
+    "Con el cielo y la tierra",
+    "Con el trigo y la paja"
+   ]
+  },
+  {
+   "id": "EC02-F10",
+   "dif": "facil",
+   "ref": "Ec 2:14",
+   "pregunta": "Según el Predicador, ¿dónde tiene sus ojos el sabio?",
+   "explicacion": "En la misma frase habla del necio.",
+   "verificar": [
+    {
+     "ref": "2:14",
+     "contiene": [
+      "El sabio tiene sus ojos en su cabeza"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "en su cabeza",
+    "en la cabeza",
+    "su cabeza",
+    "la cabeza",
+    "cabeza"
+   ],
+   "mostrar": "En su cabeza"
+  },
+  {
+   "id": "EC02-F11",
+   "dif": "facil",
+   "ref": "Ec 2:18",
+   "pregunta": "¿A quién dice el Predicador que tendrá que dejar todo su trabajo?",
+   "explicacion": "Habla del trabajo que había hecho debajo del sol.",
+   "verificar": [
+    {
+     "ref": "2:18",
+     "contiene": [
+      "tendré que dejar a otro que vendrá después de mí"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A otro que vendrá después de él",
+    "A los pobres que hay en la ciudad",
+    "A los siervos nacidos en su casa",
+    "A los sacerdotes que sirven en el templo"
+   ]
+  },
+  {
+   "id": "EC02-F12",
+   "dif": "facil",
+   "ref": "Ec 2:23",
+   "pregunta": "Según el Predicador, ¿qué no le reposa al hombre ni aun de noche?",
+   "explicacion": "Dice que sus días son dolores.",
+   "verificar": [
+    {
+     "ref": "2:23",
+     "contiene": [
+      "aun de noche su corazón no reposa"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "corazon",
+    "el corazon",
+    "su corazon"
+   ],
+   "mostrar": "El corazón"
+  },
+  {
+   "id": "EC02-F13",
+   "dif": "facil",
+   "ref": "Ec 2:26",
+   "pregunta": "¿Qué da Dios al hombre que le agrada, además de sabiduría y ciencia, según el Predicador?",
+   "explicacion": "Al pecador le da otra cosa.",
+   "verificar": [
+    {
+     "ref": "2:26",
+     "contiene": [
+      "Dios le da sabiduría, ciencia y gozo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "gozo",
+    "el gozo",
+    "da gozo"
+   ],
+   "mostrar": "Gozo"
+  },
+  {
+   "id": "EC02-D01",
+   "dif": "dificil",
+   "ref": "Ec 2:2",
+   "pregunta": "¿Qué le preguntó el Predicador al placer?",
+   "explicacion": "Antes se había dirigido a la risa.",
+   "verificar": [
+    {
+     "ref": "2:2",
+     "contiene": [
+      "y al placer: ¿De qué sirve esto?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "¿De qué sirve esto?",
+    "¿Hasta cuándo durarás?",
+    "¿De dónde has venido?",
+    "¿Por qué me buscas?"
+   ]
+  },
+  {
+   "id": "EC02-D02",
+   "dif": "dificil",
+   "ref": "Ec 2:5",
+   "pregunta": "¿Qué plantó el Predicador en sus huertos y jardines?",
+   "explicacion": "Forma parte de las obras que hizo para sí.",
+   "verificar": [
+    {
+     "ref": "2:5",
+     "contiene": [
+      "planté en ellos árboles de todo fruto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Árboles de todo fruto",
+    "Cedros traídos del Líbano",
+    "Plantas de olor suave",
+    "Olivos de gran altura"
+   ]
+  },
+  {
+   "id": "EC02-D03",
+   "dif": "dificil",
+   "ref": "Ec 2:7",
+   "pregunta": "¿De qué dos clases de animales tuvo posesión grande el Predicador?",
+   "explicacion": "Tuvo más que todos los que fueron antes de él en Jerusalén.",
+   "verificar": [
+    {
+     "ref": "2:7",
+     "contiene": [
+      "tuve posesión grande de vacas y de ovejas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "vacas ovejas",
+    "vacas y ovejas",
+    "de vacas y de ovejas",
+    "de vacas y ovejas",
+    "las vacas y las ovejas"
+   ],
+   "mostrar": "Vacas y ovejas",
+   "conjunto": true
+  },
+  {
+   "id": "EC02-D04",
+   "dif": "dificil",
+   "ref": "Ec 2:8",
+   "pregunta": "En Eclesiastés, ¿de quiénes o de dónde eran los tesoros preciados que se amontonó el Predicador?",
+   "explicacion": "Los nombra junto a los metales que reunió.",
+   "verificar": [
+    {
+     "ref": "2:8",
+     "contiene": [
+      "tesoros preciados de reyes y de provincias"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De reyes y de provincias",
+    "De templos y de altares",
+    "De mercaderes y de puertos",
+    "De enemigos y de batallas"
+   ]
+  },
+  {
+   "id": "EC02-D05",
+   "dif": "dificil",
+   "ref": "Ec 2:10",
+   "pregunta": "¿Qué cuenta el Predicador que no negó a sus ojos?",
+   "explicacion": "Tampoco apartó su corazón de placer alguno.",
+   "verificar": [
+    {
+     "ref": "2:10",
+     "contiene": [
+      "No negué a mis ojos ninguna cosa que desearan"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ninguna cosa que desearan",
+    "Las lágrimas de la noche",
+    "El sueño al acabar el día",
+    "La vista de tierras lejanas"
+   ]
+  },
+  {
+   "id": "EC02-D06",
+   "dif": "dificil",
+   "ref": "Ec 2:10",
+   "pregunta": "En Eclesiastés, ¿de qué gozó el corazón del Predicador, siendo esa su parte?",
+   "explicacion": "Fue la parte que obtuvo de su faena.",
+   "verificar": [
+    {
+     "ref": "2:10",
+     "contiene": [
+      "mi corazón gozó de todo mi trabajo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De todo su trabajo",
+    "De sus muchos hijos",
+    "De la paz de su reino",
+    "De la fama de su nombre"
+   ]
+  },
+  {
+   "id": "EC02-D07",
+   "dif": "dificil",
+   "ref": "Ec 2:12",
+   "pregunta": "Según el Predicador, ¿qué podrá hacer el hombre que venga después del rey?",
+   "explicacion": "Lo pregunta y él mismo responde.",
+   "verificar": [
+    {
+     "ref": "2:12",
+     "contiene": [
+      "Nada, sino lo que ya ha sido hecho"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Solo lo que ya ha sido hecho",
+    "Obras mayores que las del rey",
+    "Solo lo que el rey le ordenó",
+    "Derribar lo que el rey edificó"
+   ]
+  },
+  {
+   "id": "EC02-D08",
+   "dif": "dificil",
+   "ref": "Ec 2:15",
+   "pregunta": "¿Qué se preguntó el Predicador al ver que le sucedería como al necio?",
+   "explicacion": "Lo dijo en su corazón.",
+   "verificar": [
+    {
+     "ref": "2:15",
+     "contiene": [
+      "¿Para qué, pues, he trabajado hasta ahora por hacerme más sabio?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para qué había trabajado por hacerse más sabio",
+    "Por qué no había tenido mejores maestros",
+    "Quién enseñaría al pueblo después de él",
+    "Cuándo llegaría el día de su descanso"
+   ]
+  },
+  {
+   "id": "EC02-D09",
+   "dif": "dificil",
+   "ref": "Ec 2:19",
+   "pregunta": "¿Qué duda tiene el Predicador sobre el que se enseñoreará de todo su trabajo?",
+   "explicacion": "Era un trabajo en el que se había afanado.",
+   "verificar": [
+    {
+     "ref": "2:19",
+     "contiene": [
+      "¿quién sabe si será sabio o necio el que se enseñoreará de todo mi trabajo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Si será sabio o necio",
+    "Si será hijo o extraño",
+    "Si será justo o impío",
+    "Si será joven o viejo"
+   ]
+  },
+  {
+   "id": "EC02-D10",
+   "dif": "dificil",
+   "ref": "Ec 2:21",
+   "pregunta": "El Predicador habla de un hombre que trabaja con sabiduría, con ciencia y con algo más. ¿Con qué?",
+   "explicacion": "Ese hombre ha de dar su hacienda a quien no trabajó en ello.",
+   "verificar": [
+    {
+     "ref": "2:21",
+     "contiene": [
+      "Que el hombre trabaje con sabiduría, y con ciencia y con rectitud"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "rectitud",
+    "con rectitud",
+    "la rectitud"
+   ],
+   "mostrar": "Con rectitud"
+  },
+  {
+   "id": "EC02-D11",
+   "dif": "dificil",
+   "ref": "Ec 2:26",
+   "pregunta": "Según el Predicador, ¿qué trabajo da Dios al pecador?",
+   "explicacion": "Lo reunido será para el que agrada a Dios.",
+   "verificar": [
+    {
+     "ref": "2:26",
+     "contiene": [
+      "al pecador da el trabajo de recoger y amontonar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El de recoger y amontonar",
+    "El de cavar y sembrar",
+    "El de edificar y derribar",
+    "El de buscar y no hallar"
+   ]
+  }
+ ]
+}

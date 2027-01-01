@@ -1,0 +1,414 @@
+{
+ "libro": "Eclesiastés",
+ "nivel": "Eclesiastés 4",
+ "titulo": "Mejores son dos que uno",
+ "capitulos": [
+  4
+ ],
+ "preguntas": [
+  {
+   "id": "EC04-F01",
+   "dif": "facil",
+   "ref": "Ec 4:1",
+   "pregunta": "¿De quiénes vio las lágrimas el Predicador?",
+   "explicacion": "Las vio al mirar las violencias que se hacen.",
+   "verificar": [
+    {
+     "ref": "4:1",
+     "contiene": [
+      "he aquí las lágrimas de los oprimidos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De los oprimidos",
+    "De los enfermos",
+    "De los ancianos",
+    "De los extranjeros"
+   ]
+  },
+  {
+   "id": "EC04-F02",
+   "dif": "facil",
+   "ref": "Ec 4:4",
+   "pregunta": "Según el Predicador, ¿qué despierta todo trabajo y toda excelencia de obras?",
+   "explicacion": "Dice que lo ha visto.",
+   "verificar": [
+    {
+     "ref": "4:4",
+     "contiene": [
+      "despierta la envidia del hombre contra su prójimo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La envidia del hombre contra su prójimo",
+    "La gratitud del pueblo hacia su rey",
+    "La pereza del siervo ante su señor",
+    "La risa del necio ante su hermano"
+   ]
+  },
+  {
+   "id": "EC04-F03",
+   "dif": "facil",
+   "ref": "Ec 4:5",
+   "pregunta": "En Eclesiastés, ¿qué hace el necio con sus manos?",
+   "explicacion": "Es un dicho de muy pocas palabras.",
+   "verificar": [
+    {
+     "ref": "4:5",
+     "contiene": [
+      "El necio cruza sus manos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las cruza",
+    "Las levanta",
+    "Las esconde",
+    "Las lava"
+   ]
+  },
+  {
+   "id": "EC04-F04",
+   "dif": "facil",
+   "ref": "Ec 4:8",
+   "pregunta": "En Eclesiastés, ¿de qué no se sacian los ojos del hombre solo que nunca cesa de trabajar?",
+   "explicacion": "Ese hombre no tiene hijo ni hermano.",
+   "verificar": [
+    {
+     "ref": "4:8",
+     "contiene": [
+      "ni sus ojos se sacian de sus riquezas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "riquezas",
+    "de sus riquezas",
+    "sus riquezas",
+    "de riquezas",
+    "las riquezas",
+    "de las riquezas"
+   ],
+   "mostrar": "De sus riquezas"
+  },
+  {
+   "id": "EC04-F05",
+   "dif": "facil",
+   "ref": "Ec 4:9",
+   "pregunta": "Según el Predicador, dos son mejores que uno. ¿Qué tienen de su trabajo?",
+   "explicacion": "Después pone varios ejemplos.",
+   "verificar": [
+    {
+     "ref": "4:9",
+     "contiene": [
+      "porque tienen mejor paga de su trabajo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Mejor paga",
+    "Mayor fama",
+    "Menos fatiga",
+    "Más descanso"
+   ]
+  },
+  {
+   "id": "EC04-F06",
+   "dif": "facil",
+   "ref": "Ec 4:10",
+   "pregunta": "¿Por quién exclama «¡ay!» el Predicador en Eclesiastés?",
+   "explicacion": "No tendrá quien lo levante.",
+   "verificar": [
+    {
+     "ref": "4:10",
+     "contiene": [
+      "¡ay del solo! que cuando cayere, no habrá segundo que lo levante"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por el que cae estando solo",
+    "Por el que ríe siendo rico",
+    "Por el que jura sin cumplir",
+    "Por el que come sin trabajar"
+   ]
+  },
+  {
+   "id": "EC04-F07",
+   "dif": "facil",
+   "ref": "Ec 4:11",
+   "pregunta": "Según el Predicador, ¿qué sucederá si dos durmieren juntos?",
+   "explicacion": "Luego pregunta qué hará uno solo.",
+   "verificar": [
+    {
+     "ref": "4:11",
+     "contiene": [
+      "si dos durmieren juntos, se calentarán mutuamente"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se calentarán mutuamente",
+    "Se despertarán temprano",
+    "Se contarán sus sueños",
+    "Se guardarán de ladrones"
+   ]
+  },
+  {
+   "id": "EC04-F08",
+   "dif": "facil",
+   "ref": "Ec 4:12",
+   "pregunta": "¿De cuántos dobleces es el cordón que no se rompe pronto, según Eclesiastés?",
+   "explicacion": "Cierra los ejemplos sobre estar acompañado.",
+   "verificar": [
+    {
+     "ref": "4:12",
+     "contiene": [
+      "cordón de tres dobleces no se rompe pronto"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tres",
+    "3",
+    "de tres",
+    "de 3",
+    "tres dobleces",
+    "de tres dobleces",
+    "3 dobleces"
+   ],
+   "mostrar": "Tres"
+  },
+  {
+   "id": "EC04-F09",
+   "dif": "facil",
+   "ref": "Ec 4:13",
+   "pregunta": "Según el Predicador, ¿quién es mejor que el rey viejo y necio?",
+   "explicacion": "Compara a dos personas muy distintas.",
+   "verificar": [
+    {
+     "ref": "4:13",
+     "contiene": [
+      "Mejor es el muchacho pobre y sabio, que el rey viejo y necio"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El muchacho pobre y sabio",
+    "El siervo fiel y callado",
+    "El soldado joven y valiente",
+    "El pastor humilde y justo"
+   ]
+  },
+  {
+   "id": "EC04-D01",
+   "dif": "dificil",
+   "ref": "Ec 4:1",
+   "pregunta": "¿Qué les faltaba a los que el Predicador vio derramar lágrimas?",
+   "explicacion": "Lo dice dos veces en la misma frase.",
+   "verificar": [
+    {
+     "ref": "4:1",
+     "contiene": [
+      "sin tener quien los consuele"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Quien los consolara",
+    "Pan que comer",
+    "Casa donde vivir",
+    "Un rey que los oyera"
+   ]
+  },
+  {
+   "id": "EC04-D02",
+   "dif": "dificil",
+   "ref": "Ec 4:5",
+   "pregunta": "¿Qué come el necio, según el dicho de Eclesiastés?",
+   "explicacion": "El mismo dicho habla de sus manos.",
+   "verificar": [
+    {
+     "ref": "4:5",
+     "contiene": [
+      "y come su misma carne"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su misma carne",
+    "El pan ajeno",
+    "La fruta verde",
+    "Su propia semilla"
+   ]
+  },
+  {
+   "id": "EC04-D03",
+   "dif": "dificil",
+   "ref": "Ec 4:6",
+   "pregunta": "En Eclesiastés, ¿qué vale más que ambos puños llenos con trabajo y aflicción de espíritu?",
+   "explicacion": "El Predicador compara uno con dos.",
+   "verificar": [
+    {
+     "ref": "4:6",
+     "contiene": [
+      "Más vale un puño lleno con descanso"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un puño lleno con descanso",
+    "Un puño lleno con justicia",
+    "Un puño vacío con sabiduría",
+    "Un puño abierto con alegría"
+   ]
+  },
+  {
+   "id": "EC04-D04",
+   "dif": "dificil",
+   "ref": "Ec 4:8",
+   "pregunta": "¿Qué es lo que no se pregunta el hombre solo y sin sucesor del que habla el Predicador?",
+   "explicacion": "Tampoco se pregunta por el bien del que priva a su alma.",
+   "verificar": [
+    {
+     "ref": "4:8",
+     "contiene": [
+      "ni se pregunta: ¿Para quién trabajo yo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para quién trabaja",
+    "Dónde descansará",
+    "Quién lo enterrará",
+    "Cuánto ha vivido"
+   ]
+  },
+  {
+   "id": "EC04-D05",
+   "dif": "dificil",
+   "ref": "Ec 4:12",
+   "pregunta": "Según el Predicador, ¿qué harán dos si alguno prevaleciere contra uno?",
+   "explicacion": "Lo dice junto a la imagen del cordón.",
+   "verificar": [
+    {
+     "ref": "4:12",
+     "contiene": [
+      "si alguno prevaleciere contra uno, dos le resistirán"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Le resistirán",
+    "Huirán de él",
+    "Le servirán",
+    "Harán paz con él"
+   ]
+  },
+  {
+   "id": "EC04-D06",
+   "dif": "dificil",
+   "ref": "Ec 4:13",
+   "pregunta": "¿Qué no admite el rey viejo y necio del que habla el Predicador?",
+   "explicacion": "El Predicador lo nombra en una comparación.",
+   "verificar": [
+    {
+     "ref": "4:13",
+     "contiene": [
+      "el rey viejo y necio que no admite consejos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "consejos",
+    "consejo",
+    "los consejos",
+    "el consejo"
+   ],
+   "mostrar": "Consejos"
+  },
+  {
+   "id": "EC04-D07",
+   "dif": "dificil",
+   "ref": "Ec 4:14",
+   "pregunta": "En Eclesiastés, el Predicador habla de uno que salió de cierto lugar para reinar. ¿De dónde?",
+   "explicacion": "Lo cuenta tras hablar de un rey viejo.",
+   "verificar": [
+    {
+     "ref": "4:14",
+     "contiene": [
+      "porque de la cárcel salió para reinar"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "de la carcel",
+    "carcel",
+    "la carcel"
+   ],
+   "mostrar": "De la cárcel"
+  },
+  {
+   "id": "EC04-D08",
+   "dif": "dificil",
+   "ref": "Ec 4:16",
+   "pregunta": "En Eclesiastés, ¿cuántos seguían al sucesor del rey viejo y necio?",
+   "explicacion": "El Predicador vio al pueblo caminando con él.",
+   "verificar": [
+    {
+     "ref": "4:16",
+     "contiene": [
+      "No tenía fin la muchedumbre del pueblo que le seguía"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Una muchedumbre sin fin",
+    "Una compañía de cien",
+    "Unos pocos ancianos",
+    "Solo los de su casa"
+   ]
+  },
+  {
+   "id": "EC04-D09",
+   "dif": "dificil",
+   "ref": "Ec 4:16",
+   "pregunta": "¿Qué dice el Predicador de los que vengan después, respecto al sucesor del rey viejo y necio?",
+   "explicacion": "Y eso que el pueblo lo seguía.",
+   "verificar": [
+    {
+     "ref": "4:16",
+     "contiene": [
+      "los que vengan después tampoco estarán contentos de él"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que no estarán contentos de él",
+    "Que no conocerán su nombre",
+    "Que harán fiesta en su honor",
+    "Que pagarán sus deudas"
+   ]
+  }
+ ]
+}

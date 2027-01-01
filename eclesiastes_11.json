@@ -1,0 +1,403 @@
+{
+ "libro": "Eclesiastés",
+ "nivel": "Eclesiastés 11",
+ "titulo": "Echa tu pan",
+ "capitulos": [
+  11
+ ],
+ "preguntas": [
+  {
+   "id": "EC11-F01",
+   "dif": "facil",
+   "ref": "Ec 11:1",
+   "pregunta": "¿Sobre qué dice Eclesiastés que eches tu pan?",
+   "explicacion": "Añade que lo hallarás.",
+   "verificar": [
+    {
+     "ref": "11:1",
+     "contiene": [
+      "Echa tu pan sobre las aguas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "las aguas",
+    "sobre las aguas",
+    "aguas",
+    "el agua",
+    "sobre el agua",
+    "agua"
+   ],
+   "mostrar": "Sobre las aguas"
+  },
+  {
+   "id": "EC11-F02",
+   "dif": "facil",
+   "ref": "Ec 11:2",
+   "pregunta": "¿A cuántos dice Eclesiastés que repartas?",
+   "explicacion": "El consejo va seguido de su razón.",
+   "verificar": [
+    {
+     "ref": "11:2",
+     "contiene": [
+      "Reparte a siete, y aun a ocho"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A siete, y aun a ocho",
+    "A dos, y aun a tres",
+    "A tres, y aun a cuatro",
+    "A nueve, y aun a diez"
+   ]
+  },
+  {
+   "id": "EC11-F03",
+   "dif": "facil",
+   "ref": "Ec 11:3",
+   "pregunta": "¿Qué dice Eclesiastés del árbol que cae?",
+   "explicacion": "No importa hacia qué lado caiga.",
+   "verificar": [
+    {
+     "ref": "11:3",
+     "contiene": [
+      "en el lugar que el árbol cayere, allí quedará"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que allí quedará",
+    "Que volverá a brotar",
+    "Que será quemado",
+    "Que otro lo levantará"
+   ]
+  },
+  {
+   "id": "EC11-F04",
+   "dif": "facil",
+   "ref": "Ec 11:4",
+   "pregunta": "Según Eclesiastés, ¿qué no hará el que al viento observa?",
+   "explicacion": "Lo dice junto a otro caso parecido.",
+   "verificar": [
+    {
+     "ref": "11:4",
+     "contiene": [
+      "El que al viento observa, no sembrará"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sembrar",
+    "Navegar",
+    "Edificar",
+    "Dormir"
+   ]
+  },
+  {
+   "id": "EC11-F05",
+   "dif": "facil",
+   "ref": "Ec 11:6",
+   "pregunta": "¿En qué momento del día dice Eclesiastés que siembres tu semilla?",
+   "explicacion": "También da un consejo para otro momento del día.",
+   "verificar": [
+    {
+     "ref": "11:6",
+     "contiene": [
+      "Por la mañana siembra tu semilla"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "por la manana",
+    "la manana",
+    "de manana",
+    "en la manana",
+    "manana",
+    "a la manana"
+   ],
+   "mostrar": "Por la mañana"
+  },
+  {
+   "id": "EC11-F06",
+   "dif": "facil",
+   "ref": "Ec 11:7",
+   "pregunta": "Según Eclesiastés, ¿qué es agradable a los ojos?",
+   "explicacion": "Lo dice al hablar de la luz.",
+   "verificar": [
+    {
+     "ref": "11:7",
+     "contiene": [
+      "agradable a los ojos ver el sol"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ver el sol",
+    "Ver el mar",
+    "Ver los campos",
+    "Ver las estrellas"
+   ]
+  },
+  {
+   "id": "EC11-F07",
+   "dif": "facil",
+   "ref": "Ec 11:9",
+   "pregunta": "¿A quién dice el Predicador «alégrate»?",
+   "explicacion": "También le habla de su corazón y de sus ojos.",
+   "verificar": [
+    {
+     "ref": "11:9",
+     "contiene": [
+      "Alégrate, joven, en tu juventud"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al joven",
+    "Al pobre",
+    "Al sembrador",
+    "Al sabio"
+   ]
+  },
+  {
+   "id": "EC11-F08",
+   "dif": "facil",
+   "ref": "Ec 11:9",
+   "pregunta": "Tras decir «anda en los caminos de tu corazón», ¿qué advierte el Predicador que hará Dios sobre todas estas cosas?",
+   "explicacion": "La advertencia empieza con «pero sabe».",
+   "verificar": [
+    {
+     "ref": "11:9",
+     "contiene": [
+      "sobre todas estas cosas te juzgará Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Te juzgará",
+    "Te perdonará",
+    "Te enseñará",
+    "Te guardará"
+   ]
+  },
+  {
+   "id": "EC11-D01",
+   "dif": "dificil",
+   "ref": "Ec 11:1",
+   "pregunta": "Según Eclesiastés, ¿cuándo hallarás el pan que echaste?",
+   "explicacion": "El consejo promete que lo hallarás.",
+   "verificar": [
+    {
+     "ref": "11:1",
+     "contiene": [
+      "después de muchos días lo hallarás"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Después de muchos días",
+    "Al tercer día",
+    "Al llegar la siega",
+    "Después de siete años"
+   ]
+  },
+  {
+   "id": "EC11-D02",
+   "dif": "dificil",
+   "ref": "Ec 11:2",
+   "pregunta": "¿Qué razón da Eclesiastés para repartir a varios?",
+   "explicacion": "La razón mira a lo que está por venir.",
+   "verificar": [
+    {
+     "ref": "11:2",
+     "contiene": [
+      "porque no sabes el mal que vendrá sobre la tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que no sabes el mal que vendrá sobre la tierra",
+    "Que no sabes el día en que ellos te pagarán",
+    "Que no sabes los años que durará tu hacienda",
+    "Que no sabes el nombre de quien te heredará"
+   ]
+  },
+  {
+   "id": "EC11-D03",
+   "dif": "dificil",
+   "ref": "Ec 11:3",
+   "pregunta": "¿Hacia qué dos puntos puede caer el árbol del que habla Eclesiastés?",
+   "explicacion": "En ambos casos dice lo mismo del árbol.",
+   "verificar": [
+    {
+     "ref": "11:3",
+     "contiene": [
+      "si el árbol cayere al sur, o al norte"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sur norte",
+    "sur y norte",
+    "norte y sur",
+    "al sur y al norte",
+    "al norte y al sur",
+    "el sur y el norte",
+    "el norte y el sur",
+    "al sur o al norte",
+    "al norte o al sur",
+    "sur o norte",
+    "norte o sur"
+   ],
+   "mostrar": "Sur y norte",
+   "conjunto": true
+  },
+  {
+   "id": "EC11-D04",
+   "dif": "dificil",
+   "ref": "Ec 11:4",
+   "pregunta": "Según Eclesiastés, ¿quién no segará?",
+   "explicacion": "Lo dice junto a otro caso parecido.",
+   "verificar": [
+    {
+     "ref": "11:4",
+     "contiene": [
+      "el que mira a las nubes, no segará"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El que mira a las nubes",
+    "El que duerme de día",
+    "El que teme a las fieras",
+    "El que cuenta sus gavillas"
+   ]
+  },
+  {
+   "id": "EC11-D05",
+   "dif": "dificil",
+   "ref": "Ec 11:5",
+   "pregunta": "Al decir que ignoras la obra de Dios, Eclesiastés nombra el camino del viento y otra cosa que no sabes. ¿Cuál?",
+   "explicacion": "Dios, recuerda, hace todas las cosas.",
+   "verificar": [
+    {
+     "ref": "11:5",
+     "contiene": [
+      "cómo crecen los huesos en el vientre de la mujer encinta"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cómo crecen los huesos en el vientre",
+    "Cómo se forma la nieve en el cielo",
+    "Cómo vuelven los ríos a su lugar",
+    "Cómo brota la hierba en el desierto"
+   ]
+  },
+  {
+   "id": "EC11-D06",
+   "dif": "dificil",
+   "ref": "Ec 11:6",
+   "pregunta": "¿Qué dice Eclesiastés que no dejes reposar a la tarde?",
+   "explicacion": "No sabes, explica, qué es lo mejor.",
+   "verificar": [
+    {
+     "ref": "11:6",
+     "contiene": [
+      "a la tarde no dejes reposar tu mano"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tu mano",
+    "la mano",
+    "mano",
+    "mi mano",
+    "tus manos",
+    "las manos",
+    "manos"
+   ],
+   "mostrar": "Tu mano"
+  },
+  {
+   "id": "EC11-D07",
+   "dif": "dificil",
+   "ref": "Ec 11:7",
+   "pregunta": "¿Cómo dice Eclesiastés que es ciertamente la luz?",
+   "explicacion": "Es su manera de alabarla.",
+   "verificar": [
+    {
+     "ref": "11:7",
+     "contiene": [
+      "Suave ciertamente es la luz"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Suave",
+    "Breve",
+    "Pura",
+    "Fuerte"
+   ]
+  },
+  {
+   "id": "EC11-D08",
+   "dif": "dificil",
+   "ref": "Ec 11:8",
+   "pregunta": "Según Eclesiastés, ¿de qué días debe acordarse el hombre que vive muchos años con gozo?",
+   "explicacion": "Dice que serán muchos.",
+   "verificar": [
+    {
+     "ref": "11:8",
+     "contiene": [
+      "acuérdese sin embargo que los días de las tinieblas serán muchos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De los días de las tinieblas",
+    "De los días de su niñez",
+    "De los días de la abundancia",
+    "De los días de sus padres"
+   ]
+  },
+  {
+   "id": "EC11-D09",
+   "dif": "dificil",
+   "ref": "Ec 11:10",
+   "pregunta": "¿Qué dice Eclesiastés que quites de tu corazón?",
+   "explicacion": "También habla de apartar el mal de la carne.",
+   "verificar": [
+    {
+     "ref": "11:10",
+     "contiene": [
+      "Quita, pues, de tu corazón el enojo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El enojo",
+    "El temor",
+    "La envidia",
+    "La codicia"
+   ]
+  }
+ ]
+}

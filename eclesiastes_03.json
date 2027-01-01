@@ -1,0 +1,495 @@
+{
+ "libro": "Eclesiastés",
+ "nivel": "Eclesiastés 3",
+ "titulo": "Todo tiene su tiempo",
+ "capitulos": [
+  3
+ ],
+ "preguntas": [
+  {
+   "id": "EC03-F01",
+   "dif": "facil",
+   "ref": "Ec 3:1",
+   "pregunta": "En Eclesiastés, ¿qué tiene todo lo que se quiere debajo del cielo?",
+   "explicacion": "Con esa frase se abre la lista de los tiempos.",
+   "verificar": [
+    {
+     "ref": "3:1",
+     "contiene": [
+      "todo lo que se quiere debajo del cielo tiene su hora"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su hora",
+    "Su precio",
+    "Su dueño",
+    "Su peligro"
+   ]
+  },
+  {
+   "id": "EC03-F02",
+   "dif": "facil",
+   "ref": "Ec 3:2",
+   "pregunta": "En Eclesiastés hay un tiempo de plantar. ¿Qué otro tiempo forma pareja con él?",
+   "explicacion": "Es de las primeras parejas de la lista.",
+   "verificar": [
+    {
+     "ref": "3:2",
+     "contiene": [
+      "tiempo de plantar, y tiempo de arrancar lo plantado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Arrancar lo plantado",
+    "Regar lo plantado",
+    "Podar lo plantado",
+    "Vender lo plantado"
+   ]
+  },
+  {
+   "id": "EC03-F03",
+   "dif": "facil",
+   "ref": "Ec 3:3",
+   "pregunta": "En la lista de tiempos de Eclesiastés, ¿cuál acompaña al tiempo de matar?",
+   "explicacion": "Son dos tiempos opuestos.",
+   "verificar": [
+    {
+     "ref": "3:3",
+     "contiene": [
+      "tiempo de matar, y tiempo de curar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Curar",
+    "Enterrar",
+    "Juzgar",
+    "Perdonar"
+   ]
+  },
+  {
+   "id": "EC03-F04",
+   "dif": "facil",
+   "ref": "Ec 3:4",
+   "pregunta": "En Eclesiastés, ¿qué tiempo se contrapone al tiempo de endechar?",
+   "explicacion": "Endechar es lamentarse.",
+   "verificar": [
+    {
+     "ref": "3:4",
+     "contiene": [
+      "tiempo de endechar, y tiempo de bailar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Bailar",
+    "Cantar",
+    "Ayunar",
+    "Descansar"
+   ]
+  },
+  {
+   "id": "EC03-F05",
+   "dif": "facil",
+   "ref": "Ec 3:5",
+   "pregunta": "Eclesiastés habla de un tiempo de esparcir y otro de juntar una misma cosa. ¿Cuál?",
+   "explicacion": "Forma parte de la lista de los tiempos.",
+   "verificar": [
+    {
+     "ref": "3:5",
+     "contiene": [
+      "tiempo de esparcir piedras, y tiempo de juntar piedras"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "piedras",
+    "las piedras",
+    "piedra"
+   ],
+   "mostrar": "Piedras"
+  },
+  {
+   "id": "EC03-F06",
+   "dif": "facil",
+   "ref": "Ec 3:11",
+   "pregunta": "Según el Predicador, ¿cómo hizo Dios todo en su tiempo?",
+   "explicacion": "Lo dice después de la lista de los tiempos.",
+   "verificar": [
+    {
+     "ref": "3:11",
+     "contiene": [
+      "Todo lo hizo hermoso en su tiempo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hermoso",
+    "Sencillo",
+    "Oculto",
+    "Abundante"
+   ]
+  },
+  {
+   "id": "EC03-F07",
+   "dif": "facil",
+   "ref": "Ec 3:11",
+   "pregunta": "Según el Predicador, ¿qué ha puesto Dios en el corazón de los hombres?",
+   "explicacion": "Aun así, hay cosas que no alcanzan a entender.",
+   "verificar": [
+    {
+     "ref": "3:11",
+     "contiene": [
+      "ha puesto eternidad en el corazón de ellos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "eternidad",
+    "la eternidad"
+   ],
+   "mostrar": "Eternidad"
+  },
+  {
+   "id": "EC03-F08",
+   "dif": "facil",
+   "ref": "Ec 3:13",
+   "pregunta": "En Eclesiastés, ¿qué es que todo hombre goce el bien de toda su labor?",
+   "explicacion": "El Predicador dice que lo ha conocido.",
+   "verificar": [
+    {
+     "ref": "3:13",
+     "contiene": [
+      "es don de Dios que todo hombre coma y beba, y goce el bien de toda su labor"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Don de Dios",
+    "Premio del sabio",
+    "Paga del justo",
+    "Derecho del rey"
+   ]
+  },
+  {
+   "id": "EC03-F09",
+   "dif": "facil",
+   "ref": "Ec 3:14",
+   "pregunta": "¿Cómo ha entendido el Predicador que será todo lo que Dios hace?",
+   "explicacion": "Habla de todo lo que Dios hace.",
+   "verificar": [
+    {
+     "ref": "3:14",
+     "contiene": [
+      "He entendido que todo lo que Dios hace será perpetuo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Perpetuo",
+    "Repentino",
+    "Visible",
+    "Secreto"
+   ]
+  },
+  {
+   "id": "EC03-F10",
+   "dif": "facil",
+   "ref": "Ec 3:17",
+   "pregunta": "¿A quiénes dijo el Predicador en su corazón que juzgará Dios?",
+   "explicacion": "Añade que hay un tiempo para todo lo que se hace.",
+   "verificar": [
+    {
+     "ref": "3:17",
+     "contiene": [
+      "Al justo y al impío juzgará Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al justo y al impío",
+    "Al rico y al pobre",
+    "Al rey y al siervo",
+    "Al sabio y al necio"
+   ]
+  },
+  {
+   "id": "EC03-F11",
+   "dif": "facil",
+   "ref": "Ec 3:20",
+   "pregunta": "Según el Predicador, ¿de qué es hecho todo y a qué volverá?",
+   "explicacion": "Dice que todo va a un mismo lugar.",
+   "verificar": [
+    {
+     "ref": "3:20",
+     "contiene": [
+      "todo es hecho del polvo, y todo volverá al mismo polvo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "polvo",
+    "el polvo",
+    "del polvo",
+    "al polvo",
+    "de polvo"
+   ],
+   "mostrar": "Polvo"
+  },
+  {
+   "id": "EC03-D01",
+   "dif": "dificil",
+   "ref": "Ec 3:6",
+   "pregunta": "En la lista de tiempos de Eclesiastés, ¿cuál va unido al tiempo de guardar?",
+   "explicacion": "Aparece en el mismo versículo que otra pareja.",
+   "verificar": [
+    {
+     "ref": "3:6",
+     "contiene": [
+      "tiempo de guardar, y tiempo de desechar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Desechar",
+    "Repartir",
+    "Prestar",
+    "Vender"
+   ]
+  },
+  {
+   "id": "EC03-D02",
+   "dif": "dificil",
+   "ref": "Ec 3:6",
+   "pregunta": "Eclesiastés nombra un tiempo de buscar. ¿Qué tiempo lo sigue como contrario?",
+   "explicacion": "Abre uno de los versículos de la lista.",
+   "verificar": [
+    {
+     "ref": "3:6",
+     "contiene": [
+      "tiempo de buscar, y tiempo de perder"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Perder",
+    "Hallar",
+    "Esperar",
+    "Huir"
+   ]
+  },
+  {
+   "id": "EC03-D03",
+   "dif": "dificil",
+   "ref": "Ec 3:7",
+   "pregunta": "En Eclesiastés, ¿qué tiempo aparece emparejado con el tiempo de romper?",
+   "explicacion": "Está hacia el final de la lista.",
+   "verificar": [
+    {
+     "ref": "3:7",
+     "contiene": [
+      "tiempo de romper, y tiempo de coser"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Coser",
+    "Pegar",
+    "Lavar",
+    "Tejer"
+   ]
+  },
+  {
+   "id": "EC03-D04",
+   "dif": "dificil",
+   "ref": "Ec 3:11",
+   "pregunta": "Según el Predicador, ¿qué no alcanza a entender el hombre desde el principio hasta el fin?",
+   "explicacion": "Lo dice tras hablar del corazón de los hombres.",
+   "verificar": [
+    {
+     "ref": "3:11",
+     "contiene": [
+      "sin que alcance el hombre a entender la obra que ha hecho Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La obra que ha hecho Dios",
+    "La ley que dieron los reyes",
+    "La voz que tienen las bestias",
+    "La senda que siguen los astros"
+   ]
+  },
+  {
+   "id": "EC03-D05",
+   "dif": "dificil",
+   "ref": "Ec 3:12",
+   "pregunta": "El Predicador dice que no hay para los hombres cosa mejor que alegrarse y algo más. ¿Qué?",
+   "explicacion": "Dice que lo ha conocido.",
+   "verificar": [
+    {
+     "ref": "3:12",
+     "contiene": [
+      "no hay para ellos cosa mejor que alegrarse, y hacer bien en su vida"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hacer bien en su vida",
+    "Adquirir ciencia en su vida",
+    "Dejar hijos tras su vida",
+    "Guardar silencio en su vida"
+   ]
+  },
+  {
+   "id": "EC03-D06",
+   "dif": "dificil",
+   "ref": "Ec 3:14",
+   "pregunta": "En Eclesiastés, ¿qué dos cosas no se harán con lo que Dios hace?",
+   "explicacion": "El Predicador lo ha entendido así.",
+   "verificar": [
+    {
+     "ref": "3:14",
+     "contiene": [
+      "sobre aquello no se añadirá, ni de ello se disminuirá"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Añadirle ni disminuirle",
+    "Comprarlo ni venderlo",
+    "Contarlo ni medirlo",
+    "Alabarlo ni juzgarlo"
+   ]
+  },
+  {
+   "id": "EC03-D07",
+   "dif": "dificil",
+   "ref": "Ec 3:14",
+   "pregunta": "Según el Predicador, ¿para qué hace Dios lo que hace?",
+   "explicacion": "Lo dice al hablar de las obras de Dios.",
+   "verificar": [
+    {
+     "ref": "3:14",
+     "contiene": [
+      "lo hace Dios, para que delante de él teman los hombres"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para que teman delante de él los hombres",
+    "Para que canten delante de él los hombres",
+    "Para que callen delante de él los hombres",
+    "Para que dancen delante de él los hombres"
+   ]
+  },
+  {
+   "id": "EC03-D08",
+   "dif": "dificil",
+   "ref": "Ec 3:15",
+   "pregunta": "Según el Predicador, ¿qué restaura Dios?",
+   "explicacion": "Lo dice al hablar de lo que fue y de lo que ha de ser.",
+   "verificar": [
+    {
+     "ref": "3:15",
+     "contiene": [
+      "y Dios restaura lo que pasó"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo que pasó",
+    "Lo que se rompió",
+    "Lo que envejece",
+    "Lo que fue robado"
+   ]
+  },
+  {
+   "id": "EC03-D09",
+   "dif": "dificil",
+   "ref": "Ec 3:16",
+   "pregunta": "¿Qué vio el Predicador debajo del sol en lugar de la justicia?",
+   "explicacion": "También miró lo que había en lugar del juicio.",
+   "verificar": [
+    {
+     "ref": "3:16",
+     "contiene": [
+      "en lugar de la justicia, allí iniquidad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Iniquidad",
+    "Ignorancia",
+    "Pobreza",
+    "Soledad"
+   ]
+  },
+  {
+   "id": "EC03-D10",
+   "dif": "dificil",
+   "ref": "Ec 3:19",
+   "pregunta": "Según el Predicador, ¿qué tienen igual los hombres y las bestias?",
+   "explicacion": "Dice que mueren unos como otros.",
+   "verificar": [
+    {
+     "ref": "3:19",
+     "contiene": [
+      "una misma respiración tienen todos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Una misma respiración",
+    "Una misma fuerza",
+    "Una misma comida",
+    "Un mismo sueño"
+   ]
+  },
+  {
+   "id": "EC03-D11",
+   "dif": "dificil",
+   "ref": "Ec 3:21",
+   "pregunta": "¿Qué pregunta el Predicador sobre el espíritu del animal?",
+   "explicacion": "En la misma pregunta habla del espíritu de los hombres.",
+   "verificar": [
+    {
+     "ref": "3:21",
+     "contiene": [
+      "el espíritu del animal desciende abajo a la tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Quién sabe que desciende a la tierra",
+    "Quién puede escuchar su lenguaje",
+    "Quién le ha dado su gran fuerza",
+    "Quién lo guarda durante la noche"
+   ]
+  }
+ ]
+}
