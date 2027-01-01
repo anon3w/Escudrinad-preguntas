@@ -1,0 +1,698 @@
+{
+ "libro": "Hageo",
+ "nivel": "Hageo 2",
+ "titulo": "Mensajes para Zorobabel y el pueblo",
+ "capitulos": [
+  2
+ ],
+ "preguntas": [
+  {
+   "id": "HAG02-F01",
+   "dif": "facil",
+   "ref": "Hag 2:3",
+   "pregunta": "En Hageo, al preguntar Jehová cómo ven ahora la casa, ¿como qué dice que es delante de sus ojos?",
+   "explicacion": "Pregunta quién la había visto antes.",
+   "verificar": [
+    {
+     "ref": "2:3",
+     "contiene": [
+      "¿No es ella como nada delante de vuestros ojos?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como nada",
+    "Como humo",
+    "Como ceniza",
+    "Como sombra"
+   ]
+  },
+  {
+   "id": "HAG02-F02",
+   "dif": "facil",
+   "ref": "Hag 2:4",
+   "pregunta": "En Hageo, ¿qué manda Jehová tanto a Zorobabel como a Josué?",
+   "explicacion": "Les dice que él está con ellos.",
+   "verificar": [
+    {
+     "ref": "2:4",
+     "contiene": [
+      "Zorobabel, esfuérzate, dice Jehová; esfuérzate también, Josué"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que se esfuercen",
+    "Que ayunen",
+    "Que guarden silencio",
+    "Que salgan a la guerra"
+   ]
+  },
+  {
+   "id": "HAG02-F03",
+   "dif": "facil",
+   "ref": "Hag 2:5",
+   "pregunta": "En Hageo, ¿de dónde salió el pueblo cuando Jehová hizo el pacto que les recuerda?",
+   "explicacion": "Jehová les dice que no teman.",
+   "verificar": [
+    {
+     "ref": "2:5",
+     "contiene": [
+      "Según el pacto que hice con vosotros cuando salisteis de Egipto"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "egipto",
+    "de egipto",
+    "de la tierra de egipto",
+    "la tierra de egipto"
+   ],
+   "mostrar": "De Egipto"
+  },
+  {
+   "id": "HAG02-F04",
+   "dif": "facil",
+   "ref": "Hag 2:5",
+   "pregunta": "En Hageo, ¿qué dice Jehová que estará en medio del pueblo?",
+   "explicacion": "Por eso les dice que no teman.",
+   "verificar": [
+    {
+     "ref": "2:5",
+     "contiene": [
+      "así mi Espíritu estará en medio de vosotros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su Espíritu",
+    "Su ángel",
+    "Su arca",
+    "Su nube"
+   ]
+  },
+  {
+   "id": "HAG02-F05",
+   "dif": "facil",
+   "ref": "Hag 2:6",
+   "pregunta": "En Hageo, ¿qué dice Jehová que hará con los cielos y la tierra?",
+   "explicacion": "Habla también del mar y de la tierra seca.",
+   "verificar": [
+    {
+     "ref": "2:6",
+     "contiene": [
+      "yo haré temblar los cielos y la tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los hará temblar",
+    "Los hará nuevos",
+    "Los cubrirá de tinieblas",
+    "Los llenará de agua"
+   ]
+  },
+  {
+   "id": "HAG02-F06",
+   "dif": "facil",
+   "ref": "Hag 2:7",
+   "pregunta": "En Hageo, ¿de qué dice Jehová que llenará la casa?",
+   "explicacion": "Lo dice después de hablar de todas las naciones.",
+   "verificar": [
+    {
+     "ref": "2:7",
+     "contiene": [
+      "llenaré de gloria esta casa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De gloria",
+    "De incienso",
+    "De cánticos",
+    "De sabiduría"
+   ]
+  },
+  {
+   "id": "HAG02-F07",
+   "dif": "facil",
+   "ref": "Hag 2:8",
+   "pregunta": "En Hageo, ¿qué dos metales dice Jehová que son suyos?",
+   "explicacion": "Lo dice al hablar de la casa.",
+   "verificar": [
+    {
+     "ref": "2:8",
+     "contiene": [
+      "Mía es la plata, y mío es el oro"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "plata oro",
+    "plata y oro",
+    "la plata y el oro",
+    "oro y plata",
+    "el oro y la plata"
+   ],
+   "mostrar": "La plata y el oro",
+   "conjunto": true
+  },
+  {
+   "id": "HAG02-F08",
+   "dif": "facil",
+   "ref": "Hag 2:9",
+   "pregunta": "En Hageo, ¿qué dice Jehová que dará en el lugar de la casa?",
+   "explicacion": "Lo dice al hablar de cómo será la casa más adelante.",
+   "verificar": [
+    {
+     "ref": "2:9",
+     "contiene": [
+      "daré paz en este lugar"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "paz",
+    "la paz"
+   ],
+   "mostrar": "Paz"
+  },
+  {
+   "id": "HAG02-F09",
+   "dif": "facil",
+   "ref": "Hag 2:11",
+   "pregunta": "¿Acerca de qué debía preguntar Hageo a los sacerdotes?",
+   "explicacion": "Hageo les hace dos preguntas.",
+   "verificar": [
+    {
+     "ref": "2:11",
+     "contiene": [
+      "Pregunta ahora a los sacerdotes acerca de la ley"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De la ley",
+    "Del diezmo",
+    "Del sábado",
+    "Del arca"
+   ]
+  },
+  {
+   "id": "HAG02-F10",
+   "dif": "facil",
+   "ref": "Hag 2:14",
+   "pregunta": "En Hageo, ¿cómo dice Jehová que es todo lo que el pueblo ofrece?",
+   "explicacion": "Dice lo mismo de toda obra de sus manos.",
+   "verificar": [
+    {
+     "ref": "2:14",
+     "contiene": [
+      "todo lo que aquí ofrecen es inmundo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Inmundo",
+    "Escaso",
+    "Robado",
+    "Ajeno"
+   ]
+  },
+  {
+   "id": "HAG02-F11",
+   "dif": "facil",
+   "ref": "Hag 2:17",
+   "pregunta": "En Hageo, ¿qué dice Jehová que el pueblo no hizo aunque él lo hirió?",
+   "explicacion": "Los había herido en toda obra de sus manos.",
+   "verificar": [
+    {
+     "ref": "2:17",
+     "contiene": [
+      "Os herí con viento solano",
+      "mas no os convertisteis a mí"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Convertirse a él",
+    "Pagar sus votos",
+    "Guardar el sábado",
+    "Repartir su pan"
+   ]
+  },
+  {
+   "id": "HAG02-F12",
+   "dif": "facil",
+   "ref": "Hag 2:18",
+   "pregunta": "En Hageo, ¿qué parte del templo de Jehová se puso el día desde el que manda meditar al pueblo?",
+   "explicacion": "Les pide varias veces que mediten en su corazón.",
+   "verificar": [
+    {
+     "ref": "2:18",
+     "contiene": [
+      "desde el día que se echó el cimiento del templo de Jehová"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "el cimiento",
+    "cimiento",
+    "los cimientos",
+    "cimientos",
+    "su cimiento"
+   ],
+   "mostrar": "El cimiento"
+  },
+  {
+   "id": "HAG02-F13",
+   "dif": "facil",
+   "ref": "Hag 2:19",
+   "pregunta": "En Hageo, ¿qué dice Jehová que hará con el pueblo desde el día en que le manda meditar?",
+   "explicacion": "Lo dice cuando los árboles aún no habían florecido.",
+   "verificar": [
+    {
+     "ref": "2:19",
+     "contiene": [
+      "desde este día os bendeciré"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo bendecirá",
+    "Lo multiplicará",
+    "Lo reunirá",
+    "Lo coronará"
+   ]
+  },
+  {
+   "id": "HAG02-F14",
+   "dif": "facil",
+   "ref": "Hag 2:23",
+   "pregunta": "En Hageo, ¿como qué dice Jehová que pondrá a Zorobabel?",
+   "explicacion": "Se lo dice al anunciarle que lo tomará.",
+   "verificar": [
+    {
+     "ref": "2:23",
+     "contiene": [
+      "te pondré como anillo de sellar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como anillo de sellar",
+    "Como corona de oro",
+    "Como columna de bronce",
+    "Como vara de almendro"
+   ]
+  },
+  {
+   "id": "HAG02-F15",
+   "dif": "facil",
+   "ref": "Hag 2:23",
+   "pregunta": "En Hageo, ¿cómo llama Jehová a Zorobabel al decirle que lo tomará?",
+   "explicacion": "También lo llama hijo de Salatiel.",
+   "verificar": [
+    {
+     "ref": "2:23",
+     "contiene": [
+      "te tomaré, oh Zorobabel hijo de Salatiel, siervo mío"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Siervo mío",
+    "Amigo mío",
+    "Profeta mío",
+    "Pastor mío"
+   ]
+  },
+  {
+   "id": "HAG02-D01",
+   "dif": "dificil",
+   "ref": "Hag 2:1",
+   "pregunta": "¿En qué mes mandó Jehová a Hageo preguntar quién había visto la casa en su estado primero?",
+   "explicacion": "Debía hablar a Zorobabel, a Josué y al resto del pueblo.",
+   "verificar": [
+    {
+     "ref": "2:1",
+     "contiene": [
+      "En el mes séptimo"
+     ]
+    },
+    {
+     "ref": "2:3",
+     "contiene": [
+      "¿Quién ha quedado entre vosotros que haya visto esta casa"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "septimo",
+    "el septimo",
+    "mes septimo",
+    "el mes septimo",
+    "en el mes septimo",
+    "en el septimo",
+    "septimo mes",
+    "el septimo mes",
+    "en el septimo mes",
+    "7",
+    "siete"
+   ],
+   "mostrar": "En el mes séptimo"
+  },
+  {
+   "id": "HAG02-D02",
+   "dif": "dificil",
+   "ref": "Hag 2:1",
+   "pregunta": "¿Qué día del mes mandó Jehová a Hageo preguntar quién había visto la casa en su estado primero?",
+   "explicacion": "Debía hablar a Zorobabel, a Josué y al resto del pueblo.",
+   "verificar": [
+    {
+     "ref": "2:1",
+     "contiene": [
+      "a los veintiún días del mes, vino palabra de Jehová"
+     ]
+    },
+    {
+     "ref": "2:3",
+     "contiene": [
+      "¿Quién ha quedado entre vosotros que haya visto esta casa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El veintiuno",
+    "El doce",
+    "El quince",
+    "El primero"
+   ]
+  },
+  {
+   "id": "HAG02-D03",
+   "dif": "dificil",
+   "ref": "Hag 2:7",
+   "pregunta": "En Hageo, ¿quién dice Jehová que vendrá?",
+   "explicacion": "Lo dice al hablar de la casa.",
+   "verificar": [
+    {
+     "ref": "2:7",
+     "contiene": [
+      "vendrá el Deseado de todas las naciones"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El Deseado de todas las naciones",
+    "El Príncipe de todos los reinos",
+    "El Maestro de todos los pueblos",
+    "El Pastor de todas las ovejas"
+   ]
+  },
+  {
+   "id": "HAG02-D04",
+   "dif": "dificil",
+   "ref": "Hag 2:10",
+   "pregunta": "¿En qué mes mandó Jehová a Hageo hacer preguntas a los sacerdotes?",
+   "explicacion": "Fue en el segundo año de Darío.",
+   "verificar": [
+    {
+     "ref": "2:10",
+     "contiene": [
+      "A los veinticuatro días del noveno mes"
+     ]
+    },
+    {
+     "ref": "2:11",
+     "contiene": [
+      "Pregunta ahora a los sacerdotes"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "noveno",
+    "el noveno",
+    "mes noveno",
+    "el mes noveno",
+    "en el mes noveno",
+    "en el noveno",
+    "noveno mes",
+    "el noveno mes",
+    "en el noveno mes",
+    "del noveno mes",
+    "9",
+    "nueve"
+   ],
+   "mostrar": "En el noveno mes"
+  },
+  {
+   "id": "HAG02-D05",
+   "dif": "dificil",
+   "ref": "Hag 2:12",
+   "pregunta": "En la pregunta de Hageo a los sacerdotes, ¿dónde llevaría alguien la carne santificada?",
+   "explicacion": "Preguntaba qué pasaría con la comida que tocase.",
+   "verificar": [
+    {
+     "ref": "2:12",
+     "contiene": [
+      "Si alguno llevare carne santificada en la falda de su ropa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En la falda de su ropa",
+    "En un canasto de mimbre",
+    "En una vasija de barro",
+    "En un plato de bronce"
+   ]
+  },
+  {
+   "id": "HAG02-D06",
+   "dif": "dificil",
+   "ref": "Hag 2:13",
+   "pregunta": "En la segunda pregunta de Hageo a los sacerdotes, ¿a causa de qué no estaría limpio quien tocase la comida?",
+   "explicacion": "Los sacerdotes respondieron también a esta pregunta.",
+   "verificar": [
+    {
+     "ref": "2:13",
+     "contiene": [
+      "Si un inmundo a causa de cuerpo muerto tocare alguna cosa de estas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De un cuerpo muerto",
+    "De la lepra",
+    "De un animal",
+    "De la sangre"
+   ]
+  },
+  {
+   "id": "HAG02-D07",
+   "dif": "dificil",
+   "ref": "Hag 2:16",
+   "pregunta": "En Hageo, ¿cuántas efas había en el montón cuando venían a buscar veinte?",
+   "explicacion": "En el lagar también hallaban menos.",
+   "verificar": [
+    {
+     "ref": "2:16",
+     "contiene": [
+      "venían al montón de veinte efas, y había diez"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "diez",
+    "10",
+    "diez efas",
+    "10 efas"
+   ],
+   "mostrar": "Diez"
+  },
+  {
+   "id": "HAG02-D08",
+   "dif": "dificil",
+   "ref": "Hag 2:16",
+   "pregunta": "En Hageo, ¿cuántos cántaros venían a sacar del lagar cuando solo había veinte?",
+   "explicacion": "En el montón también hallaban menos.",
+   "verificar": [
+    {
+     "ref": "2:16",
+     "contiene": [
+      "venían al lagar para sacar cincuenta cántaros, y había veinte"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cincuenta",
+    "50",
+    "cincuenta cantaros",
+    "50 cantaros"
+   ],
+   "mostrar": "Cincuenta"
+  },
+  {
+   "id": "HAG02-D09",
+   "dif": "dificil",
+   "ref": "Hag 2:17",
+   "pregunta": "En Hageo, además del tizoncillo y el granizo, ¿con qué hirió Jehová al pueblo en toda obra de sus manos?",
+   "explicacion": "Jehová se lo recuerda al pueblo.",
+   "verificar": [
+    {
+     "ref": "2:17",
+     "contiene": [
+      "Os herí con viento solano, con tizoncillo y con granizo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con viento solano",
+    "Con langosta",
+    "Con fuego",
+    "Con úlceras"
+   ]
+  },
+  {
+   "id": "HAG02-D10",
+   "dif": "dificil",
+   "ref": "Hag 2:19",
+   "pregunta": "En Hageo, además de la vid, la higuera y el olivo, ¿qué árbol dice Jehová que no ha florecido todavía?",
+   "explicacion": "Jehová pregunta también por la simiente en el granero.",
+   "verificar": [
+    {
+     "ref": "2:19",
+     "contiene": [
+      "ni el granado, ni el árbol de olivo ha florecido todavía"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "el granado",
+    "granado",
+    "granados",
+    "los granados"
+   ],
+   "mostrar": "El granado"
+  },
+  {
+   "id": "HAG02-D11",
+   "dif": "dificil",
+   "ref": "Hag 2:20",
+   "pregunta": "¿Qué día del mes vino a Hageo palabra de Jehová por segunda vez, con un mensaje para Zorobabel?",
+   "explicacion": "Ese mismo día Jehová ya le había hablado.",
+   "verificar": [
+    {
+     "ref": "2:20",
+     "contiene": [
+      "Vino por segunda vez palabra de Jehová a Hageo, a los veinticuatro días del mismo mes"
+     ]
+    },
+    {
+     "ref": "2:21",
+     "contiene": [
+      "Habla a Zorobabel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El veinticuatro",
+    "El dieciocho",
+    "El trece",
+    "El último"
+   ]
+  },
+  {
+   "id": "HAG02-D12",
+   "dif": "dificil",
+   "ref": "Hag 2:22",
+   "pregunta": "En el mensaje de Hageo a Zorobabel, ¿qué dice Jehová que trastornará, además de los carros?",
+   "explicacion": "También destruirá la fuerza de los reinos de las naciones.",
+   "verificar": [
+    {
+     "ref": "2:22",
+     "contiene": [
+      "trastornaré el trono de los reinos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El trono de los reinos",
+    "El altar de los ídolos",
+    "El muro de las ciudades",
+    "El consejo de los sabios"
+   ]
+  },
+  {
+   "id": "HAG02-D13",
+   "dif": "dificil",
+   "ref": "Hag 2:22",
+   "pregunta": "En el mensaje de Hageo a Zorobabel, ¿por la espada de quién vendrán abajo los jinetes?",
+   "explicacion": "Lo dice de los caballos y de quienes los montan.",
+   "verificar": [
+    {
+     "ref": "2:22",
+     "contiene": [
+      "vendrán abajo los caballos y sus jinetes, cada cual por la espada de su hermano"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De su hermano",
+    "De su rey",
+    "De su siervo",
+    "De su vecino"
+   ]
+  },
+  {
+   "id": "HAG02-D14",
+   "dif": "dificil",
+   "ref": "Hag 2:23",
+   "pregunta": "En Hageo, ¿qué razón da Jehová a Zorobabel al decirle que en aquel día lo tomará?",
+   "explicacion": "Se lo dice al final del libro.",
+   "verificar": [
+    {
+     "ref": "2:23",
+     "contiene": [
+      "porque yo te escogí"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque lo escogió",
+    "Porque lo probó",
+    "Porque le obedeció",
+    "Porque le temió"
+   ]
+  }
+ ]
+}

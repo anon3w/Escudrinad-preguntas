@@ -1,0 +1,516 @@
+{
+ "libro": "Cantar de los Cantares",
+ "nivel": "Cantares 6",
+ "titulo": "Única entre muchas",
+ "capitulos": [
+  6
+ ],
+ "preguntas": [
+  {
+   "id": "CNT06-F01",
+   "dif": "facil",
+   "ref": "Cnt 6:1",
+   "pregunta": "Al comienzo de Cantares 6, ¿qué le preguntan a la amada sobre su amado?",
+   "explicacion": "Se ofrecen a buscarlo con ella.",
+   "verificar": [
+    {
+     "ref": "6:1",
+     "contiene": [
+      "¿A dónde se ha ido tu amado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A dónde se ha ido",
+    "Cuándo la conoció",
+    "Cómo se llama",
+    "Por qué la ama"
+   ]
+  },
+  {
+   "id": "CNT06-F02",
+   "dif": "facil",
+   "ref": "Cnt 6:2",
+   "pregunta": "¿Qué flores fue a recoger el amado, según la amada de Cantares?",
+   "explicacion": "También fue a apacentar.",
+   "verificar": [
+    {
+     "ref": "6:2",
+     "contiene": [
+      "para recoger los lirios"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "lirios",
+    "los lirios",
+    "lirio"
+   ],
+   "mostrar": "Lirios"
+  },
+  {
+   "id": "CNT06-F03",
+   "dif": "facil",
+   "ref": "Cnt 6:4",
+   "pregunta": "En Cantares, ¿como qué ciudad es «de desear» la amiga?",
+   "explicacion": "En la misma frase la compara con otra ciudad.",
+   "verificar": [
+    {
+     "ref": "6:4",
+     "contiene": [
+      "De desear, como Jerusalén"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jerusalen",
+    "como jerusalen"
+   ],
+   "mostrar": "Jerusalén"
+  },
+  {
+   "id": "CNT06-F04",
+   "dif": "facil",
+   "ref": "Cnt 6:4",
+   "pregunta": "En Cantares, ¿como qué es «imponente» la amiga?",
+   "explicacion": "La misma comparación se repite más adelante.",
+   "verificar": [
+    {
+     "ref": "6:4",
+     "contiene": [
+      "Imponente como ejércitos en orden"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como ejércitos en orden",
+    "Como torres de guerra",
+    "Como montes nevados",
+    "Como carros de Faraón"
+   ]
+  },
+  {
+   "id": "CNT06-F05",
+   "dif": "facil",
+   "ref": "Cnt 6:5",
+   "pregunta": "En Cantares, ¿qué se le pide a la amiga que aparte, porque vencieron al que habla?",
+   "explicacion": "Después él habla de su cabello.",
+   "verificar": [
+    {
+     "ref": "6:5",
+     "contiene": [
+      "Aparta tus ojos de delante de mí, Porque ellos me vencieron"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ojos",
+    "sus ojos",
+    "los ojos",
+    "tus ojos"
+   ],
+   "mostrar": "Sus ojos"
+  },
+  {
+   "id": "CNT06-F06",
+   "dif": "facil",
+   "ref": "Cnt 6:8",
+   "pregunta": "¿Cuántas son las reinas que se mencionan en Cantares?",
+   "explicacion": "La cifra aparece junto a la de las concubinas.",
+   "verificar": [
+    {
+     "ref": "6:8",
+     "contiene": [
+      "Sesenta son las reinas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sesenta",
+    "60",
+    "son sesenta"
+   ],
+   "mostrar": "Sesenta"
+  },
+  {
+   "id": "CNT06-F07",
+   "dif": "facil",
+   "ref": "Cnt 6:9",
+   "pregunta": "En Cantares, ¿con el nombre de qué ave se llama a la que es «la perfecta mía»?",
+   "explicacion": "De ella se dice que es una.",
+   "verificar": [
+    {
+     "ref": "6:9",
+     "contiene": [
+      "Mas una es la paloma mía, la perfecta mía"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "paloma",
+    "la paloma",
+    "una paloma",
+    "paloma mia"
+   ],
+   "mostrar": "Paloma"
+  },
+  {
+   "id": "CNT06-F08",
+   "dif": "facil",
+   "ref": "Cnt 6:9",
+   "pregunta": "¿De quién es «la única» la mujer a la que se llama «la perfecta mía»?",
+   "explicacion": "Es la escogida de la que la dio a luz.",
+   "verificar": [
+    {
+     "ref": "6:9",
+     "contiene": [
+      "Es la única de su madre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De su madre",
+    "De su pueblo",
+    "De su padre",
+    "De su ciudad"
+   ]
+  },
+  {
+   "id": "CNT06-F09",
+   "dif": "facil",
+   "ref": "Cnt 6:10",
+   "pregunta": "En la pregunta «¿Quién es ésta…?» de Cantares 6, ¿como qué es «hermosa»?",
+   "explicacion": "La pregunta reúne varias comparaciones.",
+   "verificar": [
+    {
+     "ref": "6:10",
+     "contiene": [
+      "Hermosa como la luna"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como la luna",
+    "Como el arco iris",
+    "Como el mar",
+    "Como las estrellas"
+   ]
+  },
+  {
+   "id": "CNT06-F10",
+   "dif": "facil",
+   "ref": "Cnt 6:10",
+   "pregunta": "En la pregunta «¿Quién es ésta…?» de Cantares 6, ¿como qué es «esclarecida»?",
+   "explicacion": "Es una de las comparaciones de esa pregunta.",
+   "verificar": [
+    {
+     "ref": "6:10",
+     "contiene": [
+      "Esclarecida como el sol"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sol",
+    "el sol",
+    "como el sol"
+   ],
+   "mostrar": "Como el sol"
+  },
+  {
+   "id": "CNT06-F11",
+   "dif": "facil",
+   "ref": "Cnt 6:11",
+   "pregunta": "En Cantares 6, ¿de qué árboles era el huerto al que descendió quien habla para ver los frutos?",
+   "explicacion": "Quería ver cómo estaban las plantas.",
+   "verificar": [
+    {
+     "ref": "6:11",
+     "contiene": [
+      "Al huerto de los nogales descendí"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De nogales",
+    "De olivos",
+    "De manzanos",
+    "De higueras"
+   ]
+  },
+  {
+   "id": "CNT06-F12",
+   "dif": "facil",
+   "ref": "Cnt 6:13",
+   "pregunta": "¿Cómo llaman en Cantares a la mujer a la que piden varias veces que se vuelva?",
+   "explicacion": "Le dicen que quieren mirarla.",
+   "verificar": [
+    {
+     "ref": "6:13",
+     "contiene": [
+      "Vuélvete, vuélvete, oh sulamita"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sulamita",
+    "la sulamita"
+   ],
+   "mostrar": "Sulamita"
+  },
+  {
+   "id": "CNT06-D01",
+   "dif": "dificil",
+   "ref": "Cnt 6:2",
+   "pregunta": "¿De qué son las eras a las que descendió el amado de Cantares?",
+   "explicacion": "Así lo explica la amada.",
+   "verificar": [
+    {
+     "ref": "6:2",
+     "contiene": [
+      "a las eras de las especias"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De las especias",
+    "Del trigo",
+    "De la cebada",
+    "Del lino"
+   ]
+  },
+  {
+   "id": "CNT06-D02",
+   "dif": "dificil",
+   "ref": "Cnt 6:4",
+   "pregunta": "En Cantares, ¿como qué ciudad es «hermosa» la amiga?",
+   "explicacion": "Es la primera ciudad con la que se la compara.",
+   "verificar": [
+    {
+     "ref": "6:4",
+     "contiene": [
+      "Hermosa eres tú, oh amiga mía, como Tirsa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tirsa",
+    "Samaria",
+    "Hebrón",
+    "Siquem"
+   ]
+  },
+  {
+   "id": "CNT06-D03",
+   "dif": "dificil",
+   "ref": "Cnt 6:8",
+   "pregunta": "¿Cuántas son las concubinas que se mencionan en Cantares?",
+   "explicacion": "Son más que las reinas.",
+   "verificar": [
+    {
+     "ref": "6:8",
+     "contiene": [
+      "ochenta las concubinas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ochenta",
+    "80",
+    "son ochenta"
+   ],
+   "mostrar": "Ochenta"
+  },
+  {
+   "id": "CNT06-D04",
+   "dif": "dificil",
+   "ref": "Cnt 6:8",
+   "pregunta": "Cuando se cuentan las reinas y las concubinas en Cantares, ¿quiénes son «sin número»?",
+   "explicacion": "De reinas y concubinas sí se da la cifra.",
+   "verificar": [
+    {
+     "ref": "6:8",
+     "contiene": [
+      "Y las doncellas sin número"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las doncellas",
+    "Las siervas",
+    "Las cantoras",
+    "Las viudas"
+   ]
+  },
+  {
+   "id": "CNT06-D05",
+   "dif": "dificil",
+   "ref": "Cnt 6:9",
+   "pregunta": "En Cantares, ¿cómo llamaron las que vieron a «la perfecta mía»?",
+   "explicacion": "Otras mujeres además la alabaron.",
+   "verificar": [
+    {
+     "ref": "6:9",
+     "contiene": [
+      "La vieron las doncellas, y la llamaron bienaventurada"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Bienaventurada",
+    "Princesa",
+    "Misericordiosa",
+    "Virtuosa"
+   ]
+  },
+  {
+   "id": "CNT06-D06",
+   "dif": "dificil",
+   "ref": "Cnt 6:9",
+   "pregunta": "En Cantares, ¿quiénes alabaron a «la perfecta mía»?",
+   "explicacion": "No fueron las únicas que hablaron bien de ella.",
+   "verificar": [
+    {
+     "ref": "6:9",
+     "contiene": [
+      "Las reinas y las concubinas, y la alabaron"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las reinas y las concubinas",
+    "Las madres y las hermanas",
+    "Las siervas y las cantoras",
+    "Las viudas y las esposas"
+   ]
+  },
+  {
+   "id": "CNT06-D07",
+   "dif": "dificil",
+   "ref": "Cnt 6:10",
+   "pregunta": "En la pregunta «¿Quién es ésta…?» de Cantares 6, ¿como qué «se muestra»?",
+   "explicacion": "Es la primera comparación de la pregunta.",
+   "verificar": [
+    {
+     "ref": "6:10",
+     "contiene": [
+      "¿Quién es ésta que se muestra como el alba"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como el alba",
+    "Como el relámpago",
+    "Como la lluvia",
+    "Como la nube"
+   ]
+  },
+  {
+   "id": "CNT06-D08",
+   "dif": "dificil",
+   "ref": "Cnt 6:11",
+   "pregunta": "En Cantares 6, ¿los frutos de qué lugar fue a ver quien dice «al huerto… descendí»?",
+   "explicacion": "También quería ver las vides.",
+   "verificar": [
+    {
+     "ref": "6:11",
+     "contiene": [
+      "A ver los frutos del valle"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Del valle",
+    "Del monte",
+    "Del desierto",
+    "De la ribera"
+   ]
+  },
+  {
+   "id": "CNT06-D09",
+   "dif": "dificil",
+   "ref": "Cnt 6:11",
+   "pregunta": "En Cantares 6, ¿qué árboles quería ver si florecían quien dice «al huerto… descendí»?",
+   "explicacion": "De las vides quería ver si brotaban.",
+   "verificar": [
+    {
+     "ref": "6:11",
+     "contiene": [
+      "Si florecían los granados"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "granados",
+    "los granados",
+    "granado"
+   ],
+   "mostrar": "Los granados"
+  },
+  {
+   "id": "CNT06-D10",
+   "dif": "dificil",
+   "ref": "Cnt 6:12",
+   "pregunta": "En Cantares 6, ¿entre los carros de quién dice quien habla que le puso su alma?",
+   "explicacion": "Fue antes que lo supiera.",
+   "verificar": [
+    {
+     "ref": "6:12",
+     "contiene": [
+      "mi alma me puso Entre los carros de Aminadab"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Aminadab",
+    "De Absalón",
+    "De Josafat",
+    "De Jeroboam"
+   ]
+  },
+  {
+   "id": "CNT06-D11",
+   "dif": "dificil",
+   "ref": "Cnt 6:13",
+   "pregunta": "¿Qué se responde en Cantares 6 cuando preguntan qué verán en la mujer a la que piden que se vuelva?",
+   "explicacion": "La pregunta sigue al deseo de mirarla.",
+   "verificar": [
+    {
+     "ref": "6:13",
+     "contiene": [
+      "Algo como la reunión de dos campamentos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Algo como la reunión de dos campamentos",
+    "Algo como la llegada de un gran rey",
+    "Algo como el resplandor de una corona",
+    "Algo como la danza de muchas doncellas"
+   ]
+  }
+ ]
+}

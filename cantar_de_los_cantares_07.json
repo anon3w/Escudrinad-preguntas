@@ -1,0 +1,411 @@
+{
+ "libro": "Cantar de los Cantares",
+ "nivel": "Cantares 7",
+ "titulo": "Elogio de la amada",
+ "capitulos": [
+  7
+ ],
+ "preguntas": [
+  {
+   "id": "CNT07-F01",
+   "dif": "facil",
+   "ref": "Cnt 7:1",
+   "pregunta": "En Cantares, ¿con qué calzado son hermosos los pies de la mujer elogiada?",
+   "explicacion": "Por los pies empieza el elogio.",
+   "verificar": [
+    {
+     "ref": "7:1",
+     "contiene": [
+      "¡Cuán hermosos son tus pies en las sandalias"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sandalias",
+    "las sandalias",
+    "con sandalias",
+    "en las sandalias",
+    "unas sandalias"
+   ],
+   "mostrar": "Con sandalias"
+  },
+  {
+   "id": "CNT07-F02",
+   "dif": "facil",
+   "ref": "Cnt 7:4",
+   "pregunta": "¿Con qué se comparan los ojos de la mujer en Cantares 7?",
+   "explicacion": "La comparación añade junto a qué puerta están.",
+   "verificar": [
+    {
+     "ref": "7:4",
+     "contiene": [
+      "Tus ojos, como los estanques de Hesbón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con los estanques de Hesbón",
+    "Con los pozos de Beerseba",
+    "Con las fuentes de Elim",
+    "Con las aguas del Jordán"
+   ]
+  },
+  {
+   "id": "CNT07-F03",
+   "dif": "facil",
+   "ref": "Cnt 7:4",
+   "pregunta": "¿Con qué torre se compara la nariz de la mujer en Cantares?",
+   "explicacion": "También se dice hacia dónde mira esa torre.",
+   "verificar": [
+    {
+     "ref": "7:4",
+     "contiene": [
+      "Tu nariz, como la torre del Líbano"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con la torre del Líbano",
+    "Con la torre de Siloé",
+    "Con la torre de Siquem",
+    "Con la torre de Jezreel"
+   ]
+  },
+  {
+   "id": "CNT07-F04",
+   "dif": "facil",
+   "ref": "Cnt 7:5",
+   "pregunta": "¿Con qué lugar se compara la cabeza de la mujer en Cantares 7?",
+   "explicacion": "Después se habla de su cabello.",
+   "verificar": [
+    {
+     "ref": "7:5",
+     "contiene": [
+      "Tu cabeza encima de ti, como el Carmelo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "carmelo",
+    "el carmelo",
+    "con el carmelo",
+    "monte carmelo",
+    "el monte carmelo",
+    "con el monte carmelo"
+   ],
+   "mostrar": "Con el Carmelo"
+  },
+  {
+   "id": "CNT07-F05",
+   "dif": "facil",
+   "ref": "Cnt 7:5",
+   "pregunta": "¿Con qué se compara el cabello de la mujer en Cantares 7?",
+   "explicacion": "Lo que se nombra está suspendido.",
+   "verificar": [
+    {
+     "ref": "7:5",
+     "contiene": [
+      "el cabello de tu cabeza, como la púrpura del rey"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con la púrpura del rey",
+    "Con el lino del sacerdote",
+    "Con la lana del cordero",
+    "Con el velo de la esposa"
+   ]
+  },
+  {
+   "id": "CNT07-F06",
+   "dif": "facil",
+   "ref": "Cnt 7:7",
+   "pregunta": "En Cantares, ¿a qué árbol es semejante la estatura de la mujer?",
+   "explicacion": "El que habla quiere asir sus ramas.",
+   "verificar": [
+    {
+     "ref": "7:7",
+     "contiene": [
+      "Tu estatura es semejante a la palmera"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A la palmera",
+    "Al ciprés",
+    "Al cedro",
+    "Al olivo"
+   ]
+  },
+  {
+   "id": "CNT07-F07",
+   "dif": "facil",
+   "ref": "Cnt 7:11",
+   "pregunta": "En Cantares 7, ¿a dónde invita la amada a su amado a salir?",
+   "explicacion": "Le pide que venga con ella.",
+   "verificar": [
+    {
+     "ref": "7:11",
+     "contiene": [
+      "Ven, oh amado mío, salgamos al campo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al campo",
+    "Al mar",
+    "Al templo",
+    "Al desierto"
+   ]
+  },
+  {
+   "id": "CNT07-F08",
+   "dif": "facil",
+   "ref": "Cnt 7:12",
+   "pregunta": "En Cantares 7, ¿a dónde quiere ir la amada con su amado al levantarse de mañana?",
+   "explicacion": "Quiere ver cómo están las plantas.",
+   "verificar": [
+    {
+     "ref": "7:12",
+     "contiene": [
+      "Levantémonos de mañana a las viñas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A las viñas",
+    "A las eras",
+    "A los pozos",
+    "A los rebaños"
+   ]
+  },
+  {
+   "id": "CNT07-F09",
+   "dif": "facil",
+   "ref": "Cnt 7:13",
+   "pregunta": "En Cantares 7, ¿qué plantas «han dado olor»?",
+   "explicacion": "La amada lo dice antes de hablar de las frutas.",
+   "verificar": [
+    {
+     "ref": "7:13",
+     "contiene": [
+      "Las mandrágoras han dado olor"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las mandrágoras",
+    "Los nardos",
+    "Los lirios",
+    "Las rosas"
+   ]
+  },
+  {
+   "id": "CNT07-D01",
+   "dif": "dificil",
+   "ref": "Cnt 7:1",
+   "pregunta": "En Cantares 7, ¿de quién es hija la mujer elogiada?",
+   "explicacion": "Así se la llama al empezar el elogio.",
+   "verificar": [
+    {
+     "ref": "7:1",
+     "contiene": [
+      "Oh hija de príncipe"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De príncipe",
+    "De sacerdote",
+    "De profeta",
+    "De pastor"
+   ]
+  },
+  {
+   "id": "CNT07-D02",
+   "dif": "dificil",
+   "ref": "Cnt 7:4",
+   "pregunta": "En Cantares 7, ¿de qué material es la torre con que se compara el cuello de la mujer?",
+   "explicacion": "Después del cuello se nombran los ojos.",
+   "verificar": [
+    {
+     "ref": "7:4",
+     "contiene": [
+      "Tu cuello, como torre de marfil"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "marfil",
+    "de marfil",
+    "el marfil"
+   ],
+   "mostrar": "De marfil"
+  },
+  {
+   "id": "CNT07-D03",
+   "dif": "dificil",
+   "ref": "Cnt 7:4",
+   "pregunta": "En Cantares 7, ¿cómo se llama la puerta que se nombra al hablar de los ojos de la mujer?",
+   "explicacion": "Sirve para situar aquello con que se comparan.",
+   "verificar": [
+    {
+     "ref": "7:4",
+     "contiene": [
+      "junto a la puerta de Bat-rabim"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Bat-rabim",
+    "Efraín",
+    "Benjamín",
+    "Micmas"
+   ]
+  },
+  {
+   "id": "CNT07-D04",
+   "dif": "dificil",
+   "ref": "Cnt 7:4",
+   "pregunta": "En Cantares 7, ¿hacia dónde mira la torre con que se compara la nariz de la mujer?",
+   "explicacion": "Es un detalle añadido a la comparación.",
+   "verificar": [
+    {
+     "ref": "7:4",
+     "contiene": [
+      "Tu nariz, como la torre del Líbano, Que mira hacia Damasco"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "damasco",
+    "hacia damasco",
+    "a damasco"
+   ],
+   "mostrar": "Hacia Damasco"
+  },
+  {
+   "id": "CNT07-D05",
+   "dif": "dificil",
+   "ref": "Cnt 7:5",
+   "pregunta": "En Cantares 7, ¿dónde está suspendido aquello con que se compara el cabello de la mujer?",
+   "explicacion": "El cabello se nombra justo después de la cabeza.",
+   "verificar": [
+    {
+     "ref": "7:5",
+     "contiene": [
+      "Suspendida en los corredores"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En los corredores",
+    "En las ventanas",
+    "En los muros",
+    "En las puertas"
+   ]
+  },
+  {
+   "id": "CNT07-D06",
+   "dif": "dificil",
+   "ref": "Cnt 7:9",
+   "pregunta": "En Cantares, ¿los labios de quiénes hace hablar el buen vino?",
+   "explicacion": "Se dice además que el vino entra suavemente.",
+   "verificar": [
+    {
+     "ref": "7:9",
+     "contiene": [
+      "hace hablar los labios de los viejos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De los viejos",
+    "De los mudos",
+    "De los reyes",
+    "De los pastores"
+   ]
+  },
+  {
+   "id": "CNT07-D07",
+   "dif": "dificil",
+   "ref": "Cnt 7:11",
+   "pregunta": "En Cantares 7, ¿dónde propone la amada a su amado que moren?",
+   "explicacion": "Se lo dice al invitarlo a salir con ella.",
+   "verificar": [
+    {
+     "ref": "7:11",
+     "contiene": [
+      "Moremos en las aldeas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En las aldeas",
+    "En las tiendas",
+    "En las cuevas",
+    "En las torres"
+   ]
+  },
+  {
+   "id": "CNT07-D08",
+   "dif": "dificil",
+   "ref": "Cnt 7:13",
+   "pregunta": "En Cantares 7, ¿dónde hay «toda suerte de dulces frutas»?",
+   "explicacion": "La amada las ha guardado.",
+   "verificar": [
+    {
+     "ref": "7:13",
+     "contiene": [
+      "a nuestras puertas hay toda suerte de dulces frutas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A las puertas",
+    "En las mesas",
+    "En los graneros",
+    "En las azoteas"
+   ]
+  },
+  {
+   "id": "CNT07-D09",
+   "dif": "dificil",
+   "ref": "Cnt 7:13",
+   "pregunta": "En Cantares 7, ¿cómo son las dulces frutas que ha guardado la amada?",
+   "explicacion": "Hay de toda suerte.",
+   "verificar": [
+    {
+     "ref": "7:13",
+     "contiene": [
+      "toda suerte de dulces frutas, Nuevas y añejas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Nuevas y añejas",
+    "Rojas y blancas",
+    "Grandes y pequeñas",
+    "Verdes y maduras"
+   ]
+  }
+ ]
+}

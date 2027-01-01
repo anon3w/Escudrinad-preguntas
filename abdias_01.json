@@ -1,0 +1,765 @@
+{
+ "libro": "Abdías",
+ "nivel": "Abdías 1",
+ "titulo": "La visión sobre Edom",
+ "capitulos": [
+  1
+ ],
+ "preguntas": [
+  {
+   "id": "ABD01-F01",
+   "dif": "facil",
+   "ref": "Abd 1:1",
+   "pregunta": "En la visión de Abdías, ¿a quiénes ha sido enviado mensajero?",
+   "explicacion": "Se oye un pregón que llama a la batalla.",
+   "verificar": [
+    {
+     "ref": "1:1",
+     "contiene": [
+      "mensajero ha sido enviado a las naciones"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A las naciones",
+    "A los sacerdotes",
+    "A los profetas",
+    "A los ancianos"
+   ]
+  },
+  {
+   "id": "ABD01-F02",
+   "dif": "facil",
+   "ref": "Abd 1:2",
+   "pregunta": "En Abdías, ¿cómo dice Jehová a Edom que lo ha hecho?",
+   "explicacion": "Añade que está abatido en gran manera.",
+   "verificar": [
+    {
+     "ref": "1:2",
+     "contiene": [
+      "pequeño te he hecho entre las naciones"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Pequeño",
+    "Extraño",
+    "Errante",
+    "Estéril"
+   ]
+  },
+  {
+   "id": "ABD01-F03",
+   "dif": "facil",
+   "ref": "Abd 1:3",
+   "pregunta": "Según dice Jehová a Edom en Abdías, ¿qué había en su corazón que lo ha engañado?",
+   "explicacion": "Edom se sentía seguro en su altísima morada.",
+   "verificar": [
+    {
+     "ref": "1:3",
+     "contiene": [
+      "La soberbia de tu corazón te ha engañado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Soberbia",
+    "Envidia",
+    "Codicia",
+    "Temor"
+   ]
+  },
+  {
+   "id": "ABD01-F04",
+   "dif": "facil",
+   "ref": "Abd 1:3",
+   "pregunta": "En Abdías, ¿dónde dice Jehová que mora Edom?",
+   "explicacion": "Llama altísima a esa morada.",
+   "verificar": [
+    {
+     "ref": "1:3",
+     "contiene": [
+      "tú que moras en las hendiduras de las peñas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En las hendiduras de las peñas",
+    "En las orillas del mar",
+    "En los valles de los ríos",
+    "En las tiendas del desierto"
+   ]
+  },
+  {
+   "id": "ABD01-F05",
+   "dif": "facil",
+   "ref": "Abd 1:4",
+   "pregunta": "En Abdías, ¿como qué ave podría remontarse Edom, en palabras de Jehová?",
+   "explicacion": "Ni siquiera así escaparía de Jehová.",
+   "verificar": [
+    {
+     "ref": "1:4",
+     "contiene": [
+      "Si te remontares como águila"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "aguila",
+    "un aguila",
+    "el aguila",
+    "como aguila",
+    "como un aguila"
+   ],
+   "mostrar": "Águila"
+  },
+  {
+   "id": "ABD01-F06",
+   "dif": "facil",
+   "ref": "Abd 1:6",
+   "pregunta": "Según Abdías, ¿qué fue buscado de Esaú?",
+   "explicacion": "Las cosas de Esaú fueron escudriñadas.",
+   "verificar": [
+    {
+     "ref": "1:6",
+     "contiene": [
+      "Sus tesoros escondidos fueron buscados"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sus tesoros escondidos",
+    "Sus rebaños perdidos",
+    "Sus hijos cautivos",
+    "Sus armas enterradas"
+   ]
+  },
+  {
+   "id": "ABD01-F07",
+   "dif": "facil",
+   "ref": "Abd 1:8",
+   "pregunta": "En Abdías, Jehová habla de hacer que perezcan en aquel día ciertos hombres de Edom. ¿Cuáles?",
+   "explicacion": "También habla de la prudencia del monte de Esaú.",
+   "verificar": [
+    {
+     "ref": "1:8",
+     "contiene": [
+      "los sabios de Edom"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los sabios",
+    "Los sacerdotes",
+    "Los mercaderes",
+    "Los pastores"
+   ]
+  },
+  {
+   "id": "ABD01-F08",
+   "dif": "facil",
+   "ref": "Abd 1:10",
+   "pregunta": "En Abdías, ¿por la injuria a qué hermano dice Jehová a Edom que será cortado para siempre?",
+   "explicacion": "Jehová le recuerda que es su hermano.",
+   "verificar": [
+    {
+     "ref": "1:10",
+     "contiene": [
+      "Por la injuria a tu hermano Jacob",
+      "serás cortado para siempre"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jacob",
+    "a jacob",
+    "su hermano jacob",
+    "a su hermano jacob"
+   ],
+   "mostrar": "Jacob"
+  },
+  {
+   "id": "ABD01-F09",
+   "dif": "facil",
+   "ref": "Abd 1:11",
+   "pregunta": "En Abdías, ¿sobre qué ciudad echaban suertes los extraños?",
+   "explicacion": "Jehová dice a Edom que él era como uno de ellos.",
+   "verificar": [
+    {
+     "ref": "1:11",
+     "contiene": [
+      "echaban suertes sobre Jerusalén"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jerusalen",
+    "sobre jerusalen"
+   ],
+   "mostrar": "Jerusalén"
+  },
+  {
+   "id": "ABD01-F10",
+   "dif": "facil",
+   "ref": "Abd 1:13",
+   "pregunta": "En Abdías, ¿a qué no debió Edom haber echado mano en el día de la calamidad del pueblo de Jehová?",
+   "explicacion": "Es uno de los hechos que Jehová le reprocha.",
+   "verificar": [
+    {
+     "ref": "1:13",
+     "contiene": [
+      "ni haber echado mano a sus bienes en el día de su calamidad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A sus bienes",
+    "A sus ancianos",
+    "A sus sacerdotes",
+    "A sus jueces"
+   ]
+  },
+  {
+   "id": "ABD01-F11",
+   "dif": "facil",
+   "ref": "Abd 1:15",
+   "pregunta": "En Abdías, ¿cómo está el día de Jehová sobre todas las naciones?",
+   "explicacion": "A Edom se le anuncia que se hará con él como él hizo.",
+   "verificar": [
+    {
+     "ref": "1:15",
+     "contiene": [
+      "cercano está el día de Jehová sobre todas las naciones"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cercano",
+    "Escondido",
+    "Terminado",
+    "Detenido"
+   ]
+  },
+  {
+   "id": "ABD01-F12",
+   "dif": "facil",
+   "ref": "Abd 1:15",
+   "pregunta": "En Abdías, ¿sobre qué dice Jehová a Edom que volverá su recompensa?",
+   "explicacion": "Como él hizo, así se hará con él.",
+   "verificar": [
+    {
+     "ref": "1:15",
+     "contiene": [
+      "tu recompensa volverá sobre tu cabeza"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sobre su cabeza",
+    "Sobre su casa",
+    "Sobre sus hijos",
+    "Sobre sus campos"
+   ]
+  },
+  {
+   "id": "ABD01-F13",
+   "dif": "facil",
+   "ref": "Abd 1:16",
+   "pregunta": "Según Abdías, ¿qué harán continuamente todas las naciones?",
+   "explicacion": "Serán como si no hubieran sido.",
+   "verificar": [
+    {
+     "ref": "1:16",
+     "contiene": [
+      "beberán continuamente todas las naciones"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Beberán",
+    "Pelearán",
+    "Llorarán",
+    "Huirán"
+   ]
+  },
+  {
+   "id": "ABD01-F14",
+   "dif": "facil",
+   "ref": "Abd 1:17",
+   "pregunta": "En la visión de Abdías, ¿qué habrá en el monte de Sion?",
+   "explicacion": "Dice también que será santo.",
+   "verificar": [
+    {
+     "ref": "1:17",
+     "contiene": [
+      "en el monte de Sion habrá un remanente que se salve"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un remanente que se salve",
+    "Un ejército que pelee",
+    "Un profeta que anuncie",
+    "Un pueblo que llore"
+   ]
+  },
+  {
+   "id": "ABD01-F15",
+   "dif": "facil",
+   "ref": "Abd 1:17",
+   "pregunta": "Según Abdías, ¿qué recuperará la casa de Jacob?",
+   "explicacion": "Lo dice al hablar del monte de Sion.",
+   "verificar": [
+    {
+     "ref": "1:17",
+     "contiene": [
+      "la casa de Jacob recuperará sus posesiones"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sus posesiones",
+    "Su templo",
+    "Su trono",
+    "Su arca"
+   ]
+  },
+  {
+   "id": "ABD01-F16",
+   "dif": "facil",
+   "ref": "Abd 1:18",
+   "pregunta": "En la visión de Abdías, ¿qué será la casa de Jacob?",
+   "explicacion": "De la casa de Esaú no quedará ni resto.",
+   "verificar": [
+    {
+     "ref": "1:18",
+     "contiene": [
+      "La casa de Jacob será fuego"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Fuego",
+    "Espada",
+    "Torrente",
+    "Martillo"
+   ]
+  },
+  {
+   "id": "ABD01-F17",
+   "dif": "facil",
+   "ref": "Abd 1:21",
+   "pregunta": "¿De quién será el reino, según el final de la visión de Abdías?",
+   "explicacion": "Con esas palabras termina el libro.",
+   "verificar": [
+    {
+     "ref": "1:21",
+     "contiene": [
+      "el reino será de Jehová"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "de jehova",
+    "jehova",
+    "dios",
+    "de dios",
+    "jehova dios",
+    "de jehova dios",
+    "el senor",
+    "del senor"
+   ],
+   "mostrar": "De Jehová"
+  },
+  {
+   "id": "ABD01-D01",
+   "dif": "dificil",
+   "ref": "Abd 1:3",
+   "pregunta": "En Abdías, ¿qué pregunta dice Edom en su corazón?",
+   "explicacion": "Lo dice desde su altísima morada.",
+   "verificar": [
+    {
+     "ref": "1:3",
+     "contiene": [
+      "dices en tu corazón: ¿Quién me derribará a tierra?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "«¿Quién me derribará a tierra?»",
+    "«¿Quién morará conmigo?»",
+    "«¿Quién entrará por mis puertas?»",
+    "«¿Quién contará mis tesoros?»"
+   ]
+  },
+  {
+   "id": "ABD01-D02",
+   "dif": "dificil",
+   "ref": "Abd 1:4",
+   "pregunta": "En palabras de Jehová a Edom, ¿entre qué podría este poner su nido?",
+   "explicacion": "Aun de ahí lo haría caer Jehová.",
+   "verificar": [
+    {
+     "ref": "1:4",
+     "contiene": [
+      "aunque entre las estrellas pusieres tu nido"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Entre las estrellas",
+    "Entre las nubes",
+    "Entre los cedros",
+    "Entre las ruinas"
+   ]
+  },
+  {
+   "id": "ABD01-D03",
+   "dif": "dificil",
+   "ref": "Abd 1:5",
+   "pregunta": "En Abdías, ¿cuánto hurtarían los ladrones que vinieran a Edom?",
+   "explicacion": "Jehová lo plantea en forma de pregunta.",
+   "verificar": [
+    {
+     "ref": "1:5",
+     "contiene": [
+      "¿no hurtarían lo que les bastase?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo que les bastase",
+    "Lo que pudiesen cargar",
+    "La mitad de los bienes",
+    "Solo el oro y la plata"
+   ]
+  },
+  {
+   "id": "ABD01-D04",
+   "dif": "dificil",
+   "ref": "Abd 1:5",
+   "pregunta": "En Abdías, ¿quiénes dejarían algún rebusco si entraran a Edom?",
+   "explicacion": "Jehová lo plantea en forma de pregunta.",
+   "verificar": [
+    {
+     "ref": "1:5",
+     "contiene": [
+      "Si entraran a ti vendimiadores, ¿no dejarían algún rebusco?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los vendimiadores",
+    "Los segadores",
+    "Los pastores",
+    "Los leñadores"
+   ]
+  },
+  {
+   "id": "ABD01-D05",
+   "dif": "dificil",
+   "ref": "Abd 1:7",
+   "pregunta": "En Abdías, ¿quiénes pusieron lazo debajo de Edom?",
+   "explicacion": "Otros, que estaban en paz con él, prevalecieron contra él.",
+   "verificar": [
+    {
+     "ref": "1:7",
+     "contiene": [
+      "los que comían tu pan pusieron lazo debajo de ti"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los que comían su pan",
+    "Los que labraban su tierra",
+    "Los que guardaban sus puertas",
+    "Los que cuidaban sus ovejas"
+   ]
+  },
+  {
+   "id": "ABD01-D06",
+   "dif": "dificil",
+   "ref": "Abd 1:7",
+   "pregunta": "En Abdías, ¿hasta dónde hicieron llegar a Edom sus aliados?",
+   "explicacion": "Jehová dice que todos ellos lo engañaron.",
+   "verificar": [
+    {
+     "ref": "1:7",
+     "contiene": [
+      "Todos tus aliados te han engañado; hasta los confines te hicieron llegar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hasta los confines",
+    "Hasta el mar",
+    "Hasta el río",
+    "Hasta el desierto"
+   ]
+  },
+  {
+   "id": "ABD01-D07",
+   "dif": "dificil",
+   "ref": "Abd 1:9",
+   "pregunta": "En Abdías, ¿qué les pasará a los valientes de Temán?",
+   "explicacion": "Habrá estrago en el monte de Esaú.",
+   "verificar": [
+    {
+     "ref": "1:9",
+     "contiene": [
+      "tus valientes, oh Temán, serán amedrentados"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Serán amedrentados",
+    "Serán encarcelados",
+    "Serán vendidos",
+    "Serán esparcidos"
+   ]
+  },
+  {
+   "id": "ABD01-D08",
+   "dif": "dificil",
+   "ref": "Abd 1:10",
+   "pregunta": "En Abdías, ¿qué cubrirá a Edom por la injuria a su hermano?",
+   "explicacion": "Además, será cortado para siempre.",
+   "verificar": [
+    {
+     "ref": "1:10",
+     "contiene": [
+      "te cubrirá vergüenza"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Vergüenza",
+    "Ceniza",
+    "Tinieblas",
+    "Lepra"
+   ]
+  },
+  {
+   "id": "ABD01-D09",
+   "dif": "dificil",
+   "ref": "Abd 1:11",
+   "pregunta": "En Abdías, ¿qué llevaban cautivo los extraños estando Edom delante?",
+   "explicacion": "Los extraños entraban también por las puertas.",
+   "verificar": [
+    {
+     "ref": "1:11",
+     "contiene": [
+      "estando tú delante, llevaban extraños cautivo su ejército"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El ejército",
+    "El rey",
+    "Los sacerdotes",
+    "Los profetas"
+   ]
+  },
+  {
+   "id": "ABD01-D10",
+   "dif": "dificil",
+   "ref": "Abd 1:12",
+   "pregunta": "En Abdías, ¿de quiénes no debió haberse alegrado Edom en el día en que se perdieron?",
+   "explicacion": "Tampoco debió haberse jactado en el día de la angustia.",
+   "verificar": [
+    {
+     "ref": "1:12",
+     "contiene": [
+      "no debiste haberte alegrado de los hijos de Judá en el día en que se perdieron"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De los hijos de Judá",
+    "De los hijos de Moab",
+    "De los hijos de Amón",
+    "De los hijos de Leví"
+   ]
+  },
+  {
+   "id": "ABD01-D11",
+   "dif": "dificil",
+   "ref": "Abd 1:14",
+   "pregunta": "En Abdías, ¿dónde no debió Edom haberse parado para matar a los que escapasen?",
+   "explicacion": "Tampoco debió haber entregado a los que quedaban.",
+   "verificar": [
+    {
+     "ref": "1:14",
+     "contiene": [
+      "Tampoco debiste haberte parado en las encrucijadas para matar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En las encrucijadas",
+    "En los vados",
+    "En las cumbres",
+    "En los pozos"
+   ]
+  },
+  {
+   "id": "ABD01-D12",
+   "dif": "dificil",
+   "ref": "Abd 1:18",
+   "pregunta": "En la visión de Abdías, ¿la casa de quién será llama?",
+   "explicacion": "Se nombra junto a la casa de Jacob.",
+   "verificar": [
+    {
+     "ref": "1:18",
+     "contiene": [
+      "la casa de José será llama"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jose",
+    "de jose",
+    "la de jose",
+    "la casa de jose"
+   ],
+   "mostrar": "De José"
+  },
+  {
+   "id": "ABD01-D13",
+   "dif": "dificil",
+   "ref": "Abd 1:18",
+   "pregunta": "En la visión de Abdías, ¿qué será la casa de Esaú?",
+   "explicacion": "Será quemada y consumida.",
+   "verificar": [
+    {
+     "ref": "1:18",
+     "contiene": [
+      "la casa de Esaú estopa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Estopa",
+    "Cera",
+    "Leña",
+    "Hojarasca"
+   ]
+  },
+  {
+   "id": "ABD01-D14",
+   "dif": "dificil",
+   "ref": "Abd 1:19",
+   "pregunta": "Según Abdías, ¿quiénes poseerán el monte de Esaú?",
+   "explicacion": "Se dice al anunciar qué tierras poseerá cada uno.",
+   "verificar": [
+    {
+     "ref": "1:19",
+     "contiene": [
+      "los del Neguev poseerán el monte de Esaú"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los del Neguev",
+    "Los de la Sefela",
+    "Los de Benjamín",
+    "Los de Samaria"
+   ]
+  },
+  {
+   "id": "ABD01-D15",
+   "dif": "dificil",
+   "ref": "Abd 1:19",
+   "pregunta": "Según Abdías, ¿qué poseerá Benjamín?",
+   "explicacion": "Los campos de Efraín y de Samaria se nombran aparte.",
+   "verificar": [
+    {
+     "ref": "1:19",
+     "contiene": [
+      "y Benjamín a Galaad"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "galaad",
+    "a galaad"
+   ],
+   "mostrar": "Galaad"
+  },
+  {
+   "id": "ABD01-D16",
+   "dif": "dificil",
+   "ref": "Abd 1:20",
+   "pregunta": "Según Abdías, ¿dónde están los cautivos de Jerusalén que poseerán ciudades?",
+   "explicacion": "Las ciudades que poseerán son las del Neguev.",
+   "verificar": [
+    {
+     "ref": "1:20",
+     "contiene": [
+      "los cautivos de Jerusalén que están en Sefarad"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "en sefarad",
+    "sefarad"
+   ],
+   "mostrar": "En Sefarad"
+  },
+  {
+   "id": "ABD01-D17",
+   "dif": "dificil",
+   "ref": "Abd 1:21",
+   "pregunta": "Según Abdías, ¿quiénes subirán al monte de Sion para juzgar al monte de Esaú?",
+   "explicacion": "Se dice en el último versículo del libro.",
+   "verificar": [
+    {
+     "ref": "1:21",
+     "contiene": [
+      "subirán salvadores al monte de Sion para juzgar al monte de Esaú"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Salvadores",
+    "Sacerdotes",
+    "Mensajeros",
+    "Ancianos"
+   ]
+  }
+ ]
+}

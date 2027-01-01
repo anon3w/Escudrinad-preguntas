@@ -1,0 +1,445 @@
+{
+ "libro": "Cantar de los Cantares",
+ "nivel": "Cantares 8",
+ "titulo": "El sello y la viña",
+ "capitulos": [
+  8
+ ],
+ "preguntas": [
+  {
+   "id": "CNT08-F01",
+   "dif": "facil",
+   "ref": "Cnt 8:1",
+   "pregunta": "¿Como qué familiar suyo querría la amada de Cantares que fuera su amado?",
+   "explicacion": "Lo expresa como un deseo.",
+   "verificar": [
+    {
+     "ref": "8:1",
+     "contiene": [
+      "¡Oh, si tú fueras como un hermano mío"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "hermano",
+    "un hermano",
+    "su hermano",
+    "un hermano suyo",
+    "como un hermano",
+    "hermano suyo"
+   ],
+   "mostrar": "Como un hermano"
+  },
+  {
+   "id": "CNT08-F02",
+   "dif": "facil",
+   "ref": "Cnt 8:5",
+   "pregunta": "En Cantares 8, ¿debajo de qué árbol ocurrió aquello de «te desperté»?",
+   "explicacion": "En ese lugar tuvo dolores una madre.",
+   "verificar": [
+    {
+     "ref": "8:5",
+     "contiene": [
+      "Debajo de un manzano te desperté"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "manzano",
+    "un manzano",
+    "de un manzano",
+    "debajo de un manzano",
+    "el manzano"
+   ],
+   "mostrar": "Debajo de un manzano"
+  },
+  {
+   "id": "CNT08-F03",
+   "dif": "facil",
+   "ref": "Cnt 8:6",
+   "pregunta": "En Cantares, ¿sobre qué se pide «ponme como un sello»?",
+   "explicacion": "A esa petición se une la de ser como una marca.",
+   "verificar": [
+    {
+     "ref": "8:6",
+     "contiene": [
+      "Ponme como un sello sobre tu corazón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "corazon",
+    "el corazon",
+    "tu corazon",
+    "su corazon",
+    "sobre el corazon",
+    "sobre tu corazon",
+    "sobre su corazon"
+   ],
+   "mostrar": "Sobre el corazón"
+  },
+  {
+   "id": "CNT08-F04",
+   "dif": "facil",
+   "ref": "Cnt 8:6",
+   "pregunta": "Según Cantares, ¿como qué es fuerte el amor?",
+   "explicacion": "En la misma frase se habla de los celos.",
+   "verificar": [
+    {
+     "ref": "8:6",
+     "contiene": [
+      "fuerte es como la muerte el amor"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "muerte",
+    "la muerte",
+    "como la muerte"
+   ],
+   "mostrar": "Como la muerte"
+  },
+  {
+   "id": "CNT08-F05",
+   "dif": "facil",
+   "ref": "Cnt 8:7",
+   "pregunta": "Según Cantares, ¿qué no podrán apagar las muchas aguas?",
+   "explicacion": "Tampoco lo ahogarán los ríos.",
+   "verificar": [
+    {
+     "ref": "8:7",
+     "contiene": [
+      "Las muchas aguas no podrán apagar el amor"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "amor",
+    "el amor",
+    "al amor"
+   ],
+   "mostrar": "El amor"
+  },
+  {
+   "id": "CNT08-F06",
+   "dif": "facil",
+   "ref": "Cnt 8:8",
+   "pregunta": "En Cantares 8, ¿por qué pequeña se preguntan qué harán cuando de ella se hablare?",
+   "explicacion": "Piensan qué harán según sea muro o puerta.",
+   "verificar": [
+    {
+     "ref": "8:8",
+     "contiene": [
+      "Tenemos una pequeña hermana"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por su hermana",
+    "Por su hija",
+    "Por su sobrina",
+    "Por su sierva"
+   ]
+  },
+  {
+   "id": "CNT08-F07",
+   "dif": "facil",
+   "ref": "Cnt 8:9",
+   "pregunta": "En Cantares 8 se habla de una pequeña: ¿qué edificarán sobre ella si es muro?",
+   "explicacion": "También dicen qué harán si fuere puerta.",
+   "verificar": [
+    {
+     "ref": "8:9",
+     "contiene": [
+      "Si ella es muro, Edificaremos sobre él un palacio de plata"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un palacio de plata",
+    "Una torre de marfil",
+    "Un altar de piedra",
+    "Una muralla de bronce"
+   ]
+  },
+  {
+   "id": "CNT08-F08",
+   "dif": "facil",
+   "ref": "Cnt 8:11",
+   "pregunta": "¿Cuántas monedas de plata debía traer cada guarda por el fruto de la viña de Salomón?",
+   "explicacion": "Salomón les había entregado la viña.",
+   "verificar": [
+    {
+     "ref": "8:11",
+     "contiene": [
+      "Cada uno de los cuales debía traer mil monedas de plata"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "mil",
+    "1000",
+    "mil monedas",
+    "mil monedas de plata"
+   ],
+   "mostrar": "Mil"
+  },
+  {
+   "id": "CNT08-F09",
+   "dif": "facil",
+   "ref": "Cnt 8:14",
+   "pregunta": "¿Qué se le pide al amado en el último versículo de Cantares?",
+   "explicacion": "Se le nombran también unas montañas.",
+   "verificar": [
+    {
+     "ref": "8:14",
+     "contiene": [
+      "Apresúrate, amado mío"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que se apresure",
+    "Que se siente",
+    "Que guarde silencio",
+    "Que cierre el huerto"
+   ]
+  },
+  {
+   "id": "CNT08-D01",
+   "dif": "dificil",
+   "ref": "Cnt 8:2",
+   "pregunta": "¿De qué frutas es el mosto del que habla la amada en Cantares 8?",
+   "explicacion": "Con él estaría adobado el vino para su amado.",
+   "verificar": [
+    {
+     "ref": "8:2",
+     "contiene": [
+      "Adobado del mosto de mis granadas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "granadas",
+    "de granadas",
+    "granada",
+    "mis granadas",
+    "de mis granadas",
+    "sus granadas",
+    "de sus granadas"
+   ],
+   "mostrar": "De granadas"
+  },
+  {
+   "id": "CNT08-D02",
+   "dif": "dificil",
+   "ref": "Cnt 8:6",
+   "pregunta": "En Cantares, ¿sobre qué se pide ser puesto «como una marca»?",
+   "explicacion": "Es la segunda parte de la petición del sello.",
+   "verificar": [
+    {
+     "ref": "8:6",
+     "contiene": [
+      "como una marca sobre tu brazo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "brazo",
+    "el brazo",
+    "tu brazo",
+    "su brazo",
+    "sobre el brazo",
+    "sobre tu brazo",
+    "sobre su brazo"
+   ],
+   "mostrar": "Sobre el brazo"
+  },
+  {
+   "id": "CNT08-D03",
+   "dif": "dificil",
+   "ref": "Cnt 8:6",
+   "pregunta": "Según Cantares, ¿como qué son duros los celos?",
+   "explicacion": "La frase sobre los celos sigue a la del amor.",
+   "verificar": [
+    {
+     "ref": "8:6",
+     "contiene": [
+      "Duros como el Seol los celos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "seol",
+    "el seol",
+    "como el seol"
+   ],
+   "mostrar": "Como el Seol"
+  },
+  {
+   "id": "CNT08-D04",
+   "dif": "dificil",
+   "ref": "Cnt 8:7",
+   "pregunta": "En Cantares, ¿qué pasaría si un hombre diese por este amor todos los bienes de su casa?",
+   "explicacion": "El texto lo afirma como cosa cierta.",
+   "verificar": [
+    {
+     "ref": "8:7",
+     "contiene": [
+      "De cierto lo menospreciarían"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo menospreciarían",
+    "Lo alabarían",
+    "Lo coronarían",
+    "Lo compadecerían"
+   ]
+  },
+  {
+   "id": "CNT08-D05",
+   "dif": "dificil",
+   "ref": "Cnt 8:9",
+   "pregunta": "En Cantares 8 se habla de una pequeña: ¿con qué la guarnecerán si fuere puerta?",
+   "explicacion": "Hablan de la pequeña por la que se preguntan.",
+   "verificar": [
+    {
+     "ref": "8:9",
+     "contiene": [
+      "La guarneceremos con tablas de cedro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con tablas de cedro",
+    "Con barras de hierro",
+    "Con láminas de oro",
+    "Con clavos de bronce"
+   ]
+  },
+  {
+   "id": "CNT08-D06",
+   "dif": "dificil",
+   "ref": "Cnt 8:10",
+   "pregunta": "En Cantares, la que dice «Yo soy muro» fue «en sus ojos» como la que halla… ¿qué?",
+   "explicacion": "Ella misma lo dice de sí.",
+   "verificar": [
+    {
+     "ref": "8:10",
+     "contiene": [
+      "Desde que fui en sus ojos como la que halla paz"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "paz",
+    "la paz"
+   ],
+   "mostrar": "Paz"
+  },
+  {
+   "id": "CNT08-D07",
+   "dif": "dificil",
+   "ref": "Cnt 8:11",
+   "pregunta": "¿En qué lugar tuvo Salomón una viña, según Cantares 8?",
+   "explicacion": "La entregó a guardas.",
+   "verificar": [
+    {
+     "ref": "8:11",
+     "contiene": [
+      "Salomón tuvo una viña en Baal-hamón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En Baal-hamón",
+    "En Baal-peor",
+    "En Bet-semes",
+    "En Quiriat-jearim"
+   ]
+  },
+  {
+   "id": "CNT08-D08",
+   "dif": "dificil",
+   "ref": "Cnt 8:12",
+   "pregunta": "En Cantares 8, ¿cuántas monedas serán para los que guardan el fruto de la viña?",
+   "explicacion": "Otra cantidad será para Salomón.",
+   "verificar": [
+    {
+     "ref": "8:12",
+     "contiene": [
+      "doscientas para los que guardan su fruto"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "doscientas",
+    "200",
+    "doscientas monedas"
+   ],
+   "mostrar": "Doscientas"
+  },
+  {
+   "id": "CNT08-D09",
+   "dif": "dificil",
+   "ref": "Cnt 8:13",
+   "pregunta": "En Cantares 8, ¿quiénes escuchan la voz de quien habita en los huertos?",
+   "explicacion": "Quien habla también desea oírla.",
+   "verificar": [
+    {
+     "ref": "8:13",
+     "contiene": [
+      "Los compañeros escuchan tu voz"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los compañeros",
+    "Los guardas",
+    "Los pastores",
+    "Los hermanos"
+   ]
+  },
+  {
+   "id": "CNT08-D10",
+   "dif": "dificil",
+   "ref": "Cnt 8:14",
+   "pregunta": "¿Sobre qué montañas ha de ser el amado semejante a un animal, al final de Cantares?",
+   "explicacion": "Con esas palabras termina el libro.",
+   "verificar": [
+    {
+     "ref": "8:14",
+     "contiene": [
+      "Sobre las montañas de los aromas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sobre las montañas de los aromas",
+    "Sobre las montañas de los cedros",
+    "Sobre las montañas de los leones",
+    "Sobre las montañas de las viñas"
+   ]
+  }
+ ]
+}

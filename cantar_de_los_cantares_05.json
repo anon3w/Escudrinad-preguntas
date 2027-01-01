@@ -1,0 +1,572 @@
+{
+ "libro": "Cantar de los Cantares",
+ "nivel": "Cantares 5",
+ "titulo": "El amado llama de noche",
+ "capitulos": [
+  5
+ ],
+ "preguntas": [
+  {
+   "id": "CNT05-F01",
+   "dif": "facil",
+   "ref": "Cnt 5:1",
+   "pregunta": "¿A dónde vino el que dice «hermana, esposa mía» al comienzo de Cantares 5?",
+   "explicacion": "Allí come y bebe de lo suyo.",
+   "verificar": [
+    {
+     "ref": "5:1",
+     "contiene": [
+      "Yo vine a mi huerto, oh hermana, esposa mía"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "huerto",
+    "a su huerto",
+    "su huerto",
+    "al huerto",
+    "el huerto",
+    "a mi huerto",
+    "mi huerto"
+   ],
+   "mostrar": "A su huerto"
+  },
+  {
+   "id": "CNT05-F02",
+   "dif": "facil",
+   "ref": "Cnt 5:1",
+   "pregunta": "Al comienzo de Cantares 5, ¿qué dice que ha comido el que habla?",
+   "explicacion": "Después anima a comer a sus amigos.",
+   "verificar": [
+    {
+     "ref": "5:1",
+     "contiene": [
+      "He comido mi panal y mi miel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su panal y su miel",
+    "Sus higos y sus uvas",
+    "Su pan y sus pasas",
+    "Sus manzanas y sus nueces"
+   ]
+  },
+  {
+   "id": "CNT05-F03",
+   "dif": "facil",
+   "ref": "Cnt 5:2",
+   "pregunta": "En Cantares, ¿qué hacía el corazón de la amada mientras ella dormía?",
+   "explicacion": "Entonces oye la voz de su amado.",
+   "verificar": [
+    {
+     "ref": "5:2",
+     "contiene": [
+      "Yo dormía, pero mi corazón velaba"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Velaba",
+    "Temblaba",
+    "Cantaba",
+    "Lloraba"
+   ]
+  },
+  {
+   "id": "CNT05-F04",
+   "dif": "facil",
+   "ref": "Cnt 5:2",
+   "pregunta": "En Cantares, cuando el amado llama a la amada para que le abra, ¿de qué está llena su cabeza?",
+   "explicacion": "Es una de las razones que da para que le abra.",
+   "verificar": [
+    {
+     "ref": "5:2",
+     "contiene": [
+      "mi cabeza está llena de rocío"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "rocio",
+    "de rocio",
+    "del rocio"
+   ],
+   "mostrar": "De rocío"
+  },
+  {
+   "id": "CNT05-F05",
+   "dif": "facil",
+   "ref": "Cnt 5:5",
+   "pregunta": "¿Qué gotearon las manos de la amada cuando se levantó para abrir al amado?",
+   "explicacion": "También sus dedos la goteaban.",
+   "verificar": [
+    {
+     "ref": "5:5",
+     "contiene": [
+      "mis manos gotearon mirra"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "mirra",
+    "la mirra"
+   ],
+   "mostrar": "Mirra"
+  },
+  {
+   "id": "CNT05-F06",
+   "dif": "facil",
+   "ref": "Cnt 5:6",
+   "pregunta": "¿Qué descubre la amada de Cantares cuando abre a su amado?",
+   "explicacion": "Lo llama y no recibe respuesta.",
+   "verificar": [
+    {
+     "ref": "5:6",
+     "contiene": [
+      "Pero mi amado se había ido, había ya pasado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que ya se había ido",
+    "Que se había dormido",
+    "Que venía herido",
+    "Que traía compañía"
+   ]
+  },
+  {
+   "id": "CNT05-F07",
+   "dif": "facil",
+   "ref": "Cnt 5:7",
+   "pregunta": "En Cantares, ¿quiénes hallaron a la amada y la golpearon?",
+   "explicacion": "Ocurre después de buscar a su amado sin hallarlo.",
+   "verificar": [
+    {
+     "ref": "5:7",
+     "contiene": [
+      "Me hallaron los guardas que rondan la ciudad; Me golpearon"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los guardas que rondan la ciudad",
+    "Los pastores que cuidan rebaños",
+    "Los hijos de su madre",
+    "Los soldados del rey Salomón"
+   ]
+  },
+  {
+   "id": "CNT05-F08",
+   "dif": "facil",
+   "ref": "Cnt 5:8",
+   "pregunta": "En Cantares 5, ¿a quiénes conjura la amada?",
+   "explicacion": "Les encarga un mensaje para su amado.",
+   "verificar": [
+    {
+     "ref": "5:8",
+     "contiene": [
+      "Yo os conjuro, oh doncellas de Jerusalén, si halláis a mi amado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A las doncellas de Jerusalén",
+    "A los amigos del esposo",
+    "A los pastores del valle",
+    "A las reinas del palacio"
+   ]
+  },
+  {
+   "id": "CNT05-F09",
+   "dif": "facil",
+   "ref": "Cnt 5:10",
+   "pregunta": "¿Cómo es el amado, según lo describe la amada en Cantares?",
+   "explicacion": "Así comienza la descripción que hace de él.",
+   "verificar": [
+    {
+     "ref": "5:10",
+     "contiene": [
+      "Mi amado es blanco y rubio"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Blanco y rubio",
+    "Moreno y alto",
+    "Joven y callado",
+    "Rojo y velludo"
+   ]
+  },
+  {
+   "id": "CNT05-F10",
+   "dif": "facil",
+   "ref": "Cnt 5:11",
+   "pregunta": "¿Con qué compara la amada de Cantares la cabeza de su amado?",
+   "explicacion": "Después habla de sus cabellos.",
+   "verificar": [
+    {
+     "ref": "5:11",
+     "contiene": [
+      "Su cabeza como oro finísimo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con oro finísimo",
+    "Con plata pura",
+    "Con bronce bruñido",
+    "Con piedra labrada"
+   ]
+  },
+  {
+   "id": "CNT05-F11",
+   "dif": "facil",
+   "ref": "Cnt 5:11",
+   "pregunta": "¿Como qué ave son de negros los cabellos del amado de Cantares?",
+   "explicacion": "Además son crespos.",
+   "verificar": [
+    {
+     "ref": "5:11",
+     "contiene": [
+      "Sus cabellos crespos, negros como el cuervo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cuervo",
+    "el cuervo",
+    "como el cuervo",
+    "un cuervo",
+    "cuervos"
+   ],
+   "mostrar": "El cuervo"
+  },
+  {
+   "id": "CNT05-F12",
+   "dif": "facil",
+   "ref": "Cnt 5:12",
+   "pregunta": "¿Con qué compara la amada de Cantares los ojos de su amado?",
+   "explicacion": "Dice también que están colocados a la perfección.",
+   "verificar": [
+    {
+     "ref": "5:12",
+     "contiene": [
+      "Sus ojos, como palomas junto a los arroyos de las aguas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con palomas junto a los arroyos",
+    "Con gacelas entre los collados",
+    "Con lámparas en la noche",
+    "Con estrellas sobre los montes"
+   ]
+  },
+  {
+   "id": "CNT05-F13",
+   "dif": "facil",
+   "ref": "Cnt 5:13",
+   "pregunta": "¿Con qué flores compara la amada de Cantares los labios de su amado?",
+   "explicacion": "Los nombra después de las mejillas.",
+   "verificar": [
+    {
+     "ref": "5:13",
+     "contiene": [
+      "Sus labios, como lirios"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "lirios",
+    "con lirios",
+    "los lirios",
+    "lirio",
+    "con los lirios"
+   ],
+   "mostrar": "Con lirios"
+  },
+  {
+   "id": "CNT05-D01",
+   "dif": "dificil",
+   "ref": "Cnt 5:1",
+   "pregunta": "Al comienzo de Cantares 5, ¿qué dice que ha recogido el que habla?",
+   "explicacion": "Lo cuenta antes de hablar de lo que ha comido.",
+   "verificar": [
+    {
+     "ref": "5:1",
+     "contiene": [
+      "He recogido mi mirra y mis aromas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su mirra y sus aromas",
+    "Su nardo y su azafrán",
+    "Su incienso y sus áloes",
+    "Su canela y su alheña"
+   ]
+  },
+  {
+   "id": "CNT05-D02",
+   "dif": "dificil",
+   "ref": "Cnt 5:1",
+   "pregunta": "Al comienzo de Cantares 5, ¿qué dice que ha bebido el que habla, además de su vino?",
+   "explicacion": "También anima a beber a otros.",
+   "verificar": [
+    {
+     "ref": "5:1",
+     "contiene": [
+      "Mi vino y mi leche he bebido"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "leche",
+    "su leche",
+    "la leche",
+    "mi leche"
+   ],
+   "mostrar": "Leche"
+  },
+  {
+   "id": "CNT05-D03",
+   "dif": "dificil",
+   "ref": "Cnt 5:3",
+   "pregunta": "Según dice la amada de Cantares cuando el amado la llama de noche, ¿qué ha lavado?",
+   "explicacion": "Se pregunta cómo los ha de ensuciar.",
+   "verificar": [
+    {
+     "ref": "5:3",
+     "contiene": [
+      "He lavado mis pies"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "pies",
+    "los pies",
+    "sus pies",
+    "mis pies"
+   ],
+   "mostrar": "Sus pies"
+  },
+  {
+   "id": "CNT05-D04",
+   "dif": "dificil",
+   "ref": "Cnt 5:5",
+   "pregunta": "¿Sobre qué corría lo que goteaban los dedos de la amada al ir a abrir?",
+   "explicacion": "Se había levantado para abrir a su amado.",
+   "verificar": [
+    {
+     "ref": "5:5",
+     "contiene": [
+      "mis dedos mirra, que corría Sobre la manecilla del cerrojo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sobre la manecilla del cerrojo",
+    "Sobre el umbral de la casa",
+    "Sobre el borde del manto",
+    "Sobre las gradas del patio"
+   ]
+  },
+  {
+   "id": "CNT05-D05",
+   "dif": "dificil",
+   "ref": "Cnt 5:7",
+   "pregunta": "¿Qué le quitaron a la amada de Cantares los que la hirieron?",
+   "explicacion": "Lo llevaba encima.",
+   "verificar": [
+    {
+     "ref": "5:7",
+     "contiene": [
+      "Me quitaron mi manto de encima"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "manto",
+    "el manto",
+    "su manto",
+    "mi manto"
+   ],
+   "mostrar": "Su manto"
+  },
+  {
+   "id": "CNT05-D06",
+   "dif": "dificil",
+   "ref": "Cnt 5:9",
+   "pregunta": "¿Cómo llaman a la amada quienes le preguntan qué es su amado más que otro?",
+   "explicacion": "Le hacen dos veces la misma pregunta.",
+   "verificar": [
+    {
+     "ref": "5:9",
+     "contiene": [
+      "Oh la más hermosa de todas las mujeres"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La más hermosa de todas las mujeres",
+    "La más sabia de todas las esposas",
+    "La más amada de todas las hijas",
+    "La más dichosa de todas las doncellas"
+   ]
+  },
+  {
+   "id": "CNT05-D07",
+   "dif": "dificil",
+   "ref": "Cnt 5:10",
+   "pregunta": "¿Entre cuántos está señalado el amado, según la amada de Cantares?",
+   "explicacion": "Lo dice al empezar a describirlo.",
+   "verificar": [
+    {
+     "ref": "5:10",
+     "contiene": [
+      "Señalado entre diez mil"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "diez mil",
+    "10000",
+    "10 000",
+    "entre diez mil"
+   ],
+   "mostrar": "Diez mil"
+  },
+  {
+   "id": "CNT05-D08",
+   "dif": "dificil",
+   "ref": "Cnt 5:13",
+   "pregunta": "¿Con qué compara la amada de Cantares las mejillas de su amado?",
+   "explicacion": "Las compara además con flores fragantes.",
+   "verificar": [
+    {
+     "ref": "5:13",
+     "contiene": [
+      "Sus mejillas, como una era de especias aromáticas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con una era de especias aromáticas",
+    "Con un campo de trigo maduro",
+    "Con una viña cargada de racimos",
+    "Con un panal lleno de miel"
+   ]
+  },
+  {
+   "id": "CNT05-D09",
+   "dif": "dificil",
+   "ref": "Cnt 5:14",
+   "pregunta": "¿De qué piedras están engastados los anillos con que la amada de Cantares compara las manos de su amado?",
+   "explicacion": "Los anillos de la comparación son de oro.",
+   "verificar": [
+    {
+     "ref": "5:14",
+     "contiene": [
+      "Sus manos, como anillos de oro engastados de jacintos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jacintos",
+    "de jacintos",
+    "jacinto",
+    "de jacinto"
+   ],
+   "mostrar": "De jacintos"
+  },
+  {
+   "id": "CNT05-D10",
+   "dif": "dificil",
+   "ref": "Cnt 5:15",
+   "pregunta": "¿Como qué lugar es el aspecto del amado, según la amada de Cantares?",
+   "explicacion": "Lo dice ya cerca del final de su descripción.",
+   "verificar": [
+    {
+     "ref": "5:15",
+     "contiene": [
+      "Su aspecto como el Líbano"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El Líbano",
+    "El Carmelo",
+    "El Hermón",
+    "El Sinaí"
+   ]
+  },
+  {
+   "id": "CNT05-D11",
+   "dif": "dificil",
+   "ref": "Cnt 5:15",
+   "pregunta": "¿Como qué árboles es escogido el amado, según la amada de Cantares?",
+   "explicacion": "La comparación se refiere a su aspecto.",
+   "verificar": [
+    {
+     "ref": "5:15",
+     "contiene": [
+      "escogido como los cedros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los cedros",
+    "Los olivos",
+    "Los cipreses",
+    "Los sauces"
+   ]
+  },
+  {
+   "id": "CNT05-D12",
+   "dif": "dificil",
+   "ref": "Cnt 5:16",
+   "pregunta": "Al terminar de describirlo, ¿qué dice la amada de Cantares que es él, además de su amado?",
+   "explicacion": "Son palabras dirigidas a las que la escuchan.",
+   "verificar": [
+    {
+     "ref": "5:16",
+     "contiene": [
+      "Tal es mi amado, tal es mi amigo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su amigo",
+    "Su rey",
+    "Su pastor",
+    "Su hermano"
+   ]
+  }
+ ]
+}

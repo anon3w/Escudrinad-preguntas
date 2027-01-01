@@ -1,0 +1,552 @@
+{
+ "libro": "Hageo",
+ "nivel": "Hageo 1",
+ "titulo": "Meditad sobre vuestros caminos",
+ "capitulos": [
+  1
+ ],
+ "preguntas": [
+  {
+   "id": "HAG01-F01",
+   "dif": "facil",
+   "ref": "Hag 1:1",
+   "pregunta": "¿Qué rey se nombra al fechar la palabra que vino por medio del profeta Hageo?",
+   "explicacion": "Era el segundo año de su reinado.",
+   "verificar": [
+    {
+     "ref": "1:1",
+     "contiene": [
+      "En el año segundo del rey Darío"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "dario",
+    "el rey dario",
+    "rey dario"
+   ],
+   "mostrar": "Darío"
+  },
+  {
+   "id": "HAG01-F02",
+   "dif": "facil",
+   "ref": "Hag 1:1",
+   "pregunta": "¿Qué cargo tenía Zorobabel cuando le vino palabra de Jehová por medio de Hageo?",
+   "explicacion": "Hageo habla también a Josué.",
+   "verificar": [
+    {
+     "ref": "1:1",
+     "contiene": [
+      "a Zorobabel hijo de Salatiel, gobernador de Judá"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Gobernador de Judá",
+    "Copero del rey",
+    "Capitán del ejército",
+    "Escriba de la ley"
+   ]
+  },
+  {
+   "id": "HAG01-F03",
+   "dif": "facil",
+   "ref": "Hag 1:1",
+   "pregunta": "¿Qué era el Josué a quien habló el profeta Hageo?",
+   "explicacion": "Recibió el mensaje junto con Zorobabel.",
+   "verificar": [
+    {
+     "ref": "1:1",
+     "contiene": [
+      "a Josué hijo de Josadac, sumo sacerdote"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sumo sacerdote",
+    "Jefe de los cantores",
+    "Guarda de la puerta",
+    "Juez del pueblo"
+   ]
+  },
+  {
+   "id": "HAG01-F04",
+   "dif": "facil",
+   "ref": "Hag 1:2",
+   "pregunta": "En Hageo, ¿qué decía el pueblo sobre el tiempo de reedificar la casa de Jehová?",
+   "explicacion": "Jehová repite lo que dice el pueblo.",
+   "verificar": [
+    {
+     "ref": "1:2",
+     "contiene": [
+      "No ha llegado aún el tiempo, el tiempo de que la casa de Jehová sea reedificada"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que no había llegado aún",
+    "Que ya había pasado",
+    "Que lo señalaría el rey",
+    "Que solo Jehová lo sabía"
+   ]
+  },
+  {
+   "id": "HAG01-F05",
+   "dif": "facil",
+   "ref": "Hag 1:4",
+   "pregunta": "Mientras el pueblo habitaba en sus casas, ¿cómo estaba la casa de Jehová, según Hageo?",
+   "explicacion": "Jehová pregunta al pueblo si era tiempo de eso.",
+   "verificar": [
+    {
+     "ref": "1:4",
+     "contiene": [
+      "y esta casa está desierta"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Desierta",
+    "Cerrada",
+    "Quemada",
+    "Inundada"
+   ]
+  },
+  {
+   "id": "HAG01-F06",
+   "dif": "facil",
+   "ref": "Hag 1:6",
+   "pregunta": "Según dice Jehová por medio de Hageo, ¿qué le pasa al pueblo cuando se viste?",
+   "explicacion": "Tampoco se sacia cuando come.",
+   "verificar": [
+    {
+     "ref": "1:6",
+     "contiene": [
+      "os vestís, y no os calentáis"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No se calienta",
+    "No se reconoce",
+    "Se avergüenza",
+    "Se envanece"
+   ]
+  },
+  {
+   "id": "HAG01-F07",
+   "dif": "facil",
+   "ref": "Hag 1:8",
+   "pregunta": "En Hageo, ¿qué manda Jehová traer del monte para reedificar la casa?",
+   "explicacion": "Dice también que será glorificado.",
+   "verificar": [
+    {
+     "ref": "1:8",
+     "contiene": [
+      "Subid al monte, y traed madera, y reedificad la casa"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "madera",
+    "la madera",
+    "maderas"
+   ],
+   "mostrar": "Madera"
+  },
+  {
+   "id": "HAG01-F08",
+   "dif": "facil",
+   "ref": "Hag 1:9",
+   "pregunta": "Según dice Jehová por medio de Hageo, ¿a dónde corría cada uno?",
+   "explicacion": "Jehová lo da como razón de lo que les pasa.",
+   "verificar": [
+    {
+     "ref": "1:9",
+     "contiene": [
+      "cada uno de vosotros corre a su propia casa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A su propia casa",
+    "A su propia viña",
+    "A su propio rebaño",
+    "A su propio pozo"
+   ]
+  },
+  {
+   "id": "HAG01-F09",
+   "dif": "facil",
+   "ref": "Hag 1:10",
+   "pregunta": "En Hageo, ¿qué se detuvo de los cielos sobre el pueblo?",
+   "explicacion": "También la tierra detuvo lo suyo.",
+   "verificar": [
+    {
+     "ref": "1:10",
+     "contiene": [
+      "se detuvo de los cielos sobre vosotros la lluvia"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "la lluvia",
+    "lluvia",
+    "las lluvias",
+    "lluvias"
+   ],
+   "mostrar": "La lluvia"
+  },
+  {
+   "id": "HAG01-F10",
+   "dif": "facil",
+   "ref": "Hag 1:11",
+   "pregunta": "En Hageo, ¿qué llamó Jehová sobre la tierra, los montes y el trigo?",
+   "explicacion": "También la llamó sobre todo trabajo de manos.",
+   "verificar": [
+    {
+     "ref": "1:11",
+     "contiene": [
+      "llamé la sequía sobre esta tierra, y sobre los montes, sobre el trigo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La sequía",
+    "La langosta",
+    "La espada",
+    "La peste"
+   ]
+  },
+  {
+   "id": "HAG01-F11",
+   "dif": "facil",
+   "ref": "Hag 1:12",
+   "pregunta": "¿Qué hizo el pueblo delante de Jehová al oír las palabras de Hageo?",
+   "explicacion": "También Zorobabel y Josué oyeron la voz de Jehová.",
+   "verificar": [
+    {
+     "ref": "1:12",
+     "contiene": [
+      "y temió el pueblo delante de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Temió",
+    "Cantó",
+    "Ayunó",
+    "Calló"
+   ]
+  },
+  {
+   "id": "HAG01-F12",
+   "dif": "facil",
+   "ref": "Hag 1:13",
+   "pregunta": "Después de que el pueblo oyó la voz de Jehová, ¿qué le dijo Hageo de parte de él?",
+   "explicacion": "Hageo habló por mandato de Jehová.",
+   "verificar": [
+    {
+     "ref": "1:13",
+     "contiene": [
+      "Yo estoy con vosotros, dice Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "«Yo estoy con vosotros»",
+    "«Yo os daré descanso»",
+    "«Yo iré delante de vosotros»",
+    "«Yo perdono vuestras culpas»"
+   ]
+  },
+  {
+   "id": "HAG01-D01",
+   "dif": "dificil",
+   "ref": "Hag 1:1",
+   "pregunta": "¿En qué mes vino por medio de Hageo la palabra a Zorobabel y a Josué sobre la casa aún sin reedificar?",
+   "explicacion": "Se contaba el segundo año del rey.",
+   "verificar": [
+    {
+     "ref": "1:1",
+     "contiene": [
+      "en el mes sexto, en el primer día del mes, vino palabra de Jehová por medio del profeta Hageo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sexto",
+    "el sexto",
+    "mes sexto",
+    "el mes sexto",
+    "en el mes sexto",
+    "en el sexto",
+    "sexto mes",
+    "el sexto mes",
+    "en el sexto mes",
+    "6",
+    "seis"
+   ],
+   "mostrar": "En el mes sexto"
+  },
+  {
+   "id": "HAG01-D02",
+   "dif": "dificil",
+   "ref": "Hag 1:1",
+   "pregunta": "¿Qué día del mes vino por medio de Hageo la palabra a Zorobabel y a Josué sobre la casa aún sin reedificar?",
+   "explicacion": "Se contaba el segundo año del rey.",
+   "verificar": [
+    {
+     "ref": "1:1",
+     "contiene": [
+      "en el primer día del mes, vino palabra de Jehová por medio del profeta Hageo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El primero",
+    "El séptimo",
+    "El décimo",
+    "El decimocuarto"
+   ]
+  },
+  {
+   "id": "HAG01-D03",
+   "dif": "dificil",
+   "ref": "Hag 1:1",
+   "pregunta": "¿De quién era hijo el Zorobabel a quien habló el profeta Hageo?",
+   "explicacion": "El nombre de su padre se repite varias veces.",
+   "verificar": [
+    {
+     "ref": "1:1",
+     "contiene": [
+      "a Zorobabel hijo de Salatiel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Salatiel",
+    "De Semaías",
+    "De Jozabad",
+    "De Berequías"
+   ]
+  },
+  {
+   "id": "HAG01-D04",
+   "dif": "dificil",
+   "ref": "Hag 1:1",
+   "pregunta": "¿De quién era hijo el Josué a quien habló el profeta Hageo?",
+   "explicacion": "No es el Josué hijo de Nun.",
+   "verificar": [
+    {
+     "ref": "1:1",
+     "contiene": [
+      "a Josué hijo de Josadac"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Josadac",
+    "De Eliasib",
+    "De Hilcías",
+    "De Ahitob"
+   ]
+  },
+  {
+   "id": "HAG01-D05",
+   "dif": "dificil",
+   "ref": "Hag 1:4",
+   "pregunta": "En Hageo, ¿cómo eran las casas en que habitaba el pueblo, según Jehová?",
+   "explicacion": "Jehová las compara con el estado de la suya.",
+   "verificar": [
+    {
+     "ref": "1:4",
+     "contiene": [
+      "de habitar en vuestras casas artesonadas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Artesonadas",
+    "Encaladas",
+    "Almenadas",
+    "Ahumadas"
+   ]
+  },
+  {
+   "id": "HAG01-D06",
+   "dif": "dificil",
+   "ref": "Hag 1:6",
+   "pregunta": "En Hageo, ¿en qué recibe su jornal el que trabaja a jornal?",
+   "explicacion": "Jehová lo dice junto a otros ejemplos, como sembrar mucho y recoger poco.",
+   "verificar": [
+    {
+     "ref": "1:6",
+     "contiene": [
+      "el que trabaja a jornal recibe su jornal en saco roto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En saco roto",
+    "En vasija quebrada",
+    "En mano cerrada",
+    "En balanza falsa"
+   ]
+  },
+  {
+   "id": "HAG01-D07",
+   "dif": "dificil",
+   "ref": "Hag 1:8",
+   "pregunta": "En Hageo, ¿qué dice Jehová que pondrá en la casa cuando la reedifiquen?",
+   "explicacion": "Dice también que será glorificado.",
+   "verificar": [
+    {
+     "ref": "1:8",
+     "contiene": [
+      "reedificad la casa; y pondré en ella mi voluntad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su voluntad",
+    "Su nombre",
+    "Su trono",
+    "Su pacto"
+   ]
+  },
+  {
+   "id": "HAG01-D08",
+   "dif": "dificil",
+   "ref": "Hag 1:9",
+   "pregunta": "En Hageo, ¿cómo dice Jehová que disipará lo que el pueblo encierra en casa?",
+   "explicacion": "El pueblo buscaba mucho y hallaba poco.",
+   "verificar": [
+    {
+     "ref": "1:9",
+     "contiene": [
+      "encerráis en casa, y yo lo disiparé en un soplo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En un soplo",
+    "En una noche",
+    "Con fuego",
+    "Con agua"
+   ]
+  },
+  {
+   "id": "HAG01-D09",
+   "dif": "dificil",
+   "ref": "Hag 1:10",
+   "pregunta": "En Hageo, ¿qué detuvo la tierra?",
+   "explicacion": "Jehová lo relaciona con el estado de su casa.",
+   "verificar": [
+    {
+     "ref": "1:10",
+     "contiene": [
+      "la tierra detuvo sus frutos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sus frutos",
+    "frutos",
+    "los frutos",
+    "su fruto",
+    "el fruto",
+    "fruto"
+   ],
+   "mostrar": "Sus frutos"
+  },
+  {
+   "id": "HAG01-D10",
+   "dif": "dificil",
+   "ref": "Hag 1:13",
+   "pregunta": "¿Cómo se llama a Hageo cuando habla al pueblo por mandato de Jehová?",
+   "explicacion": "También se le llama profeta.",
+   "verificar": [
+    {
+     "ref": "1:13",
+     "contiene": [
+      "Entonces Hageo, enviado de Jehová, habló por mandato de Jehová al pueblo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Enviado de Jehová",
+    "Siervo de Jehová",
+    "Ungido de Jehová",
+    "Varón de Jehová"
+   ]
+  },
+  {
+   "id": "HAG01-D11",
+   "dif": "dificil",
+   "ref": "Hag 1:14",
+   "pregunta": "En Hageo, ¿qué despertó Jehová en Zorobabel, en Josué y en el resto del pueblo?",
+   "explicacion": "Después vinieron y trabajaron en la casa de Jehová.",
+   "verificar": [
+    {
+     "ref": "1:14",
+     "contiene": [
+      "despertó Jehová el espíritu de Zorobabel",
+      "el espíritu de todo el resto del pueblo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El espíritu",
+    "El oído",
+    "La memoria",
+    "La voz"
+   ]
+  },
+  {
+   "id": "HAG01-D12",
+   "dif": "dificil",
+   "ref": "Hag 1:14-15",
+   "pregunta": "¿Qué día del mes vinieron Zorobabel, Josué y el pueblo y trabajaron en la casa de Jehová?",
+   "explicacion": "Fue en el mismo mes en que les habló Hageo.",
+   "verificar": [
+    {
+     "ref": "1:14-15",
+     "contiene": [
+      "vinieron y trabajaron en la casa de Jehová",
+      "en el día veinticuatro del mes sexto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El veinticuatro",
+    "El catorce",
+    "El diecisiete",
+    "El treinta"
+   ]
+  }
+ ]
+}

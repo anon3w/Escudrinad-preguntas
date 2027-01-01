@@ -1,0 +1,604 @@
+{
+ "libro": "Cantar de los Cantares",
+ "nivel": "Cantares 4",
+ "titulo": "Huertos y aromas",
+ "capitulos": [
+  4
+ ],
+ "preguntas": [
+  {
+   "id": "CNT04-F01",
+   "dif": "facil",
+   "ref": "Cnt 4:1",
+   "pregunta": "En Cantares, ¿con qué se comparan los cabellos de la amiga?",
+   "explicacion": "La manada se recuesta en unas laderas.",
+   "verificar": [
+    {
+     "ref": "4:1",
+     "contiene": [
+      "Tus cabellos como manada de cabras"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con una manada de cabras",
+    "Con una manada de ovejas",
+    "Con una manada de gacelas",
+    "Con una manada de camellos"
+   ]
+  },
+  {
+   "id": "CNT04-F02",
+   "dif": "facil",
+   "ref": "Cnt 4:2",
+   "pregunta": "En Cantares, ¿con manadas de qué animales se comparan los dientes de la amiga?",
+   "explicacion": "Todas ellas tienen crías gemelas.",
+   "verificar": [
+    {
+     "ref": "4:2",
+     "contiene": [
+      "Tus dientes como manadas de ovejas trasquiladas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ovejas",
+    "de ovejas",
+    "ovejas trasquiladas",
+    "de ovejas trasquiladas",
+    "las ovejas"
+   ],
+   "mostrar": "De ovejas"
+  },
+  {
+   "id": "CNT04-F03",
+   "dif": "facil",
+   "ref": "Cnt 4:3",
+   "pregunta": "«Tus labios como hilo de…» ¿qué, según Cantares?",
+   "explicacion": "A continuación se alaba su habla.",
+   "verificar": [
+    {
+     "ref": "4:3",
+     "contiene": [
+      "Tus labios como hilo de grana"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "grana",
+    "de grana",
+    "la grana"
+   ],
+   "mostrar": "Grana"
+  },
+  {
+   "id": "CNT04-F04",
+   "dif": "facil",
+   "ref": "Cnt 4:3",
+   "pregunta": "En Cantares, ¿con cachos de qué fruta se comparan las mejillas de la amiga?",
+   "explicacion": "Están detrás de su velo.",
+   "verificar": [
+    {
+     "ref": "4:3",
+     "contiene": [
+      "Tus mejillas, como cachos de granada detrás de tu velo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "granada",
+    "de granada",
+    "la granada",
+    "granadas",
+    "de granadas"
+   ],
+   "mostrar": "De granada"
+  },
+  {
+   "id": "CNT04-F05",
+   "dif": "facil",
+   "ref": "Cnt 4:4",
+   "pregunta": "En Cantares, ¿con la torre de quién se compara el cuello de la amiga?",
+   "explicacion": "En ella hay escudos de valientes.",
+   "verificar": [
+    {
+     "ref": "4:4",
+     "contiene": [
+      "Tu cuello, como la torre de David"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "david",
+    "de david",
+    "la de david",
+    "el rey david",
+    "del rey david",
+    "torre de david"
+   ],
+   "mostrar": "De David"
+  },
+  {
+   "id": "CNT04-F06",
+   "dif": "facil",
+   "ref": "Cnt 4:6",
+   "pregunta": "«Hasta que apunte el día… me iré al monte de…» ¿qué, según Cantares?",
+   "explicacion": "También irá a un collado.",
+   "verificar": [
+    {
+     "ref": "4:6",
+     "contiene": [
+      "Me iré al monte de la mirra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La mirra",
+    "El olivo",
+    "El cedro",
+    "La alheña"
+   ]
+  },
+  {
+   "id": "CNT04-F07",
+   "dif": "facil",
+   "ref": "Cnt 4:7",
+   "pregunta": "En Cantares, ¿qué no hay en la amiga, de quien se dice «Toda tú eres hermosa»?",
+   "explicacion": "Es un elogio a toda su hermosura.",
+   "verificar": [
+    {
+     "ref": "4:7",
+     "contiene": [
+      "Toda tú eres hermosa, amiga mía, Y en ti no hay mancha"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "mancha",
+    "ninguna mancha",
+    "una mancha",
+    "manchas",
+    "la mancha"
+   ],
+   "mostrar": "Mancha"
+  },
+  {
+   "id": "CNT04-F08",
+   "dif": "facil",
+   "ref": "Cnt 4:8",
+   "pregunta": "En Cantares, ¿desde dónde se pide a la esposa «Ven conmigo»?",
+   "explicacion": "La petición se hace dos veces.",
+   "verificar": [
+    {
+     "ref": "4:8",
+     "contiene": [
+      "Ven conmigo desde el Líbano, oh esposa mía"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "libano",
+    "el libano",
+    "desde el libano",
+    "del libano"
+   ],
+   "mostrar": "Desde el Líbano"
+  },
+  {
+   "id": "CNT04-F09",
+   "dif": "facil",
+   "ref": "Cnt 4:8",
+   "pregunta": "En Cantares, ¿de qué animales son las guaridas desde las que se pide a la esposa que mire?",
+   "explicacion": "Antes se nombran varias cumbres.",
+   "verificar": [
+    {
+     "ref": "4:8",
+     "contiene": [
+      "Desde las guaridas de los leones"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "leones",
+    "los leones",
+    "de leones",
+    "de los leones"
+   ],
+   "mostrar": "De los leones"
+  },
+  {
+   "id": "CNT04-F10",
+   "dif": "facil",
+   "ref": "Cnt 4:11",
+   "pregunta": "En Cantares, ¿como qué destilan los labios de la esposa?",
+   "explicacion": "Se alaba también el olor de sus vestidos.",
+   "verificar": [
+    {
+     "ref": "4:11",
+     "contiene": [
+      "Como panal de miel destilan tus labios, oh esposa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como panal de miel",
+    "Como racimo de uvas",
+    "Como rocío de la mañana",
+    "Como aceite de olivas"
+   ]
+  },
+  {
+   "id": "CNT04-F11",
+   "dif": "facil",
+   "ref": "Cnt 4:12",
+   "pregunta": "En Cantares, se dice a la esposa que es un huerto: ¿cómo es ese huerto?",
+   "explicacion": "En la misma frase se la llama también fuente.",
+   "verificar": [
+    {
+     "ref": "4:12",
+     "contiene": [
+      "Huerto cerrado eres, hermana mía, esposa mía"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cerrado",
+    "Lejano",
+    "Antiguo",
+    "Pequeño"
+   ]
+  },
+  {
+   "id": "CNT04-F12",
+   "dif": "facil",
+   "ref": "Cnt 4:15",
+   "pregunta": "En Cantares, ¿de qué aguas es el pozo que se nombra junto a la «fuente de huertos»?",
+   "explicacion": "Se dice también de dónde corren esas aguas.",
+   "verificar": [
+    {
+     "ref": "4:15",
+     "contiene": [
+      "Fuente de huertos, Pozo de aguas vivas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De aguas vivas",
+    "De aguas profundas",
+    "De aguas quietas",
+    "De aguas amargas"
+   ]
+  },
+  {
+   "id": "CNT04-F13",
+   "dif": "facil",
+   "ref": "Cnt 4:16",
+   "pregunta": "En Cantares, ¿para qué se pide que venga el amado a su huerto?",
+   "explicacion": "Antes se pide que se desprendan los aromas.",
+   "verificar": [
+    {
+     "ref": "4:16",
+     "contiene": [
+      "Venga mi amado a su huerto, Y coma de su dulce fruta"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para que coma de su dulce fruta",
+    "Para que pode sus vides",
+    "Para que riegue sus flores",
+    "Para que levante su cerca"
+   ]
+  },
+  {
+   "id": "CNT04-D01",
+   "dif": "dificil",
+   "ref": "Cnt 4:1",
+   "pregunta": "En Cantares, ¿en las laderas de qué lugar se recuesta la manada con que se comparan los cabellos de la amiga?",
+   "explicacion": "La comparación va después de la de los ojos.",
+   "verificar": [
+    {
+     "ref": "4:1",
+     "contiene": [
+      "Que se recuestan en las laderas de Galaad"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "galaad",
+    "de galaad",
+    "en galaad",
+    "las laderas de galaad"
+   ],
+   "mostrar": "Galaad"
+  },
+  {
+   "id": "CNT04-D02",
+   "dif": "dificil",
+   "ref": "Cnt 4:2",
+   "pregunta": "En Cantares, ¿de dónde suben las manadas con que se comparan los dientes de la amiga?",
+   "explicacion": "Ninguna entre ellas es estéril.",
+   "verificar": [
+    {
+     "ref": "4:2",
+     "contiene": [
+      "Que suben del lavadero"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Del lavadero",
+    "Del desierto",
+    "Del valle",
+    "Del redil"
+   ]
+  },
+  {
+   "id": "CNT04-D03",
+   "dif": "dificil",
+   "ref": "Cnt 4:4",
+   "pregunta": "En Cantares, ¿cuántos escudos están colgados en la torre con que se compara el cuello de la amiga?",
+   "explicacion": "Todos son escudos de valientes.",
+   "verificar": [
+    {
+     "ref": "4:4",
+     "contiene": [
+      "Mil escudos están colgados en ella"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "mil",
+    "1000",
+    "mil escudos"
+   ],
+   "mostrar": "Mil"
+  },
+  {
+   "id": "CNT04-D04",
+   "dif": "dificil",
+   "ref": "Cnt 4:6",
+   "pregunta": "«Me iré… al collado de…» ¿qué, según Cantares?",
+   "explicacion": "También irá a un monte, hasta que huyan las sombras.",
+   "verificar": [
+    {
+     "ref": "4:6",
+     "contiene": [
+      "Y al collado del incienso"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "incienso",
+    "el incienso",
+    "del incienso"
+   ],
+   "mostrar": "El incienso"
+  },
+  {
+   "id": "CNT04-D05",
+   "dif": "dificil",
+   "ref": "Cnt 4:8",
+   "pregunta": "Además de las cumbres de Senir y de Hermón, ¿desde qué cumbre se pide a la esposa que mire, en Cantares?",
+   "explicacion": "Se le pide también que mire desde unos montes.",
+   "verificar": [
+    {
+     "ref": "4:8",
+     "contiene": [
+      "Mira desde la cumbre de Amana, Desde la cumbre de Senir y de Hermón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "amana",
+    "de amana",
+    "la de amana",
+    "la cumbre de amana",
+    "desde amana"
+   ],
+   "mostrar": "Amana"
+  },
+  {
+   "id": "CNT04-D06",
+   "dif": "dificil",
+   "ref": "Cnt 4:8",
+   "pregunta": "En Cantares, ¿de qué animales son los montes desde los que se pide a la esposa que mire?",
+   "explicacion": "Se nombran además unas guaridas.",
+   "verificar": [
+    {
+     "ref": "4:8",
+     "contiene": [
+      "Desde los montes de los leopardos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "leopardos",
+    "los leopardos",
+    "de leopardos",
+    "de los leopardos"
+   ],
+   "mostrar": "De los leopardos"
+  },
+  {
+   "id": "CNT04-D07",
+   "dif": "dificil",
+   "ref": "Cnt 4:9",
+   "pregunta": "En Cantares, además de con uno de sus ojos, ¿con qué apresó la esposa el corazón del que le habla?",
+   "explicacion": "Él la llama «hermana, esposa mía».",
+   "verificar": [
+    {
+     "ref": "4:9",
+     "contiene": [
+      "Has apresado mi corazón con uno de tus ojos, Con una gargantilla de tu cuello"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con una gargantilla de su cuello",
+    "Con un anillo de su mano",
+    "Con un zarcillo de su oreja",
+    "Con una corona de su cabeza"
+   ]
+  },
+  {
+   "id": "CNT04-D08",
+   "dif": "dificil",
+   "ref": "Cnt 4:10",
+   "pregunta": "En Cantares, ¿mejor que qué es el olor de los ungüentos de la esposa?",
+   "explicacion": "También se alaban sus amores.",
+   "verificar": [
+    {
+     "ref": "4:10",
+     "contiene": [
+      "Y el olor de tus ungüentos que todas las especias aromáticas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que todas las especias aromáticas",
+    "Que todas las flores del campo",
+    "Que todos los frutos del huerto",
+    "Que todos los cedros del monte"
+   ]
+  },
+  {
+   "id": "CNT04-D09",
+   "dif": "dificil",
+   "ref": "Cnt 4:11",
+   "pregunta": "En Cantares, ¿como el olor de qué lugar es el olor de los vestidos de la esposa?",
+   "explicacion": "Antes se habla de sus labios.",
+   "verificar": [
+    {
+     "ref": "4:11",
+     "contiene": [
+      "Y el olor de tus vestidos como el olor del Líbano"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Del Líbano",
+    "Del Carmelo",
+    "De En-gadi",
+    "De Sarón"
+   ]
+  },
+  {
+   "id": "CNT04-D10",
+   "dif": "dificil",
+   "ref": "Cnt 4:12",
+   "pregunta": "En Cantares, ¿cómo es la fuente con que se nombra a la esposa?",
+   "explicacion": "Se la nombra además como huerto.",
+   "verificar": [
+    {
+     "ref": "4:12",
+     "contiene": [
+      "Fuente cerrada, fuente sellada"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sellada",
+    "fuente sellada",
+    "esta sellada",
+    "cerrada",
+    "fuente cerrada",
+    "esta cerrada",
+    "cerrada y sellada"
+   ],
+   "mostrar": "Sellada"
+  },
+  {
+   "id": "CNT04-D11",
+   "dif": "dificil",
+   "ref": "Cnt 4:13",
+   "pregunta": "En Cantares, ¿qué son los renuevos de la esposa?",
+   "explicacion": "Tienen frutos suaves.",
+   "verificar": [
+    {
+     "ref": "4:13",
+     "contiene": [
+      "Tus renuevos son paraíso de granados, con frutos suaves"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Paraíso de granados",
+    "Bosque de cedros",
+    "Campo de olivos",
+    "Valle de palmeras"
+   ]
+  },
+  {
+   "id": "CNT04-D12",
+   "dif": "dificil",
+   "ref": "Cnt 4:14",
+   "pregunta": "¿Cuál de estas plantas se nombra en Cantares junto al nardo, la canela y los áloes?",
+   "explicacion": "Aparece entre las principales especias aromáticas.",
+   "verificar": [
+    {
+     "ref": "4:14",
+     "contiene": [
+      "Nardo y azafrán, caña aromática y canela",
+      "Mirra y áloes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El azafrán",
+    "El comino",
+    "El hisopo",
+    "El eneldo"
+   ]
+  },
+  {
+   "id": "CNT04-D13",
+   "dif": "dificil",
+   "ref": "Cnt 4:16",
+   "pregunta": "En Cantares, ¿a qué dos vientos se pide que soplen en el huerto?",
+   "explicacion": "Así se desprenderán sus aromas.",
+   "verificar": [
+    {
+     "ref": "4:16",
+     "contiene": [
+      "Levántate, Aquilón, y ven, Austro; Soplad en mi huerto"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "aquilon austro",
+    "aquilon y austro",
+    "el aquilon y el austro",
+    "al aquilon y al austro"
+   ],
+   "mostrar": "Aquilón y Austro",
+   "conjunto": true
+  }
+ ]
+}

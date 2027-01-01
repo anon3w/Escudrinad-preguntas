@@ -1,0 +1,583 @@
+{
+ "libro": "Cantar de los Cantares",
+ "nivel": "Cantares 1",
+ "titulo": "Mi nardo dio su olor",
+ "capitulos": [
+  1
+ ],
+ "preguntas": [
+  {
+   "id": "CNT01-F01",
+   "dif": "facil",
+   "ref": "Cnt 1:1",
+   "pregunta": "¿De quién es el «Cantar de los cantares», según su primer versículo?",
+   "explicacion": "Su nombre aparece en el mismo comienzo del libro.",
+   "verificar": [
+    {
+     "ref": "1:1",
+     "contiene": [
+      "Cantar de los cantares, el cual es de Salomón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "salomon",
+    "de salomon",
+    "el rey salomon",
+    "del rey salomon"
+   ],
+   "mostrar": "Salomón"
+  },
+  {
+   "id": "CNT01-F02",
+   "dif": "facil",
+   "ref": "Cnt 1:2",
+   "pregunta": "«Mejores son tus amores que…» ¿qué bebida, según el comienzo de Cantares?",
+   "explicacion": "La comparación se repite poco después.",
+   "verificar": [
+    {
+     "ref": "1:2",
+     "contiene": [
+      "Porque mejores son tus amores que el vino"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "vino",
+    "el vino",
+    "que el vino"
+   ],
+   "mostrar": "El vino"
+  },
+  {
+   "id": "CNT01-F03",
+   "dif": "facil",
+   "ref": "Cnt 1:3",
+   "pregunta": "En Cantares, ¿con qué se compara el nombre de aquel a quien se dice «Atráeme»?",
+   "explicacion": "También se habla de su suave olor.",
+   "verificar": [
+    {
+     "ref": "1:3",
+     "contiene": [
+      "Tu nombre es como ungüento derramado"
+     ]
+    },
+    {
+     "ref": "1:4",
+     "contiene": [
+      "Atráeme; en pos de ti correremos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con ungüento derramado",
+    "Con miel destilada",
+    "Con agua de manantial",
+    "Con incienso encendido"
+   ]
+  },
+  {
+   "id": "CNT01-F04",
+   "dif": "facil",
+   "ref": "Cnt 1:4",
+   "pregunta": "¿Dónde ha metido el rey a la que habla al comienzo de Cantares?",
+   "explicacion": "A continuación se habla de gozo y alegría.",
+   "verificar": [
+    {
+     "ref": "1:4",
+     "contiene": [
+      "El rey me ha metido en sus cámaras"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En sus cámaras",
+    "En sus viñas",
+    "En su carroza",
+    "En su torre"
+   ]
+  },
+  {
+   "id": "CNT01-F05",
+   "dif": "facil",
+   "ref": "Cnt 1:5",
+   "pregunta": "En Cantares, ¿con las cortinas de quién se compara la que dice «Morena soy»?",
+   "explicacion": "También se compara con unas tiendas.",
+   "verificar": [
+    {
+     "ref": "1:5",
+     "contiene": [
+      "Como las cortinas de Salomón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con las de Salomón",
+    "Con las de David",
+    "Con las de Aarón",
+    "Con las de Hiram"
+   ]
+  },
+  {
+   "id": "CNT01-F06",
+   "dif": "facil",
+   "ref": "Cnt 1:6",
+   "pregunta": "En Cantares, ¿por qué es morena la que habla?",
+   "explicacion": "Pide que no reparen en ello.",
+   "verificar": [
+    {
+     "ref": "1:6",
+     "contiene": [
+      "No reparéis en que soy morena, Porque el sol me miró"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque el sol la miró",
+    "Porque nació en el desierto",
+    "Porque su madre lo era",
+    "Porque se ungió con mirra"
+   ]
+  },
+  {
+   "id": "CNT01-F07",
+   "dif": "facil",
+   "ref": "Cnt 1:6",
+   "pregunta": "En Cantares, ¿quiénes se airaron contra la que dice «Morena soy»?",
+   "explicacion": "Además, le encargaron una tarea.",
+   "verificar": [
+    {
+     "ref": "1:6",
+     "contiene": [
+      "Los hijos de mi madre se airaron contra mí"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los hijos de su madre",
+    "Los guardas de la ciudad",
+    "Los siervos del rey",
+    "Los compañeros del amado"
+   ]
+  },
+  {
+   "id": "CNT01-F08",
+   "dif": "facil",
+   "ref": "Cnt 1:8",
+   "pregunta": "¿Qué animales debe apacentar la «hermosa entre las mujeres»?",
+   "explicacion": "Se le dice también por dónde debe ir.",
+   "verificar": [
+    {
+     "ref": "1:8",
+     "contiene": [
+      "Y apacienta tus cabritas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cabritas",
+    "sus cabritas",
+    "las cabritas",
+    "cabras",
+    "sus cabras",
+    "las cabras"
+   ],
+   "mostrar": "Sus cabritas"
+  },
+  {
+   "id": "CNT01-F09",
+   "dif": "facil",
+   "ref": "Cnt 1:9",
+   "pregunta": "En Cantares, la amiga es comparada a una yegua de los carros ¿de quién?",
+   "explicacion": "Quien habla la llama «amiga mía».",
+   "verificar": [
+    {
+     "ref": "1:9",
+     "contiene": [
+      "A yegua de los carros de Faraón Te he comparado, amiga mía"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "faraon",
+    "de faraon",
+    "el faraon",
+    "del faraon"
+   ],
+   "mostrar": "De Faraón"
+  },
+  {
+   "id": "CNT01-F10",
+   "dif": "facil",
+   "ref": "Cnt 1:11",
+   "pregunta": "¿Cómo son los zarcillos que se promete hacer en Cantares?",
+   "explicacion": "La promesa se hace en plural: «te haremos».",
+   "verificar": [
+    {
+     "ref": "1:11",
+     "contiene": [
+      "Zarcillos de oro te haremos, Tachonados de plata"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De oro, tachonados de plata",
+    "De plata, tachonados de oro",
+    "De bronce, tachonados de plata",
+    "De oro, tachonados de zafiros"
+   ]
+  },
+  {
+   "id": "CNT01-F11",
+   "dif": "facil",
+   "ref": "Cnt 1:12",
+   "pregunta": "En Cantares, ¿qué dio su olor mientras el rey estaba en su reclinatorio?",
+   "explicacion": "La que habla lo llama suyo.",
+   "verificar": [
+    {
+     "ref": "1:12",
+     "contiene": [
+      "Mientras el rey estaba en su reclinatorio, Mi nardo dio su olor"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "nardo",
+    "el nardo",
+    "mi nardo",
+    "su nardo"
+   ],
+   "mostrar": "El nardo"
+  },
+  {
+   "id": "CNT01-F12",
+   "dif": "facil",
+   "ref": "Cnt 1:13",
+   "pregunta": "En Cantares, el amado es comparado a un «manojito»: ¿de qué?",
+   "explicacion": "La amada dice que así es él para ella.",
+   "verificar": [
+    {
+     "ref": "1:13",
+     "contiene": [
+      "Mi amado es para mí un manojito de mirra"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "mirra",
+    "de mirra",
+    "la mirra"
+   ],
+   "mostrar": "De mirra"
+  },
+  {
+   "id": "CNT01-F13",
+   "dif": "facil",
+   "ref": "Cnt 1:15",
+   "pregunta": "«He aquí eres bella; tus ojos son como…» ¿qué, según Cantares?",
+   "explicacion": "Antes y después se alaba la hermosura.",
+   "verificar": [
+    {
+     "ref": "1:15",
+     "contiene": [
+      "He aquí eres bella; tus ojos son como palomas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "palomas",
+    "las palomas",
+    "paloma",
+    "como palomas"
+   ],
+   "mostrar": "Palomas"
+  },
+  {
+   "id": "CNT01-F14",
+   "dif": "facil",
+   "ref": "Cnt 1:17",
+   "pregunta": "En Cantares, ¿de qué madera son las vigas de «nuestra casa»?",
+   "explicacion": "Los artesonados son de otra madera.",
+   "verificar": [
+    {
+     "ref": "1:17",
+     "contiene": [
+      "Las vigas de nuestra casa son de cedro"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cedro",
+    "de cedro",
+    "madera de cedro"
+   ],
+   "mostrar": "De cedro"
+  },
+  {
+   "id": "CNT01-D01",
+   "dif": "dificil",
+   "ref": "Cnt 1:3",
+   "pregunta": "En Cantares, ¿quiénes aman a aquel a quien se dice «Atráeme»?",
+   "explicacion": "Más adelante se añade que lo aman con razón.",
+   "verificar": [
+    {
+     "ref": "1:3",
+     "contiene": [
+      "Por eso las doncellas te aman"
+     ]
+    },
+    {
+     "ref": "1:4",
+     "contiene": [
+      "Atráeme; en pos de ti correremos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las doncellas",
+    "Las reinas",
+    "Los pastores",
+    "Los valientes"
+   ]
+  },
+  {
+   "id": "CNT01-D02",
+   "dif": "dificil",
+   "ref": "Cnt 1:5",
+   "pregunta": "¿A quiénes se dirige la que dice «Morena soy» en Cantares?",
+   "explicacion": "Les pide que no reparen en su color.",
+   "verificar": [
+    {
+     "ref": "1:5",
+     "contiene": [
+      "Morena soy, oh hijas de Jerusalén"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "hijas de jerusalen",
+    "las hijas de jerusalen",
+    "a las hijas de jerusalen"
+   ],
+   "mostrar": "A las hijas de Jerusalén"
+  },
+  {
+   "id": "CNT01-D03",
+   "dif": "dificil",
+   "ref": "Cnt 1:5",
+   "pregunta": "En Cantares, ¿con las tiendas de qué lugar se compara la que dice «Morena soy»?",
+   "explicacion": "Se compara también con unas cortinas.",
+   "verificar": [
+    {
+     "ref": "1:5",
+     "contiene": [
+      "Como las tiendas de Cedar"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cedar",
+    "de cedar",
+    "las de cedar",
+    "tiendas de cedar"
+   ],
+   "mostrar": "Cedar"
+  },
+  {
+   "id": "CNT01-D04",
+   "dif": "dificil",
+   "ref": "Cnt 1:6",
+   "pregunta": "En Cantares, ¿qué pusieron a guardar a la que dice «Morena soy»?",
+   "explicacion": "Confiesa que lo suyo propio no lo guardó.",
+   "verificar": [
+    {
+     "ref": "1:6",
+     "contiene": [
+      "Me pusieron a guardar las viñas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las viñas",
+    "Los rebaños",
+    "Los huertos",
+    "Las eras"
+   ]
+  },
+  {
+   "id": "CNT01-D05",
+   "dif": "dificil",
+   "ref": "Cnt 1:7",
+   "pregunta": "En Cantares, ¿junto a qué no quiere estar «como errante» la que pregunta dónde sestea aquel a quien ama?",
+   "explicacion": "Por eso le pide que le diga dónde apacienta.",
+   "verificar": [
+    {
+     "ref": "1:7",
+     "contiene": [
+      "como errante Junto a los rebaños de tus compañeros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Junto a los rebaños de sus compañeros",
+    "Junto a los muros de la ciudad",
+    "Junto a los carros del rey",
+    "Junto a las puertas de sus hermanos"
+   ]
+  },
+  {
+   "id": "CNT01-D06",
+   "dif": "dificil",
+   "ref": "Cnt 1:8",
+   "pregunta": "¿Junto a qué debe apacentar la «hermosa entre las mujeres»?",
+   "explicacion": "Es la respuesta a quien no sabe dónde ir.",
+   "verificar": [
+    {
+     "ref": "1:8",
+     "contiene": [
+      "junto a las cabañas de los pastores"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Junto a las cabañas de los pastores",
+    "Junto a las aguas de En-gadi",
+    "Junto a la torre del rebaño",
+    "Junto a los cedros del monte"
+   ]
+  },
+  {
+   "id": "CNT01-D07",
+   "dif": "dificil",
+   "ref": "Cnt 1:10",
+   "pregunta": "En Cantares, ¿entre qué son hermosas las mejillas de la amiga?",
+   "explicacion": "También se alaba su cuello.",
+   "verificar": [
+    {
+     "ref": "1:10",
+     "contiene": [
+      "Hermosas son tus mejillas entre los pendientes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Entre los pendientes",
+    "Entre los collares",
+    "Entre las cortinas",
+    "Entre las flores"
+   ]
+  },
+  {
+   "id": "CNT01-D08",
+   "dif": "dificil",
+   "ref": "Cnt 1:14",
+   "pregunta": "En Cantares, el amado es comparado a un racimo de flores: ¿de qué planta?",
+   "explicacion": "El racimo está en unas viñas.",
+   "verificar": [
+    {
+     "ref": "1:14",
+     "contiene": [
+      "Racimo de flores de alheña"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "alhena",
+    "de alhena",
+    "la alhena",
+    "flores de alhena"
+   ],
+   "mostrar": "De alheña"
+  },
+  {
+   "id": "CNT01-D09",
+   "dif": "dificil",
+   "ref": "Cnt 1:14",
+   "pregunta": "En Cantares, ¿en qué lugar están las viñas del racimo de flores con que se compara al amado?",
+   "explicacion": "La amada dice que eso es para ella su amado.",
+   "verificar": [
+    {
+     "ref": "1:14",
+     "contiene": [
+      "en las viñas de En-gadi"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "en gadi",
+    "engadi",
+    "en en gadi",
+    "en engadi",
+    "en gadi",
+    "en en gadi"
+   ],
+   "mostrar": "En-gadi"
+  },
+  {
+   "id": "CNT01-D10",
+   "dif": "dificil",
+   "ref": "Cnt 1:16",
+   "pregunta": "En Cantares, además de hermoso, ¿cómo se dice al amado que es?",
+   "explicacion": "Antes se ha llamado hermosa a la amiga.",
+   "verificar": [
+    {
+     "ref": "1:16",
+     "contiene": [
+      "He aquí que tú eres hermoso, amado mío, y dulce"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "dulce",
+    "es dulce"
+   ],
+   "mostrar": "Dulce"
+  },
+  {
+   "id": "CNT01-D11",
+   "dif": "dificil",
+   "ref": "Cnt 1:17",
+   "pregunta": "En Cantares, ¿de qué madera son los artesonados de «nuestra casa»?",
+   "explicacion": "Las vigas son de otra madera.",
+   "verificar": [
+    {
+     "ref": "1:17",
+     "contiene": [
+      "Y de ciprés los artesonados"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cipres",
+    "de cipres",
+    "madera de cipres"
+   ],
+   "mostrar": "De ciprés"
+  }
+ ]
+}

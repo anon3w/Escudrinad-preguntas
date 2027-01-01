@@ -1,0 +1,513 @@
+{
+ "libro": "Cantar de los Cantares",
+ "nivel": "Cantares 3",
+ "titulo": "El que ama mi alma",
+ "capitulos": [
+  3
+ ],
+ "preguntas": [
+  {
+   "id": "CNT03-F01",
+   "dif": "facil",
+   "ref": "Cnt 3:1",
+   "pregunta": "En Cantares, ¿cuándo dice la que habla que buscó al que ama su alma?",
+   "explicacion": "Al principio no lo encontró.",
+   "verificar": [
+    {
+     "ref": "3:1",
+     "contiene": [
+      "Por las noches busqué"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por las noches",
+    "Por las mañanas",
+    "Al mediodía",
+    "Al caer la tarde"
+   ]
+  },
+  {
+   "id": "CNT03-F02",
+   "dif": "facil",
+   "ref": "Cnt 3:2",
+   "pregunta": "En Cantares, ¿qué lugar dice que rodeará la que busca al que ama su alma?",
+   "explicacion": "Se levanta para hacerlo.",
+   "verificar": [
+    {
+     "ref": "3:2",
+     "contiene": [
+      "Me levantaré ahora, y rodearé por la ciudad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La ciudad",
+    "El monte",
+    "La viña",
+    "El campamento"
+   ]
+  },
+  {
+   "id": "CNT03-F03",
+   "dif": "facil",
+   "ref": "Cnt 3:3",
+   "pregunta": "¿Quiénes hallaron a la que buscaba al que ama su alma, según Cantares?",
+   "explicacion": "Ella les preguntó si lo habían visto.",
+   "verificar": [
+    {
+     "ref": "3:3",
+     "contiene": [
+      "Me hallaron los guardas que rondan la ciudad"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "guardas",
+    "los guardas",
+    "los guardas de la ciudad",
+    "guardias",
+    "los guardias"
+   ],
+   "mostrar": "Los guardas"
+  },
+  {
+   "id": "CNT03-F04",
+   "dif": "facil",
+   "ref": "Cnt 3:4",
+   "pregunta": "En Cantares, ¿a casa de quién llevó la que habla al que ama su alma, al hallarlo?",
+   "explicacion": "No lo soltó hasta llegar allí.",
+   "verificar": [
+    {
+     "ref": "3:4",
+     "contiene": [
+      "Hasta que lo metí en casa de mi madre"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "madre",
+    "su madre",
+    "de su madre",
+    "a casa de su madre",
+    "la madre",
+    "de la madre"
+   ],
+   "mostrar": "De su madre"
+  },
+  {
+   "id": "CNT03-F05",
+   "dif": "facil",
+   "ref": "Cnt 3:6",
+   "pregunta": "En Cantares, ¿de dónde sube la que es «como columna de humo»?",
+   "explicacion": "Quien habla pregunta quién es.",
+   "verificar": [
+    {
+     "ref": "3:6",
+     "contiene": [
+      "¿Quién es ésta que sube del desierto como columna de humo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "desierto",
+    "el desierto",
+    "del desierto"
+   ],
+   "mostrar": "Del desierto"
+  },
+  {
+   "id": "CNT03-F06",
+   "dif": "facil",
+   "ref": "Cnt 3:7",
+   "pregunta": "En Cantares, ¿de quién es la litera rodeada de valientes?",
+   "explicacion": "Los valientes que la rodean son de los fuertes.",
+   "verificar": [
+    {
+     "ref": "3:7",
+     "contiene": [
+      "He aquí es la litera de Salomón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "salomon",
+    "de salomon",
+    "el rey salomon",
+    "del rey salomon"
+   ],
+   "mostrar": "De Salomón"
+  },
+  {
+   "id": "CNT03-F07",
+   "dif": "facil",
+   "ref": "Cnt 3:7",
+   "pregunta": "En Cantares, ¿cuántos valientes rodean la litera?",
+   "explicacion": "Todos ellos son diestros en la guerra.",
+   "verificar": [
+    {
+     "ref": "3:7",
+     "contiene": [
+      "Sesenta valientes la rodean"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sesenta",
+    "60",
+    "sesenta valientes"
+   ],
+   "mostrar": "Sesenta"
+  },
+  {
+   "id": "CNT03-F08",
+   "dif": "facil",
+   "ref": "Cnt 3:8",
+   "pregunta": "En Cantares, ¿qué arma tienen los valientes que rodean la litera?",
+   "explicacion": "Cada uno lleva la suya.",
+   "verificar": [
+    {
+     "ref": "3:8",
+     "contiene": [
+      "Todos ellos tienen espadas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "espada",
+    "espadas",
+    "la espada",
+    "una espada",
+    "las espadas"
+   ],
+   "mostrar": "Espadas"
+  },
+  {
+   "id": "CNT03-F09",
+   "dif": "facil",
+   "ref": "Cnt 3:9",
+   "pregunta": "En Cantares, ¿de dónde era la madera de la carroza del rey Salomón?",
+   "explicacion": "El rey se hizo la carroza con ella.",
+   "verificar": [
+    {
+     "ref": "3:9",
+     "contiene": [
+      "se hizo una carroza De madera del Líbano"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "libano",
+    "el libano",
+    "del libano"
+   ],
+   "mostrar": "Del Líbano"
+  },
+  {
+   "id": "CNT03-F10",
+   "dif": "facil",
+   "ref": "Cnt 3:10",
+   "pregunta": "En Cantares, ¿de qué era el respaldo de la carroza del rey Salomón?",
+   "explicacion": "Las columnas y el asiento eran de otros materiales.",
+   "verificar": [
+    {
+     "ref": "3:10",
+     "contiene": [
+      "Su respaldo de oro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De oro",
+    "De marfil",
+    "De bronce",
+    "De cedro"
+   ]
+  },
+  {
+   "id": "CNT03-F11",
+   "dif": "facil",
+   "ref": "Cnt 3:11",
+   "pregunta": "En Cantares, ¿quién coronó al rey Salomón en el día de su desposorio?",
+   "explicacion": "Fue también el día del gozo de su corazón.",
+   "verificar": [
+    {
+     "ref": "3:11",
+     "contiene": [
+      "Con la corona con que le coronó su madre en el día de su desposorio"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "madre",
+    "su madre",
+    "la madre",
+    "la madre de salomon"
+   ],
+   "mostrar": "Su madre"
+  },
+  {
+   "id": "CNT03-D01",
+   "dif": "dificil",
+   "ref": "Cnt 3:2",
+   "pregunta": "En Cantares, ¿por qué dos sitios dice la que habla que buscará al que ama su alma?",
+   "explicacion": "Lo decide al no hallarlo la primera vez.",
+   "verificar": [
+    {
+     "ref": "3:2",
+     "contiene": [
+      "Por las calles y por las plazas Buscaré al que ama mi alma"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "calles plazas",
+    "calles y plazas",
+    "las calles y las plazas",
+    "por las calles y por las plazas",
+    "por las calles y las plazas",
+    "por calles y plazas"
+   ],
+   "mostrar": "Por las calles y las plazas",
+   "conjunto": true
+  },
+  {
+   "id": "CNT03-D02",
+   "dif": "dificil",
+   "ref": "Cnt 3:4",
+   "pregunta": "En Cantares, ¿qué hizo la que habla cuando halló al que ama su alma?",
+   "explicacion": "Fue poco después de hablar con quienes la hallaron.",
+   "verificar": [
+    {
+     "ref": "3:4",
+     "contiene": [
+      "Hallé luego al que ama mi alma; Lo así, y no lo dejé"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo asió y no lo dejó",
+    "Lo llamó y no respondió",
+    "Lo siguió desde lejos",
+    "Lo esperó junto a la puerta"
+   ]
+  },
+  {
+   "id": "CNT03-D03",
+   "dif": "dificil",
+   "ref": "Cnt 3:5",
+   "pregunta": "¿Hasta cuándo no deben despertar al amor las doncellas de Jerusalén, según Cantares?",
+   "explicacion": "Se les ruega también que no lo hagan velar.",
+   "verificar": [
+    {
+     "ref": "3:5",
+     "contiene": [
+      "Que no despertéis ni hagáis velar al amor, Hasta que quiera"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hasta que quiera",
+    "Hasta que apunte el día",
+    "Hasta que pase el invierno",
+    "Hasta que vuelva el rey"
+   ]
+  },
+  {
+   "id": "CNT03-D04",
+   "dif": "dificil",
+   "ref": "Cnt 3:6",
+   "pregunta": "Además de todo polvo aromático, ¿de qué dos cosas va sahumada en Cantares la que sube «como columna de humo»?",
+   "explicacion": "Quien la ve subir pregunta quién es.",
+   "verificar": [
+    {
+     "ref": "3:6",
+     "contiene": [
+      "Sahumada de mirra y de incienso Y de todo polvo aromático"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "mirra incienso",
+    "mirra y incienso",
+    "mirra e incienso",
+    "incienso y mirra",
+    "de mirra y de incienso",
+    "de mirra y incienso",
+    "de mirra e incienso",
+    "la mirra y el incienso"
+   ],
+   "mostrar": "Mirra e incienso",
+   "conjunto": true
+  },
+  {
+   "id": "CNT03-D05",
+   "dif": "dificil",
+   "ref": "Cnt 3:7",
+   "pregunta": "En Cantares, ¿de los fuertes de qué pueblo son los valientes que rodean la litera?",
+   "explicacion": "Son expertos en la guerra.",
+   "verificar": [
+    {
+     "ref": "3:7",
+     "contiene": [
+      "Sesenta valientes la rodean, De los fuertes de Israel"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "israel",
+    "de israel",
+    "el pueblo de israel"
+   ],
+   "mostrar": "Israel"
+  },
+  {
+   "id": "CNT03-D06",
+   "dif": "dificil",
+   "ref": "Cnt 3:8",
+   "pregunta": "En Cantares, ¿dónde lleva su arma cada uno de los valientes que rodean la litera?",
+   "explicacion": "Todos son diestros en la guerra.",
+   "verificar": [
+    {
+     "ref": "3:8",
+     "contiene": [
+      "Cada uno su espada sobre su muslo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sobre su muslo",
+    "Sobre su hombro",
+    "Sobre su espalda",
+    "En su mano derecha"
+   ]
+  },
+  {
+   "id": "CNT03-D07",
+   "dif": "dificil",
+   "ref": "Cnt 3:8",
+   "pregunta": "En Cantares, ¿por qué van armados los valientes que rodean la litera?",
+   "explicacion": "Cada uno tiene su propia arma.",
+   "verificar": [
+    {
+     "ref": "3:8",
+     "contiene": [
+      "Por los temores de la noche"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por los temores de la noche",
+    "Por las fieras del desierto",
+    "Por los ladrones del camino",
+    "Por los enemigos del rey"
+   ]
+  },
+  {
+   "id": "CNT03-D08",
+   "dif": "dificil",
+   "ref": "Cnt 3:10",
+   "pregunta": "En Cantares, ¿de qué hizo el rey Salomón las columnas de su carroza?",
+   "explicacion": "El respaldo y el asiento eran de otros materiales.",
+   "verificar": [
+    {
+     "ref": "3:10",
+     "contiene": [
+      "Hizo sus columnas de plata"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De plata",
+    "De oro",
+    "De bronce",
+    "De mármol"
+   ]
+  },
+  {
+   "id": "CNT03-D09",
+   "dif": "dificil",
+   "ref": "Cnt 3:10",
+   "pregunta": "En Cantares, ¿de qué era el asiento de la carroza del rey Salomón?",
+   "explicacion": "El respaldo era de otro material.",
+   "verificar": [
+    {
+     "ref": "3:10",
+     "contiene": [
+      "Su asiento de grana"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "grana",
+    "de grana",
+    "la grana"
+   ],
+   "mostrar": "De grana"
+  },
+  {
+   "id": "CNT03-D10",
+   "dif": "dificil",
+   "ref": "Cnt 3:10",
+   "pregunta": "En Cantares, ¿de qué estaba recamado el interior de la carroza del rey Salomón?",
+   "explicacion": "Fue por las doncellas de Jerusalén.",
+   "verificar": [
+    {
+     "ref": "3:10",
+     "contiene": [
+      "Su interior recamado de amor"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De amor",
+    "De perlas",
+    "De lino fino",
+    "De piedras preciosas"
+   ]
+  },
+  {
+   "id": "CNT03-D11",
+   "dif": "dificil",
+   "ref": "Cnt 3:11",
+   "pregunta": "En Cantares, ¿a quiénes se manda salir a ver al rey Salomón con la corona?",
+   "explicacion": "Es la corona del día de su desposorio.",
+   "verificar": [
+    {
+     "ref": "3:11",
+     "contiene": [
+      "Salid, oh doncellas de Sion, y ved al rey Salomón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A las doncellas de Sion",
+    "A los valientes del rey",
+    "A los guardas de la ciudad",
+    "A las reinas de Israel"
+   ]
+  }
+ ]
+}
