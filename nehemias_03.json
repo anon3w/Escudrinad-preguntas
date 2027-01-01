@@ -1,0 +1,503 @@
+{
+ "libro": "Nehemías",
+ "nivel": "Nehemías 3",
+ "titulo": "Los que restauraron el muro",
+ "capitulos": [
+  3
+ ],
+ "preguntas": [
+  {
+   "id": "NEH03-F01",
+   "dif": "facil",
+   "ref": "Neh 3:1",
+   "pregunta": "¿Qué sumo sacerdote se levantó con sus hermanos para edificar en el muro de Jerusalén?",
+   "explicacion": "Sus hermanos eran también sacerdotes.",
+   "verificar": [
+    {
+     "ref": "3:1",
+     "contiene": [
+      "Entonces se levantó el sumo sacerdote Eliasib con sus hermanos los sacerdotes"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "eliasib"
+   ],
+   "mostrar": "Eliasib"
+  },
+  {
+   "id": "NEH03-F02",
+   "dif": "facil",
+   "ref": "Neh 3:1",
+   "pregunta": "¿Qué puerta de Jerusalén edificaron el sumo sacerdote y sus hermanos los sacerdotes?",
+   "explicacion": "La arreglaron y levantaron sus puertas.",
+   "verificar": [
+    {
+     "ref": "3:1",
+     "contiene": [
+      "y edificaron la puerta de las Ovejas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La puerta de las Ovejas",
+    "La puerta de la Fuente",
+    "La puerta del Muladar",
+    "La puerta del Juicio"
+   ]
+  },
+  {
+   "id": "NEH03-F03",
+   "dif": "facil",
+   "ref": "Neh 3:3",
+   "pregunta": "¿Qué puerta de Jerusalén edificaron los hijos de Senaa?",
+   "explicacion": "La enmaderaron y le pusieron cerraduras y cerrojos.",
+   "verificar": [
+    {
+     "ref": "3:3",
+     "contiene": [
+      "Los hijos de Senaa edificaron la puerta del Pescado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La puerta del Pescado",
+    "La puerta de las Aguas",
+    "La puerta de los Caballos",
+    "La puerta del Muladar"
+   ]
+  },
+  {
+   "id": "NEH03-F04",
+   "dif": "facil",
+   "ref": "Neh 3:5",
+   "pregunta": "¿De quiénes eran los grandes que no se prestaron para ayudar en la obra del muro de Jerusalén?",
+   "explicacion": "Los tecoítas sí restauraron.",
+   "verificar": [
+    {
+     "ref": "3:5",
+     "contiene": [
+      "restauraron los tecoítas; pero sus grandes no se prestaron para ayudar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De los tecoítas",
+    "De los moradores de Zanoa",
+    "De los varones de Gabaón",
+    "De los varones de Mizpa"
+   ]
+  },
+  {
+   "id": "NEH03-F05",
+   "dif": "facil",
+   "ref": "Neh 3:12",
+   "pregunta": "¿Con quiénes restauró su parte del muro de Jerusalén Salum hijo de Halohes?",
+   "explicacion": "Salum gobernaba la mitad de la región de Jerusalén.",
+   "verificar": [
+    {
+     "ref": "3:12",
+     "contiene": [
+      "restauró Salum hijo de Halohes",
+      "él con sus hijas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con sus hijas",
+    "Con sus siervos",
+    "Con sus hermanos",
+    "Con sus soldados"
+   ]
+  },
+  {
+   "id": "NEH03-F06",
+   "dif": "facil",
+   "ref": "Neh 3:13",
+   "pregunta": "¿Qué puerta de Jerusalén restauró Hanún con los moradores de Zanoa?",
+   "explicacion": "También restauraron una parte del muro.",
+   "verificar": [
+    {
+     "ref": "3:13",
+     "contiene": [
+      "La puerta del Valle la restauró Hanún con los moradores de Zanoa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La puerta del Valle",
+    "La puerta Oriental",
+    "La puerta de las Aguas",
+    "La puerta de la Fuente"
+   ]
+  },
+  {
+   "id": "NEH03-F07",
+   "dif": "facil",
+   "ref": "Neh 3:17",
+   "pregunta": "¿A qué grupo pertenecía Rehum hijo de Bani, que restauró en el muro de Jerusalén?",
+   "explicacion": "Junto a él restauró Hasabías.",
+   "verificar": [
+    {
+     "ref": "3:17",
+     "contiene": [
+      "restauraron los levitas; Rehum hijo de Bani"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los levitas",
+    "A los sacerdotes",
+    "A los comerciantes",
+    "A los sirvientes del templo"
+   ]
+  },
+  {
+   "id": "NEH03-F08",
+   "dif": "facil",
+   "ref": "Neh 3:20",
+   "pregunta": "¿Cómo restauró Baruc hijo de Zabai su tramo del muro de Jerusalén?",
+   "explicacion": "Su tramo comenzaba en la esquina.",
+   "verificar": [
+    {
+     "ref": "3:20",
+     "contiene": [
+      "Baruc hijo de Zabai con todo fervor restauró otro tramo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con todo fervor",
+    "Con gran temor",
+    "Con mucha prisa",
+    "Con pocos hombres"
+   ]
+  },
+  {
+   "id": "NEH03-F09",
+   "dif": "facil",
+   "ref": "Neh 3:28",
+   "pregunta": "¿Dónde restauraron el muro los sacerdotes que trabajaron desde la puerta de los Caballos?",
+   "explicacion": "Después de ellos restauró Sadoc hijo de Imer.",
+   "verificar": [
+    {
+     "ref": "3:28",
+     "contiene": [
+      "restauraron los sacerdotes, cada uno enfrente de su casa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cada uno enfrente de su casa",
+    "Todos alrededor del templo",
+    "Cada uno donde le tocó por suerte",
+    "Todos delante de la casa del rey"
+   ]
+  },
+  {
+   "id": "NEH03-F10",
+   "dif": "facil",
+   "ref": "Neh 3:32",
+   "pregunta": "¿Quiénes restauraron el muro entre la sala de la esquina y la puerta de las Ovejas?",
+   "explicacion": "Con ellos se cierra la lista de los que restauraron.",
+   "verificar": [
+    {
+     "ref": "3:32",
+     "contiene": [
+      "restauraron los plateros y los comerciantes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los plateros y los comerciantes",
+    "Los levitas y los cantores",
+    "Los porteros y los escribas",
+    "Los labradores y los pastores"
+   ]
+  },
+  {
+   "id": "NEH03-D01",
+   "dif": "dificil",
+   "ref": "Neh 3:2",
+   "pregunta": "¿De qué ciudad eran los varones que edificaron junto a la parte del sumo sacerdote y sus hermanos?",
+   "explicacion": "Luego edificó Zacur hijo de Imri.",
+   "verificar": [
+    {
+     "ref": "3:2",
+     "contiene": [
+      "Junto a ella edificaron los varones de Jericó"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jerico",
+    "de jerico"
+   ],
+   "mostrar": "Jericó"
+  },
+  {
+   "id": "NEH03-D02",
+   "dif": "dificil",
+   "ref": "Neh 3:6",
+   "pregunta": "¿Qué puerta de Jerusalén restauraron Joiada hijo de Paseah y Mesulam hijo de Besodías?",
+   "explicacion": "Le pusieron cerraduras y cerrojos.",
+   "verificar": [
+    {
+     "ref": "3:6",
+     "contiene": [
+      "La puerta Vieja fue restaurada por Joiada hijo de Paseah y Mesulam hijo de Besodías"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La puerta Vieja",
+    "La puerta del Juicio",
+    "La puerta de los Caballos",
+    "La puerta Oriental"
+   ]
+  },
+  {
+   "id": "NEH03-D03",
+   "dif": "dificil",
+   "ref": "Neh 3:8",
+   "pregunta": "¿De qué oficio era Uziel hijo de Harhaía, que restauró en el muro de Jerusalén?",
+   "explicacion": "Otro restaurador trabajó junto a él.",
+   "verificar": [
+    {
+     "ref": "3:8",
+     "contiene": [
+      "restauró Uziel hijo de Harhaía, de los plateros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Platero",
+    "Carpintero",
+    "Cantero",
+    "Alfarero"
+   ]
+  },
+  {
+   "id": "NEH03-D04",
+   "dif": "dificil",
+   "ref": "Neh 3:8",
+   "pregunta": "¿Qué oficio tenía el padre del Hananías que restauró el muro junto a Uziel?",
+   "explicacion": "El nombre del padre no se dice.",
+   "verificar": [
+    {
+     "ref": "3:8",
+     "contiene": [
+      "restauró también Hananías, hijo de un perfumero"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "perfumero",
+    "perfumista",
+    "era perfumero",
+    "el de perfumero"
+   ],
+   "mostrar": "Perfumero"
+  },
+  {
+   "id": "NEH03-D05",
+   "dif": "dificil",
+   "ref": "Neh 3:8",
+   "pregunta": "¿Hasta qué muro quedó reparada Jerusalén con el trabajo de Uziel y Hananías?",
+   "explicacion": "Uziel y Hananías trabajaron uno junto al otro.",
+   "verificar": [
+    {
+     "ref": "3:8",
+     "contiene": [
+      "Así dejaron reparada a Jerusalén hasta el muro ancho"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hasta el muro ancho",
+    "Hasta el muro de la esquina",
+    "Hasta el muro del estanque",
+    "Hasta el muro del huerto"
+   ]
+  },
+  {
+   "id": "NEH03-D06",
+   "dif": "dificil",
+   "ref": "Neh 3:11",
+   "pregunta": "¿Qué torre de Jerusalén restauraron Malquías hijo de Harim y Hasub hijo de Pahat-moab?",
+   "explicacion": "Restauraron también un tramo.",
+   "verificar": [
+    {
+     "ref": "3:11",
+     "contiene": [
+      "restauraron otro tramo, y la torre de los Hornos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La torre de los Hornos",
+    "La torre de Hananeel",
+    "La torre de Hamea",
+    "La torre alta"
+   ]
+  },
+  {
+   "id": "NEH03-D07",
+   "dif": "dificil",
+   "ref": "Neh 3:13",
+   "pregunta": "¿Cuántos codos del muro de Jerusalén restauraron Hanún y los moradores de Zanoa?",
+   "explicacion": "Llegaron hasta la puerta del Muladar.",
+   "verificar": [
+    {
+     "ref": "3:13",
+     "contiene": [
+      "y mil codos del muro, hasta la puerta del Muladar"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "mil",
+    "1000",
+    "1 000",
+    "mil codos",
+    "1000 codos",
+    "1 000 codos"
+   ],
+   "mostrar": "Mil codos"
+  },
+  {
+   "id": "NEH03-D08",
+   "dif": "dificil",
+   "ref": "Neh 3:16",
+   "pregunta": "¿Hasta delante de los sepulcros de quién restauró el muro Nehemías hijo de Azbuc?",
+   "explicacion": "Este Nehemías gobernaba la mitad de la región de Bet-sur.",
+   "verificar": [
+    {
+     "ref": "3:16",
+     "contiene": [
+      "hasta delante de los sepulcros de David"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "david",
+    "de david",
+    "los de david",
+    "el rey david",
+    "del rey david"
+   ],
+   "mostrar": "David"
+  },
+  {
+   "id": "NEH03-D09",
+   "dif": "dificil",
+   "ref": "Neh 3:25",
+   "pregunta": "¿En qué patio estaba la torre alta que salía de la casa del rey, en Jerusalén?",
+   "explicacion": "Palal hijo de Uzai restauró enfrente de ella.",
+   "verificar": [
+    {
+     "ref": "3:25",
+     "contiene": [
+      "la torre alta que sale de la casa del rey, que está en el patio de la cárcel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el patio de la cárcel",
+    "En el patio de la armería",
+    "En el patio del templo",
+    "En el patio de los Valientes"
+   ]
+  },
+  {
+   "id": "NEH03-D10",
+   "dif": "dificil",
+   "ref": "Neh 3:26",
+   "pregunta": "¿En qué lugar habitaban los sirvientes del templo que restauraron hasta enfrente de la puerta de las Aguas?",
+   "explicacion": "Su parte llegaba hasta la torre que sobresalía.",
+   "verificar": [
+    {
+     "ref": "3:26",
+     "contiene": [
+      "los sirvientes del templo que habitaban en Ofel restauraron"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ofel",
+    "en ofel"
+   ],
+   "mostrar": "Ofel"
+  },
+  {
+   "id": "NEH03-D11",
+   "dif": "dificil",
+   "ref": "Neh 3:29",
+   "pregunta": "¿Qué puerta guardaba Semaías hijo de Secanías, que restauró en el muro de Jerusalén?",
+   "explicacion": "Restauró después de Sadoc hijo de Imer.",
+   "verificar": [
+    {
+     "ref": "3:29",
+     "contiene": [
+      "Semaías hijo de Secanías, guarda de la puerta Oriental"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La puerta Oriental",
+    "La puerta de las Aguas",
+    "La puerta Vieja",
+    "La puerta de la Fuente"
+   ]
+  },
+  {
+   "id": "NEH03-D12",
+   "dif": "dificil",
+   "ref": "Neh 3:30",
+   "pregunta": "¿Qué lugar ocupaba entre los hijos de Salaf el Hanún que restauró un tramo del muro?",
+   "explicacion": "Restauró ese tramo con Hananías hijo de Selemías.",
+   "verificar": [
+    {
+     "ref": "3:30",
+     "contiene": [
+      "Hanún hijo sexto de Salaf restauraron otro tramo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sexto",
+    "el sexto",
+    "hijo sexto",
+    "sexto hijo",
+    "el sexto hijo",
+    "el hijo sexto",
+    "6",
+    "el 6",
+    "seis"
+   ],
+   "mostrar": "Sexto"
+  }
+ ]
+}

@@ -1,0 +1,650 @@
+{
+ "libro": "Nehemías",
+ "nivel": "Nehemías 2",
+ "titulo": "Nehemías ante el rey",
+ "capitulos": [
+  2
+ ],
+ "preguntas": [
+  {
+   "id": "NEH02-F01",
+   "dif": "facil",
+   "ref": "Neh 2:2",
+   "pregunta": "¿Qué sintió Nehemías cuando el rey Artajerjes le preguntó por qué estaba triste?",
+   "explicacion": "No había estado antes triste en presencia del rey.",
+   "verificar": [
+    {
+     "ref": "2:2",
+     "contiene": [
+      "Entonces temí en gran manera"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Gran temor",
+    "Gran vergüenza",
+    "Gran alivio",
+    "Gran enojo"
+   ]
+  },
+  {
+   "id": "NEH02-F02",
+   "dif": "facil",
+   "ref": "Neh 2:4",
+   "pregunta": "¿Qué hizo Nehemías antes de contestar al rey Artajerjes, que le había dicho: «¿Qué cosa pides?»?",
+   "explicacion": "Después le hizo su petición.",
+   "verificar": [
+    {
+     "ref": "2:4",
+     "contiene": [
+      "¿Qué cosa pides? Entonces oré al Dios de los cielos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Oró al Dios de los cielos",
+    "Se postró delante del rey",
+    "Pidió un día para pensarlo",
+    "Consultó con sus hermanos"
+   ]
+  },
+  {
+   "id": "NEH02-F03",
+   "dif": "facil",
+   "ref": "Neh 2:6",
+   "pregunta": "¿Quién estaba junto al rey Artajerjes cuando este habló con Nehemías sobre su viaje?",
+   "explicacion": "Al rey le agradó enviar a Nehemías.",
+   "verificar": [
+    {
+     "ref": "2:6",
+     "contiene": [
+      "y la reina estaba sentada junto a él"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "la reina",
+    "reina",
+    "su reina"
+   ],
+   "mostrar": "La reina"
+  },
+  {
+   "id": "NEH02-F04",
+   "dif": "facil",
+   "ref": "Neh 2:7",
+   "pregunta": "¿Para quiénes pidió Nehemías cartas al rey Artajerjes, a fin de que le franquearan el paso?",
+   "explicacion": "Debían dejarlo pasar hasta llegar a Judá.",
+   "verificar": [
+    {
+     "ref": "2:7",
+     "contiene": [
+      "que se me den cartas para los gobernadores al otro lado del río, para que me franqueen el paso"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para los gobernadores del otro lado del río",
+    "Para los ancianos de las ciudades de Judá",
+    "Para los sacerdotes del templo de Jerusalén",
+    "Para los jefes de las tribus de Israel"
+   ]
+  },
+  {
+   "id": "NEH02-F05",
+   "dif": "facil",
+   "ref": "Neh 2:8",
+   "pregunta": "¿A qué atribuyó Nehemías que el rey Artajerjes le concediera lo que pidió?",
+   "explicacion": "Había pedido cartas para su viaje.",
+   "verificar": [
+    {
+     "ref": "2:8",
+     "contiene": [
+      "me lo concedió el rey, según la benéfica mano de mi Dios sobre mí"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A la benéfica mano de su Dios",
+    "A las promesas hechas a David",
+    "A los ruegos de los judíos",
+    "A un ángel enviado por Dios"
+   ]
+  },
+  {
+   "id": "NEH02-F06",
+   "dif": "facil",
+   "ref": "Neh 2:9",
+   "pregunta": "¿A quiénes envió el rey Artajerjes con Nehemías en su viaje?",
+   "explicacion": "Nehemías entregó las cartas del rey a los gobernadores.",
+   "verificar": [
+    {
+     "ref": "2:9",
+     "contiene": [
+      "el rey envió conmigo capitanes del ejército y gente de a caballo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A capitanes del ejército y gente de a caballo",
+    "A sacerdotes, levitas y cantores",
+    "A escribas y consejeros de su casa",
+    "A carpinteros y canteros del reino"
+   ]
+  },
+  {
+   "id": "NEH02-F07",
+   "dif": "facil",
+   "ref": "Neh 2:10",
+   "pregunta": "¿Qué dos hombres se disgustaron en extremo cuando Nehemías vino a procurar el bien de los hijos de Israel?",
+   "explicacion": "Uno era horonita y el otro, siervo amonita.",
+   "verificar": [
+    {
+     "ref": "2:10",
+     "contiene": [
+      "oyéndolo Sanbalat horonita y Tobías el siervo amonita, les disgustó en extremo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sanbalat tobias",
+    "sanbalat y tobias"
+   ],
+   "mostrar": "Sanbalat y Tobías",
+   "conjunto": true
+  },
+  {
+   "id": "NEH02-F08",
+   "dif": "facil",
+   "ref": "Neh 2:12",
+   "pregunta": "¿Quiénes fueron con Nehemías cuando salió a observar los muros de Jerusalén?",
+   "explicacion": "Nehemías no había declarado a nadie lo que iba a hacer.",
+   "verificar": [
+    {
+     "ref": "2:12",
+     "contiene": [
+      "me levanté de noche, yo y unos pocos varones conmigo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Unos pocos varones",
+    "Los nobles y oficiales",
+    "Los sacerdotes de la ciudad",
+    "Los gobernadores del rey"
+   ]
+  },
+  {
+   "id": "NEH02-F09",
+   "dif": "facil",
+   "ref": "Neh 2:13",
+   "pregunta": "¿En qué momento salió Nehemías a observar los muros de Jerusalén?",
+   "explicacion": "Los oficiales no sabían a dónde había ido.",
+   "verificar": [
+    {
+     "ref": "2:13",
+     "contiene": [
+      "Y salí de noche por la puerta del Valle"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De noche",
+    "Al amanecer",
+    "Al mediodía",
+    "A media tarde"
+   ]
+  },
+  {
+   "id": "NEH02-F10",
+   "dif": "facil",
+   "ref": "Neh 2:13-15",
+   "pregunta": "¿Por qué puerta de Jerusalén salió Nehemías a observar los muros y volvió a entrar después?",
+   "explicacion": "Salió y regresó por el mismo sitio.",
+   "verificar": [
+    {
+     "ref": "2:13",
+     "contiene": [
+      "salí de noche por la puerta del Valle"
+     ]
+    },
+    {
+     "ref": "2:15",
+     "contiene": [
+      "di la vuelta y entré por la puerta del Valle"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "puerta del valle",
+    "la puerta del valle",
+    "por la puerta del valle",
+    "del valle",
+    "valle",
+    "la del valle",
+    "por la del valle"
+   ],
+   "mostrar": "Puerta del Valle"
+  },
+  {
+   "id": "NEH02-F11",
+   "dif": "facil",
+   "ref": "Neh 2:17",
+   "pregunta": "Al hablar a los de Jerusalén del mal en que se hallaban, ¿en qué dijo Nehemías que no debían estar más?",
+   "explicacion": "Nehemías se incluyó en sus palabras.",
+   "verificar": [
+    {
+     "ref": "2:17",
+     "contiene": [
+      "edifiquemos el muro de Jerusalén, y no estemos más en oprobio"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En oprobio",
+    "En cautividad",
+    "En discordia",
+    "En ignorancia"
+   ]
+  },
+  {
+   "id": "NEH02-F12",
+   "dif": "facil",
+   "ref": "Neh 2:18",
+   "pregunta": "¿Qué respondieron en Jerusalén cuando Nehemías les declaró las palabras que el rey le había dicho?",
+   "explicacion": "Así esforzaron sus manos para bien.",
+   "verificar": [
+    {
+     "ref": "2:18",
+     "contiene": [
+      "Y dijeron: Levantémonos y edifiquemos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "«Levantémonos y edifiquemos»",
+    "«Sea hecho como has dicho»",
+    "«Jehová peleará por nosotros»",
+    "«Iremos contigo y te ayudaremos»"
+   ]
+  },
+  {
+   "id": "NEH02-F13",
+   "dif": "facil",
+   "ref": "Neh 2:19",
+   "pregunta": "¿Qué preguntaron a Nehemías y a los suyos los que se burlaban de la obra de Jerusalén?",
+   "explicacion": "Además de burlarse, los despreciaron.",
+   "verificar": [
+    {
+     "ref": "2:19",
+     "contiene": [
+      "¿Os rebeláis contra el rey?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Si se rebelaban contra el rey",
+    "Si querían hacer guerra a sus vecinos",
+    "Si tenían dinero para la obra",
+    "Si iban a levantar otro templo"
+   ]
+  },
+  {
+   "id": "NEH02-D01",
+   "dif": "dificil",
+   "ref": "Neh 2:1",
+   "pregunta": "¿En qué mes vio el rey Artajerjes triste a Nehemías?",
+   "explicacion": "Hasta entonces no lo había visto triste.",
+   "verificar": [
+    {
+     "ref": "2:1",
+     "contiene": [
+      "Sucedió en el mes de Nisán"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Nisán",
+    "Tisri",
+    "Tebet",
+    "Ab"
+   ]
+  },
+  {
+   "id": "NEH02-D02",
+   "dif": "dificil",
+   "ref": "Neh 2:1",
+   "pregunta": "¿En qué año del rey Artajerjes habló Nehemías con él y recibió permiso para su viaje?",
+   "explicacion": "Nehemías le señaló un tiempo para el viaje.",
+   "verificar": [
+    {
+     "ref": "2:1",
+     "contiene": [
+      "en el año veinte del rey Artajerjes"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "veinte",
+    "20",
+    "el veinte",
+    "ano veinte",
+    "el ano veinte",
+    "en el ano veinte",
+    "ano 20",
+    "el ano 20",
+    "en el ano 20",
+    "vigesimo",
+    "el vigesimo",
+    "en el vigesimo"
+   ],
+   "mostrar": "En el año veinte"
+  },
+  {
+   "id": "NEH02-D03",
+   "dif": "dificil",
+   "ref": "Neh 2:2",
+   "pregunta": "El rey Artajerjes vio triste a Nehemías sin estar enfermo. ¿Qué dijo el rey que tenía?",
+   "explicacion": "El rey lo notó en su rostro.",
+   "verificar": [
+    {
+     "ref": "2:2",
+     "contiene": [
+      "No es esto sino quebranto de corazón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Quebranto de corazón",
+    "Cansancio de trabajo",
+    "Temor de enemigos",
+    "Falta de sueño"
+   ]
+  },
+  {
+   "id": "NEH02-D04",
+   "dif": "dificil",
+   "ref": "Neh 2:3",
+   "pregunta": "¿Con qué frase comenzó Nehemías su respuesta cuando el rey Artajerjes le preguntó por su tristeza?",
+   "explicacion": "Luego le explicó la causa de su tristeza.",
+   "verificar": [
+    {
+     "ref": "2:3",
+     "contiene": [
+      "Y dije al rey: Para siempre viva el rey"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "«Para siempre viva el rey»",
+    "«Jehová guarde al rey»",
+    "«Oiga el rey a su siervo»",
+    "«Paz sea a la casa del rey»"
+   ]
+  },
+  {
+   "id": "NEH02-D05",
+   "dif": "dificil",
+   "ref": "Neh 2:3",
+   "pregunta": "¿Cómo llamó Nehemías, ante el rey Artajerjes, a la ciudad por la que estaba triste?",
+   "explicacion": "Le dijo que estaba desierta.",
+   "verificar": [
+    {
+     "ref": "2:3",
+     "contiene": [
+      "la ciudad, casa de los sepulcros de mis padres, está desierta"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Casa de los sepulcros de sus padres",
+    "Lugar del trono de David",
+    "Morada del nombre de Jehová",
+    "Herencia de los hijos de Israel"
+   ]
+  },
+  {
+   "id": "NEH02-D06",
+   "dif": "dificil",
+   "ref": "Neh 2:6",
+   "pregunta": "¿Qué quiso saber el rey Artajerjes sobre el viaje de Nehemías?",
+   "explicacion": "Nehemías le señaló tiempo.",
+   "verificar": [
+    {
+     "ref": "2:6",
+     "contiene": [
+      "¿Cuánto durará tu viaje, y cuándo volverás?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cuánto duraría y cuándo volvería",
+    "Por qué camino iría y con quién",
+    "Cuánto costaría y quién lo pagaría",
+    "Dónde posaría y qué llevaría"
+   ]
+  },
+  {
+   "id": "NEH02-D07",
+   "dif": "dificil",
+   "ref": "Neh 2:8",
+   "pregunta": "¿Cómo se llamaba el guarda del bosque del rey para quien Nehemías pidió una carta?",
+   "explicacion": "Nehemías necesitaba que le diera madera.",
+   "verificar": [
+    {
+     "ref": "2:8",
+     "contiene": [
+      "y carta para Asaf guarda del bosque del rey"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "asaf"
+   ],
+   "mostrar": "Asaf"
+  },
+  {
+   "id": "NEH02-D08",
+   "dif": "dificil",
+   "ref": "Neh 2:8",
+   "pregunta": "Además del muro y de la casa en que él estaría, ¿para qué pidió madera Nehemías al rey Artajerjes?",
+   "explicacion": "La carta iba dirigida al guarda del bosque del rey.",
+   "verificar": [
+    {
+     "ref": "2:8",
+     "contiene": [
+      "para que me dé madera para enmaderar las puertas del palacio de la casa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para las puertas del palacio de la casa",
+    "Para los andamios de los obreros",
+    "Para el altar de los holocaustos",
+    "Para los techos de las casas del pueblo"
+   ]
+  },
+  {
+   "id": "NEH02-D09",
+   "dif": "dificil",
+   "ref": "Neh 2:11",
+   "pregunta": "¿Cuántos días estuvo Nehemías en Jerusalén antes de salir a observar los muros?",
+   "explicacion": "No había declarado lo que Dios puso en su corazón.",
+   "verificar": [
+    {
+     "ref": "2:11",
+     "contiene": [
+      "Llegué, pues, a Jerusalén, y después de estar allí tres días"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tres",
+    "3",
+    "tres dias",
+    "3 dias"
+   ],
+   "mostrar": "Tres días"
+  },
+  {
+   "id": "NEH02-D10",
+   "dif": "dificil",
+   "ref": "Neh 2:12",
+   "pregunta": "¿Cuántas cabalgaduras llevaban Nehemías y los que salieron con él a observar los muros?",
+   "explicacion": "Era la que montaba Nehemías.",
+   "verificar": [
+    {
+     "ref": "2:12",
+     "contiene": [
+      "ni había cabalgadura conmigo, excepto la única en que yo cabalgaba"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "una",
+    "1",
+    "una sola",
+    "solo una",
+    "solamente una",
+    "una cabalgadura"
+   ],
+   "mostrar": "Una"
+  },
+  {
+   "id": "NEH02-D11",
+   "dif": "dificil",
+   "ref": "Neh 2:13",
+   "pregunta": "¿Hacia qué fuente se dirigió Nehemías al salir a observar los muros de Jerusalén?",
+   "explicacion": "Fue también a la puerta del Muladar.",
+   "verificar": [
+    {
+     "ref": "2:13",
+     "contiene": [
+      "hacia la fuente del Dragón y a la puerta del Muladar"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "fuente del dragon",
+    "la fuente del dragon",
+    "hacia la fuente del dragon",
+    "del dragon",
+    "dragon",
+    "la del dragon",
+    "hacia la del dragon"
+   ],
+   "mostrar": "Fuente del Dragón"
+  },
+  {
+   "id": "NEH02-D12",
+   "dif": "dificil",
+   "ref": "Neh 2:14",
+   "pregunta": "¿En qué lugar no halló Nehemías paso para seguir cabalgando, al observar los muros de Jerusalén?",
+   "explicacion": "Había pasado a la puerta de la Fuente.",
+   "verificar": [
+    {
+     "ref": "2:14",
+     "contiene": [
+      "y al estanque del Rey; pero no había lugar por donde pasase la cabalgadura"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el estanque del Rey",
+    "En la puerta del Muladar",
+    "En la torre de Hananeel",
+    "En la puerta del Pescado"
+   ]
+  },
+  {
+   "id": "NEH02-D13",
+   "dif": "dificil",
+   "ref": "Neh 2:15",
+   "pregunta": "¿Por dónde subió Nehemías observando el muro de Jerusalén, antes de dar la vuelta?",
+   "explicacion": "Después volvió a entrar en la ciudad.",
+   "verificar": [
+    {
+     "ref": "2:15",
+     "contiene": [
+      "Y subí de noche por el torrente y observé el muro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por el torrente",
+    "Por las gradas",
+    "Por la armería",
+    "Por el huerto"
+   ]
+  },
+  {
+   "id": "NEH02-D14",
+   "dif": "dificil",
+   "ref": "Neh 2:19",
+   "pregunta": "¿Cómo se llamaba el árabe que hizo escarnio de Nehemías y los suyos?",
+   "explicacion": "No fue el único que los despreció.",
+   "verificar": [
+    {
+     "ref": "2:19",
+     "contiene": [
+      "y Gesem el árabe, hicieron escarnio de nosotros"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "gesem",
+    "gesem el arabe"
+   ],
+   "mostrar": "Gesem"
+  },
+  {
+   "id": "NEH02-D15",
+   "dif": "dificil",
+   "ref": "Neh 2:20",
+   "pregunta": "¿Qué dijo Nehemías que no tenían en Jerusalén los que se burlaban de la obra?",
+   "explicacion": "Les dijo también que el Dios de los cielos los prosperaría a él y a los suyos.",
+   "verificar": [
+    {
+     "ref": "2:20",
+     "contiene": [
+      "porque vosotros no tenéis parte ni derecho ni memoria en Jerusalén"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Parte ni derecho ni memoria",
+    "Casa ni viña ni heredad",
+    "Juez ni profeta ni sacerdote",
+    "Padre ni hermano ni amigo"
+   ]
+  }
+ ]
+}
