@@ -1,0 +1,816 @@
+{
+ "libro": "Lamentaciones",
+ "nivel": "Lamentaciones 1",
+ "titulo": "El dolor de Jerusalén",
+ "capitulos": [
+  1
+ ],
+ "preguntas": [
+  {
+   "id": "LM01-F01",
+   "dif": "facil",
+   "ref": "Lm 1:1",
+   "pregunta": "En Lamentaciones 1, ¿cómo ha quedado la ciudad populosa?",
+   "explicacion": "Así empieza el libro.",
+   "verificar": [
+    {
+     "ref": "1:1",
+     "contiene": [
+      "Cómo ha quedado sola la ciudad populosa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sola",
+    "Callada",
+    "Cerrada",
+    "Dormida"
+   ]
+  },
+  {
+   "id": "LM01-F02",
+   "dif": "facil",
+   "ref": "Lm 1:1",
+   "pregunta": "En Lamentaciones 1, ¿como qué se ha vuelto la ciudad que era grande entre las naciones?",
+   "explicacion": "El versículo recuerda lo grande que había sido.",
+   "verificar": [
+    {
+     "ref": "1:1",
+     "contiene": [
+      "La grande entre las naciones se ha vuelto como viuda"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "viuda",
+    "como viuda",
+    "una viuda",
+    "como una viuda"
+   ],
+   "mostrar": "Como viuda"
+  },
+  {
+   "id": "LM01-F03",
+   "dif": "facil",
+   "ref": "Lm 1:2",
+   "pregunta": "En Lamentaciones 1, ¿cuándo llora amargamente la ciudad?",
+   "explicacion": "Su llanto se describe como amargo.",
+   "verificar": [
+    {
+     "ref": "1:2",
+     "contiene": [
+      "Amargamente llora en la noche"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En la noche",
+    "Al amanecer",
+    "Al mediodía",
+    "Al caer la tarde"
+   ]
+  },
+  {
+   "id": "LM01-F04",
+   "dif": "facil",
+   "ref": "Lm 1:2",
+   "pregunta": "En Lamentaciones 1, ¿dónde están las lágrimas de la ciudad?",
+   "explicacion": "Se habla de ella como de una persona que llora.",
+   "verificar": [
+    {
+     "ref": "1:2",
+     "contiene": [
+      "sus lágrimas están en sus mejillas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "mejillas",
+    "en sus mejillas",
+    "en las mejillas",
+    "sus mejillas",
+    "las mejillas"
+   ],
+   "mostrar": "En sus mejillas"
+  },
+  {
+   "id": "LM01-F05",
+   "dif": "facil",
+   "ref": "Lm 1:2",
+   "pregunta": "En Lamentaciones 1, ¿en qué se convirtieron los amigos de la ciudad?",
+   "explicacion": "Todos ellos le faltaron.",
+   "verificar": [
+    {
+     "ref": "1:2",
+     "contiene": [
+      "Todos sus amigos le faltaron, se le volvieron enemigos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "enemigos",
+    "en enemigos",
+    "en sus enemigos",
+    "sus enemigos"
+   ],
+   "mostrar": "En enemigos"
+  },
+  {
+   "id": "LM01-F06",
+   "dif": "facil",
+   "ref": "Lm 1:3",
+   "pregunta": "En Lamentaciones 1, ¿qué no halló Judá cuando habitó entre las naciones?",
+   "explicacion": "Había ido en cautiverio.",
+   "verificar": [
+    {
+     "ref": "1:3",
+     "contiene": [
+      "Ella habitó entre las naciones, y no halló descanso"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "descanso",
+    "el descanso",
+    "reposo"
+   ],
+   "mostrar": "Descanso"
+  },
+  {
+   "id": "LM01-F07",
+   "dif": "facil",
+   "ref": "Lm 1:4",
+   "pregunta": "En Lamentaciones 1, ¿por qué tienen luto las calzadas de Sion?",
+   "explicacion": "El texto habla de las calzadas como si estuvieran de duelo.",
+   "verificar": [
+    {
+     "ref": "1:4",
+     "contiene": [
+      "Las calzadas de Sion tienen luto, porque no hay quien venga a las fiestas solemnes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No hay quien venga a las fiestas solemnes",
+    "No hay quien guarde las torres de noche",
+    "No hay quien traiga trigo a la ciudad",
+    "No hay quien repare los caminos del rey"
+   ]
+  },
+  {
+   "id": "LM01-F08",
+   "dif": "facil",
+   "ref": "Lm 1:5",
+   "pregunta": "En Lamentaciones 1, ¿por qué afligió Jehová a la ciudad?",
+   "explicacion": "El mismo versículo cuenta que sus hijos fueron en cautividad.",
+   "verificar": [
+    {
+     "ref": "1:5",
+     "contiene": [
+      "Porque Jehová la afligió por la multitud de sus rebeliones"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por la multitud de sus rebeliones",
+    "Por la soberbia de sus príncipes",
+    "Por el engaño de sus profetas",
+    "Por la injusticia de sus jueces"
+   ]
+  },
+  {
+   "id": "LM01-F09",
+   "dif": "facil",
+   "ref": "Lm 1:6",
+   "pregunta": "En Lamentaciones 1, ¿qué desapareció de la hija de Sion?",
+   "explicacion": "No le quedó nada de ella.",
+   "verificar": [
+    {
+     "ref": "1:6",
+     "contiene": [
+      "Desapareció de la hija de Sion toda su hermosura"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Toda su hermosura",
+    "Toda su sabiduría",
+    "Toda su alegría",
+    "Toda su memoria"
+   ]
+  },
+  {
+   "id": "LM01-F10",
+   "dif": "facil",
+   "ref": "Lm 1:7",
+   "pregunta": "En Lamentaciones 1, ¿qué hicieron los enemigos al mirar a Jerusalén caída?",
+   "explicacion": "No hubo quien ayudase a la ciudad.",
+   "verificar": [
+    {
+     "ref": "1:7",
+     "contiene": [
+      "La miraron los enemigos, y se burlaron de su caída"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se burlaron",
+    "Se compadecieron",
+    "Se asustaron",
+    "Se marcharon"
+   ]
+  },
+  {
+   "id": "LM01-F11",
+   "dif": "facil",
+   "ref": "Lm 1:8",
+   "pregunta": "En Lamentaciones 1, ¿qué han hecho con Jerusalén los que antes la honraban?",
+   "explicacion": "Vieron su vergüenza.",
+   "verificar": [
+    {
+     "ref": "1:8",
+     "contiene": [
+      "Todos los que la honraban la han menospreciado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La han menospreciado",
+    "La han defendido",
+    "La han reconstruido",
+    "La han comprado"
+   ]
+  },
+  {
+   "id": "LM01-F12",
+   "dif": "facil",
+   "ref": "Lm 1:10",
+   "pregunta": "En Lamentaciones 1, ¿adónde vio entrar la ciudad a las naciones?",
+   "explicacion": "Eran naciones que no debían entrar en la congregación.",
+   "verificar": [
+    {
+     "ref": "1:10",
+     "contiene": [
+      "Ella ha visto entrar en su santuario a las naciones"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A su santuario",
+    "A sus viñas",
+    "A sus graneros",
+    "A sus sepulcros"
+   ]
+  },
+  {
+   "id": "LM01-F13",
+   "dif": "facil",
+   "ref": "Lm 1:11",
+   "pregunta": "En Lamentaciones 1, ¿qué dio el pueblo a cambio de comida?",
+   "explicacion": "Lo hicieron para entretener la vida.",
+   "verificar": [
+    {
+     "ref": "1:11",
+     "contiene": [
+      "Dieron por la comida todas sus cosas preciosas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Todas sus cosas preciosas",
+    "Todas sus tierras de labor",
+    "Todos sus carros y caballos",
+    "Todos sus rebaños de ovejas"
+   ]
+  },
+  {
+   "id": "LM01-F14",
+   "dif": "facil",
+   "ref": "Lm 1:12",
+   "pregunta": "En Lamentaciones 1, ¿a quiénes se dirige la pregunta «¿No os conmueve?»?",
+   "explicacion": "También les pide que miren y vean.",
+   "verificar": [
+    {
+     "ref": "1:12",
+     "contiene": [
+      "¿No os conmueve a cuantos pasáis por el camino?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A cuantos pasan por el camino",
+    "A cuantos sirven en el altar",
+    "A cuantos gobiernan las naciones",
+    "A cuantos vigilan la ciudad"
+   ]
+  },
+  {
+   "id": "LM01-F15",
+   "dif": "facil",
+   "ref": "Lm 1:13",
+   "pregunta": "En Lamentaciones 1, ¿qué fue enviado desde lo alto y consume los huesos de quien habla?",
+   "explicacion": "Quien habla dice que quedó desolada.",
+   "verificar": [
+    {
+     "ref": "1:13",
+     "contiene": [
+      "Desde lo alto envió fuego que consume mis huesos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "fuego",
+    "el fuego",
+    "un fuego"
+   ],
+   "mostrar": "Fuego"
+  },
+  {
+   "id": "LM01-F16",
+   "dif": "facil",
+   "ref": "Lm 1:16",
+   "pregunta": "En Lamentaciones 1, la voz que llora dice que alguien se alejó de ella. ¿Quién?",
+   "explicacion": "Habría dado reposo a su alma.",
+   "verificar": [
+    {
+     "ref": "1:16",
+     "contiene": [
+      "Porque se alejó de mí el consolador"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El consolador",
+    "El mensajero",
+    "El sacerdote",
+    "El centinela"
+   ]
+  },
+  {
+   "id": "LM01-F17",
+   "dif": "facil",
+   "ref": "Lm 1:18",
+   "pregunta": "¿Qué se afirma de Jehová en Lamentaciones 1?",
+   "explicacion": "Lo dice la misma voz que pide que vean su dolor.",
+   "verificar": [
+    {
+     "ref": "1:18",
+     "contiene": [
+      "Jehová es justo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que es justo",
+    "Que es santo",
+    "Que es eterno",
+    "Que es celoso"
+   ]
+  },
+  {
+   "id": "LM01-F18",
+   "dif": "facil",
+   "ref": "Lm 1:19",
+   "pregunta": "En Lamentaciones 1, ¿qué hicieron los amantes a los que dio voces la que habla?",
+   "explicacion": "Ella los había llamado.",
+   "verificar": [
+    {
+     "ref": "1:19",
+     "contiene": [
+      "Di voces a mis amantes, mas ellos me han engañado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La engañaron",
+    "La insultaron",
+    "La vendieron",
+    "La golpearon"
+   ]
+  },
+  {
+   "id": "LM01-D01",
+   "dif": "dificil",
+   "ref": "Lm 1:1",
+   "pregunta": "En Lamentaciones 1, ¿qué ha sido hecha la señora de provincias?",
+   "explicacion": "Antes era señora.",
+   "verificar": [
+    {
+     "ref": "1:1",
+     "contiene": [
+      "La señora de provincias ha sido hecha tributaria"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tributaria",
+    "Extranjera",
+    "Mendiga",
+    "Pastora"
+   ]
+  },
+  {
+   "id": "LM01-D02",
+   "dif": "dificil",
+   "ref": "Lm 1:3",
+   "pregunta": "En Lamentaciones 1, ¿dónde alcanzaron a Judá sus perseguidores?",
+   "explicacion": "La alcanzaron todos ellos.",
+   "verificar": [
+    {
+     "ref": "1:3",
+     "contiene": [
+      "Todos sus perseguidores la alcanzaron entre las estrechuras"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Entre las estrechuras",
+    "Junto a las aguas",
+    "Entre los viñedos",
+    "Sobre los collados"
+   ]
+  },
+  {
+   "id": "LM01-D03",
+   "dif": "dificil",
+   "ref": "Lm 1:4",
+   "pregunta": "En Lamentaciones 1, ¿cómo están todas las puertas de Sion?",
+   "explicacion": "El versículo dice además que Sion tiene amargura.",
+   "verificar": [
+    {
+     "ref": "1:4",
+     "contiene": [
+      "Todas sus puertas están asoladas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Asoladas",
+    "Cerradas",
+    "Vigiladas",
+    "Tapiadas"
+   ]
+  },
+  {
+   "id": "LM01-D04",
+   "dif": "dificil",
+   "ref": "Lm 1:4",
+   "pregunta": "En Lamentaciones 1, ¿qué hacen los sacerdotes mientras las vírgenes de Sion están afligidas?",
+   "explicacion": "El versículo describe la amargura de Sion.",
+   "verificar": [
+    {
+     "ref": "1:4",
+     "contiene": [
+      "sus sacerdotes gimen"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Gimen",
+    "Ayunan",
+    "Huyen",
+    "Callan"
+   ]
+  },
+  {
+   "id": "LM01-D05",
+   "dif": "dificil",
+   "ref": "Lm 1:5",
+   "pregunta": "En Lamentaciones 1, ¿qué han sido hechos los enemigos de la ciudad?",
+   "explicacion": "También fueron prosperados los que la aborrecían.",
+   "verificar": [
+    {
+     "ref": "1:5",
+     "contiene": [
+      "Sus enemigos han sido hechos príncipes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Príncipes",
+    "Jueces",
+    "Mercaderes",
+    "Siervos"
+   ]
+  },
+  {
+   "id": "LM01-D06",
+   "dif": "dificil",
+   "ref": "Lm 1:6",
+   "pregunta": "En Lamentaciones 1, ¿como qué animales fueron los príncipes de la hija de Sion?",
+   "explicacion": "Son animales que no hallan pasto.",
+   "verificar": [
+    {
+     "ref": "1:6",
+     "contiene": [
+      "Sus príncipes fueron como ciervos que no hallan pasto"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ciervos",
+    "como ciervos",
+    "los ciervos",
+    "ciervo"
+   ],
+   "mostrar": "Como ciervos"
+  },
+  {
+   "id": "LM01-D07",
+   "dif": "dificil",
+   "ref": "Lm 1:7",
+   "pregunta": "En Lamentaciones 1, ¿desde cuándo tuvo Jerusalén las cosas agradables de las que se acordó?",
+   "explicacion": "Las recordó cuando cayó su pueblo.",
+   "verificar": [
+    {
+     "ref": "1:7",
+     "contiene": [
+      "de todas las cosas agradables que tuvo desde los tiempos antiguos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Desde los tiempos antiguos",
+    "Desde la salida de Egipto",
+    "Desde el reinado de David",
+    "Desde la edificación del templo"
+   ]
+  },
+  {
+   "id": "LM01-D08",
+   "dif": "dificil",
+   "ref": "Lm 1:8",
+   "pregunta": "En Lamentaciones 1, ¿qué hace Jerusalén, además de suspirar, al ser vista su vergüenza?",
+   "explicacion": "Había sido removida por su pecado.",
+   "verificar": [
+    {
+     "ref": "1:8",
+     "contiene": [
+      "Y ella suspira, y se vuelve atrás"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se vuelve atrás",
+    "Se cubre el rostro",
+    "Se sienta en tierra",
+    "Se rasga el vestido"
+   ]
+  },
+  {
+   "id": "LM01-D09",
+   "dif": "dificil",
+   "ref": "Lm 1:13",
+   "pregunta": "En Lamentaciones 1, ¿qué le fue extendido a los pies a quien habla?",
+   "explicacion": "Añade que la volvió atrás.",
+   "verificar": [
+    {
+     "ref": "1:13",
+     "contiene": [
+      "Ha extendido red a mis pies"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "red",
+    "una red",
+    "la red"
+   ],
+   "mostrar": "Una red"
+  },
+  {
+   "id": "LM01-D10",
+   "dif": "dificil",
+   "ref": "Lm 1:14",
+   "pregunta": "En Lamentaciones 1, ¿sobre qué parte del cuerpo de quien habla han sido echadas ataduras?",
+   "explicacion": "Dice también que sus fuerzas fueron debilitadas.",
+   "verificar": [
+    {
+     "ref": "1:14",
+     "contiene": [
+      "Ataduras han sido echadas sobre mi cerviz"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cerviz",
+    "la cerviz",
+    "su cerviz",
+    "sobre la cerviz",
+    "sobre su cerviz",
+    "cuello",
+    "el cuello",
+    "su cuello",
+    "sobre el cuello"
+   ],
+   "mostrar": "La cerviz"
+  },
+  {
+   "id": "LM01-D11",
+   "dif": "dificil",
+   "ref": "Lm 1:15",
+   "pregunta": "En Lamentaciones 1, ¿a quiénes debía quebrantar la compañía que llamó el Señor?",
+   "explicacion": "También fueron hollados los hombres fuertes.",
+   "verificar": [
+    {
+     "ref": "1:15",
+     "contiene": [
+      "Llamó contra mí compañía para quebrantar a mis jóvenes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los jóvenes",
+    "A los profetas",
+    "A los extranjeros",
+    "A los jueces"
+   ]
+  },
+  {
+   "id": "LM01-D12",
+   "dif": "dificil",
+   "ref": "Lm 1:15",
+   "pregunta": "En Lamentaciones 1, ¿como qué ha hollado el Señor a la virgen hija de Judá?",
+   "explicacion": "La comparación cierra el versículo.",
+   "verificar": [
+    {
+     "ref": "1:15",
+     "contiene": [
+      "Como lagar ha hollado el Señor a la virgen hija de Judá"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "lagar",
+    "como lagar",
+    "un lagar",
+    "como un lagar",
+    "como a un lagar"
+   ],
+   "mostrar": "Como lagar"
+  },
+  {
+   "id": "LM01-D13",
+   "dif": "dificil",
+   "ref": "Lm 1:17",
+   "pregunta": "En Lamentaciones 1, ¿contra quién dio mandamiento Jehová?",
+   "explicacion": "El mandamiento trataba de sus vecinos.",
+   "verificar": [
+    {
+     "ref": "1:17",
+     "contiene": [
+      "Jehová dio mandamiento contra Jacob"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jacob",
+    "contra jacob"
+   ],
+   "mostrar": "Contra Jacob"
+  },
+  {
+   "id": "LM01-D14",
+   "dif": "dificil",
+   "ref": "Lm 1:18",
+   "pregunta": "En Lamentaciones 1, ¿a quiénes se les dice «Oíd ahora»?",
+   "explicacion": "Les pide que vean su dolor.",
+   "verificar": [
+    {
+     "ref": "1:18",
+     "contiene": [
+      "Oíd ahora, pueblos todos, y ved mi dolor"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A todos los pueblos",
+    "A todos los montes",
+    "A todos los reyes",
+    "A todos los profetas"
+   ]
+  },
+  {
+   "id": "LM01-D15",
+   "dif": "dificil",
+   "ref": "Lm 1:19",
+   "pregunta": "En Lamentaciones 1, ¿qué dos grupos perecieron en la ciudad buscando comida?",
+   "explicacion": "La buscaban para entretener su vida.",
+   "verificar": [
+    {
+     "ref": "1:19",
+     "contiene": [
+      "Mis sacerdotes y mis ancianos en la ciudad perecieron"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sacerdotes ancianos",
+    "sacerdotes y ancianos",
+    "los sacerdotes y los ancianos",
+    "los sacerdotes y ancianos"
+   ],
+   "mostrar": "Sacerdotes y ancianos",
+   "conjunto": true
+  },
+  {
+   "id": "LM01-D16",
+   "dif": "dificil",
+   "ref": "Lm 1:20",
+   "pregunta": "En Lamentaciones 1, por fuera hizo estragos la espada. ¿Qué señoreó por dentro?",
+   "explicacion": "Lo dice quien se declara atribulada.",
+   "verificar": [
+    {
+     "ref": "1:20",
+     "contiene": [
+      "Por fuera hizo estragos la espada; por dentro señoreó la muerte"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La muerte",
+    "El hambre",
+    "El miedo",
+    "La traición"
+   ]
+  },
+  {
+   "id": "LM01-D17",
+   "dif": "dificil",
+   "ref": "Lm 1:21",
+   "pregunta": "En Lamentaciones 1, ¿qué hará venir Jehová para que los enemigos sean como la que habla?",
+   "explicacion": "Los enemigos se alegraban de su mal.",
+   "verificar": [
+    {
+     "ref": "1:21",
+     "contiene": [
+      "Harás venir el día que has anunciado, y serán como yo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El día que ha anunciado",
+    "El ejército del norte",
+    "El viento del desierto",
+    "El rey que ha escogido"
+   ]
+  },
+  {
+   "id": "LM01-D18",
+   "dif": "dificil",
+   "ref": "Lm 1:22",
+   "pregunta": "En el último versículo de Lamentaciones 1, ¿cómo está el corazón de quien habla?",
+   "explicacion": "Con esas palabras termina el capítulo.",
+   "verificar": [
+    {
+     "ref": "1:22",
+     "contiene": [
+      "mi corazón está adolorido"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Adolorido",
+    "Endurecido",
+    "Confiado",
+    "Dividido"
+   ]
+  }
+ ]
+}

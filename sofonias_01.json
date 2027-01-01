@@ -1,0 +1,531 @@
+{
+ "libro": "Sofonías",
+ "nivel": "Sofonías 1",
+ "titulo": "El día de Jehová está cercano",
+ "capitulos": [
+  1
+ ],
+ "preguntas": [
+  {
+   "id": "SOF01-F01",
+   "dif": "facil",
+   "ref": "Sof 1:1",
+   "pregunta": "En Sofonías, ¿en días de qué rey de Judá vino la palabra de Jehová al profeta?",
+   "explicacion": "El libro indica también de quién era hijo este rey.",
+   "verificar": [
+    {
+     "ref": "1:1",
+     "contiene": [
+      "en días de Josías hijo de Amón, rey de Judá"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "josias",
+    "de josias",
+    "el rey josias",
+    "rey josias"
+   ],
+   "mostrar": "Josías"
+  },
+  {
+   "id": "SOF01-F02",
+   "dif": "facil",
+   "ref": "Sof 1:3",
+   "pregunta": "En Sofonías, además de las bestias, ¿qué dos clases de animales dice Jehová que destruirá?",
+   "explicacion": "Son las del cielo y los del mar.",
+   "verificar": [
+    {
+     "ref": "1:3",
+     "contiene": [
+      "destruiré las aves del cielo y los peces del mar"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "aves peces",
+    "aves y peces",
+    "las aves y los peces",
+    "las aves del cielo y los peces del mar",
+    "aves del cielo y peces del mar"
+   ],
+   "mostrar": "Las aves y los peces",
+   "conjunto": true
+  },
+  {
+   "id": "SOF01-F03",
+   "dif": "facil",
+   "ref": "Sof 1:4",
+   "pregunta": "En Sofonías, ¿los restos de qué dios exterminará Jehová de Jerusalén?",
+   "explicacion": "También menciona a los ministros idólatras.",
+   "verificar": [
+    {
+     "ref": "1:4",
+     "contiene": [
+      "exterminaré de este lugar los restos de Baal",
+      "sobre todos los habitantes de Jerusalén"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "baal",
+    "de baal",
+    "los de baal",
+    "dios baal"
+   ],
+   "mostrar": "Baal"
+  },
+  {
+   "id": "SOF01-F04",
+   "dif": "facil",
+   "ref": "Sof 1:5",
+   "pregunta": "En Sofonías, ¿ante qué se postran algunos sobre los terrados?",
+   "explicacion": "Están entre aquellos contra quienes habla Jehová.",
+   "verificar": [
+    {
+     "ref": "1:5",
+     "contiene": [
+      "a los que sobre los terrados se postran al ejército del cielo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ante el ejército del cielo",
+    "Ante el becerro de oro",
+    "Ante la serpiente de bronce",
+    "Ante el fuego del altar"
+   ]
+  },
+  {
+   "id": "SOF01-F05",
+   "dif": "facil",
+   "ref": "Sof 1:7",
+   "pregunta": "En Sofonías, ¿qué se manda hacer en la presencia de Jehová porque su día está cercano?",
+   "explicacion": "El versículo habla también de unos convidados.",
+   "verificar": [
+    {
+     "ref": "1:7",
+     "contiene": [
+      "Calla en la presencia de Jehová el Señor, porque el día de Jehová está cercano"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Callar",
+    "Cantar",
+    "Ayunar",
+    "Danzar"
+   ]
+  },
+  {
+   "id": "SOF01-F06",
+   "dif": "facil",
+   "ref": "Sof 1:8",
+   "pregunta": "En Sofonías, además de a los príncipes y a los hijos del rey, ¿a quiénes castigará Jehová por su ropa?",
+   "explicacion": "El castigo alcanza a la casa real.",
+   "verificar": [
+    {
+     "ref": "1:8",
+     "contiene": [
+      "castigaré a los príncipes, y a los hijos del rey, y a todos los que visten vestido extranjero"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los que visten vestido extranjero",
+    "A los que visten púrpura real",
+    "A los que visten pieles de animales",
+    "A los que visten cilicio y ceniza"
+   ]
+  },
+  {
+   "id": "SOF01-F07",
+   "dif": "facil",
+   "ref": "Sof 1:12",
+   "pregunta": "En Sofonías, ¿con qué dice Jehová que escudriñará a Jerusalén?",
+   "explicacion": "Busca a los que reposan tranquilos.",
+   "verificar": [
+    {
+     "ref": "1:12",
+     "contiene": [
+      "yo escudriñaré a Jerusalén con linterna"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "linterna",
+    "con linterna",
+    "una linterna",
+    "con una linterna",
+    "la linterna",
+    "lampara",
+    "con lampara",
+    "una lampara",
+    "con una lampara"
+   ],
+   "mostrar": "Con linterna"
+  },
+  {
+   "id": "SOF01-F08",
+   "dif": "facil",
+   "ref": "Sof 1:12",
+   "pregunta": "En Sofonías, ¿qué dicen en su corazón los hombres que reposan tranquilos?",
+   "explicacion": "Jehová anuncia que los castigará.",
+   "verificar": [
+    {
+     "ref": "1:12",
+     "contiene": [
+      "los cuales dicen en su corazón: Jehová ni hará bien ni hará mal"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "«Jehová ni hará bien ni hará mal»",
+    "«Jehová peleará por nosotros»",
+    "«Jehová habita lejos de aquí»",
+    "«Jehová ha dejado esta tierra»"
+   ]
+  },
+  {
+   "id": "SOF01-F09",
+   "dif": "facil",
+   "ref": "Sof 1:13",
+   "pregunta": "En Sofonías, ¿qué les pasará con las casas que edifiquen a los que Jehová castigará en Jerusalén?",
+   "explicacion": "Algo parecido les ocurrirá con sus viñas.",
+   "verificar": [
+    {
+     "ref": "1:13",
+     "contiene": [
+      "edificarán casas, mas no las habitarán"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No las habitarán",
+    "No las terminarán",
+    "No las venderán",
+    "No las heredarán"
+   ]
+  },
+  {
+   "id": "SOF01-F10",
+   "dif": "facil",
+   "ref": "Sof 1:16",
+   "pregunta": "En Sofonías, ¿sobre qué será el «día de trompeta y de algazara», además de las altas torres?",
+   "explicacion": "Forma parte de la descripción del día de Jehová.",
+   "verificar": [
+    {
+     "ref": "1:16",
+     "contiene": [
+      "día de trompeta y de algazara sobre las ciudades fortificadas, y sobre las altas torres"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sobre las ciudades fortificadas",
+    "Sobre las naves mercantes",
+    "Sobre los montes de Israel",
+    "Sobre los campos sembrados"
+   ]
+  },
+  {
+   "id": "SOF01-F11",
+   "dif": "facil",
+   "ref": "Sof 1:18",
+   "pregunta": "En Sofonías, ¿qué dos metales no podrán librar a los hombres en el día de la ira de Jehová?",
+   "explicacion": "Sus riquezas no los salvarán.",
+   "verificar": [
+    {
+     "ref": "1:18",
+     "contiene": [
+      "Ni su plata ni su oro podrá librarlos en el día de la ira de Jehová"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "plata oro",
+    "plata y oro",
+    "la plata y el oro",
+    "su plata y su oro",
+    "ni plata ni oro",
+    "ni su plata ni su oro"
+   ],
+   "mostrar": "La plata y el oro",
+   "conjunto": true
+  },
+  {
+   "id": "SOF01-D01",
+   "dif": "dificil",
+   "ref": "Sof 1:1",
+   "pregunta": "¿Cómo se llamaba el padre del profeta Sofonías?",
+   "explicacion": "El libro nombra a cuatro de sus ascendientes.",
+   "verificar": [
+    {
+     "ref": "1:1",
+     "contiene": [
+      "vino a Sofonías hijo de Cusi"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cusi"
+   ],
+   "mostrar": "Cusi"
+  },
+  {
+   "id": "SOF01-D02",
+   "dif": "dificil",
+   "ref": "Sof 1:5",
+   "pregunta": "En Sofonías, ¿por quién juraban algunos, además de por Jehová?",
+   "explicacion": "Se postraban jurando por ambos.",
+   "verificar": [
+    {
+     "ref": "1:5",
+     "contiene": [
+      "a los que se postran jurando por Jehová y jurando por Milcom"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por Milcom",
+    "Por Dagón",
+    "Por Quemos",
+    "Por Nebo"
+   ]
+  },
+  {
+   "id": "SOF01-D03",
+   "dif": "dificil",
+   "ref": "Sof 1:7",
+   "pregunta": "En Sofonías, ¿qué ha preparado Jehová, que ha dispuesto a sus convidados?",
+   "explicacion": "El anuncio llega porque su día está cercano.",
+   "verificar": [
+    {
+     "ref": "1:7",
+     "contiene": [
+      "porque Jehová ha preparado sacrificio, y ha dispuesto a sus convidados"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sacrificio",
+    "Vino",
+    "Tiendas",
+    "Vestiduras"
+   ]
+  },
+  {
+   "id": "SOF01-D04",
+   "dif": "dificil",
+   "ref": "Sof 1:9",
+   "pregunta": "En Sofonías, ¿qué saltan aquellos a quienes castigará Jehová?",
+   "explicacion": "El versículo habla también de las casas de sus señores.",
+   "verificar": [
+    {
+     "ref": "1:9",
+     "contiene": [
+      "castigaré en aquel día a todos los que saltan la puerta"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La puerta",
+    "El muro",
+    "El altar",
+    "El arroyo"
+   ]
+  },
+  {
+   "id": "SOF01-D05",
+   "dif": "dificil",
+   "ref": "Sof 1:9",
+   "pregunta": "En Sofonías, ¿de qué llenan algunos las casas de sus señores?",
+   "explicacion": "Jehová anuncia que los castigará.",
+   "verificar": [
+    {
+     "ref": "1:9",
+     "contiene": [
+      "los que llenan las casas de sus señores de robo y de engaño"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De robo y de engaño",
+    "De vino y de aceite",
+    "De plata y de marfil",
+    "De ídolos y de imágenes"
+   ]
+  },
+  {
+   "id": "SOF01-D06",
+   "dif": "dificil",
+   "ref": "Sof 1:10",
+   "pregunta": "En Sofonías, ¿desde qué puerta habrá voz de clamor?",
+   "explicacion": "Desde la segunda puerta se oirá aullido.",
+   "verificar": [
+    {
+     "ref": "1:10",
+     "contiene": [
+      "voz de clamor desde la puerta del Pescado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Desde la puerta del Pescado",
+    "Desde la puerta del Valle",
+    "Desde la puerta de las Ovejas",
+    "Desde la puerta de las Aguas"
+   ]
+  },
+  {
+   "id": "SOF01-D07",
+   "dif": "dificil",
+   "ref": "Sof 1:10",
+   "pregunta": "En Sofonías, ¿desde dónde habrá gran quebrantamiento?",
+   "explicacion": "El mismo versículo anuncia clamor y aullido.",
+   "verificar": [
+    {
+     "ref": "1:10",
+     "contiene": [
+      "gran quebrantamiento desde los collados"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Desde los collados",
+    "Desde los ríos",
+    "Desde el desierto",
+    "Desde los pozos"
+   ]
+  },
+  {
+   "id": "SOF01-D08",
+   "dif": "dificil",
+   "ref": "Sof 1:11",
+   "pregunta": "En Sofonías, ¿a los habitantes de qué lugar se les manda aullar?",
+   "explicacion": "Se debe a la destrucción del pueblo mercader.",
+   "verificar": [
+    {
+     "ref": "1:11",
+     "contiene": [
+      "Aullad, habitantes de Mactes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los de Mactes",
+    "A los de Laquis",
+    "A los de Tecoa",
+    "A los de Mizpa"
+   ]
+  },
+  {
+   "id": "SOF01-D09",
+   "dif": "dificil",
+   "ref": "Sof 1:12",
+   "pregunta": "En Sofonías, ¿como qué reposan tranquilos los hombres a los que Jehová castigará?",
+   "explicacion": "Jehová los encontrará al escudriñar Jerusalén.",
+   "verificar": [
+    {
+     "ref": "1:12",
+     "contiene": [
+      "castigaré a los hombres que reposan tranquilos como el vino asentado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como el vino asentado",
+    "Como el león echado",
+    "Como el agua estancada",
+    "Como el niño dormido"
+   ]
+  },
+  {
+   "id": "SOF01-D10",
+   "dif": "dificil",
+   "ref": "Sof 1:14",
+   "pregunta": "En Sofonías, ¿cómo es la voz del día de Jehová?",
+   "explicacion": "El versículo insiste en que ese día está próximo.",
+   "verificar": [
+    {
+     "ref": "1:14",
+     "contiene": [
+      "es amarga la voz del día de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Amarga",
+    "Ronca",
+    "Quebrada",
+    "Temblorosa"
+   ]
+  },
+  {
+   "id": "SOF01-D11",
+   "dif": "dificil",
+   "ref": "Sof 1:14",
+   "pregunta": "En Sofonías, ¿quién gritará en el día grande de Jehová?",
+   "explicacion": "Ese día está cercano y muy próximo.",
+   "verificar": [
+    {
+     "ref": "1:14",
+     "contiene": [
+      "Cercano está el día grande de Jehová",
+      "gritará allí el valiente"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El valiente",
+    "El centinela",
+    "El sacerdote",
+    "El pregonero"
+   ]
+  },
+  {
+   "id": "SOF01-D12",
+   "dif": "dificil",
+   "ref": "Sof 1:18",
+   "pregunta": "En Sofonías, ¿con el fuego de qué será consumida toda la tierra?",
+   "explicacion": "Sucede en el día de su ira.",
+   "verificar": [
+    {
+     "ref": "1:18",
+     "contiene": [
+      "toda la tierra será consumida con el fuego de su celo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Del celo de Jehová",
+    "Del altar de Jehová",
+    "De la espada de Jehová",
+    "De la boca de Jehová"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,953 @@
+{
+ "libro": "Joel",
+ "nivel": "Joel 2",
+ "titulo": "Convertíos a mí",
+ "capitulos": [
+  2
+ ],
+ "preguntas": [
+  {
+   "id": "JL02-F01",
+   "dif": "facil",
+   "ref": "Jl 2:1",
+   "pregunta": "En Joel, ¿qué se manda tocar en Sion?",
+   "explicacion": "La orden aparece dos veces en el capítulo.",
+   "verificar": [
+    {
+     "ref": "2:1",
+     "contiene": [
+      "Tocad trompeta en Sion"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "trompeta",
+    "la trompeta",
+    "una trompeta",
+    "trompetas",
+    "las trompetas"
+   ],
+   "mostrar": "Trompeta"
+  },
+  {
+   "id": "JL02-F02",
+   "dif": "facil",
+   "ref": "Jl 2:3",
+   "pregunta": "En Joel, ¿como qué será la tierra delante del pueblo grande y fuerte, antes de que pase?",
+   "explicacion": "Detrás de él queda muy distinta.",
+   "verificar": [
+    {
+     "ref": "2:3",
+     "contiene": [
+      "como el huerto del Edén será la tierra delante de él"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como el huerto del Edén",
+    "Como el valle del Jordán",
+    "Como el monte Carmelo",
+    "Como el jardín del rey"
+   ]
+  },
+  {
+   "id": "JL02-F03",
+   "dif": "facil",
+   "ref": "Jl 2:4",
+   "pregunta": "En Joel, ¿como el aspecto de qué animales es el del pueblo grande y fuerte?",
+   "explicacion": "También correrán como gente de a caballo.",
+   "verificar": [
+    {
+     "ref": "2:4",
+     "contiene": [
+      "Su aspecto, como aspecto de caballos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "caballos",
+    "de caballos",
+    "los caballos",
+    "caballo",
+    "como caballos",
+    "de los caballos"
+   ],
+   "mostrar": "De caballos"
+  },
+  {
+   "id": "JL02-F04",
+   "dif": "facil",
+   "ref": "Jl 2:6",
+   "pregunta": "En Joel, ¿cómo se pondrán todos los semblantes ante el pueblo grande y fuerte?",
+   "explicacion": "Los pueblos temerán delante de él.",
+   "verificar": [
+    {
+     "ref": "2:6",
+     "contiene": [
+      "se pondrán pálidos todos los semblantes"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "palidos",
+    "palido"
+   ],
+   "mostrar": "Pálidos"
+  },
+  {
+   "id": "JL02-F05",
+   "dif": "facil",
+   "ref": "Jl 2:7",
+   "pregunta": "En Joel, ¿qué subirán como hombres de guerra los del pueblo grande y fuerte?",
+   "explicacion": "Correrán además como valientes.",
+   "verificar": [
+    {
+     "ref": "2:7",
+     "contiene": [
+      "como hombres de guerra subirán el muro"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "muro",
+    "el muro",
+    "los muros",
+    "un muro"
+   ],
+   "mostrar": "El muro"
+  },
+  {
+   "id": "JL02-F06",
+   "dif": "facil",
+   "ref": "Jl 2:9",
+   "pregunta": "En Joel, ¿por dónde entrarán a manera de ladrones los del pueblo grande y fuerte?",
+   "explicacion": "Antes se dice que irán por la ciudad.",
+   "verificar": [
+    {
+     "ref": "2:9",
+     "contiene": [
+      "entrarán por las ventanas a manera de ladrones"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por las ventanas",
+    "Por las puertas",
+    "Por los techos",
+    "Por las cuevas"
+   ]
+  },
+  {
+   "id": "JL02-F07",
+   "dif": "facil",
+   "ref": "Jl 2:13",
+   "pregunta": "En Joel, ¿qué hay que rasgar, y no los vestidos?",
+   "explicacion": "Va unido al llamado a convertirse a Jehová.",
+   "verificar": [
+    {
+     "ref": "2:13",
+     "contiene": [
+      "Rasgad vuestro corazón, y no vuestros vestidos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "corazon",
+    "el corazon",
+    "vuestro corazon",
+    "su corazon",
+    "nuestro corazon",
+    "los corazones"
+   ],
+   "mostrar": "El corazón"
+  },
+  {
+   "id": "JL02-F08",
+   "dif": "facil",
+   "ref": "Jl 2:13",
+   "pregunta": "En Joel, ¿para qué es tardo Jehová, misericordioso y clemente?",
+   "explicacion": "Con esas palabras se anima a convertirse a él.",
+   "verificar": [
+    {
+     "ref": "2:13",
+     "contiene": [
+      "tardo para la ira"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ira",
+    "la ira",
+    "para la ira"
+   ],
+   "mostrar": "Para la ira"
+  },
+  {
+   "id": "JL02-F09",
+   "dif": "facil",
+   "ref": "Jl 2:16",
+   "pregunta": "En Joel, ¿quiénes deben salir de su cámara y de su tálamo para la reunión del pueblo?",
+   "explicacion": "También se junta a los ancianos y a los niños.",
+   "verificar": [
+    {
+     "ref": "2:16",
+     "contiene": [
+      "salga de su cámara el novio, y de su tálamo la novia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El novio y la novia",
+    "El rey y la reina",
+    "El padre y la madre",
+    "El amo y la sierva"
+   ]
+  },
+  {
+   "id": "JL02-F10",
+   "dif": "facil",
+   "ref": "Jl 2:17",
+   "pregunta": "En Joel, ¿quiénes deben llorar entre la entrada y el altar?",
+   "explicacion": "Se indica también lo que deben decir a Jehová.",
+   "verificar": [
+    {
+     "ref": "2:17",
+     "contiene": [
+      "Entre la entrada y el altar lloren los sacerdotes"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sacerdotes",
+    "los sacerdotes",
+    "los sacerdotes ministros de jehova",
+    "sacerdotes ministros de jehova",
+    "los ministros de jehova",
+    "ministros de jehova"
+   ],
+   "mostrar": "Los sacerdotes"
+  },
+  {
+   "id": "JL02-F11",
+   "dif": "facil",
+   "ref": "Jl 2:18",
+   "pregunta": "En Joel, ¿qué hará Jehová con su pueblo, solícito por su tierra?",
+   "explicacion": "Después le responde con promesas.",
+   "verificar": [
+    {
+     "ref": "2:18",
+     "contiene": [
+      "Y Jehová, solícito por su tierra, perdonará a su pueblo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo perdonará",
+    "Lo contará",
+    "Lo probará",
+    "Lo esparcirá"
+   ]
+  },
+  {
+   "id": "JL02-F12",
+   "dif": "facil",
+   "ref": "Jl 2:19",
+   "pregunta": "En Joel, ¿qué tres cosas dice Jehová que enviará a su pueblo para saciarlo?",
+   "explicacion": "Es su respuesta al pueblo.",
+   "verificar": [
+    {
+     "ref": "2:19",
+     "contiene": [
+      "Responderá Jehová, y dirá a su pueblo: He aquí yo os envío pan, mosto y aceite"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "pan mosto aceite",
+    "pan mosto y aceite",
+    "el pan el mosto y el aceite"
+   ],
+   "mostrar": "Pan, mosto y aceite",
+   "conjunto": true
+  },
+  {
+   "id": "JL02-F13",
+   "dif": "facil",
+   "ref": "Jl 2:21",
+   "pregunta": "En Joel, ¿a quién se le dice: «No temas; alégrate y gózate»?",
+   "explicacion": "La razón es que Jehová hará grandes cosas.",
+   "verificar": [
+    {
+     "ref": "2:21",
+     "contiene": [
+      "Tierra, no temas; alégrate y gózate"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A la tierra",
+    "Al novio",
+    "Al profeta",
+    "Al rey"
+   ]
+  },
+  {
+   "id": "JL02-F14",
+   "dif": "facil",
+   "ref": "Jl 2:22",
+   "pregunta": "En Joel, ¿qué reverdecerá, por lo que no deben temer los animales del campo?",
+   "explicacion": "Los árboles llevarán también su fruto.",
+   "verificar": [
+    {
+     "ref": "2:22",
+     "contiene": [
+      "los pastos del desierto reverdecerán"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los pastos del desierto",
+    "Los cedros del Líbano",
+    "Las huertas de la ciudad",
+    "Las orillas del mar"
+   ]
+  },
+  {
+   "id": "JL02-F15",
+   "dif": "facil",
+   "ref": "Jl 2:24",
+   "pregunta": "En Joel, ¿de qué se llenarán las eras?",
+   "explicacion": "También habrá abundancia de vino y aceite.",
+   "verificar": [
+    {
+     "ref": "2:24",
+     "contiene": [
+      "Las eras se llenarán de trigo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "trigo",
+    "de trigo",
+    "el trigo"
+   ],
+   "mostrar": "De trigo"
+  },
+  {
+   "id": "JL02-F16",
+   "dif": "facil",
+   "ref": "Jl 2:25",
+   "pregunta": "En Joel, ¿qué dice Jehová que restituirá a su pueblo?",
+   "explicacion": "Nombra también al saltón, al revoltón y a la langosta.",
+   "verificar": [
+    {
+     "ref": "2:25",
+     "contiene": [
+      "Y os restituiré los años que comió la oruga"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los años que comió la oruga",
+    "Las ciudades que quemó el fuego",
+    "Los tesoros que llevó el rey",
+    "Los campos que cubrió el mar"
+   ]
+  },
+  {
+   "id": "JL02-F17",
+   "dif": "facil",
+   "ref": "Jl 2:28",
+   "pregunta": "En Joel, ¿sobre quién dice Jehová que derramará su Espíritu?",
+   "explicacion": "Lo anuncia para «después de esto».",
+   "verificar": [
+    {
+     "ref": "2:28",
+     "contiene": [
+      "derramaré mi Espíritu sobre toda carne"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sobre toda carne",
+    "Sobre los reyes",
+    "Sobre los montes",
+    "Sobre el altar"
+   ]
+  },
+  {
+   "id": "JL02-F18",
+   "dif": "facil",
+   "ref": "Jl 2:28",
+   "pregunta": "En Joel, ¿qué harán los hijos y las hijas cuando Jehová derrame su Espíritu?",
+   "explicacion": "Se nombra también a los ancianos y a los jóvenes.",
+   "verificar": [
+    {
+     "ref": "2:28",
+     "contiene": [
+      "profetizarán vuestros hijos y vuestras hijas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "profetizar",
+    "profetizaran"
+   ],
+   "mostrar": "Profetizarán"
+  },
+  {
+   "id": "JL02-F19",
+   "dif": "facil",
+   "ref": "Jl 2:28",
+   "pregunta": "En Joel, ¿quiénes soñarán sueños?",
+   "explicacion": "Forma parte de lo que Jehová anuncia sobre su Espíritu.",
+   "verificar": [
+    {
+     "ref": "2:28",
+     "contiene": [
+      "vuestros ancianos soñarán sueños"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ancianos",
+    "los ancianos",
+    "vuestros ancianos",
+    "sus ancianos"
+   ],
+   "mostrar": "Los ancianos"
+  },
+  {
+   "id": "JL02-F20",
+   "dif": "facil",
+   "ref": "Jl 2:31",
+   "pregunta": "En Joel, ¿en qué se convertirá la luna antes del día grande y espantoso de Jehová?",
+   "explicacion": "El sol también sufrirá un cambio.",
+   "verificar": [
+    {
+     "ref": "2:31",
+     "contiene": [
+      "la luna en sangre, antes que venga el día grande y espantoso de Jehová"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sangre",
+    "en sangre"
+   ],
+   "mostrar": "En sangre"
+  },
+  {
+   "id": "JL02-F21",
+   "dif": "facil",
+   "ref": "Jl 2:32",
+   "pregunta": "En Joel, ¿quién será salvo?",
+   "explicacion": "El texto dice «todo aquel».",
+   "verificar": [
+    {
+     "ref": "2:32",
+     "contiene": [
+      "todo aquel que invocare el nombre de Jehová será salvo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El que invocare el nombre de Jehová",
+    "El que subiere al monte santo",
+    "El que guardare los días de ayuno",
+    "El que huyere de la ciudad"
+   ]
+  },
+  {
+   "id": "JL02-D01",
+   "dif": "dificil",
+   "ref": "Jl 2:2",
+   "pregunta": "En Joel, ¿qué se extiende sobre los montes, en la comparación con la llegada del pueblo grande y fuerte?",
+   "explicacion": "Se añade que no hubo jamás otro semejante a él.",
+   "verificar": [
+    {
+     "ref": "2:2",
+     "contiene": [
+      "como sobre los montes se extiende el alba, así vendrá un pueblo grande y fuerte"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El alba",
+    "La niebla",
+    "El humo",
+    "La nieve"
+   ]
+  },
+  {
+   "id": "JL02-D02",
+   "dif": "dificil",
+   "ref": "Jl 2:3",
+   "pregunta": "En Joel, ¿como qué queda la tierra detrás del pueblo grande y fuerte?",
+   "explicacion": "Nadie escapará de él.",
+   "verificar": [
+    {
+     "ref": "2:3",
+     "contiene": [
+      "detrás de él como desierto asolado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como desierto asolado",
+    "Como campo segado",
+    "Como lago seco",
+    "Como horno apagado"
+   ]
+  },
+  {
+   "id": "JL02-D03",
+   "dif": "dificil",
+   "ref": "Jl 2:5",
+   "pregunta": "En Joel, ¿como estruendo de qué saltarán sobre las cumbres de los montes los del pueblo grande y fuerte?",
+   "explicacion": "También se compara su sonido con el de una llama.",
+   "verificar": [
+    {
+     "ref": "2:5",
+     "contiene": [
+      "Como estruendo de carros saltarán sobre las cumbres de los montes"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "carros",
+    "de carros",
+    "los carros",
+    "carro"
+   ],
+   "mostrar": "De carros"
+  },
+  {
+   "id": "JL02-D04",
+   "dif": "dificil",
+   "ref": "Jl 2:7",
+   "pregunta": "En Joel, cada cual del pueblo grande y fuerte marchará por su camino. ¿Qué no torcerá?",
+   "explicacion": "Tampoco estrechará ninguno a su compañero.",
+   "verificar": [
+    {
+     "ref": "2:7",
+     "contiene": [
+      "cada cual marchará por su camino, y no torcerá su rumbo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "rumbo",
+    "su rumbo",
+    "el rumbo"
+   ],
+   "mostrar": "Su rumbo"
+  },
+  {
+   "id": "JL02-D05",
+   "dif": "dificil",
+   "ref": "Jl 2:8",
+   "pregunta": "En Joel, ¿sobre qué caerán sin herirse los del pueblo grande y fuerte?",
+   "explicacion": "Cada uno irá por su carrera.",
+   "verificar": [
+    {
+     "ref": "2:8",
+     "contiene": [
+      "aun cayendo sobre la espada no se herirán"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sobre la espada",
+    "Sobre las piedras",
+    "Sobre el fuego",
+    "Sobre los espinos"
+   ]
+  },
+  {
+   "id": "JL02-D06",
+   "dif": "dificil",
+   "ref": "Jl 2:10",
+   "pregunta": "En Joel, ¿qué harán las estrellas cuando el sol y la luna se oscurezcan?",
+   "explicacion": "También tiembla la tierra y se estremecen los cielos.",
+   "verificar": [
+    {
+     "ref": "2:10",
+     "contiene": [
+      "las estrellas retraerán su resplandor"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Retraerán su resplandor",
+    "Caerán sobre la tierra",
+    "Cambiarán su camino",
+    "Arderán como antorchas"
+   ]
+  },
+  {
+   "id": "JL02-D07",
+   "dif": "dificil",
+   "ref": "Jl 2:11",
+   "pregunta": "En Joel, ¿delante de quién dará Jehová su orden?",
+   "explicacion": "Se dice que su campamento es muy grande.",
+   "verificar": [
+    {
+     "ref": "2:11",
+     "contiene": [
+      "Y Jehová dará su orden delante de su ejército"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Delante de su ejército",
+    "Delante de su altar",
+    "Delante de sus profetas",
+    "Delante de los ancianos"
+   ]
+  },
+  {
+   "id": "JL02-D08",
+   "dif": "dificil",
+   "ref": "Jl 2:12",
+   "pregunta": "En Joel, ¿con qué pide Jehová al pueblo que se convierta a él?",
+   "explicacion": "Es un llamado para «ahora».",
+   "verificar": [
+    {
+     "ref": "2:12",
+     "contiene": [
+      "convertíos a mí con todo vuestro corazón, con ayuno y lloro y lamento"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con ayuno, lloro y lamento",
+    "Con cantos, arpas y danzas",
+    "Con incienso, oro y mirra",
+    "Con votos, diezmos y primicias"
+   ]
+  },
+  {
+   "id": "JL02-D09",
+   "dif": "dificil",
+   "ref": "Jl 2:13",
+   "pregunta": "En Joel, ¿de qué se duele Jehová?",
+   "explicacion": "Se dice al describirlo como misericordioso y clemente.",
+   "verificar": [
+    {
+     "ref": "2:13",
+     "contiene": [
+      "y que se duele del castigo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "castigo",
+    "del castigo",
+    "el castigo"
+   ],
+   "mostrar": "Del castigo"
+  },
+  {
+   "id": "JL02-D10",
+   "dif": "dificil",
+   "ref": "Jl 2:14",
+   "pregunta": "En Joel se pregunta si Jehová volverá y se arrepentirá. ¿Qué dejaría tras de él?",
+   "explicacion": "El texto la explica como ofrenda y libación para Jehová.",
+   "verificar": [
+    {
+     "ref": "2:14",
+     "contiene": [
+      "se arrepentirá y dejará bendición tras de él"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Bendición",
+    "Silencio",
+    "Señales",
+    "Tinieblas"
+   ]
+  },
+  {
+   "id": "JL02-D11",
+   "dif": "dificil",
+   "ref": "Jl 2:17",
+   "pregunta": "En Joel, ¿qué pregunta de los pueblos se cita en la oración hecha entre la entrada y el altar?",
+   "explicacion": "La oración pide que no se llegue a decir eso.",
+   "verificar": [
+    {
+     "ref": "2:17",
+     "contiene": [
+      "¿Por qué han de decir entre los pueblos: Dónde está su Dios?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "«¿Dónde está su Dios?»",
+    "«¿Quién es su rey?»",
+    "«¿Cuándo volverán?»",
+    "«¿Por qué lloran?»"
+   ]
+  },
+  {
+   "id": "JL02-D12",
+   "dif": "dificil",
+   "ref": "Jl 2:19",
+   "pregunta": "En Joel, ¿en qué promete Jehová no poner nunca más a su pueblo entre las naciones?",
+   "explicacion": "Lo dice al responder a su pueblo.",
+   "verificar": [
+    {
+     "ref": "2:19",
+     "contiene": [
+      "nunca más os pondré en oprobio entre las naciones"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "oprobio",
+    "en oprobio",
+    "el oprobio"
+   ],
+   "mostrar": "En oprobio"
+  },
+  {
+   "id": "JL02-D13",
+   "dif": "dificil",
+   "ref": "Jl 2:20",
+   "pregunta": "En Joel, ¿hacia qué mar será la faz del que Jehová llama «al del norte»?",
+   "explicacion": "Jehová dice que lo echará en tierra seca y desierta.",
+   "verificar": [
+    {
+     "ref": "2:20",
+     "contiene": [
+      "su faz será hacia el mar oriental"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hacia el mar oriental",
+    "Hacia el mar occidental",
+    "Hacia el mar Rojo",
+    "Hacia el mar de Cineret"
+   ]
+  },
+  {
+   "id": "JL02-D14",
+   "dif": "dificil",
+   "ref": "Jl 2:22",
+   "pregunta": "En Joel, al decir a los animales que no teman, ¿qué dos plantas se nombran que darán sus frutos?",
+   "explicacion": "Se dice también que los árboles llevarán su fruto.",
+   "verificar": [
+    {
+     "ref": "2:22",
+     "contiene": [
+      "la higuera y la vid darán sus frutos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "higuera vid",
+    "higuera y vid",
+    "la higuera y la vid"
+   ],
+   "mostrar": "La higuera y la vid",
+   "conjunto": true
+  },
+  {
+   "id": "JL02-D15",
+   "dif": "dificil",
+   "ref": "Jl 2:23",
+   "pregunta": "En Joel, ¿qué lluvia hará descender Jehová sobre los hijos de Sion, como al principio?",
+   "explicacion": "Por ello se les manda alegrarse y gozarse.",
+   "verificar": [
+    {
+     "ref": "2:23",
+     "contiene": [
+      "hará descender sobre vosotros lluvia temprana y tardía como al principio"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Temprana y tardía",
+    "Suave y escasa",
+    "Recia y nocturna",
+    "Breve y repentina"
+   ]
+  },
+  {
+   "id": "JL02-D16",
+   "dif": "dificil",
+   "ref": "Jl 2:24",
+   "pregunta": "En Joel, ¿qué rebosará de vino y aceite?",
+   "explicacion": "Se habla también de las eras.",
+   "verificar": [
+    {
+     "ref": "2:24",
+     "contiene": [
+      "los lagares rebosarán de vino y aceite"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "lagares",
+    "los lagares",
+    "lagar",
+    "el lagar"
+   ],
+   "mostrar": "Los lagares"
+  },
+  {
+   "id": "JL02-D17",
+   "dif": "dificil",
+   "ref": "Jl 2:27",
+   "pregunta": "En Joel, ¿en medio de quién conocerá el pueblo que está Jehová?",
+   "explicacion": "Jehová añade que él es su Dios y no hay otro.",
+   "verificar": [
+    {
+     "ref": "2:27",
+     "contiene": [
+      "Y conoceréis que en medio de Israel estoy yo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "israel",
+    "de israel",
+    "en medio de israel"
+   ],
+   "mostrar": "De Israel"
+  },
+  {
+   "id": "JL02-D18",
+   "dif": "dificil",
+   "ref": "Jl 2:28",
+   "pregunta": "En Joel, ¿qué verán los jóvenes cuando Jehová derrame su Espíritu?",
+   "explicacion": "Se anuncia junto a lo que harán los hijos, las hijas y los ancianos.",
+   "verificar": [
+    {
+     "ref": "2:28",
+     "contiene": [
+      "vuestros jóvenes verán visiones"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "visiones",
+    "las visiones",
+    "vision"
+   ],
+   "mostrar": "Visiones"
+  },
+  {
+   "id": "JL02-D19",
+   "dif": "dificil",
+   "ref": "Jl 2:29",
+   "pregunta": "En Joel, ¿sobre quiénes dice Jehová que derramará también su Espíritu «en aquellos días»?",
+   "explicacion": "Lo añade después de hablar de los hijos, los ancianos y los jóvenes.",
+   "verificar": [
+    {
+     "ref": "2:29",
+     "contiene": [
+      "también sobre los siervos y sobre las siervas derramaré mi Espíritu"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sobre los siervos y las siervas",
+    "Sobre los jueces y los escribas",
+    "Sobre los novios y las novias",
+    "Sobre los reyes y los príncipes"
+   ]
+  },
+  {
+   "id": "JL02-D20",
+   "dif": "dificil",
+   "ref": "Jl 2:30",
+   "pregunta": "En Joel, ¿de qué son las columnas que nombra Jehová entre los prodigios que dará?",
+   "explicacion": "Los prodigios serán en el cielo y en la tierra.",
+   "verificar": [
+    {
+     "ref": "2:30",
+     "contiene": [
+      "Y daré prodigios en el cielo y en la tierra",
+      "y columnas de humo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "humo",
+    "de humo"
+   ],
+   "mostrar": "De humo"
+  },
+  {
+   "id": "JL02-D21",
+   "dif": "dificil",
+   "ref": "Jl 2:32",
+   "pregunta": "En Joel, ¿en qué monte habrá salvación, además de en Jerusalén?",
+   "explicacion": "Se menciona también un remanente.",
+   "verificar": [
+    {
+     "ref": "2:32",
+     "contiene": [
+      "en el monte de Sion y en Jerusalén habrá salvación"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sion",
+    "monte de sion",
+    "el monte de sion",
+    "en el monte de sion",
+    "monte sion",
+    "en sion",
+    "de sion",
+    "el monte sion"
+   ],
+   "mostrar": "En el monte de Sion"
+  }
+ ]
+}

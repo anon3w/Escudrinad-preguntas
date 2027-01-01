@@ -1,0 +1,676 @@
+{
+ "libro": "Joel",
+ "nivel": "Joel 1",
+ "titulo": "Llanto por el campo asolado",
+ "capitulos": [
+  1
+ ],
+ "preguntas": [
+  {
+   "id": "JL01-F01",
+   "dif": "facil",
+   "ref": "Jl 1:1",
+   "pregunta": "¿Quién era el padre del profeta Joel?",
+   "explicacion": "Así empieza el libro, al presentar a quien recibió la palabra de Jehová.",
+   "verificar": [
+    {
+     "ref": "1:1",
+     "contiene": [
+      "Joel, hijo de Petuel"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "petuel"
+   ],
+   "mostrar": "Petuel"
+  },
+  {
+   "id": "JL01-F02",
+   "dif": "facil",
+   "ref": "Jl 1:3",
+   "pregunta": "En Joel, ¿qué deben hacer los moradores de la tierra con lo que ha acontecido?",
+   "explicacion": "El relato debe pasar de una generación a otra.",
+   "verificar": [
+    {
+     "ref": "1:3",
+     "contiene": [
+      "De esto contaréis a vuestros hijos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Contarlo a sus hijos",
+    "Escribirlo en un libro",
+    "Grabarlo en piedras",
+    "Anunciarlo a los reyes"
+   ]
+  },
+  {
+   "id": "JL01-F03",
+   "dif": "facil",
+   "ref": "Jl 1:4",
+   "pregunta": "En Joel, ¿qué insecto comió lo que quedó de la oruga?",
+   "explicacion": "Es el primer paso de una serie en la que cada uno come lo que dejó el anterior.",
+   "verificar": [
+    {
+     "ref": "1:4",
+     "contiene": [
+      "Lo que quedó de la oruga comió el saltón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El saltón",
+    "El revoltón",
+    "La langosta",
+    "La polilla"
+   ]
+  },
+  {
+   "id": "JL01-F04",
+   "dif": "facil",
+   "ref": "Jl 1:5",
+   "pregunta": "En Joel, ¿a quiénes se manda despertar y llorar?",
+   "explicacion": "El motivo es el mosto, que les es quitado de la boca.",
+   "verificar": [
+    {
+     "ref": "1:5",
+     "contiene": [
+      "Despertad, borrachos, y llorad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los borrachos",
+    "A los pastores",
+    "A los jueces",
+    "A los mercaderes"
+   ]
+  },
+  {
+   "id": "JL01-F05",
+   "dif": "facil",
+   "ref": "Jl 1:6",
+   "pregunta": "En Joel, ¿de qué animal son los dientes del pueblo fuerte e innumerable que subió a la tierra?",
+   "explicacion": "También se dice lo mismo de sus muelas.",
+   "verificar": [
+    {
+     "ref": "1:6",
+     "contiene": [
+      "sus dientes son dientes de león"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "leon",
+    "de leon",
+    "el leon",
+    "del leon",
+    "leones",
+    "de leones"
+   ],
+   "mostrar": "De león"
+  },
+  {
+   "id": "JL01-F06",
+   "dif": "facil",
+   "ref": "Jl 1:7",
+   "pregunta": "En Joel, ¿de qué color quedaron las ramas después de que subió el pueblo fuerte e innumerable?",
+   "explicacion": "El árbol quedó desnudo y derribado.",
+   "verificar": [
+    {
+     "ref": "1:7",
+     "contiene": [
+      "sus ramas quedaron blancas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "blancas",
+    "blanco",
+    "de blanco",
+    "color blanco",
+    "de color blanco"
+   ],
+   "mostrar": "Blancas"
+  },
+  {
+   "id": "JL01-F07",
+   "dif": "facil",
+   "ref": "Jl 1:9",
+   "pregunta": "En Joel, ¿qué desapareció de la casa de Jehová?",
+   "explicacion": "El capítulo lo repite al llamar a los ministros del altar a gemir.",
+   "verificar": [
+    {
+     "ref": "1:9",
+     "contiene": [
+      "Desapareció de la casa de Jehová la ofrenda y la libación"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La ofrenda y la libación",
+    "El arca y el candelero",
+    "El incienso y el altar",
+    "La plata y el oro"
+   ]
+  },
+  {
+   "id": "JL01-F08",
+   "dif": "facil",
+   "ref": "Jl 1:11",
+   "pregunta": "En Joel, ¿por qué dos cereales deben gemir los viñeros?",
+   "explicacion": "Se había perdido la mies del campo.",
+   "verificar": [
+    {
+     "ref": "1:11",
+     "contiene": [
+      "gemid, viñeros, por el trigo y la cebada"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "trigo cebada",
+    "trigo y cebada",
+    "el trigo y la cebada",
+    "por el trigo y la cebada"
+   ],
+   "mostrar": "Trigo y cebada",
+   "conjunto": true
+  },
+  {
+   "id": "JL01-F09",
+   "dif": "facil",
+   "ref": "Jl 1:12",
+   "pregunta": "En Joel, ¿cuál de estos árboles se nombra entre los que se secaron?",
+   "explicacion": "Se nombran varios, y se añade que se secaron todos los del campo.",
+   "verificar": [
+    {
+     "ref": "1:12",
+     "contiene": [
+      "el granado también, la palmera y el manzano"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El manzano",
+    "El olivo",
+    "El cedro",
+    "El almendro"
+   ]
+  },
+  {
+   "id": "JL01-F10",
+   "dif": "facil",
+   "ref": "Jl 1:12",
+   "pregunta": "En Joel, ¿qué se extinguió al secarse todos los árboles del campo?",
+   "explicacion": "El texto habla de «los hijos de los hombres».",
+   "verificar": [
+    {
+     "ref": "1:12",
+     "contiene": [
+      "por lo cual se extinguió el gozo de los hijos de los hombres"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El gozo de los hombres",
+    "El fuego del altar",
+    "La voz de los profetas",
+    "El temor de los pueblos"
+   ]
+  },
+  {
+   "id": "JL01-F11",
+   "dif": "facil",
+   "ref": "Jl 1:14",
+   "pregunta": "En Joel, ¿qué se manda proclamar, además de convocar a asamblea?",
+   "explicacion": "El pueblo debía además clamar a Jehová.",
+   "verificar": [
+    {
+     "ref": "1:14",
+     "contiene": [
+      "Proclamad ayuno, convocad a asamblea"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ayuno",
+    "el ayuno",
+    "un ayuno"
+   ],
+   "mostrar": "Ayuno"
+  },
+  {
+   "id": "JL01-F12",
+   "dif": "facil",
+   "ref": "Jl 1:14",
+   "pregunta": "En Joel, ¿dónde hay que congregar a los ancianos y a todos los moradores de la tierra?",
+   "explicacion": "Allí debían clamar a él.",
+   "verificar": [
+    {
+     "ref": "1:14",
+     "contiene": [
+      "todos los moradores de la tierra en la casa de Jehová vuestro Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En la casa de Jehová",
+    "En el monte de los Olivos",
+    "En la puerta de la ciudad",
+    "En el valle de Josafat"
+   ]
+  },
+  {
+   "id": "JL01-F13",
+   "dif": "facil",
+   "ref": "Jl 1:16",
+   "pregunta": "En Joel, ¿qué fue arrebatado de delante de los ojos del pueblo?",
+   "explicacion": "Se dice en forma de pregunta.",
+   "verificar": [
+    {
+     "ref": "1:16",
+     "contiene": [
+      "¿No fue arrebatado el alimento de delante de nuestros ojos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "alimento",
+    "el alimento",
+    "su alimento"
+   ],
+   "mostrar": "El alimento"
+  },
+  {
+   "id": "JL01-F14",
+   "dif": "facil",
+   "ref": "Jl 1:18",
+   "pregunta": "En Joel, ¿por qué andaban turbados los hatos de los bueyes?",
+   "explicacion": "Las bestias también gemían.",
+   "verificar": [
+    {
+     "ref": "1:18",
+     "contiene": [
+      "los hatos de los bueyes, porque no tuvieron pastos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque no tuvieron pastos",
+    "Porque perdieron a sus pastores",
+    "Porque los atacaron leones",
+    "Porque los cargaron demasiado"
+   ]
+  },
+  {
+   "id": "JL01-F15",
+   "dif": "facil",
+   "ref": "Jl 1:18",
+   "pregunta": "En Joel, ¿de qué animales eran los rebaños que también fueron asolados?",
+   "explicacion": "Se nombran después de los hatos de los bueyes.",
+   "verificar": [
+    {
+     "ref": "1:18",
+     "contiene": [
+      "También fueron asolados los rebaños de las ovejas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ovejas",
+    "de ovejas",
+    "las ovejas",
+    "de las ovejas",
+    "oveja"
+   ],
+   "mostrar": "Ovejas"
+  },
+  {
+   "id": "JL01-F16",
+   "dif": "facil",
+   "ref": "Jl 1:20",
+   "pregunta": "En Joel, ¿qué consumió las praderas del desierto?",
+   "explicacion": "Por eso las bestias del campo bramarán a Jehová.",
+   "verificar": [
+    {
+     "ref": "1:20",
+     "contiene": [
+      "fuego consumió las praderas del desierto"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "fuego",
+    "el fuego",
+    "un fuego"
+   ],
+   "mostrar": "El fuego"
+  },
+  {
+   "id": "JL01-D01",
+   "dif": "dificil",
+   "ref": "Jl 1:2",
+   "pregunta": "En Joel, ¿qué se pregunta a los ancianos y a los moradores de la tierra?",
+   "explicacion": "La pregunta incluye también los días de sus padres.",
+   "verificar": [
+    {
+     "ref": "1:2",
+     "contiene": [
+      "¿Ha acontecido esto en vuestros días, o en los días de vuestros padres?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Si esto ha acontecido en sus días",
+    "Si han guardado los mandamientos",
+    "Si recuerdan la salida de Egipto",
+    "Si han oído a otros profetas"
+   ]
+  },
+  {
+   "id": "JL01-D02",
+   "dif": "dificil",
+   "ref": "Jl 1:4",
+   "pregunta": "En Joel, ¿de qué insecto había quedado lo que comió la langosta?",
+   "explicacion": "La langosta es la última que se nombra en ese versículo.",
+   "verificar": [
+    {
+     "ref": "1:4",
+     "contiene": [
+      "la langosta comió lo que del revoltón había quedado"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "revolton",
+    "del revolton",
+    "el revolton"
+   ],
+   "mostrar": "Del revoltón"
+  },
+  {
+   "id": "JL01-D03",
+   "dif": "dificil",
+   "ref": "Jl 1:7",
+   "pregunta": "En Joel, ¿qué árbol descortezó el pueblo fuerte e innumerable que subió a la tierra?",
+   "explicacion": "La dejó desnuda del todo.",
+   "verificar": [
+    {
+     "ref": "1:7",
+     "contiene": [
+      "descortezó mi higuera"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "higuera",
+    "la higuera",
+    "una higuera"
+   ],
+   "mostrar": "La higuera"
+  },
+  {
+   "id": "JL01-D04",
+   "dif": "dificil",
+   "ref": "Jl 1:8",
+   "pregunta": "En Joel se manda llorar como llora una joven. ¿Por quién llora ella?",
+   "explicacion": "Con ese llanto se compara el que se pide.",
+   "verificar": [
+    {
+     "ref": "1:8",
+     "contiene": [
+      "como joven vestida de cilicio por el marido de su juventud"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por el marido de su juventud",
+    "Por el hijo de su vientre",
+    "Por el padre de su casa",
+    "Por el hermano de su madre"
+   ]
+  },
+  {
+   "id": "JL01-D05",
+   "dif": "dificil",
+   "ref": "Jl 1:9",
+   "pregunta": "En Joel, ¿de quiénes se dice que están de duelo?",
+   "explicacion": "Se les llama también ministros de Jehová.",
+   "verificar": [
+    {
+     "ref": "1:9",
+     "contiene": [
+      "los sacerdotes ministros de Jehová están de duelo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De los sacerdotes",
+    "De los profetas",
+    "De los reyes",
+    "De los jueces"
+   ]
+  },
+  {
+   "id": "JL01-D06",
+   "dif": "dificil",
+   "ref": "Jl 1:10",
+   "pregunta": "En Joel, cuando el campo está asolado, ¿qué se enlutó?",
+   "explicacion": "Se habían perdido el trigo, el mosto y el aceite.",
+   "verificar": [
+    {
+     "ref": "1:10",
+     "contiene": [
+      "El campo está asolado, se enlutó la tierra"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tierra",
+    "la tierra"
+   ],
+   "mostrar": "La tierra"
+  },
+  {
+   "id": "JL01-D07",
+   "dif": "dificil",
+   "ref": "Jl 1:11",
+   "pregunta": "En Joel, ¿a quiénes se dirige la orden «Confundíos»?",
+   "explicacion": "La razón es que se perdió la mies del campo.",
+   "verificar": [
+    {
+     "ref": "1:11",
+     "contiene": [
+      "Confundíos, labradores"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los labradores",
+    "A los ancianos",
+    "A los sacerdotes",
+    "A los pescadores"
+   ]
+  },
+  {
+   "id": "JL01-D08",
+   "dif": "dificil",
+   "ref": "Jl 1:13",
+   "pregunta": "En Joel, ¿en qué deben dormir los ministros de Dios?",
+   "explicacion": "También se les manda ceñirse y lamentar.",
+   "verificar": [
+    {
+     "ref": "1:13",
+     "contiene": [
+      "dormid en cilicio, ministros de mi Dios"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cilicio",
+    "en cilicio",
+    "el cilicio",
+    "con cilicio"
+   ],
+   "mostrar": "En cilicio"
+  },
+  {
+   "id": "JL01-D09",
+   "dif": "dificil",
+   "ref": "Jl 1:15",
+   "pregunta": "En Joel, ¿como qué vendrá el día de Jehová, por el Todopoderoso?",
+   "explicacion": "Se anuncia que ese día está cercano.",
+   "verificar": [
+    {
+     "ref": "1:15",
+     "contiene": [
+      "vendrá como destrucción por el Todopoderoso"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como destrucción",
+    "Como torbellino",
+    "Como relámpago",
+    "Como diluvio"
+   ]
+  },
+  {
+   "id": "JL01-D10",
+   "dif": "dificil",
+   "ref": "Jl 1:16",
+   "pregunta": "En Joel, ¿qué fue arrebatado de la casa de Dios junto con el placer?",
+   "explicacion": "El versículo lo dice en forma de pregunta.",
+   "verificar": [
+    {
+     "ref": "1:16",
+     "contiene": [
+      "la alegría y el placer de la casa de nuestro Dios"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "alegria",
+    "la alegria"
+   ],
+   "mostrar": "La alegría"
+  },
+  {
+   "id": "JL01-D11",
+   "dif": "dificil",
+   "ref": "Jl 1:17",
+   "pregunta": "En Joel, ¿dónde se pudrió el grano?",
+   "explicacion": "El trigo se había secado.",
+   "verificar": [
+    {
+     "ref": "1:17",
+     "contiene": [
+      "El grano se pudrió debajo de los terrones"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Debajo de los terrones",
+    "Dentro de las tinajas",
+    "Encima de las eras",
+    "Junto a los arroyos"
+   ]
+  },
+  {
+   "id": "JL01-D12",
+   "dif": "dificil",
+   "ref": "Jl 1:17",
+   "pregunta": "En Joel, los graneros fueron asolados. ¿Qué otros depósitos fueron destruidos?",
+   "explicacion": "Se nombran justo después de los graneros.",
+   "verificar": [
+    {
+     "ref": "1:17",
+     "contiene": [
+      "los graneros fueron asolados, los alfolíes destruidos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "alfolies",
+    "los alfolies",
+    "alfoli"
+   ],
+   "mostrar": "Los alfolíes"
+  },
+  {
+   "id": "JL01-D13",
+   "dif": "dificil",
+   "ref": "Jl 1:19",
+   "pregunta": "En Joel, ¿qué abrasó la llama, según el que clama a Jehová?",
+   "explicacion": "El fuego alcanzó también los pastos.",
+   "verificar": [
+    {
+     "ref": "1:19",
+     "contiene": [
+      "llama abrasó todos los árboles del campo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los árboles del campo",
+    "Las puertas de la ciudad",
+    "Las tiendas de los pastores",
+    "Las naves del puerto"
+   ]
+  },
+  {
+   "id": "JL01-D14",
+   "dif": "dificil",
+   "ref": "Jl 1:20",
+   "pregunta": "En Joel, ¿qué se secó, por lo que las bestias del campo bramarán a Jehová?",
+   "explicacion": "También el fuego había hecho daño en el desierto.",
+   "verificar": [
+    {
+     "ref": "1:20",
+     "contiene": [
+      "porque se secaron los arroyos de las aguas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los arroyos",
+    "Los pozos",
+    "Los estanques",
+    "Las cisternas"
+   ]
+  }
+ ]
+}

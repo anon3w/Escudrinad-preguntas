@@ -1,0 +1,582 @@
+{
+ "libro": "Lamentaciones",
+ "nivel": "Lamentaciones 5",
+ "titulo": "Acuérdate, oh Jehová",
+ "capitulos": [
+  5
+ ],
+ "preguntas": [
+  {
+   "id": "LM05-F01",
+   "dif": "facil",
+   "ref": "Lm 5:1",
+   "pregunta": "En Lamentaciones, ¿qué pide el pueblo a Jehová que mire y vea?",
+   "explicacion": "También le pide que se acuerde de lo sucedido.",
+   "verificar": [
+    {
+     "ref": "5:1",
+     "contiene": [
+      "Mira, y ve nuestro oprobio"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su oprobio",
+    "Su ofrenda",
+    "Su templo",
+    "Su ejército"
+   ]
+  },
+  {
+   "id": "LM05-F02",
+   "dif": "facil",
+   "ref": "Lm 5:2",
+   "pregunta": "En Lamentaciones, ¿a quiénes ha pasado la heredad del pueblo?",
+   "explicacion": "También perdieron sus casas.",
+   "verificar": [
+    {
+     "ref": "5:2",
+     "contiene": [
+      "Nuestra heredad ha pasado a extraños"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A extraños",
+    "A los levitas",
+    "A sus hijos",
+    "A los pobres"
+   ]
+  },
+  {
+   "id": "LM05-F03",
+   "dif": "facil",
+   "ref": "Lm 5:3",
+   "pregunta": "En Lamentaciones, ¿como qué dice el pueblo que son sus madres?",
+   "explicacion": "El pueblo se describe también como huérfano.",
+   "verificar": [
+    {
+     "ref": "5:3",
+     "contiene": [
+      "Nuestras madres son como viudas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "viudas",
+    "como viudas",
+    "las viudas"
+   ],
+   "mostrar": "Como viudas"
+  },
+  {
+   "id": "LM05-F04",
+   "dif": "facil",
+   "ref": "Lm 5:4",
+   "pregunta": "En Lamentaciones, ¿qué bebe el pueblo por dinero?",
+   "explicacion": "La llaman «nuestra», pero deben pagarla.",
+   "verificar": [
+    {
+     "ref": "5:4",
+     "contiene": [
+      "Nuestra agua bebemos por dinero"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "agua",
+    "el agua",
+    "su agua",
+    "su propia agua"
+   ],
+   "mostrar": "Su agua"
+  },
+  {
+   "id": "LM05-F05",
+   "dif": "facil",
+   "ref": "Lm 5:6",
+   "pregunta": "En Lamentaciones, ¿para qué extendió el pueblo la mano a gente de otras naciones?",
+   "explicacion": "El versículo nombra a dos pueblos.",
+   "verificar": [
+    {
+     "ref": "5:6",
+     "contiene": [
+      "extendimos la mano, para saciarnos de pan"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para saciarse de pan",
+    "Para firmar la paz",
+    "Para comprar caballos",
+    "Para vender sus tierras"
+   ]
+  },
+  {
+   "id": "LM05-F06",
+   "dif": "facil",
+   "ref": "Lm 5:7",
+   "pregunta": "En Lamentaciones, ¿el castigo de quiénes dice llevar el pueblo?",
+   "explicacion": "Aquellos pecaron y ya han muerto.",
+   "verificar": [
+    {
+     "ref": "5:7",
+     "contiene": [
+      "Nuestros padres pecaron, y han muerto; Y nosotros llevamos su castigo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "padres",
+    "sus padres",
+    "de sus padres",
+    "los padres",
+    "de los padres",
+    "nuestros padres",
+    "de nuestros padres"
+   ],
+   "mostrar": "De sus padres"
+  },
+  {
+   "id": "LM05-F07",
+   "dif": "facil",
+   "ref": "Lm 5:8",
+   "pregunta": "En Lamentaciones, ¿quiénes se enseñorearon del pueblo?",
+   "explicacion": "No hubo quien lo librase de su mano.",
+   "verificar": [
+    {
+     "ref": "5:8",
+     "contiene": [
+      "Siervos se enseñorearon de nosotros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Siervos",
+    "Reyes",
+    "Gigantes",
+    "Mercaderes"
+   ]
+  },
+  {
+   "id": "LM05-F08",
+   "dif": "facil",
+   "ref": "Lm 5:13",
+   "pregunta": "En Lamentaciones, ¿a qué llevaron a los jóvenes?",
+   "explicacion": "El versículo habla también de los muchachos.",
+   "verificar": [
+    {
+     "ref": "5:13",
+     "contiene": [
+      "Llevaron a los jóvenes a moler"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A moler",
+    "A segar",
+    "A pelear",
+    "A remar"
+   ]
+  },
+  {
+   "id": "LM05-F09",
+   "dif": "facil",
+   "ref": "Lm 5:14",
+   "pregunta": "En Lamentaciones, ¿qué dejaron los jóvenes?",
+   "explicacion": "El versículo menciona también a los ancianos.",
+   "verificar": [
+    {
+     "ref": "5:14",
+     "contiene": [
+      "Los jóvenes dejaron sus canciones"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sus canciones",
+    "Sus rebaños",
+    "Sus armas",
+    "Sus estudios"
+   ]
+  },
+  {
+   "id": "LM05-F10",
+   "dif": "facil",
+   "ref": "Lm 5:15",
+   "pregunta": "En Lamentaciones, ¿en qué se cambió la danza del pueblo?",
+   "explicacion": "Es una muestra de su tristeza.",
+   "verificar": [
+    {
+     "ref": "5:15",
+     "contiene": [
+      "Nuestra danza se cambió en luto"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "luto",
+    "en luto",
+    "el luto",
+    "duelo",
+    "en duelo"
+   ],
+   "mostrar": "En luto"
+  },
+  {
+   "id": "LM05-F11",
+   "dif": "facil",
+   "ref": "Lm 5:16",
+   "pregunta": "En Lamentaciones, ¿qué cayó de la cabeza del pueblo?",
+   "explicacion": "Después exclaman: «¡Ay ahora de nosotros!».",
+   "verificar": [
+    {
+     "ref": "5:16",
+     "contiene": [
+      "Cayó la corona de nuestra cabeza"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "corona",
+    "la corona",
+    "su corona",
+    "una corona"
+   ],
+   "mostrar": "La corona"
+  },
+  {
+   "id": "LM05-F12",
+   "dif": "facil",
+   "ref": "Lm 5:18",
+   "pregunta": "En Lamentaciones, ¿qué animales andan por el monte que está asolado?",
+   "explicacion": "La escena muestra lo desolado que quedó.",
+   "verificar": [
+    {
+     "ref": "5:18",
+     "contiene": [
+      "Por el monte de Sion que está asolado; Zorras andan por él"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "zorras",
+    "las zorras",
+    "zorros",
+    "los zorros",
+    "zorra"
+   ],
+   "mostrar": "Zorras"
+  },
+  {
+   "id": "LM05-F13",
+   "dif": "facil",
+   "ref": "Lm 5:19",
+   "pregunta": "En Lamentaciones, ¿qué se dice que es de Jehová «de generación en generación»?",
+   "explicacion": "El versículo afirma que Jehová permanecerá para siempre.",
+   "verificar": [
+    {
+     "ref": "5:19",
+     "contiene": [
+      "Tu trono de generación en generación"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su trono",
+    "Su altar",
+    "Su viña",
+    "Su arca"
+   ]
+  },
+  {
+   "id": "LM05-D01",
+   "dif": "dificil",
+   "ref": "Lm 5:5",
+   "pregunta": "En Lamentaciones, ¿qué no hay para el pueblo, que se fatiga y padece persecución?",
+   "explicacion": "Es parte de la queja que presentan a Jehová.",
+   "verificar": [
+    {
+     "ref": "5:5",
+     "contiene": [
+      "Nos fatigamos, y no hay para nosotros reposo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Reposo",
+    "Consejo",
+    "Justicia",
+    "Refugio"
+   ]
+  },
+  {
+   "id": "LM05-D02",
+   "dif": "dificil",
+   "ref": "Lm 5:6",
+   "pregunta": "En Lamentaciones, ¿a quiénes extendió la mano el pueblo? (dos pueblos)",
+   "explicacion": "Buscaban saciar su necesidad.",
+   "verificar": [
+    {
+     "ref": "5:6",
+     "contiene": [
+      "Al egipcio y al asirio extendimos la mano"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "egipcio asirio",
+    "egipcio y asirio",
+    "al egipcio y al asirio",
+    "el egipcio y el asirio",
+    "egipcios asirios",
+    "egipcios y asirios",
+    "los egipcios y los asirios",
+    "a los egipcios y a los asirios",
+    "egipto asiria",
+    "egipto y asiria",
+    "a egipto y a asiria"
+   ],
+   "mostrar": "Al egipcio y al asirio",
+   "conjunto": true
+  },
+  {
+   "id": "LM05-D03",
+   "dif": "dificil",
+   "ref": "Lm 5:9",
+   "pregunta": "En Lamentaciones, ¿ante qué traía el pueblo su alimento con peligro de la vida?",
+   "explicacion": "Conseguir alimento era arriesgado.",
+   "verificar": [
+    {
+     "ref": "5:9",
+     "contiene": [
+      "Con peligro de nuestras vidas traíamos nuestro pan Ante la espada del desierto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ante la espada del desierto",
+    "Ante las fieras del monte",
+    "Ante las aguas del río",
+    "Ante el fuego de la ciudad"
+   ]
+  },
+  {
+   "id": "LM05-D04",
+   "dif": "dificil",
+   "ref": "Lm 5:10",
+   "pregunta": "En Lamentaciones, ¿como qué se ennegreció la piel del pueblo a causa del ardor del hambre?",
+   "explicacion": "También conseguían su pan con peligro.",
+   "verificar": [
+    {
+     "ref": "5:10",
+     "contiene": [
+      "Nuestra piel se ennegreció como un horno"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como un horno",
+    "Como un cuervo",
+    "Como un carbón",
+    "Como un cilicio"
+   ]
+  },
+  {
+   "id": "LM05-D05",
+   "dif": "dificil",
+   "ref": "Lm 5:13",
+   "pregunta": "En Lamentaciones, ¿bajo el peso de qué desfallecieron los muchachos?",
+   "explicacion": "El versículo habla también del trabajo de los jóvenes.",
+   "verificar": [
+    {
+     "ref": "5:13",
+     "contiene": [
+      "los muchachos desfallecieron bajo el peso de la leña"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De la leña",
+    "De las piedras",
+    "De los ladrillos",
+    "De las cadenas"
+   ]
+  },
+  {
+   "id": "LM05-D06",
+   "dif": "dificil",
+   "ref": "Lm 5:14",
+   "pregunta": "En Lamentaciones, ¿dónde no se ven más los ancianos?",
+   "explicacion": "El versículo habla a continuación de los jóvenes.",
+   "verificar": [
+    {
+     "ref": "5:14",
+     "contiene": [
+      "Los ancianos no se ven más en la puerta"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En la puerta",
+    "En el mercado",
+    "En el templo",
+    "En la viña"
+   ]
+  },
+  {
+   "id": "LM05-D07",
+   "dif": "dificil",
+   "ref": "Lm 5:15",
+   "pregunta": "En Lamentaciones, ¿qué cesó del corazón del pueblo?",
+   "explicacion": "También cambió su danza.",
+   "verificar": [
+    {
+     "ref": "5:15",
+     "contiene": [
+      "Cesó el gozo de nuestro corazón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "gozo",
+    "el gozo",
+    "su gozo",
+    "alegria",
+    "la alegria"
+   ],
+   "mostrar": "El gozo"
+  },
+  {
+   "id": "LM05-D08",
+   "dif": "dificil",
+   "ref": "Lm 5:16",
+   "pregunta": "En Lamentaciones, ¿por qué exclama el pueblo «¡Ay ahora de nosotros!»?",
+   "explicacion": "Reconocen su propia culpa.",
+   "verificar": [
+    {
+     "ref": "5:16",
+     "contiene": [
+      "¡Ay ahora de nosotros! porque pecamos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque pecaron",
+    "Porque huyeron",
+    "Porque callaron",
+    "Porque dudaron"
+   ]
+  },
+  {
+   "id": "LM05-D09",
+   "dif": "dificil",
+   "ref": "Lm 5:17",
+   "pregunta": "En Lamentaciones, ¿qué se le entenebreció al pueblo cuando fue entristecido su corazón?",
+   "explicacion": "El pueblo explica enseguida la causa.",
+   "verificar": [
+    {
+     "ref": "5:17",
+     "contiene": [
+      "Por esto se entenebrecieron nuestros ojos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ojos",
+    "los ojos",
+    "sus ojos"
+   ],
+   "mostrar": "Los ojos"
+  },
+  {
+   "id": "LM05-D10",
+   "dif": "dificil",
+   "ref": "Lm 5:17-18",
+   "pregunta": "En Lamentaciones, ¿por qué lugar fue entristecido el corazón del pueblo?",
+   "explicacion": "El lugar está asolado.",
+   "verificar": [
+    {
+     "ref": "5:17-18",
+     "contiene": [
+      "Por esto fue entristecido nuestro corazón",
+      "Por el monte de Sion que está asolado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por el monte de Sion",
+    "Por el valle de Jezreel",
+    "Por el río Jordán",
+    "Por el camino de Egipto"
+   ]
+  },
+  {
+   "id": "LM05-D11",
+   "dif": "dificil",
+   "ref": "Lm 5:20",
+   "pregunta": "En Lamentaciones, ¿qué pregunta el pueblo a Jehová?",
+   "explicacion": "También pregunta por qué los olvida.",
+   "verificar": [
+    {
+     "ref": "5:20",
+     "contiene": [
+      "Y nos abandonas tan largo tiempo?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por qué los abandona tan largo tiempo",
+    "Por qué escogió a otra nación",
+    "Por qué callan sus profetas",
+    "Por qué se demora la lluvia"
+   ]
+  },
+  {
+   "id": "LM05-D12",
+   "dif": "dificil",
+   "ref": "Lm 5:21",
+   "pregunta": "En Lamentaciones, ¿qué pide el pueblo a Jehová que renueve como al principio?",
+   "explicacion": "Le pide también que los vuelva a él.",
+   "verificar": [
+    {
+     "ref": "5:21",
+     "contiene": [
+      "Renueva nuestros días como al principio"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sus días",
+    "Sus muros",
+    "Sus fiestas",
+    "Sus fuerzas"
+   ]
+  }
+ ]
+}
