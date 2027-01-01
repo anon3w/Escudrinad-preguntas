@@ -1,0 +1,419 @@
+{
+ "libro": "1 Crónicas",
+ "nivel": "1 Crónicas 1",
+ "titulo": "De Adán a los jefes de Edom",
+ "capitulos": [
+  1
+ ],
+ "preguntas": [
+  {
+   "id": "1CR01-F01",
+   "dif": "facil",
+   "ref": "1 Cr 1:10",
+   "pregunta": "¿Qué llegó a ser Nimrod, según 1 Crónicas?",
+   "explicacion": "Era descendiente de Cam.",
+   "verificar": [
+    {
+     "ref": "1:10",
+     "contiene": [
+      "Nimrod; éste llegó a ser poderoso en la tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Poderoso en la tierra",
+    "Rey en Edom",
+    "Príncipe de Madián",
+    "Sacerdote de Canaán"
+   ]
+  },
+  {
+   "id": "1CR01-F02",
+   "dif": "facil",
+   "ref": "1 Cr 1:19",
+   "pregunta": "¿Qué sucedió en los días de Peleg, según la genealogía?",
+   "explicacion": "Por eso le pusieron ese nombre.",
+   "verificar": [
+    {
+     "ref": "1:19",
+     "contiene": [
+      "por cuanto en sus días fue dividida la tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Fue dividida la tierra",
+    "Hubo hambre en la tierra",
+    "Vino el diluvio",
+    "Comenzaron los reyes de Edom"
+   ]
+  },
+  {
+   "id": "1CR01-F03",
+   "dif": "facil",
+   "ref": "1 Cr 1:24-27",
+   "pregunta": "¿De qué hijo de Noé procede la línea que llega hasta Abraham?",
+   "explicacion": "La lista recorre diez nombres.",
+   "verificar": [
+    {
+     "ref": "1:24",
+     "contiene": [
+      "Sem, Arfaxad, Sela"
+     ]
+    },
+    {
+     "ref": "1:27",
+     "contiene": [
+      "y Abram, el cual es Abraham"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sem",
+    "de sem"
+   ],
+   "mostrar": "Sem"
+  },
+  {
+   "id": "1CR01-F04",
+   "dif": "facil",
+   "ref": "1 Cr 1:27",
+   "pregunta": "¿Con qué otro nombre aparece Abraham en la genealogía?",
+   "explicacion": "El texto aclara que es la misma persona.",
+   "verificar": [
+    {
+     "ref": "1:27",
+     "contiene": [
+      "y Abram, el cual es Abraham"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "abram"
+   ],
+   "mostrar": "Abram"
+  },
+  {
+   "id": "1CR01-F05",
+   "dif": "facil",
+   "ref": "1 Cr 1:28",
+   "pregunta": "¿Qué dos hijos de Abraham se nombran antes que los de Cetura?",
+   "explicacion": "De los dos se dan después descendientes.",
+   "verificar": [
+    {
+     "ref": "1:28",
+     "contiene": [
+      "Los hijos de Abraham: Isaac e Ismael"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "isaac ismael",
+    "isaac e ismael",
+    "ismael e isaac",
+    "ismael y isaac"
+   ],
+   "mostrar": "Isaac e Ismael",
+   "conjunto": true
+  },
+  {
+   "id": "1CR01-F06",
+   "dif": "facil",
+   "ref": "1 Cr 1:32",
+   "pregunta": "¿Cómo llama 1 Crónicas a Cetura en relación con Abraham?",
+   "explicacion": "Le dio seis hijos.",
+   "verificar": [
+    {
+     "ref": "1:32",
+     "contiene": [
+      "Y Cetura, concubina de Abraham"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su concubina",
+    "Su hermana",
+    "Su nuera",
+    "Su nodriza"
+   ]
+  },
+  {
+   "id": "1CR01-F07",
+   "dif": "facil",
+   "ref": "1 Cr 1:34",
+   "pregunta": "¿Quién fue hijo de Isaac, además de Esaú?",
+   "explicacion": "Los dos se nombran juntos.",
+   "verificar": [
+    {
+     "ref": "1:34",
+     "contiene": [
+      "los hijos de Isaac fueron Esaú e Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Israel",
+    "Madián",
+    "Nebaiot",
+    "Elifaz"
+   ]
+  },
+  {
+   "id": "1CR01-F08",
+   "dif": "facil",
+   "ref": "1 Cr 1:43",
+   "pregunta": "¿Qué pueblo no tenía todavía rey cuando ya reinaban reyes en Edom?",
+   "explicacion": "El texto da luego los nombres de aquellos reyes de Edom.",
+   "verificar": [
+    {
+     "ref": "1:43",
+     "contiene": [
+      "antes que reinase rey sobre los hijos de Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los hijos de Israel",
+    "Los hijos de Het",
+    "Los hijos de Ismael",
+    "Los hijos de Madián"
+   ]
+  },
+  {
+   "id": "1CR01-F09",
+   "dif": "facil",
+   "ref": "1 Cr 1:48",
+   "pregunta": "¿Junto a qué río estaba Rehobot, el lugar del rey Saúl de Edom?",
+   "explicacion": "Este Saúl reinó en Edom después de Samla.",
+   "verificar": [
+    {
+     "ref": "1:48",
+     "contiene": [
+      "Saúl de Rehobot, que está junto al Eufrates"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "eufrates",
+    "el eufrates",
+    "rio eufrates",
+    "el rio eufrates",
+    "al eufrates"
+   ],
+   "mostrar": "El Eufrates"
+  },
+  {
+   "id": "1CR01-F10",
+   "dif": "facil",
+   "ref": "1 Cr 1:51",
+   "pregunta": "¿Quiénes sucedieron en Edom tras la muerte del último rey nombrado, Hadad?",
+   "explicacion": "Se dan once nombres.",
+   "verificar": [
+    {
+     "ref": "1:51",
+     "contiene": [
+      "Muerto Hadad, sucedieron en Edom los jefes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los jefes",
+    "Los jueces",
+    "Los sacerdotes",
+    "Los profetas"
+   ]
+  },
+  {
+   "id": "1CR01-D01",
+   "dif": "dificil",
+   "ref": "1 Cr 1:10",
+   "pregunta": "¿Qué hijo de Cam engendró a Nimrod?",
+   "explicacion": "Cam tuvo cuatro hijos.",
+   "verificar": [
+    {
+     "ref": "1:10",
+     "contiene": [
+      "Cus engendró a Nimrod"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cus"
+   ],
+   "mostrar": "Cus"
+  },
+  {
+   "id": "1CR01-D02",
+   "dif": "dificil",
+   "ref": "1 Cr 1:11-12",
+   "pregunta": "¿Qué pueblo salió de los descendientes de Mizraim, además de los caftoreos?",
+   "explicacion": "Mizraim era hijo de Cam.",
+   "verificar": [
+    {
+     "ref": "1:11",
+     "contiene": [
+      "Mizraim engendró a Ludim"
+     ]
+    },
+    {
+     "ref": "1:12",
+     "contiene": [
+      "de éstos salieron los filisteos y los caftoreos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los filisteos",
+    "Los jebuseos",
+    "Los amorreos",
+    "Los heveos"
+   ]
+  },
+  {
+   "id": "1CR01-D03",
+   "dif": "dificil",
+   "ref": "1 Cr 1:19",
+   "pregunta": "¿Quién fue el padre de Peleg y Joctán?",
+   "explicacion": "Era hijo de Sela.",
+   "verificar": [
+    {
+     "ref": "1:19",
+     "contiene": [
+      "Y a Heber nacieron dos hijos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "heber"
+   ],
+   "mostrar": "Heber"
+  },
+  {
+   "id": "1CR01-D04",
+   "dif": "dificil",
+   "ref": "1 Cr 1:33",
+   "pregunta": "¿Qué hijo de Abraham y Cetura fue padre de Efa, Efer, Hanoc, Abida y Elda?",
+   "explicacion": "El texto los cuenta entre la descendencia de Cetura.",
+   "verificar": [
+    {
+     "ref": "1:33",
+     "contiene": [
+      "Los hijos de Madián: Efa, Efer, Hanoc, Abida y Elda"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Madián",
+    "Jocsán",
+    "Zimram",
+    "Súa"
+   ]
+  },
+  {
+   "id": "1CR01-D05",
+   "dif": "dificil",
+   "ref": "1 Cr 1:36",
+   "pregunta": "¿De qué hijo de Esaú fue hijo Amalec?",
+   "explicacion": "Entre sus hermanos estaban Temán y Omar.",
+   "verificar": [
+    {
+     "ref": "1:36",
+     "contiene": [
+      "Los hijos de Elifaz: Temán, Omar, Zefo, Gatam, Cenaz, Timna y Amalec"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Elifaz",
+    "Reuel",
+    "Jeús",
+    "Coré"
+   ]
+  },
+  {
+   "id": "1CR01-D06",
+   "dif": "dificil",
+   "ref": "1 Cr 1:39",
+   "pregunta": "¿De quién fue hermana la mujer llamada Timna?",
+   "explicacion": "Él era uno de los hijos de Seir.",
+   "verificar": [
+    {
+     "ref": "1:39",
+     "contiene": [
+      "y Timna fue hermana de Lotán"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lotán",
+    "Reuel",
+    "Jocsán",
+    "Jobab"
+   ]
+  },
+  {
+   "id": "1CR01-D07",
+   "dif": "dificil",
+   "ref": "1 Cr 1:46",
+   "pregunta": "¿En qué campo derrotó a Madián el rey Hadad hijo de Bedad?",
+   "explicacion": "Reinaba en Edom después de Husam.",
+   "verificar": [
+    {
+     "ref": "1:46",
+     "contiene": [
+      "el que derrotó a Madián en el campo de Moab"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "moab",
+    "de moab",
+    "el de moab",
+    "campo de moab",
+    "en el campo de moab",
+    "el campo de moab",
+    "en moab"
+   ],
+   "mostrar": "En el campo de Moab"
+  },
+  {
+   "id": "1CR01-D08",
+   "dif": "dificil",
+   "ref": "1 Cr 1:50",
+   "pregunta": "¿Cómo se llamaba la mujer de Hadad, el rey de Edom cuya ciudad fue Pai?",
+   "explicacion": "Se nombran también su madre y Mezaab.",
+   "verificar": [
+    {
+     "ref": "1:50",
+     "contiene": [
+      "el nombre de su mujer, Mehetabel hija de Matred"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Mehetabel",
+    "Matred",
+    "Aholibama",
+    "Cetura"
+   ]
+  }
+ ]
+}

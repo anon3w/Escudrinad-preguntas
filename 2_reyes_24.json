@@ -1,0 +1,753 @@
+{
+ "libro": "2 Reyes",
+ "nivel": "2 Reyes 24",
+ "titulo": "Los cautivos de Jerusalén",
+ "capitulos": [
+  24
+ ],
+ "preguntas": [
+  {
+   "id": "2R24-F01",
+   "dif": "facil",
+   "ref": "2 R 24:1",
+   "pregunta": "¿Qué rey de Babilonia subió en campaña en tiempos de Joacim?",
+   "explicacion": "Joacim se convirtió en su siervo.",
+   "verificar": [
+    {
+     "ref": "24:1",
+     "contiene": [
+      "subió en campaña Nabucodonosor rey de Babilonia"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "nabucodonosor",
+    "el rey nabucodonosor"
+   ],
+   "mostrar": "Nabucodonosor"
+  },
+  {
+   "id": "2R24-F02",
+   "dif": "facil",
+   "ref": "2 R 24:1",
+   "pregunta": "¿Qué hizo Joacim después de haber sido siervo del rey de Babilonia?",
+   "explicacion": "Dejó de estarle sometido.",
+   "verificar": [
+    {
+     "ref": "24:1",
+     "contiene": [
+      "pero luego volvió y se rebeló contra él"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se rebeló contra él",
+    "Huyó a la tierra de Egipto",
+    "Le entregó a su hijo",
+    "Le edificó un palacio"
+   ]
+  },
+  {
+   "id": "2R24-F03",
+   "dif": "facil",
+   "ref": "2 R 24:2",
+   "pregunta": "¿Quién envió contra Joacim tropas de varios pueblos?",
+   "explicacion": "Se cumplía lo que había hablado por los profetas.",
+   "verificar": [
+    {
+     "ref": "24:2",
+     "contiene": [
+      "Pero Jehová envió contra Joacim tropas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jehova",
+    "dios",
+    "jehova dios",
+    "el senor"
+   ],
+   "mostrar": "Jehová"
+  },
+  {
+   "id": "2R24-F04",
+   "dif": "facil",
+   "ref": "2 R 24:3",
+   "pregunta": "¿Por los pecados de qué rey vino la destrucción contra Judá, según el texto?",
+   "explicacion": "También cuenta todo lo que él hizo.",
+   "verificar": [
+    {
+     "ref": "24:3",
+     "contiene": [
+      "por los pecados de Manasés"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Manasés",
+    "Salomón",
+    "Acaz",
+    "Roboam"
+   ]
+  },
+  {
+   "id": "2R24-F05",
+   "dif": "facil",
+   "ref": "2 R 24:6",
+   "pregunta": "¿Qué hijo de Joacim reinó en su lugar?",
+   "explicacion": "Subió al trono al morir su padre.",
+   "verificar": [
+    {
+     "ref": "24:6",
+     "contiene": [
+      "reinó en su lugar Joaquín su hijo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "joaquin",
+    "el rey joaquin"
+   ],
+   "mostrar": "Joaquín"
+  },
+  {
+   "id": "2R24-F06",
+   "dif": "facil",
+   "ref": "2 R 24:7",
+   "pregunta": "¿El rey de qué país no volvió a salir nunca más de su tierra?",
+   "explicacion": "El rey de Babilonia le había quitado lo que era suyo.",
+   "verificar": [
+    {
+     "ref": "24:7",
+     "contiene": [
+      "nunca más el rey de Egipto salió de su tierra"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "egipto",
+    "de egipto",
+    "el de egipto",
+    "el rey de egipto"
+   ],
+   "mostrar": "Egipto"
+  },
+  {
+   "id": "2R24-F07",
+   "dif": "facil",
+   "ref": "2 R 24:8",
+   "pregunta": "¿Cuánto tiempo reinó Joaquín en Jerusalén?",
+   "explicacion": "Fue un reinado muy breve.",
+   "verificar": [
+    {
+     "ref": "24:8",
+     "contiene": [
+      "y reinó en Jerusalén tres meses"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tres meses",
+    "Siete días",
+    "Dos años",
+    "Diez años"
+   ]
+  },
+  {
+   "id": "2R24-F08",
+   "dif": "facil",
+   "ref": "2 R 24:9",
+   "pregunta": "¿Cómo se comportó Joaquín como rey ante los ojos de Jehová?",
+   "explicacion": "El hijo siguió los pasos de quien reinó antes que él.",
+   "verificar": [
+    {
+     "ref": "24:9",
+     "contiene": [
+      "hizo lo malo ante los ojos de Jehová, conforme a todas las cosas que había hecho su padre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hizo lo malo, como su padre",
+    "Hizo lo recto, como David",
+    "Hizo lo malo, como Jeroboam",
+    "Hizo lo recto, como Josías"
+   ]
+  },
+  {
+   "id": "2R24-F09",
+   "dif": "facil",
+   "ref": "2 R 24:12",
+   "pregunta": "¿Qué hizo Joaquín cuando el rey de Babilonia vino contra Jerusalén?",
+   "explicacion": "El rey de Babilonia lo prendió.",
+   "verificar": [
+    {
+     "ref": "24:12",
+     "contiene": [
+      "Entonces salió Joaquín rey de Judá al rey de Babilonia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Salió a él con los suyos",
+    "Huyó de noche al desierto",
+    "Pidió tropas al rey de Siria",
+    "Se encerró en el templo"
+   ]
+  },
+  {
+   "id": "2R24-F10",
+   "dif": "facil",
+   "ref": "2 R 24:13",
+   "pregunta": "¿Qué sacó de Jerusalén el rey de Babilonia, además de los tesoros de la casa de Jehová?",
+   "explicacion": "Se quedó con las riquezas del templo y del palacio.",
+   "verificar": [
+    {
+     "ref": "24:13",
+     "contiene": [
+      "y los tesoros de la casa real"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los tesoros de la casa real",
+    "El arca del pacto",
+    "Las tablas de la ley",
+    "Los huesos de los reyes"
+   ]
+  },
+  {
+   "id": "2R24-F11",
+   "dif": "facil",
+   "ref": "2 R 24:13",
+   "pregunta": "¿Qué hizo el rey de Babilonia con los utensilios de oro de la casa de Jehová?",
+   "explicacion": "Ocurrió como Jehová había dicho.",
+   "verificar": [
+    {
+     "ref": "24:13",
+     "contiene": [
+      "rompió en pedazos todos los utensilios de oro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los rompió en pedazos",
+    "Los repartió a sus siervos",
+    "Los devolvió a los sacerdotes",
+    "Los enterró en el campo"
+   ]
+  },
+  {
+   "id": "2R24-F12",
+   "dif": "facil",
+   "ref": "2 R 24:13",
+   "pregunta": "¿Qué rey de Israel había hecho los utensilios de oro de la casa de Jehová?",
+   "explicacion": "Seguían en el templo en tiempos de Joaquín.",
+   "verificar": [
+    {
+     "ref": "24:13",
+     "contiene": [
+      "todos los utensilios de oro que había hecho Salomón rey de Israel"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "salomon",
+    "el rey salomon"
+   ],
+   "mostrar": "Salomón"
+  },
+  {
+   "id": "2R24-F13",
+   "dif": "facil",
+   "ref": "2 R 24:14",
+   "pregunta": "¿Quiénes fueron los únicos que quedaron cuando llevaron en cautiverio a toda Jerusalén?",
+   "explicacion": "También se llevaron a los artesanos y herreros.",
+   "verificar": [
+    {
+     "ref": "24:14",
+     "contiene": [
+      "no quedó nadie, excepto los pobres del pueblo de la tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los pobres del pueblo",
+    "Los sacerdotes del templo",
+    "Los ancianos de la ciudad",
+    "Los príncipes de Judá"
+   ]
+  },
+  {
+   "id": "2R24-F14",
+   "dif": "facil",
+   "ref": "2 R 24:17",
+   "pregunta": "¿Qué nombre le puso el rey de Babilonia a Matanías al hacerlo rey?",
+   "explicacion": "Ocupó el trono en lugar de Joaquín.",
+   "verificar": [
+    {
+     "ref": "24:17",
+     "contiene": [
+      "a Matanías su tío, y le cambió el nombre por el de Sedequías"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sedequias"
+   ],
+   "mostrar": "Sedequías"
+  },
+  {
+   "id": "2R24-F15",
+   "dif": "facil",
+   "ref": "2 R 24:18",
+   "pregunta": "¿Cuántos años reinó Sedequías en Jerusalén?",
+   "explicacion": "Comenzó siendo todavía joven.",
+   "verificar": [
+    {
+     "ref": "24:18",
+     "contiene": [
+      "y reinó en Jerusalén once años"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "once",
+    "11",
+    "once anos",
+    "11 anos"
+   ],
+   "mostrar": "Once años"
+  },
+  {
+   "id": "2R24-F16",
+   "dif": "facil",
+   "ref": "2 R 24:20",
+   "pregunta": "¿Contra quién se rebeló Sedequías?",
+   "explicacion": "Se levantó contra quien lo había puesto en el trono.",
+   "verificar": [
+    {
+     "ref": "24:20",
+     "contiene": [
+      "Sedequías se rebeló contra el rey de Babilonia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El rey de Babilonia",
+    "El rey de Egipto",
+    "El rey de Siria",
+    "El rey de Moab"
+   ]
+  },
+  {
+   "id": "2R24-D01",
+   "dif": "dificil",
+   "ref": "2 R 24:1",
+   "pregunta": "¿Cuántos años fue Joacim siervo del rey de Babilonia?",
+   "explicacion": "Después cambió de actitud.",
+   "verificar": [
+    {
+     "ref": "24:1",
+     "contiene": [
+      "Joacim vino a ser su siervo por tres años"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tres",
+    "3",
+    "tres anos",
+    "3 anos"
+   ],
+   "mostrar": "Tres años"
+  },
+  {
+   "id": "2R24-D02",
+   "dif": "dificil",
+   "ref": "2 R 24:2",
+   "pregunta": "Además de caldeos y sirios, ¿de qué otros dos pueblos eran las tropas enviadas contra Joacim?",
+   "explicacion": "Fueron enviadas para destruir a Judá.",
+   "verificar": [
+    {
+     "ref": "24:2",
+     "contiene": [
+      "tropas de moabitas y tropas de amonitas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "moabitas amonitas",
+    "moabitas y amonitas",
+    "los moabitas y los amonitas",
+    "los moabitas y amonitas",
+    "moab amon",
+    "moab y amon"
+   ],
+   "mostrar": "Moabitas y amonitas",
+   "conjunto": true
+  },
+  {
+   "id": "2R24-D03",
+   "dif": "dificil",
+   "ref": "2 R 24:4",
+   "pregunta": "¿De qué se había llenado Jerusalén, cosa que Jehová no quiso perdonar?",
+   "explicacion": "El texto recuerda a quienes murieron sin culpa.",
+   "verificar": [
+    {
+     "ref": "24:4",
+     "contiene": [
+      "llenó a Jerusalén de sangre inocente; Jehová, por tanto, no quiso perdonar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De sangre inocente",
+    "De plata y oro",
+    "De altares a Baal",
+    "De carros y caballos"
+   ]
+  },
+  {
+   "id": "2R24-D04",
+   "dif": "dificil",
+   "ref": "2 R 24:7",
+   "pregunta": "¿Hasta qué río llegaba el territorio que el rey de Babilonia le tomó a otro rey?",
+   "explicacion": "Le tomó todo lo que era suyo.",
+   "verificar": [
+    {
+     "ref": "24:7",
+     "contiene": [
+      "hasta el río Eufrates"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "eufrates",
+    "el eufrates",
+    "rio eufrates",
+    "el rio eufrates",
+    "hasta el eufrates",
+    "hasta el rio eufrates"
+   ],
+   "mostrar": "El río Eufrates"
+  },
+  {
+   "id": "2R24-D05",
+   "dif": "dificil",
+   "ref": "2 R 24:8",
+   "pregunta": "¿Qué edad tenía Joaquín cuando comenzó a reinar?",
+   "explicacion": "Su madre era de Jerusalén.",
+   "verificar": [
+    {
+     "ref": "24:8",
+     "contiene": [
+      "De dieciocho años era Joaquín cuando comenzó a reinar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Dieciocho años",
+    "Veinticinco años",
+    "Doce años",
+    "Treinta años"
+   ]
+  },
+  {
+   "id": "2R24-D06",
+   "dif": "dificil",
+   "ref": "2 R 24:8",
+   "pregunta": "¿Cómo se llamaba la madre del rey Joaquín?",
+   "explicacion": "También fue llevada a Babilonia.",
+   "verificar": [
+    {
+     "ref": "24:8",
+     "contiene": [
+      "El nombre de su madre fue Nehusta"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Nehusta",
+    "Hamutal",
+    "Mesulemet",
+    "Jedida"
+   ]
+  },
+  {
+   "id": "2R24-D07",
+   "dif": "dificil",
+   "ref": "2 R 24:8",
+   "pregunta": "¿Quién era el abuelo materno del rey Joaquín?",
+   "explicacion": "Era de Jerusalén.",
+   "verificar": [
+    {
+     "ref": "24:8",
+     "contiene": [
+      "hija de Elnatán, de Jerusalén"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Elnatán",
+    "Jeremías",
+    "Safán",
+    "Hilcías"
+   ]
+  },
+  {
+   "id": "2R24-D08",
+   "dif": "dificil",
+   "ref": "2 R 24:11",
+   "pregunta": "¿Cómo estaba Jerusalén cuando llegó en persona el rey de Babilonia?",
+   "explicacion": "Sus siervos habían subido antes que él.",
+   "verificar": [
+    {
+     "ref": "24:11",
+     "contiene": [
+      "cuando sus siervos la tenían sitiada"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sitiada ya por sus siervos",
+    "Incendiada ya por los caldeos",
+    "Abandonada por sus habitantes",
+    "Defendida por los egipcios"
+   ]
+  },
+  {
+   "id": "2R24-D09",
+   "dif": "dificil",
+   "ref": "2 R 24:12",
+   "pregunta": "¿Qué familiar de Joaquín estaba con él cuando lo prendió el rey de Babilonia?",
+   "explicacion": "Iban también siervos, príncipes y oficiales.",
+   "verificar": [
+    {
+     "ref": "24:12",
+     "contiene": [
+      "él y su madre, sus siervos, sus príncipes y sus oficiales"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "su madre",
+    "madre",
+    "la madre",
+    "nehusta",
+    "la madre del rey"
+   ],
+   "mostrar": "Su madre"
+  },
+  {
+   "id": "2R24-D10",
+   "dif": "dificil",
+   "ref": "2 R 24:12",
+   "pregunta": "¿En qué año del reinado del rey de Babilonia fue apresado Joaquín?",
+   "explicacion": "La fecha se cuenta por el reinado del vencedor.",
+   "verificar": [
+    {
+     "ref": "24:12",
+     "contiene": [
+      "lo prendió el rey de Babilonia en el octavo año de su reinado"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "octavo",
+    "el octavo",
+    "en el octavo",
+    "octavo ano",
+    "el octavo ano",
+    "en el octavo ano",
+    "8",
+    "ocho",
+    "ano ocho",
+    "el ano ocho",
+    "ano 8"
+   ],
+   "mostrar": "En el octavo año"
+  },
+  {
+   "id": "2R24-D11",
+   "dif": "dificil",
+   "ref": "2 R 24:14",
+   "pregunta": "¿Hasta cuántos cautivos llevó el rey de Babilonia, contando a los príncipes y los hombres valientes?",
+   "explicacion": "La cifra acompaña al relato del cautiverio de toda Jerusalén.",
+   "verificar": [
+    {
+     "ref": "24:14",
+     "contiene": [
+      "a todos los hombres valientes, hasta diez mil cautivos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Diez mil",
+    "Veinte mil",
+    "Cinco mil",
+    "Cuarenta mil"
+   ]
+  },
+  {
+   "id": "2R24-D12",
+   "dif": "dificil",
+   "ref": "2 R 24:16",
+   "pregunta": "¿Cuántos hombres de guerra llevó cautivos el rey de Babilonia?",
+   "explicacion": "El texto da esta cifra aparte.",
+   "verificar": [
+    {
+     "ref": "24:16",
+     "contiene": [
+      "todos los hombres de guerra, que fueron siete mil"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "siete mil",
+    "7000",
+    "7 mil"
+   ],
+   "mostrar": "Siete mil"
+  },
+  {
+   "id": "2R24-D13",
+   "dif": "dificil",
+   "ref": "2 R 24:16",
+   "pregunta": "¿Cuántos artesanos y herreros fueron llevados cautivos?",
+   "explicacion": "No solo se llevaron a los guerreros.",
+   "verificar": [
+    {
+     "ref": "24:16",
+     "contiene": [
+      "a los artesanos y herreros, que fueron mil"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "mil",
+    "1000",
+    "un mil",
+    "unos mil"
+   ],
+   "mostrar": "Mil"
+  },
+  {
+   "id": "2R24-D14",
+   "dif": "dificil",
+   "ref": "2 R 24:17",
+   "pregunta": "¿Qué parentesco tenía Matanías con Joaquín?",
+   "explicacion": "El rey de Babilonia lo puso en su lugar.",
+   "verificar": [
+    {
+     "ref": "24:17",
+     "contiene": [
+      "en lugar de Joaquín a Matanías su tío"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Era su tío",
+    "Era su hermano",
+    "Era su hijo",
+    "Era su suegro"
+   ]
+  },
+  {
+   "id": "2R24-D15",
+   "dif": "dificil",
+   "ref": "2 R 24:18",
+   "pregunta": "¿Qué edad tenía Sedequías cuando comenzó a reinar?",
+   "explicacion": "Su madre se llamaba Hamutal.",
+   "verificar": [
+    {
+     "ref": "24:18",
+     "contiene": [
+      "De veintiún años era Sedequías cuando comenzó a reinar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Veintiún años",
+    "Dieciséis años",
+    "Treinta y dos años",
+    "Cuarenta años"
+   ]
+  },
+  {
+   "id": "2R24-D16",
+   "dif": "dificil",
+   "ref": "2 R 24:19",
+   "pregunta": "¿A qué rey se compara a Sedequías por hacer lo malo?",
+   "explicacion": "Obró conforme a todo lo que aquel había hecho.",
+   "verificar": [
+    {
+     "ref": "24:19",
+     "contiene": [
+      "conforme a todo lo que había hecho Joacim"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Joacim",
+    "Manasés",
+    "Amón",
+    "Acab"
+   ]
+  },
+  {
+   "id": "2R24-D17",
+   "dif": "dificil",
+   "ref": "2 R 24:20",
+   "pregunta": "¿De dónde echó Jehová a Jerusalén y a Judá en su ira?",
+   "explicacion": "Su ira vino contra la ciudad y contra el reino.",
+   "verificar": [
+    {
+     "ref": "24:20",
+     "contiene": [
+      "hasta que los echó de su presencia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De su presencia",
+    "De su heredad",
+    "De su santo monte",
+    "De su pacto"
+   ]
+  }
+ ]
+}

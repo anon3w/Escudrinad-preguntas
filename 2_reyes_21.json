@@ -1,0 +1,836 @@
+{
+ "libro": "2 Reyes",
+ "nivel": "2 Reyes 21",
+ "titulo": "Reyes que hicieron lo malo",
+ "capitulos": [
+  21
+ ],
+ "preguntas": [
+  {
+   "id": "2R21-F01",
+   "dif": "facil",
+   "ref": "2 R 21:1",
+   "pregunta": "¿Qué edad tenía Manasés cuando comenzó a reinar?",
+   "explicacion": "Empezó muy joven su largo reinado.",
+   "verificar": [
+    {
+     "ref": "21:1",
+     "contiene": [
+      "De doce años era Manasés cuando comenzó a reinar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Doce años",
+    "Ocho años",
+    "Veintidós años",
+    "Dieciséis años"
+   ]
+  },
+  {
+   "id": "2R21-F02",
+   "dif": "facil",
+   "ref": "2 R 21:1",
+   "pregunta": "¿Cuántos años reinó Manasés en Jerusalén?",
+   "explicacion": "Su madre también se menciona al presentarlo.",
+   "verificar": [
+    {
+     "ref": "21:1",
+     "contiene": [
+      "reinó en Jerusalén cincuenta y cinco años"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "55",
+    "cincuenta y cinco",
+    "cincuenta y cinco anos",
+    "55 anos"
+   ],
+   "mostrar": "Cincuenta y cinco años"
+  },
+  {
+   "id": "2R21-F03",
+   "dif": "facil",
+   "ref": "2 R 21:3",
+   "pregunta": "¿Qué rey había derribado los lugares altos que Manasés volvió a edificar?",
+   "explicacion": "Era el padre de Manasés.",
+   "verificar": [
+    {
+     "ref": "21:3",
+     "contiene": [
+      "los lugares altos que Ezequías su padre había derribado"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ezequias",
+    "el rey ezequias",
+    "su padre ezequias",
+    "ezequias su padre"
+   ],
+   "mostrar": "Ezequías"
+  },
+  {
+   "id": "2R21-F04",
+   "dif": "facil",
+   "ref": "2 R 21:3",
+   "pregunta": "¿A qué dios levantó altares Manasés?",
+   "explicacion": "Es uno de los cultos que practicó este rey.",
+   "verificar": [
+    {
+     "ref": "21:3",
+     "contiene": [
+      "levantó altares a Baal"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A Baal",
+    "A Dagón",
+    "A Quemos",
+    "A Milcom"
+   ]
+  },
+  {
+   "id": "2R21-F05",
+   "dif": "facil",
+   "ref": "2 R 21:3",
+   "pregunta": "¿Qué adoró Manasés, rindiéndole culto?",
+   "explicacion": "Lo hizo además de levantar altares.",
+   "verificar": [
+    {
+     "ref": "21:3",
+     "contiene": [
+      "adoró a todo el ejército de los cielos, y rindió culto a aquellas cosas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A todo el ejército de los cielos",
+    "A los becerros de oro",
+    "A la serpiente de bronce",
+    "A los carros del sol"
+   ]
+  },
+  {
+   "id": "2R21-F06",
+   "dif": "facil",
+   "ref": "2 R 21:7",
+   "pregunta": "¿De quién era la imagen que Manasés puso en la casa de Jehová?",
+   "explicacion": "La había hecho el propio Manasés.",
+   "verificar": [
+    {
+     "ref": "21:7",
+     "contiene": [
+      "puso una imagen de Asera que él había hecho, en la casa"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "asera",
+    "de asera",
+    "la asera",
+    "de la asera"
+   ],
+   "mostrar": "De Asera"
+  },
+  {
+   "id": "2R21-F07",
+   "dif": "facil",
+   "ref": "2 R 21:6",
+   "pregunta": "¿Por dónde pasó Manasés a su hijo?",
+   "explicacion": "Se cuenta entre lo malo que hizo ante Jehová.",
+   "verificar": [
+    {
+     "ref": "21:6",
+     "contiene": [
+      "pasó a su hijo por fuego"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "fuego",
+    "por fuego",
+    "por el fuego",
+    "el fuego"
+   ],
+   "mostrar": "Por fuego"
+  },
+  {
+   "id": "2R21-F08",
+   "dif": "facil",
+   "ref": "2 R 21:7",
+   "pregunta": "¿Qué dijo Jehová que pondría para siempre en su casa de Jerusalén?",
+   "explicacion": "Había escogido aquella ciudad de todas las tribus de Israel.",
+   "verificar": [
+    {
+     "ref": "21:7",
+     "contiene": [
+      "Yo pondré mi nombre para siempre en esta casa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su nombre",
+    "Su trono",
+    "Su arco",
+    "Su escudo"
+   ]
+  },
+  {
+   "id": "2R21-F09",
+   "dif": "facil",
+   "ref": "2 R 21:8",
+   "pregunta": "¿A quién llama Jehová «mi siervo» al recordar lo que Israel debía guardar?",
+   "explicacion": "Israel debía obrar conforme a lo que él les mandó.",
+   "verificar": [
+    {
+     "ref": "21:8",
+     "contiene": [
+      "conforme a toda la ley que mi siervo Moisés les mandó"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "moises"
+   ],
+   "mostrar": "Moisés"
+  },
+  {
+   "id": "2R21-F10",
+   "dif": "facil",
+   "ref": "2 R 21:10",
+   "pregunta": "¿Por medio de quiénes habló Jehová cuando Manasés hacía lo malo?",
+   "explicacion": "Anunciaron el mal que vendría.",
+   "verificar": [
+    {
+     "ref": "21:10",
+     "contiene": [
+      "Habló, pues, Jehová por medio de sus siervos los profetas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De sus siervos los profetas",
+    "De los sacerdotes del templo",
+    "De los ancianos de Judá",
+    "De los jueces de la ciudad"
+   ]
+  },
+  {
+   "id": "2R21-F11",
+   "dif": "facil",
+   "ref": "2 R 21:12",
+   "pregunta": "¿Qué le pasaría a quien se enterase del mal que Jehová iba a traer sobre Jerusalén?",
+   "explicacion": "El mal vendría también sobre Judá.",
+   "verificar": [
+    {
+     "ref": "21:12",
+     "contiene": [
+      "al que lo oyere le retiñirán ambos oídos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Le retiñirían ambos oídos",
+    "Se le secaría la mano",
+    "Se le doblarían las rodillas",
+    "Se le pegaría la lengua al paladar"
+   ]
+  },
+  {
+   "id": "2R21-F12",
+   "dif": "facil",
+   "ref": "2 R 21:13",
+   "pregunta": "¿Como qué objeto dijo Jehová que limpiaría a Jerusalén?",
+   "explicacion": "Se friega y se vuelve boca abajo.",
+   "verificar": [
+    {
+     "ref": "21:13",
+     "contiene": [
+      "limpiaré a Jerusalén como se limpia un plato"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "plato",
+    "un plato",
+    "como un plato",
+    "como se limpia un plato"
+   ],
+   "mostrar": "Como un plato"
+  },
+  {
+   "id": "2R21-F13",
+   "dif": "facil",
+   "ref": "2 R 21:14",
+   "pregunta": "¿Qué dijo Jehová que haría con el resto de su heredad?",
+   "explicacion": "Serían presa y despojo.",
+   "verificar": [
+    {
+     "ref": "21:14",
+     "contiene": [
+      "desampararé el resto de mi heredad, y lo entregaré en manos de sus enemigos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Entregarlo a sus enemigos",
+    "Esparcirlo por las islas",
+    "Guardarlo en el desierto",
+    "Unirlo a las tribus del norte"
+   ]
+  },
+  {
+   "id": "2R21-F14",
+   "dif": "facil",
+   "ref": "2 R 21:19",
+   "pregunta": "¿Qué edad tenía Amón cuando comenzó a reinar?",
+   "explicacion": "Era hijo de Manasés.",
+   "verificar": [
+    {
+     "ref": "21:19",
+     "contiene": [
+      "De veintidós años era Amón cuando comenzó a reinar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Veintidós años",
+    "Doce años",
+    "Treinta y dos años",
+    "Dieciocho años"
+   ]
+  },
+  {
+   "id": "2R21-F15",
+   "dif": "facil",
+   "ref": "2 R 21:19",
+   "pregunta": "¿Cuántos años reinó Amón en Jerusalén?",
+   "explicacion": "Fue un reinado breve.",
+   "verificar": [
+    {
+     "ref": "21:19",
+     "contiene": [
+      "reinó dos años en Jerusalén"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "2",
+    "dos",
+    "dos anos",
+    "2 anos"
+   ],
+   "mostrar": "Dos años"
+  },
+  {
+   "id": "2R21-F16",
+   "dif": "facil",
+   "ref": "2 R 21:21",
+   "pregunta": "¿En los caminos de quién anduvo Amón?",
+   "explicacion": "Sirvió y adoró a los mismos ídolos.",
+   "verificar": [
+    {
+     "ref": "21:21",
+     "contiene": [
+      "anduvo en todos los caminos en que su padre anduvo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De su padre",
+    "De su abuelo",
+    "De David",
+    "De Salomón"
+   ]
+  },
+  {
+   "id": "2R21-F17",
+   "dif": "facil",
+   "ref": "2 R 21:23",
+   "pregunta": "¿Quiénes conspiraron contra el rey Amón?",
+   "explicacion": "La conspiración le costó la vida.",
+   "verificar": [
+    {
+     "ref": "21:23",
+     "contiene": [
+      "los siervos de Amón conspiraron contra él"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sus siervos",
+    "Sus hermanos",
+    "Sus hijos",
+    "Los sacerdotes"
+   ]
+  },
+  {
+   "id": "2R21-F18",
+   "dif": "facil",
+   "ref": "2 R 21:24",
+   "pregunta": "¿Quiénes mataron a los que habían conspirado contra Amón?",
+   "explicacion": "Después pusieron un nuevo rey.",
+   "verificar": [
+    {
+     "ref": "21:24",
+     "contiene": [
+      "el pueblo de la tierra mató a todos los que habían conspirado contra el rey Amón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El pueblo de la tierra",
+    "Los soldados de Asiria",
+    "Los guardias del templo",
+    "Los príncipes de Israel"
+   ]
+  },
+  {
+   "id": "2R21-F19",
+   "dif": "facil",
+   "ref": "2 R 21:24",
+   "pregunta": "¿Qué hijo de Amón reinó en su lugar?",
+   "explicacion": "Fue rey después de la muerte de su padre.",
+   "verificar": [
+    {
+     "ref": "21:24",
+     "contiene": [
+      "por rey en su lugar a Josías su hijo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "josias",
+    "el rey josias"
+   ],
+   "mostrar": "Josías"
+  },
+  {
+   "id": "2R21-D01",
+   "dif": "dificil",
+   "ref": "2 R 21:1",
+   "pregunta": "¿Cómo se llamaba la madre de Manasés?",
+   "explicacion": "Su nombre se da junto a la edad de su hijo.",
+   "verificar": [
+    {
+     "ref": "21:1",
+     "contiene": [
+      "el nombre de su madre fue Hepsiba"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hepsiba",
+    "Mesulemet",
+    "Zebuda",
+    "Atalía"
+   ]
+  },
+  {
+   "id": "2R21-D02",
+   "dif": "dificil",
+   "ref": "2 R 21:2",
+   "pregunta": "¿Según las abominaciones de quiénes hizo lo malo Manasés?",
+   "explicacion": "Las echó de delante de los hijos de Israel.",
+   "verificar": [
+    {
+     "ref": "21:2",
+     "contiene": [
+      "según las abominaciones de las naciones que Jehová había echado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De las naciones que Jehová había echado",
+    "De los reyes que gobernaban Asiria",
+    "De los sacerdotes que servían en Egipto",
+    "De los hijos de Edom que moraban en Seir"
+   ]
+  },
+  {
+   "id": "2R21-D03",
+   "dif": "dificil",
+   "ref": "2 R 21:3",
+   "pregunta": "Manasés hizo una imagen como la que había hecho un rey de Israel. ¿Qué rey?",
+   "explicacion": "El texto compara a los dos reyes.",
+   "verificar": [
+    {
+     "ref": "21:3",
+     "contiene": [
+      "hizo una imagen de Asera, como había hecho Acab rey de Israel"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "acab",
+    "el rey acab"
+   ],
+   "mostrar": "Acab"
+  },
+  {
+   "id": "2R21-D04",
+   "dif": "dificil",
+   "ref": "2 R 21:5",
+   "pregunta": "¿En qué parte de la casa de Jehová edificó Manasés altares?",
+   "explicacion": "No fueron los únicos altares que levantó.",
+   "verificar": [
+    {
+     "ref": "21:5",
+     "contiene": [
+      "en los dos atrios de la casa de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En los dos atrios",
+    "En el lugar santísimo",
+    "En el pórtico",
+    "En las cámaras laterales"
+   ]
+  },
+  {
+   "id": "2R21-D05",
+   "dif": "dificil",
+   "ref": "2 R 21:6",
+   "pregunta": "¿Qué se dio a observar Manasés?",
+   "explicacion": "También fue agorero.",
+   "verificar": [
+    {
+     "ref": "21:6",
+     "contiene": [
+      "se dio a observar los tiempos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los tiempos",
+    "Los sueños",
+    "Las copas",
+    "Las piedras"
+   ]
+  },
+  {
+   "id": "2R21-D06",
+   "dif": "dificil",
+   "ref": "2 R 21:6",
+   "pregunta": "¿A quiénes instituyó Manasés?",
+   "explicacion": "Con ello multiplicó lo malo.",
+   "verificar": [
+    {
+     "ref": "21:6",
+     "contiene": [
+      "instituyó encantadores y adivinos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Encantadores y adivinos",
+    "Sacerdotes de Dagón",
+    "Cantores y porteros",
+    "Profetas de Quemos"
+   ]
+  },
+  {
+   "id": "2R21-D07",
+   "dif": "dificil",
+   "ref": "2 R 21:7",
+   "pregunta": "¿A qué dos reyes había hablado Jehová de la casa donde Manasés puso la imagen?",
+   "explicacion": "Eran padre e hijo.",
+   "verificar": [
+    {
+     "ref": "21:7",
+     "contiene": [
+      "Jehová había dicho a David y a Salomón su hijo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "david salomon",
+    "david y salomon",
+    "a david y a salomon",
+    "david y a salomon",
+    "david y su hijo salomon"
+   ],
+   "mostrar": "David y Salomón",
+   "conjunto": true
+  },
+  {
+   "id": "2R21-D08",
+   "dif": "dificil",
+   "ref": "2 R 21:8",
+   "pregunta": "¿Qué no volvería a hacer Jehová si Israel guardaba lo mandado?",
+   "explicacion": "Habla de la tierra que dio a sus padres.",
+   "verificar": [
+    {
+     "ref": "21:8",
+     "contiene": [
+      "no volveré a hacer que el pie de Israel sea movido de la tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Mover su pie de la tierra",
+    "Cerrar el cielo sin lluvia",
+    "Enviar langostas a sus campos",
+    "Dejar sin rey a su pueblo"
+   ]
+  },
+  {
+   "id": "2R21-D09",
+   "dif": "dificil",
+   "ref": "2 R 21:11",
+   "pregunta": "¿A qué pueblo que fue antes de él superó Manasés en hacer el mal, según Jehová?",
+   "explicacion": "También se le reprocha haber hecho pecar a Judá.",
+   "verificar": [
+    {
+     "ref": "21:11",
+     "contiene": [
+      "ha hecho más mal que todo lo que hicieron los amorreos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los amorreos",
+    "Los filisteos",
+    "Los amalecitas",
+    "Los madianitas"
+   ]
+  },
+  {
+   "id": "2R21-D10",
+   "dif": "dificil",
+   "ref": "2 R 21:11",
+   "pregunta": "¿Con qué hizo pecar Manasés a Judá?",
+   "explicacion": "Jehová se lo reprocha antes de anunciar el castigo.",
+   "verificar": [
+    {
+     "ref": "21:11",
+     "contiene": [
+      "también ha hecho pecar a Judá con sus ídolos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con sus ídolos",
+    "Con sus riquezas",
+    "Con sus alianzas",
+    "Con sus mujeres"
+   ]
+  },
+  {
+   "id": "2R21-D11",
+   "dif": "dificil",
+   "ref": "2 R 21:13",
+   "pregunta": "¿El cordel de qué ciudad dijo Jehová que extendería sobre Jerusalén?",
+   "explicacion": "Es parte del mal anunciado en tiempos de Manasés.",
+   "verificar": [
+    {
+     "ref": "21:13",
+     "contiene": [
+      "extenderé sobre Jerusalén el cordel de Samaria"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Samaria",
+    "De Nínive",
+    "De Sodoma",
+    "De Damasco"
+   ]
+  },
+  {
+   "id": "2R21-D12",
+   "dif": "dificil",
+   "ref": "2 R 21:13",
+   "pregunta": "Además de un cordel, ¿qué dijo Jehová que extendería sobre Jerusalén?",
+   "explicacion": "Las dos cosas se nombran juntas.",
+   "verificar": [
+    {
+     "ref": "21:13",
+     "contiene": [
+      "y la plomada de la casa de Acab"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "plomada",
+    "la plomada",
+    "una plomada"
+   ],
+   "mostrar": "La plomada"
+  },
+  {
+   "id": "2R21-D13",
+   "dif": "dificil",
+   "ref": "2 R 21:15",
+   "pregunta": "¿Desde cuándo había provocado a ira a Jehová su pueblo?",
+   "explicacion": "Había continuado haciéndolo hasta entonces.",
+   "verificar": [
+    {
+     "ref": "21:15",
+     "contiene": [
+      "desde el día que sus padres salieron de Egipto hasta hoy"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Desde que salieron de Egipto",
+    "Desde que murió Josué",
+    "Desde que reinó Saúl",
+    "Desde que se dividió el reino"
+   ]
+  },
+  {
+   "id": "2R21-D14",
+   "dif": "dificil",
+   "ref": "2 R 21:16",
+   "pregunta": "¿Hasta dónde llenó Manasés a Jerusalén de sangre inocente?",
+   "explicacion": "El texto dice que fue mucha, en gran manera.",
+   "verificar": [
+    {
+     "ref": "21:16",
+     "contiene": [
+      "hasta llenar a Jerusalén de extremo a extremo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De extremo a extremo",
+    "Hasta los atrios del templo",
+    "Desde la puerta hasta el valle",
+    "Hasta la altura del muro"
+   ]
+  },
+  {
+   "id": "2R21-D15",
+   "dif": "dificil",
+   "ref": "2 R 21:19",
+   "pregunta": "¿Cómo se llamaba la madre de Amón?",
+   "explicacion": "Su familia era de Jotba.",
+   "verificar": [
+    {
+     "ref": "21:19",
+     "contiene": [
+      "El nombre de su madre fue Mesulemet"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Mesulemet",
+    "Hepsiba",
+    "Hamutal",
+    "Abías"
+   ]
+  },
+  {
+   "id": "2R21-D16",
+   "dif": "dificil",
+   "ref": "2 R 21:19",
+   "pregunta": "¿Cómo se llamaba el abuelo materno de Amón?",
+   "explicacion": "Era de Jotba.",
+   "verificar": [
+    {
+     "ref": "21:19",
+     "contiene": [
+      "hija de Haruz, de Jotba"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Haruz",
+    "Adaía",
+    "Pedaías",
+    "Zacarías"
+   ]
+  },
+  {
+   "id": "2R21-D17",
+   "dif": "dificil",
+   "ref": "2 R 21:23",
+   "pregunta": "¿Dónde mataron al rey Amón?",
+   "explicacion": "Solo llevaba dos años en el trono.",
+   "verificar": [
+    {
+     "ref": "21:23",
+     "contiene": [
+      "mataron al rey en su casa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En su casa",
+    "En el templo",
+    "En el campo de batalla",
+    "En el camino de Samaria"
+   ]
+  },
+  {
+   "id": "2R21-D18",
+   "dif": "dificil",
+   "ref": "2 R 21:18",
+   "pregunta": "¿De quién era el huerto donde fueron sepultados Manasés y Amón?",
+   "explicacion": "Padre e hijo fueron sepultados allí.",
+   "verificar": [
+    {
+     "ref": "21:18",
+     "contiene": [
+      "en el huerto de Uza"
+     ]
+    },
+    {
+     "ref": "21:26",
+     "contiene": [
+      "en su sepulcro en el huerto de Uza"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "uza",
+    "de uza",
+    "huerto de uza",
+    "el huerto de uza"
+   ],
+   "mostrar": "De Uza"
+  }
+ ]
+}

@@ -1,0 +1,949 @@
+{
+ "libro": "2 Reyes",
+ "nivel": "2 Reyes 19",
+ "titulo": "La oración de Ezequías",
+ "capitulos": [
+  19
+ ],
+ "preguntas": [
+  {
+   "id": "2R19-F01",
+   "dif": "facil",
+   "ref": "2 R 19:1",
+   "pregunta": "¿De qué se cubrió Ezequías al oír lo que había dicho el Rabsaces?",
+   "explicacion": "También rasgó sus vestidos.",
+   "verificar": [
+    {
+     "ref": "19:1",
+     "contiene": [
+      "rasgó sus vestidos y se cubrió de cilicio"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cilicio",
+    "de cilicio"
+   ],
+   "mostrar": "De cilicio"
+  },
+  {
+   "id": "2R19-F02",
+   "dif": "facil",
+   "ref": "2 R 19:1",
+   "pregunta": "¿Adónde entró Ezequías después de rasgar sus vestidos?",
+   "explicacion": "Acababa de oír las palabras del Rabsaces.",
+   "verificar": [
+    {
+     "ref": "19:1",
+     "contiene": [
+      "y entró en la casa de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En la casa de Jehová",
+    "En la casa de las armas",
+    "En el sepulcro de David",
+    "En la casa del profeta"
+   ]
+  },
+  {
+   "id": "2R19-F03",
+   "dif": "facil",
+   "ref": "2 R 19:2",
+   "pregunta": "¿A qué profeta envió Ezequías sus siervos tras oír las palabras del Rabsaces?",
+   "explicacion": "Era hijo de Amoz.",
+   "verificar": [
+    {
+     "ref": "19:2",
+     "contiene": [
+      "al profeta Isaías hijo de Amoz"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "isaias",
+    "al profeta isaias",
+    "el profeta isaias",
+    "a isaias"
+   ],
+   "mostrar": "Isaías"
+  },
+  {
+   "id": "2R19-F04",
+   "dif": "facil",
+   "ref": "2 R 19:4",
+   "pregunta": "Según Ezequías, ¿para qué había enviado el rey de Asiria al Rabsaces?",
+   "explicacion": "Espera que Jehová haya oído sus palabras.",
+   "verificar": [
+    {
+     "ref": "19:4",
+     "contiene": [
+      "ha enviado para blasfemar al Dios viviente"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para blasfemar al Dios viviente",
+    "Para contar a los soldados",
+    "Para buscar alianza con Judá",
+    "Para llevarse el arca"
+   ]
+  },
+  {
+   "id": "2R19-F05",
+   "dif": "facil",
+   "ref": "2 R 19:6",
+   "pregunta": "¿Qué manda Jehová a Ezequías ante las palabras de los siervos del rey de Asiria?",
+   "explicacion": "Jehová dice que con ellas lo han blasfemado.",
+   "verificar": [
+    {
+     "ref": "19:6",
+     "contiene": [
+      "No temas por las palabras que has oído"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que no tema",
+    "Que salga a pelear",
+    "Que huya de la ciudad",
+    "Que pague el tributo"
+   ]
+  },
+  {
+   "id": "2R19-F06",
+   "dif": "facil",
+   "ref": "2 R 19:10",
+   "pregunta": "En su mensaje a Ezequías, ¿por quién le dice el rey de Asiria que no se deje engañar?",
+   "explicacion": "Habla de la promesa de que Jerusalén no sería entregada.",
+   "verificar": [
+    {
+     "ref": "19:10",
+     "contiene": [
+      "No te engañe tu Dios en quien tú confías"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por su Dios",
+    "Por Faraón",
+    "Por sus capitanes",
+    "Por el rey de Etiopía"
+   ]
+  },
+  {
+   "id": "2R19-F07",
+   "dif": "facil",
+   "ref": "2 R 19:14",
+   "pregunta": "¿Qué hizo Ezequías con las cartas del rey de Asiria después de leerlas?",
+   "explicacion": "Las había recibido de mano de los embajadores.",
+   "verificar": [
+    {
+     "ref": "19:14",
+     "contiene": [
+      "las extendió Ezequías delante de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las extendió delante de Jehová",
+    "Las quemó delante del pueblo",
+    "Las devolvió a los embajadores",
+    "Las guardó en sus tesoros"
+   ]
+  },
+  {
+   "id": "2R19-F08",
+   "dif": "facil",
+   "ref": "2 R 19:15",
+   "pregunta": "En la oración de Ezequías, ¿entre qué mora Jehová?",
+   "explicacion": "Lo llama Dios de Israel.",
+   "verificar": [
+    {
+     "ref": "19:15",
+     "contiene": [
+      "que moras entre los querubines"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "querubines",
+    "los querubines",
+    "entre los querubines",
+    "entre querubines"
+   ],
+   "mostrar": "Entre los querubines"
+  },
+  {
+   "id": "2R19-F09",
+   "dif": "facil",
+   "ref": "2 R 19:15",
+   "pregunta": "En su oración, ¿qué dos cosas dice Ezequías que hizo Jehová?",
+   "explicacion": "Lo declara Dios de todos los reinos.",
+   "verificar": [
+    {
+     "ref": "19:15",
+     "contiene": [
+      "tú hiciste el cielo y la tierra"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cielo tierra",
+    "cielo y tierra",
+    "el cielo y la tierra",
+    "los cielos y la tierra"
+   ],
+   "mostrar": "El cielo y la tierra",
+   "conjunto": true
+  },
+  {
+   "id": "2R19-F10",
+   "dif": "facil",
+   "ref": "2 R 19:16",
+   "pregunta": "¿Qué pide Ezequías a Jehová que incline?",
+   "explicacion": "También le pide que abra sus ojos y mire.",
+   "verificar": [
+    {
+     "ref": "19:16",
+     "contiene": [
+      "Inclina, oh Jehová, tu oído, y oye"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "oido",
+    "su oido",
+    "el oido",
+    "tu oido"
+   ],
+   "mostrar": "Su oído"
+  },
+  {
+   "id": "2R19-F11",
+   "dif": "facil",
+   "ref": "2 R 19:18",
+   "pregunta": "Según la oración de Ezequías, ¿qué hicieron los reyes de Asiria con los dioses de las naciones?",
+   "explicacion": "Ezequías dice que no eran dioses.",
+   "verificar": [
+    {
+     "ref": "19:18",
+     "contiene": [
+      "echaron al fuego a sus dioses"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los echaron al fuego",
+    "Los llevaron a su templo",
+    "Los arrojaron al río",
+    "Los cubrieron de oro"
+   ]
+  },
+  {
+   "id": "2R19-F12",
+   "dif": "facil",
+   "ref": "2 R 19:19",
+   "pregunta": "¿Quiénes quiere Ezequías que sepan que sólo Jehová es Dios?",
+   "explicacion": "Por eso pide ser salvado de mano del rey de Asiria.",
+   "verificar": [
+    {
+     "ref": "19:19",
+     "contiene": [
+      "para que sepan todos los reinos de la tierra que sólo tú, Jehová, eres Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Todos los reinos de la tierra",
+    "Todos los sacerdotes de Judá",
+    "Todos los hijos del rey",
+    "Todos los ancianos de Israel"
+   ]
+  },
+  {
+   "id": "2R19-F13",
+   "dif": "facil",
+   "ref": "2 R 19:32",
+   "pregunta": "¿Qué dice Jehová que hará el rey de Asiria respecto a Jerusalén?",
+   "explicacion": "El mensaje llegó a Ezequías por medio del profeta.",
+   "verificar": [
+    {
+     "ref": "19:32",
+     "contiene": [
+      "No entrará en esta ciudad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No entrará en ella",
+    "La sitiará tres años",
+    "Quemará sus puertas",
+    "Pondrá en ella un gobernador"
+   ]
+  },
+  {
+   "id": "2R19-F14",
+   "dif": "facil",
+   "ref": "2 R 19:33",
+   "pregunta": "¿Por dónde dice Jehová que volverá el rey de Asiria?",
+   "explicacion": "Es parte de la respuesta a la oración de Ezequías.",
+   "verificar": [
+    {
+     "ref": "19:33",
+     "contiene": [
+      "Por el mismo camino que vino, volverá"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por el camino que vino",
+    "Por el camino de Egipto",
+    "Por el camino del mar",
+    "Por el camino del desierto"
+   ]
+  },
+  {
+   "id": "2R19-F15",
+   "dif": "facil",
+   "ref": "2 R 19:34",
+   "pregunta": "Además de por amor a sí mismo, ¿por amor a quién dice Jehová que amparará a Jerusalén?",
+   "explicacion": "Lo llama su siervo.",
+   "verificar": [
+    {
+     "ref": "19:34",
+     "contiene": [
+      "por amor a David mi siervo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "david",
+    "a david",
+    "por amor a david",
+    "su siervo david",
+    "david su siervo"
+   ],
+   "mostrar": "David"
+  },
+  {
+   "id": "2R19-F16",
+   "dif": "facil",
+   "ref": "2 R 19:35",
+   "pregunta": "¿Quién mató a los del campamento de los asirios?",
+   "explicacion": "Por la mañana se vieron los muertos.",
+   "verificar": [
+    {
+     "ref": "19:35",
+     "contiene": [
+      "salió el ángel de Jehová, y mató en el campamento de los asirios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El ángel de Jehová",
+    "El ejército de Judá",
+    "El rey de Etiopía",
+    "El rey Ezequías"
+   ]
+  },
+  {
+   "id": "2R19-F17",
+   "dif": "facil",
+   "ref": "2 R 19:35",
+   "pregunta": "¿Cuántos murieron en el campamento de los asirios?",
+   "explicacion": "Después de eso, Senaquerib se marchó.",
+   "verificar": [
+    {
+     "ref": "19:35",
+     "contiene": [
+      "mató en el campamento de los asirios a ciento ochenta y cinco mil"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ciento ochenta y cinco mil",
+    "Ciento veinte mil",
+    "Setenta mil",
+    "Veintisiete mil"
+   ]
+  },
+  {
+   "id": "2R19-F18",
+   "dif": "facil",
+   "ref": "2 R 19:35",
+   "pregunta": "¿Cuándo fue herido el campamento de los asirios, según el relato?",
+   "explicacion": "El profeta acababa de enviar su mensaje a Ezequías.",
+   "verificar": [
+    {
+     "ref": "19:35",
+     "contiene": [
+      "aconteció que aquella misma noche salió"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Aquella misma noche",
+    "Al tercer día",
+    "Siete días después",
+    "Al año siguiente"
+   ]
+  },
+  {
+   "id": "2R19-F19",
+   "dif": "facil",
+   "ref": "2 R 19:36",
+   "pregunta": "¿A qué ciudad volvió Senaquerib después de la muerte de los de su campamento?",
+   "explicacion": "Allí se quedó.",
+   "verificar": [
+    {
+     "ref": "19:36",
+     "contiene": [
+      "volvió a Nínive, donde se quedó"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ninive",
+    "a ninive"
+   ],
+   "mostrar": "Nínive"
+  },
+  {
+   "id": "2R19-F20",
+   "dif": "facil",
+   "ref": "2 R 19:37",
+   "pregunta": "¿Quiénes mataron a Senaquerib?",
+   "explicacion": "Lo hirieron a espada.",
+   "verificar": [
+    {
+     "ref": "19:37",
+     "contiene": [
+      "Adramelec y Sarezer sus hijos lo hirieron a espada"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Dos hijos suyos",
+    "Dos siervos suyos",
+    "Dos capitanes suyos",
+    "Dos hermanos suyos"
+   ]
+  },
+  {
+   "id": "2R19-F21",
+   "dif": "facil",
+   "ref": "2 R 19:37",
+   "pregunta": "¿Qué hacía Senaquerib cuando lo hirieron a espada?",
+   "explicacion": "Ya había regresado a su tierra.",
+   "verificar": [
+    {
+     "ref": "19:37",
+     "contiene": [
+      "mientras él adoraba en el templo de Nisroc su dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Adoraba en un templo",
+    "Dormía en su tienda",
+    "Comía en su palacio",
+    "Salía a la guerra"
+   ]
+  },
+  {
+   "id": "2R19-D01",
+   "dif": "dificil",
+   "ref": "2 R 19:2",
+   "pregunta": "¿A quiénes envió Ezequías al profeta junto con Eliaquim y Sebna?",
+   "explicacion": "Todos iban cubiertos de cilicio.",
+   "verificar": [
+    {
+     "ref": "19:2",
+     "contiene": [
+      "a Sebna escriba y a los ancianos de los sacerdotes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los ancianos de los sacerdotes",
+    "A los capitanes del ejército",
+    "A los porteros del templo",
+    "A los príncipes de las tribus"
+   ]
+  },
+  {
+   "id": "2R19-D02",
+   "dif": "dificil",
+   "ref": "2 R 19:3",
+   "pregunta": "En su mensaje al profeta, ¿de qué dice Ezequías que es aquel día, además de angustia y blasfemia?",
+   "explicacion": "Lo dice tras las palabras del Rabsaces.",
+   "verificar": [
+    {
+     "ref": "19:3",
+     "contiene": [
+      "día de angustia, de reprensión y de blasfemia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De reprensión",
+    "De oscuridad",
+    "De venganza",
+    "De hambre"
+   ]
+  },
+  {
+   "id": "2R19-D03",
+   "dif": "dificil",
+   "ref": "2 R 19:3",
+   "pregunta": "En el mensaje de Ezequías al profeta, ¿qué no tiene la que da a luz?",
+   "explicacion": "Dice que los hijos están a punto de nacer.",
+   "verificar": [
+    {
+     "ref": "19:3",
+     "contiene": [
+      "la que da a luz no tiene fuerzas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "fuerzas",
+    "fuerza",
+    "las fuerzas"
+   ],
+   "mostrar": "Fuerzas"
+  },
+  {
+   "id": "2R19-D04",
+   "dif": "dificil",
+   "ref": "2 R 19:4",
+   "pregunta": "¿Por quién pide Ezequías al profeta que eleve oración?",
+   "explicacion": "Confía en que Jehová haya oído las ofensas.",
+   "verificar": [
+    {
+     "ref": "19:4",
+     "contiene": [
+      "eleva oración por el remanente que aún queda"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por el remanente que queda",
+    "Por los enfermos de Jerusalén",
+    "Por los cautivos de Samaria",
+    "Por los hijos del rey"
+   ]
+  },
+  {
+   "id": "2R19-D05",
+   "dif": "dificil",
+   "ref": "2 R 19:7",
+   "pregunta": "¿Qué dice Jehová que oirá el rey de Asiria antes de volver a su tierra?",
+   "explicacion": "También pondría en él un espíritu.",
+   "verificar": [
+    {
+     "ref": "19:7",
+     "contiene": [
+      "oirá rumor, y volverá a su tierra"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "rumor",
+    "un rumor"
+   ],
+   "mostrar": "Un rumor"
+  },
+  {
+   "id": "2R19-D06",
+   "dif": "dificil",
+   "ref": "2 R 19:8",
+   "pregunta": "¿Contra qué ciudad combatía el rey de Asiria cuando regresó el Rabsaces?",
+   "explicacion": "Ya se había ido de Laquis.",
+   "verificar": [
+    {
+     "ref": "19:8",
+     "contiene": [
+      "halló al rey de Asiria combatiendo contra Libna"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "libna",
+    "contra libna"
+   ],
+   "mostrar": "Libna"
+  },
+  {
+   "id": "2R19-D07",
+   "dif": "dificil",
+   "ref": "2 R 19:9",
+   "pregunta": "¿Qué rey de Etiopía había salido para hacer guerra al rey de Asiria?",
+   "explicacion": "Al saberlo, el asirio envió embajadores a Ezequías.",
+   "verificar": [
+    {
+     "ref": "19:9",
+     "contiene": [
+      "Tirhaca rey de Etiopía había salido para hacerle guerra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tirhaca",
+    "Zera",
+    "Necao",
+    "Hadad"
+   ]
+  },
+  {
+   "id": "2R19-D08",
+   "dif": "dificil",
+   "ref": "2 R 19:12",
+   "pregunta": "¿Quiénes destruyeron Gozán, Harán y Resef, según el mensaje del rey de Asiria?",
+   "explicacion": "Pregunta si sus dioses las libraron.",
+   "verificar": [
+    {
+     "ref": "19:12",
+     "contiene": [
+      "las naciones que mis padres destruyeron, esto es, Gozán, Harán, Resef"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sus padres",
+    "Sus hijos",
+    "Los etíopes",
+    "Los filisteos"
+   ]
+  },
+  {
+   "id": "2R19-D09",
+   "dif": "dificil",
+   "ref": "2 R 19:12",
+   "pregunta": "¿Dónde estaban los hijos de Edén que menciona el rey de Asiria?",
+   "explicacion": "Los nombra junto a Gozán, Harán y Resef.",
+   "verificar": [
+    {
+     "ref": "19:12",
+     "contiene": [
+      "los hijos de Edén que estaban en Telasar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En Telasar",
+    "En Damasco",
+    "En Tadmor",
+    "En Rabá"
+   ]
+  },
+  {
+   "id": "2R19-D10",
+   "dif": "dificil",
+   "ref": "2 R 19:18",
+   "pregunta": "¿De qué dos materiales dice Ezequías que eran los dioses de las naciones?",
+   "explicacion": "Los llama obra de manos de hombres.",
+   "verificar": [
+    {
+     "ref": "19:18",
+     "contiene": [
+      "obra de manos de hombres, madera o piedra"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "madera piedra",
+    "madera y piedra",
+    "madera o piedra",
+    "de madera y de piedra",
+    "de madera y piedra",
+    "de madera o piedra"
+   ],
+   "mostrar": "Madera y piedra",
+   "conjunto": true
+  },
+  {
+   "id": "2R19-D11",
+   "dif": "dificil",
+   "ref": "2 R 19:21",
+   "pregunta": "¿Quién menosprecia al rey de Asiria, según la palabra de Jehová?",
+   "explicacion": "También lo escarnece.",
+   "verificar": [
+    {
+     "ref": "19:21",
+     "contiene": [
+      "La virgen hija de Sion te menosprecia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La virgen hija de Sion",
+    "La hija de Babilonia",
+    "La reina de Etiopía",
+    "La hija de Faraón"
+   ]
+  },
+  {
+   "id": "2R19-D12",
+   "dif": "dificil",
+   "ref": "2 R 19:22",
+   "pregunta": "¿Contra quién ha alzado la voz el rey de Asiria, según la palabra de Jehová?",
+   "explicacion": "También lo ha vituperado y blasfemado.",
+   "verificar": [
+    {
+     "ref": "19:22",
+     "contiene": [
+      "¿y contra quién has alzado la voz, y levantado en alto tus ojos? Contra el Santo de Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Contra el Santo de Israel",
+    "Contra el ungido de Judá",
+    "Contra el príncipe de Egipto",
+    "Contra el pastor de Jacob"
+   ]
+  },
+  {
+   "id": "2R19-D13",
+   "dif": "dificil",
+   "ref": "2 R 19:23",
+   "pregunta": "¿Qué árboles altos del Líbano dice el rey de Asiria que cortará, además de los cipreses?",
+   "explicacion": "Presume de haber subido con la multitud de sus carros.",
+   "verificar": [
+    {
+     "ref": "19:23",
+     "contiene": [
+      "cortaré sus altos cedros, sus cipreses más escogidos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cedros",
+    "los cedros",
+    "sus cedros",
+    "altos cedros",
+    "sus altos cedros"
+   ],
+   "mostrar": "Los cedros"
+  },
+  {
+   "id": "2R19-D14",
+   "dif": "dificil",
+   "ref": "2 R 19:24",
+   "pregunta": "¿Los ríos de qué país dice el rey de Asiria que secó con las plantas de sus pies?",
+   "explicacion": "También presume de haber cavado y bebido aguas extrañas.",
+   "verificar": [
+    {
+     "ref": "19:24",
+     "contiene": [
+      "he secado con las plantas de mis pies todos los ríos de Egipto"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "egipto",
+    "de egipto",
+    "los de egipto"
+   ],
+   "mostrar": "Egipto"
+  },
+  {
+   "id": "2R19-D15",
+   "dif": "dificil",
+   "ref": "2 R 19:28",
+   "pregunta": "¿Qué dice Jehová que pondrá en la nariz del rey de Asiria?",
+   "explicacion": "Habla de su arrogancia.",
+   "verificar": [
+    {
+     "ref": "19:28",
+     "contiene": [
+      "yo pondré mi garfio en tu nariz"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un garfio",
+    "Un freno",
+    "Un anillo",
+    "Una cuerda"
+   ]
+  },
+  {
+   "id": "2R19-D16",
+   "dif": "dificil",
+   "ref": "2 R 19:29",
+   "pregunta": "En la señal dada a Ezequías, ¿qué comerían aquel primer año?",
+   "explicacion": "El segundo año sería igual.",
+   "verificar": [
+    {
+     "ref": "19:29",
+     "contiene": [
+      "Este año comeréis lo que nacerá de suyo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo que naciera de suyo",
+    "Lo que trajeran de Egipto",
+    "Lo que dejaran los asirios",
+    "Lo que hubiera en los graneros"
+   ]
+  },
+  {
+   "id": "2R19-D17",
+   "dif": "dificil",
+   "ref": "2 R 19:29",
+   "pregunta": "En la señal dada a Ezequías, ¿en qué año sembrarían, segarían y plantarían viñas?",
+   "explicacion": "También comerían el fruto de ellas.",
+   "verificar": [
+    {
+     "ref": "19:29",
+     "contiene": [
+      "el tercer año sembraréis, y segaréis, y plantaréis viñas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tercero",
+    "el tercero",
+    "tercer ano",
+    "el tercer ano",
+    "en el tercer ano",
+    "en el tercero",
+    "3"
+   ],
+   "mostrar": "En el tercer año"
+  },
+  {
+   "id": "2R19-D18",
+   "dif": "dificil",
+   "ref": "2 R 19:31",
+   "pregunta": "¿Qué hará que salgan del monte de Sion los que se salven, según la palabra de Jehová?",
+   "explicacion": "Lo anuncia en su respuesta a Ezequías.",
+   "verificar": [
+    {
+     "ref": "19:31",
+     "contiene": [
+      "El celo de Jehová de los ejércitos hará esto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El celo de Jehová",
+    "El consejo del rey",
+    "La espada de Judá",
+    "La ofrenda del pueblo"
+   ]
+  },
+  {
+   "id": "2R19-D19",
+   "dif": "dificil",
+   "ref": "2 R 19:37",
+   "pregunta": "¿Cómo se llamaba el dios de Senaquerib?",
+   "explicacion": "Aparece en el relato de la muerte del rey.",
+   "verificar": [
+    {
+     "ref": "19:37",
+     "contiene": [
+      "en el templo de Nisroc su dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Nisroc",
+    "Dagón",
+    "Quemos",
+    "Milcom"
+   ]
+  },
+  {
+   "id": "2R19-D20",
+   "dif": "dificil",
+   "ref": "2 R 19:37",
+   "pregunta": "¿A qué tierra huyeron los que mataron a Senaquerib?",
+   "explicacion": "Se llamaban Adramelec y Sarezer.",
+   "verificar": [
+    {
+     "ref": "19:37",
+     "contiene": [
+      "huyeron a tierra de Ararat"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ararat",
+    "a ararat",
+    "tierra de ararat",
+    "a tierra de ararat",
+    "la tierra de ararat"
+   ],
+   "mostrar": "Ararat"
+  },
+  {
+   "id": "2R19-D21",
+   "dif": "dificil",
+   "ref": "2 R 19:37",
+   "pregunta": "¿Quién reinó en Asiria en lugar de Senaquerib?",
+   "explicacion": "Era de su propia familia.",
+   "verificar": [
+    {
+     "ref": "19:37",
+     "contiene": [
+      "reinó en su lugar Esar-hadón su hijo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Esar-hadón",
+    "Adramelec",
+    "Sarezer",
+    "Salmanasar"
+   ]
+  }
+ ]
+}

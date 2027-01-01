@@ -1,0 +1,740 @@
+{
+ "libro": "2 Reyes",
+ "nivel": "2 Reyes 20",
+ "titulo": "Los últimos hechos de Ezequías",
+ "capitulos": [
+  20
+ ],
+ "preguntas": [
+  {
+   "id": "2R20-F01",
+   "dif": "facil",
+   "ref": "2 R 20:1",
+   "pregunta": "¿Qué mandó Jehová ordenar a Ezequías cuando cayó enfermo?",
+   "explicacion": "El profeta Isaías le llevó el mensaje.",
+   "verificar": [
+    {
+     "ref": "20:1",
+     "contiene": [
+      "Ordena tu casa"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "su casa",
+    "casa",
+    "la casa",
+    "tu casa"
+   ],
+   "mostrar": "Su casa"
+  },
+  {
+   "id": "2R20-F02",
+   "dif": "facil",
+   "ref": "2 R 20:1",
+   "pregunta": "¿Qué anunció Isaías a Ezequías la primera vez que fue a verlo enfermo?",
+   "explicacion": "Era palabra de Jehová.",
+   "verificar": [
+    {
+     "ref": "20:1",
+     "contiene": [
+      "porque morirás, y no vivirás"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que moriría",
+    "Que sanaría",
+    "Que perdería la vista",
+    "Que dejaría el trono"
+   ]
+  },
+  {
+   "id": "2R20-F03",
+   "dif": "facil",
+   "ref": "2 R 20:2",
+   "pregunta": "¿Hacia dónde volvió Ezequías su rostro para orar cuando estaba enfermo?",
+   "explicacion": "Acababa de recibir el mensaje de Isaías.",
+   "verificar": [
+    {
+     "ref": "20:2",
+     "contiene": [
+      "Entonces él volvió su rostro a la pared"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "la pared",
+    "pared",
+    "a la pared",
+    "hacia la pared"
+   ],
+   "mostrar": "Hacia la pared"
+  },
+  {
+   "id": "2R20-F04",
+   "dif": "facil",
+   "ref": "2 R 20:5",
+   "pregunta": "Además de oír la oración de Ezequías, ¿qué dice Jehová que ha visto?",
+   "explicacion": "Se lo hace saber por medio de Isaías.",
+   "verificar": [
+    {
+     "ref": "20:5",
+     "contiene": [
+      "Yo he oído tu oración, y he visto tus lágrimas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "lagrimas",
+    "sus lagrimas",
+    "las lagrimas",
+    "tus lagrimas"
+   ],
+   "mostrar": "Sus lágrimas"
+  },
+  {
+   "id": "2R20-F05",
+   "dif": "facil",
+   "ref": "2 R 20:5",
+   "pregunta": "¿Qué día subiría Ezequías a la casa de Jehová, según la promesa que recibió?",
+   "explicacion": "Isaías volvió para decírselo.",
+   "verificar": [
+    {
+     "ref": "20:5",
+     "contiene": [
+      "al tercer día subirás a la casa de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al tercer día",
+    "Al séptimo día",
+    "Al décimo día",
+    "Al día siguiente"
+   ]
+  },
+  {
+   "id": "2R20-F06",
+   "dif": "facil",
+   "ref": "2 R 20:6",
+   "pregunta": "¿Cuántos años prometió Jehová añadir a los días de Ezequías?",
+   "explicacion": "También prometió amparar la ciudad.",
+   "verificar": [
+    {
+     "ref": "20:6",
+     "contiene": [
+      "añadiré a tus días quince años"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "quince",
+    "15",
+    "quince anos",
+    "15 anos"
+   ],
+   "mostrar": "Quince"
+  },
+  {
+   "id": "2R20-F07",
+   "dif": "facil",
+   "ref": "2 R 20:6",
+   "pregunta": "¿De mano de quién prometió Jehová librar a Ezequías y a la ciudad?",
+   "explicacion": "También ampararía la ciudad.",
+   "verificar": [
+    {
+     "ref": "20:6",
+     "contiene": [
+      "te libraré a ti y a esta ciudad de mano del rey de Asiria"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Del rey de Asiria",
+    "Del rey de Egipto",
+    "Del rey de Siria",
+    "Del rey de Etiopía"
+   ]
+  },
+  {
+   "id": "2R20-F08",
+   "dif": "facil",
+   "ref": "2 R 20:7",
+   "pregunta": "¿De qué era la masa que Isaías mandó tomar para Ezequías?",
+   "explicacion": "La usaron en la enfermedad del rey.",
+   "verificar": [
+    {
+     "ref": "20:7",
+     "contiene": [
+      "Tomad masa de higos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "higos",
+    "de higos"
+   ],
+   "mostrar": "De higos"
+  },
+  {
+   "id": "2R20-F09",
+   "dif": "facil",
+   "ref": "2 R 20:7",
+   "pregunta": "¿Dónde pusieron a Ezequías la masa que mandó tomar Isaías?",
+   "explicacion": "Después de eso, sanó.",
+   "verificar": [
+    {
+     "ref": "20:7",
+     "contiene": [
+      "la pusieron sobre la llaga, y sanó"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sobre la llaga",
+    "Sobre los ojos",
+    "Sobre la frente",
+    "Sobre los pies"
+   ]
+  },
+  {
+   "id": "2R20-F10",
+   "dif": "facil",
+   "ref": "2 R 20:8",
+   "pregunta": "¿Qué quiso tener Ezequías para saber que Jehová lo sanaría?",
+   "explicacion": "Se lo preguntó a Isaías.",
+   "verificar": [
+    {
+     "ref": "20:8",
+     "contiene": [
+      "¿Qué señal tendré de que Jehová me sanará"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Una señal",
+    "Un sueño",
+    "Un juramento",
+    "Una carta"
+   ]
+  },
+  {
+   "id": "2R20-F11",
+   "dif": "facil",
+   "ref": "2 R 20:11",
+   "pregunta": "¿Qué hizo la sombra en el reloj cuando Isaías clamó a Jehová?",
+   "explicacion": "Isaías había preguntado antes al rey por la sombra.",
+   "verificar": [
+    {
+     "ref": "20:11",
+     "contiene": [
+      "hizo volver la sombra por los grados que había descendido"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Volvió atrás",
+    "Se adelantó",
+    "Se detuvo",
+    "Desapareció"
+   ]
+  },
+  {
+   "id": "2R20-F12",
+   "dif": "facil",
+   "ref": "2 R 20:11",
+   "pregunta": "¿Cuántos grados se movió la sombra en el reloj cuando Isaías clamó a Jehová?",
+   "explicacion": "El rey Ezequías estaba enfermo.",
+   "verificar": [
+    {
+     "ref": "20:11",
+     "contiene": [
+      "en el reloj de Acaz, diez grados atrás"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "diez",
+    "10",
+    "diez grados",
+    "10 grados"
+   ],
+   "mostrar": "Diez"
+  },
+  {
+   "id": "2R20-F13",
+   "dif": "facil",
+   "ref": "2 R 20:13",
+   "pregunta": "¿Qué mostró Ezequías a los mensajeros que le trajeron presentes?",
+   "explicacion": "No dejó ninguna cosa sin mostrarles.",
+   "verificar": [
+    {
+     "ref": "20:13",
+     "contiene": [
+      "les mostró toda la casa de sus tesoros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La casa de sus tesoros",
+    "El arca del pacto",
+    "El sepulcro de David",
+    "El libro de la ley"
+   ]
+  },
+  {
+   "id": "2R20-F14",
+   "dif": "facil",
+   "ref": "2 R 20:14",
+   "pregunta": "¿De qué reino dijo Ezequías que habían venido los mensajeros que recibió en su casa?",
+   "explicacion": "Respondía a una pregunta.",
+   "verificar": [
+    {
+     "ref": "20:14",
+     "contiene": [
+      "De lejanas tierras han venido, de Babilonia"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "babilonia",
+    "de babilonia"
+   ],
+   "mostrar": "De Babilonia"
+  },
+  {
+   "id": "2R20-F15",
+   "dif": "facil",
+   "ref": "2 R 20:14",
+   "pregunta": "¿Quién preguntó a Ezequías qué habían dicho los mensajeros que lo visitaron?",
+   "explicacion": "También quiso saber qué habían visto.",
+   "verificar": [
+    {
+     "ref": "20:14",
+     "contiene": [
+      "el profeta Isaías vino al rey Ezequías, y le dijo: ¿Qué dijeron aquellos varones"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Isaías",
+    "Eliaquim",
+    "Sebna",
+    "Joa"
+   ]
+  },
+  {
+   "id": "2R20-F16",
+   "dif": "facil",
+   "ref": "2 R 20:21",
+   "pregunta": "¿Qué hijo de Ezequías reinó en su lugar?",
+   "explicacion": "Ezequías durmió con sus padres.",
+   "verificar": [
+    {
+     "ref": "20:21",
+     "contiene": [
+      "reinó en su lugar Manasés su hijo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "manases"
+   ],
+   "mostrar": "Manasés"
+  },
+  {
+   "id": "2R20-D01",
+   "dif": "dificil",
+   "ref": "2 R 20:1",
+   "pregunta": "¿De quién era hijo el profeta Isaías?",
+   "explicacion": "Fue a ver a Ezequías cuando enfermó.",
+   "verificar": [
+    {
+     "ref": "20:1",
+     "contiene": [
+      "el profeta Isaías hijo de Amoz"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "amoz",
+    "de amoz"
+   ],
+   "mostrar": "De Amoz"
+  },
+  {
+   "id": "2R20-D02",
+   "dif": "dificil",
+   "ref": "2 R 20:3",
+   "pregunta": "¿Cómo dice Ezequías en su oración que ha andado delante de Jehová, además de en verdad?",
+   "explicacion": "Pide a Jehová que haga memoria de ello.",
+   "verificar": [
+    {
+     "ref": "20:3",
+     "contiene": [
+      "he andado delante de ti en verdad y con íntegro corazón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con íntegro corazón",
+    "Con manos limpias",
+    "Con espíritu humilde",
+    "Con labios puros"
+   ]
+  },
+  {
+   "id": "2R20-D03",
+   "dif": "dificil",
+   "ref": "2 R 20:4",
+   "pregunta": "¿Dónde estaba Isaías cuando Jehová le mandó volver a Ezequías?",
+   "explicacion": "La respuesta de Jehová llegó enseguida.",
+   "verificar": [
+    {
+     "ref": "20:4",
+     "contiene": [
+      "antes que Isaías saliese hasta la mitad del patio"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Antes de la mitad del patio",
+    "A las puertas de la ciudad",
+    "A la entrada del templo",
+    "En su propia casa"
+   ]
+  },
+  {
+   "id": "2R20-D04",
+   "dif": "dificil",
+   "ref": "2 R 20:5",
+   "pregunta": "¿Cómo llama Jehová a Ezequías al enviarle de nuevo a Isaías?",
+   "explicacion": "Le envía la respuesta a su oración.",
+   "verificar": [
+    {
+     "ref": "20:5",
+     "contiene": [
+      "di a Ezequías, príncipe de mi pueblo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Príncipe de mi pueblo",
+    "Pastor de mi rebaño",
+    "Hijo de mi sierva",
+    "Guarda de mi casa"
+   ]
+  },
+  {
+   "id": "2R20-D05",
+   "dif": "dificil",
+   "ref": "2 R 20:5",
+   "pregunta": "¿Como Dios de qué antepasado de Ezequías se presenta Jehová al responder a su oración?",
+   "explicacion": "El texto lo llama padre de Ezequías.",
+   "verificar": [
+    {
+     "ref": "20:5",
+     "contiene": [
+      "Así dice Jehová, el Dios de David tu padre"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "david",
+    "de david",
+    "el rey david",
+    "david su padre",
+    "su padre david"
+   ],
+   "mostrar": "David"
+  },
+  {
+   "id": "2R20-D06",
+   "dif": "dificil",
+   "ref": "2 R 20:10",
+   "pregunta": "¿Qué le parecía fácil a Ezequías que hiciera la sombra?",
+   "explicacion": "Isaías le había propuesto dos posibilidades.",
+   "verificar": [
+    {
+     "ref": "20:10",
+     "contiene": [
+      "Fácil cosa es que la sombra decline diez grados"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Declinar",
+    "Volver atrás",
+    "Detenerse",
+    "Desaparecer"
+   ]
+  },
+  {
+   "id": "2R20-D07",
+   "dif": "dificil",
+   "ref": "2 R 20:11",
+   "pregunta": "¿De quién era el reloj en que se movió la sombra?",
+   "explicacion": "Jehová respondió allí al clamor de Isaías.",
+   "verificar": [
+    {
+     "ref": "20:11",
+     "contiene": [
+      "en el reloj de Acaz"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "acaz",
+    "de acaz",
+    "el rey acaz",
+    "del rey acaz"
+   ],
+   "mostrar": "De Acaz"
+  },
+  {
+   "id": "2R20-D08",
+   "dif": "dificil",
+   "ref": "2 R 20:12",
+   "pregunta": "¿Qué rey envió mensajeros con presentes a Ezequías?",
+   "explicacion": "Era hijo de Baladán.",
+   "verificar": [
+    {
+     "ref": "20:12",
+     "contiene": [
+      "Merodac-baladán hijo de Baladán, rey de Babilonia, envió mensajeros con cartas y presentes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Merodac-baladán",
+    "Nabucodonosor",
+    "Evil-merodac",
+    "Tirhaca"
+   ]
+  },
+  {
+   "id": "2R20-D09",
+   "dif": "dificil",
+   "ref": "2 R 20:12",
+   "pregunta": "Además de presentes, ¿qué traían a Ezequías los mensajeros extranjeros?",
+   "explicacion": "Los enviaba un rey.",
+   "verificar": [
+    {
+     "ref": "20:12",
+     "contiene": [
+      "envió mensajeros con cartas y presentes a Ezequías"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cartas",
+    "unas cartas",
+    "las cartas"
+   ],
+   "mostrar": "Cartas"
+  },
+  {
+   "id": "2R20-D10",
+   "dif": "dificil",
+   "ref": "2 R 20:13",
+   "pregunta": "Además de plata, oro y especias, ¿qué nombra el texto entre lo que Ezequías mostró a los mensajeros?",
+   "explicacion": "También les enseñó la casa de sus armas.",
+   "verificar": [
+    {
+     "ref": "20:13",
+     "contiene": [
+      "plata, oro, y especias, y ungüentos preciosos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ungüentos preciosos",
+    "Colmillos de marfil",
+    "Vestidos de púrpura",
+    "Maderas de sándalo"
+   ]
+  },
+  {
+   "id": "2R20-D11",
+   "dif": "dificil",
+   "ref": "2 R 20:14",
+   "pregunta": "¿Cómo eran las tierras de donde venían los mensajeros, según respondió Ezequías?",
+   "explicacion": "Isaías le había preguntado por ellos.",
+   "verificar": [
+    {
+     "ref": "20:14",
+     "contiene": [
+      "De lejanas tierras han venido"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lejanas",
+    "Vecinas",
+    "Desiertas",
+    "Fértiles"
+   ]
+  },
+  {
+   "id": "2R20-D12",
+   "dif": "dificil",
+   "ref": "2 R 20:17",
+   "pregunta": "Además de lo que está en casa de Ezequías, ¿qué será llevado, según anuncia Isaías?",
+   "explicacion": "Dice que no quedará nada.",
+   "verificar": [
+    {
+     "ref": "20:17",
+     "contiene": [
+      "todo lo que tus padres han atesorado hasta hoy, será llevado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo que sus padres atesoraron",
+    "Lo que sus siervos sembraron",
+    "Lo que sus capitanes ganaron",
+    "Lo que sus hijos compraron"
+   ]
+  },
+  {
+   "id": "2R20-D13",
+   "dif": "dificil",
+   "ref": "2 R 20:18",
+   "pregunta": "¿Qué serán en un palacio extranjero hijos que saldrán de Ezequías, según anuncia Isaías?",
+   "explicacion": "Isaías lo dice como palabra de Jehová.",
+   "verificar": [
+    {
+     "ref": "20:18",
+     "contiene": [
+      "serán eunucos en el palacio del rey de Babilonia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Eunucos",
+    "Coperos",
+    "Escribas",
+    "Porteros"
+   ]
+  },
+  {
+   "id": "2R20-D14",
+   "dif": "dificil",
+   "ref": "2 R 20:19",
+   "pregunta": "¿Cómo llama Ezequías a la palabra de Jehová que Isaías le anuncia sobre su casa y sus hijos?",
+   "explicacion": "Después habla de lo que habrá en sus días.",
+   "verificar": [
+    {
+     "ref": "20:19",
+     "contiene": [
+      "La palabra de Jehová que has hablado, es buena"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Buena",
+    "Dura",
+    "Justa",
+    "Amarga"
+   ]
+  },
+  {
+   "id": "2R20-D15",
+   "dif": "dificil",
+   "ref": "2 R 20:19",
+   "pregunta": "¿Qué dos cosas dice Ezequías que habrá al menos en sus días?",
+   "explicacion": "Lo dice tras oír el anuncio de Isaías.",
+   "verificar": [
+    {
+     "ref": "20:19",
+     "contiene": [
+      "Habrá al menos paz y seguridad en mis días"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "paz seguridad",
+    "paz y seguridad",
+    "la paz y la seguridad"
+   ],
+   "mostrar": "Paz y seguridad",
+   "conjunto": true
+  },
+  {
+   "id": "2R20-D16",
+   "dif": "dificil",
+   "ref": "2 R 20:20",
+   "pregunta": "Además del estanque, ¿qué hizo Ezequías, que metió las aguas en la ciudad?",
+   "explicacion": "Se menciona entre sus hechos.",
+   "verificar": [
+    {
+     "ref": "20:20",
+     "contiene": [
+      "cómo hizo el estanque y el conducto, y metió las aguas en la ciudad"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "conducto",
+    "el conducto",
+    "un conducto"
+   ],
+   "mostrar": "El conducto"
+  },
+  {
+   "id": "2R20-D17",
+   "dif": "dificil",
+   "ref": "2 R 20:20",
+   "pregunta": "¿En qué libro dice el texto que están escritos los demás hechos de Ezequías?",
+   "explicacion": "Allí se cuenta también su poderío.",
+   "verificar": [
+    {
+     "ref": "20:20",
+     "contiene": [
+      "el libro de las crónicas de los reyes de Judá"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En las crónicas de los reyes de Judá",
+    "En las crónicas de los reyes de Israel",
+    "En el libro de las batallas de Jehová",
+    "En el libro de Jaser"
+   ]
+  }
+ ]
+}

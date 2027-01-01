@@ -1,0 +1,850 @@
+{
+ "libro": "2 Reyes",
+ "nivel": "2 Reyes 22",
+ "titulo": "El reinado de Josías",
+ "capitulos": [
+  22
+ ],
+ "preguntas": [
+  {
+   "id": "2R22-F01",
+   "dif": "facil",
+   "ref": "2 R 22:1",
+   "pregunta": "¿Qué edad tenía Josías cuando comenzó a reinar?",
+   "explicacion": "Era todavía un niño.",
+   "verificar": [
+    {
+     "ref": "22:1",
+     "contiene": [
+      "Cuando Josías comenzó a reinar era de ocho años"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "8",
+    "ocho",
+    "ocho anos",
+    "8 anos"
+   ],
+   "mostrar": "Ocho años"
+  },
+  {
+   "id": "2R22-F02",
+   "dif": "facil",
+   "ref": "2 R 22:1",
+   "pregunta": "¿Cuántos años reinó Josías en Jerusalén?",
+   "explicacion": "Hizo lo recto ante los ojos de Jehová.",
+   "verificar": [
+    {
+     "ref": "22:1",
+     "contiene": [
+      "reinó en Jerusalén treinta y un años"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Treinta y un años",
+    "Cuarenta y un años",
+    "Veintinueve años",
+    "Cincuenta y dos años"
+   ]
+  },
+  {
+   "id": "2R22-F03",
+   "dif": "facil",
+   "ref": "2 R 22:2",
+   "pregunta": "¿En el camino de qué rey anduvo Josías?",
+   "explicacion": "No se apartó a derecha ni a izquierda.",
+   "verificar": [
+    {
+     "ref": "22:2",
+     "contiene": [
+      "anduvo en todo el camino de David su padre"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "david",
+    "de david",
+    "el rey david",
+    "del rey david"
+   ],
+   "mostrar": "De David"
+  },
+  {
+   "id": "2R22-F04",
+   "dif": "facil",
+   "ref": "2 R 22:3",
+   "pregunta": "¿Qué oficio tenía Safán, a quien Josías envió a la casa de Jehová?",
+   "explicacion": "Llevaba un encargo del rey.",
+   "verificar": [
+    {
+     "ref": "22:3",
+     "contiene": [
+      "a Safán hijo de Azalía, hijo de Mesulam, escriba"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "escriba",
+    "el escriba",
+    "era escriba"
+   ],
+   "mostrar": "Escriba"
+  },
+  {
+   "id": "2R22-F05",
+   "dif": "facil",
+   "ref": "2 R 22:4",
+   "pregunta": "¿Qué cargo tenía Hilcías?",
+   "explicacion": "Josías le hizo llegar un encargo.",
+   "verificar": [
+    {
+     "ref": "22:4",
+     "contiene": [
+      "Ve al sumo sacerdote Hilcías"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sumo sacerdote",
+    "el sumo sacerdote",
+    "sacerdote"
+   ],
+   "mostrar": "Sumo sacerdote"
+  },
+  {
+   "id": "2R22-F06",
+   "dif": "facil",
+   "ref": "2 R 22:4",
+   "pregunta": "¿Qué debía recoger Hilcías por orden de Josías?",
+   "explicacion": "Se destinaría a una obra.",
+   "verificar": [
+    {
+     "ref": "22:4",
+     "contiene": [
+      "dile que recoja el dinero que han traído a la casa de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El dinero llevado a la casa de Jehová",
+    "La leña cortada para los sacrificios",
+    "Los utensilios guardados en el palacio",
+    "El trigo entregado como diezmo"
+   ]
+  },
+  {
+   "id": "2R22-F07",
+   "dif": "facil",
+   "ref": "2 R 22:5",
+   "pregunta": "¿Qué se debía reparar en la casa de Jehová?",
+   "explicacion": "El rey se ocupó del arreglo de la casa.",
+   "verificar": [
+    {
+     "ref": "22:5",
+     "contiene": [
+      "para reparar las grietas de la casa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las grietas",
+    "Las puertas",
+    "Las columnas",
+    "Las ventanas"
+   ]
+  },
+  {
+   "id": "2R22-F08",
+   "dif": "facil",
+   "ref": "2 R 22:8",
+   "pregunta": "¿Quién halló el libro de la ley?",
+   "explicacion": "Después se lo dio a otra persona.",
+   "verificar": [
+    {
+     "ref": "22:8",
+     "contiene": [
+      "dijo el sumo sacerdote Hilcías al escriba Safán: He hallado el libro de la ley"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hilcías",
+    "Ahicam",
+    "Acbor",
+    "Asaías"
+   ]
+  },
+  {
+   "id": "2R22-F09",
+   "dif": "facil",
+   "ref": "2 R 22:8",
+   "pregunta": "¿Dónde fue hallado el libro de la ley?",
+   "explicacion": "Se halló en tiempos del rey Josías.",
+   "verificar": [
+    {
+     "ref": "22:8",
+     "contiene": [
+      "He hallado el libro de la ley en la casa de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En la casa de Jehová",
+    "En la casa del rey",
+    "En el huerto de Uza",
+    "En la puerta de la ciudad"
+   ]
+  },
+  {
+   "id": "2R22-F10",
+   "dif": "facil",
+   "ref": "2 R 22:10",
+   "pregunta": "¿Quién leyó el libro de la ley delante del rey Josías?",
+   "explicacion": "El libro se lo había dado el sacerdote.",
+   "verificar": [
+    {
+     "ref": "22:10",
+     "contiene": [
+      "Y lo leyó Safán delante del rey"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "safan",
+    "el escriba safan",
+    "safan el escriba"
+   ],
+   "mostrar": "Safán"
+  },
+  {
+   "id": "2R22-F11",
+   "dif": "facil",
+   "ref": "2 R 22:11",
+   "pregunta": "¿Qué hizo Josías en cuanto oyó las palabras del libro de la ley?",
+   "explicacion": "Luego dio una orden a varios hombres.",
+   "verificar": [
+    {
+     "ref": "22:11",
+     "contiene": [
+      "hubo oído las palabras del libro de la ley, rasgó sus vestidos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Rasgó sus vestidos",
+    "Quemó el libro",
+    "Tocó la trompeta",
+    "Subió a su carro"
+   ]
+  },
+  {
+   "id": "2R22-F12",
+   "dif": "facil",
+   "ref": "2 R 22:13",
+   "pregunta": "¿Por qué se había encendido la ira de Jehová, según Josías?",
+   "explicacion": "No habían hecho lo que estaba escrito.",
+   "verificar": [
+    {
+     "ref": "22:13",
+     "contiene": [
+      "por cuanto nuestros padres no escucharon las palabras de este libro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque sus padres no escucharon el libro",
+    "Porque los obreros robaron en el templo",
+    "Porque el pueblo pidió ayuda a Egipto",
+    "Porque los sacerdotes dejaron sus turnos"
+   ]
+  },
+  {
+   "id": "2R22-F13",
+   "dif": "facil",
+   "ref": "2 R 22:14",
+   "pregunta": "¿A qué profetisa fueron los enviados de Josías?",
+   "explicacion": "Hablaron con ella en la ciudad donde moraba.",
+   "verificar": [
+    {
+     "ref": "22:14",
+     "contiene": [
+      "a la profetisa Hulda"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "hulda",
+    "a hulda",
+    "la profetisa hulda",
+    "a la profetisa hulda"
+   ],
+   "mostrar": "Hulda"
+  },
+  {
+   "id": "2R22-F14",
+   "dif": "facil",
+   "ref": "2 R 22:14",
+   "pregunta": "¿En qué ciudad moraba la profetisa consultada por los enviados de Josías?",
+   "explicacion": "Los enviados hablaron allí con ella.",
+   "verificar": [
+    {
+     "ref": "22:14",
+     "contiene": [
+      "la cual moraba en Jerusalén"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En Jerusalén",
+    "En Hebrón",
+    "En Samaria",
+    "En Jericó"
+   ]
+  },
+  {
+   "id": "2R22-F15",
+   "dif": "facil",
+   "ref": "2 R 22:19",
+   "pregunta": "¿Qué le pasó al corazón de Josías al oír lo que Jehová había pronunciado?",
+   "explicacion": "También se humilló delante de Jehová.",
+   "verificar": [
+    {
+     "ref": "22:19",
+     "contiene": [
+      "tu corazón se enterneció, y te humillaste delante de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se enterneció",
+    "Se endureció",
+    "Se enalteció",
+    "Se enfrió"
+   ]
+  },
+  {
+   "id": "2R22-F16",
+   "dif": "facil",
+   "ref": "2 R 22:19",
+   "pregunta": "¿Qué hizo Josías en presencia de Jehová, según la respuesta que le llevaron?",
+   "explicacion": "Jehová dijo que le había oído.",
+   "verificar": [
+    {
+     "ref": "22:19",
+     "contiene": [
+      "lloraste en mi presencia, también yo te he oído"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lloró",
+    "Cantó",
+    "Danzó",
+    "Ayunó"
+   ]
+  },
+  {
+   "id": "2R22-F17",
+   "dif": "facil",
+   "ref": "2 R 22:20",
+   "pregunta": "¿Cómo sería llevado Josías a su sepulcro, según dijo Jehová?",
+   "explicacion": "Es parte de la respuesta que recibió el rey.",
+   "verificar": [
+    {
+     "ref": "22:20",
+     "contiene": [
+      "serás llevado a tu sepulcro en paz"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En paz",
+    "En secreto",
+    "En un carro",
+    "En hombros"
+   ]
+  },
+  {
+   "id": "2R22-F18",
+   "dif": "facil",
+   "ref": "2 R 22:20",
+   "pregunta": "¿Qué no verían los ojos de Josías?",
+   "explicacion": "Jehová lo recogería antes.",
+   "verificar": [
+    {
+     "ref": "22:20",
+     "contiene": [
+      "no verán tus ojos todo el mal que yo traigo sobre este lugar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El mal que vendría sobre el lugar",
+    "La muerte de sus propios hijos",
+    "El final de la obra del templo",
+    "La llegada del rey de Asiria"
+   ]
+  },
+  {
+   "id": "2R22-F19",
+   "dif": "facil",
+   "ref": "2 R 22:20",
+   "pregunta": "¿Con quiénes dijo Jehová que recogería a Josías?",
+   "explicacion": "La promesa iba dirigida al rey de Judá.",
+   "verificar": [
+    {
+     "ref": "22:20",
+     "contiene": [
+      "yo te recogeré con tus padres"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con sus padres",
+    "Con sus hijos",
+    "Con los profetas",
+    "Con los ancianos"
+   ]
+  },
+  {
+   "id": "2R22-D01",
+   "dif": "dificil",
+   "ref": "2 R 22:1",
+   "pregunta": "¿Cómo se llamaba la madre de Josías?",
+   "explicacion": "Su familia era de Boscat.",
+   "verificar": [
+    {
+     "ref": "22:1",
+     "contiene": [
+      "El nombre de su madre fue Jedida"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Jedida",
+    "Hamutal",
+    "Mesulemet",
+    "Hepsiba"
+   ]
+  },
+  {
+   "id": "2R22-D02",
+   "dif": "dificil",
+   "ref": "2 R 22:1",
+   "pregunta": "¿Cómo se llamaba el abuelo materno de Josías?",
+   "explicacion": "Era de Boscat.",
+   "verificar": [
+    {
+     "ref": "22:1",
+     "contiene": [
+      "hija de Adaía, de Boscat"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Adaía",
+    "Haruz",
+    "Ticva",
+    "Harhas"
+   ]
+  },
+  {
+   "id": "2R22-D03",
+   "dif": "dificil",
+   "ref": "2 R 22:3",
+   "pregunta": "¿A los cuántos años del rey Josías fue enviado Safán a la casa de Jehová?",
+   "explicacion": "Llevaba un encargo para el sumo sacerdote.",
+   "verificar": [
+    {
+     "ref": "22:3",
+     "contiene": [
+      "A los dieciocho años del rey Josías, envió el rey a Safán"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "18",
+    "dieciocho",
+    "a los dieciocho",
+    "dieciocho anos",
+    "18 anos",
+    "a los dieciocho anos",
+    "a los 18"
+   ],
+   "mostrar": "A los dieciocho años"
+  },
+  {
+   "id": "2R22-D04",
+   "dif": "dificil",
+   "ref": "2 R 22:3",
+   "pregunta": "¿Quién era el padre de Safán?",
+   "explicacion": "También se nombra a su abuelo Mesulam.",
+   "verificar": [
+    {
+     "ref": "22:3",
+     "contiene": [
+      "a Safán hijo de Azalía"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Azalía",
+    "Micaías",
+    "Salum",
+    "Ticva"
+   ]
+  },
+  {
+   "id": "2R22-D05",
+   "dif": "dificil",
+   "ref": "2 R 22:4",
+   "pregunta": "¿Quiénes habían recogido del pueblo lo que se llevó a la casa de Jehová?",
+   "explicacion": "El rey quiso emplearlo en el arreglo de la casa.",
+   "verificar": [
+    {
+     "ref": "22:4",
+     "contiene": [
+      "que han recogido del pueblo los guardianes de la puerta"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los guardianes de la puerta",
+    "Los ancianos de la ciudad",
+    "Los siervos del rey",
+    "Los cantores del templo"
+   ]
+  },
+  {
+   "id": "2R22-D06",
+   "dif": "dificil",
+   "ref": "2 R 22:6",
+   "pregunta": "¿Qué obreros se mencionan para el arreglo de la casa de Jehová, además de los carpinteros y los maestros?",
+   "explicacion": "Trabajaban en la reparación.",
+   "verificar": [
+    {
+     "ref": "22:6",
+     "contiene": [
+      "a los carpinteros, maestros y albañiles"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "albaniles",
+    "los albaniles",
+    "a los albaniles"
+   ],
+   "mostrar": "Los albañiles"
+  },
+  {
+   "id": "2R22-D07",
+   "dif": "dificil",
+   "ref": "2 R 22:6",
+   "pregunta": "¿Qué materiales se comprarían para la casa de Jehová?",
+   "explicacion": "Eran para la reparación.",
+   "verificar": [
+    {
+     "ref": "22:6",
+     "contiene": [
+      "para comprar madera y piedra de cantería"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Madera y piedra de cantería",
+    "Hierro y bronce",
+    "Lino y pieles",
+    "Ladrillos y asfalto"
+   ]
+  },
+  {
+   "id": "2R22-D08",
+   "dif": "dificil",
+   "ref": "2 R 22:7",
+   "pregunta": "¿Por qué no se pedirían cuentas a los encargados de la obra del templo?",
+   "explicacion": "Tenían a su cargo el arreglo de la casa.",
+   "verificar": [
+    {
+     "ref": "22:7",
+     "contiene": [
+      "porque ellos proceden con honradez"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque procedían con honradez",
+    "Porque eran parientes del rey",
+    "Porque trabajaban sin salario",
+    "Porque eran todos levitas"
+   ]
+  },
+  {
+   "id": "2R22-D09",
+   "dif": "dificil",
+   "ref": "2 R 22:12",
+   "pregunta": "¿Qué hijo de Safán fue uno de los enviados por Josías?",
+   "explicacion": "Fue con los demás a consultar a la profetisa.",
+   "verificar": [
+    {
+     "ref": "22:12",
+     "contiene": [
+      "a Ahicam hijo de Safán"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ahicam"
+   ],
+   "mostrar": "Ahicam"
+  },
+  {
+   "id": "2R22-D10",
+   "dif": "dificil",
+   "ref": "2 R 22:12",
+   "pregunta": "¿De quién era hijo Acbor, uno de los enviados de Josías?",
+   "explicacion": "Fue con los demás a consultar a la profetisa.",
+   "verificar": [
+    {
+     "ref": "22:12",
+     "contiene": [
+      "a Acbor hijo de Micaías"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Micaías",
+    "De Mesulam",
+    "De Azalía",
+    "De Harhas"
+   ]
+  },
+  {
+   "id": "2R22-D11",
+   "dif": "dificil",
+   "ref": "2 R 22:12",
+   "pregunta": "¿A cuál de sus enviados se le llama «siervo del rey»?",
+   "explicacion": "Se le nombra el último del grupo.",
+   "verificar": [
+    {
+     "ref": "22:12",
+     "contiene": [
+      "a Asaías siervo del rey"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A Asaías",
+    "A Acbor",
+    "A Ahicam",
+    "A Hilcías"
+   ]
+  },
+  {
+   "id": "2R22-D12",
+   "dif": "dificil",
+   "ref": "2 R 22:13",
+   "pregunta": "Además de por el rey, ¿por quiénes debían preguntar a Jehová los enviados de Josías?",
+   "explicacion": "El motivo eran las palabras del libro.",
+   "verificar": [
+    {
+     "ref": "22:13",
+     "contiene": [
+      "preguntad a Jehová por mí, y por el pueblo, y por todo Judá"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por el pueblo y por todo Judá",
+    "Por los sacerdotes y los levitas",
+    "Por los reyes de Israel y de Siria",
+    "Por los obreros y los guardianes"
+   ]
+  },
+  {
+   "id": "2R22-D13",
+   "dif": "dificil",
+   "ref": "2 R 22:14",
+   "pregunta": "¿Cómo se llamaba el marido de la profetisa consultada por los enviados de Josías?",
+   "explicacion": "Era hijo de Ticva.",
+   "verificar": [
+    {
+     "ref": "22:14",
+     "contiene": [
+      "mujer de Salum hijo de Ticva"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Salum",
+    "Harhas",
+    "Mesulam",
+    "Micaías"
+   ]
+  },
+  {
+   "id": "2R22-D14",
+   "dif": "dificil",
+   "ref": "2 R 22:14",
+   "pregunta": "¿Qué cargo se menciona al presentar a la familia del marido de la profetisa?",
+   "explicacion": "Aparece junto a los nombres de sus antepasados.",
+   "verificar": [
+    {
+     "ref": "22:14",
+     "contiene": [
+      "hijo de Harhas, guarda de las vestiduras"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Guarda de las vestiduras",
+    "Jefe de los cantores",
+    "Copero del rey",
+    "Mayordomo del palacio"
+   ]
+  },
+  {
+   "id": "2R22-D15",
+   "dif": "dificil",
+   "ref": "2 R 22:14",
+   "pregunta": "¿En qué parte de la ciudad moraba la profetisa?",
+   "explicacion": "Hasta allí fueron el sacerdote y los demás enviados.",
+   "verificar": [
+    {
+     "ref": "22:14",
+     "contiene": [
+      "en la segunda parte de la ciudad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En la segunda",
+    "En la primera",
+    "En la tercera",
+    "En la cuarta"
+   ]
+  },
+  {
+   "id": "2R22-D16",
+   "dif": "dificil",
+   "ref": "2 R 22:15",
+   "pregunta": "¿Cómo se refirió la profetisa a Josías al empezar su respuesta?",
+   "explicacion": "Habló en nombre de Jehová el Dios de Israel.",
+   "verificar": [
+    {
+     "ref": "22:15",
+     "contiene": [
+      "Decid al varón que os envió a mí"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El varón que os envió a mí",
+    "El hijo que me fue dado",
+    "El ungido que os gobierna",
+    "El pastor que os guía"
+   ]
+  },
+  {
+   "id": "2R22-D17",
+   "dif": "dificil",
+   "ref": "2 R 22:17",
+   "pregunta": "¿Qué quemaron a dioses ajenos los que dejaron a Jehová, según la profetisa?",
+   "explicacion": "Así lo provocaron a ira.",
+   "verificar": [
+    {
+     "ref": "22:17",
+     "contiene": [
+      "me dejaron a mí, y quemaron incienso a dioses ajenos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "incienso",
+    "el incienso"
+   ],
+   "mostrar": "Incienso"
+  },
+  {
+   "id": "2R22-D18",
+   "dif": "dificil",
+   "ref": "2 R 22:17",
+   "pregunta": "¿Qué respondió la profetisa a los enviados de Josías sobre la ira de Jehová?",
+   "explicacion": "Se había encendido por la obra de sus manos.",
+   "verificar": [
+    {
+     "ref": "22:17",
+     "contiene": [
+      "mi ira se ha encendido contra este lugar, y no se apagará"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que no se apagaría",
+    "Que duraría setenta años",
+    "Que pasaría en un día",
+    "Que caería primero sobre el rey"
+   ]
+  },
+  {
+   "id": "2R22-D19",
+   "dif": "dificil",
+   "ref": "2 R 22:19",
+   "pregunta": "¿Qué vendrían a ser los moradores del lugar del que habló la profetisa?",
+   "explicacion": "Josías se humilló al oírlo.",
+   "verificar": [
+    {
+     "ref": "22:19",
+     "contiene": [
+      "que vendrán a ser asolados y malditos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Asolados y malditos",
+    "Pobres y errantes",
+    "Siervos y extranjeros",
+    "Ciegos y mudos"
+   ]
+  }
+ ]
+}

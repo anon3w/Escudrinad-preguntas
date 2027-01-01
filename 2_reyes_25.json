@@ -1,0 +1,911 @@
+{
+ "libro": "2 Reyes",
+ "nivel": "2 Reyes 25",
+ "titulo": "La caída de Jerusalén",
+ "capitulos": [
+  25
+ ],
+ "preguntas": [
+  {
+   "id": "2R25-F01",
+   "dif": "facil",
+   "ref": "2 R 25:1",
+   "pregunta": "¿Qué levantó el ejército de Babilonia alrededor de Jerusalén al sitiarla?",
+   "explicacion": "El rey de Babilonia vino con todo su ejército.",
+   "verificar": [
+    {
+     "ref": "25:1",
+     "contiene": [
+      "y levantó torres contra ella alrededor"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "torres",
+    "unas torres",
+    "las torres"
+   ],
+   "mostrar": "Torres"
+  },
+  {
+   "id": "2R25-F02",
+   "dif": "facil",
+   "ref": "2 R 25:3",
+   "pregunta": "¿Qué llegó a faltarle al pueblo durante el sitio de Jerusalén?",
+   "explicacion": "El hambre había prevalecido en la ciudad.",
+   "verificar": [
+    {
+     "ref": "25:3",
+     "contiene": [
+      "hasta que no hubo pan para el pueblo de la tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El pan",
+    "El agua",
+    "La leña",
+    "El aceite"
+   ]
+  },
+  {
+   "id": "2R25-F03",
+   "dif": "facil",
+   "ref": "2 R 25:4",
+   "pregunta": "¿En qué momento del día huyeron de Jerusalén los hombres de guerra?",
+   "explicacion": "Los caldeos estaban alrededor de la ciudad.",
+   "verificar": [
+    {
+     "ref": "25:4",
+     "contiene": [
+      "huyeron de noche todos los hombres de guerra"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "de noche",
+    "noche",
+    "la noche",
+    "por la noche",
+    "en la noche"
+   ],
+   "mostrar": "De noche"
+  },
+  {
+   "id": "2R25-F04",
+   "dif": "facil",
+   "ref": "2 R 25:5",
+   "pregunta": "¿Dónde apresaron los caldeos al rey Sedequías?",
+   "explicacion": "El ejército enemigo lo había seguido.",
+   "verificar": [
+    {
+     "ref": "25:5",
+     "contiene": [
+      "lo apresó en las llanuras de Jericó"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En las llanuras de Jericó",
+    "En el monte de los Olivos",
+    "En el valle de Josafat",
+    "En el desierto de Beerseba"
+   ]
+  },
+  {
+   "id": "2R25-F05",
+   "dif": "facil",
+   "ref": "2 R 25:6",
+   "pregunta": "¿A qué lugar llevaron preso a Sedequías para presentarlo al rey de Babilonia?",
+   "explicacion": "Allí pronunciaron sentencia contra él.",
+   "verificar": [
+    {
+     "ref": "25:6",
+     "contiene": [
+      "le trajeron al rey de Babilonia en Ribla"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ribla",
+    "a ribla",
+    "en ribla"
+   ],
+   "mostrar": "Ribla"
+  },
+  {
+   "id": "2R25-F06",
+   "dif": "facil",
+   "ref": "2 R 25:7",
+   "pregunta": "¿Qué le hicieron a Sedequías después de dictar sentencia contra él?",
+   "explicacion": "Antes había visto morir a sus hijos.",
+   "verificar": [
+    {
+     "ref": "25:7",
+     "contiene": [
+      "a Sedequías le sacaron los ojos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Le sacaron los ojos",
+    "Le cortaron las manos",
+    "Le raparon la barba",
+    "Le marcaron la frente"
+   ]
+  },
+  {
+   "id": "2R25-F07",
+   "dif": "facil",
+   "ref": "2 R 25:7",
+   "pregunta": "¿Cómo llevaron a Sedequías a Babilonia?",
+   "explicacion": "Iba como prisionero.",
+   "verificar": [
+    {
+     "ref": "25:7",
+     "contiene": [
+      "atado con cadenas lo llevaron a Babilonia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Atado con cadenas",
+    "Montado en un carro",
+    "Vestido de cilicio",
+    "Montado en un asno"
+   ]
+  },
+  {
+   "id": "2R25-F08",
+   "dif": "facil",
+   "ref": "2 R 25:8",
+   "pregunta": "¿Cómo se llamaba el capitán de la guardia que vino a Jerusalén?",
+   "explicacion": "Era siervo del rey de Babilonia.",
+   "verificar": [
+    {
+     "ref": "25:8",
+     "contiene": [
+      "vino a Jerusalén Nabuzaradán, capitán de la guardia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Nabuzaradán",
+    "Rabsaces",
+    "Tartán",
+    "Merodac-baladán"
+   ]
+  },
+  {
+   "id": "2R25-F09",
+   "dif": "facil",
+   "ref": "2 R 25:9",
+   "pregunta": "¿Qué hizo el capitán de la guardia con la casa de Jehová?",
+   "explicacion": "Lo mismo hizo con la casa del rey y las demás.",
+   "verificar": [
+    {
+     "ref": "25:9",
+     "contiene": [
+      "Y quemó la casa de Jehová, y la casa del rey"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La quemó",
+    "La cerró con llave",
+    "La hizo su cuartel",
+    "La dedicó a otro dios"
+   ]
+  },
+  {
+   "id": "2R25-F10",
+   "dif": "facil",
+   "ref": "2 R 25:10",
+   "pregunta": "¿Qué derribó alrededor de Jerusalén el ejército de los caldeos?",
+   "explicacion": "Lo hizo el ejército que estaba con el capitán de la guardia.",
+   "verificar": [
+    {
+     "ref": "25:10",
+     "contiene": [
+      "derribó los muros alrededor de Jerusalén"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "los muros",
+    "muros",
+    "el muro",
+    "muro",
+    "sus muros",
+    "las murallas",
+    "murallas",
+    "la muralla",
+    "muralla"
+   ],
+   "mostrar": "Los muros"
+  },
+  {
+   "id": "2R25-F11",
+   "dif": "facil",
+   "ref": "2 R 25:12",
+   "pregunta": "¿Para qué dejó el capitán de la guardia a los pobres de la tierra?",
+   "explicacion": "A otros del pueblo los llevó cautivos.",
+   "verificar": [
+    {
+     "ref": "25:12",
+     "contiene": [
+      "para que labrasen las viñas y la tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para labrar las viñas y la tierra",
+    "Para reedificar la ciudad",
+    "Para cuidar los rebaños del rey",
+    "Para guardar los caminos"
+   ]
+  },
+  {
+   "id": "2R25-F12",
+   "dif": "facil",
+   "ref": "2 R 25:13",
+   "pregunta": "¿De qué metal eran las columnas de la casa de Jehová que quebraron los caldeos?",
+   "explicacion": "Se llevaron el metal a Babilonia.",
+   "verificar": [
+    {
+     "ref": "25:13",
+     "contiene": [
+      "quebraron los caldeos las columnas de bronce"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "bronce",
+    "de bronce",
+    "el bronce"
+   ],
+   "mostrar": "De bronce"
+  },
+  {
+   "id": "2R25-F13",
+   "dif": "facil",
+   "ref": "2 R 25:22",
+   "pregunta": "¿A quién puso el rey de Babilonia por gobernador del pueblo que quedó en Judá?",
+   "explicacion": "Gobernó a los que no fueron llevados cautivos.",
+   "verificar": [
+    {
+     "ref": "25:22",
+     "contiene": [
+      "puso por gobernador a Gedalías"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "gedalias",
+    "a gedalias",
+    "gedalias hijo de ahicam"
+   ],
+   "mostrar": "Gedalías"
+  },
+  {
+   "id": "2R25-F14",
+   "dif": "facil",
+   "ref": "2 R 25:23",
+   "pregunta": "¿En qué lugar se presentaron los príncipes del ejército ante el gobernador de Judá?",
+   "explicacion": "Vinieron al oír de su nombramiento.",
+   "verificar": [
+    {
+     "ref": "25:23",
+     "contiene": [
+      "por gobernador a Gedalías, vinieron a él en Mizpa"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "mizpa",
+    "en mizpa",
+    "a mizpa"
+   ],
+   "mostrar": "Mizpa"
+  },
+  {
+   "id": "2R25-F15",
+   "dif": "facil",
+   "ref": "2 R 25:24",
+   "pregunta": "¿Qué aconsejó el gobernador de Judá a los príncipes del ejército?",
+   "explicacion": "Les dijo que habitaran en la tierra y que les iría bien.",
+   "verificar": [
+    {
+     "ref": "25:24",
+     "contiene": [
+      "servid al rey de Babilonia, y os irá bien"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Servir al rey de Babilonia",
+    "Reunir un nuevo ejército",
+    "Pedir ayuda a los sirios",
+    "Volver a levantar el templo"
+   ]
+  },
+  {
+   "id": "2R25-F16",
+   "dif": "facil",
+   "ref": "2 R 25:25",
+   "pregunta": "¿Quién vino con otros varones e hirió de muerte al gobernador de Judá?",
+   "explicacion": "También hirieron a los de Judá y a los caldeos que estaban con él.",
+   "verificar": [
+    {
+     "ref": "25:25",
+     "contiene": [
+      "vino Ismael hijo de Netanías",
+      "hirieron a Gedalías, y murió"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ismael",
+    "ismael hijo de netanias"
+   ],
+   "mostrar": "Ismael, hijo de Netanías"
+  },
+  {
+   "id": "2R25-F17",
+   "dif": "facil",
+   "ref": "2 R 25:26",
+   "pregunta": "¿A qué país se fue todo el pueblo después de la muerte del gobernador?",
+   "explicacion": "Tenían miedo de los caldeos.",
+   "verificar": [
+    {
+     "ref": "25:26",
+     "contiene": [
+      "se fueron a Egipto, por temor de los caldeos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "egipto",
+    "a egipto"
+   ],
+   "mostrar": "Egipto"
+  },
+  {
+   "id": "2R25-F18",
+   "dif": "facil",
+   "ref": "2 R 25:27",
+   "pregunta": "¿Qué rey de Babilonia sacó a Joaquín de la cárcel?",
+   "explicacion": "Lo hizo al comenzar su reinado.",
+   "verificar": [
+    {
+     "ref": "25:27",
+     "contiene": [
+      "Evil-merodac rey de Babilonia, en el primer año de su reinado, libertó a Joaquín"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Evil-merodac",
+    "Nabucodonosor",
+    "Belsasar",
+    "Senaquerib"
+   ]
+  },
+  {
+   "id": "2R25-F19",
+   "dif": "facil",
+   "ref": "2 R 25:28",
+   "pregunta": "¿Dónde puso el rey de Babilonia el trono de Joaquín?",
+   "explicacion": "También le habló con benevolencia.",
+   "verificar": [
+    {
+     "ref": "25:28",
+     "contiene": [
+      "puso su trono más alto que los tronos de los reyes que estaban con él en Babilonia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Más alto que los de otros reyes",
+    "A la entrada del palacio",
+    "Más bajo que los de sus príncipes",
+    "En medio de los cautivos"
+   ]
+  },
+  {
+   "id": "2R25-F20",
+   "dif": "facil",
+   "ref": "2 R 25:29",
+   "pregunta": "¿Durante cuánto tiempo comió Joaquín delante del rey de Babilonia, ya libre?",
+   "explicacion": "El rey le daba su comida diariamente.",
+   "verificar": [
+    {
+     "ref": "25:29",
+     "contiene": [
+      "comió siempre delante de él todos los días de su vida"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Todos los días de su vida",
+    "Solo durante un año",
+    "Hasta volver a Jerusalén",
+    "Siete días de fiesta"
+   ]
+  },
+  {
+   "id": "2R25-D01",
+   "dif": "dificil",
+   "ref": "2 R 25:1",
+   "pregunta": "¿A cuántos años del reinado de Sedequías vino el rey de Babilonia a sitiar Jerusalén?",
+   "explicacion": "Era el mes décimo.",
+   "verificar": [
+    {
+     "ref": "25:1",
+     "contiene": [
+      "Aconteció a los nueve años de su reinado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los nueve",
+    "A los cuatro",
+    "A los dos",
+    "A los seis"
+   ]
+  },
+  {
+   "id": "2R25-D02",
+   "dif": "dificil",
+   "ref": "2 R 25:2",
+   "pregunta": "¿Hasta qué año del rey Sedequías estuvo sitiada Jerusalén?",
+   "explicacion": "El hambre apretó antes del final.",
+   "verificar": [
+    {
+     "ref": "25:2",
+     "contiene": [
+      "estuvo la ciudad sitiada hasta el año undécimo del rey Sedequías"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "undecimo",
+    "el undecimo",
+    "hasta el undecimo",
+    "ano undecimo",
+    "el ano undecimo",
+    "undecimo ano",
+    "hasta el ano undecimo",
+    "once",
+    "11",
+    "ano once",
+    "el ano once"
+   ],
+   "mostrar": "Hasta el año undécimo"
+  },
+  {
+   "id": "2R25-D03",
+   "dif": "dificil",
+   "ref": "2 R 25:4",
+   "pregunta": "¿Junto a qué estaba la puerta por la que huyeron los hombres de guerra?",
+   "explicacion": "La puerta quedaba entre los dos muros.",
+   "verificar": [
+    {
+     "ref": "25:4",
+     "contiene": [
+      "entre los dos muros, junto a los huertos del rey"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los huertos del rey",
+    "El estanque de Siloé",
+    "La casa de Jehová",
+    "Los sepulcros de los reyes"
+   ]
+  },
+  {
+   "id": "2R25-D04",
+   "dif": "dificil",
+   "ref": "2 R 25:4",
+   "pregunta": "¿Por qué camino se fue el rey al huir de Jerusalén?",
+   "explicacion": "Los caldeos rodeaban la ciudad.",
+   "verificar": [
+    {
+     "ref": "25:4",
+     "contiene": [
+      "el rey se fue por el camino del Arabá"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El del Arabá",
+    "El de Bet-horón",
+    "El del mar",
+    "El de Hebrón"
+   ]
+  },
+  {
+   "id": "2R25-D05",
+   "dif": "dificil",
+   "ref": "2 R 25:5",
+   "pregunta": "¿Qué había pasado con el ejército de Sedequías cuando apresaron al rey?",
+   "explicacion": "El rey no tuvo quien lo defendiera.",
+   "verificar": [
+    {
+     "ref": "25:5",
+     "contiene": [
+      "habiendo sido dispersado todo su ejército"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Había sido dispersado",
+    "Se había pasado al enemigo",
+    "Había vuelto a la ciudad",
+    "Había acampado en Mizpa"
+   ]
+  },
+  {
+   "id": "2R25-D06",
+   "dif": "dificil",
+   "ref": "2 R 25:8",
+   "pregunta": "¿En qué año de Nabucodonosor vino a Jerusalén el capitán de la guardia?",
+   "explicacion": "Fue en el mes quinto.",
+   "verificar": [
+    {
+     "ref": "25:8",
+     "contiene": [
+      "siendo el año diecinueve de Nabucodonosor"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el diecinueve",
+    "En el doce",
+    "En el quince",
+    "En el treinta"
+   ]
+  },
+  {
+   "id": "2R25-D07",
+   "dif": "dificil",
+   "ref": "2 R 25:14",
+   "pregunta": "¿Qué objetos se nombran entre lo que los caldeos llevaron de la casa de Jehová?",
+   "explicacion": "Servían para ministrar en el templo.",
+   "verificar": [
+    {
+     "ref": "25:14",
+     "contiene": [
+      "las despabiladeras, los cucharones, y todos los utensilios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los cucharones",
+    "Las trompetas",
+    "Las cortinas",
+    "Las arpas"
+   ]
+  },
+  {
+   "id": "2R25-D08",
+   "dif": "dificil",
+   "ref": "2 R 25:16",
+   "pregunta": "¿Qué no fue posible hacer con las dos columnas, el mar y las basas?",
+   "explicacion": "Salomón los había hecho para la casa de Jehová.",
+   "verificar": [
+    {
+     "ref": "25:16",
+     "contiene": [
+      "no fue posible pesar todo esto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Pesarlos",
+    "Derribarlos",
+    "Sacarlos de la ciudad",
+    "Esconderlos"
+   ]
+  },
+  {
+   "id": "2R25-D09",
+   "dif": "dificil",
+   "ref": "2 R 25:17",
+   "pregunta": "¿Qué había sobre el capitel de cada columna de la casa de Jehová?",
+   "explicacion": "La labor era igual en las dos columnas.",
+   "verificar": [
+    {
+     "ref": "25:17",
+     "contiene": [
+      "sobre el capitel había una red y granadas alrededor"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Una red y granadas",
+    "Querubines y palmeras",
+    "Racimos de uvas",
+    "Leones y bueyes"
+   ]
+  },
+  {
+   "id": "2R25-D10",
+   "dif": "dificil",
+   "ref": "2 R 25:18",
+   "pregunta": "¿Cómo se llamaba el primer sacerdote que tomó el capitán de la guardia?",
+   "explicacion": "Fue llevado al rey de Babilonia.",
+   "verificar": [
+    {
+     "ref": "25:18",
+     "contiene": [
+      "Tomó entonces el capitán de la guardia al primer sacerdote Seraías"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Seraías",
+    "Hilcías",
+    "Urías",
+    "Joiada"
+   ]
+  },
+  {
+   "id": "2R25-D11",
+   "dif": "dificil",
+   "ref": "2 R 25:18",
+   "pregunta": "¿Qué cargo tenía Sofonías, uno de los que tomó el capitán de la guardia?",
+   "explicacion": "Lo tomaron junto con otros cargos importantes.",
+   "verificar": [
+    {
+     "ref": "25:18",
+     "contiene": [
+      "al segundo sacerdote Sofonías"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Segundo sacerdote",
+    "Guarda de la vajilla",
+    "Escriba del ejército",
+    "Consejero del rey"
+   ]
+  },
+  {
+   "id": "2R25-D12",
+   "dif": "dificil",
+   "ref": "2 R 25:19",
+   "pregunta": "¿Qué llevaba el principal escriba del ejército?",
+   "explicacion": "Estaba en la ciudad cuando lo tomaron.",
+   "verificar": [
+    {
+     "ref": "25:19",
+     "contiene": [
+      "que llevaba el registro de la gente del país"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El registro de la gente del país",
+    "Las cuentas de la casa real",
+    "Las cartas del rey",
+    "La lista de los utensilios"
+   ]
+  },
+  {
+   "id": "2R25-D13",
+   "dif": "dificil",
+   "ref": "2 R 25:19",
+   "pregunta": "¿Cuántos varones del pueblo de la tierra tomó de la ciudad el capitán de la guardia?",
+   "explicacion": "Los llevó al rey de Babilonia con los sacerdotes y consejeros.",
+   "verificar": [
+    {
+     "ref": "25:19",
+     "contiene": [
+      "sesenta varones del pueblo de la tierra"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sesenta",
+    "60",
+    "sesenta varones",
+    "60 varones"
+   ],
+   "mostrar": "Sesenta"
+  },
+  {
+   "id": "2R25-D14",
+   "dif": "dificil",
+   "ref": "2 R 25:21",
+   "pregunta": "¿En qué tierra estaba el lugar donde murieron los sacerdotes y consejeros llevados ante el rey de Babilonia?",
+   "explicacion": "Se los había llevado allí el capitán de la guardia.",
+   "verificar": [
+    {
+     "ref": "25:21",
+     "contiene": [
+      "los hirió y mató en Ribla, en tierra de Hamat"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hamat",
+    "Galaad",
+    "Basán",
+    "Edom"
+   ]
+  },
+  {
+   "id": "2R25-D15",
+   "dif": "dificil",
+   "ref": "2 R 25:22",
+   "pregunta": "¿Quién era el padre del gobernador que el rey de Babilonia puso en Judá?",
+   "explicacion": "Su abuelo era Safán.",
+   "verificar": [
+    {
+     "ref": "25:22",
+     "contiene": [
+      "a Gedalías hijo de Ahicam"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ahicam",
+    "Carea",
+    "Tanhumet",
+    "Elisama"
+   ]
+  },
+  {
+   "id": "2R25-D16",
+   "dif": "dificil",
+   "ref": "2 R 25:24",
+   "pregunta": "Antes de decirles que no temieran, ¿qué hizo el gobernador de Judá a los príncipes del ejército?",
+   "explicacion": "Alcanzaba a ellos y a los suyos.",
+   "verificar": [
+    {
+     "ref": "25:24",
+     "contiene": [
+      "Entonces Gedalías les hizo juramento a ellos y a los suyos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un juramento",
+    "Un banquete",
+    "Un regalo",
+    "Un sacrificio"
+   ]
+  },
+  {
+   "id": "2R25-D17",
+   "dif": "dificil",
+   "ref": "2 R 25:25",
+   "pregunta": "¿Cuántos varones acompañaban al que mató al gobernador de Judá?",
+   "explicacion": "Ocurrió en el mes séptimo.",
+   "verificar": [
+    {
+     "ref": "25:25",
+     "contiene": [
+      "y con él diez varones"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "diez",
+    "10",
+    "diez varones",
+    "10 varones"
+   ],
+   "mostrar": "Diez"
+  },
+  {
+   "id": "2R25-D18",
+   "dif": "dificil",
+   "ref": "2 R 25:25",
+   "pregunta": "¿De qué estirpe era el hombre que mató al gobernador de Judá?",
+   "explicacion": "Se nombra también a su abuelo, Elisama.",
+   "verificar": [
+    {
+     "ref": "25:25",
+     "contiene": [
+      "de la estirpe real"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De la estirpe real",
+    "De la estirpe sacerdotal",
+    "De estirpe caldea",
+    "De estirpe filistea"
+   ]
+  },
+  {
+   "id": "2R25-D19",
+   "dif": "dificil",
+   "ref": "2 R 25:27",
+   "pregunta": "¿A cuántos años de su cautiverio fue libertado Joaquín?",
+   "explicacion": "Fue en el mes duodécimo.",
+   "verificar": [
+    {
+     "ref": "25:27",
+     "contiene": [
+      "a los treinta y siete años del cautiverio de Joaquín"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "treinta y siete",
+    "37",
+    "treinta y siete anos",
+    "37 anos",
+    "a los treinta y siete",
+    "a los treinta y siete anos",
+    "a los 37 anos"
+   ],
+   "mostrar": "A los treinta y siete años"
+  },
+  {
+   "id": "2R25-D20",
+   "dif": "dificil",
+   "ref": "2 R 25:29",
+   "pregunta": "¿Qué le cambió el rey de Babilonia a Joaquín cuando lo libertó?",
+   "explicacion": "Dejó de ir vestido como un preso.",
+   "verificar": [
+    {
+     "ref": "25:29",
+     "contiene": [
+      "Y le cambió los vestidos de prisionero"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los vestidos",
+    "El nombre",
+    "Los siervos",
+    "La corona"
+   ]
+  }
+ ]
+}

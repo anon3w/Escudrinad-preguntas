@@ -1,0 +1,504 @@
+{
+ "libro": "1 Crónicas",
+ "nivel": "1 Crónicas 2",
+ "titulo": "Los descendientes de Judá",
+ "capitulos": [
+  2
+ ],
+ "preguntas": [
+  {
+   "id": "1CR02-F01",
+   "dif": "facil",
+   "ref": "1 Cr 2:1-2",
+   "pregunta": "¿Cuál de estos nombres está en la lista de los hijos de Israel?",
+   "explicacion": "La lista tiene doce nombres.",
+   "verificar": [
+    {
+     "ref": "2:1",
+     "contiene": [
+      "Estos son los hijos de Israel"
+     ]
+    },
+    {
+     "ref": "2:2",
+     "contiene": [
+      "Dan, José, Benjamín, Neftalí, Gad y Aser"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Neftalí",
+    "Efraín",
+    "Manasés",
+    "Esaú"
+   ]
+  },
+  {
+   "id": "1CR02-F02",
+   "dif": "facil",
+   "ref": "1 Cr 2:3",
+   "pregunta": "¿Qué hijo de Judá fue malo delante de Jehová, quien lo mató?",
+   "explicacion": "Era el primogénito.",
+   "verificar": [
+    {
+     "ref": "2:3",
+     "contiene": [
+      "Y Er, primogénito de Judá, fue malo delante de Jehová, quien lo mató"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "er"
+   ],
+   "mostrar": "Er"
+  },
+  {
+   "id": "1CR02-F03",
+   "dif": "facil",
+   "ref": "1 Cr 2:4",
+   "pregunta": "¿Cuántos hijos tuvo Judá en total?",
+   "explicacion": "Unos nacieron de la hija de Súa y otros de Tamar.",
+   "verificar": [
+    {
+     "ref": "2:4",
+     "contiene": [
+      "Todos los hijos de Judá fueron cinco"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cinco",
+    "5",
+    "cinco hijos",
+    "5 hijos"
+   ],
+   "mostrar": "Cinco"
+  },
+  {
+   "id": "1CR02-F04",
+   "dif": "facil",
+   "ref": "1 Cr 2:7",
+   "pregunta": "¿Qué hijo de Carmi perturbó a Israel?",
+   "explicacion": "El texto recuerda su falta en medio de la genealogía.",
+   "verificar": [
+    {
+     "ref": "2:7",
+     "contiene": [
+      "Hijo de Carmi fue Acán, el que perturbó a Israel"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "acan"
+   ],
+   "mostrar": "Acán"
+  },
+  {
+   "id": "1CR02-F05",
+   "dif": "facil",
+   "ref": "1 Cr 2:13",
+   "pregunta": "¿Quién fue el primogénito de Isaí?",
+   "explicacion": "Isaí era hijo de Obed.",
+   "verificar": [
+    {
+     "ref": "2:13",
+     "contiene": [
+      "e Isaí engendró a Eliab su primogénito"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Eliab",
+    "Abinadab",
+    "Natanael",
+    "Ozem"
+   ]
+  },
+  {
+   "id": "1CR02-F06",
+   "dif": "facil",
+   "ref": "1 Cr 2:15",
+   "pregunta": "¿Qué lugar ocupa David entre los hijos de Isaí, por orden de nacimiento?",
+   "explicacion": "Es el último de los hijos varones que se nombran.",
+   "verificar": [
+    {
+     "ref": "2:15",
+     "contiene": [
+      "el séptimo David"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "septimo",
+    "el septimo",
+    "7",
+    "siete",
+    "el 7",
+    "septimo lugar",
+    "el septimo lugar"
+   ],
+   "mostrar": "El séptimo"
+  },
+  {
+   "id": "1CR02-F07",
+   "dif": "facil",
+   "ref": "1 Cr 2:16",
+   "pregunta": "¿Qué eran Sarvia y Abigail respecto a David y los demás hijos de Isaí?",
+   "explicacion": "El texto da también los hijos de ambas.",
+   "verificar": [
+    {
+     "ref": "2:16",
+     "contiene": [
+      "de los cuales Sarvia y Abigail fueron hermanas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sus hermanas",
+    "Sus esposas",
+    "Sus hijas",
+    "Sus nueras"
+   ]
+  },
+  {
+   "id": "1CR02-F08",
+   "dif": "facil",
+   "ref": "1 Cr 2:22",
+   "pregunta": "¿En qué tierra tuvo Jair sus ciudades?",
+   "explicacion": "Jair era hijo de Segub.",
+   "verificar": [
+    {
+     "ref": "2:22",
+     "contiene": [
+      "Jair, el cual tuvo veintitrés ciudades en la tierra de Galaad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Galaad",
+    "Edom",
+    "Basán",
+    "Gosén"
+   ]
+  },
+  {
+   "id": "1CR02-F09",
+   "dif": "facil",
+   "ref": "1 Cr 2:34",
+   "pregunta": "¿De qué país era Jarha, el siervo de Sesán?",
+   "explicacion": "Sesán tenía hijas, pero no hijos.",
+   "verificar": [
+    {
+     "ref": "2:34",
+     "contiene": [
+      "un siervo egipcio llamado Jarha"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "egipto",
+    "de egipto",
+    "egipcio",
+    "era egipcio"
+   ],
+   "mostrar": "Egipto"
+  },
+  {
+   "id": "1CR02-F10",
+   "dif": "facil",
+   "ref": "1 Cr 2:35",
+   "pregunta": "¿Qué hizo Sesán con su siervo Jarha?",
+   "explicacion": "De ahí nació Atai.",
+   "verificar": [
+    {
+     "ref": "2:35",
+     "contiene": [
+      "A éste Sesán dio su hija por mujer"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Le dio su hija por mujer",
+    "Lo vendió a unos mercaderes",
+    "Lo envió a su tierra",
+    "Lo hizo jefe de su ejército"
+   ]
+  },
+  {
+   "id": "1CR02-F11",
+   "dif": "facil",
+   "ref": "1 Cr 2:49",
+   "pregunta": "¿De quién fue hija Acsa?",
+   "explicacion": "Se la nombra después de los hijos de Maaca.",
+   "verificar": [
+    {
+     "ref": "2:49",
+     "contiene": [
+      "Y Acsa fue hija de Caleb"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "caleb",
+    "de caleb"
+   ],
+   "mostrar": "Caleb"
+  },
+  {
+   "id": "1CR02-D01",
+   "dif": "dificil",
+   "ref": "1 Cr 2:3",
+   "pregunta": "¿De qué pueblo era la hija de Súa, madre de los tres primeros hijos de Judá?",
+   "explicacion": "Se la menciona por el nombre de su padre.",
+   "verificar": [
+    {
+     "ref": "2:3",
+     "contiene": [
+      "Estos tres le nacieron de la hija de Súa, cananea"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cananea",
+    "Moabita",
+    "Egipcia",
+    "Filistea"
+   ]
+  },
+  {
+   "id": "1CR02-D02",
+   "dif": "dificil",
+   "ref": "1 Cr 2:7",
+   "pregunta": "¿En qué prevaricó el hijo de Carmi?",
+   "explicacion": "Con ello trajo perturbación a Israel.",
+   "verificar": [
+    {
+     "ref": "2:7",
+     "contiene": [
+      "porque prevaricó en el anatema"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el anatema",
+    "En el sacrificio",
+    "En el diezmo",
+    "En el censo"
+   ]
+  },
+  {
+   "id": "1CR02-D03",
+   "dif": "dificil",
+   "ref": "1 Cr 2:10",
+   "pregunta": "¿Qué título se da a Naasón, hijo de Aminadab?",
+   "explicacion": "Naasón fue padre de Salmón.",
+   "verificar": [
+    {
+     "ref": "2:10",
+     "contiene": [
+      "Aminadab engendró a Naasón, príncipe de los hijos de Judá"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Príncipe de los hijos de Judá",
+    "Juez de los hijos de Israel",
+    "Sacerdote de los hijos de Leví",
+    "Capitán de los hijos de Dan"
+   ]
+  },
+  {
+   "id": "1CR02-D04",
+   "dif": "dificil",
+   "ref": "1 Cr 2:13",
+   "pregunta": "¿Quién fue el tercer hijo de Isaí?",
+   "explicacion": "Nació después de Abinadab.",
+   "verificar": [
+    {
+     "ref": "2:13",
+     "contiene": [
+      "Simea el tercero"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Simea",
+    "Radai",
+    "Ozem",
+    "Natanael"
+   ]
+  },
+  {
+   "id": "1CR02-D05",
+   "dif": "dificil",
+   "ref": "1 Cr 2:16",
+   "pregunta": "Además de Joab, ¿qué otros dos hijos tuvo Sarvia?",
+   "explicacion": "Los hijos de Sarvia fueron tres.",
+   "verificar": [
+    {
+     "ref": "2:16",
+     "contiene": [
+      "Los hijos de Sarvia fueron tres: Abisai, Joab y Asael"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "abisai asael",
+    "abisai y asael"
+   ],
+   "mostrar": "Abisai y Asael",
+   "conjunto": true
+  },
+  {
+   "id": "1CR02-D06",
+   "dif": "dificil",
+   "ref": "1 Cr 2:17",
+   "pregunta": "¿A quién dio a luz Abigail?",
+   "explicacion": "El padre se llamaba Jeter.",
+   "verificar": [
+    {
+     "ref": "2:17",
+     "contiene": [
+      "Abigail dio a luz a Amasa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Amasa",
+    "Asael",
+    "Abisur",
+    "Ardón"
+   ]
+  },
+  {
+   "id": "1CR02-D07",
+   "dif": "dificil",
+   "ref": "1 Cr 2:17",
+   "pregunta": "¿De qué pueblo era Jeter, el padre de Amasa?",
+   "explicacion": "Otro Jeter de la genealogía murió sin hijos.",
+   "verificar": [
+    {
+     "ref": "2:17",
+     "contiene": [
+      "Amasa, cuyo padre fue Jeter ismaelita"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ismaelita",
+    "ismaelitas",
+    "era ismaelita",
+    "los ismaelitas",
+    "de los ismaelitas"
+   ],
+   "mostrar": "Ismaelita"
+  },
+  {
+   "id": "1CR02-D08",
+   "dif": "dificil",
+   "ref": "1 Cr 2:19",
+   "pregunta": "¿A quién tomó por mujer Caleb hijo de Hezrón cuando murió Azuba?",
+   "explicacion": "Le dio un hijo llamado Hur.",
+   "verificar": [
+    {
+     "ref": "2:19",
+     "contiene": [
+      "Muerta Azuba, tomó Caleb por mujer a Efrata"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Efrata",
+    "Atara",
+    "Abihail",
+    "Maaca"
+   ]
+  },
+  {
+   "id": "1CR02-D09",
+   "dif": "dificil",
+   "ref": "1 Cr 2:21",
+   "pregunta": "¿Qué edad tenía Hezrón cuando tomó a la hija de Maquir?",
+   "explicacion": "Ella dio a luz a Segub.",
+   "verificar": [
+    {
+     "ref": "2:21",
+     "contiene": [
+      "la cual tomó siendo él de sesenta años"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sesenta",
+    "60",
+    "sesenta anos",
+    "60 anos"
+   ],
+   "mostrar": "Sesenta años"
+  },
+  {
+   "id": "1CR02-D10",
+   "dif": "dificil",
+   "ref": "1 Cr 2:22",
+   "pregunta": "¿Cuántas ciudades tuvo Jair, el hijo de Segub?",
+   "explicacion": "Más tarde otros se las tomaron.",
+   "verificar": [
+    {
+     "ref": "2:22",
+     "contiene": [
+      "Jair, el cual tuvo veintitrés ciudades"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Veintitrés",
+    "Doce",
+    "Treinta",
+    "Cuarenta y ocho"
+   ]
+  },
+  {
+   "id": "1CR02-D11",
+   "dif": "dificil",
+   "ref": "1 Cr 2:23",
+   "pregunta": "¿Quiénes tomaron las ciudades de Jair, con Kenat y sus aldeas?",
+   "explicacion": "En total fueron sesenta lugares.",
+   "verificar": [
+    {
+     "ref": "2:23",
+     "contiene": [
+      "Pero Gesur y Aram tomaron de ellos las ciudades de Jair"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Gesur y Aram",
+    "Moab y Amón",
+    "Edom y Amalec",
+    "Sidón y Tiro"
+   ]
+  }
+ ]
+}

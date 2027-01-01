@@ -1,0 +1,941 @@
+{
+ "libro": "2 Reyes",
+ "nivel": "2 Reyes 18",
+ "titulo": "Ezequías, rey de Judá",
+ "capitulos": [
+  18
+ ],
+ "preguntas": [
+  {
+   "id": "2R18-F01",
+   "dif": "facil",
+   "ref": "2 R 18:1",
+   "pregunta": "¿De quién era hijo Ezequías, rey de Judá?",
+   "explicacion": "Su padre también fue rey.",
+   "verificar": [
+    {
+     "ref": "18:1",
+     "contiene": [
+      "Ezequías hijo de Acaz rey de Judá"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "acaz",
+    "de acaz",
+    "el rey acaz",
+    "del rey acaz"
+   ],
+   "mostrar": "Acaz"
+  },
+  {
+   "id": "2R18-F02",
+   "dif": "facil",
+   "ref": "2 R 18:2",
+   "pregunta": "¿Cuántos años tenía Ezequías cuando comenzó a reinar?",
+   "explicacion": "Reinó en Jerusalén.",
+   "verificar": [
+    {
+     "ref": "18:2",
+     "contiene": [
+      "Cuando comenzó a reinar era de veinticinco años"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Veinticinco",
+    "Dieciséis",
+    "Treinta y cinco",
+    "Cuarenta"
+   ]
+  },
+  {
+   "id": "2R18-F03",
+   "dif": "facil",
+   "ref": "2 R 18:3",
+   "pregunta": "¿Conforme a las cosas que había hecho qué antepasado suyo actuó Ezequías?",
+   "explicacion": "Hizo lo recto ante los ojos de Jehová.",
+   "verificar": [
+    {
+     "ref": "18:3",
+     "contiene": [
+      "conforme a todas las cosas que había hecho David su padre"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "david",
+    "su padre david",
+    "david su padre",
+    "rey david",
+    "el rey david"
+   ],
+   "mostrar": "David"
+  },
+  {
+   "id": "2R18-F04",
+   "dif": "facil",
+   "ref": "2 R 18:4",
+   "pregunta": "¿Qué hizo Ezequías con la serpiente de bronce?",
+   "explicacion": "También quitó los lugares altos y quebró las imágenes.",
+   "verificar": [
+    {
+     "ref": "18:4",
+     "contiene": [
+      "hizo pedazos la serpiente de bronce"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La hizo pedazos",
+    "La guardó en el templo",
+    "La enterró fuera de la ciudad",
+    "La envió al rey de Asiria"
+   ]
+  },
+  {
+   "id": "2R18-F05",
+   "dif": "facil",
+   "ref": "2 R 18:4",
+   "pregunta": "¿Quién había hecho la serpiente de bronce que aún existía en tiempos de Ezequías?",
+   "explicacion": "Ezequías la hizo pedazos.",
+   "verificar": [
+    {
+     "ref": "18:4",
+     "contiene": [
+      "la serpiente de bronce que había hecho Moisés"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "moises"
+   ],
+   "mostrar": "Moisés"
+  },
+  {
+   "id": "2R18-F06",
+   "dif": "facil",
+   "ref": "2 R 18:7",
+   "pregunta": "¿Qué hizo Ezequías respecto al rey de Asiria, cuando Jehová estaba con él y prosperaba?",
+   "explicacion": "Adondequiera que salía, le iba bien.",
+   "verificar": [
+    {
+     "ref": "18:7",
+     "contiene": [
+      "El se rebeló contra el rey de Asiria, y no le sirvió"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se rebeló y no le sirvió",
+    "Le pidió ayuda contra Israel",
+    "Le entregó a su hija por mujer",
+    "Le compró carros de guerra"
+   ]
+  },
+  {
+   "id": "2R18-F07",
+   "dif": "facil",
+   "ref": "2 R 18:8",
+   "pregunta": "¿A qué pueblo hirió Ezequías hasta Gaza y sus fronteras?",
+   "explicacion": "Llegó desde las torres de las atalayas hasta la ciudad fortificada.",
+   "verificar": [
+    {
+     "ref": "18:8",
+     "contiene": [
+      "Hirió también a los filisteos hasta Gaza y sus fronteras"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los filisteos",
+    "A los moabitas",
+    "A los amonitas",
+    "A los edomitas"
+   ]
+  },
+  {
+   "id": "2R18-F08",
+   "dif": "facil",
+   "ref": "2 R 18:13",
+   "pregunta": "¿Qué rey de Asiria tomó las ciudades fortificadas de Judá en tiempos de Ezequías?",
+   "explicacion": "Subió contra todas ellas.",
+   "verificar": [
+    {
+     "ref": "18:13",
+     "contiene": [
+      "subió Senaquerib rey de Asiria contra todas las ciudades fortificadas de Judá, y las tomó"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Senaquerib",
+    "Salmanasar",
+    "Tiglat-pileser",
+    "Esar-hadón"
+   ]
+  },
+  {
+   "id": "2R18-F09",
+   "dif": "facil",
+   "ref": "2 R 18:14",
+   "pregunta": "¿Qué reconoció Ezequías en su mensaje al rey de Asiria?",
+   "explicacion": "Se mostró dispuesto a hacer lo que le impusiera.",
+   "verificar": [
+    {
+     "ref": "18:14",
+     "contiene": [
+      "Yo he pecado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que había pecado",
+    "Que estaba enfermo",
+    "Que no tenía soldados",
+    "Que temía a Egipto"
+   ]
+  },
+  {
+   "id": "2R18-F10",
+   "dif": "facil",
+   "ref": "2 R 18:14",
+   "pregunta": "¿Qué pidió Ezequías al rey de Asiria en su mensaje?",
+   "explicacion": "A cambio, haría todo lo que le impusiera.",
+   "verificar": [
+    {
+     "ref": "18:14",
+     "contiene": [
+      "apártate de mí, y haré todo lo que me impongas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que se apartara de él",
+    "Que le diera un año de plazo",
+    "Que fuera a hablar con él",
+    "Que soltara a los cautivos"
+   ]
+  },
+  {
+   "id": "2R18-F11",
+   "dif": "facil",
+   "ref": "2 R 18:16",
+   "pregunta": "¿De dónde quitó Ezequías oro para darlo al rey de Asiria?",
+   "explicacion": "También lo quitó de los quiciales.",
+   "verificar": [
+    {
+     "ref": "18:16",
+     "contiene": [
+      "quitó el oro de las puertas del templo de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De las puertas del templo",
+    "Del arca del pacto",
+    "Del trono de Salomón",
+    "De los escudos de la guardia"
+   ]
+  },
+  {
+   "id": "2R18-F12",
+   "dif": "facil",
+   "ref": "2 R 18:19",
+   "pregunta": "¿Cuál de los enviados del rey de Asiria habló a los hombres de Ezequías en Jerusalén?",
+   "explicacion": "Les dio un mensaje para Ezequías.",
+   "verificar": [
+    {
+     "ref": "18:19",
+     "contiene": [
+      "Y les dijo el Rabsaces: Decid ahora a Ezequías"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El Rabsaces",
+    "El Tartán",
+    "Merodac-baladán",
+    "Nabuzaradán"
+   ]
+  },
+  {
+   "id": "2R18-F13",
+   "dif": "facil",
+   "ref": "2 R 18:21",
+   "pregunta": "¿Con qué compara a Egipto el enviado asirio que habla en Jerusalén?",
+   "explicacion": "Dice que Ezequías confía en ese apoyo.",
+   "verificar": [
+    {
+     "ref": "18:21",
+     "contiene": [
+      "confías en este báculo de caña cascada, en Egipto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con un báculo de caña cascada",
+    "Con un pozo sin agua",
+    "Con un león sin dientes",
+    "Con una viña sin fruto"
+   ]
+  },
+  {
+   "id": "2R18-F14",
+   "dif": "facil",
+   "ref": "2 R 18:23",
+   "pregunta": "¿Cuántos caballos ofrece el enviado asirio a Ezequías, si puede dar jinetes para ellos?",
+   "explicacion": "Pone en duda que tenga hombres para montarlos.",
+   "verificar": [
+    {
+     "ref": "18:23",
+     "contiene": [
+      "yo te daré dos mil caballos, si tú puedes dar jinetes para ellos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "dos mil",
+    "2000",
+    "dos mil caballos",
+    "2000 caballos"
+   ],
+   "mostrar": "Dos mil"
+  },
+  {
+   "id": "2R18-F15",
+   "dif": "facil",
+   "ref": "2 R 18:25",
+   "pregunta": "¿Quién, según el enviado asirio, le dijo: «Sube a esta tierra, y destrúyela»?",
+   "explicacion": "Afirma que no ha venido sin él.",
+   "verificar": [
+    {
+     "ref": "18:25",
+     "contiene": [
+      "Jehová me ha dicho: Sube a esta tierra, y destrúyela"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Jehová",
+    "El rey de Asiria",
+    "Faraón",
+    "El dios de Hamat"
+   ]
+  },
+  {
+   "id": "2R18-F16",
+   "dif": "facil",
+   "ref": "2 R 18:26",
+   "pregunta": "¿En qué lengua pidieron los hombres de Ezequías al enviado asirio que les hablara?",
+   "explicacion": "Le dijeron que ellos la entendían.",
+   "verificar": [
+    {
+     "ref": "18:26",
+     "contiene": [
+      "Te rogamos que hables a tus siervos en arameo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "arameo",
+    "en arameo",
+    "el arameo"
+   ],
+   "mostrar": "Arameo"
+  },
+  {
+   "id": "2R18-F17",
+   "dif": "facil",
+   "ref": "2 R 18:26",
+   "pregunta": "¿Dónde estaba el pueblo mientras los hombres de Ezequías hablaban con el enviado asirio?",
+   "explicacion": "Desde allí podía oír la conversación.",
+   "verificar": [
+    {
+     "ref": "18:26",
+     "contiene": [
+      "a oídos del pueblo que está sobre el muro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sobre el muro",
+    "En el patio del templo",
+    "Junto al estanque",
+    "En la casa del rey"
+   ]
+  },
+  {
+   "id": "2R18-F18",
+   "dif": "facil",
+   "ref": "2 R 18:29",
+   "pregunta": "¿Por quién no debe dejarse engañar el pueblo de Jerusalén, según el rey de Asiria?",
+   "explicacion": "Añade que no los podrá librar de su mano.",
+   "verificar": [
+    {
+     "ref": "18:29",
+     "contiene": [
+      "No os engañe Ezequías, porque no os podrá librar de mi mano"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por Ezequías",
+    "Por Faraón",
+    "Por los sacerdotes",
+    "Por Eliaquim"
+   ]
+  },
+  {
+   "id": "2R18-F19",
+   "dif": "facil",
+   "ref": "2 R 18:31",
+   "pregunta": "¿De dónde bebería agua cada uno si hacían paz con el rey de Asiria?",
+   "explicacion": "Antes debían salir a él.",
+   "verificar": [
+    {
+     "ref": "18:31",
+     "contiene": [
+      "beba cada uno las aguas de su pozo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De su pozo",
+    "Del Jordán",
+    "Del estanque de arriba",
+    "De los ríos de Asiria"
+   ]
+  },
+  {
+   "id": "2R18-F20",
+   "dif": "facil",
+   "ref": "2 R 18:36",
+   "pregunta": "¿Cómo reaccionó el pueblo al discurso del enviado asirio?",
+   "explicacion": "Obedecía un mandamiento del rey.",
+   "verificar": [
+    {
+     "ref": "18:36",
+     "contiene": [
+      "Pero el pueblo calló, y no le respondió palabra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Calló",
+    "Abrió las puertas",
+    "Arrojó piedras",
+    "Pidió la paz"
+   ]
+  },
+  {
+   "id": "2R18-F21",
+   "dif": "facil",
+   "ref": "2 R 18:37",
+   "pregunta": "¿Cómo volvieron a Ezequías los tres hombres que habían hablado con el enviado asirio?",
+   "explicacion": "Le contaron lo que habían oído.",
+   "verificar": [
+    {
+     "ref": "18:37",
+     "contiene": [
+      "vinieron a Ezequías, rasgados sus vestidos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con los vestidos rasgados",
+    "Con los pies descalzos",
+    "Con la cabeza rapada",
+    "Con las manos atadas"
+   ]
+  },
+  {
+   "id": "2R18-D01",
+   "dif": "dificil",
+   "ref": "2 R 18:2",
+   "pregunta": "¿Cuántos años reinó Ezequías en Jerusalén?",
+   "explicacion": "Había comenzado a reinar siendo joven.",
+   "verificar": [
+    {
+     "ref": "18:2",
+     "contiene": [
+      "reinó en Jerusalén veintinueve años"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "veintinueve",
+    "29",
+    "veintinueve anos",
+    "29 anos"
+   ],
+   "mostrar": "Veintinueve"
+  },
+  {
+   "id": "2R18-D02",
+   "dif": "dificil",
+   "ref": "2 R 18:2",
+   "pregunta": "¿Cómo se llamaba la madre del rey Ezequías?",
+   "explicacion": "Era hija de Zacarías.",
+   "verificar": [
+    {
+     "ref": "18:2",
+     "contiene": [
+      "El nombre de su madre fue Abi"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Abi",
+    "Azuba",
+    "Jedida",
+    "Atalía"
+   ]
+  },
+  {
+   "id": "2R18-D03",
+   "dif": "dificil",
+   "ref": "2 R 18:4",
+   "pregunta": "¿Qué nombre recibió la serpiente de bronce en tiempos de Ezequías?",
+   "explicacion": "El texto dice ese nombre al contar lo que el rey hizo con ella.",
+   "verificar": [
+    {
+     "ref": "18:4",
+     "contiene": [
+      "y la llamó Nehustán"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Nehustán",
+    "Nisroc",
+    "Renfán",
+    "Milcom"
+   ]
+  },
+  {
+   "id": "2R18-D04",
+   "dif": "dificil",
+   "ref": "2 R 18:4",
+   "pregunta": "¿Qué quemaban los hijos de Israel a la serpiente de bronce?",
+   "explicacion": "Lo hicieron hasta los días de Ezequías.",
+   "verificar": [
+    {
+     "ref": "18:4",
+     "contiene": [
+      "hasta entonces le quemaban incienso los hijos de Israel"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "incienso",
+    "el incienso"
+   ],
+   "mostrar": "Incienso"
+  },
+  {
+   "id": "2R18-D05",
+   "dif": "dificil",
+   "ref": "2 R 18:14",
+   "pregunta": "¿En qué lugar estaba el rey de Asiria cuando Ezequías le envió su mensaje de sumisión?",
+   "explicacion": "Desde allí mandó después un ejército a Jerusalén.",
+   "verificar": [
+    {
+     "ref": "18:14",
+     "contiene": [
+      "envió a decir al rey de Asiria que estaba en Laquis"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "laquis",
+    "en laquis"
+   ],
+   "mostrar": "Laquis"
+  },
+  {
+   "id": "2R18-D06",
+   "dif": "dificil",
+   "ref": "2 R 18:14",
+   "pregunta": "¿Cuántos talentos de plata impuso el rey de Asiria a Ezequías?",
+   "explicacion": "También le exigió oro.",
+   "verificar": [
+    {
+     "ref": "18:14",
+     "contiene": [
+      "trescientos talentos de plata"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "trescientos",
+    "300",
+    "trescientos talentos",
+    "300 talentos"
+   ],
+   "mostrar": "Trescientos"
+  },
+  {
+   "id": "2R18-D07",
+   "dif": "dificil",
+   "ref": "2 R 18:14",
+   "pregunta": "¿Cuántos talentos de oro impuso el rey de Asiria a Ezequías?",
+   "explicacion": "También le exigió plata.",
+   "verificar": [
+    {
+     "ref": "18:14",
+     "contiene": [
+      "y treinta talentos de oro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Treinta",
+    "Diez",
+    "Cincuenta",
+    "Cien"
+   ]
+  },
+  {
+   "id": "2R18-D08",
+   "dif": "dificil",
+   "ref": "2 R 18:15",
+   "pregunta": "¿De dónde salió la plata que Ezequías dio al rey de Asiria, además de la casa de Jehová?",
+   "explicacion": "Entregó toda la que se halló.",
+   "verificar": [
+    {
+     "ref": "18:15",
+     "contiene": [
+      "y en los tesoros de la casa real"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De los tesoros de la casa real",
+    "De un impuesto a los ricos",
+    "Del botín de los filisteos",
+    "De las ofrendas de las aldeas"
+   ]
+  },
+  {
+   "id": "2R18-D09",
+   "dif": "dificil",
+   "ref": "2 R 18:17",
+   "pregunta": "¿A quién envió el rey de Asiria contra Ezequías junto con el Tartán y el Rabsaces?",
+   "explicacion": "Fueron con un gran ejército.",
+   "verificar": [
+    {
+     "ref": "18:17",
+     "contiene": [
+      "al Tartán, al Rabsaris y al Rabsaces"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "rabsaris",
+    "al rabsaris",
+    "el rabsaris"
+   ],
+   "mostrar": "Al Rabsaris"
+  },
+  {
+   "id": "2R18-D10",
+   "dif": "dificil",
+   "ref": "2 R 18:17",
+   "pregunta": "¿Junto a qué acamparon los enviados asirios al llegar a Jerusalén?",
+   "explicacion": "Era el del estanque de arriba.",
+   "verificar": [
+    {
+     "ref": "18:17",
+     "contiene": [
+      "acamparon junto al acueducto del estanque de arriba"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Junto al acueducto",
+    "Junto a la torre",
+    "Junto al templo",
+    "Junto al monte"
+   ]
+  },
+  {
+   "id": "2R18-D11",
+   "dif": "dificil",
+   "ref": "2 R 18:17",
+   "pregunta": "¿De quién era la heredad en cuyo camino acamparon los enviados asirios?",
+   "explicacion": "Habían subido desde Laquis.",
+   "verificar": [
+    {
+     "ref": "18:17",
+     "contiene": [
+      "en el camino de la heredad del Lavador"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Del Lavador",
+    "Del Alfarero",
+    "Del Panadero",
+    "Del Carpintero"
+   ]
+  },
+  {
+   "id": "2R18-D12",
+   "dif": "dificil",
+   "ref": "2 R 18:18",
+   "pregunta": "¿Qué cargo tenía Eliaquim, uno de los que salieron a hablar con los asirios?",
+   "explicacion": "Era hijo de Hilcías.",
+   "verificar": [
+    {
+     "ref": "18:18",
+     "contiene": [
+      "Eliaquim hijo de Hilcías, mayordomo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Mayordomo",
+    "Copero",
+    "Portero",
+    "Sacerdote"
+   ]
+  },
+  {
+   "id": "2R18-D13",
+   "dif": "dificil",
+   "ref": "2 R 18:18",
+   "pregunta": "¿Qué escriba salió con Eliaquim y Joa a hablar con los asirios?",
+   "explicacion": "Los asirios habían llamado al rey.",
+   "verificar": [
+    {
+     "ref": "18:18",
+     "contiene": [
+      "y Sebna escriba"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sebna",
+    "Safán",
+    "Seraías",
+    "Baruc"
+   ]
+  },
+  {
+   "id": "2R18-D14",
+   "dif": "dificil",
+   "ref": "2 R 18:18",
+   "pregunta": "¿De quién era hijo el canciller Joa?",
+   "explicacion": "Fue uno de los tres que hablaron con los asirios.",
+   "verificar": [
+    {
+     "ref": "18:18",
+     "contiene": [
+      "Joa hijo de Asaf, canciller"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Asaf",
+    "De Hilcías",
+    "De Amoz",
+    "De Safán"
+   ]
+  },
+  {
+   "id": "2R18-D15",
+   "dif": "dificil",
+   "ref": "2 R 18:19",
+   "pregunta": "¿Qué título da a su rey el enviado asirio al hablar en Jerusalén?",
+   "explicacion": "Lo usa al empezar su mensaje a Ezequías.",
+   "verificar": [
+    {
+     "ref": "18:19",
+     "contiene": [
+      "Así dice el gran rey de Asiria"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El gran rey",
+    "El rey de reyes",
+    "El rey justo",
+    "El rey eterno"
+   ]
+  },
+  {
+   "id": "2R18-D16",
+   "dif": "dificil",
+   "ref": "2 R 18:20",
+   "pregunta": "¿Cómo llama el enviado asirio a lo que dice Ezequías sobre su consejo y sus fuerzas para la guerra?",
+   "explicacion": "Luego le pregunta en qué confía.",
+   "verificar": [
+    {
+     "ref": "18:20",
+     "contiene": [
+      "Dices (pero son palabras vacías)"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Palabras vacías",
+    "Palabras antiguas",
+    "Palabras de niño",
+    "Palabras de Faraón"
+   ]
+  },
+  {
+   "id": "2R18-D17",
+   "dif": "dificil",
+   "ref": "2 R 18:21",
+   "pregunta": "Según el enviado asirio, ¿qué se le traspasará al que se apoye en Egipto?",
+   "explicacion": "Dice que así es Faraón para los que confían en él.",
+   "verificar": [
+    {
+     "ref": "18:21",
+     "contiene": [
+      "se le entrará por la mano y la traspasará"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "mano",
+    "la mano",
+    "su mano"
+   ],
+   "mostrar": "La mano"
+  },
+  {
+   "id": "2R18-D18",
+   "dif": "dificil",
+   "ref": "2 R 18:23",
+   "pregunta": "¿Qué pide el enviado asirio a Ezequías que dé al rey de Asiria?",
+   "explicacion": "Lo pide antes de ofrecerle caballos.",
+   "verificar": [
+    {
+     "ref": "18:23",
+     "contiene": [
+      "yo te ruego que des rehenes a mi señor, el rey de Asiria"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Rehenes",
+    "Carros",
+    "Ganado",
+    "Sacerdotes"
+   ]
+  },
+  {
+   "id": "2R18-D19",
+   "dif": "dificil",
+   "ref": "2 R 18:28",
+   "pregunta": "¿En qué lengua clamó a gran voz el enviado asirio?",
+   "explicacion": "Se puso en pie para hablar.",
+   "verificar": [
+    {
+     "ref": "18:28",
+     "contiene": [
+      "clamó a gran voz en lengua de Judá"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En lengua de Judá",
+    "En lengua de Asdod",
+    "En lengua de Egipto",
+    "En lengua de los caldeos"
+   ]
+  },
+  {
+   "id": "2R18-D20",
+   "dif": "dificil",
+   "ref": "2 R 18:31",
+   "pregunta": "Según el rey de Asiria, ¿de qué dos plantas comería cada uno si hacían paz con él?",
+   "explicacion": "Sería hasta que él viniera a llevarlos a otra tierra.",
+   "verificar": [
+    {
+     "ref": "18:31",
+     "contiene": [
+      "coma cada uno de su vid y de su higuera"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "vid higuera",
+    "vid e higuera",
+    "la vid y la higuera",
+    "de la vid y de la higuera",
+    "su vid y su higuera",
+    "de su vid y de su higuera",
+    "vid y higuera"
+   ],
+   "mostrar": "Vid e higuera",
+   "conjunto": true
+  },
+  {
+   "id": "2R18-D21",
+   "dif": "dificil",
+   "ref": "2 R 18:34",
+   "pregunta": "¿Por el dios de qué lugar pregunta el enviado asirio, además de los de Hamat, Sefarvaim, Hena e Iva?",
+   "explicacion": "Pregunta dónde están esos dioses.",
+   "verificar": [
+    {
+     "ref": "18:34",
+     "contiene": [
+      "¿Dónde está el dios de Hamat y de Arfad?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Arfad",
+    "Damasco",
+    "Ecrón",
+    "Tiro"
+   ]
+  }
+ ]
+}
