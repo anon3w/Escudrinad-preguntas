@@ -1,0 +1,877 @@
+{
+ "libro": "2 Samuel",
+ "nivel": "2 Samuel 14",
+ "titulo": "La mujer de Tecoa",
+ "capitulos": [
+  14
+ ],
+ "preguntas": [
+  {
+   "id": "2S14-F01",
+   "dif": "facil",
+   "ref": "2 S 14:1",
+   "pregunta": "¿Por quién se inclinaba el corazón del rey, según sabía Joab?",
+   "explicacion": "Joab actuó al darse cuenta de ello.",
+   "verificar": [
+    {
+     "ref": "14:1",
+     "contiene": [
+      "el corazón del rey se inclinaba por Absalón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por Absalón",
+    "Por Adonías",
+    "Por Salomón",
+    "Por Amnón"
+   ]
+  },
+  {
+   "id": "2S14-F02",
+   "dif": "facil",
+   "ref": "2 S 14:3",
+   "pregunta": "¿Quién puso las palabras en boca de la mujer de Tecoa?",
+   "explicacion": "La mujer repitió ante el rey lo que él le había dicho.",
+   "verificar": [
+    {
+     "ref": "14:3",
+     "contiene": [
+      "Y puso Joab las palabras en su boca"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "joab"
+   ],
+   "mostrar": "Joab"
+  },
+  {
+   "id": "2S14-F03",
+   "dif": "facil",
+   "ref": "2 S 14:2",
+   "pregunta": "¿Qué debía fingir la mujer de Tecoa al presentarse ante el rey?",
+   "explicacion": "También debía vestirse para parecerlo.",
+   "verificar": [
+    {
+     "ref": "14:2",
+     "contiene": [
+      "Yo te ruego que finjas estar de duelo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que estaba de duelo",
+    "Que estaba enferma",
+    "Que era extranjera",
+    "Que era profetisa"
+   ]
+  },
+  {
+   "id": "2S14-F04",
+   "dif": "facil",
+   "ref": "2 S 14:4",
+   "pregunta": "¿Qué exclamó la mujer de Tecoa al postrarse ante el rey?",
+   "explicacion": "Se postró sobre su rostro antes de contar su caso.",
+   "verificar": [
+    {
+     "ref": "14:4",
+     "contiene": [
+      "dijo: ¡Socorro, oh rey!"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "¡Socorro, oh rey!",
+    "¡Viva el rey!",
+    "¡Paz a tu casa!",
+    "¡Ay de mi pueblo!"
+   ]
+  },
+  {
+   "id": "2S14-F05",
+   "dif": "facil",
+   "ref": "2 S 14:5",
+   "pregunta": "¿Qué le dijo la mujer de Tecoa al rey que era ella?",
+   "explicacion": "Formaba parte del relato que le habían preparado.",
+   "verificar": [
+    {
+     "ref": "14:5",
+     "contiene": [
+      "Yo a la verdad soy una mujer viuda"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "viuda",
+    "una viuda",
+    "mujer viuda",
+    "una mujer viuda"
+   ],
+   "mostrar": "Viuda"
+  },
+  {
+   "id": "2S14-F06",
+   "dif": "facil",
+   "ref": "2 S 14:6",
+   "pregunta": "En el relato de la mujer de Tecoa, ¿qué le hizo uno de sus hijos al otro?",
+   "explicacion": "Nadie estaba allí para separarlos.",
+   "verificar": [
+    {
+     "ref": "14:6",
+     "contiene": [
+      "hirió el uno al otro, y lo mató"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo mató",
+    "Lo vendió",
+    "Le robó la herencia",
+    "Lo echó de la casa"
+   ]
+  },
+  {
+   "id": "2S14-F07",
+   "dif": "facil",
+   "ref": "2 S 14:11",
+   "pregunta": "¿Qué le juró el rey a la mujer de Tecoa acerca de su hijo?",
+   "explicacion": "Lo juró por Jehová.",
+   "verificar": [
+    {
+     "ref": "14:11",
+     "contiene": [
+      "no caerá ni un cabello de la cabeza de tu hijo en tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que no caería en tierra ni un cabello suyo",
+    "Que heredaría los bienes de su padre",
+    "Que serviría en la casa del rey",
+    "Que volvería a los tres días"
+   ]
+  },
+  {
+   "id": "2S14-F08",
+   "dif": "facil",
+   "ref": "2 S 14:17",
+   "pregunta": "¿Con quién comparó la mujer de Tecoa al rey para alabarlo?",
+   "explicacion": "Más adelante alabó también su sabiduría con la misma comparación.",
+   "verificar": [
+    {
+     "ref": "14:17",
+     "contiene": [
+      "mi señor el rey es como un ángel de Dios"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "un angel de dios",
+    "angel de dios",
+    "con un angel de dios",
+    "un angel",
+    "angel",
+    "con un angel",
+    "el angel de dios"
+   ],
+   "mostrar": "Con un ángel de Dios"
+  },
+  {
+   "id": "2S14-F09",
+   "dif": "facil",
+   "ref": "2 S 14:21",
+   "pregunta": "¿Qué encargo dio el rey a Joab?",
+   "explicacion": "El rey atendió así lo que Joab deseaba.",
+   "verificar": [
+    {
+     "ref": "14:21",
+     "contiene": [
+      "ve, y haz volver al joven Absalón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hacer volver a Absalón",
+    "Vigilar a Absalón",
+    "Prender a Absalón",
+    "Escribir a Absalón"
+   ]
+  },
+  {
+   "id": "2S14-F10",
+   "dif": "facil",
+   "ref": "2 S 14:23",
+   "pregunta": "¿De qué lugar trajo Joab a Jerusalén al hijo del rey?",
+   "explicacion": "Joab fue en persona a buscarlo.",
+   "verificar": [
+    {
+     "ref": "14:23",
+     "contiene": [
+      "Joab y fue a Gesur, y trajo a Absalón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "gesur",
+    "de gesur"
+   ],
+   "mostrar": "De Gesur"
+  },
+  {
+   "id": "2S14-F11",
+   "dif": "facil",
+   "ref": "2 S 14:24",
+   "pregunta": "¿Adónde mandó el rey que se fuera Absalón, sin ver su rostro?",
+   "explicacion": "Volvió, pero el rey no lo recibió.",
+   "verificar": [
+    {
+     "ref": "14:24",
+     "contiene": [
+      "Mas el rey dijo: Váyase a su casa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A su casa",
+    "A la casa del rey",
+    "A la casa de Joab",
+    "A Hebrón"
+   ]
+  },
+  {
+   "id": "2S14-F12",
+   "dif": "facil",
+   "ref": "2 S 14:25",
+   "pregunta": "¿Por qué era tan alabado Absalón en todo Israel?",
+   "explicacion": "Nadie en Israel lo igualaba en eso.",
+   "verificar": [
+    {
+     "ref": "14:25",
+     "contiene": [
+      "ninguno tan alabado por su hermosura como Absalón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por su hermosura",
+    "Por su sabiduría",
+    "Por su valentía",
+    "Por su generosidad"
+   ]
+  },
+  {
+   "id": "2S14-F13",
+   "dif": "facil",
+   "ref": "2 S 14:26",
+   "pregunta": "¿Cada cuánto se cortaba el cabello Absalón?",
+   "explicacion": "Después se pesaba lo cortado.",
+   "verificar": [
+    {
+     "ref": "14:26",
+     "contiene": [
+      "lo cual hacía al fin de cada año"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al fin de cada año",
+    "Al fin de cada mes",
+    "Cada siete años",
+    "En cada luna nueva"
+   ]
+  },
+  {
+   "id": "2S14-F14",
+   "dif": "facil",
+   "ref": "2 S 14:27",
+   "pregunta": "¿Cómo se llamaba la hija de Absalón?",
+   "explicacion": "Llevaba el mismo nombre que la hermana de Absalón.",
+   "verificar": [
+    {
+     "ref": "14:27",
+     "contiene": [
+      "una hija que se llamó Tamar"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tamar"
+   ],
+   "mostrar": "Tamar"
+  },
+  {
+   "id": "2S14-F15",
+   "dif": "facil",
+   "ref": "2 S 14:27",
+   "pregunta": "¿Cuántos hijos le nacieron a Absalón, además de una hija?",
+   "explicacion": "El capítulo no da los nombres de los varones.",
+   "verificar": [
+    {
+     "ref": "14:27",
+     "contiene": [
+      "le nacieron a Absalón tres hijos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tres",
+    "3",
+    "tres hijos",
+    "3 hijos"
+   ],
+   "mostrar": "Tres"
+  },
+  {
+   "id": "2S14-F16",
+   "dif": "facil",
+   "ref": "2 S 14:28",
+   "pregunta": "¿Cuántos años estuvo Absalón en Jerusalén sin ver el rostro del rey?",
+   "explicacion": "Vivía en la ciudad, pero el rey no lo recibía.",
+   "verificar": [
+    {
+     "ref": "14:28",
+     "contiene": [
+      "por espacio de dos años en Jerusalén"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "dos",
+    "2",
+    "dos anos",
+    "2 anos"
+   ],
+   "mostrar": "Dos años"
+  },
+  {
+   "id": "2S14-F17",
+   "dif": "facil",
+   "ref": "2 S 14:30",
+   "pregunta": "¿Qué hicieron los siervos de Absalón en el campo de Joab?",
+   "explicacion": "Joab fue entonces a pedir explicaciones.",
+   "verificar": [
+    {
+     "ref": "14:30",
+     "contiene": [
+      "los siervos de Absalón prendieron fuego al campo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Le prendieron fuego",
+    "Lo sembraron de sal",
+    "Robaron el ganado",
+    "Cavaron un pozo"
+   ]
+  },
+  {
+   "id": "2S14-F18",
+   "dif": "facil",
+   "ref": "2 S 14:32",
+   "pregunta": "¿Qué dijo Absalón que hiciera el rey si hallaba pecado en él?",
+   "explicacion": "Quería que el rey lo recibiera de una vez.",
+   "verificar": [
+    {
+     "ref": "14:32",
+     "contiene": [
+      "si hay en mí pecado, máteme"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que lo matara",
+    "Que lo desterrara",
+    "Que lo encarcelara",
+    "Que lo desheredara"
+   ]
+  },
+  {
+   "id": "2S14-F19",
+   "dif": "facil",
+   "ref": "2 S 14:33",
+   "pregunta": "¿Qué hizo el rey cuando Absalón por fin se presentó ante él?",
+   "explicacion": "Joab había hablado antes con el rey.",
+   "verificar": [
+    {
+     "ref": "14:33",
+     "contiene": [
+      "y el rey besó a Absalón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo besó",
+    "Lo reprendió",
+    "Le dio un anillo",
+    "Le volvió la espalda"
+   ]
+  },
+  {
+   "id": "2S14-D01",
+   "dif": "dificil",
+   "ref": "2 S 14:2",
+   "pregunta": "¿Con qué no debía ungirse la mujer de Tecoa?",
+   "explicacion": "Era parte del aspecto que debía mostrar.",
+   "verificar": [
+    {
+     "ref": "14:2",
+     "contiene": [
+      "y no te unjas con óleo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "oleo",
+    "con oleo",
+    "el oleo",
+    "aceite",
+    "con aceite"
+   ],
+   "mostrar": "Con óleo"
+  },
+  {
+   "id": "2S14-D02",
+   "dif": "dificil",
+   "ref": "2 S 14:6",
+   "pregunta": "En el relato de la mujer de Tecoa, ¿dónde riñeron sus hijos?",
+   "explicacion": "No había nadie que los separase.",
+   "verificar": [
+    {
+     "ref": "14:6",
+     "contiene": [
+      "los dos riñeron en el campo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el campo",
+    "En la casa",
+    "En el camino",
+    "En la puerta de la ciudad"
+   ]
+  },
+  {
+   "id": "2S14-D03",
+   "dif": "dificil",
+   "ref": "2 S 14:7",
+   "pregunta": "Según la mujer de Tecoa, ¿qué le exigía toda la familia?",
+   "explicacion": "Ella decía que toda la familia se había levantado en su contra.",
+   "verificar": [
+    {
+     "ref": "14:7",
+     "contiene": [
+      "Entrega al que mató a su hermano"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que entregara a su hijo",
+    "Que vendiera su heredad",
+    "Que dejara la ciudad",
+    "Que se casara otra vez"
+   ]
+  },
+  {
+   "id": "2S14-D04",
+   "dif": "dificil",
+   "ref": "2 S 14:7",
+   "pregunta": "¿Qué dijo la mujer de Tecoa que apagaría su familia?",
+   "explicacion": "Hablaba así del hijo que aún vivía en su relato.",
+   "verificar": [
+    {
+     "ref": "14:7",
+     "contiene": [
+      "Así apagarán el ascua que me ha quedado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El ascua que le había quedado",
+    "La lámpara de su casa",
+    "El fuego del altar",
+    "La antorcha de su marido"
+   ]
+  },
+  {
+   "id": "2S14-D05",
+   "dif": "dificil",
+   "ref": "2 S 14:9",
+   "pregunta": "¿Sobre quién pidió la mujer de Tecoa que recayera la maldad?",
+   "explicacion": "Quería dejar sin culpa al rey.",
+   "verificar": [
+    {
+     "ref": "14:9",
+     "contiene": [
+      "la maldad sea sobre mí y sobre la casa de mi padre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sobre ella y la casa de su padre",
+    "Sobre el rey y su trono",
+    "Sobre la familia de su marido",
+    "Sobre los ancianos de la ciudad"
+   ]
+  },
+  {
+   "id": "2S14-D06",
+   "dif": "dificil",
+   "ref": "2 S 14:10",
+   "pregunta": "¿Qué debía hacer la mujer de Tecoa con quien hablara contra ella?",
+   "explicacion": "El rey le aseguró que no la tocaría más.",
+   "verificar": [
+    {
+     "ref": "14:10",
+     "contiene": [
+      "Al que hablare contra ti, tráelo a mí"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Traerlo ante el rey",
+    "Llevarlo a los ancianos",
+    "Echarlo de su casa",
+    "Perdonarlo en público"
+   ]
+  },
+  {
+   "id": "2S14-D07",
+   "dif": "dificil",
+   "ref": "2 S 14:11",
+   "pregunta": "¿Quién temía la mujer de Tecoa que aumentara el daño?",
+   "explicacion": "Le rogó al rey que se acordara de Jehová.",
+   "verificar": [
+    {
+     "ref": "14:11",
+     "contiene": [
+      "para que el vengador de la sangre no aumente el daño"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El vengador de la sangre",
+    "El capitán del ejército",
+    "El heredero del trono",
+    "El sumo sacerdote"
+   ]
+  },
+  {
+   "id": "2S14-D08",
+   "dif": "dificil",
+   "ref": "2 S 14:13",
+   "pregunta": "¿A quién no hacía volver el rey, según le reprochó la mujer de Tecoa?",
+   "explicacion": "Por eso le dijo que se hacía culpable él mismo.",
+   "verificar": [
+    {
+     "ref": "14:13",
+     "contiene": [
+      "el rey no hace volver a su desterrado"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "a su desterrado",
+    "su desterrado",
+    "absalon",
+    "a absalon",
+    "a su hijo absalon",
+    "su hijo absalon",
+    "desterrado",
+    "al desterrado",
+    "el desterrado"
+   ],
+   "mostrar": "A su desterrado"
+  },
+  {
+   "id": "2S14-D09",
+   "dif": "dificil",
+   "ref": "2 S 14:14",
+   "pregunta": "¿Con qué comparó la mujer de Tecoa a los hombres, que de cierto mueren?",
+   "explicacion": "Lo derramado no se puede volver a recoger.",
+   "verificar": [
+    {
+     "ref": "14:14",
+     "contiene": [
+      "somos como aguas derramadas por tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con aguas derramadas por tierra",
+    "Con hierba seca del campo",
+    "Con humo que lleva el viento",
+    "Con hojas caídas del árbol"
+   ]
+  },
+  {
+   "id": "2S14-D10",
+   "dif": "dificil",
+   "ref": "2 S 14:15",
+   "pregunta": "¿Quién había atemorizado a la mujer de Tecoa, según dijo al rey?",
+   "explicacion": "Lo dio como motivo para haber venido a hablarle.",
+   "verificar": [
+    {
+     "ref": "14:15",
+     "contiene": [
+      "es porque el pueblo me atemorizó"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "el pueblo",
+    "pueblo"
+   ],
+   "mostrar": "El pueblo"
+  },
+  {
+   "id": "2S14-D11",
+   "dif": "dificil",
+   "ref": "2 S 14:17",
+   "pregunta": "Según la mujer de Tecoa, ¿entre qué cosas sabía discernir el rey?",
+   "explicacion": "Confiaba en que su respuesta le diera consuelo.",
+   "verificar": [
+    {
+     "ref": "14:17",
+     "contiene": [
+      "para discernir entre lo bueno y lo malo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Entre lo bueno y lo malo",
+    "Entre lo santo y lo profano",
+    "Entre lo limpio y lo inmundo",
+    "Entre lo viejo y lo nuevo"
+   ]
+  },
+  {
+   "id": "2S14-D12",
+   "dif": "dificil",
+   "ref": "2 S 14:18",
+   "pregunta": "¿Qué le rogó David a la mujer de Tecoa antes de hacerle una pregunta?",
+   "explicacion": "Ella lo invitó a hablar.",
+   "verificar": [
+    {
+     "ref": "14:18",
+     "contiene": [
+      "te ruego que no me encubras nada"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que no le encubriera nada",
+    "Que se levantara del suelo",
+    "Que trajera a su hijo",
+    "Que jurara por Jehová"
+   ]
+  },
+  {
+   "id": "2S14-D13",
+   "dif": "dificil",
+   "ref": "2 S 14:20",
+   "pregunta": "¿Con qué fin se había preparado todo, según reconoció la mujer de Tecoa?",
+   "explicacion": "Lo reconoció cuando el rey sospechó la verdad.",
+   "verificar": [
+    {
+     "ref": "14:20",
+     "contiene": [
+      "Para mudar el aspecto de las cosas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para mudar el aspecto de las cosas",
+    "Para probar la sabiduría del rey",
+    "Para recobrar la heredad perdida",
+    "Para descubrir a los culpables"
+   ]
+  },
+  {
+   "id": "2S14-D14",
+   "dif": "dificil",
+   "ref": "2 S 14:22",
+   "pregunta": "¿Qué dijo Joab que había hallado en los ojos del rey?",
+   "explicacion": "Lo dijo postrado, después de bendecir al rey.",
+   "verificar": [
+    {
+     "ref": "14:22",
+     "contiene": [
+      "que he hallado gracia en tus ojos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "gracia",
+    "la gracia"
+   ],
+   "mostrar": "Gracia"
+  },
+  {
+   "id": "2S14-D15",
+   "dif": "dificil",
+   "ref": "2 S 14:25",
+   "pregunta": "¿Qué no había en Absalón desde la planta del pie hasta la coronilla?",
+   "explicacion": "El texto lo describe de pies a cabeza.",
+   "verificar": [
+    {
+     "ref": "14:25",
+     "contiene": [
+      "hasta su coronilla no había en él defecto"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "defecto",
+    "defectos",
+    "ningun defecto",
+    "un defecto"
+   ],
+   "mostrar": "Defecto"
+  },
+  {
+   "id": "2S14-D16",
+   "dif": "dificil",
+   "ref": "2 S 14:26",
+   "pregunta": "¿Cuánto pesaba el cabello que se cortaba Absalón?",
+   "explicacion": "Se usaba como medida el peso real.",
+   "verificar": [
+    {
+     "ref": "14:26",
+     "contiene": [
+      "pesaba el cabello de su cabeza doscientos siclos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Doscientos siclos",
+    "Cien siclos",
+    "Trescientos siclos",
+    "Cincuenta siclos"
+   ]
+  },
+  {
+   "id": "2S14-D17",
+   "dif": "dificil",
+   "ref": "2 S 14:26",
+   "pregunta": "¿Por qué se cortaba el cabello Absalón?",
+   "explicacion": "El texto lo cuenta al describir su aspecto.",
+   "verificar": [
+    {
+     "ref": "14:26",
+     "contiene": [
+      "pues le causaba molestia, y por eso se lo cortaba"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque le causaba molestia",
+    "Porque había hecho un voto",
+    "Porque se lo mandaba el rey",
+    "Porque estaba de luto"
+   ]
+  },
+  {
+   "id": "2S14-D18",
+   "dif": "dificil",
+   "ref": "2 S 14:29",
+   "pregunta": "¿Cuántas veces mandó Absalón llamar a Joab sin que este quisiera venir?",
+   "explicacion": "Quería enviarlo a hablar con el rey.",
+   "verificar": [
+    {
+     "ref": "14:29",
+     "contiene": [
+      "envió aun por segunda vez, y no quiso venir"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "dos",
+    "2",
+    "dos veces",
+    "2 veces"
+   ],
+   "mostrar": "Dos"
+  },
+  {
+   "id": "2S14-D19",
+   "dif": "dificil",
+   "ref": "2 S 14:30",
+   "pregunta": "¿Qué tenía Joab en su campo, que estaba junto al de Absalón?",
+   "explicacion": "Absalón se lo recordó a sus siervos.",
+   "verificar": [
+    {
+     "ref": "14:30",
+     "contiene": [
+      "y tiene allí cebada"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cebada",
+    "la cebada"
+   ],
+   "mostrar": "Cebada"
+  },
+  {
+   "id": "2S14-D20",
+   "dif": "dificil",
+   "ref": "2 S 14:33",
+   "pregunta": "¿Qué hizo Absalón al llegar delante del rey?",
+   "explicacion": "El rey lo había mandado llamar.",
+   "verificar": [
+    {
+     "ref": "14:33",
+     "contiene": [
+      "inclinó su rostro a tierra delante del rey"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Inclinó su rostro a tierra",
+    "Besó la mano del rey",
+    "Rasgó sus vestidos",
+    "Ofreció un presente"
+   ]
+  }
+ ]
+}

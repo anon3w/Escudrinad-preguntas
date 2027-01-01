@@ -1,0 +1,861 @@
+{
+ "libro": "2 Samuel",
+ "nivel": "2 Samuel 17",
+ "titulo": "Dos consejos para Absalón",
+ "capitulos": [
+  17
+ ],
+ "preguntas": [
+  {
+   "id": "2S17-F01",
+   "dif": "facil",
+   "ref": "2 S 17:1",
+   "pregunta": "¿Cuántos hombres quería escoger Ahitofel para seguir a David?",
+   "explicacion": "Se ofreció a ir él mismo con ellos.",
+   "verificar": [
+    {
+     "ref": "17:1",
+     "contiene": [
+      "Yo escogeré ahora doce mil hombres"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "doce mil",
+    "12000",
+    "12 mil",
+    "12 000",
+    "doce mil hombres",
+    "12000 hombres"
+   ],
+   "mostrar": "Doce mil"
+  },
+  {
+   "id": "2S17-F02",
+   "dif": "facil",
+   "ref": "2 S 17:1",
+   "pregunta": "¿Cuándo quería Ahitofel salir en persecución de David?",
+   "explicacion": "Proponía un ataque rápido.",
+   "verificar": [
+    {
+     "ref": "17:1",
+     "contiene": [
+      "me levantaré y seguiré a David esta noche"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Esa misma noche",
+    "Al tercer día",
+    "Después de la siega",
+    "Cuando llegara todo Israel"
+   ]
+  },
+  {
+   "id": "2S17-F03",
+   "dif": "facil",
+   "ref": "2 S 17:2",
+   "pregunta": "Según el plan de Ahitofel, ¿a quién matarían?",
+   "explicacion": "El resto de la gente huiría, según él.",
+   "verificar": [
+    {
+     "ref": "17:2",
+     "contiene": [
+      "y mataré al rey solo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Solo al rey",
+    "A todos los valientes",
+    "A los dos sacerdotes",
+    "A toda la familia real"
+   ]
+  },
+  {
+   "id": "2S17-F04",
+   "dif": "facil",
+   "ref": "2 S 17:8",
+   "pregunta": "¿Con qué comparó Husai a David y los suyos por su amargura de ánimo?",
+   "explicacion": "Quería mostrar lo peligrosos que eran.",
+   "verificar": [
+    {
+     "ref": "17:8",
+     "contiene": [
+      "como la osa en el campo cuando le han quitado sus cachorros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con una osa sin sus cachorros",
+    "Con un león ante su presa",
+    "Con un lobo en la noche",
+    "Con un águila sobre su nido"
+   ]
+  },
+  {
+   "id": "2S17-F05",
+   "dif": "facil",
+   "ref": "2 S 17:11",
+   "pregunta": "¿Desde dónde hasta dónde aconsejó Husai reunir a todo Israel?",
+   "explicacion": "Su plan requería un gran ejército.",
+   "verificar": [
+    {
+     "ref": "17:11",
+     "contiene": [
+      "que todo Israel se junte a ti, desde Dan hasta Beerseba"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Desde Dan hasta Beerseba",
+    "Desde Gilgal hasta Hebrón",
+    "Desde Jericó hasta Gabaa",
+    "Desde Siquem hasta Gat"
+   ]
+  },
+  {
+   "id": "2S17-F06",
+   "dif": "facil",
+   "ref": "2 S 17:11",
+   "pregunta": "¿Como qué sería la multitud que Husai aconsejó reunir?",
+   "explicacion": "Así describió el ejército que Absalón necesitaba.",
+   "verificar": [
+    {
+     "ref": "17:11",
+     "contiene": [
+      "en multitud como la arena que está a la orilla del mar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como la arena del mar",
+    "Como las estrellas del cielo",
+    "Como el polvo de la tierra",
+    "Como las langostas del campo"
+   ]
+  },
+  {
+   "id": "2S17-F07",
+   "dif": "facil",
+   "ref": "2 S 17:14",
+   "pregunta": "¿Qué consejo les pareció mejor a Absalón y a los de Israel?",
+   "explicacion": "Lo escogieron después de oír dos planes.",
+   "verificar": [
+    {
+     "ref": "17:14",
+     "contiene": [
+      "El consejo de Husai arquita es mejor que el consejo de Ahitofel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El de Husai",
+    "El de Ahitofel",
+    "El de Amasa",
+    "El de Abiatar"
+   ]
+  },
+  {
+   "id": "2S17-F08",
+   "dif": "facil",
+   "ref": "2 S 17:16",
+   "pregunta": "¿Qué río debía pasar David cuanto antes, según el aviso de Husai?",
+   "explicacion": "Corría peligro si se quedaba donde estaba.",
+   "verificar": [
+    {
+     "ref": "17:16",
+     "contiene": [
+      "sino pasa luego el Jordán"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jordan",
+    "el jordan",
+    "el rio jordan",
+    "rio jordan"
+   ],
+   "mostrar": "El Jordán"
+  },
+  {
+   "id": "2S17-F09",
+   "dif": "facil",
+   "ref": "2 S 17:17",
+   "pregunta": "¿Quién fue a avisar a Jonatán y Ahimaas?",
+   "explicacion": "Ellos no podían mostrarse en la ciudad.",
+   "verificar": [
+    {
+     "ref": "17:17",
+     "contiene": [
+      "y fue una criada y les avisó"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "una criada",
+    "criada",
+    "la criada"
+   ],
+   "mostrar": "Una criada"
+  },
+  {
+   "id": "2S17-F10",
+   "dif": "facil",
+   "ref": "2 S 17:18",
+   "pregunta": "¿Dónde se escondieron Jonatán y Ahimaas?",
+   "explicacion": "Estaba en el patio de una casa.",
+   "verificar": [
+    {
+     "ref": "17:18",
+     "contiene": [
+      "que tenía en su patio un pozo, dentro del cual se metieron"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En un pozo",
+    "En una cueva",
+    "En un terrado",
+    "En un granero"
+   ]
+  },
+  {
+   "id": "2S17-F11",
+   "dif": "facil",
+   "ref": "2 S 17:20",
+   "pregunta": "¿Qué les dijo la mujer de la casa a los que buscaban a Ahimaas y Jonatán?",
+   "explicacion": "Los buscaron, pero no los hallaron.",
+   "verificar": [
+    {
+     "ref": "17:20",
+     "contiene": [
+      "Ya han pasado el vado de las aguas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que ya habían pasado el vado",
+    "Que nunca los había visto",
+    "Que dormían en el terrado",
+    "Que habían vuelto a la ciudad"
+   ]
+  },
+  {
+   "id": "2S17-F12",
+   "dif": "facil",
+   "ref": "2 S 17:22",
+   "pregunta": "¿Cuándo terminaron David y su pueblo de cruzar el río?",
+   "explicacion": "Se pusieron en marcha al recibir el aviso.",
+   "verificar": [
+    {
+     "ref": "17:22",
+     "contiene": [
+      "pasaron el Jordán antes que amaneciese"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Antes que amaneciese",
+    "Al mediodía",
+    "A la puesta del sol",
+    "Al tercer día"
+   ]
+  },
+  {
+   "id": "2S17-F13",
+   "dif": "facil",
+   "ref": "2 S 17:23",
+   "pregunta": "¿Adónde se fue Ahitofel en su asno?",
+   "explicacion": "Dejó a Absalón y puso su casa en orden.",
+   "verificar": [
+    {
+     "ref": "17:23",
+     "contiene": [
+      "se levantó y se fue a su casa a su ciudad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A su ciudad",
+    "A Jericó",
+    "A la casa de Husai",
+    "Al campamento de David"
+   ]
+  },
+  {
+   "id": "2S17-F14",
+   "dif": "facil",
+   "ref": "2 S 17:24",
+   "pregunta": "¿A qué lugar llegó David después de cruzar el río?",
+   "explicacion": "Allí le llevaron provisiones.",
+   "verificar": [
+    {
+     "ref": "17:24",
+     "contiene": [
+      "Y David llegó a Mahanaim"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "mahanaim",
+    "a mahanaim"
+   ],
+   "mostrar": "A Mahanaim"
+  },
+  {
+   "id": "2S17-F15",
+   "dif": "facil",
+   "ref": "2 S 17:25",
+   "pregunta": "¿A quién nombró Absalón jefe del ejército?",
+   "explicacion": "Ocupó el puesto de otro jefe.",
+   "verificar": [
+    {
+     "ref": "17:25",
+     "contiene": [
+      "Absalón nombró a Amasa jefe del ejército"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "amasa",
+    "a amasa"
+   ],
+   "mostrar": "A Amasa"
+  },
+  {
+   "id": "2S17-F16",
+   "dif": "facil",
+   "ref": "2 S 17:26",
+   "pregunta": "¿En qué tierra acampó Israel con Absalón?",
+   "explicacion": "Habían cruzado el río detrás de David.",
+   "verificar": [
+    {
+     "ref": "17:26",
+     "contiene": [
+      "acampó Israel con Absalón en tierra de Galaad"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "galaad",
+    "en galaad",
+    "tierra de galaad",
+    "en tierra de galaad",
+    "la de galaad",
+    "en la de galaad"
+   ],
+   "mostrar": "En la de Galaad"
+  },
+  {
+   "id": "2S17-F17",
+   "dif": "facil",
+   "ref": "2 S 17:29",
+   "pregunta": "¿Cómo estaba el pueblo de David, según los que le llevaron provisiones?",
+   "explicacion": "Por eso trajeron camas y alimentos.",
+   "verificar": [
+    {
+     "ref": "17:29",
+     "contiene": [
+      "El pueblo está hambriento y cansado y sediento en el desierto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hambriento, cansado y sediento",
+    "Herido, enfermo y desnudo",
+    "Dividido, airado y rebelde",
+    "Alegre, fuerte y confiado"
+   ]
+  },
+  {
+   "id": "2S17-D01",
+   "dif": "dificil",
+   "ref": "2 S 17:2",
+   "pregunta": "¿Cómo esperaba Ahitofel encontrar a David al caer sobre él?",
+   "explicacion": "Quería aprovechar ese momento para atemorizarlo.",
+   "verificar": [
+    {
+     "ref": "17:2",
+     "contiene": [
+      "caeré sobre él mientras está cansado y débil de manos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cansado y débil de manos",
+    "Dormido y sin guardias",
+    "Herido y sin espada",
+    "Hambriento y enfermo"
+   ]
+  },
+  {
+   "id": "2S17-D02",
+   "dif": "dificil",
+   "ref": "2 S 17:3",
+   "pregunta": "Según Ahitofel, ¿cómo estaría todo el pueblo cuando volviera a Absalón?",
+   "explicacion": "Decía que Absalón buscaba la vida de un solo hombre.",
+   "verificar": [
+    {
+     "ref": "17:3",
+     "contiene": [
+      "todo el pueblo estará en paz"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "en paz",
+    "paz"
+   ],
+   "mostrar": "En paz"
+  },
+  {
+   "id": "2S17-D03",
+   "dif": "dificil",
+   "ref": "2 S 17:4",
+   "pregunta": "¿A quiénes les pareció bien el consejo de Ahitofel, además de a Absalón?",
+   "explicacion": "Aun así, Absalón quiso oír otra opinión.",
+   "verificar": [
+    {
+     "ref": "17:4",
+     "contiene": [
+      "pareció bien a Absalón y a todos los ancianos de Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los ancianos de Israel",
+    "A los sacerdotes",
+    "A los hijos del rey",
+    "A los criados de Absalón"
+   ]
+  },
+  {
+   "id": "2S17-D04",
+   "dif": "dificil",
+   "ref": "2 S 17:9",
+   "pregunta": "¿Dónde dijo Husai que estaría David?",
+   "explicacion": "Decía que David no pasaría la noche con su gente.",
+   "verificar": [
+    {
+     "ref": "17:9",
+     "contiene": [
+      "él estará ahora escondido en alguna cueva"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Escondido en alguna cueva",
+    "Acampado en medio del pueblo",
+    "Sentado a la puerta de una ciudad",
+    "Refugiado en el tabernáculo"
+   ]
+  },
+  {
+   "id": "2S17-D05",
+   "dif": "dificil",
+   "ref": "2 S 17:10",
+   "pregunta": "Según Husai, aun el valiente desmayaría. ¿Como el corazón de qué animal sería el suyo?",
+   "explicacion": "Todos sabían que David y los suyos eran esforzados.",
+   "verificar": [
+    {
+     "ref": "17:10",
+     "contiene": [
+      "cuyo corazón sea como corazón de león, desmayará por completo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "leon",
+    "de leon",
+    "el leon",
+    "un leon",
+    "como el de un leon",
+    "el de un leon",
+    "de un leon"
+   ],
+   "mostrar": "León"
+  },
+  {
+   "id": "2S17-D06",
+   "dif": "dificil",
+   "ref": "2 S 17:11",
+   "pregunta": "Según el consejo de Husai, ¿quién debía ir en persona a la batalla?",
+   "explicacion": "En el otro plan era el consejero quien dirigía el ataque.",
+   "verificar": [
+    {
+     "ref": "17:7",
+     "contiene": [
+      "Entonces Husai dijo a Absalón"
+     ]
+    },
+    {
+     "ref": "17:11",
+     "contiene": [
+      "que tú en persona vayas a la batalla"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Absalón",
+    "Ahitofel",
+    "Joab",
+    "El propio Husai"
+   ]
+  },
+  {
+   "id": "2S17-D07",
+   "dif": "dificil",
+   "ref": "2 S 17:12",
+   "pregunta": "¿Como qué caerían sobre David, según Husai?",
+   "explicacion": "Decía que no dejarían ni a uno.",
+   "verificar": [
+    {
+     "ref": "17:12",
+     "contiene": [
+      "como cuando el rocío cae sobre la tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como el rocío sobre la tierra",
+    "Como el granizo sobre la mies",
+    "Como el fuego sobre el rastrojo",
+    "Como el águila sobre la presa"
+   ]
+  },
+  {
+   "id": "2S17-D08",
+   "dif": "dificil",
+   "ref": "2 S 17:13",
+   "pregunta": "¿Qué llevaría Israel para arrastrar la ciudad donde se refugiara David, según Husai?",
+   "explicacion": "La arrastrarían hasta el arroyo sin dejar ni una piedra.",
+   "verificar": [
+    {
+     "ref": "17:13",
+     "contiene": [
+      "todos los de Israel llevarán sogas a aquella ciudad"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sogas",
+    "las sogas",
+    "con sogas",
+    "cuerdas"
+   ],
+   "mostrar": "Sogas"
+  },
+  {
+   "id": "2S17-D09",
+   "dif": "dificil",
+   "ref": "2 S 17:14",
+   "pregunta": "¿Sobre quién quería Jehová hacer venir el mal?",
+   "explicacion": "Por eso ordenó lo que pasaría con los consejos.",
+   "verificar": [
+    {
+     "ref": "17:14",
+     "contiene": [
+      "para que Jehová hiciese venir el mal sobre Absalón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "absalon",
+    "sobre absalon"
+   ],
+   "mostrar": "Sobre Absalón"
+  },
+  {
+   "id": "2S17-D10",
+   "dif": "dificil",
+   "ref": "2 S 17:15",
+   "pregunta": "¿A qué dos sacerdotes contó Husai lo que se había aconsejado?",
+   "explicacion": "Les pidió que avisaran a David enseguida.",
+   "verificar": [
+    {
+     "ref": "17:15",
+     "contiene": [
+      "Dijo luego Husai a los sacerdotes Sadoc y Abiatar"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sadoc abiatar",
+    "sadoc y abiatar",
+    "a sadoc y abiatar",
+    "a sadoc y a abiatar"
+   ],
+   "mostrar": "Sadoc y Abiatar",
+   "conjunto": true
+  },
+  {
+   "id": "2S17-D11",
+   "dif": "dificil",
+   "ref": "2 S 17:16",
+   "pregunta": "¿Dónde no debía quedarse David aquella noche, según el aviso de Husai?",
+   "explicacion": "Tenía que ponerse a salvo con su gente.",
+   "verificar": [
+    {
+     "ref": "17:16",
+     "contiene": [
+      "No te quedes esta noche en los vados del desierto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En los vados del desierto",
+    "En la cuesta de los Olivos",
+    "En la orilla del arroyo",
+    "En las cuevas del monte"
+   ]
+  },
+  {
+   "id": "2S17-D12",
+   "dif": "dificil",
+   "ref": "2 S 17:17",
+   "pregunta": "¿Junto a qué fuente estaban Jonatán y Ahimaas?",
+   "explicacion": "Esperaban allí las noticias para David.",
+   "verificar": [
+    {
+     "ref": "17:17",
+     "contiene": [
+      "Jonatán y Ahimaas estaban junto a la fuente de Rogel"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "rogel",
+    "la de rogel",
+    "fuente de rogel",
+    "la fuente de rogel",
+    "de rogel"
+   ],
+   "mostrar": "La de Rogel"
+  },
+  {
+   "id": "2S17-D13",
+   "dif": "dificil",
+   "ref": "2 S 17:18",
+   "pregunta": "¿Quién vio a Jonatán y Ahimaas y se lo hizo saber a Absalón?",
+   "explicacion": "Ellos tuvieron que darse prisa.",
+   "verificar": [
+    {
+     "ref": "17:18",
+     "contiene": [
+      "fueron vistos por un joven, el cual lo hizo saber a Absalón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un joven",
+    "Un pastor",
+    "Un levita",
+    "Un anciano"
+   ]
+  },
+  {
+   "id": "2S17-D14",
+   "dif": "dificil",
+   "ref": "2 S 17:18",
+   "pregunta": "¿En qué lugar estaba la casa donde se escondieron Jonatán y Ahimaas?",
+   "explicacion": "Llegaron allí tras ser descubiertos.",
+   "verificar": [
+    {
+     "ref": "17:18",
+     "contiene": [
+      "llegaron a casa de un hombre en Bahurim"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "bahurim",
+    "en bahurim"
+   ],
+   "mostrar": "En Bahurim"
+  },
+  {
+   "id": "2S17-D15",
+   "dif": "dificil",
+   "ref": "2 S 17:19",
+   "pregunta": "¿Qué tendió sobre la manta la mujer que ocultó a Jonatán y Ahimaas?",
+   "explicacion": "Nada se supo del asunto.",
+   "verificar": [
+    {
+     "ref": "17:19",
+     "contiene": [
+      "tendió sobre ella el grano trillado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Grano trillado",
+    "Ramas de olivo",
+    "Lana de ovejas",
+    "Manojos de lino"
+   ]
+  },
+  {
+   "id": "2S17-D16",
+   "dif": "dificil",
+   "ref": "2 S 17:20",
+   "pregunta": "¿Adónde volvieron los criados de Absalón al no hallar a Jonatán y Ahimaas?",
+   "explicacion": "Los habían buscado sin éxito.",
+   "verificar": [
+    {
+     "ref": "17:20",
+     "contiene": [
+      "no los hallaron, volvieron a Jerusalén"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jerusalen",
+    "a jerusalen"
+   ],
+   "mostrar": "A Jerusalén"
+  },
+  {
+   "id": "2S17-D17",
+   "dif": "dificil",
+   "ref": "2 S 17:22",
+   "pregunta": "¿Cuántos del pueblo de David faltaron por cruzar el río?",
+   "explicacion": "Cruzaron de noche, tras recibir el aviso.",
+   "verificar": [
+    {
+     "ref": "17:22",
+     "contiene": [
+      "ni siquiera faltó uno que no pasase el Jordán"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ni siquiera uno",
+    "Diez hombres",
+    "Doscientos hombres",
+    "La mitad del pueblo"
+   ]
+  },
+  {
+   "id": "2S17-D18",
+   "dif": "dificil",
+   "ref": "2 S 17:23",
+   "pregunta": "¿Dónde fue sepultado Ahitofel?",
+   "explicacion": "Antes había puesto en orden su casa.",
+   "verificar": [
+    {
+     "ref": "17:23",
+     "contiene": [
+      "fue sepultado en el sepulcro de su padre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el sepulcro de su padre",
+    "En el torrente de Cedrón",
+    "En el campo de Joab",
+    "En los sepulcros de los reyes"
+   ]
+  },
+  {
+   "id": "2S17-D19",
+   "dif": "dificil",
+   "ref": "2 S 17:25",
+   "pregunta": "¿A quién reemplazó el nuevo jefe del ejército de Absalón?",
+   "explicacion": "Los dos jefes estaban emparentados por sus madres.",
+   "verificar": [
+    {
+     "ref": "17:25",
+     "contiene": [
+      "jefe del ejército en lugar de Joab"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "joab",
+    "a joab"
+   ],
+   "mostrar": "A Joab"
+  },
+  {
+   "id": "2S17-D20",
+   "dif": "dificil",
+   "ref": "2 S 17:25",
+   "pregunta": "¿Cómo se llamaba el padre de Amasa?",
+   "explicacion": "El texto dice que era un varón de Israel.",
+   "verificar": [
+    {
+     "ref": "17:25",
+     "contiene": [
+      "Amasa era hijo de un varón de Israel llamado Itra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Itra",
+    "Nahas",
+    "Amiel",
+    "Maquir"
+   ]
+  },
+  {
+   "id": "2S17-D21",
+   "dif": "dificil",
+   "ref": "2 S 17:27",
+   "pregunta": "¿Quién llevó provisiones a David junto con Sobi y Maquir?",
+   "explicacion": "Venía de Rogelim.",
+   "verificar": [
+    {
+     "ref": "17:27",
+     "contiene": [
+      "y Barzilai galaadita de Rogelim"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Barzilai",
+    "Itra",
+    "Amasa",
+    "Ahimaas"
+   ]
+  }
+ ]
+}

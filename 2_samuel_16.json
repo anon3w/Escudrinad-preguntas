@@ -1,0 +1,802 @@
+{
+ "libro": "2 Samuel",
+ "nivel": "2 Samuel 16",
+ "titulo": "David, camino del desierto",
+ "capitulos": [
+  16
+ ],
+ "preguntas": [
+  {
+   "id": "2S16-F01",
+   "dif": "facil",
+   "ref": "2 S 16:1",
+   "pregunta": "¿Quién salió a recibir a David con un par de asnos enalbardados?",
+   "explicacion": "Traía alimentos para el camino.",
+   "verificar": [
+    {
+     "ref": "16:1",
+     "contiene": [
+      "he aquí Siba el criado de Mefi-boset",
+      "con un par de asnos enalbardados"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "siba"
+   ],
+   "mostrar": "Siba"
+  },
+  {
+   "id": "2S16-F02",
+   "dif": "facil",
+   "ref": "2 S 16:2",
+   "pregunta": "¿Para qué eran los asnos que le trajeron a David?",
+   "explicacion": "El rey había preguntado qué era todo aquello.",
+   "verificar": [
+    {
+     "ref": "16:2",
+     "contiene": [
+      "Los asnos son para que monte la familia del rey"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para que montara la familia del rey",
+    "Para ofrecerlos en sacrificio",
+    "Para llevar el arca de Dios",
+    "Para cargar las armas"
+   ]
+  },
+  {
+   "id": "2S16-F03",
+   "dif": "facil",
+   "ref": "2 S 16:3",
+   "pregunta": "Según Siba, ¿dónde se había quedado el hijo de su señor?",
+   "explicacion": "Es lo que Siba le contó al rey.",
+   "verificar": [
+    {
+     "ref": "16:3",
+     "contiene": [
+      "He aquí él se ha quedado en Jerusalén"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En Jerusalén",
+    "En Hebrón",
+    "En Lodebar",
+    "En Gabaa"
+   ]
+  },
+  {
+   "id": "2S16-F04",
+   "dif": "facil",
+   "ref": "2 S 16:4",
+   "pregunta": "¿Qué le dio David a Siba?",
+   "explicacion": "David decidió tras oír la versión de Siba.",
+   "verificar": [
+    {
+     "ref": "16:4",
+     "contiene": [
+      "sea tuyo todo lo que tiene Mefi-boset"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Todo lo que tenía Mefi-boset",
+    "Un lugar a la mesa del rey",
+    "El mando de los valientes",
+    "La mitad del tesoro real"
+   ]
+  },
+  {
+   "id": "2S16-F05",
+   "dif": "facil",
+   "ref": "2 S 16:5",
+   "pregunta": "¿Quién salió maldiciendo a David?",
+   "explicacion": "David iba huyendo de Absalón.",
+   "verificar": [
+    {
+     "ref": "16:5",
+     "contiene": [
+      "el cual se llamaba Simei hijo de Gera; y salía maldiciendo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Simei",
+    "Siba",
+    "Husai",
+    "Abisai"
+   ]
+  },
+  {
+   "id": "2S16-F06",
+   "dif": "facil",
+   "ref": "2 S 16:5",
+   "pregunta": "¿De la casa de qué rey era la familia de Simei?",
+   "explicacion": "David reinaba en lugar de aquel rey.",
+   "verificar": [
+    {
+     "ref": "16:5",
+     "contiene": [
+      "uno de la familia de la casa de Saúl"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "saul",
+    "de saul",
+    "de la casa de saul",
+    "la casa de saul"
+   ],
+   "mostrar": "De la casa de Saúl"
+  },
+  {
+   "id": "2S16-F07",
+   "dif": "facil",
+   "ref": "2 S 16:6",
+   "pregunta": "¿Qué arrojaba contra David el hombre que lo maldecía?",
+   "explicacion": "También las lanzaba contra los siervos del rey.",
+   "verificar": [
+    {
+     "ref": "16:6",
+     "contiene": [
+      "arrojando piedras contra David"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "piedras"
+   ],
+   "mostrar": "Piedras"
+  },
+  {
+   "id": "2S16-F08",
+   "dif": "facil",
+   "ref": "2 S 16:9",
+   "pregunta": "¿Quién pidió permiso para quitarle la cabeza al que maldecía a David?",
+   "explicacion": "David no se lo permitió.",
+   "verificar": [
+    {
+     "ref": "16:9",
+     "contiene": [
+      "Entonces Abisai hijo de Sarvia dijo al rey",
+      "le quitaré la cabeza"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Abisai",
+    "Joab",
+    "Itai",
+    "Ahimaas"
+   ]
+  },
+  {
+   "id": "2S16-F09",
+   "dif": "facil",
+   "ref": "2 S 16:10",
+   "pregunta": "Según David, ¿por qué lo maldecía aquel hombre en el camino?",
+   "explicacion": "David lo repitió delante de todos sus siervos.",
+   "verificar": [
+    {
+     "ref": "16:10",
+     "contiene": [
+      "es porque Jehová le ha dicho que maldiga a David"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque Jehová se lo había dicho",
+    "Porque Absalón le había pagado",
+    "Porque había bebido vino",
+    "Porque buscaba el trono"
+   ]
+  },
+  {
+   "id": "2S16-F10",
+   "dif": "facil",
+   "ref": "2 S 16:11",
+   "pregunta": "¿Qué mandó David que hicieran con el hombre que lo maldecía?",
+   "explicacion": "No dejó que sus siervos se vengaran.",
+   "verificar": [
+    {
+     "ref": "16:11",
+     "contiene": [
+      "Dejadle que maldiga"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que lo dejaran maldecir",
+    "Que lo echaran del camino",
+    "Que lo llevaran preso",
+    "Que le taparan la boca"
+   ]
+  },
+  {
+   "id": "2S16-F11",
+   "dif": "facil",
+   "ref": "2 S 16:11",
+   "pregunta": "¿Quién dijo David que acechaba su vida?",
+   "explicacion": "Lo comparó con lo que hacía el hombre que lo maldecía.",
+   "verificar": [
+    {
+     "ref": "16:11",
+     "contiene": [
+      "mi hijo que ha salido de mis entrañas, acecha mi vida"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su propio hijo",
+    "Su consejero",
+    "Su criado",
+    "Su hermano"
+   ]
+  },
+  {
+   "id": "2S16-F12",
+   "dif": "facil",
+   "ref": "2 S 16:14",
+   "pregunta": "¿Cómo llegaron el rey y el pueblo que con él estaba?",
+   "explicacion": "Al llegar pudieron descansar.",
+   "verificar": [
+    {
+     "ref": "16:14",
+     "contiene": [
+      "llegaron fatigados, y descansaron allí"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "fatigados",
+    "cansados"
+   ],
+   "mostrar": "Fatigados"
+  },
+  {
+   "id": "2S16-F13",
+   "dif": "facil",
+   "ref": "2 S 16:16",
+   "pregunta": "¿Qué exclamó Husai al encontrarse con Absalón?",
+   "explicacion": "Lo dijo dos veces seguidas.",
+   "verificar": [
+    {
+     "ref": "16:16",
+     "contiene": [
+      "dijo Husai: ¡Viva el rey, viva el rey!"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "¡Viva el rey!",
+    "¡Socorro, oh rey!",
+    "¡Paz a Israel!",
+    "¡Viva David!"
+   ]
+  },
+  {
+   "id": "2S16-F14",
+   "dif": "facil",
+   "ref": "2 S 16:16",
+   "pregunta": "¿De quién era amigo Husai arquita?",
+   "explicacion": "Por eso a Absalón le extrañó verlo llegar.",
+   "verificar": [
+    {
+     "ref": "16:16",
+     "contiene": [
+      "Husai arquita, amigo de David"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "david",
+    "de david",
+    "del rey david"
+   ],
+   "mostrar": "De David"
+  },
+  {
+   "id": "2S16-F15",
+   "dif": "facil",
+   "ref": "2 S 16:19",
+   "pregunta": "¿Cómo dijo Husai que serviría a Absalón?",
+   "explicacion": "Así respondió a las preguntas de Absalón.",
+   "verificar": [
+    {
+     "ref": "16:19",
+     "contiene": [
+      "Como he servido delante de tu padre, así seré delante de ti"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como había servido a su padre",
+    "Como sirve un hijo",
+    "Como sirven los sacerdotes",
+    "Como sirve un extranjero"
+   ]
+  },
+  {
+   "id": "2S16-F16",
+   "dif": "facil",
+   "ref": "2 S 16:20",
+   "pregunta": "¿A quién le pidió Absalón consejo sobre lo que debían hacer?",
+   "explicacion": "Había entrado con él en Jerusalén.",
+   "verificar": [
+    {
+     "ref": "16:20",
+     "contiene": [
+      "Entonces dijo Absalón a Ahitofel: Dad vuestro consejo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ahitofel",
+    "a ahitofel"
+   ],
+   "mostrar": "A Ahitofel"
+  },
+  {
+   "id": "2S16-F17",
+   "dif": "facil",
+   "ref": "2 S 16:23",
+   "pregunta": "¿Como qué se tenía el consejo de Ahitofel en aquellos días?",
+   "explicacion": "Lo estimaban así tanto David como Absalón.",
+   "verificar": [
+    {
+     "ref": "16:23",
+     "contiene": [
+      "era como si se consultase la palabra de Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como consultar la palabra de Dios",
+    "Como la sentencia de un juez",
+    "Como las palabras de un padre",
+    "Como el decreto de un rey"
+   ]
+  },
+  {
+   "id": "2S16-D01",
+   "dif": "dificil",
+   "ref": "2 S 16:1",
+   "pregunta": "¿Cuántos racimos de pasas cargaban los asnos que le trajeron a David?",
+   "explicacion": "También traían panes y vino.",
+   "verificar": [
+    {
+     "ref": "16:1",
+     "contiene": [
+      "cien racimos de pasas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cien",
+    "Doscientos",
+    "Cincuenta",
+    "Treinta"
+   ]
+  },
+  {
+   "id": "2S16-D02",
+   "dif": "dificil",
+   "ref": "2 S 16:1",
+   "pregunta": "Además de las pasas, ¿qué fruta le trajeron a David sobre los asnos?",
+   "explicacion": "Venía preparada en forma de panes.",
+   "verificar": [
+    {
+     "ref": "16:1",
+     "contiene": [
+      "cien panes de higos secos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "higos secos",
+    "higos",
+    "los higos",
+    "los higos secos",
+    "panes de higos secos",
+    "panes de higos"
+   ],
+   "mostrar": "Higos secos"
+  },
+  {
+   "id": "2S16-D03",
+   "dif": "dificil",
+   "ref": "2 S 16:2",
+   "pregunta": "¿Para quiénes era el vino que le trajeron a David?",
+   "explicacion": "El pan y las pasas eran para los criados.",
+   "verificar": [
+    {
+     "ref": "16:2",
+     "contiene": [
+      "el vino para que beban los que se cansen en el desierto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para los que se cansaran en el desierto",
+    "Para los sacerdotes del arca",
+    "Para los hijos pequeños del rey",
+    "Para los heridos en la batalla"
+   ]
+  },
+  {
+   "id": "2S16-D04",
+   "dif": "dificil",
+   "ref": "2 S 16:3",
+   "pregunta": "En la versión de Siba, ¿qué esperaba Mefi-boset que le devolviera la casa de Israel?",
+   "explicacion": "Son palabras que Siba le atribuye ante el rey.",
+   "verificar": [
+    {
+     "ref": "16:3",
+     "contiene": [
+      "Hoy me devolverá la casa de Israel el reino de mi padre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El reino de su padre",
+    "Las tierras de Siba",
+    "Los siervos de David",
+    "La casa de Ahitofel"
+   ]
+  },
+  {
+   "id": "2S16-D05",
+   "dif": "dificil",
+   "ref": "2 S 16:4",
+   "pregunta": "¿Qué pidió Siba hallar delante del rey?",
+   "explicacion": "Lo dijo inclinándose.",
+   "verificar": [
+    {
+     "ref": "16:4",
+     "contiene": [
+      "Rey señor mío, halle yo gracia delante de ti"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "gracia",
+    "la gracia"
+   ],
+   "mostrar": "Gracia"
+  },
+  {
+   "id": "2S16-D06",
+   "dif": "dificil",
+   "ref": "2 S 16:5",
+   "pregunta": "¿Hasta dónde había llegado David cuando salió un hombre a maldecirlo?",
+   "explicacion": "Ya había dejado atrás la cumbre del monte.",
+   "verificar": [
+    {
+     "ref": "16:5",
+     "contiene": [
+      "vino el rey David hasta Bahurim"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "bahurim",
+    "hasta bahurim",
+    "a bahurim"
+   ],
+   "mostrar": "Hasta Bahurim"
+  },
+  {
+   "id": "2S16-D07",
+   "dif": "dificil",
+   "ref": "2 S 16:5",
+   "pregunta": "¿De quién era hijo Simei?",
+   "explicacion": "Pertenecía a la familia de un rey anterior.",
+   "verificar": [
+    {
+     "ref": "16:5",
+     "contiene": [
+      "se llamaba Simei hijo de Gera"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Gera",
+    "De Sarvia",
+    "De Ner",
+    "De Amiel"
+   ]
+  },
+  {
+   "id": "2S16-D08",
+   "dif": "dificil",
+   "ref": "2 S 16:6",
+   "pregunta": "¿Quiénes estaban a la derecha y a la izquierda de David mientras lo maldecían?",
+   "explicacion": "El rey no estaba solo en el camino.",
+   "verificar": [
+    {
+     "ref": "16:6",
+     "contiene": [
+      "todo el pueblo y todos los hombres valientes estaban a su derecha"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El pueblo y los hombres valientes",
+    "Los sacerdotes y los levitas",
+    "Sus hijos y sus mujeres",
+    "Los ancianos y los jueces"
+   ]
+  },
+  {
+   "id": "2S16-D09",
+   "dif": "dificil",
+   "ref": "2 S 16:7",
+   "pregunta": "¿Cómo llamó a David el hombre que lo maldecía?",
+   "explicacion": "Le gritaba que se fuera.",
+   "verificar": [
+    {
+     "ref": "16:7",
+     "contiene": [
+      "¡Fuera, fuera, hombre sanguinario y perverso!"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hombre sanguinario y perverso",
+    "Rey cobarde y fugitivo",
+    "Siervo malo y negligente",
+    "Pastor necio y soberbio"
+   ]
+  },
+  {
+   "id": "2S16-D10",
+   "dif": "dificil",
+   "ref": "2 S 16:8",
+   "pregunta": "Según el que maldecía a David, ¿en mano de quién había entregado Jehová el reino?",
+   "explicacion": "Lo presentó como un pago por la sangre de la casa de Saúl.",
+   "verificar": [
+    {
+     "ref": "16:8",
+     "contiene": [
+      "Jehová ha entregado el reino en mano de tu hijo Absalón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "absalon",
+    "de absalon",
+    "en la de absalon",
+    "en mano de absalon",
+    "su hijo absalon",
+    "de su hijo absalon"
+   ],
+   "mostrar": "De Absalón"
+  },
+  {
+   "id": "2S16-D11",
+   "dif": "dificil",
+   "ref": "2 S 16:9",
+   "pregunta": "¿Cómo llamó al que maldecía al rey quien se ofreció a quitarle la cabeza?",
+   "explicacion": "Le indignaba que hablara así a David.",
+   "verificar": [
+    {
+     "ref": "16:9",
+     "contiene": [
+      "¿Por qué maldice este perro muerto a mi señor el rey?"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "perro muerto",
+    "este perro muerto",
+    "un perro muerto"
+   ],
+   "mostrar": "Perro muerto"
+  },
+  {
+   "id": "2S16-D12",
+   "dif": "dificil",
+   "ref": "2 S 16:10",
+   "pregunta": "¿Con qué nombre reprendió David a los que querían castigar al que lo maldecía?",
+   "explicacion": "El rey rechazó lo que le proponían.",
+   "verificar": [
+    {
+     "ref": "16:10",
+     "contiene": [
+      "¿Qué tengo yo con vosotros, hijos de Sarvia?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hijos de Sarvia",
+    "Hijos de Benjamín",
+    "Hijos de Belial",
+    "Hijos de Isaí"
+   ]
+  },
+  {
+   "id": "2S16-D13",
+   "dif": "dificil",
+   "ref": "2 S 16:11",
+   "pregunta": "¿Hijo de quién llamó David al hombre que lo maldecía?",
+   "explicacion": "Lo dijo al hablar con Abisai y sus siervos.",
+   "verificar": [
+    {
+     "ref": "16:11",
+     "contiene": [
+      "¿cuánto más ahora un hijo de Benjamín?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Benjamín",
+    "De Judá",
+    "De Efraín",
+    "De Manasés"
+   ]
+  },
+  {
+   "id": "2S16-D14",
+   "dif": "dificil",
+   "ref": "2 S 16:12",
+   "pregunta": "¿Qué esperaba David que le diera Jehová por las maldiciones de aquel día?",
+   "explicacion": "Confiaba en que mirase su aflicción.",
+   "verificar": [
+    {
+     "ref": "16:12",
+     "contiene": [
+      "me dará Jehová bien por sus maldiciones de hoy"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "bien",
+    "el bien"
+   ],
+   "mostrar": "Bien"
+  },
+  {
+   "id": "2S16-D15",
+   "dif": "dificil",
+   "ref": "2 S 16:13",
+   "pregunta": "¿Por dónde iba el hombre que maldecía a David por el camino?",
+   "explicacion": "Avanzaba delante de David.",
+   "verificar": [
+    {
+     "ref": "16:13",
+     "contiene": [
+      "Simei iba por el lado del monte delante de él"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por el lado del monte",
+    "Por la orilla del torrente",
+    "Por el terrado de las casas",
+    "Por detrás del pueblo"
+   ]
+  },
+  {
+   "id": "2S16-D16",
+   "dif": "dificil",
+   "ref": "2 S 16:13",
+   "pregunta": "¿Qué esparcía el hombre que iba maldiciendo a David?",
+   "explicacion": "Lo hacía sin dejar de andar.",
+   "verificar": [
+    {
+     "ref": "16:13",
+     "contiene": [
+      "y esparciendo polvo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "polvo",
+    "el polvo"
+   ],
+   "mostrar": "Polvo"
+  },
+  {
+   "id": "2S16-D17",
+   "dif": "dificil",
+   "ref": "2 S 16:17",
+   "pregunta": "¿Qué le reprochó Absalón a Husai?",
+   "explicacion": "Le preguntó si ese era su agradecimiento.",
+   "verificar": [
+    {
+     "ref": "16:17",
+     "contiene": [
+      "¿Por qué no fuiste con tu amigo?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que no se fuera con su amigo",
+    "Que hubiera llegado tarde",
+    "Que no se inclinara ante él",
+    "Que hubiera vendido a su padre"
+   ]
+  },
+  {
+   "id": "2S16-D18",
+   "dif": "dificil",
+   "ref": "2 S 16:18",
+   "pregunta": "¿De quién le dijo Husai a Absalón que sería él?",
+   "explicacion": "Con ese se quedaría.",
+   "verificar": [
+    {
+     "ref": "16:18",
+     "contiene": [
+      "de aquel que eligiere Jehová y este pueblo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Del que eligieran Jehová y el pueblo",
+    "Del que venciera en la batalla",
+    "Del que ungieran los sacerdotes",
+    "Del que tuviera más hombres"
+   ]
+  },
+  {
+   "id": "2S16-D19",
+   "dif": "dificil",
+   "ref": "2 S 16:22",
+   "pregunta": "¿Dónde pusieron una tienda para Absalón?",
+   "explicacion": "Quedaba a la vista de todo Israel.",
+   "verificar": [
+    {
+     "ref": "16:22",
+     "contiene": [
+      "pusieron para Absalón una tienda sobre el terrado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sobre el terrado",
+    "Junto a la puerta",
+    "Delante del altar",
+    "En el campo"
+   ]
+  }
+ ]
+}

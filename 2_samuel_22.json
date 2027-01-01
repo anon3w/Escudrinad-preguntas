@@ -1,0 +1,964 @@
+{
+ "libro": "2 Samuel",
+ "nivel": "2 Samuel 22",
+ "titulo": "El cántico de David",
+ "capitulos": [
+  22
+ ],
+ "preguntas": [
+  {
+   "id": "2S22-F01",
+   "dif": "facil",
+   "ref": "2 S 22:1",
+   "pregunta": "¿A quién habló David las palabras de su cántico cuando fue librado de sus enemigos?",
+   "explicacion": "Lo hizo el día de su liberación.",
+   "verificar": [
+    {
+     "ref": "22:1",
+     "contiene": [
+      "Habló David a Jehová las palabras de este cántico"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jehova",
+    "a jehova",
+    "dios",
+    "a dios",
+    "jehova dios",
+    "el senor",
+    "al senor"
+   ],
+   "mostrar": "A Jehová"
+  },
+  {
+   "id": "2S22-F02",
+   "dif": "facil",
+   "ref": "2 S 22:1",
+   "pregunta": "Además de todos sus enemigos, ¿de la mano de quién había sido librado David el día de su cántico?",
+   "explicacion": "Se le nombra aparte de los demás enemigos.",
+   "verificar": [
+    {
+     "ref": "22:1",
+     "contiene": [
+      "de la mano de todos sus enemigos, y de la mano de Saúl"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "saul",
+    "de saul",
+    "de la mano de saul",
+    "del rey saul",
+    "el rey saul"
+   ],
+   "mostrar": "De Saúl"
+  },
+  {
+   "id": "2S22-F03",
+   "dif": "facil",
+   "ref": "2 S 22:4",
+   "pregunta": "Según el cántico de David, ¿de qué es digno Jehová?",
+   "explicacion": "David dice que lo invocará.",
+   "verificar": [
+    {
+     "ref": "22:4",
+     "contiene": [
+      "Invocaré a Jehová, quien es digno de ser alabado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De ser alabado",
+    "De ser coronado",
+    "De ser consultado",
+    "De ser recordado"
+   ]
+  },
+  {
+   "id": "2S22-F04",
+   "dif": "facil",
+   "ref": "2 S 22:5",
+   "pregunta": "En su cántico, ¿ondas de qué dice David que lo rodearon?",
+   "explicacion": "Así describe el peligro que pasó.",
+   "verificar": [
+    {
+     "ref": "22:5",
+     "contiene": [
+      "Me rodearon ondas de muerte"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "muerte",
+    "de muerte",
+    "la muerte",
+    "de la muerte"
+   ],
+   "mostrar": "De muerte"
+  },
+  {
+   "id": "2S22-F05",
+   "dif": "facil",
+   "ref": "2 S 22:7",
+   "pregunta": "Según su cántico, ¿desde dónde oyó Dios la voz de David?",
+   "explicacion": "David había clamado en su angustia.",
+   "verificar": [
+    {
+     "ref": "22:7",
+     "contiene": [
+      "El oyó mi voz desde su templo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "templo",
+    "su templo",
+    "el templo",
+    "desde su templo",
+    "desde el templo"
+   ],
+   "mostrar": "Desde su templo"
+  },
+  {
+   "id": "2S22-F06",
+   "dif": "facil",
+   "ref": "2 S 22:8",
+   "pregunta": "En el cántico de David, ¿por qué tembló la tierra?",
+   "explicacion": "También los cielos se conmovieron.",
+   "verificar": [
+    {
+     "ref": "22:8",
+     "contiene": [
+      "La tierra fue conmovida, y tembló",
+      "Se estremecieron, porque se indignó él"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque Jehová se indignó",
+    "Porque David lloró",
+    "Porque Saúl murió",
+    "Porque el mar creció"
+   ]
+  },
+  {
+   "id": "2S22-F07",
+   "dif": "facil",
+   "ref": "2 S 22:9",
+   "pregunta": "En el cántico de David, ¿qué subió de la nariz de Jehová?",
+   "explicacion": "Es una de las imágenes del cántico.",
+   "verificar": [
+    {
+     "ref": "22:9",
+     "contiene": [
+      "Humo subió de su nariz"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "humo",
+    "el humo"
+   ],
+   "mostrar": "Humo"
+  },
+  {
+   "id": "2S22-F08",
+   "dif": "facil",
+   "ref": "2 S 22:11",
+   "pregunta": "En el cántico de David, ¿sobre qué cabalgó Jehová?",
+   "explicacion": "Antes había inclinado los cielos.",
+   "verificar": [
+    {
+     "ref": "22:11",
+     "contiene": [
+      "Y cabalgó sobre un querubín, y voló"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "querubin",
+    "un querubin",
+    "sobre un querubin",
+    "el querubin"
+   ],
+   "mostrar": "Sobre un querubín"
+  },
+  {
+   "id": "2S22-F09",
+   "dif": "facil",
+   "ref": "2 S 22:11",
+   "pregunta": "En el cántico de David, ¿sobre qué alas voló Jehová?",
+   "explicacion": "El cántico lo presenta descendiendo de los cielos.",
+   "verificar": [
+    {
+     "ref": "22:11",
+     "contiene": [
+      "Voló sobre las alas del viento"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las del viento",
+    "Las del águila",
+    "Las de la paloma",
+    "Las del alba"
+   ]
+  },
+  {
+   "id": "2S22-F10",
+   "dif": "facil",
+   "ref": "2 S 22:14",
+   "pregunta": "Según el cántico de David, ¿desde dónde tronó Jehová?",
+   "explicacion": "El Altísimo dio entonces su voz.",
+   "verificar": [
+    {
+     "ref": "22:14",
+     "contiene": [
+      "Y tronó desde los cielos Jehová"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cielos",
+    "los cielos",
+    "desde los cielos",
+    "el cielo",
+    "cielo",
+    "desde el cielo"
+   ],
+   "mostrar": "Desde los cielos"
+  },
+  {
+   "id": "2S22-F11",
+   "dif": "facil",
+   "ref": "2 S 22:17",
+   "pregunta": "En su cántico, ¿de dónde dice David que lo sacó Jehová al tomarlo desde lo alto?",
+   "explicacion": "Así canta David su rescate.",
+   "verificar": [
+    {
+     "ref": "22:17",
+     "contiene": [
+      "Envió desde lo alto y me tomó; Me sacó de las muchas aguas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De las muchas aguas",
+    "De la cueva oscura",
+    "Del horno ardiente",
+    "Del pozo seco"
+   ]
+  },
+  {
+   "id": "2S22-F12",
+   "dif": "facil",
+   "ref": "2 S 22:20",
+   "pregunta": "Según su cántico, ¿a qué lugar sacó Jehová a David?",
+   "explicacion": "Dice que Jehová se agradó de él.",
+   "verificar": [
+    {
+     "ref": "22:20",
+     "contiene": [
+      "Y me sacó a lugar espacioso"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A un lugar espacioso",
+    "A un lugar desierto",
+    "A un lugar escondido",
+    "A un lugar amurallado"
+   ]
+  },
+  {
+   "id": "2S22-F13",
+   "dif": "facil",
+   "ref": "2 S 22:28",
+   "pregunta": "Según el cántico de David, ¿cómo es el pueblo al que Dios salva?",
+   "explicacion": "A otros, en cambio, los abate.",
+   "verificar": [
+    {
+     "ref": "22:28",
+     "contiene": [
+      "Porque tú salvas al pueblo afligido"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "afligido",
+    "un pueblo afligido",
+    "pueblo afligido",
+    "el pueblo afligido",
+    "el afligido"
+   ],
+   "mostrar": "Afligido"
+  },
+  {
+   "id": "2S22-F14",
+   "dif": "facil",
+   "ref": "2 S 22:29",
+   "pregunta": "En su cántico, ¿qué dice David que es Jehová para él cuando habla de que lo alumbra?",
+   "explicacion": "David lo dice hablándole directamente.",
+   "verificar": [
+    {
+     "ref": "22:29",
+     "contiene": [
+      "Tú eres mi lámpara, oh Jehová"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "lampara",
+    "su lampara",
+    "mi lampara",
+    "una lampara",
+    "la lampara",
+    "la lampara de david"
+   ],
+   "mostrar": "Su lámpara"
+  },
+  {
+   "id": "2S22-F15",
+   "dif": "facil",
+   "ref": "2 S 22:31",
+   "pregunta": "Según el cántico de David, ¿cómo es el camino de Dios?",
+   "explicacion": "En el mismo versículo habla de la palabra de Jehová.",
+   "verificar": [
+    {
+     "ref": "22:31",
+     "contiene": [
+      "En cuanto a Dios, perfecto es su camino"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "perfecto",
+    "es perfecto"
+   ],
+   "mostrar": "Perfecto"
+  },
+  {
+   "id": "2S22-F16",
+   "dif": "facil",
+   "ref": "2 S 22:34",
+   "pregunta": "En su cántico, ¿como los de qué animal dice David que Dios hace sus pies?",
+   "explicacion": "Y lo hace estar firme en las alturas.",
+   "verificar": [
+    {
+     "ref": "22:34",
+     "contiene": [
+      "Quien hace mis pies como de ciervas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cierva",
+    "ciervas",
+    "de ciervas",
+    "de cierva",
+    "como de ciervas",
+    "la cierva",
+    "las ciervas",
+    "ciervo",
+    "ciervos",
+    "el ciervo"
+   ],
+   "mostrar": "Como de ciervas"
+  },
+  {
+   "id": "2S22-F17",
+   "dif": "facil",
+   "ref": "2 S 22:35",
+   "pregunta": "Según su cántico, ¿para qué adiestra Dios las manos de David?",
+   "explicacion": "También habla de la fuerza de sus brazos.",
+   "verificar": [
+    {
+     "ref": "22:35",
+     "contiene": [
+      "Quien adiestra mis manos para la batalla"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para la batalla",
+    "Para el arpa",
+    "Para la siembra",
+    "Para la pesca"
+   ]
+  },
+  {
+   "id": "2S22-F18",
+   "dif": "facil",
+   "ref": "2 S 22:42",
+   "pregunta": "Según el cántico, ¿qué pasó cuando los enemigos de David clamaron a Jehová?",
+   "explicacion": "No tuvieron quien los salvase.",
+   "verificar": [
+    {
+     "ref": "22:42",
+     "contiene": [
+      "Aun a Jehová, mas no les oyó"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No les oyó",
+    "Les dio tregua",
+    "Les envió un profeta",
+    "Los hizo volver a su tierra"
+   ]
+  },
+  {
+   "id": "2S22-F19",
+   "dif": "facil",
+   "ref": "2 S 22:44",
+   "pregunta": "En su cántico, ¿para ser cabeza de qué dice David que Dios lo guardó?",
+   "explicacion": "También lo libró de contiendas.",
+   "verificar": [
+    {
+     "ref": "22:44",
+     "contiene": [
+      "Me guardaste para que fuese cabeza de naciones"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "naciones",
+    "de naciones",
+    "las naciones",
+    "de las naciones"
+   ],
+   "mostrar": "De naciones"
+  },
+  {
+   "id": "2S22-F20",
+   "dif": "facil",
+   "ref": "2 S 22:50",
+   "pregunta": "Al final de su cántico, ¿qué dice David que hará al nombre de Jehová?",
+   "explicacion": "Lo confesará entre las naciones.",
+   "verificar": [
+    {
+     "ref": "22:50",
+     "contiene": [
+      "Y cantaré a tu nombre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cantarle",
+    "Edificarle una casa",
+    "Levantarle un altar",
+    "Dedicarle un escudo"
+   ]
+  },
+  {
+   "id": "2S22-F21",
+   "dif": "facil",
+   "ref": "2 S 22:51",
+   "pregunta": "Según el final del cántico, ¿hasta cuándo usa Jehová de misericordia con David y su descendencia?",
+   "explicacion": "Con estas palabras termina el cántico.",
+   "verificar": [
+    {
+     "ref": "22:51",
+     "contiene": [
+      "A David y a su descendencia para siempre"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "para siempre",
+    "siempre",
+    "por siempre"
+   ],
+   "mostrar": "Para siempre"
+  },
+  {
+   "id": "2S22-D01",
+   "dif": "dificil",
+   "ref": "2 S 22:3",
+   "pregunta": "Al llamar a Dios «mi alto refugio» y «Salvador mío», ¿de qué dice David que lo libró?",
+   "explicacion": "En esas líneas David da varios nombres a Dios.",
+   "verificar": [
+    {
+     "ref": "22:3",
+     "contiene": [
+      "Salvador mío; de violencia me libraste"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "violencia",
+    "de violencia",
+    "la violencia",
+    "de la violencia"
+   ],
+   "mostrar": "De violencia"
+  },
+  {
+   "id": "2S22-D02",
+   "dif": "dificil",
+   "ref": "2 S 22:5",
+   "pregunta": "En su cántico, ¿torrentes de qué dice David que lo atemorizaron?",
+   "explicacion": "Describe así la angustia que vivió.",
+   "verificar": [
+    {
+     "ref": "22:5",
+     "contiene": [
+      "Y torrentes de perversidad me atemorizaron"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "perversidad",
+    "de perversidad",
+    "la perversidad"
+   ],
+   "mostrar": "De perversidad"
+  },
+  {
+   "id": "2S22-D03",
+   "dif": "dificil",
+   "ref": "2 S 22:6",
+   "pregunta": "En su cántico, ¿de dónde eran las ligaduras que rodearon a David?",
+   "explicacion": "David clamó entonces a su Dios.",
+   "verificar": [
+    {
+     "ref": "22:6",
+     "contiene": [
+      "Ligaduras del Seol me rodearon"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "seol",
+    "del seol",
+    "el seol"
+   ],
+   "mostrar": "Del Seol"
+  },
+  {
+   "id": "2S22-D04",
+   "dif": "dificil",
+   "ref": "2 S 22:9",
+   "pregunta": "En el cántico de David, ¿qué salió de la boca de Jehová?",
+   "explicacion": "La imagen acompaña a la de su indignación.",
+   "verificar": [
+    {
+     "ref": "22:9",
+     "contiene": [
+      "Y de su boca fuego consumidor"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Fuego consumidor",
+    "Viento impetuoso",
+    "Agua abundante",
+    "Granizo destructor"
+   ]
+  },
+  {
+   "id": "2S22-D05",
+   "dif": "dificil",
+   "ref": "2 S 22:10",
+   "pregunta": "En el cántico, ¿qué había debajo de los pies de Jehová cuando descendió?",
+   "explicacion": "Había inclinado los cielos para bajar.",
+   "verificar": [
+    {
+     "ref": "22:10",
+     "contiene": [
+      "E inclinó los cielos, y descendió; Y había tinieblas debajo de sus pies"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tinieblas",
+    "Estrellas",
+    "Montañas",
+    "Serpientes"
+   ]
+  },
+  {
+   "id": "2S22-D06",
+   "dif": "dificil",
+   "ref": "2 S 22:13",
+   "pregunta": "En el cántico de David, ¿qué se encendió por el resplandor de la presencia de Jehová?",
+   "explicacion": "Después el cántico habla de su voz.",
+   "verificar": [
+    {
+     "ref": "22:13",
+     "contiene": [
+      "Por el resplandor de su presencia se encendieron carbones ardientes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Carbones ardientes",
+    "Lámparas de oro",
+    "Zarzas del desierto",
+    "Antorchas de guerra"
+   ]
+  },
+  {
+   "id": "2S22-D07",
+   "dif": "dificil",
+   "ref": "2 S 22:15",
+   "pregunta": "En el cántico de David, ¿qué lanzó Jehová además de enviar sus saetas?",
+   "explicacion": "Con ellos destruyó a los enemigos.",
+   "verificar": [
+    {
+     "ref": "22:15",
+     "contiene": [
+      "Y lanzó relámpagos, y los destruyó"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "relampagos",
+    "los relampagos",
+    "relampago"
+   ],
+   "mostrar": "Relámpagos"
+  },
+  {
+   "id": "2S22-D08",
+   "dif": "dificil",
+   "ref": "2 S 22:16",
+   "pregunta": "En el cántico de David, ¿qué quedó al descubierto a la reprensión de Jehová?",
+   "explicacion": "También aparecieron los torrentes de las aguas.",
+   "verificar": [
+    {
+     "ref": "22:16",
+     "contiene": [
+      "Y quedaron al descubierto los cimientos del mundo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los cimientos del mundo",
+    "Los tesoros de los reyes",
+    "Los sepulcros de los padres",
+    "Los muros de la ciudad"
+   ]
+  },
+  {
+   "id": "2S22-D09",
+   "dif": "dificil",
+   "ref": "2 S 22:21",
+   "pregunta": "En su cántico, ¿conforme a la limpieza de qué dice David que Jehová lo ha recompensado?",
+   "explicacion": "David lo dice dos veces en el cántico.",
+   "verificar": [
+    {
+     "ref": "22:21",
+     "contiene": [
+      "Conforme a la limpieza de mis manos me ha recompensado"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "manos",
+    "sus manos",
+    "de sus manos",
+    "las manos",
+    "de las manos",
+    "mis manos"
+   ],
+   "mostrar": "De sus manos"
+  },
+  {
+   "id": "2S22-D10",
+   "dif": "dificil",
+   "ref": "2 S 22:24",
+   "pregunta": "En su cántico, ¿de qué dice David que se ha guardado?",
+   "explicacion": "Afirma también que fue recto para con Dios.",
+   "verificar": [
+    {
+     "ref": "22:24",
+     "contiene": [
+      "Y me he guardado de mi maldad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De su maldad",
+    "De su tristeza",
+    "De su pobreza",
+    "De su cansancio"
+   ]
+  },
+  {
+   "id": "2S22-D11",
+   "dif": "dificil",
+   "ref": "2 S 22:27",
+   "pregunta": "Según el cántico de David, ¿cómo es Dios para con el perverso?",
+   "explicacion": "El trato es distinto con el limpio.",
+   "verificar": [
+    {
+     "ref": "22:27",
+     "contiene": [
+      "Y rígido serás para con el perverso"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Rígido",
+    "Misericordioso",
+    "Limpio",
+    "Recto"
+   ]
+  },
+  {
+   "id": "2S22-D12",
+   "dif": "dificil",
+   "ref": "2 S 22:28",
+   "pregunta": "Según el cántico, ¿sobre quiénes están los ojos de Dios para abatirlos?",
+   "explicacion": "Se contraponen al pueblo que Dios salva.",
+   "verificar": [
+    {
+     "ref": "22:28",
+     "contiene": [
+      "Mas tus ojos están sobre los altivos para abatirlos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "altivos",
+    "los altivos",
+    "sobre los altivos"
+   ],
+   "mostrar": "Sobre los altivos"
+  },
+  {
+   "id": "2S22-D13",
+   "dif": "dificil",
+   "ref": "2 S 22:30",
+   "pregunta": "En su cántico, ¿qué dice David que asaltará con su Dios?",
+   "explicacion": "También dice que desbaratará ejércitos.",
+   "verificar": [
+    {
+     "ref": "22:30",
+     "contiene": [
+      "Y con mi Dios asaltaré muros"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "muros",
+    "los muros"
+   ],
+   "mostrar": "Muros"
+  },
+  {
+   "id": "2S22-D14",
+   "dif": "dificil",
+   "ref": "2 S 22:31",
+   "pregunta": "En el cántico de David, ¿qué se dice de la palabra de Jehová?",
+   "explicacion": "Antes se habla del camino de Dios.",
+   "verificar": [
+    {
+     "ref": "22:31",
+     "contiene": [
+      "Y acrisolada la palabra de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que es acrisolada",
+    "Que es inescrutable",
+    "Que está sellada",
+    "Que está escondida"
+   ]
+  },
+  {
+   "id": "2S22-D15",
+   "dif": "dificil",
+   "ref": "2 S 22:31",
+   "pregunta": "Según el cántico de David, ¿para quiénes es Dios escudo?",
+   "explicacion": "El cántico lo afirma de todos ellos.",
+   "verificar": [
+    {
+     "ref": "22:31",
+     "contiene": [
+      "Escudo es a todos los que en él esperan"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para los que en él esperan",
+    "Para los que llevan espada",
+    "Para los que suben al templo",
+    "Para los que ayudan a los pobres"
+   ]
+  },
+  {
+   "id": "2S22-D16",
+   "dif": "dificil",
+   "ref": "2 S 22:35",
+   "pregunta": "En su cántico, ¿de qué material es el arco que David dobla con sus brazos?",
+   "explicacion": "Atribuye a Dios su destreza.",
+   "verificar": [
+    {
+     "ref": "22:35",
+     "contiene": [
+      "De manera que se doble el arco de bronce con mis brazos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "bronce",
+    "de bronce",
+    "el bronce"
+   ],
+   "mostrar": "De bronce"
+  },
+  {
+   "id": "2S22-D17",
+   "dif": "dificil",
+   "ref": "2 S 22:36",
+   "pregunta": "En su cántico, ¿qué cosa de Dios dice David que lo ha engrandecido?",
+   "explicacion": "En el mismo versículo habla de un escudo.",
+   "verificar": [
+    {
+     "ref": "22:36",
+     "contiene": [
+      "Y tu benignidad me ha engrandecido"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su benignidad",
+    "Su sabiduría",
+    "Su palabra",
+    "Su promesa"
+   ]
+  },
+  {
+   "id": "2S22-D18",
+   "dif": "dificil",
+   "ref": "2 S 22:43",
+   "pregunta": "En su cántico, ¿como qué dice David que molió a sus enemigos?",
+   "explicacion": "También dice que los pisó y los trituró.",
+   "verificar": [
+    {
+     "ref": "22:43",
+     "contiene": [
+      "Como polvo de la tierra los molí"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como polvo de la tierra",
+    "Como trigo de la era",
+    "Como sal del desierto",
+    "Como piedra del monte"
+   ]
+  },
+  {
+   "id": "2S22-D19",
+   "dif": "dificil",
+   "ref": "2 S 22:45",
+   "pregunta": "En su cántico, ¿qué dice David que harán los hijos de extraños al oír de él?",
+   "explicacion": "Habla de gente que no era de su pueblo.",
+   "verificar": [
+    {
+     "ref": "22:45",
+     "contiene": [
+      "Al oír de mí, me obedecerán"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Le obedecerán",
+    "Lo maldecirán",
+    "Le harán guerra",
+    "Lo olvidarán"
+   ]
+  },
+  {
+   "id": "2S22-D20",
+   "dif": "dificil",
+   "ref": "2 S 22:46",
+   "pregunta": "Según el cántico de David, ¿de dónde saldrán temblando los extraños?",
+   "explicacion": "Antes dice que se debilitarán.",
+   "verificar": [
+    {
+     "ref": "22:46",
+     "contiene": [
+      "Y saldrán temblando de sus encierros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De sus encierros",
+    "De sus barcos",
+    "De sus viñas",
+    "De sus sepulcros"
+   ]
+  },
+  {
+   "id": "2S22-D21",
+   "dif": "dificil",
+   "ref": "2 S 22:48",
+   "pregunta": "Según el cántico de David, ¿qué cosa de David es vengada por Dios?",
+   "explicacion": "Dice además que le sujeta pueblos.",
+   "verificar": [
+    {
+     "ref": "22:48",
+     "contiene": [
+      "El Dios que venga mis agravios"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "agravios",
+    "sus agravios",
+    "los agravios",
+    "mis agravios",
+    "los agravios de david"
+   ],
+   "mostrar": "Sus agravios"
+  }
+ ]
+}
