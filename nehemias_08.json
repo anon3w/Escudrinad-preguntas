@@ -1,0 +1,697 @@
+{
+ "libro": "Nehemías",
+ "nivel": "Nehemías 8",
+ "titulo": "Esdras lee la ley al pueblo",
+ "capitulos": [
+  8
+ ],
+ "preguntas": [
+  {
+   "id": "NEH08-F01",
+   "dif": "facil",
+   "ref": "Neh 8:1",
+   "pregunta": "¿Delante de qué puerta se juntó todo el pueblo para que Esdras trajese el libro de la ley?",
+   "explicacion": "Había una plaza delante de ella.",
+   "verificar": [
+    {
+     "ref": "8:1",
+     "contiene": [
+      "en la plaza que está delante de la puerta de las Aguas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La puerta de las Aguas",
+    "La puerta del Pescado",
+    "La puerta del Valle",
+    "La puerta de las Ovejas"
+   ]
+  },
+  {
+   "id": "NEH08-F02",
+   "dif": "facil",
+   "ref": "Neh 8:3",
+   "pregunta": "¿Cuánto duró la lectura de la ley que hizo Esdras en la plaza ante hombres y mujeres?",
+   "explicacion": "Todo el pueblo escuchaba atento.",
+   "verificar": [
+    {
+     "ref": "8:3",
+     "contiene": [
+      "desde el alba hasta el mediodía, en presencia de hombres y mujeres"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Desde el alba hasta el mediodía",
+    "Desde el mediodía hasta la noche",
+    "Desde la tarde hasta el alba",
+    "Desde el alba hasta la noche"
+   ]
+  },
+  {
+   "id": "NEH08-F03",
+   "dif": "facil",
+   "ref": "Neh 8:4",
+   "pregunta": "¿De qué material era el púlpito sobre el que estaba el escriba Esdras?",
+   "explicacion": "Lo habían hecho para aquella ocasión.",
+   "verificar": [
+    {
+     "ref": "8:4",
+     "contiene": [
+      "el escriba Esdras estaba sobre un púlpito de madera"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "madera",
+    "de madera",
+    "la madera"
+   ],
+   "mostrar": "De madera"
+  },
+  {
+   "id": "NEH08-F04",
+   "dif": "facil",
+   "ref": "Neh 8:6",
+   "pregunta": "¿Qué palabra respondió todo el pueblo cuando Esdras bendijo a Jehová antes de leer la ley? (una palabra)",
+   "explicacion": "La dijeron dos veces.",
+   "verificar": [
+    {
+     "ref": "8:6",
+     "contiene": [
+      "todo el pueblo respondió: ¡Amén! ¡Amén!"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "amen",
+    "amen amen"
+   ],
+   "mostrar": "Amén"
+  },
+  {
+   "id": "NEH08-F05",
+   "dif": "facil",
+   "ref": "Neh 8:7",
+   "pregunta": "¿Quiénes hacían entender la ley al pueblo, que estaba atento en su lugar?",
+   "explicacion": "El texto da los nombres de trece de ellos.",
+   "verificar": [
+    {
+     "ref": "8:7",
+     "contiene": [
+      "Y los levitas Jesúa, Bani, Serebías",
+      "hacían entender al pueblo la ley"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los levitas",
+    "Los porteros",
+    "Los príncipes",
+    "Los cantores"
+   ]
+  },
+  {
+   "id": "NEH08-F06",
+   "dif": "facil",
+   "ref": "Neh 8:9",
+   "pregunta": "¿Qué hacía todo el pueblo al oír las palabras de la ley que leyó Esdras?",
+   "explicacion": "Por eso les hablaron sus dirigentes.",
+   "verificar": [
+    {
+     "ref": "8:9",
+     "contiene": [
+      "todo el pueblo lloraba oyendo las palabras de la ley"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lloraba",
+    "Cantaba",
+    "Ayunaba",
+    "Murmuraba"
+   ]
+  },
+  {
+   "id": "NEH08-F07",
+   "dif": "facil",
+   "ref": "Neh 8:9",
+   "pregunta": "¿Qué gobernador habló a todo el pueblo, junto con Esdras y los levitas, el día de la lectura de la ley?",
+   "explicacion": "A Esdras se le llama sacerdote y escriba.",
+   "verificar": [
+    {
+     "ref": "8:9",
+     "contiene": [
+      "Y Nehemías el gobernador, y el sacerdote Esdras, escriba"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "nehemias",
+    "el gobernador nehemias"
+   ],
+   "mostrar": "Nehemías"
+  },
+  {
+   "id": "NEH08-F08",
+   "dif": "facil",
+   "ref": "Neh 8:10",
+   "pregunta": "Tras la lectura de la ley, ¿qué se le dijo al pueblo que era su fuerza?",
+   "explicacion": "Se le dijo al enviarlo a comer y beber.",
+   "verificar": [
+    {
+     "ref": "8:10",
+     "contiene": [
+      "porque el gozo de Jehová es vuestra fuerza"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El gozo de Jehová",
+    "El brazo de Jehová",
+    "El temor de Jehová",
+    "El nombre de Jehová"
+   ]
+  },
+  {
+   "id": "NEH08-F09",
+   "dif": "facil",
+   "ref": "Neh 8:10",
+   "pregunta": "¿Qué se mandó comer al pueblo el día en que Esdras leyó la ley en la plaza?",
+   "explicacion": "También debían beber y enviar porciones.",
+   "verificar": [
+    {
+     "ref": "8:10",
+     "contiene": [
+      "Id, comed grosuras"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Grosuras",
+    "Panes sin levadura",
+    "Hierbas amargas",
+    "Tortas de higos"
+   ]
+  },
+  {
+   "id": "NEH08-F10",
+   "dif": "facil",
+   "ref": "Neh 8:11",
+   "pregunta": "¿Qué mandaron hacer los levitas a todo el pueblo tras la lectura de la ley, por ser día santo?",
+   "explicacion": "Los levitas lo dijeron a todo el pueblo.",
+   "verificar": [
+    {
+     "ref": "8:11",
+     "contiene": [
+      "Callad, porque es día santo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Callar",
+    "Ayunar",
+    "Lavarse",
+    "Velar"
+   ]
+  },
+  {
+   "id": "NEH08-F11",
+   "dif": "facil",
+   "ref": "Neh 8:12",
+   "pregunta": "¿Por qué gozó el pueblo de grande alegría al irse a comer y a beber el día en que Esdras leyó la ley?",
+   "explicacion": "También obsequiaron porciones.",
+   "verificar": [
+    {
+     "ref": "8:12",
+     "contiene": [
+      "porque habían entendido las palabras que les habían enseñado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque habían entendido las palabras",
+    "Porque habían terminado el muro",
+    "Porque habían recibido una herencia",
+    "Porque habían vencido a sus enemigos"
+   ]
+  },
+  {
+   "id": "NEH08-F12",
+   "dif": "facil",
+   "ref": "Neh 8:15",
+   "pregunta": "¿Adónde debía salir el pueblo a buscar ramas para hacer tabernáculos?",
+   "explicacion": "Así debían anunciarlo por las ciudades.",
+   "verificar": [
+    {
+     "ref": "8:15",
+     "contiene": [
+      "Salid al monte, y traed ramas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "al monte",
+    "monte",
+    "el monte",
+    "a el monte"
+   ],
+   "mostrar": "Al monte"
+  },
+  {
+   "id": "NEH08-F13",
+   "dif": "facil",
+   "ref": "Neh 8:17",
+   "pregunta": "¿Desde los días de quién no habían hecho tabernáculos así los hijos de Israel?",
+   "explicacion": "Ahora los hizo toda la congregación.",
+   "verificar": [
+    {
+     "ref": "8:17",
+     "contiene": [
+      "desde los días de Josué hijo de Nun hasta aquel día"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "josue",
+    "de josue",
+    "josue hijo de nun",
+    "de josue hijo de nun",
+    "desde los dias de josue"
+   ],
+   "mostrar": "Josué"
+  },
+  {
+   "id": "NEH08-F14",
+   "dif": "facil",
+   "ref": "Neh 8:18",
+   "pregunta": "¿Por cuántos días hizo el pueblo la fiesta solemne de los tabernáculos en tiempos de Esdras? (escribe el número)",
+   "explicacion": "La celebraron según el rito.",
+   "verificar": [
+    {
+     "ref": "8:18",
+     "contiene": [
+      "hicieron la fiesta solemne por siete días"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "siete",
+    "7",
+    "siete dias",
+    "7 dias",
+    "por siete dias"
+   ],
+   "mostrar": "Siete"
+  },
+  {
+   "id": "NEH08-F15",
+   "dif": "facil",
+   "ref": "Neh 8:18",
+   "pregunta": "Durante la fiesta de los tabernáculos, ¿cuándo leyó Esdras en el libro de la ley de Dios?",
+   "explicacion": "La lectura acompañó toda la fiesta.",
+   "verificar": [
+    {
+     "ref": "8:18",
+     "contiene": [
+      "leyó Esdras en el libro de la ley de Dios cada día"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cada día",
+    "Solo el primer día",
+    "Solo el último día",
+    "Un día sí y otro no"
+   ]
+  },
+  {
+   "id": "NEH08-D01",
+   "dif": "dificil",
+   "ref": "Neh 8:1",
+   "pregunta": "¿Cómo se juntó todo el pueblo en la plaza para pedir a Esdras el libro de la ley?",
+   "explicacion": "Fue el pueblo quien pidió el libro.",
+   "verificar": [
+    {
+     "ref": "8:1",
+     "contiene": [
+      "se juntó todo el pueblo como un solo hombre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como un solo hombre",
+    "Como ovejas sin pastor",
+    "Como la arena del mar",
+    "Como un gran ejército"
+   ]
+  },
+  {
+   "id": "NEH08-D02",
+   "dif": "dificil",
+   "ref": "Neh 8:2",
+   "pregunta": "¿Qué día trajo el sacerdote Esdras la ley delante de la congregación?",
+   "explicacion": "La congregación estaba reunida en la plaza.",
+   "verificar": [
+    {
+     "ref": "8:2",
+     "contiene": [
+      "el primer día del mes séptimo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El primer día del mes séptimo",
+    "El día catorce del mes primero",
+    "El día diez del mes quinto",
+    "El día veinte del mes noveno"
+   ]
+  },
+  {
+   "id": "NEH08-D03",
+   "dif": "dificil",
+   "ref": "Neh 8:3",
+   "pregunta": "¿En presencia de quiénes leyó Esdras la ley en la plaza, además de hombres y mujeres?",
+   "explicacion": "El pueblo entero prestaba atención.",
+   "verificar": [
+    {
+     "ref": "8:3",
+     "contiene": [
+      "en presencia de hombres y mujeres y de todos los que podían entender"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De todos los que podían entender",
+    "De todos los reyes de la tierra",
+    "De todos los extranjeros del país",
+    "De todos los siervos del rey"
+   ]
+  },
+  {
+   "id": "NEH08-D04",
+   "dif": "dificil",
+   "ref": "Neh 8:4",
+   "pregunta": "¿Quién de estos estaba a la mano derecha de Esdras mientras leía la ley?",
+   "explicacion": "A la izquierda había otro grupo de hombres.",
+   "verificar": [
+    {
+     "ref": "8:4",
+     "contiene": [
+      "Urías, Hilcías y Maasías a su mano derecha"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Urías",
+    "Pedaías",
+    "Misael",
+    "Malquías"
+   ]
+  },
+  {
+   "id": "NEH08-D05",
+   "dif": "dificil",
+   "ref": "Neh 8:6",
+   "pregunta": "¿Qué hizo el pueblo con las manos cuando respondió a la bendición de Esdras?",
+   "explicacion": "Respondió todo el pueblo.",
+   "verificar": [
+    {
+     "ref": "8:6",
+     "contiene": [
+      "alzando sus manos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las alzó",
+    "Las batió",
+    "Las juntó",
+    "Las lavó"
+   ]
+  },
+  {
+   "id": "NEH08-D06",
+   "dif": "dificil",
+   "ref": "Neh 8:6",
+   "pregunta": "¿En qué postura adoró el pueblo a Jehová en la plaza, antes de que Esdras leyera la ley?",
+   "explicacion": "Antes de adorar se humillaron.",
+   "verificar": [
+    {
+     "ref": "8:6",
+     "contiene": [
+      "adoraron a Jehová inclinados a tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Inclinados a tierra",
+    "Puestos en pie",
+    "Sentados en el suelo",
+    "Vueltos hacia el templo"
+   ]
+  },
+  {
+   "id": "NEH08-D07",
+   "dif": "dificil",
+   "ref": "Neh 8:8",
+   "pregunta": "En la lectura de la ley en tiempos de Esdras, ¿qué hacían los que leían claramente para que se entendiese la lectura?",
+   "explicacion": "Así el pueblo comprendía lo leído.",
+   "verificar": [
+    {
+     "ref": "8:8",
+     "contiene": [
+      "ponían el sentido, de modo que entendiesen la lectura"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ponían el sentido",
+    "Repetían cada frase",
+    "Contaban parábolas",
+    "Respondían preguntas"
+   ]
+  },
+  {
+   "id": "NEH08-D08",
+   "dif": "dificil",
+   "ref": "Neh 8:10",
+   "pregunta": "¿Cómo era el vino que se mandó beber al pueblo el día en que Esdras leyó la ley? (una palabra)",
+   "explicacion": "Era un día santo.",
+   "verificar": [
+    {
+     "ref": "8:10",
+     "contiene": [
+      "bebed vino dulce"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "dulce",
+    "vino dulce"
+   ],
+   "mostrar": "Dulce"
+  },
+  {
+   "id": "NEH08-D09",
+   "dif": "dificil",
+   "ref": "Neh 8:10",
+   "pregunta": "¿A quiénes debía el pueblo enviar porciones el día en que Esdras leyó la ley?",
+   "explicacion": "El pueblo obedeció y las obsequió.",
+   "verificar": [
+    {
+     "ref": "8:10",
+     "contiene": [
+      "enviad porciones a los que no tienen nada preparado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los que no tenían nada preparado",
+    "A los que guardaban las puertas",
+    "A los que servían en el templo",
+    "A los que vivían fuera de la ciudad"
+   ]
+  },
+  {
+   "id": "NEH08-D10",
+   "dif": "dificil",
+   "ref": "Neh 8:13",
+   "pregunta": "Al día siguiente de la lectura en la plaza, ¿quiénes se reunieron con Esdras, además de sacerdotes y levitas?",
+   "explicacion": "Querían entender las palabras de la ley.",
+   "verificar": [
+    {
+     "ref": "8:13",
+     "contiene": [
+      "se reunieron los cabezas de las familias de todo el pueblo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los cabezas de las familias",
+    "Los jefes de los ejércitos",
+    "Los guardas de las puertas",
+    "Los gobernadores vecinos"
+   ]
+  },
+  {
+   "id": "NEH08-D11",
+   "dif": "dificil",
+   "ref": "Neh 8:15",
+   "pregunta": "¿Por dónde se debía pasar pregón para que el pueblo hiciese tabernáculos, según lo hallado en la ley?",
+   "explicacion": "Todos debían saber que había que traer ramas.",
+   "verificar": [
+    {
+     "ref": "8:15",
+     "contiene": [
+      "pasar pregón por todas sus ciudades y por Jerusalén"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por todas sus ciudades y por Jerusalén",
+    "Por los patios del templo y el palacio",
+    "Por las casas de los sacerdotes y levitas",
+    "Por las aldeas de Samaria y de Galaad"
+   ]
+  },
+  {
+   "id": "NEH08-D12",
+   "dif": "dificil",
+   "ref": "Neh 8:15",
+   "pregunta": "¿Ramas de cuál de estos árboles pedía por su nombre el pregón para hacer tabernáculos en tiempos de Esdras?",
+   "explicacion": "También valía todo árbol frondoso.",
+   "verificar": [
+    {
+     "ref": "8:15",
+     "contiene": [
+      "traed ramas de olivo, de olivo silvestre, de arrayán"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Arrayán",
+    "Ciprés",
+    "Encina",
+    "Higuera"
+   ]
+  },
+  {
+   "id": "NEH08-D13",
+   "dif": "dificil",
+   "ref": "Neh 8:16",
+   "pregunta": "Además de en patios y plazas, ¿dónde hizo cada uno su tabernáculo en tiempos de Esdras?",
+   "explicacion": "Usaron las ramas que habían traído.",
+   "verificar": [
+    {
+     "ref": "8:16",
+     "contiene": [
+      "hicieron tabernáculos, cada uno sobre su terrado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sobre su terrado",
+    "Junto al muro",
+    "En su viña",
+    "A orillas del arroyo"
+   ]
+  },
+  {
+   "id": "NEH08-D14",
+   "dif": "dificil",
+   "ref": "Neh 8:16",
+   "pregunta": "Además de en sus propios patios, ¿en qué otros patios hizo tabernáculos el pueblo en tiempos de Esdras?",
+   "explicacion": "También los hicieron en dos plazas.",
+   "verificar": [
+    {
+     "ref": "8:16",
+     "contiene": [
+      "en los patios de la casa de Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En los de la casa de Dios",
+    "En los de la casa del rey",
+    "En los de la casa del gobernador",
+    "En los de la casa de los valientes"
+   ]
+  },
+  {
+   "id": "NEH08-D15",
+   "dif": "dificil",
+   "ref": "Neh 8:16",
+   "pregunta": "Además de la plaza donde Esdras leyó la ley, ¿en la plaza de qué otra puerta hizo el pueblo tabernáculos?",
+   "explicacion": "Así quedaron tabernáculos en dos plazas.",
+   "verificar": [
+    {
+     "ref": "8:16",
+     "contiene": [
+      "en la plaza de la puerta de Efraín"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "efrain",
+    "de efrain",
+    "puerta de efrain",
+    "la puerta de efrain",
+    "la de efrain"
+   ],
+   "mostrar": "La puerta de Efraín"
+  },
+  {
+   "id": "NEH08-D16",
+   "dif": "dificil",
+   "ref": "Neh 8:18",
+   "pregunta": "En tiempos de Esdras, ¿qué hubo al acabar los días de la fiesta de los tabernáculos?",
+   "explicacion": "Se hizo según el rito.",
+   "verificar": [
+    {
+     "ref": "8:18",
+     "contiene": [
+      "el octavo día fue de solemne asamblea"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Una solemne asamblea",
+    "Un ayuno general",
+    "Un censo del pueblo",
+    "Un reparto de tierras"
+   ]
+  }
+ ]
+}

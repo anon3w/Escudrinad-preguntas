@@ -1,0 +1,646 @@
+{
+ "libro": "Nehemías",
+ "nivel": "Nehemías 10",
+ "titulo": "La promesa firmada",
+ "capitulos": [
+  10
+ ],
+ "preguntas": [
+  {
+   "id": "NEH10-F01",
+   "dif": "facil",
+   "ref": "Neh 10:1",
+   "pregunta": "¿Qué cargo tenía Nehemías, según la lista de los que firmaron la promesa?",
+   "explicacion": "Su nombre encabeza la lista de los firmantes.",
+   "verificar": [
+    {
+     "ref": "10:1",
+     "contiene": [
+      "Nehemías el gobernador, hijo de Hacalías"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "gobernador",
+    "el gobernador",
+    "era gobernador",
+    "era el gobernador"
+   ],
+   "mostrar": "Gobernador"
+  },
+  {
+   "id": "NEH10-F02",
+   "dif": "facil",
+   "ref": "Neh 10:28",
+   "pregunta": "¿Con quiénes se presentó el resto del pueblo a jurar la promesa firmada en días de Nehemías?",
+   "explicacion": "Se reunieron con sus hermanos y sus principales.",
+   "verificar": [
+    {
+     "ref": "10:28",
+     "contiene": [
+      "con sus mujeres, sus hijos e hijas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con sus mujeres, sus hijos e hijas",
+    "Con sus siervos y sus siervas",
+    "Con sus padres ancianos",
+    "Con sus vecinos de otras naciones"
+   ]
+  },
+  {
+   "id": "NEH10-F03",
+   "dif": "facil",
+   "ref": "Neh 10:29",
+   "pregunta": "¿Por medio de qué siervo de Dios fue dada la ley en la que juró andar el pueblo en días de Nehemías?",
+   "explicacion": "El pueblo juró cumplir todos sus mandamientos.",
+   "verificar": [
+    {
+     "ref": "10:29",
+     "contiene": [
+      "que fue dada por Moisés siervo de Dios"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "moises",
+    "por moises",
+    "por medio de moises"
+   ],
+   "mostrar": "Moisés"
+  },
+  {
+   "id": "NEH10-F04",
+   "dif": "facil",
+   "ref": "Neh 10:30",
+   "pregunta": "¿Qué prometió el pueblo, en días de Nehemías, respecto a los pueblos de la tierra?",
+   "explicacion": "No las tomarían para sus hijos.",
+   "verificar": [
+    {
+     "ref": "10:30",
+     "contiene": [
+      "no daríamos nuestras hijas a los pueblos de la tierra, ni tomaríamos sus hijas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No darles sus hijas ni tomar las de ellos",
+    "No darles sus campos ni tomar los de ellos",
+    "No darles su ganado ni tomar el de ellos",
+    "No darles su plata ni tomar la de ellos"
+   ]
+  },
+  {
+   "id": "NEH10-F05",
+   "dif": "facil",
+   "ref": "Neh 10:31",
+   "pregunta": "Además de otros días santificados, ¿en qué día prometió el pueblo, con Nehemías, no tomar nada de las mercaderías que trajesen a vender?",
+   "explicacion": "Los vendedores serían los pueblos de la tierra.",
+   "verificar": [
+    {
+     "ref": "10:31",
+     "contiene": [
+      "trajesen a vender mercaderías y comestibles en día de reposo, nada tomaríamos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "dia de reposo",
+    "en dia de reposo",
+    "el dia de reposo",
+    "en el dia de reposo",
+    "reposo",
+    "sabado",
+    "el sabado",
+    "en sabado",
+    "dia sabado"
+   ],
+   "mostrar": "En día de reposo"
+  },
+  {
+   "id": "NEH10-F06",
+   "dif": "facil",
+   "ref": "Neh 10:31",
+   "pregunta": "¿Qué año dejaría descansar la tierra el pueblo, según la promesa firmada con Nehemías?",
+   "explicacion": "También prometieron algo sobre las deudas.",
+   "verificar": [
+    {
+     "ref": "10:31",
+     "contiene": [
+      "el año séptimo dejaríamos descansar la tierra"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "septimo",
+    "el septimo",
+    "ano septimo",
+    "el ano septimo",
+    "septimo ano",
+    "el septimo ano",
+    "ano septimo",
+    "el ano septimo",
+    "septimo ano",
+    "el septimo ano",
+    "7",
+    "el 7",
+    "cada siete anos",
+    "cada siete anos",
+    "cada 7 anos"
+   ],
+   "mostrar": "El año séptimo"
+  },
+  {
+   "id": "NEH10-F07",
+   "dif": "facil",
+   "ref": "Neh 10:32",
+   "pregunta": "¿Cada cuánto tiempo contribuiría el pueblo con una parte de un siclo, según lo que se impuso en días de Nehemías?",
+   "explicacion": "Era para la obra de la casa de Dios.",
+   "verificar": [
+    {
+     "ref": "10:32",
+     "contiene": [
+      "contribuir cada año con la tercera parte de un siclo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cada año",
+    "Cada mes",
+    "Cada siete años",
+    "Cada nueva luna"
+   ]
+  },
+  {
+   "id": "NEH10-F08",
+   "dif": "facil",
+   "ref": "Neh 10:33",
+   "pregunta": "¿Para qué pan serviría la contribución que se impuso el pueblo en días de Nehemías?",
+   "explicacion": "También ayudaría a los sacrificios y a todo el servicio de la casa de Dios.",
+   "verificar": [
+    {
+     "ref": "10:33",
+     "contiene": [
+      "para el pan de la proposición y para la ofrenda continua"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "proposicion",
+    "de la proposicion",
+    "el de la proposicion",
+    "pan de la proposicion",
+    "el pan de la proposicion",
+    "para el pan de la proposicion"
+   ],
+   "mostrar": "El pan de la proposición"
+  },
+  {
+   "id": "NEH10-F09",
+   "dif": "facil",
+   "ref": "Neh 10:34",
+   "pregunta": "¿Qué hicieron los sacerdotes, los levitas y el pueblo, en días de Nehemías, acerca de la ofrenda de la leña?",
+   "explicacion": "La leña era para quemar sobre el altar.",
+   "verificar": [
+    {
+     "ref": "10:34",
+     "contiene": [
+      "Echamos también suertes los sacerdotes, los levitas y el pueblo, acerca de la ofrenda de la leña"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Echaron suertes",
+    "Nombraron capataces",
+    "Fijaron un precio",
+    "Consultaron a un profeta"
+   ]
+  },
+  {
+   "id": "NEH10-F10",
+   "dif": "facil",
+   "ref": "Neh 10:35",
+   "pregunta": "¿Qué traería el pueblo cada año de su tierra y del fruto de todo árbol, según lo prometido con Nehemías?",
+   "explicacion": "Las llevarían a la casa de Jehová.",
+   "verificar": [
+    {
+     "ref": "10:35",
+     "contiene": [
+      "las primicias de nuestra tierra, y las primicias del fruto de todo árbol"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "primicias",
+    "las primicias",
+    "sus primicias"
+   ],
+   "mostrar": "Las primicias"
+  },
+  {
+   "id": "NEH10-F11",
+   "dif": "facil",
+   "ref": "Neh 10:36",
+   "pregunta": "¿Qué traería el pueblo de sus vacas y de sus ovejas a los sacerdotes, según la promesa firmada con Nehemías?",
+   "explicacion": "Los sacerdotes ministraban en la casa de Dios.",
+   "verificar": [
+    {
+     "ref": "10:36",
+     "contiene": [
+      "traeríamos los primogénitos de nuestras vacas y de nuestras ovejas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "primogenitos",
+    "los primogenitos",
+    "sus primogenitos"
+   ],
+   "mostrar": "Los primogénitos"
+  },
+  {
+   "id": "NEH10-F12",
+   "dif": "facil",
+   "ref": "Neh 10:37",
+   "pregunta": "¿Dónde recibirían los levitas las décimas de las labores del pueblo, según lo prometido con Nehemías?",
+   "explicacion": "También sería para ellos el diezmo de la tierra.",
+   "verificar": [
+    {
+     "ref": "10:37",
+     "contiene": [
+      "los levitas recibirían las décimas de nuestras labores en todas las ciudades"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En todas las ciudades",
+    "Solo en Jerusalén",
+    "En la casa del gobernador",
+    "En la puerta de las Aguas"
+   ]
+  },
+  {
+   "id": "NEH10-F13",
+   "dif": "facil",
+   "ref": "Neh 10:39",
+   "pregunta": "¿Qué dijo el pueblo que no abandonaría, al final de la promesa firmada con Nehemías?",
+   "explicacion": "Con esas palabras termina la promesa.",
+   "verificar": [
+    {
+     "ref": "10:39",
+     "contiene": [
+      "no abandonaremos la casa de nuestro Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La casa de Dios",
+    "El muro de Jerusalén",
+    "La tierra de sus padres",
+    "Las ciudades de Judá"
+   ]
+  },
+  {
+   "id": "NEH10-D01",
+   "dif": "dificil",
+   "ref": "Neh 10:9",
+   "pregunta": "¿A qué grupo pertenecía Jesúa hijo de Azanías, uno de los que firmaron la promesa en días de Nehemías?",
+   "explicacion": "Se le nombra junto a Binúi y Cadmiel.",
+   "verificar": [
+    {
+     "ref": "10:9",
+     "contiene": [
+      "Y los levitas: Jesúa hijo de Azanías"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los levitas",
+    "A los sacerdotes",
+    "A los cabezas del pueblo",
+    "A los cantores"
+   ]
+  },
+  {
+   "id": "NEH10-D02",
+   "dif": "dificil",
+   "ref": "Neh 10:28",
+   "pregunta": "¿Qué tenían todos los que se reunieron para jurar que andarían en la ley de Dios, en días de Nehemías?",
+   "explicacion": "Había hombres, mujeres, hijos e hijas.",
+   "verificar": [
+    {
+     "ref": "10:28",
+     "contiene": [
+      "todo el que tenía comprensión y discernimiento"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Comprensión y discernimiento",
+    "Casa y heredad",
+    "Más de veinte años",
+    "Oro y plata para el templo"
+   ]
+  },
+  {
+   "id": "NEH10-D03",
+   "dif": "dificil",
+   "ref": "Neh 10:28",
+   "pregunta": "¿De quiénes se habían apartado algunos de los que juraron con el resto del pueblo en días de Nehemías?",
+   "explicacion": "Se habían apartado a la ley de Dios.",
+   "verificar": [
+    {
+     "ref": "10:28",
+     "contiene": [
+      "todos los que se habían apartado de los pueblos de las tierras a la ley de Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De los pueblos de las tierras",
+    "De los hombres de Samaria",
+    "De los siervos del rey",
+    "De los habitantes de Egipto"
+   ]
+  },
+  {
+   "id": "NEH10-D04",
+   "dif": "dificil",
+   "ref": "Neh 10:29",
+   "pregunta": "Además de todos los mandamientos, ¿qué dos cosas de Jehová juró guardar y cumplir el pueblo en días de Nehemías?",
+   "explicacion": "Lo juraron junto con sus hermanos y sus principales.",
+   "verificar": [
+    {
+     "ref": "10:29",
+     "contiene": [
+      "todos los mandamientos, decretos y estatutos de Jehová nuestro Señor"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "decretos estatutos",
+    "decretos y estatutos",
+    "los decretos y los estatutos",
+    "los decretos y estatutos",
+    "sus decretos y estatutos",
+    "sus decretos y sus estatutos"
+   ],
+   "mostrar": "Decretos y estatutos",
+   "conjunto": true
+  },
+  {
+   "id": "NEH10-D05",
+   "dif": "dificil",
+   "ref": "Neh 10:31",
+   "pregunta": "¿Qué prometió el pueblo, en días de Nehemías, hacer con toda deuda el año en que dejase descansar la tierra?",
+   "explicacion": "La promesa alcanzaba a todas las deudas.",
+   "verificar": [
+    {
+     "ref": "10:31",
+     "contiene": [
+      "dejaríamos descansar la tierra, y remitiríamos toda deuda"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Remitirla",
+    "Cobrarla en grano",
+    "Cobrar solo la mitad",
+    "Ponerla por escrito"
+   ]
+  },
+  {
+   "id": "NEH10-D06",
+   "dif": "dificil",
+   "ref": "Neh 10:32",
+   "pregunta": "¿Con qué parte de un siclo se impuso contribuir el pueblo para la obra de la casa de Dios, en días de Nehemías?",
+   "explicacion": "Se lo impusieron por ley.",
+   "verificar": [
+    {
+     "ref": "10:32",
+     "contiene": [
+      "con la tercera parte de un siclo para la obra de la casa de nuestro Dios"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tercera parte",
+    "la tercera parte",
+    "con la tercera parte",
+    "un tercio",
+    "tercio",
+    "1 3",
+    "una tercera parte",
+    "la tercera",
+    "tercera"
+   ],
+   "mostrar": "La tercera parte"
+  },
+  {
+   "id": "NEH10-D07",
+   "dif": "dificil",
+   "ref": "Neh 10:33",
+   "pregunta": "¿Qué ocasiones se nombran, junto a las festividades, entre los fines de la contribución que se impuso el pueblo con Nehemías?",
+   "explicacion": "La contribución era para todo el servicio de la casa de Dios.",
+   "verificar": [
+    {
+     "ref": "10:33",
+     "contiene": [
+      "los días de reposo, las nuevas lunas, las festividades"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las nuevas lunas",
+    "Los días de ayuno",
+    "Los años de jubileo",
+    "Los días de la siega"
+   ]
+  },
+  {
+   "id": "NEH10-D08",
+   "dif": "dificil",
+   "ref": "Neh 10:34",
+   "pregunta": "¿Según qué se traería la leña a la casa de Dios, conforme a lo acordado en días de Nehemías?",
+   "explicacion": "Había tiempos determinados para traerla.",
+   "verificar": [
+    {
+     "ref": "10:34",
+     "contiene": [
+      "para traerla a la casa de nuestro Dios, según las casas de nuestros padres"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Según las casas de sus padres",
+    "Según el número de sus hijos",
+    "Según los bienes de cada uno",
+    "Según la ciudad de cada uno"
+   ]
+  },
+  {
+   "id": "NEH10-D09",
+   "dif": "dificil",
+   "ref": "Neh 10:37",
+   "pregunta": "¿Para quiénes serían las ofrendas y lo que el pueblo traería de sus masas, del vino y del aceite, según la promesa firmada con Nehemías?",
+   "explicacion": "El diezmo de la tierra, en cambio, era para los levitas.",
+   "verificar": [
+    {
+     "ref": "10:37",
+     "contiene": [
+      "nuestras ofrendas, y del fruto de todo árbol, y del vino y del aceite, para los sacerdotes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para los sacerdotes",
+    "Para los levitas",
+    "Para los porteros",
+    "Para los cantores"
+   ]
+  },
+  {
+   "id": "NEH10-D10",
+   "dif": "dificil",
+   "ref": "Neh 10:38",
+   "pregunta": "¿Quién estaría con los levitas cuando recibiesen el diezmo, según la promesa firmada con Nehemías?",
+   "explicacion": "Así quedó establecido en la promesa.",
+   "verificar": [
+    {
+     "ref": "10:38",
+     "contiene": [
+      "estaría el sacerdote hijo de Aarón con los levitas, cuando los levitas recibiesen el diezmo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El sacerdote hijo de Aarón",
+    "El gobernador de Judá",
+    "El jefe de los porteros",
+    "El escriba del rey"
+   ]
+  },
+  {
+   "id": "NEH10-D11",
+   "dif": "dificil",
+   "ref": "Neh 10:38",
+   "pregunta": "¿Qué parte del diezmo que recibiesen llevarían los levitas a la casa de Dios, según la promesa firmada con Nehemías?",
+   "explicacion": "También los levitas daban de lo que recibían.",
+   "verificar": [
+    {
+     "ref": "10:38",
+     "contiene": [
+      "los levitas llevarían el diezmo del diezmo a la casa de nuestro Dios"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "diezmo",
+    "el diezmo",
+    "un diezmo",
+    "diezmo del diezmo",
+    "el diezmo del diezmo",
+    "un diezmo del diezmo",
+    "decima parte",
+    "la decima parte",
+    "una decima parte",
+    "la decima",
+    "un decimo",
+    "una decima",
+    "decima"
+   ],
+   "mostrar": "El diezmo del diezmo"
+  },
+  {
+   "id": "NEH10-D12",
+   "dif": "dificil",
+   "ref": "Neh 10:38",
+   "pregunta": "¿A qué lugar de la casa de Dios llevarían los levitas su parte del diezmo, según la promesa firmada con Nehemías?",
+   "explicacion": "Allí se llevaría también la ofrenda del grano.",
+   "verificar": [
+    {
+     "ref": "10:38",
+     "contiene": [
+      "a las cámaras de la casa del tesoro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A las cámaras de la casa del tesoro",
+    "Al altar de los holocaustos",
+    "Al atrio de los sacerdotes",
+    "A la puerta de las Ovejas"
+   ]
+  },
+  {
+   "id": "NEH10-D13",
+   "dif": "dificil",
+   "ref": "Neh 10:39",
+   "pregunta": "¿Qué estaría en el lugar adonde se llevaría la ofrenda del grano, del vino y del aceite, según la promesa firmada con Nehemías?",
+   "explicacion": "Allí estarían también los sacerdotes que ministran, los porteros y los cantores.",
+   "verificar": [
+    {
+     "ref": "10:39",
+     "contiene": [
+      "allí estarán los utensilios del santuario"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los utensilios del santuario",
+    "Las armas de los porteros",
+    "Los libros de los reyes",
+    "Las vestiduras del gobernador"
+   ]
+  },
+  {
+   "id": "NEH10-D14",
+   "dif": "dificil",
+   "ref": "Neh 10:39",
+   "pregunta": "Además de los hijos de Israel, ¿quiénes habían de llevar la ofrenda del grano, del vino y del aceite, según la promesa firmada con Nehemías?",
+   "explicacion": "La promesa los nombra junto a los hijos de Israel.",
+   "verificar": [
+    {
+     "ref": "10:39",
+     "contiene": [
+      "han de llevar los hijos de Israel y los hijos de Leví la ofrenda del grano"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los hijos de Leví",
+    "Los hijos de Amón",
+    "Los hijos de Moab",
+    "Los hijos de Edom"
+   ]
+  }
+ ]
+}
