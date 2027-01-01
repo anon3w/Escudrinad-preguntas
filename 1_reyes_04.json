@@ -1,0 +1,834 @@
+{
+ "libro": "1 Reyes",
+ "nivel": "1 Reyes 4",
+ "titulo": "El reino de Salomón",
+ "capitulos": [
+  4
+ ],
+ "preguntas": [
+  {
+   "id": "1R04-F01",
+   "dif": "facil",
+   "ref": "1 R 4:4",
+   "pregunta": "¿Sobre qué estaba Benaía hijo de Joiada?",
+   "explicacion": "Era uno de los jefes de Salomón.",
+   "verificar": [
+    {
+     "ref": "4:4",
+     "contiene": [
+      "Benaía hijo de Joiada sobre el ejército"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sobre el ejército",
+    "Sobre el tributo",
+    "Sobre los gobernadores",
+    "Sobre los caballos"
+   ]
+  },
+  {
+   "id": "1R04-F02",
+   "dif": "facil",
+   "ref": "1 R 4:7",
+   "pregunta": "¿Cuántos gobernadores tenía Salomón sobre todo Israel?",
+   "explicacion": "Mantenían al rey y a su casa.",
+   "verificar": [
+    {
+     "ref": "4:7",
+     "contiene": [
+      "Tenía Salomón doce gobernadores sobre todo Israel"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "doce",
+    "12",
+    "doce gobernadores",
+    "12 gobernadores"
+   ],
+   "mostrar": "Doce"
+  },
+  {
+   "id": "1R04-F03",
+   "dif": "facil",
+   "ref": "1 R 4:7",
+   "pregunta": "¿Cuánto tiempo al año debía abastecer al rey cada gobernador?",
+   "explicacion": "Se iban turnando.",
+   "verificar": [
+    {
+     "ref": "4:7",
+     "contiene": [
+      "obligado a abastecerlo por un mes en el año"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "un mes",
+    "1 mes",
+    "mes",
+    "uno"
+   ],
+   "mostrar": "Un mes"
+  },
+  {
+   "id": "1R04-F04",
+   "dif": "facil",
+   "ref": "1 R 4:20",
+   "pregunta": "¿A qué se compara la multitud de Judá e Israel?",
+   "explicacion": "Era un pueblo muy numeroso.",
+   "verificar": [
+    {
+     "ref": "4:20",
+     "contiene": [
+      "eran muchos, como la arena que está junto al mar en multitud"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A la arena que está junto al mar",
+    "A las estrellas del cielo",
+    "Al polvo de la tierra",
+    "A la hierba del campo"
+   ]
+  },
+  {
+   "id": "1R04-F05",
+   "dif": "facil",
+   "ref": "1 R 4:20",
+   "pregunta": "¿Qué hacían Judá e Israel, además de comer y beber?",
+   "explicacion": "Eran muchísimos.",
+   "verificar": [
+    {
+     "ref": "4:20",
+     "contiene": [
+      "comiendo, bebiendo y alegrándose"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Alegrarse",
+    "Ayunar",
+    "Lamentarse",
+    "Pelear"
+   ]
+  },
+  {
+   "id": "1R04-F06",
+   "dif": "facil",
+   "ref": "1 R 4:21",
+   "pregunta": "¿Desde qué río se extendían los reinos sobre los que señoreaba Salomón?",
+   "explicacion": "Por el otro lado llegaban al límite con Egipto.",
+   "verificar": [
+    {
+     "ref": "4:21",
+     "contiene": [
+      "señoreaba sobre todos los reinos desde el Eufrates"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "eufrates",
+    "el eufrates",
+    "desde el eufrates",
+    "rio eufrates",
+    "el rio eufrates",
+    "desde el rio eufrates"
+   ],
+   "mostrar": "Desde el Eufrates"
+  },
+  {
+   "id": "1R04-F07",
+   "dif": "facil",
+   "ref": "1 R 4:21",
+   "pregunta": "¿Qué traían a Salomón los reinos sobre los que señoreaba?",
+   "explicacion": "Le sirvieron todos los días que vivió.",
+   "verificar": [
+    {
+     "ref": "4:21",
+     "contiene": [
+      "y traían presentes, y sirvieron a Salomón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Presentes",
+    "Soldados",
+    "Profetas",
+    "Esposas"
+   ]
+  },
+  {
+   "id": "1R04-F08",
+   "dif": "facil",
+   "ref": "1 R 4:24",
+   "pregunta": "¿Qué tuvo Salomón por todos lados alrededor?",
+   "explicacion": "Señoreaba sobre muchos reyes.",
+   "verificar": [
+    {
+     "ref": "4:24",
+     "contiene": [
+      "y tuvo paz por todos lados alrededor"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "paz",
+    "la paz",
+    "tuvo paz"
+   ],
+   "mostrar": "Paz"
+  },
+  {
+   "id": "1R04-F09",
+   "dif": "facil",
+   "ref": "1 R 4:25",
+   "pregunta": "¿Debajo de qué dos plantas vivía seguro cada uno en Judá e Israel?",
+   "explicacion": "Fue así todos los días de Salomón.",
+   "verificar": [
+    {
+     "ref": "4:25",
+     "contiene": [
+      "cada uno debajo de su parra y debajo de su higuera"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "parra higuera",
+    "su parra y su higuera",
+    "la parra y la higuera",
+    "una parra y una higuera",
+    "parra y la higuera",
+    "de su parra y de su higuera"
+   ],
+   "mostrar": "Su parra y su higuera",
+   "conjunto": true
+  },
+  {
+   "id": "1R04-F10",
+   "dif": "facil",
+   "ref": "1 R 4:26",
+   "pregunta": "¿Cuántos caballos tenía Salomón en sus caballerizas para sus carros?",
+   "explicacion": "También contaba con muchos jinetes.",
+   "verificar": [
+    {
+     "ref": "4:26",
+     "contiene": [
+      "Salomón tenía cuarenta mil caballos en sus caballerizas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cuarenta mil",
+    "Doce mil",
+    "Tres mil",
+    "Setenta mil"
+   ]
+  },
+  {
+   "id": "1R04-F11",
+   "dif": "facil",
+   "ref": "1 R 4:27",
+   "pregunta": "¿Qué procuraban los gobernadores para la mesa de Salomón?",
+   "explicacion": "Atendían también a los invitados del rey.",
+   "verificar": [
+    {
+     "ref": "4:27",
+     "contiene": [
+      "y hacían que nada faltase"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que nada faltase",
+    "Que nada sobrase",
+    "Que nadie hablase",
+    "Que nadie entrase"
+   ]
+  },
+  {
+   "id": "1R04-F12",
+   "dif": "facil",
+   "ref": "1 R 4:30",
+   "pregunta": "Además de a los orientales, ¿a qué pueblo superaba Salomón en sabiduría?",
+   "explicacion": "Su sabiduría era mayor que la de ambos.",
+   "verificar": [
+    {
+     "ref": "4:30",
+     "contiene": [
+      "que toda la sabiduría de los egipcios"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "egipcios",
+    "los egipcios",
+    "a los egipcios",
+    "de los egipcios",
+    "la de los egipcios",
+    "egipto",
+    "a egipto",
+    "el egipcio",
+    "al egipcio"
+   ],
+   "mostrar": "A los egipcios"
+  },
+  {
+   "id": "1R04-F13",
+   "dif": "facil",
+   "ref": "1 R 4:32",
+   "pregunta": "¿Cuántos proverbios compuso Salomón?",
+   "explicacion": "También compuso cantares.",
+   "verificar": [
+    {
+     "ref": "4:32",
+     "contiene": [
+      "Y compuso tres mil proverbios"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tres mil",
+    "3000",
+    "3 000",
+    "3 mil",
+    "tres mil proverbios",
+    "3000 proverbios"
+   ],
+   "mostrar": "Tres mil"
+  },
+  {
+   "id": "1R04-F14",
+   "dif": "facil",
+   "ref": "1 R 4:33",
+   "pregunta": "¿Qué árbol del Líbano se menciona entre los temas de los que disertó Salomón?",
+   "explicacion": "También habló de plantas pequeñas.",
+   "verificar": [
+    {
+     "ref": "4:33",
+     "contiene": [
+      "disertó sobre los árboles, desde el cedro del Líbano"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cedro",
+    "el cedro",
+    "del cedro",
+    "el cedro del libano",
+    "cedro del libano",
+    "los cedros",
+    "cedros"
+   ],
+   "mostrar": "El cedro"
+  },
+  {
+   "id": "1R04-F15",
+   "dif": "facil",
+   "ref": "1 R 4:34",
+   "pregunta": "¿Para qué venían a Salomón de todos los pueblos?",
+   "explicacion": "También acudían de parte de los reyes.",
+   "verificar": [
+    {
+     "ref": "4:34",
+     "contiene": [
+      "para oír la sabiduría de Salomón venían de todos los pueblos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para oír su sabiduría",
+    "Para comprar caballos",
+    "Para pedirle tierras",
+    "Para servir en su ejército"
+   ]
+  },
+  {
+   "id": "1R04-D01",
+   "dif": "dificil",
+   "ref": "1 R 4:3",
+   "pregunta": "¿Qué cargo tenía Josafat hijo de Ahilud?",
+   "explicacion": "Otro Josafat, hijo de Parúa, era gobernador.",
+   "verificar": [
+    {
+     "ref": "4:3",
+     "contiene": [
+      "Josafat hijo de Ahilud, canciller"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Canciller",
+    "Secretario",
+    "Mayordomo",
+    "Sacerdote"
+   ]
+  },
+  {
+   "id": "1R04-D02",
+   "dif": "dificil",
+   "ref": "1 R 4:4",
+   "pregunta": "¿Qué dos sacerdotes figuran juntos en la lista de jefes de Salomón?",
+   "explicacion": "Se nombran después del jefe del ejército.",
+   "verificar": [
+    {
+     "ref": "4:4",
+     "contiene": [
+      "Sadoc y Abiatar, los sacerdotes"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sadoc abiatar",
+    "sadoc y abiatar",
+    "abiatar y sadoc"
+   ],
+   "mostrar": "Sadoc y Abiatar",
+   "conjunto": true
+  },
+  {
+   "id": "1R04-D03",
+   "dif": "dificil",
+   "ref": "1 R 4:5",
+   "pregunta": "¿De quién era hijo el Azarías que estaba sobre los gobernadores?",
+   "explicacion": "Había otro Azarías entre los jefes.",
+   "verificar": [
+    {
+     "ref": "4:5",
+     "contiene": [
+      "Azarías hijo de Natán, sobre los gobernadores"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "natan",
+    "de natan",
+    "hijo de natan"
+   ],
+   "mostrar": "De Natán"
+  },
+  {
+   "id": "1R04-D04",
+   "dif": "dificil",
+   "ref": "1 R 4:5",
+   "pregunta": "¿Quién era ministro principal y amigo de Salomón?",
+   "explicacion": "Figura en la lista de jefes del rey.",
+   "verificar": [
+    {
+     "ref": "4:5",
+     "contiene": [
+      "Zabud hijo de Natán, ministro principal y amigo del rey"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Zabud",
+    "Ahisar",
+    "Elihoref",
+    "Adoniram"
+   ]
+  },
+  {
+   "id": "1R04-D05",
+   "dif": "dificil",
+   "ref": "1 R 4:6",
+   "pregunta": "¿Sobre qué estaba Adoniram hijo de Abda?",
+   "explicacion": "Era uno de los jefes del rey.",
+   "verificar": [
+    {
+     "ref": "4:6",
+     "contiene": [
+      "Adoniram hijo de Abda, sobre el tributo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "el tributo",
+    "tributo",
+    "sobre el tributo",
+    "los tributos",
+    "tributos"
+   ],
+   "mostrar": "Sobre el tributo"
+  },
+  {
+   "id": "1R04-D06",
+   "dif": "dificil",
+   "ref": "1 R 4:13",
+   "pregunta": "¿De qué metal eran las cerraduras de las grandes ciudades de Argob?",
+   "explicacion": "Argob estaba en Basán.",
+   "verificar": [
+    {
+     "ref": "4:13",
+     "contiene": [
+      "sesenta grandes ciudades con muro y cerraduras de bronce"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "bronce",
+    "de bronce",
+    "el bronce"
+   ],
+   "mostrar": "De bronce"
+  },
+  {
+   "id": "1R04-D07",
+   "dif": "dificil",
+   "ref": "1 R 4:15",
+   "pregunta": "¿Con qué hija de Salomón se casó Ahimaas, gobernador en Neftalí?",
+   "explicacion": "Otro gobernador era también yerno del rey.",
+   "verificar": [
+    {
+     "ref": "4:15",
+     "contiene": [
+      "éste tomó también por mujer a Basemat hija de Salomón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Basemat",
+    "Tafat",
+    "Mical",
+    "Merab"
+   ]
+  },
+  {
+   "id": "1R04-D08",
+   "dif": "dificil",
+   "ref": "1 R 4:21",
+   "pregunta": "¿Hasta la tierra de qué pueblo, además del límite con Egipto, llegaban los reinos que señoreaba Salomón?",
+   "explicacion": "Todos ellos servían al rey.",
+   "verificar": [
+    {
+     "ref": "4:21",
+     "contiene": [
+      "hasta la tierra de los filisteos y el límite con Egipto"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "filisteos",
+    "los filisteos",
+    "de los filisteos",
+    "la tierra de los filisteos",
+    "hasta la tierra de los filisteos"
+   ],
+   "mostrar": "De los filisteos"
+  },
+  {
+   "id": "1R04-D09",
+   "dif": "dificil",
+   "ref": "1 R 4:22",
+   "pregunta": "¿Cuántos coros de flor de harina eran la provisión de Salomón para cada día?",
+   "explicacion": "Aparte se contaba la otra harina.",
+   "verificar": [
+    {
+     "ref": "4:22",
+     "contiene": [
+      "para cada día era de treinta coros de flor de harina"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Treinta",
+    "Sesenta",
+    "Diez",
+    "Veinte"
+   ]
+  },
+  {
+   "id": "1R04-D10",
+   "dif": "dificil",
+   "ref": "1 R 4:23",
+   "pregunta": "¿Cuántas ovejas incluía la provisión de Salomón para cada día?",
+   "explicacion": "Se sumaban a los bueyes.",
+   "verificar": [
+    {
+     "ref": "4:23",
+     "contiene": [
+      "veinte bueyes de pasto y cien ovejas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cien",
+    "100",
+    "cien ovejas",
+    "100 ovejas"
+   ],
+   "mostrar": "Cien"
+  },
+  {
+   "id": "1R04-D11",
+   "dif": "dificil",
+   "ref": "1 R 4:23",
+   "pregunta": "Además de ciervos, gacelas y corzos, ¿qué se añadía a la provisión diaria de Salomón?",
+   "explicacion": "Todo ello aparte de bueyes y ovejas.",
+   "verificar": [
+    {
+     "ref": "4:23",
+     "contiene": [
+      "sin los ciervos, gacelas, corzos y aves gordas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Aves gordas",
+    "Peces del mar",
+    "Cabritos tiernos",
+    "Carneros de Basán"
+   ]
+  },
+  {
+   "id": "1R04-D12",
+   "dif": "dificil",
+   "ref": "1 R 4:24",
+   "pregunta": "¿Desde qué lugar hasta Gaza señoreaba Salomón?",
+   "explicacion": "Era la región al oeste del gran río.",
+   "verificar": [
+    {
+     "ref": "4:24",
+     "contiene": [
+      "desde Tifsa hasta Gaza"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Desde Tifsa",
+    "Desde Tiro",
+    "Desde Damasco",
+    "Desde Sidón"
+   ]
+  },
+  {
+   "id": "1R04-D13",
+   "dif": "dificil",
+   "ref": "1 R 4:25",
+   "pregunta": "¿Desde Dan hasta qué lugar vivían seguros Judá e Israel?",
+   "explicacion": "Duró todos los días de Salomón.",
+   "verificar": [
+    {
+     "ref": "4:25",
+     "contiene": [
+      "desde Dan hasta Beerseba, todos los días de Salomón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "beerseba",
+    "hasta beerseba"
+   ],
+   "mostrar": "Hasta Beerseba"
+  },
+  {
+   "id": "1R04-D14",
+   "dif": "dificil",
+   "ref": "1 R 4:26",
+   "pregunta": "¿Cuántos jinetes tenía Salomón?",
+   "explicacion": "Además tenía muchos caballos para sus carros.",
+   "verificar": [
+    {
+     "ref": "4:26",
+     "contiene": [
+      "y doce mil jinetes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Doce mil",
+    "Cuarenta mil",
+    "Treinta mil",
+    "Dos mil"
+   ]
+  },
+  {
+   "id": "1R04-D15",
+   "dif": "dificil",
+   "ref": "1 R 4:28",
+   "pregunta": "¿Qué dos cosas hacían traer los gobernadores para los caballos y las bestias de carga?",
+   "explicacion": "Cada uno lo hacía en su turno.",
+   "verificar": [
+    {
+     "ref": "4:28",
+     "contiene": [
+      "Hacían también traer cebada y paja para los caballos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cebada paja",
+    "cebada y paja",
+    "la cebada y la paja"
+   ],
+   "mostrar": "Cebada y paja",
+   "conjunto": true
+  },
+  {
+   "id": "1R04-D16",
+   "dif": "dificil",
+   "ref": "1 R 4:29",
+   "pregunta": "Además de sabiduría, ¿qué dio Dios a Salomón?",
+   "explicacion": "También le dio anchura de corazón.",
+   "verificar": [
+    {
+     "ref": "4:29",
+     "contiene": [
+      "Dios dio a Salomón sabiduría y prudencia muy grandes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Prudencia",
+    "Belleza",
+    "Valentía",
+    "Elocuencia"
+   ]
+  },
+  {
+   "id": "1R04-D17",
+   "dif": "dificil",
+   "ref": "1 R 4:31",
+   "pregunta": "¿Más sabio que qué ezraíta fue Salomón?",
+   "explicacion": "Se nombra junto a otros tres sabios.",
+   "verificar": [
+    {
+     "ref": "4:31",
+     "contiene": [
+      "más que Etán ezraíta"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "etan",
+    "que etan",
+    "etan ezraita",
+    "que etan ezraita"
+   ],
+   "mostrar": "Etán"
+  },
+  {
+   "id": "1R04-D18",
+   "dif": "dificil",
+   "ref": "1 R 4:31",
+   "pregunta": "¿De quién eran hijos Hemán, Calcol y Darda, a los que Salomón superó en sabiduría?",
+   "explicacion": "El rey fue más sabio que todos los hombres.",
+   "verificar": [
+    {
+     "ref": "4:31",
+     "contiene": [
+      "Hemán, Calcol y Darda, hijos de Mahol"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Mahol",
+    "De Husai",
+    "De Iddo",
+    "De Sisa"
+   ]
+  },
+  {
+   "id": "1R04-D19",
+   "dif": "dificil",
+   "ref": "1 R 4:32",
+   "pregunta": "¿Cuántos fueron los cantares de Salomón?",
+   "explicacion": "Fueron menos que sus proverbios.",
+   "verificar": [
+    {
+     "ref": "4:32",
+     "contiene": [
+      "y sus cantares fueron mil cinco"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Mil cinco",
+    "Mil cien",
+    "Quinientos",
+    "Dos mil"
+   ]
+  },
+  {
+   "id": "1R04-D20",
+   "dif": "dificil",
+   "ref": "1 R 4:33",
+   "pregunta": "¿Qué planta que nace en la pared se nombra entre los temas de los que disertó Salomón?",
+   "explicacion": "Habló desde los grandes árboles hasta lo más pequeño.",
+   "verificar": [
+    {
+     "ref": "4:33",
+     "contiene": [
+      "hasta el hisopo que nace en la pared"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "hisopo",
+    "el hisopo",
+    "del hisopo"
+   ],
+   "mostrar": "El hisopo"
+  },
+  {
+   "id": "1R04-D21",
+   "dif": "dificil",
+   "ref": "1 R 4:33",
+   "pregunta": "Además de los animales, las aves y los reptiles, ¿sobre qué otros seres disertó Salomón?",
+   "explicacion": "También habló sobre los árboles.",
+   "verificar": [
+    {
+     "ref": "4:33",
+     "contiene": [
+      "sobre las aves, sobre los reptiles y sobre los peces"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "peces",
+    "los peces",
+    "sobre los peces",
+    "el pez",
+    "los pescados",
+    "pescados"
+   ],
+   "mostrar": "Sobre los peces"
+  }
+ ]
+}

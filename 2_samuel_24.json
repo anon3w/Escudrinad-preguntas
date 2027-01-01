@@ -1,0 +1,904 @@
+{
+ "libro": "2 Samuel",
+ "nivel": "2 Samuel 24",
+ "titulo": "El censo de David",
+ "capitulos": [
+  24
+ ],
+ "preguntas": [
+  {
+   "id": "2S24-F01",
+   "dif": "facil",
+   "ref": "2 S 24:1",
+   "pregunta": "¿Contra qué pueblo volvió a encenderse la ira de Jehová?",
+   "explicacion": "Después de esto David ordenó contar a la gente.",
+   "verificar": [
+    {
+     "ref": "24:1",
+     "contiene": [
+      "Volvió a encenderse la ira de Jehová contra Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Israel",
+    "Edom",
+    "Moab",
+    "Amón"
+   ]
+  },
+  {
+   "id": "2S24-F02",
+   "dif": "facil",
+   "ref": "2 S 24:2",
+   "pregunta": "¿A qué general del ejército mandó David hacer el censo?",
+   "explicacion": "Estaba entonces junto al rey.",
+   "verificar": [
+    {
+     "ref": "24:2",
+     "contiene": [
+      "dijo el rey a Joab, general del ejército"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "joab",
+    "a joab"
+   ],
+   "mostrar": "Joab"
+  },
+  {
+   "id": "2S24-F03",
+   "dif": "facil",
+   "ref": "2 S 24:4",
+   "pregunta": "¿Qué ocurrió cuando el general del ejército cuestionó el censo ante David?",
+   "explicacion": "El general tuvo que salir a cumplir la orden.",
+   "verificar": [
+    {
+     "ref": "24:4",
+     "contiene": [
+      "la palabra del rey prevaleció sobre Joab"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Prevaleció la palabra del rey",
+    "Se aplazó el censo un año",
+    "El rey nombró a otro general",
+    "Se consultó a los sacerdotes"
+   ]
+  },
+  {
+   "id": "2S24-F04",
+   "dif": "facil",
+   "ref": "2 S 24:10",
+   "pregunta": "¿Qué le pasó a David después de haber censado al pueblo?",
+   "explicacion": "Entonces habló de ello con Jehová.",
+   "verificar": [
+    {
+     "ref": "24:10",
+     "contiene": [
+      "Después que David hubo censado al pueblo, le pesó en su corazón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Le pesó en su corazón",
+    "Se alegró con sus siervos",
+    "Se airó con sus capitanes",
+    "Tuvo temor de sus enemigos"
+   ]
+  },
+  {
+   "id": "2S24-F05",
+   "dif": "facil",
+   "ref": "2 S 24:10",
+   "pregunta": "Después del censo, ¿qué rogó David a Jehová que quitase?",
+   "explicacion": "Se llama a sí mismo siervo de Jehová.",
+   "verificar": [
+    {
+     "ref": "24:10",
+     "contiene": [
+      "te ruego que quites el pecado de tu siervo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su pecado",
+    "Su enfermedad",
+    "Su tristeza",
+    "Su corona"
+   ]
+  },
+  {
+   "id": "2S24-F06",
+   "dif": "facil",
+   "ref": "2 S 24:11",
+   "pregunta": "¿Cómo se llamaba el profeta que era vidente de David?",
+   "explicacion": "Recibió palabra de Jehová para el rey.",
+   "verificar": [
+    {
+     "ref": "24:11",
+     "contiene": [
+      "al profeta Gad, vidente de David"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "gad",
+    "el profeta gad"
+   ],
+   "mostrar": "Gad"
+  },
+  {
+   "id": "2S24-F07",
+   "dif": "facil",
+   "ref": "2 S 24:12",
+   "pregunta": "Jehová ofreció tres cosas a David por medio del profeta. ¿Qué debía hacer David?",
+   "explicacion": "Lo elegido lo haría Jehová.",
+   "verificar": [
+    {
+     "ref": "24:12",
+     "contiene": [
+      "tú escogerás una de ellas, para que yo la haga"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Escoger una de ellas",
+    "Aceptar dos de ellas",
+    "Echar suertes sobre ellas",
+    "Ponerlas en orden"
+   ]
+  },
+  {
+   "id": "2S24-F08",
+   "dif": "facil",
+   "ref": "2 S 24:13",
+   "pregunta": "¿Cuántos días duraría la peste que el profeta propuso a David?",
+   "explicacion": "Era el plazo más corto de los propuestos.",
+   "verificar": [
+    {
+     "ref": "24:13",
+     "contiene": [
+      "que tres días haya peste en tu tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tres",
+    "Siete",
+    "Diez",
+    "Cuarenta"
+   ]
+  },
+  {
+   "id": "2S24-F09",
+   "dif": "facil",
+   "ref": "2 S 24:14",
+   "pregunta": "Al responder al profeta, ¿en manos de quién pidió David no caer?",
+   "explicacion": "Dijo que estaba en grande angustia.",
+   "verificar": [
+    {
+     "ref": "24:14",
+     "contiene": [
+      "mas no caiga yo en manos de hombres"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De hombres",
+    "De Jehová",
+    "Del ángel",
+    "De sus hijos"
+   ]
+  },
+  {
+   "id": "2S24-F10",
+   "dif": "facil",
+   "ref": "2 S 24:15",
+   "pregunta": "¿Qué envió Jehová sobre Israel después de la respuesta de David?",
+   "explicacion": "Duró hasta el tiempo señalado.",
+   "verificar": [
+    {
+     "ref": "24:15",
+     "contiene": [
+      "Jehová envió la peste sobre Israel"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "la peste",
+    "peste",
+    "una peste",
+    "plaga",
+    "la plaga",
+    "una plaga",
+    "mortandad",
+    "la mortandad"
+   ],
+   "mostrar": "La peste"
+  },
+  {
+   "id": "2S24-F11",
+   "dif": "facil",
+   "ref": "2 S 24:15",
+   "pregunta": "¿Cuántos hombres del pueblo murieron en el castigo que Jehová envió?",
+   "explicacion": "Eran de todo el territorio de Israel.",
+   "verificar": [
+    {
+     "ref": "24:15",
+     "contiene": [
+      "murieron del pueblo, desde Dan hasta Beerseba, setenta mil hombres"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Setenta mil",
+    "Siete mil",
+    "Veinte mil",
+    "Cien mil"
+   ]
+  },
+  {
+   "id": "2S24-F12",
+   "dif": "facil",
+   "ref": "2 S 24:16",
+   "pregunta": "¿Sobre qué ciudad extendió el ángel su mano para destruirla?",
+   "explicacion": "Jehová se arrepintió de aquel mal.",
+   "verificar": [
+    {
+     "ref": "24:16",
+     "contiene": [
+      "el ángel extendió su mano sobre Jerusalén para destruirla"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jerusalen",
+    "sobre jerusalen"
+   ],
+   "mostrar": "Jerusalén"
+  },
+  {
+   "id": "2S24-F13",
+   "dif": "facil",
+   "ref": "2 S 24:16",
+   "pregunta": "¿Qué ordenó Jehová al ángel que destruía al pueblo?",
+   "explicacion": "Le dijo que ya bastaba.",
+   "verificar": [
+    {
+     "ref": "24:16",
+     "contiene": [
+      "Basta ahora; detén tu mano"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que detuviera su mano",
+    "Que hablara con David",
+    "Que pasara a Judá",
+    "Que subiera al cielo"
+   ]
+  },
+  {
+   "id": "2S24-F14",
+   "dif": "facil",
+   "ref": "2 S 24:17",
+   "pregunta": "¿Contra quiénes pidió David que se volviera la mano de Jehová?",
+   "explicacion": "David reconoció que él había pecado.",
+   "verificar": [
+    {
+     "ref": "24:17",
+     "contiene": [
+      "que tu mano se vuelva contra mí, y contra la casa de mi padre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Contra él y la casa de su padre",
+    "Contra el general y sus capitanes",
+    "Contra los enemigos de Israel",
+    "Contra el profeta y sus siervos"
+   ]
+  },
+  {
+   "id": "2S24-F15",
+   "dif": "facil",
+   "ref": "2 S 24:18",
+   "pregunta": "¿Qué mandó el profeta a David que levantase a Jehová?",
+   "explicacion": "David subió a hacerlo, como Jehová había mandado.",
+   "verificar": [
+    {
+     "ref": "24:18",
+     "contiene": [
+      "levanta un altar a Jehová"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "un altar",
+    "altar",
+    "el altar"
+   ],
+   "mostrar": "Un altar"
+  },
+  {
+   "id": "2S24-F16",
+   "dif": "facil",
+   "ref": "2 S 24:20",
+   "pregunta": "¿Cómo se llamaba el jebuseo que se inclinó delante de David, rostro a tierra?",
+   "explicacion": "Había visto venir al rey con sus siervos.",
+   "verificar": [
+    {
+     "ref": "24:20",
+     "contiene": [
+      "Saliendo entonces Arauna, se inclinó delante del rey"
+     ]
+    },
+    {
+     "ref": "24:18",
+     "contiene": [
+      "Arauna jebuseo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "arauna"
+   ],
+   "mostrar": "Arauna"
+  },
+  {
+   "id": "2S24-F17",
+   "dif": "facil",
+   "ref": "2 S 24:21",
+   "pregunta": "¿Qué respondió David al jebuseo que venía a comprarle?",
+   "explicacion": "El jebuseo le había preguntado por qué venía.",
+   "verificar": [
+    {
+     "ref": "24:21",
+     "contiene": [
+      "Para comprar de ti la era"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "la era",
+    "era",
+    "su era",
+    "una era"
+   ],
+   "mostrar": "La era"
+  },
+  {
+   "id": "2S24-F18",
+   "dif": "facil",
+   "ref": "2 S 24:24",
+   "pregunta": "¿Qué holocaustos no quería ofrecer David a Jehová?",
+   "explicacion": "Por eso insistió en pagar.",
+   "verificar": [
+    {
+     "ref": "24:24",
+     "contiene": [
+      "no ofreceré a Jehová mi Dios holocaustos que no me cuesten nada"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los que no le costaran nada",
+    "Los que tuvieran algún defecto",
+    "Los que no llevaran incienso",
+    "Los que otro rey le enviara"
+   ]
+  },
+  {
+   "id": "2S24-F19",
+   "dif": "facil",
+   "ref": "2 S 24:25",
+   "pregunta": "¿Qué hizo Jehová después de que David ofreciera sacrificios?",
+   "explicacion": "El castigo terminó entonces.",
+   "verificar": [
+    {
+     "ref": "24:25",
+     "contiene": [
+      "Jehová oyó las súplicas de la tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Oyó las súplicas de la tierra",
+    "Envió fuego desde el cielo",
+    "Habló a David en un sueño",
+    "Dio lluvia sobre los campos"
+   ]
+  },
+  {
+   "id": "2S24-D01",
+   "dif": "dificil",
+   "ref": "2 S 24:2",
+   "pregunta": "¿Desde dónde hasta dónde mandó David recorrer las tribus de Israel?",
+   "explicacion": "Así abarcaba todas las tribus.",
+   "verificar": [
+    {
+     "ref": "24:2",
+     "contiene": [
+      "todas las tribus de Israel, desde Dan hasta Beerseba"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Desde Dan hasta Beerseba",
+    "Desde Hebrón hasta Silo",
+    "Desde Jericó hasta Gaza",
+    "Desde Siquem hasta Belén"
+   ]
+  },
+  {
+   "id": "2S24-D02",
+   "dif": "dificil",
+   "ref": "2 S 24:3",
+   "pregunta": "¿Cuántas veces más deseó el general a David que Jehová aumentara al pueblo?",
+   "explicacion": "Aun así, no entendía el deseo del rey.",
+   "verificar": [
+    {
+     "ref": "24:3",
+     "contiene": [
+      "Añada Jehová tu Dios al pueblo cien veces tanto como son"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cien",
+    "Siete",
+    "Diez",
+    "Mil"
+   ]
+  },
+  {
+   "id": "2S24-D03",
+   "dif": "dificil",
+   "ref": "2 S 24:4",
+   "pregunta": "¿Quiénes salieron con el general a hacer el censo?",
+   "explicacion": "Salieron todos de delante del rey.",
+   "verificar": [
+    {
+     "ref": "24:4",
+     "contiene": [
+      "Salió, pues, Joab, con los capitanes del ejército"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los capitanes del ejército",
+    "Los ancianos de las tribus",
+    "Los sacerdotes y levitas",
+    "Los hijos del rey"
+   ]
+  },
+  {
+   "id": "2S24-D04",
+   "dif": "dificil",
+   "ref": "2 S 24:5",
+   "pregunta": "¿Dónde acamparon los que hacían el censo tras pasar el Jordán?",
+   "explicacion": "Estaba junto a Jazer.",
+   "verificar": [
+    {
+     "ref": "24:5",
+     "contiene": [
+      "pasando el Jordán acamparon en Aroer"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "aroer",
+    "en aroer"
+   ],
+   "mostrar": "En Aroer"
+  },
+  {
+   "id": "2S24-D05",
+   "dif": "dificil",
+   "ref": "2 S 24:7",
+   "pregunta": "¿A qué fortaleza fueron los que hacían el censo después de pasar por los alrededores de Sidón?",
+   "explicacion": "De allí siguieron hasta el Neguev de Judá.",
+   "verificar": [
+    {
+     "ref": "24:7",
+     "contiene": [
+      "Fueron luego a la fortaleza de Tiro"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tiro",
+    "a tiro",
+    "la fortaleza de tiro",
+    "fortaleza de tiro",
+    "a la fortaleza de tiro"
+   ],
+   "mostrar": "Tiro"
+  },
+  {
+   "id": "2S24-D06",
+   "dif": "dificil",
+   "ref": "2 S 24:7",
+   "pregunta": "¿De qué dos pueblos eran las ciudades que visitaron los que hacían el censo?",
+   "explicacion": "Fueron a todas esas ciudades antes de ir al Neguev.",
+   "verificar": [
+    {
+     "ref": "24:7",
+     "contiene": [
+      "todas las ciudades de los heveos y de los cananeos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Heveos y cananeos",
+    "Amonitas y moabitas",
+    "Filisteos y amalecitas",
+    "Heteos y ferezeos"
+   ]
+  },
+  {
+   "id": "2S24-D07",
+   "dif": "dificil",
+   "ref": "2 S 24:8",
+   "pregunta": "¿Cuánto tiempo tardaron en recorrer la tierra para hacer el censo?",
+   "explicacion": "Después volvieron a presentar las cifras al rey.",
+   "verificar": [
+    {
+     "ref": "24:8",
+     "contiene": [
+      "al cabo de nueve meses y veinte días"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Nueve meses y veinte días",
+    "Siete meses y diez días",
+    "Un año y dos meses",
+    "Tres meses y quince días"
+   ]
+  },
+  {
+   "id": "2S24-D08",
+   "dif": "dificil",
+   "ref": "2 S 24:9",
+   "pregunta": "¿Cuántos hombres de Israel que sacaban espada dio el censo de David?",
+   "explicacion": "Los de Judá se contaron aparte.",
+   "verificar": [
+    {
+     "ref": "24:9",
+     "contiene": [
+      "los de Israel ochocientos mil hombres fuertes que sacaban espada"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ochocientos mil",
+    "Seiscientos mil",
+    "Trescientos mil",
+    "Un millón"
+   ]
+  },
+  {
+   "id": "2S24-D09",
+   "dif": "dificil",
+   "ref": "2 S 24:9",
+   "pregunta": "¿Cuántos hombres de Judá dio el censo de David?",
+   "explicacion": "Fueron menos que los de Israel.",
+   "verificar": [
+    {
+     "ref": "24:9",
+     "contiene": [
+      "los de Judá quinientos mil hombres"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Quinientos mil",
+    "Doscientos mil",
+    "Cuatrocientos mil",
+    "Setecientos mil"
+   ]
+  },
+  {
+   "id": "2S24-D10",
+   "dif": "dificil",
+   "ref": "2 S 24:10",
+   "pregunta": "¿Cómo confesó David a Jehová que había actuado al hacer el censo?",
+   "explicacion": "Reconoció que había sido algo grave.",
+   "verificar": [
+    {
+     "ref": "24:10",
+     "contiene": [
+      "porque yo he hecho muy neciamente"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Muy neciamente",
+    "Muy cruelmente",
+    "Con mucha prisa",
+    "Con mucha ira"
+   ]
+  },
+  {
+   "id": "2S24-D11",
+   "dif": "dificil",
+   "ref": "2 S 24:11",
+   "pregunta": "¿En qué momento del día vino palabra de Jehová al profeta, vidente de David?",
+   "explicacion": "David acababa de levantarse.",
+   "verificar": [
+    {
+     "ref": "24:11",
+     "contiene": [
+      "por la mañana, cuando David se hubo levantado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por la mañana",
+    "Al mediodía",
+    "Al caer la tarde",
+    "A la medianoche"
+   ]
+  },
+  {
+   "id": "2S24-D12",
+   "dif": "dificil",
+   "ref": "2 S 24:13",
+   "pregunta": "¿Cuántos años de hambre propuso el profeta a David?",
+   "explicacion": "Era la primera de las opciones.",
+   "verificar": [
+    {
+     "ref": "24:13",
+     "contiene": [
+      "siete años de hambre en tu tierra"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "siete",
+    "siete anos",
+    "7",
+    "7 anos"
+   ],
+   "mostrar": "Siete"
+  },
+  {
+   "id": "2S24-D13",
+   "dif": "dificil",
+   "ref": "2 S 24:13",
+   "pregunta": "Según una de las opciones del profeta, ¿cuántos meses huiría David de sus enemigos?",
+   "explicacion": "Los enemigos lo perseguirían.",
+   "verificar": [
+    {
+     "ref": "24:13",
+     "contiene": [
+      "que huyas tres meses delante de tus enemigos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tres",
+    "Dos",
+    "Seis",
+    "Nueve"
+   ]
+  },
+  {
+   "id": "2S24-D14",
+   "dif": "dificil",
+   "ref": "2 S 24:14",
+   "pregunta": "¿Qué dijo David que eran muchas en Jehová?",
+   "explicacion": "Lo dijo en medio de su angustia.",
+   "verificar": [
+    {
+     "ref": "24:14",
+     "contiene": [
+      "porque sus misericordias son muchas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sus misericordias",
+    "Sus maravillas",
+    "Sus promesas",
+    "Sus palabras"
+   ]
+  },
+  {
+   "id": "2S24-D15",
+   "dif": "dificil",
+   "ref": "2 S 24:17",
+   "pregunta": "Al ver al ángel, ¿qué animales nombró David para referirse al pueblo?",
+   "explicacion": "David se declaró el verdadero culpable.",
+   "verificar": [
+    {
+     "ref": "24:17",
+     "contiene": [
+      "¿qué hicieron estas ovejas?"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ovejas",
+    "las ovejas",
+    "estas ovejas",
+    "unas ovejas",
+    "como ovejas"
+   ],
+   "mostrar": "Ovejas"
+  },
+  {
+   "id": "2S24-D16",
+   "dif": "dificil",
+   "ref": "2 S 24:21",
+   "pregunta": "¿Qué quería David que cesara, según explicó al jebuseo?",
+   "explicacion": "Por eso quería hacer la compra.",
+   "verificar": [
+    {
+     "ref": "24:21",
+     "contiene": [
+      "para que cese la mortandad del pueblo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La mortandad del pueblo",
+    "La guerra con Judá",
+    "El hambre de la tierra",
+    "La huida de sus siervos"
+   ]
+  },
+  {
+   "id": "2S24-D17",
+   "dif": "dificil",
+   "ref": "2 S 24:22",
+   "pregunta": "¿Qué animales ofreció el jebuseo a David para el holocausto?",
+   "explicacion": "Quería dárselos sin cobrar.",
+   "verificar": [
+    {
+     "ref": "24:22",
+     "contiene": [
+      "he aquí bueyes para el holocausto"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "bueyes",
+    "los bueyes",
+    "unos bueyes",
+    "sus bueyes"
+   ],
+   "mostrar": "Bueyes"
+  },
+  {
+   "id": "2S24-D18",
+   "dif": "dificil",
+   "ref": "2 S 24:22",
+   "pregunta": "¿Qué ofreció el jebuseo a David para usar como leña?",
+   "explicacion": "Eran cosas de su propio trabajo.",
+   "verificar": [
+    {
+     "ref": "24:22",
+     "contiene": [
+      "los trillos y los yugos de los bueyes para leña"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los trillos y los yugos",
+    "Las puertas y las vigas",
+    "Los carros y los arados",
+    "Las mesas y las sillas"
+   ]
+  },
+  {
+   "id": "2S24-D19",
+   "dif": "dificil",
+   "ref": "2 S 24:23",
+   "pregunta": "¿Qué deseó el jebuseo a David al ofrecerle sus bienes?",
+   "explicacion": "Se lo daba todo al rey.",
+   "verificar": [
+    {
+     "ref": "24:23",
+     "contiene": [
+      "Jehová tu Dios te sea propicio"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que Jehová le fuera propicio",
+    "Que Jehová le diera más hijos",
+    "Que Jehová alargara sus días",
+    "Que Jehová venciera a sus enemigos"
+   ]
+  },
+  {
+   "id": "2S24-D20",
+   "dif": "dificil",
+   "ref": "2 S 24:24",
+   "pregunta": "¿Cuántos siclos de plata pagó David al jebuseo?",
+   "explicacion": "David no quiso recibirlo todo como regalo.",
+   "verificar": [
+    {
+     "ref": "24:24",
+     "contiene": [
+      "David compró la era y los bueyes por cincuenta siclos de plata"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cincuenta",
+    "cincuenta siclos",
+    "50",
+    "50 siclos",
+    "cincuenta siclos de plata"
+   ],
+   "mostrar": "Cincuenta"
+  },
+  {
+   "id": "2S24-D21",
+   "dif": "dificil",
+   "ref": "2 S 24:25",
+   "pregunta": "¿Qué sacrificó David a Jehová, además de holocaustos?",
+   "explicacion": "Después de esto cesó la plaga.",
+   "verificar": [
+    {
+     "ref": "24:25",
+     "contiene": [
+      "sacrificó holocaustos y ofrendas de paz"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ofrendas de paz",
+    "Ofrendas de harina",
+    "Panes sin levadura",
+    "Primicias del campo"
+   ]
+  }
+ ]
+}

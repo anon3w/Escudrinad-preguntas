@@ -1,0 +1,861 @@
+{
+ "libro": "1 Reyes",
+ "nivel": "1 Reyes 6",
+ "titulo": "Salomón edifica el templo",
+ "capitulos": [
+  6
+ ],
+ "preguntas": [
+  {
+   "id": "1R06-F01",
+   "dif": "facil",
+   "ref": "1 R 6:1",
+   "pregunta": "¿En qué año de su reinado comenzó Salomón a edificar la casa de Jehová?",
+   "explicacion": "La fecha se cuenta también desde la salida de Egipto.",
+   "verificar": [
+    {
+     "ref": "6:1",
+     "contiene": [
+      "el cuarto año del principio del reino de Salomón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cuarto",
+    "el cuarto",
+    "cuarto ano",
+    "el cuarto ano",
+    "en el cuarto",
+    "en el cuarto ano",
+    "4",
+    "ano 4",
+    "ano cuarto",
+    "el 4",
+    "el ano cuarto",
+    "en el ano cuarto"
+   ],
+   "mostrar": "En el cuarto año"
+  },
+  {
+   "id": "1R06-F02",
+   "dif": "facil",
+   "ref": "1 R 6:2",
+   "pregunta": "¿Cuántos codos de largo tenía la casa que Salomón edificó a Jehová?",
+   "explicacion": "Era mucho más larga que ancha.",
+   "verificar": [
+    {
+     "ref": "6:2",
+     "contiene": [
+      "tenía sesenta codos de largo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sesenta",
+    "60",
+    "sesenta codos",
+    "60 codos"
+   ],
+   "mostrar": "Sesenta"
+  },
+  {
+   "id": "1R06-F03",
+   "dif": "facil",
+   "ref": "1 R 6:4",
+   "pregunta": "¿Cómo eran las ventanas que hizo Salomón a la casa de Jehová?",
+   "explicacion": "Su forma cambiaba de un lado al otro.",
+   "verificar": [
+    {
+     "ref": "6:4",
+     "contiene": [
+      "ventanas anchas por dentro y estrechas por fuera"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Anchas por dentro y estrechas por fuera",
+    "Estrechas por dentro y anchas por fuera",
+    "Iguales por dentro y por fuera",
+    "Altas por dentro y bajas por fuera"
+   ]
+  },
+  {
+   "id": "1R06-F04",
+   "dif": "facil",
+   "ref": "1 R 6:7",
+   "pregunta": "¿Qué no se oyó en la casa de Jehová mientras la edificaban?",
+   "explicacion": "Tampoco se oyó ningún otro instrumento de hierro.",
+   "verificar": [
+    {
+     "ref": "6:7",
+     "contiene": [
+      "ni martillos ni hachas se oyeron en la casa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Martillos ni hachas",
+    "Cantos ni trompetas",
+    "Gritos ni risas",
+    "Carros ni caballos"
+   ]
+  },
+  {
+   "id": "1R06-F05",
+   "dif": "facil",
+   "ref": "1 R 6:8",
+   "pregunta": "¿Por qué clase de escalera se subía al aposento de en medio?",
+   "explicacion": "Desde allí se pasaba al tercer aposento.",
+   "verificar": [
+    {
+     "ref": "6:8",
+     "contiene": [
+      "se subía por una escalera de caracol al de en medio"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "de caracol",
+    "caracol",
+    "escalera de caracol",
+    "una escalera de caracol",
+    "por una escalera de caracol"
+   ],
+   "mostrar": "De caracol"
+  },
+  {
+   "id": "1R06-F06",
+   "dif": "facil",
+   "ref": "1 R 6:9",
+   "pregunta": "¿De qué madera eran los artesonados con que Salomón cubrió la casa de Jehová?",
+   "explicacion": "Los puso al terminar la casa.",
+   "verificar": [
+    {
+     "ref": "6:9",
+     "contiene": [
+      "y la cubrió con artesonados de cedro"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cedro",
+    "de cedro",
+    "el cedro",
+    "madera de cedro"
+   ],
+   "mostrar": "De cedro"
+  },
+  {
+   "id": "1R06-F07",
+   "dif": "facil",
+   "ref": "1 R 6:12",
+   "pregunta": "¿Qué debía guardar Salomón para que Jehová cumpliera su palabra?",
+   "explicacion": "También debía andar en sus estatutos.",
+   "verificar": [
+    {
+     "ref": "6:12",
+     "contiene": [
+      "y guardares todos mis mandamientos andando en ellos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Todos los mandamientos",
+    "Todas las fiestas",
+    "Todos los sacrificios",
+    "Todos los votos"
+   ]
+  },
+  {
+   "id": "1R06-F08",
+   "dif": "facil",
+   "ref": "1 R 6:13",
+   "pregunta": "¿En medio de quiénes prometió habitar Jehová?",
+   "explicacion": "Se lo dijo a Salomón al hablarle de la casa.",
+   "verificar": [
+    {
+     "ref": "6:13",
+     "contiene": [
+      "y habitaré en ella en medio de los hijos de Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De los hijos de Israel",
+    "De los reyes de la tierra",
+    "De los hijos de Leví",
+    "De los ancianos de Judá"
+   ]
+  },
+  {
+   "id": "1R06-F09",
+   "dif": "facil",
+   "ref": "1 R 6:13",
+   "pregunta": "¿Qué prometió Jehová a Salomón que no haría?",
+   "explicacion": "La promesa iba unida a la obediencia del rey.",
+   "verificar": [
+    {
+     "ref": "6:13",
+     "contiene": [
+      "y no dejaré a mi pueblo Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Dejar a su pueblo",
+    "Detener las lluvias",
+    "Hablar en sueños",
+    "Levantar otro rey"
+   ]
+  },
+  {
+   "id": "1R06-F10",
+   "dif": "facil",
+   "ref": "1 R 6:18",
+   "pregunta": "¿Qué material no se veía por dentro de la casa, por estar cubierta de madera?",
+   "explicacion": "Solo se veía la madera entallada.",
+   "verificar": [
+    {
+     "ref": "6:18",
+     "contiene": [
+      "Todo era cedro; ninguna piedra se veía"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "piedra",
+    "la piedra",
+    "ninguna piedra",
+    "piedras",
+    "las piedras",
+    "de piedra"
+   ],
+   "mostrar": "La piedra"
+  },
+  {
+   "id": "1R06-F11",
+   "dif": "facil",
+   "ref": "1 R 6:19",
+   "pregunta": "¿Qué se iba a poner en el lugar santísimo?",
+   "explicacion": "Salomón adornó ese lugar por dentro.",
+   "verificar": [
+    {
+     "ref": "6:19",
+     "contiene": [
+      "para poner allí el arca del pacto de Jehová"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "arca del pacto",
+    "el arca del pacto",
+    "arca",
+    "el arca",
+    "el arca de jehova",
+    "arca de jehova",
+    "el arca del pacto de jehova",
+    "arca del pacto de jehova"
+   ],
+   "mostrar": "El arca del pacto"
+  },
+  {
+   "id": "1R06-F12",
+   "dif": "facil",
+   "ref": "1 R 6:20",
+   "pregunta": "¿Con qué metal cubrió Salomón el lugar santísimo?",
+   "explicacion": "Era de la mayor pureza.",
+   "verificar": [
+    {
+     "ref": "6:20",
+     "contiene": [
+      "y lo cubrió de oro purísimo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "oro",
+    "con oro",
+    "de oro",
+    "oro purisimo",
+    "de oro purisimo",
+    "con oro purisimo",
+    "oro puro",
+    "de oro puro",
+    "con oro puro",
+    "el oro"
+   ],
+   "mostrar": "Con oro"
+  },
+  {
+   "id": "1R06-F13",
+   "dif": "facil",
+   "ref": "1 R 6:23",
+   "pregunta": "¿Cuántos querubines de madera hizo Salomón?",
+   "explicacion": "Eran figuras de gran tamaño.",
+   "verificar": [
+    {
+     "ref": "6:23",
+     "contiene": [
+      "Hizo también en el lugar santísimo dos querubines"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "dos",
+    "2",
+    "dos querubines",
+    "2 querubines"
+   ],
+   "mostrar": "Dos"
+  },
+  {
+   "id": "1R06-F14",
+   "dif": "facil",
+   "ref": "1 R 6:25",
+   "pregunta": "¿Cómo eran entre sí los querubines de madera que hizo Salomón?",
+   "explicacion": "El texto da las mismas medidas para ellos.",
+   "verificar": [
+    {
+     "ref": "6:25",
+     "contiene": [
+      "eran de un mismo tamaño y de una misma hechura"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De igual tamaño y hechura",
+    "De distinto tamaño y hechura",
+    "De igual tamaño y distinta hechura",
+    "De distinto tamaño e igual hechura"
+   ]
+  },
+  {
+   "id": "1R06-F15",
+   "dif": "facil",
+   "ref": "1 R 6:27",
+   "pregunta": "¿En qué parte de la casa puso Salomón los querubines de madera?",
+   "explicacion": "Tenían las alas extendidas.",
+   "verificar": [
+    {
+     "ref": "6:27",
+     "contiene": [
+      "dentro de la casa en el lugar santísimo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "en el lugar santisimo",
+    "lugar santisimo",
+    "el lugar santisimo",
+    "santisimo",
+    "el santisimo",
+    "en el santisimo"
+   ],
+   "mostrar": "En el lugar santísimo"
+  },
+  {
+   "id": "1R06-F16",
+   "dif": "facil",
+   "ref": "1 R 6:29",
+   "pregunta": "¿Figuras de qué árbol esculpió Salomón en las paredes de la casa?",
+   "explicacion": "Había también querubines y flores.",
+   "verificar": [
+    {
+     "ref": "6:29",
+     "contiene": [
+      "de querubines, de palmeras y de botones de flores"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "palmera",
+    "palmeras",
+    "la palmera",
+    "las palmeras",
+    "de palmera",
+    "de palmeras"
+   ],
+   "mostrar": "Palmeras"
+  },
+  {
+   "id": "1R06-F17",
+   "dif": "facil",
+   "ref": "1 R 6:37",
+   "pregunta": "¿Qué parte de la casa de Jehová se echó al comenzar la obra?",
+   "explicacion": "La obra se alargó varios años.",
+   "verificar": [
+    {
+     "ref": "6:37",
+     "contiene": [
+      "se echaron los cimientos de la casa de Jehová"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "los cimientos",
+    "cimientos",
+    "el cimiento",
+    "cimiento"
+   ],
+   "mostrar": "Los cimientos"
+  },
+  {
+   "id": "1R06-F18",
+   "dif": "facil",
+   "ref": "1 R 6:38",
+   "pregunta": "¿En cuántos años edificó Salomón la casa de Jehová?",
+   "explicacion": "La acabó con todas sus dependencias.",
+   "verificar": [
+    {
+     "ref": "6:38",
+     "contiene": [
+      "La edificó, pues, en siete años"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "siete",
+    "7",
+    "siete anos",
+    "7 anos",
+    "en siete anos",
+    "en siete",
+    "en 7 anos"
+   ],
+   "mostrar": "En siete años"
+  },
+  {
+   "id": "1R06-D01",
+   "dif": "dificil",
+   "ref": "1 R 6:1",
+   "pregunta": "¿Cuántos años después de la salida de Egipto comenzó a edificarse la casa de Jehová?",
+   "explicacion": "Salomón reinaba ya sobre Israel.",
+   "verificar": [
+    {
+     "ref": "6:1",
+     "contiene": [
+      "En el año cuatrocientos ochenta después que los hijos de Israel salieron de Egipto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cuatrocientos ochenta",
+    "Cuatrocientos treinta",
+    "Cuatrocientos",
+    "Trescientos ochenta"
+   ]
+  },
+  {
+   "id": "1R06-D02",
+   "dif": "dificil",
+   "ref": "1 R 6:1",
+   "pregunta": "¿En qué mes comenzó Salomón a edificar la casa de Jehová?",
+   "explicacion": "Era el segundo mes.",
+   "verificar": [
+    {
+     "ref": "6:1",
+     "contiene": [
+      "en el mes de Zif, que es el mes segundo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el mes de Zif",
+    "En el mes de Abib",
+    "En el mes de Etanim",
+    "En el mes de Adar"
+   ]
+  },
+  {
+   "id": "1R06-D03",
+   "dif": "dificil",
+   "ref": "1 R 6:2",
+   "pregunta": "¿Cuántos codos de alto tenía la casa que Salomón edificó a Jehová?",
+   "explicacion": "El alto superaba al ancho.",
+   "verificar": [
+    {
+     "ref": "6:2",
+     "contiene": [
+      "y treinta codos de alto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Treinta",
+    "Cuarenta",
+    "Cincuenta",
+    "Quince"
+   ]
+  },
+  {
+   "id": "1R06-D04",
+   "dif": "dificil",
+   "ref": "1 R 6:3",
+   "pregunta": "¿Cuántos codos de ancho tenía el pórtico delante del templo?",
+   "explicacion": "De largo igualaba el ancho de la casa.",
+   "verificar": [
+    {
+     "ref": "6:3",
+     "contiene": [
+      "el ancho delante de la casa era de diez codos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Diez",
+    "Siete",
+    "Quince",
+    "Doce"
+   ]
+  },
+  {
+   "id": "1R06-D05",
+   "dif": "dificil",
+   "ref": "1 R 6:7",
+   "pregunta": "¿Cómo llegaban las piedras con que se fabricó la casa de Jehová?",
+   "explicacion": "No hizo falta labrarlas en la casa.",
+   "verificar": [
+    {
+     "ref": "6:7",
+     "contiene": [
+      "la fabricaron de piedras que traían ya acabadas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ya acabadas",
+    "Sin labrar",
+    "Envueltas en pieles",
+    "Partidas en trozos"
+   ]
+  },
+  {
+   "id": "1R06-D06",
+   "dif": "dificil",
+   "ref": "1 R 6:8",
+   "pregunta": "¿A qué lado de la casa estaba la puerta del aposento de en medio?",
+   "explicacion": "A ese aposento se subía por una escalera.",
+   "verificar": [
+    {
+     "ref": "6:8",
+     "contiene": [
+      "La puerta del aposento de en medio estaba al lado derecho de la casa"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "derecho",
+    "al derecho",
+    "lado derecho",
+    "al lado derecho",
+    "el derecho",
+    "el lado derecho",
+    "derecha",
+    "a la derecha",
+    "la derecha"
+   ],
+   "mostrar": "Al lado derecho"
+  },
+  {
+   "id": "1R06-D07",
+   "dif": "dificil",
+   "ref": "1 R 6:12",
+   "pregunta": "¿A quién había hablado Jehová la palabra que prometió cumplir con Salomón?",
+   "explicacion": "La promesa dependía de la obediencia de Salomón.",
+   "verificar": [
+    {
+     "ref": "6:12",
+     "contiene": [
+      "yo cumpliré contigo mi palabra que hablé a David tu padre"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "david",
+    "a david",
+    "a su padre",
+    "su padre",
+    "a su padre david",
+    "su padre david"
+   ],
+   "mostrar": "A David"
+  },
+  {
+   "id": "1R06-D08",
+   "dif": "dificil",
+   "ref": "1 R 6:15",
+   "pregunta": "¿Con qué madera cubrió Salomón el pavimento de la casa?",
+   "explicacion": "Para las paredes usó otra madera.",
+   "verificar": [
+    {
+     "ref": "6:15",
+     "contiene": [
+      "cubrió también el pavimento con madera de ciprés"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cipres",
+    "de cipres",
+    "con cipres",
+    "madera de cipres",
+    "con madera de cipres",
+    "el cipres"
+   ],
+   "mostrar": "Con ciprés"
+  },
+  {
+   "id": "1R06-D09",
+   "dif": "dificil",
+   "ref": "1 R 6:18",
+   "pregunta": "¿Qué entalladuras tenía la madera del interior de la casa, además de botones de flores?",
+   "explicacion": "La madera cubría toda la casa por dentro.",
+   "verificar": [
+    {
+     "ref": "6:18",
+     "contiene": [
+      "tenía entalladuras de calabazas silvestres y de botones de flores"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Calabazas silvestres",
+    "Racimos de uvas",
+    "Hojas de higuera",
+    "Espigas de trigo"
+   ]
+  },
+  {
+   "id": "1R06-D10",
+   "dif": "dificil",
+   "ref": "1 R 6:20",
+   "pregunta": "¿Cuántos codos de altura tenía el lugar santísimo?",
+   "explicacion": "Medía lo mismo de largo y de ancho.",
+   "verificar": [
+    {
+     "ref": "6:20",
+     "contiene": [
+      "veinte codos de largo, veinte de ancho, y veinte de altura"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "veinte",
+    "20",
+    "veinte codos",
+    "20 codos"
+   ],
+   "mostrar": "Veinte"
+  },
+  {
+   "id": "1R06-D11",
+   "dif": "dificil",
+   "ref": "1 R 6:21",
+   "pregunta": "¿Con qué cerró Salomón la entrada del santuario?",
+   "explicacion": "Eran de un metal precioso.",
+   "verificar": [
+    {
+     "ref": "6:21",
+     "contiene": [
+      "cerró la entrada del santuario con cadenas de oro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con cadenas",
+    "Con cerrojos",
+    "Con cortinas",
+    "Con piedras"
+   ]
+  },
+  {
+   "id": "1R06-D12",
+   "dif": "dificil",
+   "ref": "1 R 6:23",
+   "pregunta": "¿De qué madera hizo Salomón los querubines?",
+   "explicacion": "Después los cubrió de metal.",
+   "verificar": [
+    {
+     "ref": "6:23",
+     "contiene": [
+      "querubines de madera de olivo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "olivo",
+    "de olivo",
+    "madera de olivo",
+    "de madera de olivo",
+    "el olivo"
+   ],
+   "mostrar": "De olivo"
+  },
+  {
+   "id": "1R06-D13",
+   "dif": "dificil",
+   "ref": "1 R 6:26",
+   "pregunta": "¿Cuántos codos de altura tenía cada querubín de madera?",
+   "explicacion": "Medía lo mismo de punta a punta de las alas.",
+   "verificar": [
+    {
+     "ref": "6:26",
+     "contiene": [
+      "La altura del uno era de diez codos, y asimismo la del otro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Diez",
+    "Cinco",
+    "Siete",
+    "Doce"
+   ]
+  },
+  {
+   "id": "1R06-D14",
+   "dif": "dificil",
+   "ref": "1 R 6:27",
+   "pregunta": "¿Qué tocaban las alas extendidas de los querubines, además de tocarse entre sí?",
+   "explicacion": "Juntas ocupaban todo el ancho del lugar.",
+   "verificar": [
+    {
+     "ref": "6:27",
+     "contiene": [
+      "el ala de uno tocaba una pared, y el ala del otro tocaba la otra pared"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las paredes",
+    "El altar",
+    "Las puertas",
+    "El pavimento"
+   ]
+  },
+  {
+   "id": "1R06-D15",
+   "dif": "dificil",
+   "ref": "1 R 6:31",
+   "pregunta": "¿De cuántas esquinas eran el umbral y los postes de la entrada del santuario?",
+   "explicacion": "Las puertas eran de madera.",
+   "verificar": [
+    {
+     "ref": "6:31",
+     "contiene": [
+      "el umbral y los postes eran de cinco esquinas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cinco",
+    "5",
+    "cinco esquinas",
+    "5 esquinas",
+    "de cinco esquinas",
+    "de cinco"
+   ],
+   "mostrar": "De cinco"
+  },
+  {
+   "id": "1R06-D16",
+   "dif": "dificil",
+   "ref": "1 R 6:36",
+   "pregunta": "¿Cuántas hileras de piedras labradas tenía el atrio interior?",
+   "explicacion": "Llevaba además una hilera de vigas.",
+   "verificar": [
+    {
+     "ref": "6:36",
+     "contiene": [
+      "el atrio interior de tres hileras de piedras labradas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tres",
+    "3",
+    "tres hileras",
+    "3 hileras"
+   ],
+   "mostrar": "Tres"
+  },
+  {
+   "id": "1R06-D17",
+   "dif": "dificil",
+   "ref": "1 R 6:38",
+   "pregunta": "¿En qué mes fue acabada la casa de Jehová?",
+   "explicacion": "Era el octavo mes.",
+   "verificar": [
+    {
+     "ref": "6:38",
+     "contiene": [
+      "en el mes de Bul, que es el mes octavo, fue acabada la casa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el mes de Bul",
+    "En el mes de Nisán",
+    "En el mes de Quisleu",
+    "En el mes de Tebet"
+   ]
+  },
+  {
+   "id": "1R06-D18",
+   "dif": "dificil",
+   "ref": "1 R 6:38",
+   "pregunta": "¿En qué año del reinado de Salomón fue acabada la casa de Jehová?",
+   "explicacion": "Quedó con todo lo necesario.",
+   "verificar": [
+    {
+     "ref": "6:38",
+     "contiene": [
+      "Y en el undécimo año"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el undécimo",
+    "En el séptimo",
+    "En el duodécimo",
+    "En el vigésimo"
+   ]
+  }
+ ]
+}

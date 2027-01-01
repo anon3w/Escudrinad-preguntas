@@ -1,0 +1,951 @@
+{
+ "libro": "1 Reyes",
+ "nivel": "1 Reyes 7",
+ "titulo": "Las casas del rey y la obra del templo",
+ "capitulos": [
+  7
+ ],
+ "preguntas": [
+  {
+   "id": "1R07-F01",
+   "dif": "facil",
+   "ref": "1 R 7:1",
+   "pregunta": "¿Cuántos años tardó Salomón en edificar su propia casa?",
+   "explicacion": "La terminó toda.",
+   "verificar": [
+    {
+     "ref": "7:1",
+     "contiene": [
+      "edificó Salomón su propia casa en trece años"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "trece",
+    "13",
+    "trece anos",
+    "13 anos",
+    "en trece anos"
+   ],
+   "mostrar": "Trece años"
+  },
+  {
+   "id": "1R07-F02",
+   "dif": "facil",
+   "ref": "1 R 7:2",
+   "pregunta": "¿De qué madera eran las columnas de la casa del bosque del Líbano?",
+   "explicacion": "También eran de esa madera las vigas que iban encima.",
+   "verificar": [
+    {
+     "ref": "7:2",
+     "contiene": [
+      "sobre cuatro hileras de columnas de cedro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De cedro",
+    "De ciprés",
+    "De olivo",
+    "De acacia"
+   ]
+  },
+  {
+   "id": "1R07-F03",
+   "dif": "facil",
+   "ref": "1 R 7:4",
+   "pregunta": "¿Cuántas hileras de ventanas tenía la casa del bosque del Líbano?",
+   "explicacion": "Unas ventanas quedaban frente a las otras.",
+   "verificar": [
+    {
+     "ref": "7:4",
+     "contiene": [
+      "Y había tres hileras de ventanas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tres",
+    "3",
+    "tres hileras",
+    "3 hileras"
+   ],
+   "mostrar": "Tres"
+  },
+  {
+   "id": "1R07-F04",
+   "dif": "facil",
+   "ref": "1 R 7:7",
+   "pregunta": "¿Para qué hizo Salomón el pórtico del trono?",
+   "explicacion": "Lo cubrió de madera del suelo al techo.",
+   "verificar": [
+    {
+     "ref": "7:7",
+     "contiene": [
+      "el pórtico del trono en que había de juzgar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para juzgar",
+    "Para guardar tesoros",
+    "Para recibir ofrendas",
+    "Para celebrar banquetes"
+   ]
+  },
+  {
+   "id": "1R07-F05",
+   "dif": "facil",
+   "ref": "1 R 7:8",
+   "pregunta": "¿Para quién edificó Salomón una casa semejante a la del pórtico?",
+   "explicacion": "Salomón la había tomado por mujer.",
+   "verificar": [
+    {
+     "ref": "7:8",
+     "contiene": [
+      "Edificó también Salomón para la hija de Faraón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para la hija de Faraón",
+    "Para su madre Betsabé",
+    "Para la reina de Sabá",
+    "Para el sacerdote Sadoc"
+   ]
+  },
+  {
+   "id": "1R07-F06",
+   "dif": "facil",
+   "ref": "1 R 7:13",
+   "pregunta": "¿De qué ciudad hizo venir Salomón a Hiram, el artífice?",
+   "explicacion": "Vino al rey e hizo toda su obra.",
+   "verificar": [
+    {
+     "ref": "7:13",
+     "contiene": [
+      "hizo venir de Tiro a Hiram"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tiro",
+    "de tiro"
+   ],
+   "mostrar": "Tiro"
+  },
+  {
+   "id": "1R07-F07",
+   "dif": "facil",
+   "ref": "1 R 7:14",
+   "pregunta": "¿Qué metal trabajaba el padre de Hiram, el artífice?",
+   "explicacion": "Hiram conocía toda obra hecha con ese metal.",
+   "verificar": [
+    {
+     "ref": "7:14",
+     "contiene": [
+      "Su padre, que trabajaba en bronce"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "bronce",
+    "el bronce",
+    "en bronce"
+   ],
+   "mostrar": "Bronce"
+  },
+  {
+   "id": "1R07-F08",
+   "dif": "facil",
+   "ref": "1 R 7:18",
+   "pregunta": "¿Qué frutos se representaron en dos hileras alrededor de la red de cada capitel?",
+   "explicacion": "Servían para cubrir los capiteles de las columnas.",
+   "verificar": [
+    {
+     "ref": "7:18",
+     "contiene": [
+      "Hizo también dos hileras de granadas alrededor de la red"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "granadas",
+    "granada",
+    "las granadas"
+   ],
+   "mostrar": "Granadas"
+  },
+  {
+   "id": "1R07-F09",
+   "dif": "facil",
+   "ref": "1 R 7:19",
+   "pregunta": "¿Qué forma tenían los capiteles de las columnas del pórtico del templo?",
+   "explicacion": "Estaban en lo más alto de las columnas.",
+   "verificar": [
+    {
+     "ref": "7:19",
+     "contiene": [
+      "en el pórtico, tenían forma de lirios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De lirios",
+    "De palmeras",
+    "De racimos",
+    "De estrellas"
+   ]
+  },
+  {
+   "id": "1R07-F10",
+   "dif": "facil",
+   "ref": "1 R 7:21",
+   "pregunta": "¿Qué nombre recibió la columna del lado derecho del pórtico del templo?",
+   "explicacion": "La columna del otro lado también recibió un nombre.",
+   "verificar": [
+    {
+     "ref": "7:21",
+     "contiene": [
+      "la columna del lado derecho, le puso por nombre Jaquín"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Jaquín",
+    "Ebenezer",
+    "Nehustán",
+    "Peniel"
+   ]
+  },
+  {
+   "id": "1R07-F11",
+   "dif": "facil",
+   "ref": "1 R 7:23",
+   "pregunta": "¿Qué forma tenía el mar que Hiram hizo fundir para el templo?",
+   "explicacion": "Medía lo mismo de un lado al otro.",
+   "verificar": [
+    {
+     "ref": "7:23",
+     "contiene": [
+      "de un lado al otro, perfectamente redondo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Redonda",
+    "Cuadrada",
+    "Triangular",
+    "Alargada"
+   ]
+  },
+  {
+   "id": "1R07-F12",
+   "dif": "facil",
+   "ref": "1 R 7:25",
+   "pregunta": "¿Sobre qué descansaba el mar del templo?",
+   "explicacion": "Miraban en grupos iguales a los cuatro puntos cardinales.",
+   "verificar": [
+    {
+     "ref": "7:25",
+     "contiene": [
+      "Y descansaba sobre doce bueyes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sobre doce bueyes",
+    "Sobre doce leones",
+    "Sobre diez bueyes",
+    "Sobre diez leones"
+   ]
+  },
+  {
+   "id": "1R07-F13",
+   "dif": "facil",
+   "ref": "1 R 7:27",
+   "pregunta": "¿Cuántas basas hizo Hiram para el templo?",
+   "explicacion": "Todas tenían la misma medida.",
+   "verificar": [
+    {
+     "ref": "7:27",
+     "contiene": [
+      "Hizo también diez basas de bronce"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "diez",
+    "10",
+    "diez basas",
+    "10 basas"
+   ],
+   "mostrar": "Diez"
+  },
+  {
+   "id": "1R07-F14",
+   "dif": "facil",
+   "ref": "1 R 7:30",
+   "pregunta": "¿Cuántas ruedas tenía cada basa del templo?",
+   "explicacion": "Tenían también sus ejes.",
+   "verificar": [
+    {
+     "ref": "7:30",
+     "contiene": [
+      "Cada basa tenía cuatro ruedas de bronce"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cuatro",
+    "4",
+    "cuatro ruedas",
+    "4 ruedas"
+   ],
+   "mostrar": "Cuatro"
+  },
+  {
+   "id": "1R07-F15",
+   "dif": "facil",
+   "ref": "1 R 7:33",
+   "pregunta": "¿A las ruedas de qué se parecían las ruedas de las basas?",
+   "explicacion": "Tenían ejes, rayos, cubos y cinchos.",
+   "verificar": [
+    {
+     "ref": "7:33",
+     "contiene": [
+      "era como la de las ruedas de un carro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A las de un carro",
+    "A las de un molino",
+    "A las de un pozo",
+    "A las de un alfarero"
+   ]
+  },
+  {
+   "id": "1R07-F16",
+   "dif": "facil",
+   "ref": "1 R 7:38",
+   "pregunta": "¿Qué colocó Hiram sobre cada una de las basas?",
+   "explicacion": "Había la misma cantidad de unas que de otras.",
+   "verificar": [
+    {
+     "ref": "7:38",
+     "contiene": [
+      "colocó una fuente sobre cada una de las diez basas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Una fuente",
+    "Un candelero",
+    "Una columna",
+    "Un incensario"
+   ]
+  },
+  {
+   "id": "1R07-F17",
+   "dif": "facil",
+   "ref": "1 R 7:46",
+   "pregunta": "¿Dónde hizo fundir el rey los utensilios de Hiram para el templo?",
+   "explicacion": "La tierra de aquel lugar era arcillosa.",
+   "verificar": [
+    {
+     "ref": "7:46",
+     "contiene": [
+      "Todo lo hizo fundir el rey en la llanura del Jordán"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En la llanura del Jordán",
+    "En el valle de Cedrón",
+    "En el monte Líbano",
+    "En la ribera del Mar Rojo"
+   ]
+  },
+  {
+   "id": "1R07-F18",
+   "dif": "facil",
+   "ref": "1 R 7:47",
+   "pregunta": "¿Por qué no inquirió Salomón el peso de los utensilios que hizo Hiram?",
+   "explicacion": "El peso quedó sin averiguar.",
+   "verificar": [
+    {
+     "ref": "7:47",
+     "contiene": [
+      "por la gran cantidad de ellos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por la gran cantidad de ellos",
+    "Porque Hiram ya lo había anotado",
+    "Porque Jehová se lo prohibió",
+    "Por la prisa de terminar la obra"
+   ]
+  },
+  {
+   "id": "1R07-F19",
+   "dif": "facil",
+   "ref": "1 R 7:48",
+   "pregunta": "¿Qué estaba sobre la mesa que hizo Salomón para la casa de Jehová?",
+   "explicacion": "La mesa era uno de los enseres de la casa.",
+   "verificar": [
+    {
+     "ref": "7:48",
+     "contiene": [
+      "sobre la cual estaban los panes de la proposición"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los panes de la proposición",
+    "Las tablas de la ley",
+    "Las coronas del rey",
+    "Las vestiduras de los sacerdotes"
+   ]
+  },
+  {
+   "id": "1R07-F20",
+   "dif": "facil",
+   "ref": "1 R 7:49",
+   "pregunta": "¿De qué material eran los candeleros que hizo Salomón para la casa de Jehová?",
+   "explicacion": "Estaban frente al lugar santísimo.",
+   "verificar": [
+    {
+     "ref": "7:49",
+     "contiene": [
+      "cinco candeleros de oro purísimo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "oro",
+    "de oro",
+    "oro purisimo",
+    "de oro purisimo",
+    "oro puro",
+    "de oro puro"
+   ],
+   "mostrar": "Oro purísimo"
+  },
+  {
+   "id": "1R07-F21",
+   "dif": "facil",
+   "ref": "1 R 7:51",
+   "pregunta": "¿Quién había dedicado la plata y los utensilios que Salomón metió en la casa de Jehová al terminar la obra?",
+   "explicacion": "Salomón los guardó cuando se terminó la obra.",
+   "verificar": [
+    {
+     "ref": "7:51",
+     "contiene": [
+      "metió Salomón lo que David su padre había dedicado"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "david",
+    "el rey david",
+    "david su padre",
+    "su padre david",
+    "su padre",
+    "david padre de salomon",
+    "el padre de salomon"
+   ],
+   "mostrar": "David"
+  },
+  {
+   "id": "1R07-D01",
+   "dif": "dificil",
+   "ref": "1 R 7:2",
+   "pregunta": "¿Cuántos codos de longitud tenía la casa del bosque del Líbano?",
+   "explicacion": "Era más larga que ancha.",
+   "verificar": [
+    {
+     "ref": "7:2",
+     "contiene": [
+      "la cual tenía cien codos de longitud"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cien",
+    "Cincuenta",
+    "Treinta",
+    "Sesenta"
+   ]
+  },
+  {
+   "id": "1R07-D02",
+   "dif": "dificil",
+   "ref": "1 R 7:3",
+   "pregunta": "¿Cuántas columnas tenía cada hilera de las que sostenían las vigas en la casa del bosque del Líbano?",
+   "explicacion": "Las vigas estaban cubiertas de tablas.",
+   "verificar": [
+    {
+     "ref": "7:3",
+     "contiene": [
+      "cada hilera tenía quince columnas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "quince",
+    "15",
+    "quince columnas",
+    "15 columnas"
+   ],
+   "mostrar": "Quince"
+  },
+  {
+   "id": "1R07-D03",
+   "dif": "dificil",
+   "ref": "1 R 7:5",
+   "pregunta": "¿Qué forma tenían las puertas y los postes de la casa del bosque del Líbano?",
+   "explicacion": "Todos eran iguales en eso.",
+   "verificar": [
+    {
+     "ref": "7:5",
+     "contiene": [
+      "Todas las puertas y los postes eran cuadrados"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cuadrados",
+    "cuadrado",
+    "cuadradas",
+    "cuadrada",
+    "forma cuadrada"
+   ],
+   "mostrar": "Cuadrados"
+  },
+  {
+   "id": "1R07-D04",
+   "dif": "dificil",
+   "ref": "1 R 7:9",
+   "pregunta": "¿Con qué fueron cortadas y ajustadas las piedras costosas de las obras de Salomón?",
+   "explicacion": "Se trabajaron según las medidas, por dentro y por fuera.",
+   "verificar": [
+    {
+     "ref": "7:9",
+     "contiene": [
+      "cortadas y ajustadas con sierras según las medidas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con sierras",
+    "Con martillos",
+    "Con hachas",
+    "Con cinceles"
+   ]
+  },
+  {
+   "id": "1R07-D05",
+   "dif": "dificil",
+   "ref": "1 R 7:10",
+   "pregunta": "¿De qué medidas eran las piedras del cimiento de las casas de Salomón?",
+   "explicacion": "Eran piedras grandes y costosas.",
+   "verificar": [
+    {
+     "ref": "7:10",
+     "contiene": [
+      "piedras de diez codos y piedras de ocho codos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De diez y de ocho codos",
+    "De doce y de seis codos",
+    "De siete y de cinco codos",
+    "De nueve y de tres codos"
+   ]
+  },
+  {
+   "id": "1R07-D06",
+   "dif": "dificil",
+   "ref": "1 R 7:12",
+   "pregunta": "¿Qué había alrededor del gran atrio, además de tres hileras de piedras labradas?",
+   "explicacion": "El atrio interior de la casa de Jehová era igual.",
+   "verificar": [
+    {
+     "ref": "7:12",
+     "contiene": [
+      "tres hileras de piedras labradas, y una hilera de vigas de cedro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Una hilera de vigas de cedro",
+    "Una hilera de columnas de mármol",
+    "Una hilera de basas de plata",
+    "Una hilera de tablas de ciprés"
+   ]
+  },
+  {
+   "id": "1R07-D07",
+   "dif": "dificil",
+   "ref": "1 R 7:14",
+   "pregunta": "¿De qué tribu era la madre de Hiram, el artífice?",
+   "explicacion": "Había quedado viuda.",
+   "verificar": [
+    {
+     "ref": "7:14",
+     "contiene": [
+      "hijo de una viuda de la tribu de Neftalí"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "neftali",
+    "de neftali",
+    "la tribu de neftali",
+    "de la tribu de neftali"
+   ],
+   "mostrar": "Neftalí"
+  },
+  {
+   "id": "1R07-D08",
+   "dif": "dificil",
+   "ref": "1 R 7:14",
+   "pregunta": "¿De qué estaba lleno Hiram, el artífice, además de sabiduría e inteligencia?",
+   "explicacion": "Lo aplicaba a las obras de metal.",
+   "verificar": [
+    {
+     "ref": "7:14",
+     "contiene": [
+      "Hiram era lleno de sabiduría, inteligencia y ciencia"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ciencia",
+    "de ciencia"
+   ],
+   "mostrar": "Ciencia"
+  },
+  {
+   "id": "1R07-D09",
+   "dif": "dificil",
+   "ref": "1 R 7:15",
+   "pregunta": "¿Cuántos codos de altura tenía cada columna que vació Hiram para el templo?",
+   "explicacion": "Esa medida no incluye el capitel.",
+   "verificar": [
+    {
+     "ref": "7:15",
+     "contiene": [
+      "la altura de cada una era de dieciocho codos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Dieciocho",
+    "Doce",
+    "Diez",
+    "Treinta"
+   ]
+  },
+  {
+   "id": "1R07-D10",
+   "dif": "dificil",
+   "ref": "1 R 7:17",
+   "pregunta": "¿A qué se parecían los cordones de los capiteles de las columnas?",
+   "explicacion": "Había además trenzas a manera de red.",
+   "verificar": [
+    {
+     "ref": "7:17",
+     "contiene": [
+      "unos cordones a manera de cadenas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A cadenas",
+    "A serpientes",
+    "A espigas",
+    "A ramas"
+   ]
+  },
+  {
+   "id": "1R07-D11",
+   "dif": "dificil",
+   "ref": "1 R 7:21",
+   "pregunta": "¿Qué nombre recibió la columna del lado izquierdo del pórtico del templo?",
+   "explicacion": "Fue alzada después de la del lado derecho.",
+   "verificar": [
+    {
+     "ref": "7:21",
+     "contiene": [
+      "alzando la columna del lado izquierdo, llamó su nombre Boaz"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "boaz",
+    "booz"
+   ],
+   "mostrar": "Boaz"
+  },
+  {
+   "id": "1R07-D12",
+   "dif": "dificil",
+   "ref": "1 R 7:24",
+   "pregunta": "¿A qué se parecían las bolas que rodeaban el mar por debajo del borde?",
+   "explicacion": "Iban en dos filas y se fundieron a la vez que el mar.",
+   "verificar": [
+    {
+     "ref": "7:24",
+     "contiene": [
+      "unas bolas como calabazas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A calabazas",
+    "A manzanas",
+    "A uvas",
+    "A nueces"
+   ]
+  },
+  {
+   "id": "1R07-D13",
+   "dif": "dificil",
+   "ref": "1 R 7:26",
+   "pregunta": "¿Al borde de qué objeto se parecía el borde del mar del templo?",
+   "explicacion": "También se compara con una flor.",
+   "verificar": [
+    {
+     "ref": "7:26",
+     "contiene": [
+      "el borde era labrado como el borde de un cáliz"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al de un cáliz",
+    "Al de un escudo",
+    "Al de una lámpara",
+    "Al de una corona"
+   ]
+  },
+  {
+   "id": "1R07-D14",
+   "dif": "dificil",
+   "ref": "1 R 7:26",
+   "pregunta": "¿Cuántos batos cabían en el mar del templo?",
+   "explicacion": "El bato era una medida para líquidos.",
+   "verificar": [
+    {
+     "ref": "7:26",
+     "contiene": [
+      "cabían en él dos mil batos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "dos mil",
+    "2000",
+    "dos mil batos",
+    "2000 batos"
+   ],
+   "mostrar": "Dos mil"
+  },
+  {
+   "id": "1R07-D15",
+   "dif": "dificil",
+   "ref": "1 R 7:29",
+   "pregunta": "¿Qué figuras había sobre los tableros de las basas, además de leones y de bueyes?",
+   "explicacion": "Los tableros estaban entre molduras.",
+   "verificar": [
+    {
+     "ref": "7:29",
+     "contiene": [
+      "había figuras de leones, de bueyes y de querubines"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Querubines",
+    "Águilas",
+    "Serpientes",
+    "Caballos"
+   ]
+  },
+  {
+   "id": "1R07-D16",
+   "dif": "dificil",
+   "ref": "1 R 7:32",
+   "pregunta": "¿Qué altura tenía cada rueda de las basas?",
+   "explicacion": "Los ejes nacían en la misma basa.",
+   "verificar": [
+    {
+     "ref": "7:32",
+     "contiene": [
+      "La altura de cada rueda era de un codo y medio"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un codo y medio",
+    "Medio codo",
+    "Tres codos",
+    "Cuatro codos"
+   ]
+  },
+  {
+   "id": "1R07-D17",
+   "dif": "dificil",
+   "ref": "1 R 7:36",
+   "pregunta": "¿Qué árboles se representaron en las entalladuras de las basas?",
+   "explicacion": "Alrededor había además otros adornos.",
+   "verificar": [
+    {
+     "ref": "7:36",
+     "contiene": [
+      "entalladuras de querubines, de leones y de palmeras"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "palmeras",
+    "palmera",
+    "palmas",
+    "palma",
+    "las palmeras"
+   ],
+   "mostrar": "Palmeras"
+  },
+  {
+   "id": "1R07-D18",
+   "dif": "dificil",
+   "ref": "1 R 7:39",
+   "pregunta": "¿Dónde colocó Hiram el mar?",
+   "explicacion": "Quedó al oriente, hacia el sur.",
+   "verificar": [
+    {
+     "ref": "7:39",
+     "contiene": [
+      "colocó el mar al lado derecho de la casa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al lado derecho de la casa",
+    "Al lado izquierdo de la casa",
+    "Dentro del lugar santísimo",
+    "Dentro del pórtico del trono"
+   ]
+  },
+  {
+   "id": "1R07-D19",
+   "dif": "dificil",
+   "ref": "1 R 7:46",
+   "pregunta": "¿Entre qué dos lugares se fundieron los utensilios que hizo Hiram?",
+   "explicacion": "Era un terreno arcilloso.",
+   "verificar": [
+    {
+     "ref": "7:46",
+     "contiene": [
+      "en tierra arcillosa, entre Sucot y Saretán"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sucot y Saretán",
+    "Betel y Hai",
+    "Silo y Siquem",
+    "Mizpa y Gabaa"
+   ]
+  },
+  {
+   "id": "1R07-D20",
+   "dif": "dificil",
+   "ref": "1 R 7:49",
+   "pregunta": "¿Cuántos candeleros puso Salomón a la mano derecha, frente al lugar santísimo?",
+   "explicacion": "Tenían flores y lámparas.",
+   "verificar": [
+    {
+     "ref": "7:49",
+     "contiene": [
+      "cinco candeleros de oro purísimo a la mano derecha"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cinco",
+    "5",
+    "cinco candeleros",
+    "5 candeleros"
+   ],
+   "mostrar": "Cinco"
+  },
+  {
+   "id": "1R07-D21",
+   "dif": "dificil",
+   "ref": "1 R 7:51",
+   "pregunta": "¿Dónde depositó Salomón la plata y los utensilios que habían sido dedicados?",
+   "explicacion": "Lo hizo cuando se terminó toda la obra.",
+   "verificar": [
+    {
+     "ref": "7:51",
+     "contiene": [
+      "depositó todo en las tesorerías de la casa de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En las tesorerías de la casa de Jehová",
+    "En la casa del bosque del Líbano",
+    "En el pórtico del juicio",
+    "En el gran atrio de las columnas"
+   ]
+  }
+ ]
+}

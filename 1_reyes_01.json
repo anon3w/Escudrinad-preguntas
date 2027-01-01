@@ -1,0 +1,915 @@
+{
+ "libro": "1 Reyes",
+ "nivel": "1 Reyes 1",
+ "titulo": "La sucesión de David",
+ "capitulos": [
+  1
+ ],
+ "preguntas": [
+  {
+   "id": "1R01-F01",
+   "dif": "facil",
+   "ref": "1 R 1:1",
+   "pregunta": "¿Qué le pasaba al rey David en su vejez?",
+   "explicacion": "Era ya avanzado en días.",
+   "verificar": [
+    {
+     "ref": "1:1",
+     "contiene": [
+      "le cubrían de ropas, pero no se calentaba"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No se calentaba",
+    "No dormía",
+    "No veía",
+    "No hablaba"
+   ]
+  },
+  {
+   "id": "1R01-F02",
+   "dif": "facil",
+   "ref": "1 R 1:3",
+   "pregunta": "¿Cómo se llamaba la joven sunamita que servía al rey David en su vejez?",
+   "explicacion": "La buscaron por toda la tierra de Israel.",
+   "verificar": [
+    {
+     "ref": "1:3",
+     "contiene": [
+      "hallaron a Abisag sunamita, y la trajeron al rey"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "abisag",
+    "abisag sunamita"
+   ],
+   "mostrar": "Abisag"
+  },
+  {
+   "id": "1R01-F03",
+   "dif": "facil",
+   "ref": "1 R 1:5",
+   "pregunta": "¿Cuántos hombres puso Adonías para que corriesen delante de él?",
+   "explicacion": "También se hizo de carros y gente de a caballo.",
+   "verificar": [
+    {
+     "ref": "1:5",
+     "contiene": [
+      "de cincuenta hombres que corriesen delante de él"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cincuenta",
+    "Doce",
+    "Treinta",
+    "Cien"
+   ]
+  },
+  {
+   "id": "1R01-F04",
+   "dif": "facil",
+   "ref": "1 R 1:7",
+   "pregunta": "¿Qué sacerdote ayudaba a Adonías cuando quiso ser rey?",
+   "explicacion": "Se había puesto de acuerdo con él.",
+   "verificar": [
+    {
+     "ref": "1:7",
+     "contiene": [
+      "con el sacerdote Abiatar, los cuales ayudaban a Adonías"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "abiatar",
+    "el sacerdote abiatar"
+   ],
+   "mostrar": "Abiatar"
+  },
+  {
+   "id": "1R01-F05",
+   "dif": "facil",
+   "ref": "1 R 1:10",
+   "pregunta": "¿A qué hermano suyo no convidó Adonías a su banquete?",
+   "explicacion": "Sí convidó a los demás hijos del rey.",
+   "verificar": [
+    {
+     "ref": "1:10",
+     "contiene": [
+      "ni a los grandes, ni a Salomón su hermano"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "salomon",
+    "a salomon"
+   ],
+   "mostrar": "Salomón"
+  },
+  {
+   "id": "1R01-F06",
+   "dif": "facil",
+   "ref": "1 R 1:11",
+   "pregunta": "¿Qué profeta avisó a Betsabé de que Adonías reinaba?",
+   "explicacion": "Le dijo que David no lo sabía.",
+   "verificar": [
+    {
+     "ref": "1:11",
+     "contiene": [
+      "Entonces habló Natán a Betsabé madre de Salomón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "natan",
+    "el profeta natan"
+   ],
+   "mostrar": "Natán"
+  },
+  {
+   "id": "1R01-F07",
+   "dif": "facil",
+   "ref": "1 R 1:12",
+   "pregunta": "¿Para qué debía Betsabé seguir el consejo del profeta?",
+   "explicacion": "El profeta la animó a hablar con el rey.",
+   "verificar": [
+    {
+     "ref": "1:12",
+     "contiene": [
+      "toma mi consejo, para que conserves tu vida, y la de tu hijo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para conservar su vida y la de su hijo",
+    "Para recibir tierras en la heredad de Judá",
+    "Para hacer las paces entre los hermanos",
+    "Para quedarse como sierva en el palacio"
+   ]
+  },
+  {
+   "id": "1R01-F08",
+   "dif": "facil",
+   "ref": "1 R 1:17",
+   "pregunta": "¿Qué recordó Betsabé a David que él le había jurado?",
+   "explicacion": "Lo había jurado por Jehová.",
+   "verificar": [
+    {
+     "ref": "1:17",
+     "contiene": [
+      "tú juraste a tu sierva por Jehová tu Dios, diciendo: Salomón tu hijo reinará después de mí"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que Salomón reinaría después de él",
+    "Que Adonías no heredaría nada",
+    "Que ella se sentaría a su diestra",
+    "Que el reino se repartiría en dos"
+   ]
+  },
+  {
+   "id": "1R01-F09",
+   "dif": "facil",
+   "ref": "1 R 1:20",
+   "pregunta": "Según Betsabé, ¿en quién estaban puestos los ojos de todo Israel?",
+   "explicacion": "Esperaban que declarase quién ocuparía el trono.",
+   "verificar": [
+    {
+     "ref": "1:20",
+     "contiene": [
+      "los ojos de todo Israel están puestos en ti"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En David",
+    "En Salomón",
+    "En Adonías",
+    "En el sumo sacerdote"
+   ]
+  },
+  {
+   "id": "1R01-F10",
+   "dif": "facil",
+   "ref": "1 R 1:33",
+   "pregunta": "¿En qué animal del rey mandó David montar a Salomón?",
+   "explicacion": "Debían acompañarlo los siervos del rey.",
+   "verificar": [
+    {
+     "ref": "1:33",
+     "contiene": [
+      "montad a Salomón mi hijo en mi mula"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "en su mula",
+    "mula",
+    "la mula",
+    "su mula",
+    "una mula",
+    "en la mula",
+    "en una mula",
+    "en mula"
+   ],
+   "mostrar": "En su mula"
+  },
+  {
+   "id": "1R01-F11",
+   "dif": "facil",
+   "ref": "1 R 1:33",
+   "pregunta": "¿Adónde mandó David llevar a Salomón para que lo ungieran rey?",
+   "explicacion": "Desde allí subiría a sentarse en el trono.",
+   "verificar": [
+    {
+     "ref": "1:33",
+     "contiene": [
+      "en mi mula, y llevadlo a Gihón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A Gihón",
+    "A Hebrón",
+    "A Silo",
+    "A Gabaón"
+   ]
+  },
+  {
+   "id": "1R01-F12",
+   "dif": "facil",
+   "ref": "1 R 1:34",
+   "pregunta": "¿Qué instrumento mandó David tocar cuando ungieran rey a Salomón?",
+   "explicacion": "Su sonido llegó hasta los convidados de Adonías.",
+   "verificar": [
+    {
+     "ref": "1:34",
+     "contiene": [
+      "tocaréis trompeta, diciendo: ¡Viva el rey Salomón!"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "trompeta",
+    "la trompeta",
+    "una trompeta",
+    "trompetas"
+   ],
+   "mostrar": "Trompeta"
+  },
+  {
+   "id": "1R01-F13",
+   "dif": "facil",
+   "ref": "1 R 1:36",
+   "pregunta": "¿Quién respondió «Amén» cuando David mandó hacer rey a Salomón?",
+   "explicacion": "Pidió que Jehová lo confirmara.",
+   "verificar": [
+    {
+     "ref": "1:36",
+     "contiene": [
+      "Entonces Benaía hijo de Joiada respondió al rey y dijo: Amén"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Benaía",
+    "Simei",
+    "Rei",
+    "Husai"
+   ]
+  },
+  {
+   "id": "1R01-F14",
+   "dif": "facil",
+   "ref": "1 R 1:39",
+   "pregunta": "¿Qué sacerdote ungió a Salomón con aceite?",
+   "explicacion": "Usó un cuerno de aceite.",
+   "verificar": [
+    {
+     "ref": "1:39",
+     "contiene": [
+      "tomando el sacerdote Sadoc el cuerno del aceite del tabernáculo, ungió a Salomón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sadoc",
+    "el sacerdote sadoc"
+   ],
+   "mostrar": "Sadoc"
+  },
+  {
+   "id": "1R01-F15",
+   "dif": "facil",
+   "ref": "1 R 1:40",
+   "pregunta": "¿Con qué instrumentos cantaba la gente que subía en pos de Salomón?",
+   "explicacion": "Todo el pueblo hacía grandes alegrías.",
+   "verificar": [
+    {
+     "ref": "1:40",
+     "contiene": [
+      "cantaba la gente con flautas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con flautas",
+    "Con arpas",
+    "Con panderos",
+    "Con címbalos"
+   ]
+  },
+  {
+   "id": "1R01-F16",
+   "dif": "facil",
+   "ref": "1 R 1:42",
+   "pregunta": "¿Qué esperaba Adonías del mensajero al que llamó hombre valiente?",
+   "explicacion": "La noticia resultó ser muy distinta.",
+   "verificar": [
+    {
+     "ref": "1:42",
+     "contiene": [
+      "tú eres hombre valiente, y traerás buenas nuevas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Buenas nuevas",
+    "Un presente",
+    "Más soldados",
+    "Un juramento"
+   ]
+  },
+  {
+   "id": "1R01-F17",
+   "dif": "facil",
+   "ref": "1 R 1:49",
+   "pregunta": "¿Qué hicieron los convidados de Adonías al saber que Salomón era rey?",
+   "explicacion": "La noticia los estremeció.",
+   "verificar": [
+    {
+     "ref": "1:49",
+     "contiene": [
+      "se fue cada uno por su camino"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se fue cada uno por su camino",
+    "Fueron a inclinarse ante Salomón",
+    "Siguieron comiendo y bebiendo",
+    "Salieron armados hacia la ciudad"
+   ]
+  },
+  {
+   "id": "1R01-F18",
+   "dif": "facil",
+   "ref": "1 R 1:50",
+   "pregunta": "¿De qué se asió Adonías por temor a Salomón?",
+   "explicacion": "Después lo trajeron de allí ante el rey.",
+   "verificar": [
+    {
+     "ref": "1:50",
+     "contiene": [
+      "se levantó y se fue, y se asió de los cuernos del altar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De los cuernos del altar",
+    "Del manto del sacerdote",
+    "De los pies de Betsabé",
+    "De las puertas de la ciudad"
+   ]
+  },
+  {
+   "id": "1R01-F19",
+   "dif": "facil",
+   "ref": "1 R 1:52",
+   "pregunta": "¿Qué prometió Salomón si Adonías fuere hombre de bien?",
+   "explicacion": "Si se hallare mal en él, moriría.",
+   "verificar": [
+    {
+     "ref": "1:52",
+     "contiene": [
+      "Si él fuere hombre de bien, ni uno de sus cabellos caerá en tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que ni uno de sus cabellos caería en tierra",
+    "Que se sentaría a comer a la mesa del rey",
+    "Que mandaría sobre el ejército de Israel",
+    "Que recibiría las heredades de su padre"
+   ]
+  },
+  {
+   "id": "1R01-F20",
+   "dif": "facil",
+   "ref": "1 R 1:53",
+   "pregunta": "¿Adónde mandó ir Salomón a Adonías cuando este se inclinó ante él?",
+   "explicacion": "No lo castigó en aquel momento.",
+   "verificar": [
+    {
+     "ref": "1:53",
+     "contiene": [
+      "Y Salomón le dijo: Vete a tu casa"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "a su casa",
+    "su casa",
+    "casa",
+    "a casa"
+   ],
+   "mostrar": "A su casa"
+  },
+  {
+   "id": "1R01-D01",
+   "dif": "dificil",
+   "ref": "1 R 1:5",
+   "pregunta": "¿Cómo se llamaba la madre de Adonías?",
+   "explicacion": "Su hijo quiso hacerse rey.",
+   "verificar": [
+    {
+     "ref": "1:5",
+     "contiene": [
+      "Adonías hijo de Haguit se rebeló"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "haguit"
+   ],
+   "mostrar": "Haguit"
+  },
+  {
+   "id": "1R01-D02",
+   "dif": "dificil",
+   "ref": "1 R 1:6",
+   "pregunta": "¿Después de qué hermano había nacido Adonías?",
+   "explicacion": "También se dice que era de muy hermoso parecer.",
+   "verificar": [
+    {
+     "ref": "1:6",
+     "contiene": [
+      "había nacido después de Absalón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "absalon",
+    "de absalon",
+    "despues de absalon"
+   ],
+   "mostrar": "Absalón"
+  },
+  {
+   "id": "1R01-D03",
+   "dif": "dificil",
+   "ref": "1 R 1:6",
+   "pregunta": "¿Qué no había hecho nunca David con su hijo Adonías?",
+   "explicacion": "No le pedía cuentas de lo que hacía.",
+   "verificar": [
+    {
+     "ref": "1:6",
+     "contiene": [
+      "su padre nunca le había entristecido en todos sus días con decirle: ¿Por qué haces así?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Entristecerle preguntando por sus actos",
+    "Enviarle a pelear contra los filisteos",
+    "Sentarle a su mesa con sus hermanos",
+    "Darle siervos y tierras en heredad"
+   ]
+  },
+  {
+   "id": "1R01-D04",
+   "dif": "dificil",
+   "ref": "1 R 1:7",
+   "pregunta": "¿Qué hijo de Sarvia se puso de acuerdo con Adonías?",
+   "explicacion": "Era general del ejército.",
+   "verificar": [
+    {
+     "ref": "1:7",
+     "contiene": [
+      "se había puesto de acuerdo con Joab hijo de Sarvia"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "joab"
+   ],
+   "mostrar": "Joab"
+  },
+  {
+   "id": "1R01-D05",
+   "dif": "dificil",
+   "ref": "1 R 1:8",
+   "pregunta": "¿Qué hijo de Joiada no seguía a Adonías?",
+   "explicacion": "Tampoco lo siguieron los grandes de David.",
+   "verificar": [
+    {
+     "ref": "1:8",
+     "contiene": [
+      "Benaía hijo de Joiada, el profeta Natán, Simei, Rei",
+      "no seguían a Adonías"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "benaia"
+   ],
+   "mostrar": "Benaía"
+  },
+  {
+   "id": "1R01-D06",
+   "dif": "dificil",
+   "ref": "1 R 1:9",
+   "pregunta": "¿Junto a qué peña mató Adonías animales para su banquete?",
+   "explicacion": "Allí reunió a sus hermanos y a varones de Judá.",
+   "verificar": [
+    {
+     "ref": "1:9",
+     "contiene": [
+      "animales gordos junto a la peña de Zohelet"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La peña de Zohelet",
+    "La peña de Etam",
+    "La peña de Oreb",
+    "La peña de Rimón"
+   ]
+  },
+  {
+   "id": "1R01-D07",
+   "dif": "dificil",
+   "ref": "1 R 1:9",
+   "pregunta": "¿Cerca de qué fuente hizo Adonías su banquete?",
+   "explicacion": "Mató ovejas, vacas y animales gordos.",
+   "verificar": [
+    {
+     "ref": "1:9",
+     "contiene": [
+      "la cual está cerca de la fuente de Rogel"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "rogel",
+    "de rogel",
+    "la fuente de rogel",
+    "fuente de rogel"
+   ],
+   "mostrar": "Rogel"
+  },
+  {
+   "id": "1R01-D08",
+   "dif": "dificil",
+   "ref": "1 R 1:14",
+   "pregunta": "¿Qué haría el profeta mientras Betsabé hablara con el rey?",
+   "explicacion": "Así el rey oiría a los dos.",
+   "verificar": [
+    {
+     "ref": "1:14",
+     "contiene": [
+      "yo entraré tras ti y reafirmaré tus razones"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Entrar tras ella y reafirmar sus razones",
+    "Quedarse fuera y esperar su respuesta",
+    "Ir a Adonías y deshacer el banquete",
+    "Reunir al pueblo y contarle la noticia"
+   ]
+  },
+  {
+   "id": "1R01-D09",
+   "dif": "dificil",
+   "ref": "1 R 1:21",
+   "pregunta": "¿Cómo serían tenidos Betsabé y Salomón al morir David, según temía ella?",
+   "explicacion": "Pidió al rey que declarase antes su sucesor.",
+   "verificar": [
+    {
+     "ref": "1:21",
+     "contiene": [
+      "yo y mi hijo Salomón seremos tenidos por culpables"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por culpables",
+    "Por extranjeros",
+    "Por siervos",
+    "Por mentirosos"
+   ]
+  },
+  {
+   "id": "1R01-D10",
+   "dif": "dificil",
+   "ref": "1 R 1:29",
+   "pregunta": "Al jurar por Jehová, ¿de qué dijo David que había redimido su alma?",
+   "explicacion": "Con este juramento confirmó el anterior.",
+   "verificar": [
+    {
+     "ref": "1:29",
+     "contiene": [
+      "Vive Jehová, que ha redimido mi alma de toda angustia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De toda angustia",
+    "De todo enemigo",
+    "De toda culpa",
+    "De todo engaño"
+   ]
+  },
+  {
+   "id": "1R01-D11",
+   "dif": "dificil",
+   "ref": "1 R 1:31",
+   "pregunta": "¿Qué deseó Betsabé a David, inclinada ante él?",
+   "explicacion": "El rey acababa de jurar en favor de su hijo.",
+   "verificar": [
+    {
+     "ref": "1:31",
+     "contiene": [
+      "Viva mi señor el rey David para siempre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que viviera para siempre",
+    "Que recobrara las fuerzas",
+    "Que venciera a los rebeldes",
+    "Que descansara en paz"
+   ]
+  },
+  {
+   "id": "1R01-D12",
+   "dif": "dificil",
+   "ref": "1 R 1:35",
+   "pregunta": "¿Sobre qué dos pueblos escogió David a Salomón para que fuera príncipe?",
+   "explicacion": "Salomón reinaría en lugar de su padre.",
+   "verificar": [
+    {
+     "ref": "1:35",
+     "contiene": [
+      "para que sea príncipe sobre Israel y sobre Judá"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "israel juda",
+    "israel y juda",
+    "sobre israel y sobre juda",
+    "sobre israel y juda"
+   ],
+   "mostrar": "Israel y Judá",
+   "conjunto": true
+  },
+  {
+   "id": "1R01-D13",
+   "dif": "dificil",
+   "ref": "1 R 1:37",
+   "pregunta": "¿Qué deseó para el trono de Salomón el que respondió «Amén» a David?",
+   "explicacion": "También pidió que Jehová estuviera con él.",
+   "verificar": [
+    {
+     "ref": "1:37",
+     "contiene": [
+      "haga mayor su trono que el trono de mi señor el rey David"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que fuera mayor que el de David",
+    "Que durase tanto como el de Saúl",
+    "Que pasara pronto a sus hijos",
+    "Que se trasladara a Hebrón"
+   ]
+  },
+  {
+   "id": "1R01-D14",
+   "dif": "dificil",
+   "ref": "1 R 1:38",
+   "pregunta": "¿Qué dos grupos acompañaron a Salomón cuando iban a ungirlo?",
+   "explicacion": "Iban con el sacerdote y el profeta.",
+   "verificar": [
+    {
+     "ref": "1:38",
+     "contiene": [
+      "los cereteos y los peleteos, y montaron a Salomón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los cereteos y los peleteos",
+    "Los heveos y los cananeos",
+    "Los geteos y los gabaonitas",
+    "Los amonitas y los moabitas"
+   ]
+  },
+  {
+   "id": "1R01-D15",
+   "dif": "dificil",
+   "ref": "1 R 1:39",
+   "pregunta": "¿De dónde era el cuerno del aceite con que ungieron a Salomón?",
+   "explicacion": "Lo tomó el sacerdote.",
+   "verificar": [
+    {
+     "ref": "1:39",
+     "contiene": [
+      "el cuerno del aceite del tabernáculo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Del tabernáculo",
+    "Del palacio",
+    "Del campamento",
+    "De la casa del profeta"
+   ]
+  },
+  {
+   "id": "1R01-D16",
+   "dif": "dificil",
+   "ref": "1 R 1:40",
+   "pregunta": "¿Qué parecía ocurrirle a la tierra con el clamor del pueblo por Salomón?",
+   "explicacion": "Las alegrías eran muy grandes.",
+   "verificar": [
+    {
+     "ref": "1:40",
+     "contiene": [
+      "parecía que la tierra se hundía con el clamor de ellos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que se hundía",
+    "Que ardía",
+    "Que florecía",
+    "Que se secaba"
+   ]
+  },
+  {
+   "id": "1R01-D17",
+   "dif": "dificil",
+   "ref": "1 R 1:41",
+   "pregunta": "¿Qué acababan de hacer los convidados de Adonías cuando oyeron el alboroto por Salomón?",
+   "explicacion": "Joab preguntó por el estruendo de la ciudad.",
+   "verificar": [
+    {
+     "ref": "1:41",
+     "contiene": [
+      "cuando ya habían acabado de comer"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Comer",
+    "Jurar",
+    "Dormir",
+    "Orar"
+   ]
+  },
+  {
+   "id": "1R01-D18",
+   "dif": "dificil",
+   "ref": "1 R 1:42-43",
+   "pregunta": "¿Quién llevó a Adonías la noticia de que David había hecho rey a Salomón?",
+   "explicacion": "Era hijo de un sacerdote.",
+   "verificar": [
+    {
+     "ref": "1:42-43",
+     "contiene": [
+      "vino Jonatán hijo del sacerdote Abiatar",
+      "Jonatán respondió y dijo a Adonías: Ciertamente nuestro señor el rey David ha hecho rey a Salomón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jonatan",
+    "jonatan hijo de abiatar",
+    "jonatan hijo del sacerdote abiatar"
+   ],
+   "mostrar": "Jonatán"
+  },
+  {
+   "id": "1R01-D19",
+   "dif": "dificil",
+   "ref": "1 R 1:47",
+   "pregunta": "¿Dónde adoró David cuando sus siervos vinieron a bendecirle por el nuevo rey?",
+   "explicacion": "Era ya muy viejo.",
+   "verificar": [
+    {
+     "ref": "1:47",
+     "contiene": [
+      "Y el rey adoró en la cama"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "en la cama",
+    "cama",
+    "la cama",
+    "en su cama",
+    "su cama"
+   ],
+   "mostrar": "En la cama"
+  },
+  {
+   "id": "1R01-D20",
+   "dif": "dificil",
+   "ref": "1 R 1:48",
+   "pregunta": "¿Por qué bendijo David a Jehová el día en que Salomón fue hecho rey?",
+   "explicacion": "Sus propios ojos lo habían visto.",
+   "verificar": [
+    {
+     "ref": "1:48",
+     "contiene": [
+      "que ha dado hoy quien se siente en mi trono, viéndolo mis ojos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por ver a su sucesor en el trono",
+    "Por recobrar la salud perdida",
+    "Por haber vencido a sus enemigos",
+    "Por el perdón de sus pecados"
+   ]
+  },
+  {
+   "id": "1R01-D21",
+   "dif": "dificil",
+   "ref": "1 R 1:51",
+   "pregunta": "¿Qué quería Adonías que Salomón le jurase?",
+   "explicacion": "Se llamó a sí mismo siervo de Salomón.",
+   "verificar": [
+    {
+     "ref": "1:51",
+     "contiene": [
+      "Júreme hoy el rey Salomón que no matará a espada a su siervo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que no lo mataría a espada",
+    "Que no lo echaría de Israel",
+    "Que le daría parte del reino",
+    "Que perdonaría a sus convidados"
+   ]
+  }
+ ]
+}

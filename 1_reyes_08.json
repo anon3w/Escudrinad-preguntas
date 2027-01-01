@@ -1,0 +1,909 @@
+{
+ "libro": "1 Reyes",
+ "nivel": "1 Reyes 8",
+ "titulo": "La oración de Salomón",
+ "capitulos": [
+  8
+ ],
+ "preguntas": [
+  {
+   "id": "1R08-F01",
+   "dif": "facil",
+   "ref": "1 R 8:1",
+   "pregunta": "¿De dónde trajeron el arca del pacto para llevarla a la casa de Jehová?",
+   "explicacion": "Ese lugar es Sion.",
+   "verificar": [
+    {
+     "ref": "8:1",
+     "contiene": [
+      "traer el arca del pacto de Jehová de la ciudad de David"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De la ciudad de David",
+    "De la ciudad de Silo",
+    "De Quiriat-jearim",
+    "De Gabaón"
+   ]
+  },
+  {
+   "id": "1R08-F02",
+   "dif": "facil",
+   "ref": "1 R 8:6",
+   "pregunta": "¿Quiénes metieron el arca del pacto en su lugar dentro de la casa de Jehová?",
+   "explicacion": "Antes la habían llevado hasta la casa.",
+   "verificar": [
+    {
+     "ref": "8:6",
+     "contiene": [
+      "los sacerdotes metieron el arca del pacto de Jehová en su lugar"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sacerdotes",
+    "los sacerdotes"
+   ],
+   "mostrar": "Los sacerdotes"
+  },
+  {
+   "id": "1R08-F03",
+   "dif": "facil",
+   "ref": "1 R 8:6",
+   "pregunta": "¿En qué parte de la casa de Jehová quedó el arca del pacto?",
+   "explicacion": "Era la parte más interior del santuario.",
+   "verificar": [
+    {
+     "ref": "8:6",
+     "contiene": [
+      "en el santuario de la casa, en el lugar santísimo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el lugar santísimo",
+    "En el atrio interior",
+    "En las tesorerías",
+    "En el pórtico"
+   ]
+  },
+  {
+   "id": "1R08-F04",
+   "dif": "facil",
+   "ref": "1 R 8:7",
+   "pregunta": "¿Qué figuras tenían las alas extendidas sobre el lugar del arca?",
+   "explicacion": "Cubrían por encima el arca y sus varas.",
+   "verificar": [
+    {
+     "ref": "8:7",
+     "contiene": [
+      "los querubines tenían extendidas las alas sobre el lugar del arca"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "querubines",
+    "los querubines",
+    "querubin"
+   ],
+   "mostrar": "Los querubines"
+  },
+  {
+   "id": "1R08-F05",
+   "dif": "facil",
+   "ref": "1 R 8:9",
+   "pregunta": "¿Qué era lo único que había dentro del arca cuando la llevaron al templo?",
+   "explicacion": "Moisés las había puesto allí.",
+   "verificar": [
+    {
+     "ref": "8:9",
+     "contiene": [
+      "ninguna cosa había sino las dos tablas de piedra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las dos tablas de piedra",
+    "La vara de Aarón",
+    "Una urna con maná",
+    "El libro de la ley"
+   ]
+  },
+  {
+   "id": "1R08-F06",
+   "dif": "facil",
+   "ref": "1 R 8:10",
+   "pregunta": "¿Qué llenó la casa de Jehová después de quedar el arca en su lugar?",
+   "explicacion": "No se pudo permanecer allí para ministrar.",
+   "verificar": [
+    {
+     "ref": "8:10",
+     "contiene": [
+      "la nube llenó la casa de Jehová"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "la nube",
+    "nube",
+    "una nube",
+    "la gloria",
+    "gloria",
+    "la gloria de jehova",
+    "gloria de jehova"
+   ],
+   "mostrar": "La nube"
+  },
+  {
+   "id": "1R08-F07",
+   "dif": "facil",
+   "ref": "1 R 8:14",
+   "pregunta": "¿Cómo estaba la congregación de Israel cuando Salomón se volvió y la bendijo, antes de su oración?",
+   "explicacion": "El rey había vuelto su rostro hacia ella.",
+   "verificar": [
+    {
+     "ref": "8:14",
+     "contiene": [
+      "toda la congregación de Israel estaba de pie"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De pie",
+    "De rodillas",
+    "Sentada",
+    "Postrada"
+   ]
+  },
+  {
+   "id": "1R08-F08",
+   "dif": "facil",
+   "ref": "1 R 8:20",
+   "pregunta": "¿En lugar de quién se sentó Salomón en el trono de Israel?",
+   "explicacion": "Salomón lo vio como cumplimiento de la palabra de Jehová.",
+   "verificar": [
+    {
+     "ref": "8:20",
+     "contiene": [
+      "yo me he levantado en lugar de David mi padre"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "david",
+    "de david",
+    "david su padre",
+    "su padre",
+    "su padre david",
+    "de su padre",
+    "el rey david",
+    "de david su padre"
+   ],
+   "mostrar": "De David"
+  },
+  {
+   "id": "1R08-F09",
+   "dif": "facil",
+   "ref": "1 R 8:22",
+   "pregunta": "¿Hacia dónde extendió Salomón las manos al empezar su oración?",
+   "explicacion": "Estaba delante del altar y de la congregación.",
+   "verificar": [
+    {
+     "ref": "8:22",
+     "contiene": [
+      "extendiendo sus manos al cielo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "al cielo",
+    "cielo",
+    "el cielo",
+    "hacia el cielo",
+    "los cielos",
+    "a los cielos",
+    "hacia los cielos"
+   ],
+   "mostrar": "Al cielo"
+  },
+  {
+   "id": "1R08-F10",
+   "dif": "facil",
+   "ref": "1 R 8:27",
+   "pregunta": "¿Qué dijo Salomón que no podía contener a Dios, y mucho menos la casa que edificó?",
+   "explicacion": "Se preguntaba si Dios moraría sobre la tierra.",
+   "verificar": [
+    {
+     "ref": "8:27",
+     "contiene": [
+      "los cielos de los cielos, no te pueden contener"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los cielos de los cielos",
+    "Las aguas del gran mar",
+    "Los montes del Líbano",
+    "Las tierras del desierto"
+   ]
+  },
+  {
+   "id": "1R08-F11",
+   "dif": "facil",
+   "ref": "1 R 8:29",
+   "pregunta": "¿Cuándo pidió Salomón que los ojos de Jehová estuvieran abiertos sobre la casa?",
+   "explicacion": "Era el lugar donde estaría el nombre de Jehová.",
+   "verificar": [
+    {
+     "ref": "8:29",
+     "contiene": [
+      "que estén tus ojos abiertos de noche y de día sobre esta casa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De noche y de día",
+    "En las fiestas solemnes",
+    "En los días de reposo",
+    "A la hora del sacrificio"
+   ]
+  },
+  {
+   "id": "1R08-F12",
+   "dif": "facil",
+   "ref": "1 R 8:39",
+   "pregunta": "¿Qué dijo Salomón que sólo Jehová conoce?",
+   "explicacion": "Lo dijo al pedir que diera a cada uno conforme a sus caminos.",
+   "verificar": [
+    {
+     "ref": "8:39",
+     "contiene": [
+      "sólo tú conoces el corazón de todos los hijos de los hombres"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El corazón de los hombres",
+    "El número de las estrellas",
+    "El día de la muerte",
+    "El camino de los vientos"
+   ]
+  },
+  {
+   "id": "1R08-F13",
+   "dif": "facil",
+   "ref": "1 R 8:41",
+   "pregunta": "¿A causa de qué vendría de lejanas tierras el extranjero del que habla Salomón en su oración?",
+   "explicacion": "Llegaría para orar en la casa.",
+   "verificar": [
+    {
+     "ref": "8:41",
+     "contiene": [
+      "que viniere de lejanas tierras a causa de tu nombre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Del nombre de Jehová",
+    "Del oro del templo",
+    "De la fama del rey",
+    "Del hambre de su tierra"
+   ]
+  },
+  {
+   "id": "1R08-F14",
+   "dif": "facil",
+   "ref": "1 R 8:46",
+   "pregunta": "¿Qué clase de hombre dijo Salomón en su oración que no hay?",
+   "explicacion": "Lo dijo al hablar de los que serían llevados cautivos.",
+   "verificar": [
+    {
+     "ref": "8:46",
+     "contiene": [
+      "porque no hay hombre que no peque"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Uno que no peque",
+    "Uno que no muera",
+    "Uno que no tema",
+    "Uno que no llore"
+   ]
+  },
+  {
+   "id": "1R08-F15",
+   "dif": "facil",
+   "ref": "1 R 8:53",
+   "pregunta": "¿Por medio de quién dijo Jehová que había apartado a Israel como heredad suya?",
+   "explicacion": "Fue cuando sacó de Egipto a sus padres.",
+   "verificar": [
+    {
+     "ref": "8:53",
+     "contiene": [
+      "como lo dijiste por medio de Moisés tu siervo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "moises",
+    "de moises",
+    "por moises",
+    "por medio de moises",
+    "su siervo moises",
+    "moises su siervo"
+   ],
+   "mostrar": "Moisés"
+  },
+  {
+   "id": "1R08-F16",
+   "dif": "facil",
+   "ref": "1 R 8:55",
+   "pregunta": "¿Cómo bendijo Salomón a la congregación al terminar su oración?",
+   "explicacion": "Lo hizo puesto en pie.",
+   "verificar": [
+    {
+     "ref": "8:55",
+     "contiene": [
+      "bendijo a toda la congregación de Israel, diciendo en voz alta"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En voz alta",
+    "En voz baja",
+    "Por medio de un profeta",
+    "Por medio de un cántico"
+   ]
+  },
+  {
+   "id": "1R08-F17",
+   "dif": "facil",
+   "ref": "1 R 8:56",
+   "pregunta": "¿Qué dijo Salomón que Jehová había dado a su pueblo Israel, al bendecirlo después de la oración?",
+   "explicacion": "Ninguna de las promesas había faltado.",
+   "verificar": [
+    {
+     "ref": "8:56",
+     "contiene": [
+      "Bendito sea Jehová, que ha dado paz a su pueblo Israel"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "paz",
+    "la paz"
+   ],
+   "mostrar": "Paz"
+  },
+  {
+   "id": "1R08-F18",
+   "dif": "facil",
+   "ref": "1 R 8:60",
+   "pregunta": "¿Qué quería Salomón que supieran todos los pueblos de la tierra, según dijo después de su oración?",
+   "explicacion": "Lo dijo al bendecir a la congregación.",
+   "verificar": [
+    {
+     "ref": "8:60",
+     "contiene": [
+      "sepan que Jehová es Dios, y que no hay otro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que Jehová es Dios y no hay otro",
+    "Que Israel era el pueblo más numeroso",
+    "Que Jerusalén era la ciudad más antigua",
+    "Que David había sido el mayor rey"
+   ]
+  },
+  {
+   "id": "1R08-F19",
+   "dif": "facil",
+   "ref": "1 R 8:65",
+   "pregunta": "¿Cuántos días en total duró la fiesta que hizo Salomón con todo Israel?",
+   "explicacion": "Fueron siete días y otros siete.",
+   "verificar": [
+    {
+     "ref": "8:65",
+     "contiene": [
+      "esto es, por catorce días"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "catorce",
+    "14",
+    "catorce dias",
+    "14 dias"
+   ],
+   "mostrar": "Catorce días"
+  },
+  {
+   "id": "1R08-F20",
+   "dif": "facil",
+   "ref": "1 R 8:66",
+   "pregunta": "¿Cómo se fue el pueblo a sus moradas después de la fiesta?",
+   "explicacion": "Antes de irse bendijeron al rey.",
+   "verificar": [
+    {
+     "ref": "8:66",
+     "contiene": [
+      "se fueron a sus moradas alegres y gozosos de corazón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Alegre y gozoso",
+    "Triste y confundido",
+    "Callado y temeroso",
+    "Cansado y hambriento"
+   ]
+  },
+  {
+   "id": "1R08-D01",
+   "dif": "dificil",
+   "ref": "1 R 8:2",
+   "pregunta": "¿Cómo se llamaba el mes séptimo, en que Israel se reunió con Salomón?",
+   "explicacion": "Era el día de la fiesta solemne.",
+   "verificar": [
+    {
+     "ref": "8:2",
+     "contiene": [
+      "en el mes de Etanim, que es el mes séptimo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "etanim",
+    "mes de etanim",
+    "el mes de etanim"
+   ],
+   "mostrar": "Etanim"
+  },
+  {
+   "id": "1R08-D02",
+   "dif": "dificil",
+   "ref": "1 R 8:4",
+   "pregunta": "¿Qué llevaron los sacerdotes y levitas, además del arca y los utensilios sagrados?",
+   "explicacion": "Los utensilios estaban dentro de él.",
+   "verificar": [
+    {
+     "ref": "8:4",
+     "contiene": [
+      "llevaron el arca de Jehová, y el tabernáculo de reunión"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El tabernáculo de reunión",
+    "El altar de bronce",
+    "La mesa de los panes",
+    "El trono de David"
+   ]
+  },
+  {
+   "id": "1R08-D03",
+   "dif": "dificil",
+   "ref": "1 R 8:8",
+   "pregunta": "¿Qué se dejaba ver desde el lugar santo, pero no desde más afuera?",
+   "explicacion": "Así quedaron después de ser sacadas.",
+   "verificar": [
+    {
+     "ref": "8:8",
+     "contiene": [
+      "sus extremos se dejaban ver desde el lugar santo",
+      "sacaron las varas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los extremos de las varas",
+    "Las esquinas del altar",
+    "Las puntas del velo",
+    "Los brazos del candelero"
+   ]
+  },
+  {
+   "id": "1R08-D04",
+   "dif": "dificil",
+   "ref": "1 R 8:9",
+   "pregunta": "¿Dónde hizo Jehová pacto con los hijos de Israel cuando salieron de Egipto?",
+   "explicacion": "Lo recuerda el relato al hablar del contenido del arca.",
+   "verificar": [
+    {
+     "ref": "8:9",
+     "contiene": [
+      "en Horeb, donde Jehová hizo pacto con los hijos de Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En Horeb",
+    "En Gilgal",
+    "En Hebrón",
+    "En Cades"
+   ]
+  },
+  {
+   "id": "1R08-D05",
+   "dif": "dificil",
+   "ref": "1 R 8:12",
+   "pregunta": "¿Dónde había dicho Jehová que habitaría, según Salomón?",
+   "explicacion": "Salomón lo dijo antes de bendecir a la congregación.",
+   "verificar": [
+    {
+     "ref": "8:12",
+     "contiene": [
+      "Jehová ha dicho que él habitaría en la oscuridad"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "en la oscuridad",
+    "oscuridad",
+    "la oscuridad"
+   ],
+   "mostrar": "En la oscuridad"
+  },
+  {
+   "id": "1R08-D06",
+   "dif": "dificil",
+   "ref": "1 R 8:18",
+   "pregunta": "¿Qué dijo Jehová a David sobre su deseo de edificarle casa?",
+   "explicacion": "Salomón lo recordó ante la congregación.",
+   "verificar": [
+    {
+     "ref": "8:18",
+     "contiene": [
+      "bien has hecho en tener tal deseo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que había hecho bien en tenerlo",
+    "Que había pecado al tenerlo",
+    "Que debía olvidarlo pronto",
+    "Que debía consultarlo con Natán"
+   ]
+  },
+  {
+   "id": "1R08-D07",
+   "dif": "dificil",
+   "ref": "1 R 8:23",
+   "pregunta": "¿Qué guarda Jehová a los siervos que andan delante de él con todo su corazón, además del pacto?",
+   "explicacion": "Salomón dijo que no hay Dios como él.",
+   "verificar": [
+    {
+     "ref": "8:23",
+     "contiene": [
+      "que guardas el pacto y la misericordia a tus siervos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "misericordia",
+    "la misericordia"
+   ],
+   "mostrar": "La misericordia"
+  },
+  {
+   "id": "1R08-D08",
+   "dif": "dificil",
+   "ref": "1 R 8:31",
+   "pregunta": "En la oración de Salomón, ¿qué le toman al que peca contra su prójimo?",
+   "explicacion": "Viene delante del altar y Jehová juzga.",
+   "verificar": [
+    {
+     "ref": "8:31",
+     "contiene": [
+      "le tomaren juramento haciéndole jurar"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "juramento",
+    "el juramento",
+    "un juramento"
+   ],
+   "mostrar": "Juramento"
+  },
+  {
+   "id": "1R08-D09",
+   "dif": "dificil",
+   "ref": "1 R 8:34",
+   "pregunta": "¿Qué pide Salomón para Israel si es derrotado y se vuelve a Jehová, además de perdón?",
+   "explicacion": "La derrota sería por haber pecado.",
+   "verificar": [
+    {
+     "ref": "8:34",
+     "contiene": [
+      "los volverás a la tierra que diste a sus padres"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que lo vuelva a la tierra de sus padres",
+    "Que le dé una ciudad más fuerte",
+    "Que le levante un nuevo caudillo",
+    "Que le entregue las armas del enemigo"
+   ]
+  },
+  {
+   "id": "1R08-D10",
+   "dif": "dificil",
+   "ref": "1 R 8:36",
+   "pregunta": "En el caso de que no lloviera, ¿qué pide Salomón que Jehová enseñe a su pueblo?",
+   "explicacion": "Para ello debían volverse del pecado.",
+   "verificar": [
+    {
+     "ref": "8:36",
+     "contiene": [
+      "enseñándoles el buen camino en que anden"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El buen camino en que ande",
+    "El tiempo de la siembra",
+    "El lugar de los pozos",
+    "El modo de guardar el trigo"
+   ]
+  },
+  {
+   "id": "1R08-D11",
+   "dif": "dificil",
+   "ref": "1 R 8:37",
+   "pregunta": "¿Qué insecto nombra Salomón junto a la langosta al hablar de las plagas?",
+   "explicacion": "También nombra males como el tizoncillo y el añublo.",
+   "verificar": [
+    {
+     "ref": "8:37",
+     "contiene": [
+      "tizoncillo, añublo, langosta o pulgón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "pulgon",
+    "el pulgon",
+    "pulgones"
+   ],
+   "mostrar": "El pulgón"
+  },
+  {
+   "id": "1R08-D12",
+   "dif": "dificil",
+   "ref": "1 R 8:44",
+   "pregunta": "¿Hacia dónde tendría el rostro el pueblo que orara al salir en batalla?",
+   "explicacion": "Irían por el camino que Jehová les mandara.",
+   "verificar": [
+    {
+     "ref": "8:44",
+     "contiene": [
+      "con el rostro hacia la ciudad que tú elegiste, y hacia la casa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hacia la ciudad elegida y la casa",
+    "Hacia el monte donde se dio la ley",
+    "Hacia el campamento del enemigo",
+    "Hacia el lugar donde sale el sol"
+   ]
+  },
+  {
+   "id": "1R08-D13",
+   "dif": "dificil",
+   "ref": "1 R 8:47",
+   "pregunta": "En la oración de Salomón, ¿qué dirían los cautivos al convertirse en tierra enemiga?",
+   "explicacion": "Lo dirían orando a Jehová.",
+   "verificar": [
+    {
+     "ref": "8:47",
+     "contiene": [
+      "dijeren: Pecamos, hemos hecho lo malo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Pecamos, hemos hecho lo malo",
+    "Somos pocos, no nos olvides",
+    "Pecaron nuestros padres, no nosotros",
+    "Tenemos miedo, ven a librarnos"
+   ]
+  },
+  {
+   "id": "1R08-D14",
+   "dif": "dificil",
+   "ref": "1 R 8:51",
+   "pregunta": "¿Cómo llama Salomón a Egipto en su oración?",
+   "explicacion": "De allí sacó Jehová a su pueblo.",
+   "verificar": [
+    {
+     "ref": "8:51",
+     "contiene": [
+      "sacaste de Egipto, de en medio del horno de hierro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Horno de hierro",
+    "Valle de lágrimas",
+    "Tierra de tinieblas",
+    "Casa de espinas"
+   ]
+  },
+  {
+   "id": "1R08-D15",
+   "dif": "dificil",
+   "ref": "1 R 8:54",
+   "pregunta": "¿En qué postura había estado Salomón mientras oraba delante del altar?",
+   "explicacion": "Se levantó al acabar la súplica.",
+   "verificar": [
+    {
+     "ref": "8:54",
+     "contiene": [
+      "se levantó de estar de rodillas delante del altar de Jehová"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "de rodillas",
+    "rodillas",
+    "arrodillado"
+   ],
+   "mostrar": "De rodillas"
+  },
+  {
+   "id": "1R08-D16",
+   "dif": "dificil",
+   "ref": "1 R 8:61",
+   "pregunta": "¿Cómo debía ser el corazón del pueblo para con Jehová, según les dijo Salomón?",
+   "explicacion": "Andando en sus estatutos y guardando sus mandamientos.",
+   "verificar": [
+    {
+     "ref": "8:61",
+     "contiene": [
+      "Sea, pues, perfecto vuestro corazón para con Jehová"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "perfecto"
+   ],
+   "mostrar": "Perfecto"
+  },
+  {
+   "id": "1R08-D17",
+   "dif": "dificil",
+   "ref": "1 R 8:63",
+   "pregunta": "¿Cuántos bueyes ofreció Salomón a Jehová como sacrificios de paz?",
+   "explicacion": "Ofreció todavía más ovejas.",
+   "verificar": [
+    {
+     "ref": "8:63",
+     "contiene": [
+      "veintidós mil bueyes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Veintidós mil",
+    "Ciento veinte mil",
+    "Doce mil",
+    "Cuarenta mil"
+   ]
+  },
+  {
+   "id": "1R08-D18",
+   "dif": "dificil",
+   "ref": "1 R 8:64",
+   "pregunta": "¿Qué santificó Salomón por ser pequeño el altar de bronce?",
+   "explicacion": "Allí ofreció los holocaustos y las ofrendas.",
+   "verificar": [
+    {
+     "ref": "8:64",
+     "contiene": [
+      "santificó el rey el medio del atrio"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El medio del atrio",
+    "El pórtico del templo",
+    "El monte de Sion",
+    "El lugar santísimo"
+   ]
+  },
+  {
+   "id": "1R08-D19",
+   "dif": "dificil",
+   "ref": "1 R 8:65",
+   "pregunta": "¿Desde la entrada de qué lugar hasta el río de Egipto llegó la congregación que hizo fiesta con Salomón?",
+   "explicacion": "Era una gran congregación de todo Israel.",
+   "verificar": [
+    {
+     "ref": "8:65",
+     "contiene": [
+      "desde donde entran en Hamat hasta el río de Egipto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hamat",
+    "Damasco",
+    "Sidón",
+    "Jericó"
+   ]
+  },
+  {
+   "id": "1R08-D20",
+   "dif": "dificil",
+   "ref": "1 R 8:66",
+   "pregunta": "Al acabar la fiesta, ¿en qué día dice el relato que Salomón despidió al pueblo?",
+   "explicacion": "El pueblo recordaba los beneficios de Jehová.",
+   "verificar": [
+    {
+     "ref": "8:66",
+     "contiene": [
+      "Y al octavo día despidió al pueblo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "octavo",
+    "el octavo",
+    "octavo dia",
+    "el octavo dia",
+    "al octavo dia",
+    "8",
+    "el dia octavo",
+    "dia octavo",
+    "el dia 8"
+   ],
+   "mostrar": "El octavo día"
+  }
+ ]
+}

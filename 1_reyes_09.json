@@ -1,0 +1,799 @@
+{
+ "libro": "1 Reyes",
+ "nivel": "1 Reyes 9",
+ "titulo": "Salomón, Hiram y las ciudades",
+ "capitulos": [
+  9
+ ],
+ "preguntas": [
+  {
+   "id": "1R09-F01",
+   "dif": "facil",
+   "ref": "1 R 9:3",
+   "pregunta": "¿Qué dijo Jehová a Salomón que había oído?",
+   "explicacion": "Se lo dijo al aparecérsele la segunda vez.",
+   "verificar": [
+    {
+     "ref": "9:3",
+     "contiene": [
+      "Yo he oído tu oración y tu ruego"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su oración y su ruego",
+    "Su queja y su llanto",
+    "Su cántico y su alabanza",
+    "Su juramento y su voto"
+   ]
+  },
+  {
+   "id": "1R09-F02",
+   "dif": "facil",
+   "ref": "1 R 9:3",
+   "pregunta": "¿Para qué santificó Jehová la casa que Salomón había edificado?",
+   "explicacion": "Dijo que sería para siempre.",
+   "verificar": [
+    {
+     "ref": "9:3",
+     "contiene": [
+      "para poner mi nombre en ella para siempre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para poner su nombre en ella",
+    "Para reunir en ella a los reyes",
+    "Para guardar en ella los tesoros",
+    "Para dar en ella las leyes"
+   ]
+  },
+  {
+   "id": "1R09-F03",
+   "dif": "facil",
+   "ref": "1 R 9:4",
+   "pregunta": "¿Como quién debía andar Salomón delante de Jehová?",
+   "explicacion": "Debía hacer todo lo que Jehová le había mandado.",
+   "verificar": [
+    {
+     "ref": "9:4",
+     "contiene": [
+      "si tú anduvieres delante de mí como anduvo David tu padre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como David",
+    "Como Moisés",
+    "Como Josué",
+    "Como Samuel"
+   ]
+  },
+  {
+   "id": "1R09-F04",
+   "dif": "facil",
+   "ref": "1 R 9:5",
+   "pregunta": "¿Qué afirmaría Jehová para siempre si Salomón guardaba sus estatutos?",
+   "explicacion": "Ya había hablado de ello a David.",
+   "verificar": [
+    {
+     "ref": "9:5",
+     "contiene": [
+      "yo afirmaré el trono de tu reino sobre Israel para siempre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El trono de su reino",
+    "El muro de su ciudad",
+    "La riqueza de su casa",
+    "La fama de su nombre"
+   ]
+  },
+  {
+   "id": "1R09-F05",
+   "dif": "facil",
+   "ref": "1 R 9:6",
+   "pregunta": "¿A quiénes no debían servir ni adorar Salomón y el pueblo, según les advirtió Jehová?",
+   "explicacion": "Hacerlo sería apartarse de Jehová.",
+   "verificar": [
+    {
+     "ref": "9:6",
+     "contiene": [
+      "fuereis y sirviereis a dioses ajenos, y los adorareis"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "dioses ajenos",
+    "a dioses ajenos",
+    "a los dioses ajenos",
+    "los dioses ajenos",
+    "otros dioses",
+    "a otros dioses"
+   ],
+   "mostrar": "A dioses ajenos"
+  },
+  {
+   "id": "1R09-F06",
+   "dif": "facil",
+   "ref": "1 R 9:9",
+   "pregunta": "¿De qué tierra había sacado Jehová a los padres de Israel?",
+   "explicacion": "Lo dirían quienes explicaran el mal venido sobre Israel.",
+   "verificar": [
+    {
+     "ref": "9:9",
+     "contiene": [
+      "que había sacado a sus padres de tierra de Egipto"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "egipto",
+    "de egipto",
+    "tierra de egipto",
+    "la tierra de egipto",
+    "de la tierra de egipto"
+   ],
+   "mostrar": "De Egipto"
+  },
+  {
+   "id": "1R09-F07",
+   "dif": "facil",
+   "ref": "1 R 9:10",
+   "pregunta": "¿Al cabo de cuántos años tenía Salomón edificadas la casa de Jehová y la casa real?",
+   "explicacion": "Ese tiempo abarca las dos obras.",
+   "verificar": [
+    {
+     "ref": "9:10",
+     "contiene": [
+      "al cabo de veinte años, cuando Salomón ya había edificado las dos casas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Veinte",
+    "Cuarenta",
+    "Doce",
+    "Treinta"
+   ]
+  },
+  {
+   "id": "1R09-F08",
+   "dif": "facil",
+   "ref": "1 R 9:11",
+   "pregunta": "¿Cuántas ciudades dio el rey Salomón a Hiram?",
+   "explicacion": "Hiram le había proporcionado materiales para las obras.",
+   "verificar": [
+    {
+     "ref": "9:11",
+     "contiene": [
+      "el rey Salomón dio a Hiram veinte ciudades"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "veinte",
+    "20",
+    "veinte ciudades",
+    "20 ciudades"
+   ],
+   "mostrar": "Veinte"
+  },
+  {
+   "id": "1R09-F09",
+   "dif": "facil",
+   "ref": "1 R 9:11",
+   "pregunta": "¿En qué tierra estaban las ciudades que Salomón dio a Hiram?",
+   "explicacion": "Hiram fue a verlas.",
+   "verificar": [
+    {
+     "ref": "9:11",
+     "contiene": [
+      "veinte ciudades en tierra de Galilea"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "galilea",
+    "en galilea",
+    "tierra de galilea",
+    "en tierra de galilea",
+    "la tierra de galilea"
+   ],
+   "mostrar": "En Galilea"
+  },
+  {
+   "id": "1R09-F10",
+   "dif": "facil",
+   "ref": "1 R 9:12",
+   "pregunta": "¿Qué le parecieron a Hiram las ciudades que le dio Salomón?",
+   "explicacion": "Había salido para verlas.",
+   "verificar": [
+    {
+     "ref": "9:12",
+     "contiene": [
+      "las ciudades que Salomón le había dado, y no le gustaron"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No le gustaron",
+    "Le gustaron mucho",
+    "Le parecieron demasiadas",
+    "Le parecieron muy lejanas"
+   ]
+  },
+  {
+   "id": "1R09-F11",
+   "dif": "facil",
+   "ref": "1 R 9:21",
+   "pregunta": "¿Cómo hizo Salomón que sirviesen los hijos de los pueblos que quedaron en la tierra?",
+   "explicacion": "Israel no había podido acabar con ellos.",
+   "verificar": [
+    {
+     "ref": "9:21",
+     "contiene": [
+      "hizo Salomón que sirviesen con tributo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con tributo",
+    "Con ofrendas",
+    "Con juramento",
+    "Con sacrificios"
+   ]
+  },
+  {
+   "id": "1R09-F12",
+   "dif": "facil",
+   "ref": "1 R 9:22",
+   "pregunta": "¿A quiénes no impuso Salomón servicio?",
+   "explicacion": "Eran sus hombres de guerra, capitanes y criados.",
+   "verificar": [
+    {
+     "ref": "9:22",
+     "contiene": [
+      "a ninguno de los hijos de Israel impuso Salomón servicio"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los hijos de Israel",
+    "A los amorreos",
+    "A los jebuseos",
+    "A los heteos"
+   ]
+  },
+  {
+   "id": "1R09-F13",
+   "dif": "facil",
+   "ref": "1 R 9:24",
+   "pregunta": "¿De dónde subió la hija de Faraón a la casa que Salomón le había edificado?",
+   "explicacion": "Era la mujer de Salomón.",
+   "verificar": [
+    {
+     "ref": "9:24",
+     "contiene": [
+      "subió la hija de Faraón de la ciudad de David a su casa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De la ciudad de David",
+    "De la tierra de Egipto",
+    "De la ciudad de Gabaón",
+    "De la tierra de Galilea"
+   ]
+  },
+  {
+   "id": "1R09-F14",
+   "dif": "facil",
+   "ref": "1 R 9:25",
+   "pregunta": "¿Cuántas veces al año ofrecía Salomón holocaustos y sacrificios de paz?",
+   "explicacion": "Lo hacía sobre el altar que él edificó.",
+   "verificar": [
+    {
+     "ref": "9:25",
+     "contiene": [
+      "ofrecía Salomón tres veces cada año holocaustos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tres",
+    "3",
+    "tres veces",
+    "3 veces"
+   ],
+   "mostrar": "Tres"
+  },
+  {
+   "id": "1R09-F15",
+   "dif": "facil",
+   "ref": "1 R 9:26",
+   "pregunta": "¿En la ribera de qué mar hizo Salomón naves?",
+   "explicacion": "El lugar estaba junto a Elot.",
+   "verificar": [
+    {
+     "ref": "9:26",
+     "contiene": [
+      "en la ribera del Mar Rojo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "mar rojo",
+    "rojo",
+    "el mar rojo",
+    "del mar rojo",
+    "en el mar rojo"
+   ],
+   "mostrar": "El Mar Rojo"
+  },
+  {
+   "id": "1R09-F16",
+   "dif": "facil",
+   "ref": "1 R 9:27",
+   "pregunta": "¿Quién envió marineros diestros en el mar con los siervos de Salomón?",
+   "explicacion": "Fueron en las naves de Salomón.",
+   "verificar": [
+    {
+     "ref": "9:27",
+     "contiene": [
+      "envió Hiram en ellas a sus siervos, marineros y diestros en el mar"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "hiram",
+    "el rey hiram",
+    "hiram rey de tiro",
+    "hiram de tiro",
+    "el rey de tiro"
+   ],
+   "mostrar": "Hiram"
+  },
+  {
+   "id": "1R09-F17",
+   "dif": "facil",
+   "ref": "1 R 9:28",
+   "pregunta": "¿De qué lugar trajeron oro al rey Salomón los que fueron en sus naves?",
+   "explicacion": "En el viaje iban siervos de dos reyes.",
+   "verificar": [
+    {
+     "ref": "9:28",
+     "contiene": [
+      "los cuales fueron a Ofir y tomaron de allí oro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Ofir",
+    "De Tarsis",
+    "De Sabá",
+    "De Arabia"
+   ]
+  },
+  {
+   "id": "1R09-D01",
+   "dif": "dificil",
+   "ref": "1 R 9:3",
+   "pregunta": "¿Qué dijo Jehová que estaría en la casa todos los días, además de sus ojos?",
+   "explicacion": "Se lo dijo a Salomón al responder a su ruego.",
+   "verificar": [
+    {
+     "ref": "9:3",
+     "contiene": [
+      "en ella estarán mis ojos y mi corazón todos los días"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "su corazon",
+    "corazon",
+    "el corazon",
+    "el corazon de jehova",
+    "mi corazon"
+   ],
+   "mostrar": "Su corazón"
+  },
+  {
+   "id": "1R09-D02",
+   "dif": "dificil",
+   "ref": "1 R 9:4",
+   "pregunta": "¿En qué debía andar Salomón delante de Jehová, además de en equidad?",
+   "explicacion": "También debía guardar los estatutos y decretos.",
+   "verificar": [
+    {
+     "ref": "9:4",
+     "contiene": [
+      "en integridad de corazón y en equidad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En integridad de corazón",
+    "En abundancia de ofrendas",
+    "En pobreza de espíritu",
+    "En silencio de labios"
+   ]
+  },
+  {
+   "id": "1R09-D03",
+   "dif": "dificil",
+   "ref": "1 R 9:7",
+   "pregunta": "¿Qué sería Israel a todos los pueblos si se apartaba de Jehová?",
+   "explicacion": "Jehová se lo advirtió a Salomón.",
+   "verificar": [
+    {
+     "ref": "9:7",
+     "contiene": [
+      "Israel será por proverbio y refrán a todos los pueblos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Proverbio y refrán",
+    "Lazo y tropiezo",
+    "Temor y espanto",
+    "Siervo y jornalero"
+   ]
+  },
+  {
+   "id": "1R09-D04",
+   "dif": "dificil",
+   "ref": "1 R 9:8",
+   "pregunta": "Si Israel se apartaba de Jehová, ¿qué haría quien pasara por la casa, además de asombrarse?",
+   "explicacion": "También preguntaría por qué había sucedido.",
+   "verificar": [
+    {
+     "ref": "9:8",
+     "contiene": [
+      "cualquiera que pase por ella se asombrará, y se burlará"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se burlaría",
+    "Se postraría",
+    "Rasgaría sus vestidos",
+    "Derramaría aceite"
+   ]
+  },
+  {
+   "id": "1R09-D05",
+   "dif": "dificil",
+   "ref": "1 R 9:13",
+   "pregunta": "¿Cómo llamó Hiram a Salomón al preguntarle por las ciudades que le había dado?",
+   "explicacion": "Acababa de ver las ciudades.",
+   "verificar": [
+    {
+     "ref": "9:13",
+     "contiene": [
+      "¿Qué ciudades son estas que me has dado, hermano?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hermano",
+    "Señor",
+    "Siervo",
+    "Amigo"
+   ]
+  },
+  {
+   "id": "1R09-D06",
+   "dif": "dificil",
+   "ref": "1 R 9:13",
+   "pregunta": "¿Qué nombre puso Hiram a la tierra de las ciudades que le dio Salomón?",
+   "explicacion": "El relato dice que conservaba ese nombre.",
+   "verificar": [
+    {
+     "ref": "9:13",
+     "contiene": [
+      "les puso por nombre, la tierra de Cabul"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cabul",
+    "tierra de cabul",
+    "la tierra de cabul"
+   ],
+   "mostrar": "Cabul"
+  },
+  {
+   "id": "1R09-D07",
+   "dif": "dificil",
+   "ref": "1 R 9:14",
+   "pregunta": "¿Cuántos talentos de oro había enviado Hiram al rey Salomón?",
+   "explicacion": "El dato aparece tras hablar de las ciudades que recibió.",
+   "verificar": [
+    {
+     "ref": "9:14",
+     "contiene": [
+      "Hiram había enviado al rey ciento veinte talentos de oro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ciento veinte",
+    "Cuatrocientos veinte",
+    "Doscientos",
+    "Sesenta"
+   ]
+  },
+  {
+   "id": "1R09-D08",
+   "dif": "dificil",
+   "ref": "1 R 9:15",
+   "pregunta": "¿Qué impuso Salomón para edificar la casa de Jehová, su propia casa y el muro de Jerusalén?",
+   "explicacion": "También sirvió para edificar varias ciudades.",
+   "verificar": [
+    {
+     "ref": "9:15",
+     "contiene": [
+      "la leva que el rey Salomón impuso para edificar la casa de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Una leva",
+    "Un ayuno",
+    "Un censo",
+    "Un diezmo"
+   ]
+  },
+  {
+   "id": "1R09-D09",
+   "dif": "dificil",
+   "ref": "1 R 9:16",
+   "pregunta": "¿Qué ciudad quemó Faraón y dio en dote a su hija?",
+   "explicacion": "Allí habitaban cananeos.",
+   "verificar": [
+    {
+     "ref": "9:16",
+     "contiene": [
+      "tomado a Gezer, y la quemó",
+      "la dio en dote a su hija"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Gezer",
+    "Hazor",
+    "Meguido",
+    "Tadmor"
+   ]
+  },
+  {
+   "id": "1R09-D10",
+   "dif": "dificil",
+   "ref": "1 R 9:18",
+   "pregunta": "¿Dónde estaba Tadmor, una de las ciudades que restauró Salomón?",
+   "explicacion": "Se nombra junto a Baalat.",
+   "verificar": [
+    {
+     "ref": "9:18",
+     "contiene": [
+      "a Tadmor en tierra del desierto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En tierra del desierto",
+    "En el valle de Jezreel",
+    "En el monte de Efraín",
+    "En la llanura del Jordán"
+   ]
+  },
+  {
+   "id": "1R09-D11",
+   "dif": "dificil",
+   "ref": "1 R 9:19",
+   "pregunta": "¿Qué ciudades edificó Salomón, además de las de provisiones y las de los carros?",
+   "explicacion": "Edificó todo lo que quiso en su señorío.",
+   "verificar": [
+    {
+     "ref": "9:19",
+     "contiene": [
+      "y las ciudades de la gente de a caballo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las de la gente de a caballo",
+    "Las de los sacerdotes y levitas",
+    "Las de los marineros y pescadores",
+    "Las de los cantores del templo"
+   ]
+  },
+  {
+   "id": "1R09-D12",
+   "dif": "dificil",
+   "ref": "1 R 9:20",
+   "pregunta": "¿Cuál de estos pueblos se nombra entre los que quedaron en la tierra y no eran de Israel?",
+   "explicacion": "Salomón sometió a sus descendientes.",
+   "verificar": [
+    {
+     "ref": "9:20",
+     "contiene": [
+      "los amorreos, heteos, ferezeos, heveos y jebuseos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los ferezeos",
+    "Los filisteos",
+    "Los moabitas",
+    "Los amalecitas"
+   ]
+  },
+  {
+   "id": "1R09-D13",
+   "dif": "dificil",
+   "ref": "1 R 9:23",
+   "pregunta": "¿Cuántos jefes y vigilantes puso Salomón sobre las obras?",
+   "explicacion": "Estaban sobre el pueblo que trabajaba.",
+   "verificar": [
+    {
+     "ref": "9:23",
+     "contiene": [
+      "jefes y vigilantes sobre las obras eran quinientos cincuenta"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Quinientos cincuenta",
+    "Trescientos sesenta",
+    "Setecientos veinte",
+    "Cuatrocientos diez"
+   ]
+  },
+  {
+   "id": "1R09-D14",
+   "dif": "dificil",
+   "ref": "1 R 9:24",
+   "pregunta": "¿Qué edificó Salomón cuando la hija de Faraón subió a su casa?",
+   "explicacion": "Ella era la mujer de Salomón.",
+   "verificar": [
+    {
+     "ref": "9:24",
+     "contiene": [
+      "entonces edificó él a Milo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "milo",
+    "a milo"
+   ],
+   "mostrar": "Milo"
+  },
+  {
+   "id": "1R09-D15",
+   "dif": "dificil",
+   "ref": "1 R 9:25",
+   "pregunta": "¿Qué quemaba Salomón sobre el altar que estaba delante de Jehová?",
+   "explicacion": "Lo hizo después de terminada la casa.",
+   "verificar": [
+    {
+     "ref": "9:25",
+     "contiene": [
+      "quemaba incienso sobre el que estaba delante de Jehová"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "incienso",
+    "el incienso"
+   ],
+   "mostrar": "Incienso"
+  },
+  {
+   "id": "1R09-D16",
+   "dif": "dificil",
+   "ref": "1 R 9:26",
+   "pregunta": "¿En qué lugar, junto a Elot, hizo naves el rey Salomón?",
+   "explicacion": "Estaba a la orilla del mar.",
+   "verificar": [
+    {
+     "ref": "9:26",
+     "contiene": [
+      "Hizo también el rey Salomón naves en Ezión-geber"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ezión-geber",
+    "Bet-horón",
+    "Quiriat-jearim",
+    "Ramot de Galaad"
+   ]
+  },
+  {
+   "id": "1R09-D17",
+   "dif": "dificil",
+   "ref": "1 R 9:26",
+   "pregunta": "¿En tierra de qué pueblo hizo naves el rey Salomón?",
+   "explicacion": "El lugar estaba junto a Elot.",
+   "verificar": [
+    {
+     "ref": "9:26",
+     "contiene": [
+      "en la tierra de Edom"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "edom",
+    "de edom",
+    "en edom",
+    "tierra de edom",
+    "la tierra de edom",
+    "en la tierra de edom",
+    "edomitas",
+    "los edomitas"
+   ],
+   "mostrar": "Edom"
+  },
+  {
+   "id": "1R09-D18",
+   "dif": "dificil",
+   "ref": "1 R 9:28",
+   "pregunta": "¿Cuántos talentos de oro trajeron al rey Salomón los que fueron en sus naves?",
+   "explicacion": "Lo tomaron en el lugar al que llegaron.",
+   "verificar": [
+    {
+     "ref": "9:28",
+     "contiene": [
+      "oro, cuatrocientos veinte talentos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cuatrocientos veinte",
+    "Ciento veinte",
+    "Seiscientos cincuenta",
+    "Trescientos"
+   ]
+  }
+ ]
+}

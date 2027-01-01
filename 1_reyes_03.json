@@ -1,0 +1,905 @@
+{
+ "libro": "1 Reyes",
+ "nivel": "1 Reyes 3",
+ "titulo": "Salomón y las dos mujeres",
+ "capitulos": [
+  3
+ ],
+ "preguntas": [
+  {
+   "id": "1R03-F01",
+   "dif": "facil",
+   "ref": "1 R 3:1",
+   "pregunta": "¿De qué rey era hija la mujer que tomó Salomón?",
+   "explicacion": "Así emparentó con el rey de Egipto.",
+   "verificar": [
+    {
+     "ref": "3:1",
+     "contiene": [
+      "pues tomó la hija de Faraón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "faraon",
+    "de faraon",
+    "el faraon",
+    "del faraon",
+    "faraon rey de egipto",
+    "rey de egipto",
+    "del rey de egipto"
+   ],
+   "mostrar": "Faraón"
+  },
+  {
+   "id": "1R03-F02",
+   "dif": "facil",
+   "ref": "1 R 3:2",
+   "pregunta": "¿Dónde sacrificaba el pueblo porque aún no había casa para Jehová?",
+   "explicacion": "La casa al nombre de Jehová no estaba edificada.",
+   "verificar": [
+    {
+     "ref": "3:2",
+     "contiene": [
+      "el pueblo sacrificaba en los lugares altos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En los lugares altos",
+    "En las puertas de las ciudades",
+    "En las orillas del Jordán",
+    "En las casas de los sacerdotes"
+   ]
+  },
+  {
+   "id": "1R03-F03",
+   "dif": "facil",
+   "ref": "1 R 3:3",
+   "pregunta": "¿En los estatutos de quién andaba Salomón, que amó a Jehová?",
+   "explicacion": "Siguió el ejemplo del rey anterior.",
+   "verificar": [
+    {
+     "ref": "3:3",
+     "contiene": [
+      "andando en los estatutos de su padre David"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "david",
+    "de david",
+    "su padre",
+    "de su padre",
+    "su padre david",
+    "de su padre david"
+   ],
+   "mostrar": "De su padre David"
+  },
+  {
+   "id": "1R03-F04",
+   "dif": "facil",
+   "ref": "1 R 3:5",
+   "pregunta": "¿En qué lugar se le apareció Jehová a Salomón una noche?",
+   "explicacion": "El rey iba allí a ofrecer sacrificios.",
+   "verificar": [
+    {
+     "ref": "3:5",
+     "contiene": [
+      "se le apareció Jehová a Salomón en Gabaón una noche"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "gabaon",
+    "en gabaon"
+   ],
+   "mostrar": "En Gabaón"
+  },
+  {
+   "id": "1R03-F05",
+   "dif": "facil",
+   "ref": "1 R 3:5",
+   "pregunta": "¿De qué manera se le apareció Jehová a Salomón?",
+   "explicacion": "Le invitó a pedir lo que quisiera.",
+   "verificar": [
+    {
+     "ref": "3:5",
+     "contiene": [
+      "una noche en sueños"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "en suenos",
+    "suenos",
+    "en un sueno",
+    "en sueno",
+    "un sueno"
+   ],
+   "mostrar": "En sueños"
+  },
+  {
+   "id": "1R03-F06",
+   "dif": "facil",
+   "ref": "1 R 3:7",
+   "pregunta": "¿Qué dice Salomón a Dios sobre su propia edad?",
+   "explicacion": "Había sido puesto por rey en lugar de David.",
+   "verificar": [
+    {
+     "ref": "3:7",
+     "contiene": [
+      "y yo soy joven"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que es joven",
+    "Que es anciano",
+    "Que morirá pronto",
+    "Que tiene cuarenta años"
+   ]
+  },
+  {
+   "id": "1R03-F07",
+   "dif": "facil",
+   "ref": "1 R 3:8",
+   "pregunta": "¿Cómo describe Salomón al pueblo que Dios escogió?",
+   "explicacion": "Él se encuentra en medio de ese pueblo.",
+   "verificar": [
+    {
+     "ref": "3:8",
+     "contiene": [
+      "que no se puede contar ni numerar por su multitud"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tan numeroso que no se puede contar",
+    "Tan pequeño que teme a sus vecinos",
+    "Tan rebelde que no quiere rey",
+    "Tan pobre que no tiene pan"
+   ]
+  },
+  {
+   "id": "1R03-F08",
+   "dif": "facil",
+   "ref": "1 R 3:9",
+   "pregunta": "¿Qué clase de corazón pidió Salomón a Dios?",
+   "explicacion": "Lo necesitaba para su tarea de rey.",
+   "verificar": [
+    {
+     "ref": "3:9",
+     "contiene": [
+      "Da, pues, a tu siervo corazón entendido"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Entendido",
+    "Valiente",
+    "Alegre",
+    "Humilde"
+   ]
+  },
+  {
+   "id": "1R03-F09",
+   "dif": "facil",
+   "ref": "1 R 3:10",
+   "pregunta": "¿Cómo recibió el Señor lo que Salomón le pidió?",
+   "explicacion": "Y le concedió todavía más.",
+   "verificar": [
+    {
+     "ref": "3:10",
+     "contiene": [
+      "agradó delante del Señor que Salomón pidiese esto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con agrado",
+    "Con enojo",
+    "Con tristeza",
+    "Con asombro"
+   ]
+  },
+  {
+   "id": "1R03-F10",
+   "dif": "facil",
+   "ref": "1 R 3:13",
+   "pregunta": "¿Qué dio Dios a Salomón aunque no lo había pedido?",
+   "explicacion": "Ningún otro rey sería como él en todos sus días.",
+   "verificar": [
+    {
+     "ref": "3:13",
+     "contiene": [
+      "te he dado las cosas que no pediste, riquezas y gloria"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Riquezas y gloria",
+    "Hijos y siervos",
+    "Ganados y viñas",
+    "Carros y jinetes"
+   ]
+  },
+  {
+   "id": "1R03-F11",
+   "dif": "facil",
+   "ref": "1 R 3:14",
+   "pregunta": "¿Qué haría Dios si Salomón andaba en sus caminos y guardaba sus mandamientos?",
+   "explicacion": "Dios le puso a David como ejemplo.",
+   "verificar": [
+    {
+     "ref": "3:14",
+     "contiene": [
+      "yo alargaré tus días"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Alargar sus días",
+    "Ensanchar su tierra",
+    "Destruir a Egipto",
+    "Multiplicar sus hijos"
+   ]
+  },
+  {
+   "id": "1R03-F12",
+   "dif": "facil",
+   "ref": "1 R 3:15",
+   "pregunta": "¿Qué hizo Salomón en Jerusalén para todos sus siervos?",
+   "explicacion": "Antes ofreció sacrificios.",
+   "verificar": [
+    {
+     "ref": "3:15",
+     "contiene": [
+      "e hizo también banquete a todos sus siervos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "banquete",
+    "un banquete",
+    "hizo banquete",
+    "hizo un banquete"
+   ],
+   "mostrar": "Un banquete"
+  },
+  {
+   "id": "1R03-F13",
+   "dif": "facil",
+   "ref": "1 R 3:17",
+   "pregunta": "¿Dónde vivían las dos mujeres que se presentaron ante Salomón?",
+   "explicacion": "Así lo contó la primera que habló.",
+   "verificar": [
+    {
+     "ref": "3:17",
+     "contiene": [
+      "Yo y esta mujer morábamos en una misma casa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En una misma casa",
+    "En dos casas vecinas",
+    "En ciudades distintas",
+    "En la casa del rey"
+   ]
+  },
+  {
+   "id": "1R03-F14",
+   "dif": "facil",
+   "ref": "1 R 3:19",
+   "pregunta": "Según la mujer que habló primero ante el rey, ¿por qué murió el hijo de la otra?",
+   "explicacion": "Ocurrió de noche.",
+   "verificar": [
+    {
+     "ref": "3:19",
+     "contiene": [
+      "murió, porque ella se acostó sobre él"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque su madre se acostó sobre él",
+    "Porque una fiebre lo debilitó",
+    "Porque nadie le dio alimento",
+    "Porque cayó desde lo alto"
+   ]
+  },
+  {
+   "id": "1R03-F15",
+   "dif": "facil",
+   "ref": "1 R 3:22",
+   "pregunta": "¿Qué afirmaba cada una de las dos mujeres delante del rey?",
+   "explicacion": "El rey repitió en voz alta lo que decían.",
+   "verificar": [
+    {
+     "ref": "3:22",
+     "contiene": [
+      "mi hijo es el que vive, y tu hijo es el muerto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que su hijo era el vivo",
+    "Que su hijo era el muerto",
+    "Que los dos niños eran suyos",
+    "Que ninguno era suyo"
+   ]
+  },
+  {
+   "id": "1R03-F16",
+   "dif": "facil",
+   "ref": "1 R 3:24",
+   "pregunta": "¿Qué mandó el rey que le trajeran durante el pleito de las dos mujeres?",
+   "explicacion": "Se la trajeron enseguida.",
+   "verificar": [
+    {
+     "ref": "3:24",
+     "contiene": [
+      "Y dijo el rey: Traedme una espada"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "espada",
+    "una espada",
+    "la espada"
+   ],
+   "mostrar": "Una espada"
+  },
+  {
+   "id": "1R03-F17",
+   "dif": "facil",
+   "ref": "1 R 3:25",
+   "pregunta": "¿Qué mandó hacer primero el rey con el niño vivo?",
+   "explicacion": "Su orden hizo hablar a las dos mujeres.",
+   "verificar": [
+    {
+     "ref": "3:25",
+     "contiene": [
+      "Partid por medio al niño vivo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Partirlo por medio",
+    "Llevarlo al sacerdote",
+    "Criarlo en su casa",
+    "Darlo a otra familia"
+   ]
+  },
+  {
+   "id": "1R03-F18",
+   "dif": "facil",
+   "ref": "1 R 3:26",
+   "pregunta": "¿Qué pidió al rey la madre del niño vivo para que no lo mataran?",
+   "explicacion": "Prefirió perderlo a verlo morir.",
+   "verificar": [
+    {
+     "ref": "3:26",
+     "contiene": [
+      "dad a ésta el niño vivo, y no lo matéis"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que lo dieran a la otra mujer",
+    "Que lo dejaran con el rey",
+    "Que la mataran a ella",
+    "Que esperaran un día más"
+   ]
+  },
+  {
+   "id": "1R03-F19",
+   "dif": "facil",
+   "ref": "1 R 3:28",
+   "pregunta": "¿Qué vio todo Israel que había en el rey para juzgar?",
+   "explicacion": "Todo el pueblo se enteró de su juicio.",
+   "verificar": [
+    {
+     "ref": "3:28",
+     "contiene": [
+      "vieron que había en él sabiduría de Dios para juzgar"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sabiduria de dios",
+    "sabiduria",
+    "la sabiduria de dios",
+    "la sabiduria"
+   ],
+   "mostrar": "Sabiduría de Dios"
+  },
+  {
+   "id": "1R03-D01",
+   "dif": "dificil",
+   "ref": "1 R 3:1",
+   "pregunta": "¿A dónde llevó Salomón a la mujer que tomó al emparentar con otro rey?",
+   "explicacion": "Estuvo allí mientras él acababa sus edificaciones.",
+   "verificar": [
+    {
+     "ref": "3:1",
+     "contiene": [
+      "y la trajo a la ciudad de David"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A la ciudad de David",
+    "A la ciudad de Hebrón",
+    "A la ciudad de Siquem",
+    "A la ciudad de Jericó"
+   ]
+  },
+  {
+   "id": "1R03-D02",
+   "dif": "dificil",
+   "ref": "1 R 3:1",
+   "pregunta": "Además de su casa y la casa de Jehová, ¿qué estaba acabando de edificar Salomón?",
+   "explicacion": "Rodeaban la ciudad.",
+   "verificar": [
+    {
+     "ref": "3:1",
+     "contiene": [
+      "y los muros de Jerusalén alrededor"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "los muros de jerusalen",
+    "muros de jerusalen",
+    "los muros",
+    "muros",
+    "el muro",
+    "muro",
+    "el muro de jerusalen",
+    "la muralla",
+    "las murallas",
+    "murallas",
+    "las murallas de jerusalen",
+    "la muralla de jerusalen"
+   ],
+   "mostrar": "Los muros de Jerusalén"
+  },
+  {
+   "id": "1R03-D03",
+   "dif": "dificil",
+   "ref": "1 R 3:3",
+   "pregunta": "Además de ofrecer sacrificios, ¿qué quemaba Salomón?",
+   "explicacion": "Lo hacía aunque amaba a Jehová.",
+   "verificar": [
+    {
+     "ref": "3:3",
+     "contiene": [
+      "solamente sacrificaba y quemaba incienso"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "incienso",
+    "el incienso"
+   ],
+   "mostrar": "Incienso"
+  },
+  {
+   "id": "1R03-D04",
+   "dif": "dificil",
+   "ref": "1 R 3:4",
+   "pregunta": "¿Cuántos holocaustos sacrificaba Salomón sobre el altar al que iba antes de haber templo?",
+   "explicacion": "El rey viajaba hasta allí para sacrificar.",
+   "verificar": [
+    {
+     "ref": "3:4",
+     "contiene": [
+      "mil holocaustos sacrificaba Salomón sobre aquel altar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Mil",
+    "Cien",
+    "Tres mil",
+    "Setenta"
+   ]
+  },
+  {
+   "id": "1R03-D05",
+   "dif": "dificil",
+   "ref": "1 R 3:6",
+   "pregunta": "Según Salomón, ¿qué hizo Dios a su siervo David?",
+   "explicacion": "Entre otras cosas, le dio un hijo que ocupara su trono.",
+   "verificar": [
+    {
+     "ref": "3:6",
+     "contiene": [
+      "Tú hiciste gran misericordia a tu siervo David mi padre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Gran misericordia",
+    "Gran advertencia",
+    "Gran reprensión",
+    "Gran señal"
+   ]
+  },
+  {
+   "id": "1R03-D06",
+   "dif": "dificil",
+   "ref": "1 R 3:6",
+   "pregunta": "¿Cómo dice Salomón que anduvo David delante de Dios?",
+   "explicacion": "Añade que tuvo rectitud de corazón.",
+   "verificar": [
+    {
+     "ref": "3:6",
+     "contiene": [
+      "él anduvo delante de ti en verdad, en justicia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En verdad y en justicia",
+    "En ayuno y en silencio",
+    "En fuerza y en valor",
+    "En pobreza y en llanto"
+   ]
+  },
+  {
+   "id": "1R03-D07",
+   "dif": "dificil",
+   "ref": "1 R 3:7",
+   "pregunta": "¿Qué le confiesa Salomón a Dios que no sabe?",
+   "explicacion": "Se reconoce falto de experiencia como rey.",
+   "verificar": [
+    {
+     "ref": "3:7",
+     "contiene": [
+      "no sé cómo entrar ni salir"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cómo entrar ni salir",
+    "Cómo orar ni ayunar",
+    "Cómo leer ni escribir",
+    "Cómo sembrar ni segar"
+   ]
+  },
+  {
+   "id": "1R03-D08",
+   "dif": "dificil",
+   "ref": "1 R 3:9",
+   "pregunta": "¿Entre qué dos cosas quería discernir Salomón?",
+   "explicacion": "Lo incluyó en su petición a Dios.",
+   "verificar": [
+    {
+     "ref": "3:9",
+     "contiene": [
+      "para discernir entre lo bueno y lo malo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "bueno malo",
+    "lo bueno y lo malo",
+    "el bien y el mal",
+    "bien mal"
+   ],
+   "mostrar": "Lo bueno y lo malo",
+   "conjunto": true
+  },
+  {
+   "id": "1R03-D09",
+   "dif": "dificil",
+   "ref": "1 R 3:9",
+   "pregunta": "¿Qué quería poder hacer Salomón con el pueblo, según su petición a Dios?",
+   "explicacion": "Le parecía difícil gobernar a tanta gente.",
+   "verificar": [
+    {
+     "ref": "3:9",
+     "contiene": [
+      "corazón entendido para juzgar a tu pueblo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Juzgarlo",
+    "Contarlo",
+    "Multiplicarlo",
+    "Repartirlo"
+   ]
+  },
+  {
+   "id": "1R03-D10",
+   "dif": "dificil",
+   "ref": "1 R 3:11",
+   "pregunta": "¿La vida de quiénes dijo Dios que Salomón no había pedido?",
+   "explicacion": "Dios valoró también lo que no pidió.",
+   "verificar": [
+    {
+     "ref": "3:11",
+     "contiene": [
+      "ni pediste la vida de tus enemigos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "de sus enemigos",
+    "sus enemigos",
+    "enemigos",
+    "los enemigos",
+    "de los enemigos"
+   ],
+   "mostrar": "De sus enemigos"
+  },
+  {
+   "id": "1R03-D11",
+   "dif": "dificil",
+   "ref": "1 R 3:12",
+   "pregunta": "¿Qué dijo Dios a Salomón al compararlo con los de antes y los de después?",
+   "explicacion": "Se refería al corazón que le había dado.",
+   "verificar": [
+    {
+     "ref": "3:12",
+     "contiene": [
+      "no ha habido antes de ti otro como tú"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que no habría otro como él",
+    "Que sería igual que su padre",
+    "Que uno mayor vendría después",
+    "Que Moisés fue mayor que él"
+   ]
+  },
+  {
+   "id": "1R03-D12",
+   "dif": "dificil",
+   "ref": "1 R 3:15",
+   "pregunta": "¿Delante de qué se presentó Salomón al volver a Jerusalén?",
+   "explicacion": "Allí sacrificó holocaustos.",
+   "verificar": [
+    {
+     "ref": "3:15",
+     "contiene": [
+      "se presentó delante del arca del pacto de Jehová"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "arca del pacto",
+    "el arca del pacto",
+    "del arca del pacto",
+    "delante del arca del pacto",
+    "arca",
+    "el arca",
+    "del arca",
+    "delante del arca",
+    "arca del pacto de jehova",
+    "el arca del pacto de jehova",
+    "del arca del pacto de jehova",
+    "delante del arca del pacto de jehova",
+    "el arca de jehova",
+    "arca de jehova"
+   ],
+   "mostrar": "Del arca del pacto"
+  },
+  {
+   "id": "1R03-D13",
+   "dif": "dificil",
+   "ref": "1 R 3:15",
+   "pregunta": "Además de holocaustos, ¿qué sacrificios ofreció Salomón en Jerusalén?",
+   "explicacion": "Fue antes de sentar a la mesa a sus siervos.",
+   "verificar": [
+    {
+     "ref": "3:15",
+     "contiene": [
+      "sacrificó holocaustos y ofreció sacrificios de paz"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "de paz",
+    "sacrificios de paz",
+    "paz",
+    "los de paz"
+   ],
+   "mostrar": "De paz"
+  },
+  {
+   "id": "1R03-D14",
+   "dif": "dificil",
+   "ref": "1 R 3:18",
+   "pregunta": "De las dos mujeres que acudieron a Salomón, ¿cuándo dio a luz la segunda?",
+   "explicacion": "No había nadie de fuera con ellas.",
+   "verificar": [
+    {
+     "ref": "3:18",
+     "contiene": [
+      "al tercer día después de dar yo a luz, que ésta dio a luz también"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al tercer día de dar a luz la primera",
+    "Al séptimo día de dar a luz la primera",
+    "Un mes después de dar a luz la primera",
+    "La misma noche que dio a luz la primera"
+   ]
+  },
+  {
+   "id": "1R03-D15",
+   "dif": "dificil",
+   "ref": "1 R 3:20",
+   "pregunta": "Según la mujer que habló primero ante el rey, ¿en qué momento cambió la otra a los niños?",
+   "explicacion": "Acusó a la otra de ponerle al lado el niño muerto.",
+   "verificar": [
+    {
+     "ref": "3:20",
+     "contiene": [
+      "se levantó a medianoche y tomó a mi hijo de junto a mí"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "a medianoche",
+    "medianoche",
+    "a la medianoche",
+    "a media noche",
+    "media noche",
+    "la medianoche"
+   ],
+   "mostrar": "A medianoche"
+  },
+  {
+   "id": "1R03-D16",
+   "dif": "dificil",
+   "ref": "1 R 3:20",
+   "pregunta": "¿Qué hacía la mujer que habló primero mientras, según ella, le quitaban a su hijo?",
+   "explicacion": "Por eso no se dio cuenta hasta más tarde.",
+   "verificar": [
+    {
+     "ref": "3:20",
+     "contiene": [
+      "estando yo tu sierva durmiendo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Dormía",
+    "Oraba",
+    "Cocinaba",
+    "Lloraba"
+   ]
+  },
+  {
+   "id": "1R03-D17",
+   "dif": "dificil",
+   "ref": "1 R 3:21",
+   "pregunta": "¿Para qué se levantó de madrugada la mujer que habló primero ante el rey?",
+   "explicacion": "Entonces encontró muerto al niño que tenía al lado.",
+   "verificar": [
+    {
+     "ref": "3:21",
+     "contiene": [
+      "me levanté de madrugada para dar el pecho a mi hijo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para dar el pecho a su hijo",
+    "Para sacar agua del pozo",
+    "Para amasar el pan",
+    "Para presentarse ante el rey"
+   ]
+  },
+  {
+   "id": "1R03-D18",
+   "dif": "dificil",
+   "ref": "1 R 3:26",
+   "pregunta": "¿Qué se le conmovió a la madre del niño vivo al oír la orden del rey?",
+   "explicacion": "Por eso rogó enseguida por él.",
+   "verificar": [
+    {
+     "ref": "3:26",
+     "contiene": [
+      "sus entrañas se le conmovieron por su hijo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "las entranas",
+    "entranas",
+    "sus entranas"
+   ],
+   "mostrar": "Las entrañas"
+  },
+  {
+   "id": "1R03-D19",
+   "dif": "dificil",
+   "ref": "1 R 3:26",
+   "pregunta": "¿Para quién quería el niño vivo la mujer que no era su madre, tras la orden del rey?",
+   "explicacion": "Aceptó sin más lo que el rey había mandado.",
+   "verificar": [
+    {
+     "ref": "3:26",
+     "contiene": [
+      "Mas la otra dijo: Ni a mí ni a ti"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para ninguna de las dos",
+    "Para ella sola",
+    "Para la verdadera madre",
+    "Para el propio rey"
+   ]
+  },
+  {
+   "id": "1R03-D20",
+   "dif": "dificil",
+   "ref": "1 R 3:28",
+   "pregunta": "¿Qué sintió todo Israel hacia el rey al oír su juicio sobre el niño?",
+   "explicacion": "La noticia llegó a todo el pueblo.",
+   "verificar": [
+    {
+     "ref": "3:28",
+     "contiene": [
+      "y temieron al rey"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Temor",
+    "Envidia",
+    "Enojo",
+    "Lástima"
+   ]
+  }
+ ]
+}
