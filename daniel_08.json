@@ -1,0 +1,833 @@
+{
+ "libro": "Daniel",
+ "nivel": "Daniel 8",
+ "titulo": "La visión del carnero y el macho cabrío",
+ "capitulos": [
+  8
+ ],
+ "preguntas": [
+  {
+   "id": "DN08-F01",
+   "dif": "facil",
+   "ref": "Dn 8:2",
+   "pregunta": "¿En qué capital estaba Daniel en la visión del carnero y el macho cabrío (Daniel 8)?",
+   "explicacion": "Se vio allí junto a un río.",
+   "verificar": [
+    {
+     "ref": "8:2",
+     "contiene": [
+      "yo estaba en Susa, que es la capital del reino"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "susa",
+    "en susa"
+   ],
+   "mostrar": "Susa"
+  },
+  {
+   "id": "DN08-F02",
+   "dif": "facil",
+   "ref": "Dn 8:3",
+   "pregunta": "En la visión del carnero y el macho cabrío (Daniel 8), ¿cuántos cuernos tenía el carnero?",
+   "explicacion": "El carnero estaba delante del río.",
+   "verificar": [
+    {
+     "ref": "8:3",
+     "contiene": [
+      "un carnero que estaba delante del río, y tenía dos cuernos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "dos",
+    "2",
+    "dos cuernos",
+    "2 cuernos"
+   ],
+   "mostrar": "Dos"
+  },
+  {
+   "id": "DN08-F03",
+   "dif": "facil",
+   "ref": "Dn 8:5",
+   "pregunta": "En la visión del carnero y el macho cabrío (Daniel 8), ¿cómo venía el macho cabrío sobre la faz de toda la tierra?",
+   "explicacion": "Apareció mientras Daniel consideraba lo del carnero.",
+   "verificar": [
+    {
+     "ref": "8:5",
+     "contiene": [
+      "un macho cabrío venía del lado del poniente sobre la faz de toda la tierra, sin tocar tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sin tocar tierra",
+    "Sin hacer ruido",
+    "Sin mirar atrás",
+    "Sin alzar la cabeza"
+   ]
+  },
+  {
+   "id": "DN08-F04",
+   "dif": "facil",
+   "ref": "Dn 8:5",
+   "pregunta": "En la visión del carnero y el macho cabrío (Daniel 8), ¿dónde tenía el macho cabrío su cuerno notable?",
+   "explicacion": "El macho cabrío corrió después contra el carnero.",
+   "verificar": [
+    {
+     "ref": "8:5",
+     "contiene": [
+      "aquel macho cabrío tenía un cuerno notable entre sus ojos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Entre sus ojos",
+    "Sobre su espalda",
+    "Detrás de su oreja",
+    "Junto a su boca"
+   ]
+  },
+  {
+   "id": "DN08-F05",
+   "dif": "facil",
+   "ref": "Dn 8:7",
+   "pregunta": "En la visión del carnero y el macho cabrío (Daniel 8), ¿qué le quebró el macho cabrío al carnero?",
+   "explicacion": "Después lo derribó y lo pisoteó.",
+   "verificar": [
+    {
+     "ref": "8:7",
+     "contiene": [
+      "se levantó contra él y lo hirió, y le quebró sus dos cuernos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los cuernos",
+    "Las patas",
+    "Los dientes",
+    "Las costillas"
+   ]
+  },
+  {
+   "id": "DN08-F06",
+   "dif": "facil",
+   "ref": "Dn 8:8",
+   "pregunta": "En la visión del carnero y el macho cabrío (Daniel 8), ¿cuántos cuernos notables salieron en lugar del gran cuerno del macho cabrío?",
+   "explicacion": "Salieron hacia los vientos del cielo.",
+   "verificar": [
+    {
+     "ref": "8:8",
+     "contiene": [
+      "aquel gran cuerno fue quebrado, y en su lugar salieron otros cuatro cuernos notables"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cuatro",
+    "4",
+    "cuatro cuernos",
+    "4 cuernos",
+    "otros cuatro"
+   ],
+   "mostrar": "Cuatro"
+  },
+  {
+   "id": "DN08-F07",
+   "dif": "facil",
+   "ref": "Dn 8:9",
+   "pregunta": "En la visión del carnero y el macho cabrío (Daniel 8), ¿hacia dónde creció mucho el cuerno pequeño, además de al sur y al oriente?",
+   "explicacion": "Después se engrandeció aún más.",
+   "verificar": [
+    {
+     "ref": "8:9",
+     "contiene": [
+      "salió un cuerno pequeño, que creció mucho al sur, y al oriente, y hacia la tierra gloriosa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hacia la tierra gloriosa",
+    "Hacia la tierra de Egipto",
+    "Hacia las islas del mar",
+    "Hacia los montes del norte"
+   ]
+  },
+  {
+   "id": "DN08-F08",
+   "dif": "facil",
+   "ref": "Dn 8:11",
+   "pregunta": "En la visión del carnero y el macho cabrío (Daniel 8), ¿qué fue quitado por el cuerno pequeño?",
+   "explicacion": "También el lugar del santuario fue echado por tierra.",
+   "verificar": [
+    {
+     "ref": "8:11",
+     "contiene": [
+      "por él fue quitado el continuo sacrificio"
+     ]
+    },
+    {
+     "ref": "8:9",
+     "contiene": [
+      "salió un cuerno pequeño"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El continuo sacrificio",
+    "El arca del pacto",
+    "El velo del templo",
+    "El candelero de oro"
+   ]
+  },
+  {
+   "id": "DN08-F09",
+   "dif": "facil",
+   "ref": "Dn 8:14",
+   "pregunta": "En la visión del carnero y el macho cabrío (Daniel 8), ¿qué pasará con el santuario después de las tardes y mañanas anunciadas?",
+   "explicacion": "Lo dice la respuesta que oyó Daniel.",
+   "verificar": [
+    {
+     "ref": "8:14",
+     "contiene": [
+      "tardes y mañanas; luego el santuario será purificado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Será purificado",
+    "Será agrandado",
+    "Será cerrado",
+    "Será trasladado"
+   ]
+  },
+  {
+   "id": "DN08-F10",
+   "dif": "facil",
+   "ref": "Dn 8:15",
+   "pregunta": "Mientras Daniel procuraba comprender la visión del carnero y el macho cabrío (Daniel 8), ¿qué apariencia tenía el que se puso delante de él?",
+   "explicacion": "Daniel estaba considerando lo que había visto.",
+   "verificar": [
+    {
+     "ref": "8:15",
+     "contiene": [
+      "se puso delante de mí uno con apariencia de hombre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De hombre",
+    "De león",
+    "De águila",
+    "De cordero"
+   ]
+  },
+  {
+   "id": "DN08-F11",
+   "dif": "facil",
+   "ref": "Dn 8:16",
+   "pregunta": "¿A quién mandó una voz que enseñara a Daniel la visión del carnero y el macho cabrío (Daniel 8)?",
+   "explicacion": "La voz se oyó entre las riberas del río.",
+   "verificar": [
+    {
+     "ref": "8:16",
+     "contiene": [
+      "Gabriel, enseña a éste la visión"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "gabriel",
+    "a gabriel",
+    "el angel gabriel",
+    "al angel gabriel"
+   ],
+   "mostrar": "A Gabriel"
+  },
+  {
+   "id": "DN08-F12",
+   "dif": "facil",
+   "ref": "Dn 8:17",
+   "pregunta": "En Daniel 8, ¿qué hizo Daniel, asombrado, cuando se le acercó el que iba a enseñarle la visión del carnero y el macho cabrío?",
+   "explicacion": "Su venida lo asombró.",
+   "verificar": [
+    {
+     "ref": "8:17",
+     "contiene": [
+      "con su venida me asombré, y me postré sobre mi rostro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se postró sobre su rostro",
+    "Se cubrió los ojos",
+    "Huyó a la ciudad",
+    "Rasgó sus vestidos"
+   ]
+  },
+  {
+   "id": "DN08-F13",
+   "dif": "facil",
+   "ref": "Dn 8:17",
+   "pregunta": "Según le fue dicho a Daniel, ¿para qué tiempo es la visión del carnero y el macho cabrío (Daniel 8)?",
+   "explicacion": "Se le pidió que entendiera.",
+   "verificar": [
+    {
+     "ref": "8:17",
+     "contiene": [
+      "Entiende, hijo de hombre, porque la visión es para el tiempo del fin"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para el tiempo del fin",
+    "Para el tiempo de la siega",
+    "Para el año siguiente",
+    "Para el primer mes"
+   ]
+  },
+  {
+   "id": "DN08-F14",
+   "dif": "facil",
+   "ref": "Dn 8:20",
+   "pregunta": "Según la explicación dada a Daniel, ¿qué reyes son los del carnero que vio en Daniel 8?",
+   "explicacion": "Lo dice el que le enseña la visión.",
+   "verificar": [
+    {
+     "ref": "8:20",
+     "contiene": [
+      "En cuanto al carnero que viste, que tenía dos cuernos, éstos son los reyes de Media y de Persia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los reyes de Media y de Persia",
+    "Los reyes de Asiria y de Babilonia",
+    "Los reyes de Egipto y de Etiopía",
+    "Los reyes de Tiro y de Sidón"
+   ]
+  },
+  {
+   "id": "DN08-F15",
+   "dif": "facil",
+   "ref": "Dn 8:21",
+   "pregunta": "Según la explicación dada a Daniel, ¿de dónde es rey el macho cabrío de Daniel 8?",
+   "explicacion": "Lo dice el que le enseña la visión.",
+   "verificar": [
+    {
+     "ref": "8:21",
+     "contiene": [
+      "El macho cabrío es el rey de Grecia"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "grecia",
+    "de grecia"
+   ],
+   "mostrar": "De Grecia"
+  },
+  {
+   "id": "DN08-F16",
+   "dif": "facil",
+   "ref": "Dn 8:26",
+   "pregunta": "¿Qué se le mandó a Daniel hacer con la visión del carnero y el macho cabrío (Daniel 8)?",
+   "explicacion": "Se le dijo que era para muchos días.",
+   "verificar": [
+    {
+     "ref": "8:26",
+     "contiene": [
+      "y tú guarda la visión, porque es para muchos días"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Guardarla",
+    "Leerla al pueblo",
+    "Contarla al rey",
+    "Grabarla en piedra"
+   ]
+  },
+  {
+   "id": "DN08-F17",
+   "dif": "facil",
+   "ref": "Dn 8:27",
+   "pregunta": "Daniel quedó quebrantado tras la visión del carnero y el macho cabrío (Daniel 8). ¿Cómo estuvo además algunos días, hasta que convaleció?",
+   "explicacion": "Estaba espantado a causa de la visión.",
+   "verificar": [
+    {
+     "ref": "8:27",
+     "contiene": [
+      "yo Daniel quedé quebrantado, y estuve enfermo algunos días"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "enfermo",
+    "estuvo enfermo",
+    "quebrantado",
+    "quebrantado y enfermo"
+   ],
+   "mostrar": "Enfermo"
+  },
+  {
+   "id": "DN08-D01",
+   "dif": "dificil",
+   "ref": "Dn 8:1",
+   "pregunta": "¿En qué año del reinado de Belsasar tuvo Daniel la visión del carnero y el macho cabrío (Daniel 8)?",
+   "explicacion": "Ya había tenido otra visión antes.",
+   "verificar": [
+    {
+     "ref": "8:1",
+     "contiene": [
+      "En el año tercero del reinado del rey Belsasar me apareció una visión"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tercero",
+    "el tercero",
+    "en el tercero",
+    "tercer",
+    "tercer ano",
+    "el tercer ano",
+    "en el tercer ano",
+    "ano tercero",
+    "el ano tercero",
+    "en el ano tercero",
+    "3",
+    "ano 3",
+    "el 3",
+    "tres"
+   ],
+   "mostrar": "En el año tercero"
+  },
+  {
+   "id": "DN08-D02",
+   "dif": "dificil",
+   "ref": "Dn 8:2",
+   "pregunta": "¿En qué provincia estaba la capital donde se vio Daniel en la visión del carnero y el macho cabrío (Daniel 8)?",
+   "explicacion": "Era la capital del reino.",
+   "verificar": [
+    {
+     "ref": "8:2",
+     "contiene": [
+      "la capital del reino en la provincia de Elam"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "elam",
+    "en elam",
+    "de elam",
+    "provincia de elam",
+    "la provincia de elam",
+    "en la provincia de elam"
+   ],
+   "mostrar": "Elam"
+  },
+  {
+   "id": "DN08-D03",
+   "dif": "dificil",
+   "ref": "Dn 8:2",
+   "pregunta": "¿Junto a qué río estaba Daniel en la visión del carnero y el macho cabrío (Daniel 8)?",
+   "explicacion": "Delante del río vio al carnero.",
+   "verificar": [
+    {
+     "ref": "8:2",
+     "contiene": [
+      "estando junto al río Ulai"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ulai",
+    "el ulai",
+    "rio ulai",
+    "el rio ulai",
+    "al ulai",
+    "al rio ulai",
+    "junto al ulai",
+    "junto al rio ulai"
+   ],
+   "mostrar": "El río Ulai"
+  },
+  {
+   "id": "DN08-D04",
+   "dif": "dificil",
+   "ref": "Dn 8:5",
+   "pregunta": "En la visión del carnero y el macho cabrío (Daniel 8), ¿de qué lado venía el macho cabrío?",
+   "explicacion": "Venía sobre la faz de toda la tierra.",
+   "verificar": [
+    {
+     "ref": "8:5",
+     "contiene": [
+      "un macho cabrío venía del lado del poniente"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Del poniente",
+    "Del oriente",
+    "Del norte",
+    "Del sur"
+   ]
+  },
+  {
+   "id": "DN08-D05",
+   "dif": "dificil",
+   "ref": "Dn 8:6",
+   "pregunta": "En la visión del carnero y el macho cabrío (Daniel 8), ¿con qué corrió el macho cabrío contra el carnero?",
+   "explicacion": "El carnero estaba en la ribera del río.",
+   "verificar": [
+    {
+     "ref": "8:6",
+     "contiene": [
+      "corrió contra él con la furia de su fuerza"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con la furia de su fuerza",
+    "Con la rapidez de un águila",
+    "Con el estruendo de un ejército",
+    "Con el rugido de un león"
+   ]
+  },
+  {
+   "id": "DN08-D06",
+   "dif": "dificil",
+   "ref": "Dn 8:8",
+   "pregunta": "En la visión del carnero y el macho cabrío (Daniel 8), ¿cuándo fue quebrado el gran cuerno del macho cabrío?",
+   "explicacion": "El macho cabrío se había engrandecido sobremanera.",
+   "verificar": [
+    {
+     "ref": "8:8",
+     "contiene": [
+      "estando en su mayor fuerza, aquel gran cuerno fue quebrado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cuando estaba en su mayor fuerza",
+    "Cuando corría contra el carnero",
+    "Cuando cruzaba el río",
+    "Cuando volvía a su tierra"
+   ]
+  },
+  {
+   "id": "DN08-D07",
+   "dif": "dificil",
+   "ref": "Dn 8:10",
+   "pregunta": "En la visión del carnero y el macho cabrío (Daniel 8), ¿de qué echó por tierra una parte el cuerno pequeño, además de parte del ejército del cielo?",
+   "explicacion": "Después las pisoteó.",
+   "verificar": [
+    {
+     "ref": "8:10",
+     "contiene": [
+      "parte del ejército y de las estrellas echó por tierra"
+     ]
+    },
+    {
+     "ref": "8:9",
+     "contiene": [
+      "salió un cuerno pequeño"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "estrellas",
+    "las estrellas",
+    "de las estrellas",
+    "de estrellas"
+   ],
+   "mostrar": "De las estrellas"
+  },
+  {
+   "id": "DN08-D08",
+   "dif": "dificil",
+   "ref": "Dn 8:11",
+   "pregunta": "En la visión del carnero y el macho cabrío (Daniel 8), ¿contra quién se engrandeció el cuerno pequeño?",
+   "explicacion": "Antes se había engrandecido hasta el ejército del cielo.",
+   "verificar": [
+    {
+     "ref": "8:11",
+     "contiene": [
+      "Aun se engrandeció contra el príncipe de los ejércitos"
+     ]
+    },
+    {
+     "ref": "8:9",
+     "contiene": [
+      "salió un cuerno pequeño"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Contra el príncipe de los ejércitos",
+    "Contra el capitán de la guardia",
+    "Contra el sumo sacerdote",
+    "Contra el rey de Babilonia"
+   ]
+  },
+  {
+   "id": "DN08-D09",
+   "dif": "dificil",
+   "ref": "Dn 8:13",
+   "pregunta": "¿Quién preguntó hasta cuándo duraría la visión del carnero y el macho cabrío (Daniel 8)?",
+   "explicacion": "Se lo preguntó a otro que hablaba.",
+   "verificar": [
+    {
+     "ref": "8:13",
+     "contiene": [
+      "otro de los santos preguntó a aquel que hablaba: ¿Hasta cuándo durará la visión"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Uno de los santos",
+    "El propio Daniel",
+    "Un siervo del rey",
+    "Uno de los sabios"
+   ]
+  },
+  {
+   "id": "DN08-D10",
+   "dif": "dificil",
+   "ref": "Dn 8:14",
+   "pregunta": "Cuando se preguntó hasta cuándo duraría la visión del carnero y el macho cabrío (Daniel 8), ¿cuántas tardes y mañanas se dieron como respuesta?",
+   "explicacion": "Más adelante se dice que esta visión es verdadera.",
+   "verificar": [
+    {
+     "ref": "8:14",
+     "contiene": [
+      "Hasta dos mil trescientas tardes y mañanas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Dos mil trescientas",
+    "Mil cuatrocientas",
+    "Tres mil seiscientas",
+    "Siete mil setecientas"
+   ]
+  },
+  {
+   "id": "DN08-D11",
+   "dif": "dificil",
+   "ref": "Dn 8:17",
+   "pregunta": "¿Cómo llamó a Daniel el que vino a enseñarle la visión del carnero y el macho cabrío (Daniel 8)?",
+   "explicacion": "Se lo dijo al pedirle que entendiera.",
+   "verificar": [
+    {
+     "ref": "8:17",
+     "contiene": [
+      "Pero él me dijo: Entiende, hijo de hombre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hijo de hombre",
+    "Varón de Judá",
+    "Siervo del Altísimo",
+    "Varón muy amado"
+   ]
+  },
+  {
+   "id": "DN08-D12",
+   "dif": "dificil",
+   "ref": "Dn 8:18",
+   "pregunta": "¿Qué le pasó a Daniel mientras le hablaba el que le enseñaba la visión del carnero y el macho cabrío (Daniel 8)?",
+   "explicacion": "El que le hablaba lo tocó y lo hizo estar en pie.",
+   "verificar": [
+    {
+     "ref": "8:18",
+     "contiene": [
+      "Mientras él hablaba conmigo, caí dormido en tierra sobre mi rostro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cayó dormido en tierra",
+    "Quedó ciego por un rato",
+    "Comenzó a llorar",
+    "Perdió el habla"
+   ]
+  },
+  {
+   "id": "DN08-D13",
+   "dif": "dificil",
+   "ref": "Dn 8:21",
+   "pregunta": "Según la explicación dada a Daniel, ¿qué es el cuerno grande del macho cabrío de Daniel 8?",
+   "explicacion": "Es el cuerno que después fue quebrado.",
+   "verificar": [
+    {
+     "ref": "8:21",
+     "contiene": [
+      "el cuerno grande que tenía entre sus ojos es el rey primero"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El rey primero",
+    "El rey segundo",
+    "El rey último",
+    "El hijo del rey"
+   ]
+  },
+  {
+   "id": "DN08-D14",
+   "dif": "dificil",
+   "ref": "Dn 8:22",
+   "pregunta": "Según la explicación dada a Daniel, ¿qué significan los cuernos que salieron en lugar del cuerno quebrado del macho cabrío (Daniel 8)?",
+   "explicacion": "No tendrán la fuerza del cuerno quebrado.",
+   "verificar": [
+    {
+     "ref": "8:22",
+     "contiene": [
+      "significa que cuatro reinos se levantarán de esa nación"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Reinos que se levantarán de esa nación",
+    "Ciudades que se rendirán a esa nación",
+    "Años que durará esa nación",
+    "Dioses que adorará esa nación"
+   ]
+  },
+  {
+   "id": "DN08-D15",
+   "dif": "dificil",
+   "ref": "Dn 8:23",
+   "pregunta": "Según la explicación de la visión del carnero y el macho cabrío (Daniel 8), ¿en qué será entendido el rey altivo de rostro?",
+   "explicacion": "Se levantará cuando los transgresores lleguen al colmo.",
+   "verificar": [
+    {
+     "ref": "8:23",
+     "contiene": [
+      "se levantará un rey altivo de rostro y entendido en enigmas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En enigmas",
+    "En sueños",
+    "En leyes",
+    "En batallas"
+   ]
+  },
+  {
+   "id": "DN08-D16",
+   "dif": "dificil",
+   "ref": "Dn 8:25",
+   "pregunta": "Según la explicación de la visión del carnero y el macho cabrío (Daniel 8), ¿qué hará prosperar en su mano el rey altivo de rostro con su sagacidad?",
+   "explicacion": "Destruirá a muchos sin aviso.",
+   "verificar": [
+    {
+     "ref": "8:25",
+     "contiene": [
+      "Con su sagacidad hará prosperar el engaño en su mano"
+     ]
+    },
+    {
+     "ref": "8:23",
+     "contiene": [
+      "un rey altivo de rostro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El engaño",
+    "El comercio",
+    "La siembra",
+    "La justicia"
+   ]
+  },
+  {
+   "id": "DN08-D17",
+   "dif": "dificil",
+   "ref": "Dn 8:25",
+   "pregunta": "Según la explicación de la visión del carnero y el macho cabrío (Daniel 8), ¿cómo será quebrantado el rey altivo de rostro?",
+   "explicacion": "Antes se levantará contra el Príncipe de los príncipes.",
+   "verificar": [
+    {
+     "ref": "8:25",
+     "contiene": [
+      "será quebrantado, aunque no por mano humana"
+     ]
+    },
+    {
+     "ref": "8:23",
+     "contiene": [
+      "un rey altivo de rostro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No por mano humana",
+    "Por mano de sus siervos",
+    "Por mano de otro rey",
+    "Por su propia mano"
+   ]
+  },
+  {
+   "id": "DN08-D18",
+   "dif": "dificil",
+   "ref": "Dn 8:27",
+   "pregunta": "Después de la visión del carnero y el macho cabrío (Daniel 8), ¿qué atendió Daniel más tarde, aunque seguía espantado?",
+   "explicacion": "Seguía sin entender la visión.",
+   "verificar": [
+    {
+     "ref": "8:27",
+     "contiene": [
+      "cuando convalecí, atendí los negocios del rey"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los negocios del rey",
+    "Los rebaños del rey",
+    "Los pobres de la ciudad",
+    "Los muros de la ciudad"
+   ]
+  }
+ ]
+}
