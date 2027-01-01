@@ -1,0 +1,662 @@
+{
+ "libro": "Habacuc",
+ "nivel": "Habacuc 1",
+ "titulo": "¿Hasta cuándo, oh Jehová?",
+ "capitulos": [
+  1
+ ],
+ "preguntas": [
+  {
+   "id": "HAB01-F01",
+   "dif": "facil",
+   "ref": "Hab 1:2",
+   "pregunta": "¿Qué reclama Habacuc a Jehová al comenzar su libro?",
+   "explicacion": "Le pregunta hasta cuándo será así.",
+   "verificar": [
+    {
+     "ref": "1:2",
+     "contiene": [
+      "clamaré, y no oirás"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que clama y no es oído",
+    "Que ayuna y no es visto",
+    "Que siembra y no cosecha",
+    "Que pelea y no vence"
+   ]
+  },
+  {
+   "id": "HAB01-F02",
+   "dif": "facil",
+   "ref": "Hab 1:2",
+   "pregunta": "En Habacuc 1, ¿a causa de qué da voces el profeta a Jehová?",
+   "explicacion": "Se lamenta de que Jehová no salva.",
+   "verificar": [
+    {
+     "ref": "1:2",
+     "contiene": [
+      "daré voces a ti a causa de la violencia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De la violencia",
+    "De la sequía",
+    "De la enfermedad",
+    "De la pobreza"
+   ]
+  },
+  {
+   "id": "HAB01-F03",
+   "dif": "facil",
+   "ref": "Hab 1:4",
+   "pregunta": "Según se lamenta Habacuc, ¿qué es debilitada?",
+   "explicacion": "Tampoco el juicio sale según la verdad.",
+   "verificar": [
+    {
+     "ref": "1:4",
+     "contiene": [
+      "la ley es debilitada"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "la ley",
+    "ley"
+   ],
+   "mostrar": "La ley"
+  },
+  {
+   "id": "HAB01-F04",
+   "dif": "facil",
+   "ref": "Hab 1:4",
+   "pregunta": "En Habacuc 1, ¿a quién asedia el impío?",
+   "explicacion": "El profeta se lo expone a Jehová.",
+   "verificar": [
+    {
+     "ref": "1:4",
+     "contiene": [
+      "el impío asedia al justo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al justo",
+    "Al extranjero",
+    "Al huérfano",
+    "Al levita"
+   ]
+  },
+  {
+   "id": "HAB01-F05",
+   "dif": "facil",
+   "ref": "Hab 1:5",
+   "pregunta": "En Habacuc, Jehová anuncia una obra que hará en aquellos días. ¿Qué pasará cuando la cuenten?",
+   "explicacion": "Jehová los llama a asombrarse.",
+   "verificar": [
+    {
+     "ref": "1:5",
+     "contiene": [
+      "aun cuando se os contare, no la creeréis"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No la creerán",
+    "La olvidarán pronto",
+    "La escribirán en un libro",
+    "La cantarán en el templo"
+   ]
+  },
+  {
+   "id": "HAB01-F06",
+   "dif": "facil",
+   "ref": "Hab 1:6",
+   "pregunta": "En Habacuc, ¿a qué pueblo dice Jehová que él levanta?",
+   "explicacion": "Lo describe como nación cruel y presurosa.",
+   "verificar": [
+    {
+     "ref": "1:6",
+     "contiene": [
+      "yo levanto a los caldeos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los caldeos",
+    "A los asirios",
+    "A los egipcios",
+    "A los filisteos"
+   ]
+  },
+  {
+   "id": "HAB01-F07",
+   "dif": "facil",
+   "ref": "Hab 1:8",
+   "pregunta": "En Habacuc, Jehová describe los caballos de la nación que levanta. ¿Más ligeros que qué animales serán?",
+   "explicacion": "Así destaca lo rápidos que son.",
+   "verificar": [
+    {
+     "ref": "1:8",
+     "contiene": [
+      "Sus caballos serán más ligeros que leopardos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "leopardos",
+    "los leopardos",
+    "que leopardos",
+    "que los leopardos",
+    "leopardo"
+   ],
+   "mostrar": "Leopardos"
+  },
+  {
+   "id": "HAB01-F08",
+   "dif": "facil",
+   "ref": "Hab 1:8",
+   "pregunta": "En Habacuc, ¿más feroces que qué animales serán los caballos de la nación que Jehová levanta?",
+   "explicacion": "Son los caballos de una nación cruel.",
+   "verificar": [
+    {
+     "ref": "1:8",
+     "contiene": [
+      "más feroces que lobos nocturnos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "lobos nocturnos",
+    "lobos",
+    "los lobos",
+    "los lobos nocturnos",
+    "que lobos nocturnos",
+    "que los lobos nocturnos",
+    "que lobos",
+    "que los lobos",
+    "lobo"
+   ],
+   "mostrar": "Lobos nocturnos"
+  },
+  {
+   "id": "HAB01-F09",
+   "dif": "facil",
+   "ref": "Hab 1:8",
+   "pregunta": "En Habacuc, ¿como qué aves volarán los jinetes de la nación que Jehová levanta?",
+   "explicacion": "Son aves que se apresuran a devorar.",
+   "verificar": [
+    {
+     "ref": "1:8",
+     "contiene": [
+      "volarán como águilas que se apresuran a devorar"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "aguilas",
+    "como aguilas",
+    "las aguilas",
+    "como las aguilas",
+    "aguila"
+   ],
+   "mostrar": "Águilas"
+  },
+  {
+   "id": "HAB01-F10",
+   "dif": "facil",
+   "ref": "Hab 1:9",
+   "pregunta": "En Habacuc, ¿como qué recogerá cautivos la nación que Jehová levanta?",
+   "explicacion": "Toda ella vendrá a la presa.",
+   "verificar": [
+    {
+     "ref": "1:9",
+     "contiene": [
+      "recogerá cautivos como arena"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "arena",
+    "como arena",
+    "la arena",
+    "como la arena"
+   ],
+   "mostrar": "Como arena"
+  },
+  {
+   "id": "HAB01-F11",
+   "dif": "facil",
+   "ref": "Hab 1:11",
+   "pregunta": "En Habacuc, ¿como qué pasará la nación que Jehová levanta?",
+   "explicacion": "Lo hará después de tomar las fortalezas.",
+   "verificar": [
+    {
+     "ref": "1:11",
+     "contiene": [
+      "Luego pasará como el huracán"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como el huracán",
+    "Como el humo",
+    "Como la sombra",
+    "Como el rocío"
+   ]
+  },
+  {
+   "id": "HAB01-F12",
+   "dif": "facil",
+   "ref": "Hab 1:13",
+   "pregunta": "En Habacuc 1, ¿de qué dice el profeta que es Jehová muy limpio, para ver el mal?",
+   "explicacion": "Añade que no puede ver el agravio.",
+   "verificar": [
+    {
+     "ref": "1:13",
+     "contiene": [
+      "Muy limpio eres de ojos para ver el mal"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "de ojos",
+    "ojos",
+    "los ojos",
+    "de los ojos"
+   ],
+   "mostrar": "De ojos"
+  },
+  {
+   "id": "HAB01-F13",
+   "dif": "facil",
+   "ref": "Hab 1:13",
+   "pregunta": "Según se lamenta Habacuc, ¿qué hace Jehová mientras el impío destruye?",
+   "explicacion": "El profeta le pregunta por qué.",
+   "verificar": [
+    {
+     "ref": "1:13",
+     "contiene": [
+      "callas cuando destruye el impío al más justo que él"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Calla",
+    "Duerme",
+    "Se aleja",
+    "Se ríe"
+   ]
+  },
+  {
+   "id": "HAB01-D01",
+   "dif": "dificil",
+   "ref": "Hab 1:3",
+   "pregunta": "En Habacuc 1, ¿qué dos cosas pregunta el profeta a Jehová por qué le hace ver?",
+   "explicacion": "Forma parte de sus primeras preguntas.",
+   "verificar": [
+    {
+     "ref": "1:3",
+     "contiene": [
+      "¿Por qué me haces ver iniquidad, y haces que vea molestia?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Iniquidad y molestia",
+    "Hambre y desnudez",
+    "Soberbia y engaño",
+    "Peste y espada"
+   ]
+  },
+  {
+   "id": "HAB01-D02",
+   "dif": "dificil",
+   "ref": "Hab 1:3",
+   "pregunta": "En Habacuc 1, ¿qué dos cosas dice el profeta que se levantan?",
+   "explicacion": "Lo dice al describir lo que tiene delante.",
+   "verificar": [
+    {
+     "ref": "1:3",
+     "contiene": [
+      "pleito y contienda se levantan"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Pleito y contienda",
+    "Viento y tempestad",
+    "Envidia y mentira",
+    "Humo y fuego"
+   ]
+  },
+  {
+   "id": "HAB01-D03",
+   "dif": "dificil",
+   "ref": "Hab 1:4",
+   "pregunta": "Según se lamenta Habacuc, ¿cómo sale la justicia?",
+   "explicacion": "La causa está en lo que hace el impío.",
+   "verificar": [
+    {
+     "ref": "1:4",
+     "contiene": [
+      "por eso sale torcida la justicia"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "torcida"
+   ],
+   "mostrar": "Torcida"
+  },
+  {
+   "id": "HAB01-D04",
+   "dif": "dificil",
+   "ref": "Hab 1:5",
+   "pregunta": "En Habacuc 1, ¿hacia dónde manda mirar Jehová para ver y asombrarse?",
+   "explicacion": "Va a hacer una obra en esos días.",
+   "verificar": [
+    {
+     "ref": "1:5",
+     "contiene": [
+      "Mirad entre las naciones, y ved, y asombraos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Entre las naciones",
+    "Entre las estrellas",
+    "Hacia los montes",
+    "Hacia el desierto"
+   ]
+  },
+  {
+   "id": "HAB01-D05",
+   "dif": "dificil",
+   "ref": "Hab 1:6",
+   "pregunta": "En Habacuc, ¿para qué camina por la anchura de la tierra la nación que Jehová levanta?",
+   "explicacion": "Jehová la llama cruel y presurosa.",
+   "verificar": [
+    {
+     "ref": "1:6",
+     "contiene": [
+      "camina por la anchura de la tierra para poseer las moradas ajenas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para poseer las moradas ajenas",
+    "Para vender sus mercancías",
+    "Para buscar pastos nuevos",
+    "Para reparar los caminos"
+   ]
+  },
+  {
+   "id": "HAB01-D06",
+   "dif": "dificil",
+   "ref": "Hab 1:8",
+   "pregunta": "En Habacuc, ¿de dónde vendrán los jinetes de la nación que Jehová levanta?",
+   "explicacion": "También se dice que se multiplicarán.",
+   "verificar": [
+    {
+     "ref": "1:8",
+     "contiene": [
+      "vendrán de lejos sus jinetes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De lejos",
+    "Del mar",
+    "De los montes",
+    "Del desierto"
+   ]
+  },
+  {
+   "id": "HAB01-D07",
+   "dif": "dificil",
+   "ref": "Hab 1:9",
+   "pregunta": "En Habacuc, ¿qué va delante de la nación que Jehová levanta?",
+   "explicacion": "Toda ella vendrá a la presa.",
+   "verificar": [
+    {
+     "ref": "1:9",
+     "contiene": [
+      "el terror va delante de ella"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "el terror",
+    "terror"
+   ],
+   "mostrar": "El terror"
+  },
+  {
+   "id": "HAB01-D08",
+   "dif": "dificil",
+   "ref": "Hab 1:10",
+   "pregunta": "En Habacuc, la nación que Jehová levanta hará burla de los príncipes. ¿A quiénes escarnecerá?",
+   "explicacion": "También se reirá de toda fortaleza.",
+   "verificar": [
+    {
+     "ref": "1:10",
+     "contiene": [
+      "Escarnecerá a los reyes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los reyes",
+    "A los sacerdotes",
+    "A los ancianos",
+    "A los profetas"
+   ]
+  },
+  {
+   "id": "HAB01-D09",
+   "dif": "dificil",
+   "ref": "Hab 1:10",
+   "pregunta": "En Habacuc, ¿qué levantará la nación anunciada por Jehová para tomar las fortalezas?",
+   "explicacion": "Además, se reirá de ellas.",
+   "verificar": [
+    {
+     "ref": "1:10",
+     "contiene": [
+      "se reirá de toda fortaleza, y levantará terraplén y la tomará"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Terraplén",
+    "Escalas",
+    "Torres",
+    "Puentes"
+   ]
+  },
+  {
+   "id": "HAB01-D10",
+   "dif": "dificil",
+   "ref": "Hab 1:11",
+   "pregunta": "En Habacuc, ¿a quién atribuirá su fuerza la nación que Jehová levanta?",
+   "explicacion": "El texto dice que con ello ofenderá.",
+   "verificar": [
+    {
+     "ref": "1:11",
+     "contiene": [
+      "ofenderá atribuyendo su fuerza a su dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A su dios",
+    "A su rey",
+    "A sus guerreros",
+    "A sus antepasados"
+   ]
+  },
+  {
+   "id": "HAB01-D11",
+   "dif": "dificil",
+   "ref": "Hab 1:12",
+   "pregunta": "En Habacuc 1, ¿con cuál de estos nombres se dirige el profeta a Jehová?",
+   "explicacion": "También lo llama Dios mío y Santo mío.",
+   "verificar": [
+    {
+     "ref": "1:12",
+     "contiene": [
+      "tú, oh Roca, lo fundaste para castigar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Roca",
+    "Escudo",
+    "Pastor",
+    "Lámpara"
+   ]
+  },
+  {
+   "id": "HAB01-D12",
+   "dif": "dificil",
+   "ref": "Hab 1:14",
+   "pregunta": "En Habacuc 1 se compara a los hombres con los peces del mar. ¿Con qué otros animales, que no tienen quien los gobierne?",
+   "explicacion": "El profeta se lo dice a Jehová.",
+   "verificar": [
+    {
+     "ref": "1:14",
+     "contiene": [
+      "como reptiles que no tienen quien los gobierne"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "reptiles",
+    "los reptiles",
+    "con reptiles",
+    "con los reptiles",
+    "como reptiles",
+    "reptil"
+   ],
+   "mostrar": "Reptiles"
+  },
+  {
+   "id": "HAB01-D13",
+   "dif": "dificil",
+   "ref": "Hab 1:15",
+   "pregunta": "En Habacuc 1 se habla de quien recoge a todos con red y mallas. ¿Con qué otro instrumento de pesca los sacará?",
+   "explicacion": "Después se alegrará y se regocijará.",
+   "verificar": [
+    {
+     "ref": "1:15",
+     "contiene": [
+      "Sacará a todos con anzuelo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "anzuelo",
+    "con anzuelo",
+    "el anzuelo",
+    "con el anzuelo",
+    "un anzuelo",
+    "con un anzuelo"
+   ],
+   "mostrar": "Anzuelo"
+  },
+  {
+   "id": "HAB01-D14",
+   "dif": "dificil",
+   "ref": "Hab 1:16",
+   "pregunta": "En Habacuc 1 se habla de quien recoge a todos con red y mallas. ¿Qué ofrecerá a sus mallas?",
+   "explicacion": "A la red le hará sacrificios.",
+   "verificar": [
+    {
+     "ref": "1:16",
+     "contiene": [
+      "ofrecerá sahumerios a sus mallas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sahumerios",
+    "Primicias",
+    "Libaciones",
+    "Coronas"
+   ]
+  },
+  {
+   "id": "HAB01-D15",
+   "dif": "dificil",
+   "ref": "Hab 1:16",
+   "pregunta": "En Habacuc 1, ¿qué engordó, gracias a la red y las mallas, quien recoge con ellas a todos?",
+   "explicacion": "También engrasó su comida.",
+   "verificar": [
+    {
+     "ref": "1:16",
+     "contiene": [
+      "con ellas engordó su porción"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su porción",
+    "Su ganado",
+    "Su heredad",
+    "Su ejército"
+   ]
+  },
+  {
+   "id": "HAB01-D16",
+   "dif": "dificil",
+   "ref": "Hab 1:17",
+   "pregunta": "Al final de Habacuc 1, ¿qué se pregunta si hará continuamente y sin piedad el que tiene la red?",
+   "explicacion": "Con esa pregunta se cierra el capítulo.",
+   "verificar": [
+    {
+     "ref": "1:17",
+     "contiene": [
+      "no tendrá piedad de aniquilar naciones continuamente"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Aniquilar naciones",
+    "Derribar altares",
+    "Vender cautivos",
+    "Quemar cosechas"
+   ]
+  }
+ ]
+}

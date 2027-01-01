@@ -1,0 +1,611 @@
+{
+ "libro": "Nahum",
+ "nivel": "Nahum 2",
+ "titulo": "El asalto a la ciudad",
+ "capitulos": [
+  2
+ ],
+ "preguntas": [
+  {
+   "id": "NAH02-F01",
+   "dif": "facil",
+   "ref": "Nah 2:1",
+   "pregunta": "En Nahúm 2, ¿quién se dice que subió «contra ti»?",
+   "explicacion": "Siguen varias órdenes para prepararse.",
+   "verificar": [
+    {
+     "ref": "2:1",
+     "contiene": [
+      "Subió destruidor contra ti"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un destruidor",
+    "Un mensajero",
+    "Un juez",
+    "Un falso profeta"
+   ]
+  },
+  {
+   "id": "NAH02-F02",
+   "dif": "facil",
+   "ref": "Nah 2:1",
+   "pregunta": "En Nahúm 2, ¿qué parte del cuerpo se manda ceñir?",
+   "explicacion": "Es una de las órdenes del primer versículo.",
+   "verificar": [
+    {
+     "ref": "2:1",
+     "contiene": [
+      "cíñete los lomos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "lomos",
+    "los lomos",
+    "tus lomos",
+    "sus lomos"
+   ],
+   "mostrar": "Los lomos"
+  },
+  {
+   "id": "NAH02-F03",
+   "dif": "facil",
+   "ref": "Nah 2:2",
+   "pregunta": "En Nahúm 2, ¿la gloria de quién restaurará Jehová «como la gloria de Israel»?",
+   "explicacion": "El versículo recuerda que hubo saqueadores.",
+   "verificar": [
+    {
+     "ref": "2:2",
+     "contiene": [
+      "Jehová restaurará la gloria de Jacob como la gloria de Israel"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jacob",
+    "de jacob",
+    "la de jacob",
+    "la gloria de jacob"
+   ],
+   "mostrar": "La de Jacob"
+  },
+  {
+   "id": "NAH02-F04",
+   "dif": "facil",
+   "ref": "Nah 2:3",
+   "pregunta": "En Nahúm 2, ¿de qué irán vestidos los varones del ejército?",
+   "explicacion": "Antes se describe el escudo de los valientes.",
+   "verificar": [
+    {
+     "ref": "2:3",
+     "contiene": [
+      "los varones de su ejército vestidos de grana"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De grana",
+    "De lino",
+    "De cuero",
+    "De pieles"
+   ]
+  },
+  {
+   "id": "NAH02-F05",
+   "dif": "facil",
+   "ref": "Nah 2:4",
+   "pregunta": "En Nahúm 2, ¿cómo será el aspecto de los carros?",
+   "explicacion": "Se describe mientras ruedan con estruendo.",
+   "verificar": [
+    {
+     "ref": "2:4",
+     "contiene": [
+      "su aspecto será como antorchas encendidas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como antorchas encendidas",
+    "Como nubes de tormenta",
+    "Como olas embravecidas",
+    "Como torres de bronce"
+   ]
+  },
+  {
+   "id": "NAH02-F06",
+   "dif": "facil",
+   "ref": "Nah 2:4",
+   "pregunta": "En Nahúm 2, ¿como qué correrán los carros?",
+   "explicacion": "El versículo describe también su estruendo y su aspecto.",
+   "verificar": [
+    {
+     "ref": "2:4",
+     "contiene": [
+      "correrán como relámpagos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como relámpagos",
+    "Como águilas",
+    "Como torrentes",
+    "Como ciervos"
+   ]
+  },
+  {
+   "id": "NAH02-F07",
+   "dif": "facil",
+   "ref": "Nah 2:6",
+   "pregunta": "En Nahúm 2, ¿qué puertas se abrirán?",
+   "explicacion": "Es un versículo muy breve.",
+   "verificar": [
+    {
+     "ref": "2:6",
+     "contiene": [
+      "Las puertas de los ríos se abrirán"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las de los ríos",
+    "Las del templo",
+    "Las de la cárcel",
+    "Las de los graneros"
+   ]
+  },
+  {
+   "id": "NAH02-F08",
+   "dif": "facil",
+   "ref": "Nah 2:6",
+   "pregunta": "En Nahúm 2, ¿qué edificio será destruido?",
+   "explicacion": "La misma frase habla de unas puertas que se abren.",
+   "verificar": [
+    {
+     "ref": "2:6",
+     "contiene": [
+      "el palacio será destruido"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "el palacio",
+    "palacio",
+    "un palacio"
+   ],
+   "mostrar": "El palacio"
+  },
+  {
+   "id": "NAH02-F09",
+   "dif": "facil",
+   "ref": "Nah 2:8",
+   "pregunta": "En Nahúm 2, ¿como qué fue Nínive de tiempo antiguo?",
+   "explicacion": "Después se habla de los que huyen.",
+   "verificar": [
+    {
+     "ref": "2:8",
+     "contiene": [
+      "Fue Nínive de tiempo antiguo como estanque de aguas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como estanque de aguas",
+    "Como viña cercada",
+    "Como torre fuerte",
+    "Como monte alto"
+   ]
+  },
+  {
+   "id": "NAH02-F10",
+   "dif": "facil",
+   "ref": "Nah 2:8",
+   "pregunta": "En Nahúm 2, ¿qué se les dice a los que huyen?",
+   "explicacion": "Pero ninguno mira.",
+   "verificar": [
+    {
+     "ref": "2:8",
+     "contiene": [
+      "Dicen: ¡Deteneos, deteneos!"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "«¡Deteneos, deteneos!»",
+    "«¡Volved, volved!»",
+    "«¡Escondeos, escondeos!»",
+    "«¡Apresuraos, apresuraos!»"
+   ]
+  },
+  {
+   "id": "NAH02-F11",
+   "dif": "facil",
+   "ref": "Nah 2:9",
+   "pregunta": "En Nahúm 2, ¿qué dos metales se manda saquear?",
+   "explicacion": "Se añade que no hay fin de las riquezas.",
+   "verificar": [
+    {
+     "ref": "2:9",
+     "contiene": [
+      "Saquead plata, saquead oro"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "plata oro",
+    "plata y oro",
+    "oro y plata",
+    "la plata y el oro",
+    "el oro y la plata"
+   ],
+   "mostrar": "Plata y oro",
+   "conjunto": true
+  },
+  {
+   "id": "NAH02-F12",
+   "dif": "facil",
+   "ref": "Nah 2:13",
+   "pregunta": "En Nahúm 2, ¿qué devorará a los leoncillos?",
+   "explicacion": "Lo anuncia Jehová de los ejércitos.",
+   "verificar": [
+    {
+     "ref": "2:13",
+     "contiene": [
+      "espada devorará tus leoncillos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "espada",
+    "la espada",
+    "una espada"
+   ],
+   "mostrar": "La espada"
+  },
+  {
+   "id": "NAH02-F13",
+   "dif": "facil",
+   "ref": "Nah 2:13",
+   "pregunta": "En Nahúm 2, ¿a qué reducirá Jehová los carros?",
+   "explicacion": "Antes dice que los encenderá.",
+   "verificar": [
+    {
+     "ref": "2:13",
+     "contiene": [
+      "Encenderé y reduciré a humo tus carros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A humo",
+    "A polvo",
+    "A astillas",
+    "A escoria"
+   ]
+  },
+  {
+   "id": "NAH02-D01",
+   "dif": "dificil",
+   "ref": "Nah 2:1",
+   "pregunta": "En Nahúm 2, ¿qué se manda vigilar?",
+   "explicacion": "También se manda guardar la fortaleza.",
+   "verificar": [
+    {
+     "ref": "2:1",
+     "contiene": [
+      "vigila el camino"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El camino",
+    "El ganado",
+    "El horno",
+    "El pozo"
+   ]
+  },
+  {
+   "id": "NAH02-D02",
+   "dif": "dificil",
+   "ref": "Nah 2:1",
+   "pregunta": "En Nahúm 2, ¿qué se manda reforzar mucho?",
+   "explicacion": "Es la última orden del primer versículo.",
+   "verificar": [
+    {
+     "ref": "2:1",
+     "contiene": [
+      "refuerza mucho tu poder"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tu poder",
+    "Tus torres",
+    "Tus carros",
+    "Tus cerrojos"
+   ]
+  },
+  {
+   "id": "NAH02-D03",
+   "dif": "dificil",
+   "ref": "Nah 2:2",
+   "pregunta": "En Nahúm 2, además de saquear, ¿qué hicieron los saqueadores?",
+   "explicacion": "El versículo habla antes de una gloria restaurada.",
+   "verificar": [
+    {
+     "ref": "2:2",
+     "contiene": [
+      "saqueadores los saquearon, y estropearon sus mugrones"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Estropearon los mugrones",
+    "Cegaron los pozos",
+    "Quemaron los graneros",
+    "Robaron los rebaños"
+   ]
+  },
+  {
+   "id": "NAH02-D04",
+   "dif": "dificil",
+   "ref": "Nah 2:3",
+   "pregunta": "En Nahúm 2, ¿cómo estará el escudo de los valientes?",
+   "explicacion": "Después se habla de la ropa de los varones del ejército.",
+   "verificar": [
+    {
+     "ref": "2:3",
+     "contiene": [
+      "El escudo de sus valientes estará enrojecido"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Enrojecido",
+    "Quebrado",
+    "Bruñido",
+    "Ennegrecido"
+   ]
+  },
+  {
+   "id": "NAH02-D05",
+   "dif": "dificil",
+   "ref": "Nah 2:3",
+   "pregunta": "En Nahúm 2, ¿qué árboles se dice que temblarán?",
+   "explicacion": "Será «el día que se prepare».",
+   "verificar": [
+    {
+     "ref": "2:3",
+     "contiene": [
+      "temblarán las hayas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las hayas",
+    "Los cedros",
+    "Las encinas",
+    "Los olivos"
+   ]
+  },
+  {
+   "id": "NAH02-D06",
+   "dif": "dificil",
+   "ref": "Nah 2:4",
+   "pregunta": "En Nahúm 2, los carros se precipitarán a las plazas; ¿por dónde rodarán con estruendo?",
+   "explicacion": "El versículo describe también su aspecto.",
+   "verificar": [
+    {
+     "ref": "2:4",
+     "contiene": [
+      "con estruendo rodarán por las calles"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por las calles",
+    "Por los puentes",
+    "Por los valles",
+    "Por los campos"
+   ]
+  },
+  {
+   "id": "NAH02-D07",
+   "dif": "dificil",
+   "ref": "Nah 2:5",
+   "pregunta": "En Nahúm 2, ¿qué les pasará a los valientes en su marcha?",
+   "explicacion": "El versículo dice que él se acordará de ellos.",
+   "verificar": [
+    {
+     "ref": "2:5",
+     "contiene": [
+      "se atropellarán en su marcha"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se atropellarán",
+    "Se dormirán",
+    "Se perderán",
+    "Se dividirán"
+   ]
+  },
+  {
+   "id": "NAH02-D08",
+   "dif": "dificil",
+   "ref": "Nah 2:5",
+   "pregunta": "En Nahúm 2, ¿adónde se apresurarán los valientes?",
+   "explicacion": "El versículo añade que la defensa se preparará.",
+   "verificar": [
+    {
+     "ref": "2:5",
+     "contiene": [
+      "se apresurarán a su muro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A su muro",
+    "A su templo",
+    "A sus tiendas",
+    "A sus naves"
+   ]
+  },
+  {
+   "id": "NAH02-D09",
+   "dif": "dificil",
+   "ref": "Nah 2:10",
+   "pregunta": "En Nahúm 2, ¿de qué parte del cuerpo se menciona el temblor?",
+   "explicacion": "El versículo menciona también el corazón desfallecido.",
+   "verificar": [
+    {
+     "ref": "2:10",
+     "contiene": [
+      "temblor de rodillas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "rodillas",
+    "las rodillas",
+    "de rodillas",
+    "de las rodillas"
+   ],
+   "mostrar": "De las rodillas"
+  },
+  {
+   "id": "NAH02-D10",
+   "dif": "dificil",
+   "ref": "Nah 2:10",
+   "pregunta": "En Nahúm 2, ¿en qué parte del cuerpo se menciona el dolor?",
+   "explicacion": "Se dice al describirla vacía, agotada y desolada.",
+   "verificar": [
+    {
+     "ref": "2:10",
+     "contiene": [
+      "dolor en las entrañas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En las entrañas",
+    "En los huesos",
+    "En las manos",
+    "En los ojos"
+   ]
+  },
+  {
+   "id": "NAH02-D11",
+   "dif": "dificil",
+   "ref": "Nah 2:10",
+   "pregunta": "En Nahúm 2, ¿cómo están los rostros?",
+   "explicacion": "Es lo último que describe el versículo.",
+   "verificar": [
+    {
+     "ref": "2:10",
+     "contiene": [
+      "rostros demudados"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Demudados",
+    "Cubiertos",
+    "Ungidos",
+    "Resplandecientes"
+   ]
+  },
+  {
+   "id": "NAH02-D12",
+   "dif": "dificil",
+   "ref": "Nah 2:11",
+   "pregunta": "En Nahúm 2, ¿qué no había donde se recogían el león y la leona?",
+   "explicacion": "Allí estaban también los cachorros.",
+   "verificar": [
+    {
+     "ref": "2:11",
+     "contiene": [
+      "no había quien los espantase"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Quien los espantase",
+    "Quien los alimentase",
+    "Quien los contase",
+    "Quien los guiase"
+   ]
+  },
+  {
+   "id": "NAH02-D13",
+   "dif": "dificil",
+   "ref": "Nah 2:12",
+   "pregunta": "En Nahúm 2, el león llenaba de presa sus cavernas; ¿de qué llenaba sus guaridas?",
+   "explicacion": "El versículo nombra también a sus cachorros y a sus leonas.",
+   "verificar": [
+    {
+     "ref": "2:12",
+     "contiene": [
+      "llenaba de presa sus cavernas, y de robo sus guaridas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "robo",
+    "de robo",
+    "del robo",
+    "el robo"
+   ],
+   "mostrar": "De robo"
+  },
+  {
+   "id": "NAH02-D14",
+   "dif": "dificil",
+   "ref": "Nah 2:13",
+   "pregunta": "En Nahúm 2, ¿qué dice Jehová que nunca más se oirá?",
+   "explicacion": "Es la frase que cierra el capítulo.",
+   "verificar": [
+    {
+     "ref": "2:13",
+     "contiene": [
+      "nunca más se oirá la voz de tus mensajeros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La voz de tus mensajeros",
+    "El canto de tus doncellas",
+    "El sonido de tus trompetas",
+    "El ruido de tus molinos"
+   ]
+  }
+ ]
+}

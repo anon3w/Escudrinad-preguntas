@@ -1,0 +1,674 @@
+{
+ "libro": "Nahum",
+ "nivel": "Nahum 1",
+ "titulo": "La visión de Nahúm",
+ "capitulos": [
+  1
+ ],
+ "preguntas": [
+  {
+   "id": "NAH01-F01",
+   "dif": "facil",
+   "ref": "Nah 1:1",
+   "pregunta": "¿Sobre qué ciudad es la profecía del libro de Nahúm?",
+   "explicacion": "Lo dice la primera frase del libro.",
+   "verificar": [
+    {
+     "ref": "1:1",
+     "contiene": [
+      "Profecía sobre Nínive"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ninive",
+    "sobre ninive",
+    "la ciudad de ninive"
+   ],
+   "mostrar": "Nínive"
+  },
+  {
+   "id": "NAH01-F02",
+   "dif": "facil",
+   "ref": "Nah 1:2",
+   "pregunta": "En Nahúm 1, ¿de qué se dice que está lleno Jehová?",
+   "explicacion": "El mismo versículo lo llama celoso y vengador.",
+   "verificar": [
+    {
+     "ref": "1:2",
+     "contiene": [
+      "Jehová es vengador y lleno de indignación"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De indignación",
+    "De misericordia",
+    "De sabiduría",
+    "De tristeza"
+   ]
+  },
+  {
+   "id": "NAH01-F03",
+   "dif": "facil",
+   "ref": "Nah 1:3",
+   "pregunta": "En Nahúm 1, ¿para qué se dice que Jehová es tardo?",
+   "explicacion": "Aun así, no tendrá por inocente al culpable.",
+   "verificar": [
+    {
+     "ref": "1:3",
+     "contiene": [
+      "Jehová es tardo para la ira"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para la ira",
+    "Para hablar",
+    "Para olvidar",
+    "Para responder"
+   ]
+  },
+  {
+   "id": "NAH01-F04",
+   "dif": "facil",
+   "ref": "Nah 1:3",
+   "pregunta": "En Nahúm 1, ¿en qué se dice que Jehová es grande?",
+   "explicacion": "Se dice al comienzo del capítulo, al describir cómo es Jehová.",
+   "verificar": [
+    {
+     "ref": "1:3",
+     "contiene": [
+      "grande en poder"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "poder",
+    "en poder",
+    "el poder",
+    "en el poder",
+    "su poder"
+   ],
+   "mostrar": "En poder"
+  },
+  {
+   "id": "NAH01-F05",
+   "dif": "facil",
+   "ref": "Nah 1:3",
+   "pregunta": "En Nahúm 1, ¿en qué marcha Jehová?",
+   "explicacion": "El versículo habla también de las nubes.",
+   "verificar": [
+    {
+     "ref": "1:3",
+     "contiene": [
+      "Jehová marcha en la tempestad y el torbellino"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En la tempestad y el torbellino",
+    "En la niebla y el rocío",
+    "En la lluvia y el granizo",
+    "En el relámpago y el trueno"
+   ]
+  },
+  {
+   "id": "NAH01-F06",
+   "dif": "facil",
+   "ref": "Nah 1:4",
+   "pregunta": "En Nahúm 1, ¿qué le pasa al mar cuando Jehová lo amenaza?",
+   "explicacion": "También agosta todos los ríos.",
+   "verificar": [
+    {
+     "ref": "1:4",
+     "contiene": [
+      "El amenaza al mar, y lo hace secar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se seca",
+    "Se divide",
+    "Se hiela",
+    "Se desborda"
+   ]
+  },
+  {
+   "id": "NAH01-F07",
+   "dif": "facil",
+   "ref": "Nah 1:5",
+   "pregunta": "En Nahúm 1, ¿qué hacen los montes delante de Jehová?",
+   "explicacion": "También la tierra se conmueve a su presencia.",
+   "verificar": [
+    {
+     "ref": "1:5",
+     "contiene": [
+      "Los montes tiemblan delante de él"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tiemblan",
+    "Humean",
+    "Se allanan",
+    "Se cubren de nieve"
+   ]
+  },
+  {
+   "id": "NAH01-F08",
+   "dif": "facil",
+   "ref": "Nah 1:6",
+   "pregunta": "En Nahúm 1, ¿como qué se derrama la ira de Jehová?",
+   "explicacion": "Antes se pregunta quién quedará en pie en el ardor de su enojo.",
+   "verificar": [
+    {
+     "ref": "1:6",
+     "contiene": [
+      "Su ira se derrama como fuego"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "fuego",
+    "como fuego",
+    "como el fuego",
+    "como un fuego",
+    "el fuego"
+   ],
+   "mostrar": "Como fuego"
+  },
+  {
+   "id": "NAH01-F09",
+   "dif": "facil",
+   "ref": "Nah 1:7",
+   "pregunta": "En Nahúm 1, ¿qué es Jehová en el día de la angustia?",
+   "explicacion": "El versículo comienza diciendo que Jehová es bueno.",
+   "verificar": [
+    {
+     "ref": "1:7",
+     "contiene": [
+      "fortaleza en el día de la angustia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Fortaleza",
+    "Lámpara",
+    "Escudo",
+    "Pastor"
+   ]
+  },
+  {
+   "id": "NAH01-F10",
+   "dif": "facil",
+   "ref": "Nah 1:8",
+   "pregunta": "En Nahúm 1, ¿qué perseguirá a los enemigos de Jehová?",
+   "explicacion": "El mismo versículo habla también de sus adversarios.",
+   "verificar": [
+    {
+     "ref": "1:8",
+     "contiene": [
+      "tinieblas perseguirán a sus enemigos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tinieblas",
+    "Fieras",
+    "Serpientes",
+    "Plagas"
+   ]
+  },
+  {
+   "id": "NAH01-F11",
+   "dif": "facil",
+   "ref": "Nah 1:13",
+   "pregunta": "En Nahúm 1, Jehová dice «romperé tus coyundas». ¿Qué dice que quebrará?",
+   "explicacion": "Lo quebrará «de sobre ti».",
+   "verificar": [
+    {
+     "ref": "1:13",
+     "contiene": [
+      "Porque ahora quebraré su yugo de sobre ti"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "yugo",
+    "el yugo",
+    "su yugo",
+    "un yugo"
+   ],
+   "mostrar": "Su yugo"
+  },
+  {
+   "id": "NAH01-F12",
+   "dif": "facil",
+   "ref": "Nah 1:15",
+   "pregunta": "En Nahúm 1, ¿sobre qué están los pies del que trae buenas nuevas?",
+   "explicacion": "El versículo invita a fijarse en ellos: «He aquí».",
+   "verificar": [
+    {
+     "ref": "1:15",
+     "contiene": [
+      "sobre los montes los pies del que trae buenas nuevas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "montes",
+    "los montes",
+    "sobre los montes",
+    "en los montes"
+   ],
+   "mostrar": "Sobre los montes"
+  },
+  {
+   "id": "NAH01-F13",
+   "dif": "facil",
+   "ref": "Nah 1:15",
+   "pregunta": "En Nahúm 1, ¿qué anuncia el que trae buenas nuevas?",
+   "explicacion": "Lo cuenta el último versículo del capítulo.",
+   "verificar": [
+    {
+     "ref": "1:15",
+     "contiene": [
+      "del que anuncia la paz"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "la paz",
+    "paz"
+   ],
+   "mostrar": "La paz"
+  },
+  {
+   "id": "NAH01-F14",
+   "dif": "facil",
+   "ref": "Nah 1:15",
+   "pregunta": "En Nahúm 1, ¿a quién se le dice que celebre sus fiestas?",
+   "explicacion": "Es una invitación del final del capítulo.",
+   "verificar": [
+    {
+     "ref": "1:15",
+     "contiene": [
+      "Celebra, oh Judá, tus fiestas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "juda",
+    "a juda"
+   ],
+   "mostrar": "A Judá"
+  },
+  {
+   "id": "NAH01-D01",
+   "dif": "dificil",
+   "ref": "Nah 1:1",
+   "pregunta": "¿De qué lugar era Nahúm, según su libro?",
+   "explicacion": "El libro se presenta como el de su visión.",
+   "verificar": [
+    {
+     "ref": "1:1",
+     "contiene": [
+      "Libro de la visión de Nahum de Elcos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "elcos",
+    "de elcos"
+   ],
+   "mostrar": "De Elcos"
+  },
+  {
+   "id": "NAH01-D02",
+   "dif": "dificil",
+   "ref": "Nah 1:3",
+   "pregunta": "En Nahúm 1, ¿qué son las nubes respecto a Jehová?",
+   "explicacion": "La frase sigue a la que dice por dónde marcha.",
+   "verificar": [
+    {
+     "ref": "1:3",
+     "contiene": [
+      "las nubes son el polvo de sus pies"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El polvo de sus pies",
+    "El manto de sus hombros",
+    "La sombra de sus alas",
+    "Las cortinas de su morada"
+   ]
+  },
+  {
+   "id": "NAH01-D03",
+   "dif": "dificil",
+   "ref": "Nah 1:4",
+   "pregunta": "En Nahúm 1, ¿qué dos lugares fueron destruidos, además de la flor del Líbano?",
+   "explicacion": "Se nombran después de hablar del mar y los ríos.",
+   "verificar": [
+    {
+     "ref": "1:4",
+     "contiene": [
+      "Basán fue destruido, y el Carmelo, y la flor del Líbano"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Basán y el Carmelo",
+    "Sarón y Galaad",
+    "El Hermón y el Tabor",
+    "Moab y el Neguev"
+   ]
+  },
+  {
+   "id": "NAH01-D04",
+   "dif": "dificil",
+   "ref": "Nah 1:5",
+   "pregunta": "En Nahúm 1, ¿qué les pasa a los collados delante de Jehová?",
+   "explicacion": "El versículo describe también la reacción de la tierra y del mundo.",
+   "verificar": [
+    {
+     "ref": "1:5",
+     "contiene": [
+      "los collados se derriten"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se derriten",
+    "Se hunden",
+    "Se cubren de humo",
+    "Se cambian de lugar"
+   ]
+  },
+  {
+   "id": "NAH01-D05",
+   "dif": "dificil",
+   "ref": "Nah 1:6",
+   "pregunta": "En Nahúm 1, ¿qué se hiende por causa de Jehová?",
+   "explicacion": "Se dice justo después de hablar de su ira.",
+   "verificar": [
+    {
+     "ref": "1:6",
+     "contiene": [
+      "por él se hienden las peñas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las peñas",
+    "Los cedros",
+    "Los muros",
+    "Los sepulcros"
+   ]
+  },
+  {
+   "id": "NAH01-D06",
+   "dif": "dificil",
+   "ref": "Nah 1:7",
+   "pregunta": "En Nahúm 1, ¿a quiénes dice el texto que conoce Jehová?",
+   "explicacion": "El versículo habla antes del día de la angustia.",
+   "verificar": [
+    {
+     "ref": "1:7",
+     "contiene": [
+      "conoce a los que en él confían"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los que en él confían",
+    "A los que le ofrecen sacrificios",
+    "A los que ayunan",
+    "A los que enseñan su ley"
+   ]
+  },
+  {
+   "id": "NAH01-D07",
+   "dif": "dificil",
+   "ref": "Nah 1:8",
+   "pregunta": "En Nahúm 1, ¿con qué consumirá Jehová a sus adversarios?",
+   "explicacion": "La misma frase habla también de sus enemigos.",
+   "verificar": [
+    {
+     "ref": "1:8",
+     "contiene": [
+      "con inundación impetuosa consumirá a sus adversarios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con inundación impetuosa",
+    "Con viento abrasador",
+    "Con granizo recio",
+    "Con hambre prolongada"
+   ]
+  },
+  {
+   "id": "NAH01-D08",
+   "dif": "dificil",
+   "ref": "Nah 1:9",
+   "pregunta": "En Nahúm 1, ¿qué se dice que Jehová no hará dos veces?",
+   "explicacion": "Antes se pregunta: «¿Qué pensáis contra Jehová?».",
+   "verificar": [
+    {
+     "ref": "1:9",
+     "contiene": [
+      "no tomará venganza dos veces de sus enemigos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tomar venganza de sus enemigos",
+    "Llamar a los pueblos a juicio",
+    "Restaurar las ciudades caídas",
+    "Enviar mensajeros a los reyes"
+   ]
+  },
+  {
+   "id": "NAH01-D09",
+   "dif": "dificil",
+   "ref": "Nah 1:10",
+   "pregunta": "En Nahúm 1, ¿como qué serán consumidos los que estén empapados en su embriaguez?",
+   "explicacion": "El versículo los compara antes con espinos entretejidos.",
+   "verificar": [
+    {
+     "ref": "1:10",
+     "contiene": [
+      "serán consumidos como hojarasca completamente seca"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como hojarasca seca",
+    "Como cera blanda",
+    "Como leña cortada",
+    "Como grasa de carneros"
+   ]
+  },
+  {
+   "id": "NAH01-D10",
+   "dif": "dificil",
+   "ref": "Nah 1:11",
+   "pregunta": "En Nahúm 1, ¿cómo se llama al que imaginó mal contra Jehová?",
+   "explicacion": "De él se dice: «De ti salió».",
+   "verificar": [
+    {
+     "ref": "1:11",
+     "contiene": [
+      "el que imaginó mal contra Jehová, un consejero perverso"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Consejero perverso",
+    "Príncipe soberbio",
+    "Profeta mentiroso",
+    "Sacerdote infiel"
+   ]
+  },
+  {
+   "id": "NAH01-D11",
+   "dif": "dificil",
+   "ref": "Nah 1:12",
+   "pregunta": "En Nahúm 1, ¿qué les pasará a los que tengan reposo y sean tantos, según Jehová?",
+   "explicacion": "Ni su reposo ni su número lo impedirán.",
+   "verificar": [
+    {
+     "ref": "1:12",
+     "contiene": [
+      "Aunque reposo tengan, y sean tantos, aun así serán talados"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Serán talados",
+    "Serán esparcidos",
+    "Serán encarcelados",
+    "Serán vendidos"
+   ]
+  },
+  {
+   "id": "NAH01-D12",
+   "dif": "dificil",
+   "ref": "Nah 1:14",
+   "pregunta": "En Nahúm 1, ¿de qué manda Jehová que no quede ni memoria?",
+   "explicacion": "El texto no aclara aquí a quién se dirige.",
+   "verificar": [
+    {
+     "ref": "1:14",
+     "contiene": [
+      "que no quede ni memoria de tu nombre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De tu nombre",
+    "De tus palacios",
+    "De tus riquezas",
+    "De tus batallas"
+   ]
+  },
+  {
+   "id": "NAH01-D13",
+   "dif": "dificil",
+   "ref": "Nah 1:14",
+   "pregunta": "En Nahúm 1, ¿qué destruirá Jehová de «la casa de tu dios»?",
+   "explicacion": "Lo anuncia el propio Jehová.",
+   "verificar": [
+    {
+     "ref": "1:14",
+     "contiene": [
+      "de la casa de tu dios destruiré escultura y estatua de fundición"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Escultura y estatua de fundición",
+    "Altar y vasos de oro",
+    "Columnas y puertas de bronce",
+    "Incensario y candelero de plata"
+   ]
+  },
+  {
+   "id": "NAH01-D14",
+   "dif": "dificil",
+   "ref": "Nah 1:14",
+   "pregunta": "En Nahúm 1, ¿qué razón da Jehová al decir «allí pondré tu sepulcro»?",
+   "explicacion": "Es la frase que cierra el versículo.",
+   "verificar": [
+    {
+     "ref": "1:14",
+     "contiene": [
+      "allí pondré tu sepulcro, porque fuiste vil"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "«Porque fuiste vil»",
+    "«Porque fuiste cobarde»",
+    "«Porque fuiste rebelde»",
+    "«Porque fuiste soberbio»"
+   ]
+  },
+  {
+   "id": "NAH01-D15",
+   "dif": "dificil",
+   "ref": "Nah 1:15",
+   "pregunta": "En Nahúm 1, además de celebrar las fiestas, ¿qué se manda cumplir?",
+   "explicacion": "Las dos órdenes van en la misma frase.",
+   "verificar": [
+    {
+     "ref": "1:15",
+     "contiene": [
+      "tus fiestas, cumple tus votos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "votos",
+    "tus votos",
+    "sus votos",
+    "los votos"
+   ],
+   "mostrar": "Los votos"
+  },
+  {
+   "id": "NAH01-D16",
+   "dif": "dificil",
+   "ref": "Nah 1:15",
+   "pregunta": "En Nahúm 1, ¿quién se dice que nunca más volverá a pasar?",
+   "explicacion": "De él se dice que pereció del todo.",
+   "verificar": [
+    {
+     "ref": "1:15",
+     "contiene": [
+      "nunca más volverá a pasar por ti el malvado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El malvado",
+    "El extranjero",
+    "El mercader",
+    "El mensajero"
+   ]
+  }
+ ]
+}

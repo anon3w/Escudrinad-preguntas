@@ -1,0 +1,692 @@
+{
+ "libro": "Nahum",
+ "nivel": "Nahum 3",
+ "titulo": "¡Ay de ti, ciudad!",
+ "capitulos": [
+  3
+ ],
+ "preguntas": [
+  {
+   "id": "NAH03-F01",
+   "dif": "facil",
+   "ref": "Nah 3:1",
+   "pregunta": "En Nahúm 3, ¿cómo se llama a la ciudad al decirle «¡Ay de ti!»?",
+   "explicacion": "Así comienza el capítulo.",
+   "verificar": [
+    {
+     "ref": "3:1",
+     "contiene": [
+      "¡Ay de ti, ciudad sanguinaria"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sanguinaria",
+    "Soberbia",
+    "Idólatra",
+    "Insensata"
+   ]
+  },
+  {
+   "id": "NAH03-F02",
+   "dif": "facil",
+   "ref": "Nah 3:1",
+   "pregunta": "En Nahúm 3, ¿de qué está toda llena la ciudad?",
+   "explicacion": "Además, no se aparta del pillaje.",
+   "verificar": [
+    {
+     "ref": "3:1",
+     "contiene": [
+      "toda llena de mentira y de rapiña"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De mentira y de rapiña",
+    "De ídolos y de altares",
+    "De temor y de llanto",
+    "De polvo y de ceniza"
+   ]
+  },
+  {
+   "id": "NAH03-F03",
+   "dif": "facil",
+   "ref": "Nah 3:2",
+   "pregunta": "En Nahúm 3, ¿de qué es el chasquido que se menciona?",
+   "explicacion": "El versículo menciona también un caballo y un carro.",
+   "verificar": [
+    {
+     "ref": "3:2",
+     "contiene": [
+      "Chasquido de látigo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "latigo",
+    "de latigo",
+    "el latigo",
+    "un latigo",
+    "del latigo",
+    "de un latigo"
+   ],
+   "mostrar": "De látigo"
+  },
+  {
+   "id": "NAH03-F04",
+   "dif": "facil",
+   "ref": "Nah 3:7",
+   "pregunta": "En Nahúm 3, ¿qué dirán de Nínive todos los que la vean?",
+   "explicacion": "También preguntarán quién se compadecerá de ella.",
+   "verificar": [
+    {
+     "ref": "3:7",
+     "contiene": [
+      "Nínive es asolada"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que es asolada",
+    "Que es perdonada",
+    "Que es reedificada",
+    "Que es invencible"
+   ]
+  },
+  {
+   "id": "NAH03-F05",
+   "dif": "facil",
+   "ref": "Nah 3:8",
+   "pregunta": "En Nahúm 3, ¿de qué ciudad se pregunta «¿Eres tú mejor que…?»?",
+   "explicacion": "De ella se dice que estaba rodeada de aguas.",
+   "verificar": [
+    {
+     "ref": "3:8",
+     "contiene": [
+      "¿Eres tú mejor que Tebas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tebas",
+    "que tebas",
+    "de tebas"
+   ],
+   "mostrar": "Tebas"
+  },
+  {
+   "id": "NAH03-F06",
+   "dif": "facil",
+   "ref": "Nah 3:8",
+   "pregunta": "En Nahúm 3, ¿junto a qué río estaba asentada la ciudad rodeada de aguas?",
+   "explicacion": "Las aguas le servían de muro.",
+   "verificar": [
+    {
+     "ref": "3:8",
+     "contiene": [
+      "que estaba asentada junto al Nilo, rodeada de aguas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "nilo",
+    "el nilo",
+    "al nilo",
+    "junto al nilo",
+    "rio nilo",
+    "el rio nilo"
+   ],
+   "mostrar": "Junto al Nilo"
+  },
+  {
+   "id": "NAH03-F07",
+   "dif": "facil",
+   "ref": "Nah 3:12",
+   "pregunta": "En Nahúm 3, ¿como qué serán todas las fortalezas de la ciudad?",
+   "explicacion": "El versículo cuenta qué pasa si las sacuden.",
+   "verificar": [
+    {
+     "ref": "3:12",
+     "contiene": [
+      "Todas tus fortalezas serán cual higueras con brevas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como higueras con brevas",
+    "Como vides con uvas",
+    "Como olivos con aceitunas",
+    "Como palmeras con dátiles"
+   ]
+  },
+  {
+   "id": "NAH03-F08",
+   "dif": "facil",
+   "ref": "Nah 3:13",
+   "pregunta": "En Nahúm 3, ¿qué se abrirá de par en par a los enemigos?",
+   "explicacion": "El mismo versículo habla de los cerrojos.",
+   "verificar": [
+    {
+     "ref": "3:13",
+     "contiene": [
+      "las puertas de tu tierra se abrirán de par en par a tus enemigos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "puertas",
+    "las puertas",
+    "las puertas de tu tierra",
+    "las puertas de la tierra",
+    "las puertas de su tierra"
+   ],
+   "mostrar": "Las puertas de la tierra"
+  },
+  {
+   "id": "NAH03-F09",
+   "dif": "facil",
+   "ref": "Nah 3:13",
+   "pregunta": "En Nahúm 3, ¿qué consumirá los cerrojos?",
+   "explicacion": "Se dice tras hablar de los enemigos.",
+   "verificar": [
+    {
+     "ref": "3:13",
+     "contiene": [
+      "fuego consumirá tus cerrojos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "fuego",
+    "el fuego",
+    "un fuego"
+   ],
+   "mostrar": "El fuego"
+  },
+  {
+   "id": "NAH03-F10",
+   "dif": "facil",
+   "ref": "Nah 3:14",
+   "pregunta": "En Nahúm 3, ¿de qué se manda proveerse para el asedio?",
+   "explicacion": "Siguen otras órdenes para prepararse.",
+   "verificar": [
+    {
+     "ref": "3:14",
+     "contiene": [
+      "Provéete de agua para el asedio"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "agua",
+    "de agua",
+    "el agua"
+   ],
+   "mostrar": "De agua"
+  },
+  {
+   "id": "NAH03-F11",
+   "dif": "facil",
+   "ref": "Nah 3:15",
+   "pregunta": "En Nahúm 3, ¿como qué insecto se le manda multiplicarse a la ciudad?",
+   "explicacion": "La orden se da dos veces seguidas.",
+   "verificar": [
+    {
+     "ref": "3:15",
+     "contiene": [
+      "multiplícate como langosta, multiplícate como el langostón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "langosta",
+    "la langosta",
+    "como langosta",
+    "como la langosta",
+    "langoston",
+    "el langoston",
+    "como langoston",
+    "como el langoston",
+    "langostas"
+   ],
+   "mostrar": "Como la langosta"
+  },
+  {
+   "id": "NAH03-F12",
+   "dif": "facil",
+   "ref": "Nah 3:16",
+   "pregunta": "En Nahúm 3, ¿qué multiplicó la ciudad más que las estrellas del cielo?",
+   "explicacion": "La comparación destaca lo muchos que eran.",
+   "verificar": [
+    {
+     "ref": "3:16",
+     "contiene": [
+      "Multiplicaste tus mercaderes más que las estrellas del cielo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sus mercaderes",
+    "Sus soldados",
+    "Sus altares",
+    "Sus carros"
+   ]
+  },
+  {
+   "id": "NAH03-F13",
+   "dif": "facil",
+   "ref": "Nah 3:18",
+   "pregunta": "En Nahúm 3, ¿al rey de qué lugar se dirigen las palabras del final?",
+   "explicacion": "A él se le habla también de su pueblo.",
+   "verificar": [
+    {
+     "ref": "3:18",
+     "contiene": [
+      "Durmieron tus pastores, oh rey de Asiria"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "asiria",
+    "de asiria",
+    "al de asiria",
+    "rey de asiria",
+    "al rey de asiria"
+   ],
+   "mostrar": "De Asiria"
+  },
+  {
+   "id": "NAH03-F14",
+   "dif": "facil",
+   "ref": "Nah 3:19",
+   "pregunta": "En Nahúm 3, ¿cómo es la herida de la que habla el último versículo?",
+   "explicacion": "El versículo habla también de una quebradura.",
+   "verificar": [
+    {
+     "ref": "3:19",
+     "contiene": [
+      "tu herida es incurable"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Incurable",
+    "Reciente",
+    "Pequeña",
+    "Oculta"
+   ]
+  },
+  {
+   "id": "NAH03-D01",
+   "dif": "dificil",
+   "ref": "Nah 3:2",
+   "pregunta": "En Nahúm 3, ¿de qué es el fragor que se menciona?",
+   "explicacion": "Va acompañado de un chasquido.",
+   "verificar": [
+    {
+     "ref": "3:2",
+     "contiene": [
+      "fragor de ruedas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De ruedas",
+    "De olas",
+    "De trompetas",
+    "De truenos"
+   ]
+  },
+  {
+   "id": "NAH03-D02",
+   "dif": "dificil",
+   "ref": "Nah 3:2",
+   "pregunta": "En Nahúm 3, ¿qué se dice del carro?",
+   "explicacion": "Del caballo se dice que es atropellador.",
+   "verificar": [
+    {
+     "ref": "3:2",
+     "contiene": [
+      "carro que salta"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que salta",
+    "Que arde",
+    "Que se quiebra",
+    "Que se hunde"
+   ]
+  },
+  {
+   "id": "NAH03-D03",
+   "dif": "dificil",
+   "ref": "Nah 3:3",
+   "pregunta": "En Nahúm 3, ¿de qué dos armas se menciona el resplandor?",
+   "explicacion": "El versículo menciona también a un jinete.",
+   "verificar": [
+    {
+     "ref": "3:3",
+     "contiene": [
+      "resplandor de espada, y resplandor de lanza"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "espada lanza",
+    "espada y lanza",
+    "lanza y espada",
+    "la espada y la lanza",
+    "la lanza y la espada",
+    "de espada y de lanza",
+    "de lanza y de espada"
+   ],
+   "mostrar": "Espada y lanza",
+   "conjunto": true
+  },
+  {
+   "id": "NAH03-D04",
+   "dif": "dificil",
+   "ref": "Nah 3:7",
+   "pregunta": "En Nahúm 3, ¿qué harán todos los que vean a la ciudad?",
+   "explicacion": "Después hablarán de lo que le ha pasado.",
+   "verificar": [
+    {
+     "ref": "3:7",
+     "contiene": [
+      "Todos los que te vieren se apartarán de ti"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se apartarán de ella",
+    "Se inclinarán ante ella",
+    "Acamparán junto a ella",
+    "Harán alianza con ella"
+   ]
+  },
+  {
+   "id": "NAH03-D05",
+   "dif": "dificil",
+   "ref": "Nah 3:7",
+   "pregunta": "En Nahúm 3, ¿qué se pregunta dónde buscar para la ciudad?",
+   "explicacion": "Antes se pregunta quién se compadecerá de ella.",
+   "verificar": [
+    {
+     "ref": "3:7",
+     "contiene": [
+      "¿Dónde te buscaré consoladores?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Consoladores",
+    "Médicos",
+    "Jueces",
+    "Centinelas"
+   ]
+  },
+  {
+   "id": "NAH03-D06",
+   "dif": "dificil",
+   "ref": "Nah 3:9",
+   "pregunta": "En Nahúm 3, ¿qué dos países eran la fortaleza de la ciudad rodeada de aguas?",
+   "explicacion": "El texto añade: «y eso sin límite».",
+   "verificar": [
+    {
+     "ref": "3:9",
+     "contiene": [
+      "Etiopía era su fortaleza, también Egipto"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "etiopia egipto",
+    "etiopia y egipto",
+    "egipto y etiopia"
+   ],
+   "mostrar": "Etiopía y Egipto",
+   "conjunto": true
+  },
+  {
+   "id": "NAH03-D07",
+   "dif": "dificil",
+   "ref": "Nah 3:9",
+   "pregunta": "En Nahúm 3, ¿quiénes fueron los ayudadores de la ciudad rodeada de aguas?",
+   "explicacion": "Se nombran después de los que eran su fortaleza.",
+   "verificar": [
+    {
+     "ref": "3:9",
+     "contiene": [
+      "Fut y Libia fueron sus ayudadores"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Fut y Libia",
+    "Edom y Moab",
+    "Tiro y Sidón",
+    "Persia y Media"
+   ]
+  },
+  {
+   "id": "NAH03-D08",
+   "dif": "dificil",
+   "ref": "Nah 3:11",
+   "pregunta": "En Nahúm 3, además de ser encerrada, ¿qué le pasará a la ciudad?",
+   "explicacion": "También buscará refugio a causa del enemigo.",
+   "verificar": [
+    {
+     "ref": "3:11",
+     "contiene": [
+      "Tú también serás embriagada, y serás encerrada"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Será embriagada",
+    "Será vendida",
+    "Será repartida",
+    "Será apedreada"
+   ]
+  },
+  {
+   "id": "NAH03-D09",
+   "dif": "dificil",
+   "ref": "Nah 3:12",
+   "pregunta": "En Nahúm 3, si sacuden los árboles con que se compara a las fortalezas, ¿dónde cae el fruto?",
+   "explicacion": "La comparación vale para todas las fortalezas.",
+   "verificar": [
+    {
+     "ref": "3:12",
+     "contiene": [
+      "si las sacuden, caen en la boca del que las ha de comer"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En la boca del que lo ha de comer",
+    "En el manto del que lo recoge",
+    "En el cesto del que lo ha de vender",
+    "En la tierra del que lo plantó"
+   ]
+  },
+  {
+   "id": "NAH03-D10",
+   "dif": "dificil",
+   "ref": "Nah 3:14",
+   "pregunta": "En Nahúm 3, además de las fortalezas, ¿qué se manda reforzar?",
+   "explicacion": "Antes se manda entrar en el lodo y pisar el barro.",
+   "verificar": [
+    {
+     "ref": "3:14",
+     "contiene": [
+      "refuerza tus fortalezas; entra en el lodo, pisa el barro, refuerza el horno"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El horno",
+    "El puente",
+    "El arado",
+    "El techo"
+   ]
+  },
+  {
+   "id": "NAH03-D11",
+   "dif": "dificil",
+   "ref": "Nah 3:15",
+   "pregunta": "En Nahúm 3, ¿como qué insecto se dice «te devorará»?",
+   "explicacion": "Luego se le manda multiplicarse.",
+   "verificar": [
+    {
+     "ref": "3:15",
+     "contiene": [
+      "te devorará como pulgón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como pulgón",
+    "Como polilla",
+    "Como hormiga",
+    "Como avispa"
+   ]
+  },
+  {
+   "id": "NAH03-D12",
+   "dif": "dificil",
+   "ref": "Nah 3:17",
+   "pregunta": "En Nahúm 3, ¿dónde se sientan en día de frío los insectos con que se compara a los grandes?",
+   "explicacion": "Después no se conoce el lugar donde están.",
+   "verificar": [
+    {
+     "ref": "3:17",
+     "contiene": [
+      "que se sientan en vallados en día de frío"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En vallados",
+    "En tejados",
+    "En cuevas",
+    "En trigales"
+   ]
+  },
+  {
+   "id": "NAH03-D13",
+   "dif": "dificil",
+   "ref": "Nah 3:17",
+   "pregunta": "En Nahúm 3, ¿cuándo se van los insectos con que se compara a los grandes?",
+   "explicacion": "Luego no se sabe dónde están.",
+   "verificar": [
+    {
+     "ref": "3:17",
+     "contiene": [
+      "salido el sol se van"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Salido el sol",
+    "Caída la noche",
+    "Acabada la siega",
+    "Pasada la lluvia"
+   ]
+  },
+  {
+   "id": "NAH03-D14",
+   "dif": "dificil",
+   "ref": "Nah 3:18",
+   "pregunta": "En Nahúm 3, ¿quiénes durmieron, según se le dice al rey?",
+   "explicacion": "De los valientes se dice que reposaron.",
+   "verificar": [
+    {
+     "ref": "3:18",
+     "contiene": [
+      "Durmieron tus pastores"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sus pastores",
+    "Sus jueces",
+    "Sus escribas",
+    "Sus siervos"
+   ]
+  },
+  {
+   "id": "NAH03-D15",
+   "dif": "dificil",
+   "ref": "Nah 3:18",
+   "pregunta": "En Nahúm 3, ¿por dónde se derramó el pueblo del rey?",
+   "explicacion": "No hay quien lo junte.",
+   "verificar": [
+    {
+     "ref": "3:18",
+     "contiene": [
+      "tu pueblo se derramó por los montes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por los montes",
+    "Por los valles",
+    "Por el desierto",
+    "Por las costas"
+   ]
+  },
+  {
+   "id": "NAH03-D16",
+   "dif": "dificil",
+   "ref": "Nah 3:19",
+   "pregunta": "En Nahúm 3, ¿qué harán sobre el rey todos los que oigan su fama?",
+   "explicacion": "La razón que se da es su continua maldad.",
+   "verificar": [
+    {
+     "ref": "3:19",
+     "contiene": [
+      "todos los que oigan tu fama batirán las manos sobre ti"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Batirán las manos",
+    "Moverán la cabeza",
+    "Rasgarán sus vestidos",
+    "Echarán ceniza"
+   ]
+  }
+ ]
+}
