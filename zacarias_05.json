@@ -1,0 +1,373 @@
+{
+ "libro": "Zacarías",
+ "nivel": "Zacarías 5",
+ "titulo": "El rollo que volaba y el efa",
+ "capitulos": [
+  5
+ ],
+ "preguntas": [
+  {
+   "id": "ZAC05-F01",
+   "dif": "facil",
+   "ref": "Zac 5:2",
+   "pregunta": "¿Cuántos codos de largo tenía el rollo que volaba en la visión de Zacarías?",
+   "explicacion": "Zacarías lo dice al contar lo que ve.",
+   "verificar": [
+    {
+     "ref": "5:2",
+     "contiene": [
+      "Veo un rollo que vuela, de veinte codos de largo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "veinte",
+    "20",
+    "veinte codos",
+    "20 codos",
+    "de veinte codos"
+   ],
+   "mostrar": "Veinte"
+  },
+  {
+   "id": "ZAC05-F02",
+   "dif": "facil",
+   "ref": "Zac 5:3",
+   "pregunta": "¿Qué se le dice a Zacarías que es el rollo que volaba?",
+   "explicacion": "Sale sobre la faz de toda la tierra.",
+   "verificar": [
+    {
+     "ref": "5:3",
+     "contiene": [
+      "Esta es la maldición que sale sobre la faz de toda la tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La maldición",
+    "La ley",
+    "El pacto",
+    "La genealogía"
+   ]
+  },
+  {
+   "id": "ZAC05-F03",
+   "dif": "facil",
+   "ref": "Zac 5:3",
+   "pregunta": "En la visión del rollo que volaba, ¿quién será destruido, además del que hurta?",
+   "explicacion": "Cada caso está de un lado del rollo.",
+   "verificar": [
+    {
+     "ref": "5:3",
+     "contiene": [
+      "todo aquel que jura falsamente (como está del otro lado del rollo) será destruido"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El que jura falsamente",
+    "El que adora ídolos",
+    "El que derrama sangre",
+    "El que deshonra a su padre"
+   ]
+  },
+  {
+   "id": "ZAC05-F04",
+   "dif": "facil",
+   "ref": "Zac 5:7",
+   "pregunta": "En la visión del efa, ¿quién estaba en medio de él cuando levantaron la tapa?",
+   "explicacion": "Así la vio Zacarías.",
+   "verificar": [
+    {
+     "ref": "5:7",
+     "contiene": [
+      "una mujer estaba sentada en medio de aquel efa"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "mujer",
+    "una mujer",
+    "la mujer",
+    "la maldad",
+    "maldad"
+   ],
+   "mostrar": "Una mujer"
+  },
+  {
+   "id": "ZAC05-F05",
+   "dif": "facil",
+   "ref": "Zac 5:7",
+   "pregunta": "En la visión de Zacarías, ¿de qué era la tapa del efa?",
+   "explicacion": "Zacarías vio cómo la levantaban.",
+   "verificar": [
+    {
+     "ref": "5:7",
+     "contiene": [
+      "levantaron la tapa de plomo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "plomo",
+    "de plomo"
+   ],
+   "mostrar": "De plomo"
+  },
+  {
+   "id": "ZAC05-F06",
+   "dif": "facil",
+   "ref": "Zac 5:8",
+   "pregunta": "En la visión de Zacarías, ¿qué nombre se da a quien estaba en medio del efa?",
+   "explicacion": "Luego fue echada dentro del efa.",
+   "verificar": [
+    {
+     "ref": "5:8",
+     "contiene": [
+      "Esta es la Maldad; y la echó dentro del efa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La Maldad",
+    "El Engaño",
+    "La Soberbia",
+    "El Hurto"
+   ]
+  },
+  {
+   "id": "ZAC05-F07",
+   "dif": "facil",
+   "ref": "Zac 5:9",
+   "pregunta": "¿Entre cuántas alzaron el efa en la visión de Zacarías?",
+   "explicacion": "Eran mujeres que salían.",
+   "verificar": [
+    {
+     "ref": "5:9",
+     "contiene": [
+      "dos mujeres que salían, y traían viento en sus alas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "dos",
+    "2",
+    "dos mujeres",
+    "2 mujeres"
+   ],
+   "mostrar": "Dos"
+  },
+  {
+   "id": "ZAC05-F08",
+   "dif": "facil",
+   "ref": "Zac 5:9",
+   "pregunta": "¿Como de qué ave eran las alas de quienes alzaron el efa en la visión de Zacarías?",
+   "explicacion": "Zacarías las vio salir.",
+   "verificar": [
+    {
+     "ref": "5:9",
+     "contiene": [
+      "tenían alas como de cigüeña"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ciguena",
+    "de ciguena",
+    "como de ciguena",
+    "una ciguena",
+    "la ciguena"
+   ],
+   "mostrar": "De cigüeña"
+  },
+  {
+   "id": "ZAC05-D01",
+   "dif": "dificil",
+   "ref": "Zac 5:2",
+   "pregunta": "¿Cuántos codos de ancho tenía el rollo que volaba en la visión de Zacarías?",
+   "explicacion": "Zacarías da también su largo.",
+   "verificar": [
+    {
+     "ref": "5:2",
+     "contiene": [
+      "y diez codos de ancho"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "diez",
+    "10",
+    "diez codos",
+    "10 codos",
+    "de diez codos"
+   ],
+   "mostrar": "Diez"
+  },
+  {
+   "id": "ZAC05-D02",
+   "dif": "dificil",
+   "ref": "Zac 5:4",
+   "pregunta": "En la visión del rollo que volaba, ¿con qué será consumida la casa del ladrón, además de con sus maderas?",
+   "explicacion": "Lo dice Jehová de los ejércitos.",
+   "verificar": [
+    {
+     "ref": "5:4",
+     "contiene": [
+      "la consumirá, con sus maderas y sus piedras"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con sus piedras",
+    "Con sus puertas",
+    "Con sus ganados",
+    "Con sus vestidos"
+   ]
+  },
+  {
+   "id": "ZAC05-D03",
+   "dif": "dificil",
+   "ref": "Zac 5:4",
+   "pregunta": "En la visión del rollo que volaba, ¿en qué parte de la casa del ladrón permanecerá lo que Jehová ha hecho salir?",
+   "explicacion": "Lo mismo se dice de la casa del que jura falsamente.",
+   "verificar": [
+    {
+     "ref": "5:4",
+     "contiene": [
+      "a la casa del ladrón, y a la casa del que jura falsamente en mi nombre; y permanecerá en medio de su casa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En medio",
+    "A la puerta",
+    "En el terrado",
+    "Junto al muro"
+   ]
+  },
+  {
+   "id": "ZAC05-D04",
+   "dif": "dificil",
+   "ref": "Zac 5:6",
+   "pregunta": "En la visión del efa, ¿qué palabra falta en la frase «Esta es la … de ellos en toda la tierra»?",
+   "explicacion": "Se dice cuando Zacarías pregunta qué es lo que sale.",
+   "verificar": [
+    {
+     "ref": "5:6",
+     "contiene": [
+      "Esta es la iniquidad de ellos en toda la tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Iniquidad",
+    "Heredad",
+    "Medida",
+    "Cosecha"
+   ]
+  },
+  {
+   "id": "ZAC05-D05",
+   "dif": "dificil",
+   "ref": "Zac 5:9",
+   "pregunta": "En la visión de Zacarías, ¿qué traían en sus alas quienes alzaron el efa?",
+   "explicacion": "El texto dice también cómo eran las alas.",
+   "verificar": [
+    {
+     "ref": "5:9",
+     "contiene": [
+      "traían viento en sus alas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Viento",
+    "Fuego",
+    "Polvo",
+    "Rocío"
+   ]
+  },
+  {
+   "id": "ZAC05-D06",
+   "dif": "dificil",
+   "ref": "Zac 5:9",
+   "pregunta": "En la visión de Zacarías, ¿entre qué fue alzado el efa?",
+   "explicacion": "Zacarías preguntó a dónde lo llevaban.",
+   "verificar": [
+    {
+     "ref": "5:9",
+     "contiene": [
+      "alzaron el efa entre la tierra y los cielos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Entre la tierra y los cielos",
+    "Entre el mar y el desierto",
+    "Entre los dos montes",
+    "Entre el norte y el sur"
+   ]
+  },
+  {
+   "id": "ZAC05-D07",
+   "dif": "dificil",
+   "ref": "Zac 5:11",
+   "pregunta": "En la visión del efa, ¿en qué tierra dice el ángel que será edificada casa?",
+   "explicacion": "Zacarías había preguntado a dónde llevaban el efa.",
+   "verificar": [
+    {
+     "ref": "5:11",
+     "contiene": [
+      "Para que le sea edificada casa en tierra de Sinar"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sinar",
+    "en sinar",
+    "tierra de sinar",
+    "en tierra de sinar",
+    "la tierra de sinar",
+    "en la tierra de sinar"
+   ],
+   "mostrar": "En tierra de Sinar"
+  },
+  {
+   "id": "ZAC05-D08",
+   "dif": "dificil",
+   "ref": "Zac 5:11",
+   "pregunta": "En la visión de Zacarías, ¿sobre qué será puesto el efa cuando esté preparada la casa?",
+   "explicacion": "Es lo último que responde el ángel.",
+   "verificar": [
+    {
+     "ref": "5:11",
+     "contiene": [
+      "cuando esté preparada lo pondrán sobre su base"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sobre su base",
+    "Sobre un altar",
+    "Sobre un carro",
+    "Sobre la puerta"
+   ]
+  }
+ ]
+}

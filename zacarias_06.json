@@ -1,0 +1,494 @@
+{
+ "libro": "Zacarías",
+ "nivel": "Zacarías 6",
+ "titulo": "Los cuatro carros y las coronas",
+ "capitulos": [
+  6
+ ],
+ "preguntas": [
+  {
+   "id": "ZAC06-F01",
+   "dif": "facil",
+   "ref": "Zac 6:1",
+   "pregunta": "En la visión de Zacarías de los cuatro carros, ¿de qué eran los montes?",
+   "explicacion": "Eran dos montes.",
+   "verificar": [
+    {
+     "ref": "6:1",
+     "contiene": [
+      "aquellos montes eran de bronce"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De bronce",
+    "De hierro",
+    "De piedra",
+    "De plata"
+   ]
+  },
+  {
+   "id": "ZAC06-F02",
+   "dif": "facil",
+   "ref": "Zac 6:2",
+   "pregunta": "En la visión de Zacarías de los cuatro carros, ¿cómo eran los caballos del primer carro?",
+   "explicacion": "Cada carro llevaba caballos distintos.",
+   "verificar": [
+    {
+     "ref": "6:2",
+     "contiene": [
+      "En el primer carro había caballos alazanes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Alazanes",
+    "Negros",
+    "Blancos",
+    "Overos"
+   ]
+  },
+  {
+   "id": "ZAC06-F03",
+   "dif": "facil",
+   "ref": "Zac 6:3",
+   "pregunta": "En la visión de Zacarías de los cuatro carros, ¿cómo eran los caballos del tercer carro?",
+   "explicacion": "Zacarías describe los caballos carro por carro.",
+   "verificar": [
+    {
+     "ref": "6:3",
+     "contiene": [
+      "en el tercer carro caballos blancos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Blancos",
+    "Negros",
+    "Alazanes",
+    "Overos"
+   ]
+  },
+  {
+   "id": "ZAC06-F04",
+   "dif": "facil",
+   "ref": "Zac 6:5",
+   "pregunta": "¿Qué le dice el ángel a Zacarías que son los cuatro carros de su visión?",
+   "explicacion": "Es la respuesta a la pregunta «¿qué es esto?».",
+   "verificar": [
+    {
+     "ref": "6:1",
+     "contiene": [
+      "he aquí cuatro carros"
+     ]
+    },
+    {
+     "ref": "6:5",
+     "contiene": [
+      "Y el ángel me respondió y me dijo: Estos son los cuatro vientos de los cielos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los cuatro vientos de los cielos",
+    "Los cuatro reyes de las naciones",
+    "Los cuatro ríos de la tierra",
+    "Los cuatro ángeles de Jerusalén"
+   ]
+  },
+  {
+   "id": "ZAC06-F05",
+   "dif": "facil",
+   "ref": "Zac 6:6",
+   "pregunta": "En la visión de Zacarías de los cuatro carros, ¿hacia qué tierra salía el carro con los caballos negros?",
+   "explicacion": "Otros caballos salieron tras ellos.",
+   "verificar": [
+    {
+     "ref": "6:6",
+     "contiene": [
+      "El carro con los caballos negros salía hacia la tierra del norte"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hacia la tierra del norte",
+    "Hacia la tierra del sur",
+    "Hacia la tierra del oriente",
+    "Hacia la tierra del mar"
+   ]
+  },
+  {
+   "id": "ZAC06-F06",
+   "dif": "facil",
+   "ref": "Zac 6:10",
+   "pregunta": "¿De dónde habían vuelto los hombres del cautiverio que Zacarías debía tomar antes de hacer las coronas?",
+   "explicacion": "Jehová se los nombra a Zacarías.",
+   "verificar": [
+    {
+     "ref": "6:10",
+     "contiene": [
+      "Toma de los del cautiverio",
+      "los cuales volvieron de Babilonia"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "babilonia",
+    "de babilonia"
+   ],
+   "mostrar": "De Babilonia"
+  },
+  {
+   "id": "ZAC06-F07",
+   "dif": "facil",
+   "ref": "Zac 6:11",
+   "pregunta": "¿Con qué dos metales debía hacer Zacarías las coronas?",
+   "explicacion": "Jehová le manda tomarlos.",
+   "verificar": [
+    {
+     "ref": "6:11",
+     "contiene": [
+      "Tomarás, pues, plata y oro, y harás coronas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "plata oro",
+    "plata y oro",
+    "la plata y el oro",
+    "de plata y oro",
+    "con plata y oro"
+   ],
+   "mostrar": "Plata y oro",
+   "conjunto": true
+  },
+  {
+   "id": "ZAC06-F08",
+   "dif": "facil",
+   "ref": "Zac 6:11",
+   "pregunta": "¿En la cabeza de quién debía poner Zacarías las coronas?",
+   "explicacion": "Era el sumo sacerdote.",
+   "verificar": [
+    {
+     "ref": "6:11",
+     "contiene": [
+      "las pondrás en la cabeza del sumo sacerdote Josué, hijo de Josadac"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Josué, hijo de Josadac",
+    "De Zorobabel, hijo de Salatiel",
+    "De Esdras, hijo de Seraías",
+    "De Nehemías, hijo de Hacalías"
+   ]
+  },
+  {
+   "id": "ZAC06-F09",
+   "dif": "facil",
+   "ref": "Zac 6:12",
+   "pregunta": "Según las palabras que Zacarías debía decir al sumo sacerdote, ¿cuál es el nombre del varón que brotará de sus raíces?",
+   "explicacion": "Así lo anuncia Jehová de los ejércitos.",
+   "verificar": [
+    {
+     "ref": "6:12",
+     "contiene": [
+      "el varón cuyo nombre es el Renuevo, el cual brotará de sus raíces"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "renuevo",
+    "el renuevo"
+   ],
+   "mostrar": "El Renuevo"
+  },
+  {
+   "id": "ZAC06-F10",
+   "dif": "facil",
+   "ref": "Zac 6:15",
+   "pregunta": "Después del mandato de hacer las coronas, ¿quiénes se anuncia que vendrán y ayudarán a edificar el templo de Jehová?",
+   "explicacion": "Sucederá si oyen obedientes la voz de Jehová.",
+   "verificar": [
+    {
+     "ref": "6:15",
+     "contiene": [
+      "los que están lejos vendrán y ayudarán a edificar el templo de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los que están lejos",
+    "Los hijos de Leví",
+    "Los reyes de la tierra",
+    "Los ancianos de Judá"
+   ]
+  },
+  {
+   "id": "ZAC06-D01",
+   "dif": "dificil",
+   "ref": "Zac 6:3",
+   "pregunta": "En la visión de Zacarías de los cuatro carros, ¿cómo eran los caballos del cuarto carro?",
+   "explicacion": "Es el último carro que describe.",
+   "verificar": [
+    {
+     "ref": "6:3",
+     "contiene": [
+      "en el cuarto carro caballos overos rucios rodados"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Overos",
+    "Alazanes",
+    "Blancos",
+    "Negros"
+   ]
+  },
+  {
+   "id": "ZAC06-D02",
+   "dif": "dificil",
+   "ref": "Zac 6:5",
+   "pregunta": "En la visión de Zacarías de los cuatro carros, ¿delante de quién se habían presentado antes de salir, según el ángel?",
+   "explicacion": "Salen después de haberse presentado.",
+   "verificar": [
+    {
+     "ref": "6:5",
+     "contiene": [
+      "que salen después de presentarse delante del Señor de toda la tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Del Señor de toda la tierra",
+    "Del ángel de Jehová",
+    "Del rey de Babilonia",
+    "De los ancianos de Israel"
+   ]
+  },
+  {
+   "id": "ZAC06-D03",
+   "dif": "dificil",
+   "ref": "Zac 6:6",
+   "pregunta": "En la visión de Zacarías de los cuatro carros, ¿qué caballos salieron tras los negros?",
+   "explicacion": "Los overos salieron hacia otra tierra.",
+   "verificar": [
+    {
+     "ref": "6:6",
+     "contiene": [
+      "El carro con los caballos negros salía hacia la tierra del norte, y los blancos salieron tras ellos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "blancos",
+    "los blancos",
+    "caballos blancos",
+    "los caballos blancos"
+   ],
+   "mostrar": "Los blancos"
+  },
+  {
+   "id": "ZAC06-D04",
+   "dif": "dificil",
+   "ref": "Zac 6:6",
+   "pregunta": "En la visión de Zacarías de los cuatro carros, ¿hacia qué tierra salieron los caballos overos?",
+   "explicacion": "Cada color de caballos se nombra aparte.",
+   "verificar": [
+    {
+     "ref": "6:6",
+     "contiene": [
+      "los overos salieron hacia la tierra del sur"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sur",
+    "el sur",
+    "al sur",
+    "del sur",
+    "hacia el sur",
+    "tierra del sur",
+    "la tierra del sur",
+    "hacia la tierra del sur"
+   ],
+   "mostrar": "Hacia la tierra del sur"
+  },
+  {
+   "id": "ZAC06-D05",
+   "dif": "dificil",
+   "ref": "Zac 6:7",
+   "pregunta": "En la visión de Zacarías de los cuatro carros, ¿por qué se afanaron los caballos alazanes?",
+   "explicacion": "Recibieron la orden de ir, y lo hicieron.",
+   "verificar": [
+    {
+     "ref": "6:7",
+     "contiene": [
+      "los alazanes salieron y se afanaron por ir a recorrer la tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por ir a recorrer la tierra",
+    "Por volver a los montes",
+    "Por alcanzar a los overos",
+    "Por llegar a Jerusalén"
+   ]
+  },
+  {
+   "id": "ZAC06-D06",
+   "dif": "dificil",
+   "ref": "Zac 6:8",
+   "pregunta": "Al final de la visión de los cuatro carros, ¿qué se le dice a Zacarías que hicieron reposar algunos de los que salieron?",
+   "explicacion": "Lo oye Zacarías cuando es llamado.",
+   "verificar": [
+    {
+     "ref": "6:8",
+     "contiene": [
+      "hicieron reposar mi Espíritu en la tierra del norte"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "«Mi Espíritu»",
+    "«Mi enojo»",
+    "«Mi mano»",
+    "«Mi gloria»"
+   ]
+  },
+  {
+   "id": "ZAC06-D07",
+   "dif": "dificil",
+   "ref": "Zac 6:10",
+   "pregunta": "¿Qué tres hombres del cautiverio debía tomar Zacarías antes de hacer las coronas?",
+   "explicacion": "Jehová los llama por su nombre.",
+   "verificar": [
+    {
+     "ref": "6:10",
+     "contiene": [
+      "Toma de los del cautiverio a Heldai, a Tobías y a Jedaías"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "heldai tobias jedaias",
+    "heldai tobias y jedaias",
+    "a heldai a tobias y a jedaias"
+   ],
+   "mostrar": "Heldai, Tobías y Jedaías",
+   "conjunto": true
+  },
+  {
+   "id": "ZAC06-D08",
+   "dif": "dificil",
+   "ref": "Zac 6:10",
+   "pregunta": "¿En casa de quién debía entrar Zacarías el día en que tomara a los hombres del cautiverio?",
+   "explicacion": "Debía ir aquel mismo día.",
+   "verificar": [
+    {
+     "ref": "6:10",
+     "contiene": [
+      "entrarás en casa de Josías hijo de Sofonías"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Josías hijo de Sofonías",
+    "De Jeremías hijo de Hilcías",
+    "De Semaías hijo de Delaía",
+    "De Mesulam hijo de Berequías"
+   ]
+  },
+  {
+   "id": "ZAC06-D09",
+   "dif": "dificil",
+   "ref": "Zac 6:13",
+   "pregunta": "En las palabras que Zacarías debía decir al sumo sacerdote, ¿qué llevará el varón que brotará de sus raíces?",
+   "explicacion": "También se sentará en su trono.",
+   "verificar": [
+    {
+     "ref": "6:12",
+     "contiene": [
+      "el cual brotará de sus raíces"
+     ]
+    },
+    {
+     "ref": "6:13",
+     "contiene": [
+      "él llevará gloria"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Gloria",
+    "Espada",
+    "Incienso",
+    "Cetro"
+   ]
+  },
+  {
+   "id": "ZAC06-D10",
+   "dif": "dificil",
+   "ref": "Zac 6:13",
+   "pregunta": "Al hablar del varón que dominará en su trono y del sacerdote a su lado, ¿qué dice Jehová que habrá entre ambos?",
+   "explicacion": "Zacarías debía decirlo al sumo sacerdote.",
+   "verificar": [
+    {
+     "ref": "6:13",
+     "contiene": [
+      "habrá sacerdote a su lado; y consejo de paz habrá entre ambos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Consejo de paz",
+    "Pacto de sal",
+    "Palabra de juicio",
+    "Cántico de gozo"
+   ]
+  },
+  {
+   "id": "ZAC06-D11",
+   "dif": "dificil",
+   "ref": "Zac 6:14",
+   "pregunta": "¿Como qué servirán en el templo de Jehová las coronas que Zacarías debía hacer?",
+   "explicacion": "Jehová nombra a los hombres a quienes servirán.",
+   "verificar": [
+    {
+     "ref": "6:14",
+     "contiene": [
+      "Las coronas servirán",
+      "como memoria en el templo de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como memoria",
+    "Como tributo",
+    "Como rescate",
+    "Como primicia"
+   ]
+  }
+ ]
+}

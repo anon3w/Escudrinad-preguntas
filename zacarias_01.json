@@ -1,0 +1,582 @@
+{
+ "libro": "Zacarías",
+ "nivel": "Zacarías 1",
+ "titulo": "La visión de los mirtos",
+ "capitulos": [
+  1
+ ],
+ "preguntas": [
+  {
+   "id": "ZAC01-F01",
+   "dif": "facil",
+   "ref": "Zac 1:1",
+   "pregunta": "¿Cómo se llamaba el padre del profeta Zacarías, según el comienzo de su libro?",
+   "explicacion": "El nombre aparece en el primer versículo del libro.",
+   "verificar": [
+    {
+     "ref": "1:1",
+     "contiene": [
+      "al profeta Zacarías hijo de Berequías"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "berequias"
+   ],
+   "mostrar": "Berequías"
+  },
+  {
+   "id": "ZAC01-F02",
+   "dif": "facil",
+   "ref": "Zac 1:4",
+   "pregunta": "En la primera palabra que vino a Zacarías, ¿como quiénes manda Jehová al pueblo que no sea?",
+   "explicacion": "Ellos no atendieron ni escucharon.",
+   "verificar": [
+    {
+     "ref": "1:4",
+     "contiene": [
+      "No seáis como vuestros padres"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como sus padres",
+    "Como sus reyes",
+    "Como sus pastores",
+    "Como sus vecinos"
+   ]
+  },
+  {
+   "id": "ZAC01-F03",
+   "dif": "facil",
+   "ref": "Zac 1:8",
+   "pregunta": "En la visión de Zacarías del varón entre los mirtos, ¿de qué color era el caballo sobre el que cabalgaba?",
+   "explicacion": "El varón cabalgaba sobre él entre los mirtos.",
+   "verificar": [
+    {
+     "ref": "1:8",
+     "contiene": [
+      "un varón que cabalgaba sobre un caballo alazán"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Alazán",
+    "Negro",
+    "Blanco",
+    "Overo"
+   ]
+  },
+  {
+   "id": "ZAC01-F04",
+   "dif": "facil",
+   "ref": "Zac 1:8",
+   "pregunta": "¿En qué momento vio Zacarías al varón que estaba entre los mirtos?",
+   "explicacion": "Así empieza el relato de esa visión.",
+   "verificar": [
+    {
+     "ref": "1:8",
+     "contiene": [
+      "Vi de noche, y he aquí un varón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De noche",
+    "Al amanecer",
+    "Al mediodía",
+    "Al caer la tarde"
+   ]
+  },
+  {
+   "id": "ZAC01-F05",
+   "dif": "facil",
+   "ref": "Zac 1:10",
+   "pregunta": "En la visión del varón entre los mirtos, ¿a qué dice él que Jehová ha enviado a los que ve Zacarías?",
+   "explicacion": "Zacarías había preguntado qué eran.",
+   "verificar": [
+    {
+     "ref": "1:10",
+     "contiene": [
+      "Estos son los que Jehová ha enviado a recorrer la tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A recorrer la tierra",
+    "A guardar los caminos",
+    "A reunir a los cautivos",
+    "A anunciar la guerra"
+   ]
+  },
+  {
+   "id": "ZAC01-F06",
+   "dif": "facil",
+   "ref": "Zac 1:12",
+   "pregunta": "En la visión de los mirtos, ¿quién pregunta a Jehová hasta cuándo no tendrá piedad de Jerusalén?",
+   "explicacion": "Pregunta también por las ciudades de Judá.",
+   "verificar": [
+    {
+     "ref": "1:12",
+     "contiene": [
+      "Respondió el ángel de Jehová y dijo: Oh Jehová de los ejércitos, ¿hasta cuándo no tendrás piedad de Jerusalén"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El ángel de Jehová",
+    "El profeta Zacarías",
+    "El sumo sacerdote",
+    "Un anciano de Judá"
+   ]
+  },
+  {
+   "id": "ZAC01-F07",
+   "dif": "facil",
+   "ref": "Zac 1:12",
+   "pregunta": "¿Por espacio de cuántos años había estado Jehová airado con Jerusalén y las ciudades de Judá, según se dice en la visión de los mirtos?",
+   "explicacion": "Se dice al preguntar hasta cuándo no tendrá piedad.",
+   "verificar": [
+    {
+     "ref": "1:12",
+     "contiene": [
+      "has estado airado por espacio de setenta años"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "setenta",
+    "70",
+    "setenta anos",
+    "70 anos"
+   ],
+   "mostrar": "Setenta"
+  },
+  {
+   "id": "ZAC01-F08",
+   "dif": "facil",
+   "ref": "Zac 1:16",
+   "pregunta": "En el mensaje que Zacarías debe clamar, ¿con qué dice Jehová que se ha vuelto a Jerusalén?",
+   "explicacion": "También se anuncia consuelo para Sion.",
+   "verificar": [
+    {
+     "ref": "1:16",
+     "contiene": [
+      "Yo me he vuelto a Jerusalén con misericordia"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "con misericordia",
+    "misericordia",
+    "con su misericordia"
+   ],
+   "mostrar": "Con misericordia"
+  },
+  {
+   "id": "ZAC01-F09",
+   "dif": "facil",
+   "ref": "Zac 1:16",
+   "pregunta": "En el mensaje que Zacarías debe clamar, ¿qué dice Jehová que será edificado en Jerusalén?",
+   "explicacion": "Lo anuncia al decir que se ha vuelto a la ciudad.",
+   "verificar": [
+    {
+     "ref": "1:16",
+     "contiene": [
+      "en ella será edificada mi casa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su casa",
+    "Su altar",
+    "Su trono",
+    "Su muro"
+   ]
+  },
+  {
+   "id": "ZAC01-F10",
+   "dif": "facil",
+   "ref": "Zac 1:18",
+   "pregunta": "¿Cuántos cuernos vio Zacarías cuando alzó sus ojos y miró?",
+   "explicacion": "Preguntó al ángel qué eran.",
+   "verificar": [
+    {
+     "ref": "1:18",
+     "contiene": [
+      "y he aquí cuatro cuernos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cuatro",
+    "4",
+    "cuatro cuernos",
+    "4 cuernos"
+   ],
+   "mostrar": "Cuatro"
+  },
+  {
+   "id": "ZAC01-F11",
+   "dif": "facil",
+   "ref": "Zac 1:19",
+   "pregunta": "En la visión de Zacarías, ¿qué dice el ángel que hicieron los cuernos a Judá, a Israel y a Jerusalén?",
+   "explicacion": "Es la respuesta a la pregunta de Zacarías.",
+   "verificar": [
+    {
+     "ref": "1:19",
+     "contiene": [
+      "Estos son los cuernos que dispersaron a Judá, a Israel y a Jerusalén"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los dispersaron",
+    "Los cercaron",
+    "Los empobrecieron",
+    "Los defendieron"
+   ]
+  },
+  {
+   "id": "ZAC01-F12",
+   "dif": "facil",
+   "ref": "Zac 1:20",
+   "pregunta": "¿A quiénes mostró Jehová a Zacarías después de que viera los cuernos?",
+   "explicacion": "Zacarías preguntó qué venían a hacer.",
+   "verificar": [
+    {
+     "ref": "1:20",
+     "contiene": [
+      "Me mostró luego Jehová cuatro carpinteros"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "carpinteros",
+    "a carpinteros",
+    "cuatro carpinteros",
+    "a cuatro carpinteros",
+    "4 carpinteros",
+    "a 4 carpinteros",
+    "los carpinteros",
+    "a los carpinteros",
+    "unos carpinteros",
+    "a unos carpinteros"
+   ],
+   "mostrar": "A cuatro carpinteros"
+  },
+  {
+   "id": "ZAC01-D01",
+   "dif": "dificil",
+   "ref": "Zac 1:1",
+   "pregunta": "¿En qué mes vino a Zacarías la primera palabra de Jehová que recoge su libro?",
+   "explicacion": "Con esa fecha empieza el libro.",
+   "verificar": [
+    {
+     "ref": "1:1",
+     "contiene": [
+      "En el octavo mes del año segundo de Darío, vino palabra de Jehová al profeta Zacarías"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "octavo",
+    "el octavo",
+    "en el octavo",
+    "octavo mes",
+    "el octavo mes",
+    "en el octavo mes",
+    "mes octavo",
+    "8",
+    "el 8",
+    "mes 8"
+   ],
+   "mostrar": "En el octavo mes"
+  },
+  {
+   "id": "ZAC01-D02",
+   "dif": "dificil",
+   "ref": "Zac 1:5",
+   "pregunta": "En la primera palabra de Jehová a Zacarías, ¿de quiénes se pregunta si han de vivir para siempre?",
+   "explicacion": "La pregunta queda sin respuesta en el versículo.",
+   "verificar": [
+    {
+     "ref": "1:5",
+     "contiene": [
+      "y los profetas, ¿han de vivir para siempre?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De los profetas",
+    "De los reyes",
+    "De los sacerdotes",
+    "De los jueces"
+   ]
+  },
+  {
+   "id": "ZAC01-D03",
+   "dif": "dificil",
+   "ref": "Zac 1:6",
+   "pregunta": "En la primera palabra que vino a Zacarías, ¿qué dice Jehová que mandó a sus siervos, además de sus palabras?",
+   "explicacion": "Jehová pregunta si no alcanzaron a los padres.",
+   "verificar": [
+    {
+     "ref": "1:6",
+     "contiene": [
+      "mis palabras y mis ordenanzas que mandé a mis siervos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ordenanzas",
+    "sus ordenanzas",
+    "las ordenanzas",
+    "mis ordenanzas"
+   ],
+   "mostrar": "Sus ordenanzas"
+  },
+  {
+   "id": "ZAC01-D04",
+   "dif": "dificil",
+   "ref": "Zac 1:7",
+   "pregunta": "¿Qué día del mes undécimo vino palabra de Jehová al profeta Zacarías?",
+   "explicacion": "Fue en el año segundo de Darío.",
+   "verificar": [
+    {
+     "ref": "1:7",
+     "contiene": [
+      "A los veinticuatro días del mes undécimo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "veinticuatro",
+    "24",
+    "el veinticuatro",
+    "el 24",
+    "dia veinticuatro",
+    "dia 24",
+    "el dia veinticuatro",
+    "el dia 24",
+    "a los veinticuatro dias",
+    "a los 24 dias"
+   ],
+   "mostrar": "El veinticuatro"
+  },
+  {
+   "id": "ZAC01-D05",
+   "dif": "dificil",
+   "ref": "Zac 1:7",
+   "pregunta": "¿Qué nombre tiene el mes undécimo en el libro de Zacarías?",
+   "explicacion": "En ese mes vino palabra de Jehová a Zacarías.",
+   "verificar": [
+    {
+     "ref": "1:7",
+     "contiene": [
+      "del mes undécimo, que es el mes de Sebat"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sebat",
+    "Quisleu",
+    "Elul",
+    "Adar"
+   ]
+  },
+  {
+   "id": "ZAC01-D06",
+   "dif": "dificil",
+   "ref": "Zac 1:8",
+   "pregunta": "¿Dónde estaban los mirtos entre los que vio Zacarías a un varón a caballo?",
+   "explicacion": "Detrás del varón había más caballos.",
+   "verificar": [
+    {
+     "ref": "1:8",
+     "contiene": [
+      "entre los mirtos que había en la hondura"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En la hondura",
+    "En la ribera",
+    "En el collado",
+    "En el huerto"
+   ]
+  },
+  {
+   "id": "ZAC01-D07",
+   "dif": "dificil",
+   "ref": "Zac 1:11",
+   "pregunta": "En la visión de los mirtos, ¿cómo se dice que está toda la tierra?",
+   "explicacion": "Se lo dicen al ángel de Jehová.",
+   "verificar": [
+    {
+     "ref": "1:11",
+     "contiene": [
+      "toda la tierra está reposada y quieta"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Reposada y quieta",
+    "Seca y desolada",
+    "Llena de violencia",
+    "Cubierta de tinieblas"
+   ]
+  },
+  {
+   "id": "ZAC01-D08",
+   "dif": "dificil",
+   "ref": "Zac 1:13",
+   "pregunta": "¿Cómo fueron las palabras que Jehová respondió al ángel que hablaba con Zacarías en la visión de los mirtos?",
+   "explicacion": "Después el ángel mandó a Zacarías clamar.",
+   "verificar": [
+    {
+     "ref": "1:13",
+     "contiene": [
+      "Jehová respondió buenas palabras, palabras consoladoras"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Buenas y consoladoras",
+    "Breves y severas",
+    "Ocultas y selladas",
+    "Duras y airadas"
+   ]
+  },
+  {
+   "id": "ZAC01-D09",
+   "dif": "dificil",
+   "ref": "Zac 1:15",
+   "pregunta": "En el mensaje que Zacarías debe clamar, ¿cómo dice Jehová que estaba cuando las naciones agravaron el mal?",
+   "explicacion": "Ahora dice estar muy airado contra ellas.",
+   "verificar": [
+    {
+     "ref": "1:15",
+     "contiene": [
+      "cuando yo estaba enojado un poco, ellos agravaron el mal"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Enojado un poco",
+    "Callado por un tiempo",
+    "Alejado de Sion",
+    "Cansado de esperar"
+   ]
+  },
+  {
+   "id": "ZAC01-D10",
+   "dif": "dificil",
+   "ref": "Zac 1:16",
+   "pregunta": "En el mensaje que Zacarías debe clamar, ¿qué dice Jehová que será tendido sobre Jerusalén?",
+   "explicacion": "Lo dice después de hablar de su casa.",
+   "verificar": [
+    {
+     "ref": "1:16",
+     "contiene": [
+      "la plomada será tendida sobre Jerusalén"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La plomada",
+    "La red",
+    "El velo",
+    "El manto"
+   ]
+  },
+  {
+   "id": "ZAC01-D11",
+   "dif": "dificil",
+   "ref": "Zac 1:17",
+   "pregunta": "En el mensaje que Zacarías debe clamar, ¿con la abundancia de qué rebosarán las ciudades de Jehová?",
+   "explicacion": "El anuncio nombra también a Sion y a Jerusalén.",
+   "verificar": [
+    {
+     "ref": "1:17",
+     "contiene": [
+      "Aún rebosarán mis ciudades con la abundancia del bien"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Del bien",
+    "Del trigo",
+    "Del oro",
+    "Del ganado"
+   ]
+  },
+  {
+   "id": "ZAC01-D12",
+   "dif": "dificil",
+   "ref": "Zac 1:21",
+   "pregunta": "En la explicación que recibe Zacarías sobre los cuernos, ¿qué se dice que ninguno alzó en Judá?",
+   "explicacion": "Se dice al explicar lo que hicieron los cuernos.",
+   "verificar": [
+    {
+     "ref": "1:21",
+     "contiene": [
+      "tanto que ninguno alzó su cabeza"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cabeza",
+    "la cabeza",
+    "su cabeza"
+   ],
+   "mostrar": "Su cabeza"
+  },
+  {
+   "id": "ZAC01-D13",
+   "dif": "dificil",
+   "ref": "Zac 1:21",
+   "pregunta": "En la visión de Zacarías, ¿qué han venido a hacer con los cuernos de las naciones los que Jehová le mostró después?",
+   "explicacion": "También han venido para hacerlos temblar.",
+   "verificar": [
+    {
+     "ref": "1:21",
+     "contiene": [
+      "para derribar los cuernos de las naciones"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Derribarlos",
+    "Repartirlos",
+    "Medirlos",
+    "Enterrarlos"
+   ]
+  }
+ ]
+}

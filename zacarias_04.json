@@ -1,0 +1,387 @@
+{
+ "libro": "Zacarías",
+ "nivel": "Zacarías 4",
+ "titulo": "La visión del candelabro",
+ "capitulos": [
+  4
+ ],
+ "preguntas": [
+  {
+   "id": "ZAC04-F01",
+   "dif": "facil",
+   "ref": "Zac 4:1",
+   "pregunta": "¿Qué hizo con Zacarías el ángel que hablaba con él antes de la visión del candelabro?",
+   "explicacion": "Después le preguntó qué veía.",
+   "verificar": [
+    {
+     "ref": "4:1",
+     "contiene": [
+      "Volvió el ángel que hablaba conmigo, y me despertó"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo despertó",
+    "Lo ungió",
+    "Lo tomó de la mano",
+    "Lo llevó a un monte"
+   ]
+  },
+  {
+   "id": "ZAC04-F02",
+   "dif": "facil",
+   "ref": "Zac 4:2",
+   "pregunta": "¿De qué era todo el candelabro que vio Zacarías?",
+   "explicacion": "Lo dice cuando el ángel le pregunta qué ve.",
+   "verificar": [
+    {
+     "ref": "4:2",
+     "contiene": [
+      "un candelabro todo de oro"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "oro",
+    "de oro",
+    "todo de oro",
+    "de oro todo"
+   ],
+   "mostrar": "De oro"
+  },
+  {
+   "id": "ZAC04-F03",
+   "dif": "facil",
+   "ref": "Zac 4:2",
+   "pregunta": "¿Cuántas lámparas había encima del candelabro que vio Zacarías?",
+   "explicacion": "Zacarías lo cuenta al describir lo que ve.",
+   "verificar": [
+    {
+     "ref": "4:2",
+     "contiene": [
+      "sus siete lámparas encima del candelabro"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "siete",
+    "7",
+    "siete lamparas",
+    "7 lamparas"
+   ],
+   "mostrar": "Siete"
+  },
+  {
+   "id": "ZAC04-F04",
+   "dif": "facil",
+   "ref": "Zac 4:3",
+   "pregunta": "¿Qué árboles vio Zacarías junto al candelabro, uno a la derecha y otro a la izquierda?",
+   "explicacion": "Zacarías pregunta al ángel qué significan.",
+   "verificar": [
+    {
+     "ref": "4:3",
+     "contiene": [
+      "Y junto a él dos olivos, el uno a la derecha del depósito"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Olivos",
+    "Cedros",
+    "Higueras",
+    "Palmeras"
+   ]
+  },
+  {
+   "id": "ZAC04-F05",
+   "dif": "facil",
+   "ref": "Zac 4:6",
+   "pregunta": "¿Cómo termina la palabra de Jehová a Zorobabel: «No con ejército, ni con fuerza, sino con…»?",
+   "explicacion": "El ángel se lo dice a Zacarías.",
+   "verificar": [
+    {
+     "ref": "4:6",
+     "contiene": [
+      "No con ejército, ni con fuerza, sino con mi Espíritu"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Mi Espíritu",
+    "Mi palabra",
+    "Mi brazo",
+    "Mi nombre"
+   ]
+  },
+  {
+   "id": "ZAC04-F06",
+   "dif": "facil",
+   "ref": "Zac 4:7",
+   "pregunta": "En el libro de Zacarías, ¿a qué será reducido el gran monte delante de Zorobabel?",
+   "explicacion": "Antes se le pregunta quién es.",
+   "verificar": [
+    {
+     "ref": "4:7",
+     "contiene": [
+      "Delante de Zorobabel serás reducido a llanura"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A llanura",
+    "A polvo",
+    "A ceniza",
+    "A desierto"
+   ]
+  },
+  {
+   "id": "ZAC04-F07",
+   "dif": "facil",
+   "ref": "Zac 4:9",
+   "pregunta": "En la palabra de Jehová a Zacarías, ¿qué parte de la casa echarán las manos de Zorobabel?",
+   "explicacion": "Sus manos también la acabarán.",
+   "verificar": [
+    {
+     "ref": "4:9",
+     "contiene": [
+      "Las manos de Zorobabel echarán el cimiento de esta casa"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cimiento",
+    "el cimiento",
+    "los cimientos",
+    "cimientos"
+   ],
+   "mostrar": "El cimiento"
+  },
+  {
+   "id": "ZAC04-F08",
+   "dif": "facil",
+   "ref": "Zac 4:10",
+   "pregunta": "En el libro de Zacarías, ¿qué verán en la mano de Zorobabel los que se alegrarán?",
+   "explicacion": "Antes habían menospreciado algo.",
+   "verificar": [
+    {
+     "ref": "4:10",
+     "contiene": [
+      "verán la plomada en la mano de Zorobabel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La plomada",
+    "El cetro",
+    "La espada",
+    "La lámpara"
+   ]
+  },
+  {
+   "id": "ZAC04-F09",
+   "dif": "facil",
+   "ref": "Zac 4:14",
+   "pregunta": "En la visión del candelabro, ¿quiénes dice el ángel que son los dos que están delante del Señor de toda la tierra?",
+   "explicacion": "Zacarías había dicho que no sabía qué era aquello.",
+   "verificar": [
+    {
+     "ref": "4:14",
+     "contiene": [
+      "Estos son los dos ungidos que están delante del Señor de toda la tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los dos ungidos",
+    "Los dos profetas",
+    "Los dos reyes",
+    "Los dos mensajeros"
+   ]
+  },
+  {
+   "id": "ZAC04-D01",
+   "dif": "dificil",
+   "ref": "Zac 4:2",
+   "pregunta": "En la visión de Zacarías, ¿qué había encima del candelabro, además de las lámparas?",
+   "explicacion": "Zacarías lo describe antes que las lámparas.",
+   "verificar": [
+    {
+     "ref": "4:2",
+     "contiene": [
+      "un candelabro todo de oro, con un depósito encima"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un depósito",
+    "Un velo",
+    "Una corona",
+    "Un incensario"
+   ]
+  },
+  {
+   "id": "ZAC04-D02",
+   "dif": "dificil",
+   "ref": "Zac 4:2",
+   "pregunta": "En la visión del candelabro, ¿qué vio Zacarías que había para las lámparas que estaban encima de él?",
+   "explicacion": "Había tantos como lámparas.",
+   "verificar": [
+    {
+     "ref": "4:2",
+     "contiene": [
+      "siete tubos para las lámparas que están encima de él"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tubos",
+    "Cadenas",
+    "Platillos",
+    "Despabiladeras"
+   ]
+  },
+  {
+   "id": "ZAC04-D03",
+   "dif": "dificil",
+   "ref": "Zac 4:7",
+   "pregunta": "En el libro de Zacarías, ¿qué sacará Zorobabel con aclamaciones?",
+   "explicacion": "Se dice después de hablar del gran monte.",
+   "verificar": [
+    {
+     "ref": "4:7",
+     "contiene": [
+      "él sacará la primera piedra con aclamaciones"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La primera piedra",
+    "El candelabro",
+    "El arca",
+    "Los vasos del templo"
+   ]
+  },
+  {
+   "id": "ZAC04-D04",
+   "dif": "dificil",
+   "ref": "Zac 4:7",
+   "pregunta": "En el libro de Zacarías, ¿qué dicen las aclamaciones que se oyen con Zorobabel?",
+   "explicacion": "Se dice después de hablar del gran monte.",
+   "verificar": [
+    {
+     "ref": "4:7",
+     "contiene": [
+      "con aclamaciones de: Gracia, gracia a ella"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Gracia, gracia a ella",
+    "Paz, paz a ella",
+    "Gloria, gloria a ella",
+    "Salud, salud a ella"
+   ]
+  },
+  {
+   "id": "ZAC04-D05",
+   "dif": "dificil",
+   "ref": "Zac 4:10",
+   "pregunta": "En el libro de Zacarías, ¿qué habían menospreciado los que se alegrarán al mirar la mano de Zorobabel?",
+   "explicacion": "Verán algo en la mano de Zorobabel.",
+   "verificar": [
+    {
+     "ref": "4:10",
+     "contiene": [
+      "los que menospreciaron el día de las pequeñeces se alegrarán"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El día de las pequeñeces",
+    "El día de la angustia",
+    "El día de las ofrendas",
+    "El día de la cosecha"
+   ]
+  },
+  {
+   "id": "ZAC04-D06",
+   "dif": "dificil",
+   "ref": "Zac 4:10",
+   "pregunta": "En la visión del candelabro, ¿qué se dice que recorre toda la tierra?",
+   "explicacion": "El texto habla de «estos siete».",
+   "verificar": [
+    {
+     "ref": "4:10",
+     "contiene": [
+      "Estos siete son los ojos de Jehová, que recorren toda la tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los ojos de Jehová",
+    "Los carros de Jehová",
+    "Los ángeles de Jehová",
+    "Los vientos de Jehová"
+   ]
+  },
+  {
+   "id": "ZAC04-D07",
+   "dif": "dificil",
+   "ref": "Zac 4:12",
+   "pregunta": "En la visión del candelabro, ¿qué vierten de sí las dos ramas por las que pregunta Zacarías?",
+   "explicacion": "Lo hacen por medio de dos tubos de oro.",
+   "verificar": [
+    {
+     "ref": "4:12",
+     "contiene": [
+      "las dos ramas de olivo que por medio de dos tubos de oro vierten de sí aceite como oro"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "aceite",
+    "el aceite",
+    "aceite como oro"
+   ],
+   "mostrar": "Aceite"
+  },
+  {
+   "id": "ZAC04-D08",
+   "dif": "dificil",
+   "ref": "Zac 4:4",
+   "pregunta": "¿Cómo llama Zacarías al ángel al preguntarle qué es lo que ve en la visión del candelabro?",
+   "explicacion": "El ángel le contesta con otra pregunta.",
+   "verificar": [
+    {
+     "ref": "4:4",
+     "contiene": [
+      "diciendo a aquel ángel que hablaba conmigo: ¿Qué es esto, señor mío?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Señor mío",
+    "Padre mío",
+    "Varón de Dios",
+    "Santo de Dios"
+   ]
+  }
+ ]
+}

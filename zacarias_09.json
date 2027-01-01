@@ -1,0 +1,519 @@
+{
+ "libro": "Zacarías",
+ "nivel": "Zacarías 9",
+ "titulo": "El rey que viene a Sion",
+ "capitulos": [
+  9
+ ],
+ "preguntas": [
+  {
+   "id": "ZAC09-F01",
+   "dif": "facil",
+   "ref": "Zac 9:1",
+   "pregunta": "La profecía de Zacarías 9 está contra la tierra de Hadrac, ¿y sobre qué otro lugar?",
+   "explicacion": "Así comienza la profecía.",
+   "verificar": [
+    {
+     "ref": "9:1",
+     "contiene": [
+      "está contra la tierra de Hadrac y sobre Damasco"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "damasco",
+    "sobre damasco"
+   ],
+   "mostrar": "Sobre Damasco"
+  },
+  {
+   "id": "ZAC09-F02",
+   "dif": "facil",
+   "ref": "Zac 9:4",
+   "pregunta": "En la profecía de Zacarías 9, ¿de qué será consumida Tiro?",
+   "explicacion": "Antes se dice que el Señor la empobrecerá.",
+   "verificar": [
+    {
+     "ref": "9:3",
+     "contiene": [
+      "Tiro se edificó fortaleza"
+     ]
+    },
+    {
+     "ref": "9:4",
+     "contiene": [
+      "ella será consumida de fuego"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "fuego",
+    "de fuego",
+    "del fuego",
+    "por el fuego",
+    "el fuego"
+   ],
+   "mostrar": "De fuego"
+  },
+  {
+   "id": "ZAC09-F03",
+   "dif": "facil",
+   "ref": "Zac 9:6",
+   "pregunta": "En la profecía de Zacarías 9, ¿quién habitará en Asdod?",
+   "explicacion": "Se dice al hablar de varias ciudades.",
+   "verificar": [
+    {
+     "ref": "9:6",
+     "contiene": [
+      "Habitará en Asdod un extranjero"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un extranjero",
+    "Un profeta",
+    "Un sacerdote",
+    "Un valiente"
+   ]
+  },
+  {
+   "id": "ZAC09-F04",
+   "dif": "facil",
+   "ref": "Zac 9:6",
+   "pregunta": "En la profecía de Zacarías 9, ¿a la soberbia de quiénes se pondrá fin?",
+   "explicacion": "La profecía nombra antes varias ciudades.",
+   "verificar": [
+    {
+     "ref": "9:6",
+     "contiene": [
+      "pondré fin a la soberbia de los filisteos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "filisteos",
+    "los filisteos",
+    "de los filisteos",
+    "a la de los filisteos"
+   ],
+   "mostrar": "De los filisteos"
+  },
+  {
+   "id": "ZAC09-F05",
+   "dif": "facil",
+   "ref": "Zac 9:8",
+   "pregunta": "En Zacarías 9 se dice «acamparé alrededor de mi casa». ¿Como qué?",
+   "explicacion": "Será para que ninguno vaya ni venga.",
+   "verificar": [
+    {
+     "ref": "9:8",
+     "contiene": [
+      "acamparé alrededor de mi casa como un guarda"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como un guarda",
+    "Como un rey",
+    "Como un león",
+    "Como un pastor"
+   ]
+  },
+  {
+   "id": "ZAC09-F06",
+   "dif": "facil",
+   "ref": "Zac 9:9",
+   "pregunta": "¿Sobre qué vendrá cabalgando el rey que se anuncia a la hija de Sion en Zacarías 9?",
+   "explicacion": "El texto añade «sobre un pollino hijo de asna».",
+   "verificar": [
+    {
+     "ref": "9:9",
+     "contiene": [
+      "he aquí tu rey vendrá a ti",
+      "cabalgando sobre un asno, sobre un pollino hijo de asna"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "asno",
+    "un asno",
+    "sobre un asno",
+    "pollino",
+    "un pollino",
+    "sobre un pollino",
+    "pollino hijo de asna",
+    "un pollino hijo de asna",
+    "sobre un pollino hijo de asna"
+   ],
+   "mostrar": "Sobre un asno"
+  },
+  {
+   "id": "ZAC09-F07",
+   "dif": "facil",
+   "ref": "Zac 9:11",
+   "pregunta": "En Zacarías 9, ¿qué no había en la cisterna de la que fueron sacados los presos?",
+   "explicacion": "También se habla de la sangre del pacto.",
+   "verificar": [
+    {
+     "ref": "9:11",
+     "contiene": [
+      "yo he sacado tus presos de la cisterna en que no hay agua"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "agua",
+    "el agua"
+   ],
+   "mostrar": "Agua"
+  },
+  {
+   "id": "ZAC09-F08",
+   "dif": "facil",
+   "ref": "Zac 9:12",
+   "pregunta": "¿Cuánto se anuncia en Zacarías 9 que será restaurado a los «prisioneros de esperanza»?",
+   "explicacion": "Se les anuncia «hoy también».",
+   "verificar": [
+    {
+     "ref": "9:12",
+     "contiene": [
+      "oh prisioneros de esperanza; hoy también os anuncio que os restauraré el doble"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El doble",
+    "La mitad",
+    "Siete veces más",
+    "La décima parte"
+   ]
+  },
+  {
+   "id": "ZAC09-F09",
+   "dif": "facil",
+   "ref": "Zac 9:13",
+   "pregunta": "En Zacarías 9 se dice «he entesado para mí a Judá como arco». ¿Y qué hizo a Efraín?",
+   "explicacion": "Efraín y Judá se nombran juntos.",
+   "verificar": [
+    {
+     "ref": "9:13",
+     "contiene": [
+      "he entesado para mí a Judá como arco, e hice a Efraín su flecha"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su flecha",
+    "Su escudo",
+    "Su lanza",
+    "Su honda"
+   ]
+  },
+  {
+   "id": "ZAC09-F10",
+   "dif": "facil",
+   "ref": "Zac 9:14",
+   "pregunta": "En Zacarías 9, ¿qué tocará Jehová el Señor?",
+   "explicacion": "Irá entre torbellinos del austro.",
+   "verificar": [
+    {
+     "ref": "9:14",
+     "contiene": [
+      "Jehová el Señor tocará trompeta"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "trompeta",
+    "la trompeta",
+    "una trompeta"
+   ],
+   "mostrar": "Trompeta"
+  },
+  {
+   "id": "ZAC09-F11",
+   "dif": "facil",
+   "ref": "Zac 9:17",
+   "pregunta": "En Zacarías 9, ¿a quiénes alegrará el trigo?",
+   "explicacion": "También se habla del vino.",
+   "verificar": [
+    {
+     "ref": "9:17",
+     "contiene": [
+      "El trigo alegrará a los jóvenes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los jóvenes",
+    "A los ancianos",
+    "A los pobres",
+    "A los sacerdotes"
+   ]
+  },
+  {
+   "id": "ZAC09-D01",
+   "dif": "dificil",
+   "ref": "Zac 9:3",
+   "pregunta": "En la profecía de Zacarías 9, ¿como qué amontonó Tiro el oro?",
+   "explicacion": "También amontonó plata.",
+   "verificar": [
+    {
+     "ref": "9:3",
+     "contiene": [
+      "amontonó plata como polvo, y oro como lodo de las calles"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como lodo de las calles",
+    "Como arena del mar",
+    "Como trigo de la era",
+    "Como piedras del campo"
+   ]
+  },
+  {
+   "id": "ZAC09-D02",
+   "dif": "dificil",
+   "ref": "Zac 9:4",
+   "pregunta": "En la profecía de Zacarías 9, ¿dónde herirá el Señor el poderío de Tiro?",
+   "explicacion": "También se dice que la empobrecerá.",
+   "verificar": [
+    {
+     "ref": "9:3",
+     "contiene": [
+      "Tiro se edificó fortaleza"
+     ]
+    },
+    {
+     "ref": "9:4",
+     "contiene": [
+      "herirá en el mar su poderío"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "mar",
+    "el mar",
+    "en el mar"
+   ],
+   "mostrar": "En el mar"
+  },
+  {
+   "id": "ZAC09-D03",
+   "dif": "dificil",
+   "ref": "Zac 9:5",
+   "pregunta": "En la profecía de Zacarías 9, ¿de qué ciudad perecerá el rey?",
+   "explicacion": "También se dice que esa ciudad se dolerá.",
+   "verificar": [
+    {
+     "ref": "9:5",
+     "contiene": [
+      "perecerá el rey de Gaza"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Gaza",
+    "De Ascalón",
+    "De Ecrón",
+    "De Asdod"
+   ]
+  },
+  {
+   "id": "ZAC09-D04",
+   "dif": "dificil",
+   "ref": "Zac 9:5",
+   "pregunta": "En la profecía de Zacarías 9, ¿qué ciudad verá y temerá, y no será habitada?",
+   "explicacion": "Se nombra junto a otras ciudades.",
+   "verificar": [
+    {
+     "ref": "9:5",
+     "contiene": [
+      "Verá Ascalón, y temerá",
+      "Ascalón no será habitada"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ascalón",
+    "Gaza",
+    "Ecrón",
+    "Damasco"
+   ]
+  },
+  {
+   "id": "ZAC09-D05",
+   "dif": "dificil",
+   "ref": "Zac 9:7",
+   "pregunta": "En la profecía de Zacarías 9, ¿como quién será Ecrón?",
+   "explicacion": "Antes se dice que su esperanza será confundida.",
+   "verificar": [
+    {
+     "ref": "9:7",
+     "contiene": [
+      "Ecrón será como el jebuseo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como el jebuseo",
+    "Como el amorreo",
+    "Como el heteo",
+    "Como el cananeo"
+   ]
+  },
+  {
+   "id": "ZAC09-D06",
+   "dif": "dificil",
+   "ref": "Zac 9:9",
+   "pregunta": "¿Cómo es el rey que se anuncia a la hija de Sion en Zacarías 9, además de justo y salvador?",
+   "explicacion": "Se le dice a la hija de Sion que se alegre mucho.",
+   "verificar": [
+    {
+     "ref": "9:9",
+     "contiene": [
+      "he aquí tu rey vendrá a ti, justo y salvador, humilde"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Humilde",
+    "Temible",
+    "Anciano",
+    "Elocuente"
+   ]
+  },
+  {
+   "id": "ZAC09-D07",
+   "dif": "dificil",
+   "ref": "Zac 9:10",
+   "pregunta": "En Zacarías 9, ¿qué se anuncia que será destruido de Efraín?",
+   "explicacion": "También se habla de los caballos de Jerusalén.",
+   "verificar": [
+    {
+     "ref": "9:10",
+     "contiene": [
+      "de Efraín destruiré los carros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los carros",
+    "Los altares",
+    "Los muros",
+    "Los graneros"
+   ]
+  },
+  {
+   "id": "ZAC09-D08",
+   "dif": "dificil",
+   "ref": "Zac 9:10",
+   "pregunta": "En Zacarías 9 se anuncia un señorío «de mar a mar». ¿Desde dónde llegará hasta los fines de la tierra?",
+   "explicacion": "Se nombra así su extensión.",
+   "verificar": [
+    {
+     "ref": "9:10",
+     "contiene": [
+      "su señorío será de mar a mar, y desde el río hasta los fines de la tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Desde el río",
+    "Desde el monte",
+    "Desde el desierto",
+    "Desde el valle"
+   ]
+  },
+  {
+   "id": "ZAC09-D09",
+   "dif": "dificil",
+   "ref": "Zac 9:12",
+   "pregunta": "En Zacarías 9, ¿a dónde se manda volver a los «prisioneros de esperanza»?",
+   "explicacion": "Se les hace también un anuncio.",
+   "verificar": [
+    {
+     "ref": "9:12",
+     "contiene": [
+      "Volveos a la fortaleza, oh prisioneros de esperanza"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A la fortaleza",
+    "Al templo",
+    "Al desierto",
+    "A la viña"
+   ]
+  },
+  {
+   "id": "ZAC09-D10",
+   "dif": "dificil",
+   "ref": "Zac 9:13",
+   "pregunta": "En Zacarías 9, ¿contra los hijos de quién serán despertados los hijos de Sion?",
+   "explicacion": "La profecía se dirige a los dos por su nombre.",
+   "verificar": [
+    {
+     "ref": "9:13",
+     "contiene": [
+      "despertaré a tus hijos, oh Sion, contra tus hijos, oh Grecia"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "grecia",
+    "de grecia",
+    "los de grecia",
+    "contra los de grecia",
+    "los hijos de grecia",
+    "contra los hijos de grecia"
+   ],
+   "mostrar": "De Grecia"
+  },
+  {
+   "id": "ZAC09-D11",
+   "dif": "dificil",
+   "ref": "Zac 9:16",
+   "pregunta": "En Zacarías 9, ¿como qué serán enaltecidos en su tierra los que Jehová salvará en aquel día?",
+   "explicacion": "Jehová los salvará como rebaño de su pueblo.",
+   "verificar": [
+    {
+     "ref": "9:16",
+     "contiene": [
+      "los salvará en aquel día Jehová",
+      "como piedras de diadema serán enaltecidos en su tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como piedras de diadema",
+    "Como cedros del monte",
+    "Como estrellas del cielo",
+    "Como columnas del templo"
+   ]
+  }
+ ]
+}

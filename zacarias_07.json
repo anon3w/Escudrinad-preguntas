@@ -1,0 +1,486 @@
+{
+ "libro": "Zacarías",
+ "nivel": "Zacarías 7",
+ "titulo": "La consulta de Bet-el",
+ "capitulos": [
+  7
+ ],
+ "preguntas": [
+  {
+   "id": "ZAC07-F01",
+   "dif": "facil",
+   "ref": "Zac 7:2",
+   "pregunta": "¿Para qué envió el pueblo de Bet-el a unos hombres en tiempos de Zacarías, además de para hacer una consulta?",
+   "explicacion": "El texto da el nombre de dos de ellos.",
+   "verificar": [
+    {
+     "ref": "7:2",
+     "contiene": [
+      "el pueblo de Bet-el había enviado",
+      "a implorar el favor de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para implorar el favor de Jehová",
+    "Para pagar el tributo del rey",
+    "Para llevar madera al templo",
+    "Para celebrar la pascua"
+   ]
+  },
+  {
+   "id": "ZAC07-F02",
+   "dif": "facil",
+   "ref": "Zac 7:3",
+   "pregunta": "¿A qué dos grupos preguntaron los enviados de Bet-el si harían abstinencia?",
+   "explicacion": "Lo habían hecho ya algunos años.",
+   "verificar": [
+    {
+     "ref": "7:3",
+     "contiene": [
+      "a hablar a los sacerdotes",
+      "y a los profetas, diciendo",
+      "Haremos abstinencia"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sacerdotes profetas",
+    "sacerdotes y profetas",
+    "los sacerdotes y los profetas",
+    "a los sacerdotes y a los profetas",
+    "los sacerdotes y profetas",
+    "a los sacerdotes y profetas"
+   ],
+   "mostrar": "A los sacerdotes y a los profetas",
+   "conjunto": true
+  },
+  {
+   "id": "ZAC07-F03",
+   "dif": "facil",
+   "ref": "Zac 7:3",
+   "pregunta": "Los enviados de Bet-el hicieron una consulta en tiempos de Zacarías. ¿En qué mes preguntaron si llorarían?",
+   "explicacion": "También preguntaron por la abstinencia.",
+   "verificar": [
+    {
+     "ref": "7:3",
+     "contiene": [
+      "¿Lloraremos en el mes quinto?"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "quinto",
+    "el quinto",
+    "en el quinto",
+    "mes quinto",
+    "el mes quinto",
+    "en el mes quinto",
+    "quinto mes",
+    "el quinto mes",
+    "en el quinto mes",
+    "5"
+   ],
+   "mostrar": "En el mes quinto"
+  },
+  {
+   "id": "ZAC07-F04",
+   "dif": "facil",
+   "ref": "Zac 7:5",
+   "pregunta": "Cuando el pueblo de Bet-el preguntó por la abstinencia, ¿durante cuántos años dijo Jehová que habían ayunado y llorado?",
+   "explicacion": "Después les pregunta si ayunaron para él.",
+   "verificar": [
+    {
+     "ref": "7:5",
+     "contiene": [
+      "Cuando ayunasteis y llorasteis",
+      "estos setenta años"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "setenta",
+    "70",
+    "setenta anos",
+    "70 anos"
+   ],
+   "mostrar": "Setenta años"
+  },
+  {
+   "id": "ZAC07-F05",
+   "dif": "facil",
+   "ref": "Zac 7:6",
+   "pregunta": "Después de la consulta de Bet-el sobre la abstinencia, ¿para quiénes come y bebe el pueblo, según la pregunta de Jehová?",
+   "explicacion": "Antes les ha preguntado por sus ayunos.",
+   "verificar": [
+    {
+     "ref": "7:6",
+     "contiene": [
+      "cuando coméis y bebéis, ¿no coméis y bebéis para vosotros mismos?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para ellos mismos",
+    "Para los sacerdotes",
+    "Para sus hijos",
+    "Para los extranjeros"
+   ]
+  },
+  {
+   "id": "ZAC07-F06",
+   "dif": "facil",
+   "ref": "Zac 7:10",
+   "pregunta": "En las palabras de Jehová a Zacarías tras la consulta de Bet-el, ¿a quién manda no oprimir, además de a la viuda, al huérfano y al pobre?",
+   "explicacion": "También manda no pensar mal contra el hermano.",
+   "verificar": [
+    {
+     "ref": "7:10",
+     "contiene": [
+      "no oprimáis a la viuda, al huérfano, al extranjero ni al pobre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al extranjero",
+    "Al levita",
+    "Al anciano",
+    "Al jornalero"
+   ]
+  },
+  {
+   "id": "ZAC07-F07",
+   "dif": "facil",
+   "ref": "Zac 7:11",
+   "pregunta": "Según Zacarías 7, ¿qué volvieron los que no quisieron escuchar a Jehová?",
+   "explicacion": "También taparon sus oídos.",
+   "verificar": [
+    {
+     "ref": "7:11",
+     "contiene": [
+      "no quisieron escuchar, antes volvieron la espalda"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La espalda",
+    "El rostro",
+    "Las manos",
+    "Los ojos"
+   ]
+  },
+  {
+   "id": "ZAC07-F08",
+   "dif": "facil",
+   "ref": "Zac 7:12",
+   "pregunta": "Según Zacarías 7, ¿como qué pusieron su corazón los que no quisieron oír la ley?",
+   "explicacion": "Tampoco oyeron las palabras de Jehová.",
+   "verificar": [
+    {
+     "ref": "7:12",
+     "contiene": [
+      "pusieron su corazón como diamante, para no oír la ley"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "diamante",
+    "como diamante",
+    "como un diamante",
+    "un diamante"
+   ],
+   "mostrar": "Como diamante"
+  },
+  {
+   "id": "ZAC07-F09",
+   "dif": "facil",
+   "ref": "Zac 7:13",
+   "pregunta": "Según Zacarías 7, ¿qué hizo Jehová cuando clamaron los que antes no le escucharon?",
+   "explicacion": "Él había clamado antes a ellos.",
+   "verificar": [
+    {
+     "ref": "7:13",
+     "contiene": [
+      "así como él clamó, y no escucharon, también ellos clamaron, y yo no escuché"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No los escuchó",
+    "Los perdonó",
+    "Les envió un ángel",
+    "Los reunió en Sion"
+   ]
+  },
+  {
+   "id": "ZAC07-F10",
+   "dif": "facil",
+   "ref": "Zac 7:14",
+   "pregunta": "Según Zacarías 7, ¿con qué dice Jehová que esparció por las naciones a los que no escucharon?",
+   "explicacion": "La tierra fue desolada tras ellos.",
+   "verificar": [
+    {
+     "ref": "7:14",
+     "contiene": [
+      "los esparcí con torbellino por todas las naciones"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con torbellino",
+    "Con espada",
+    "Con fuego",
+    "Con granizo"
+   ]
+  },
+  {
+   "id": "ZAC07-D01",
+   "dif": "dificil",
+   "ref": "Zac 7:1",
+   "pregunta": "¿En qué año del rey Darío vino palabra de Jehová a Zacarías, cuando la consulta de Bet-el sobre la abstinencia?",
+   "explicacion": "El texto da también el mes y el día.",
+   "verificar": [
+    {
+     "ref": "7:1",
+     "contiene": [
+      "en el año cuarto del rey Darío vino palabra de Jehová a Zacarías"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cuarto",
+    "el cuarto",
+    "en el cuarto",
+    "ano cuarto",
+    "el ano cuarto",
+    "en el ano cuarto",
+    "cuarto ano",
+    "el cuarto ano",
+    "en el cuarto ano",
+    "4"
+   ],
+   "mostrar": "En el año cuarto"
+  },
+  {
+   "id": "ZAC07-D02",
+   "dif": "dificil",
+   "ref": "Zac 7:1",
+   "pregunta": "¿Cómo se llama el mes noveno, en el que vino palabra de Jehová a Zacarías cuando la consulta de Bet-el?",
+   "explicacion": "Fue en tiempos del rey Darío.",
+   "verificar": [
+    {
+     "ref": "7:1",
+     "contiene": [
+      "a los cuatro días del mes noveno, que es Quisleu"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Quisleu",
+    "Adar",
+    "Elul",
+    "Siván"
+   ]
+  },
+  {
+   "id": "ZAC07-D03",
+   "dif": "dificil",
+   "ref": "Zac 7:2",
+   "pregunta": "¿A quién envió el pueblo de Bet-el con Regem-melec y sus hombres?",
+   "explicacion": "Debían hablar a los que estaban en la casa de Jehová.",
+   "verificar": [
+    {
+     "ref": "7:2",
+     "contiene": [
+      "el pueblo de Bet-el había enviado a Sarezer, con Regem-melec y sus hombres"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sarezer",
+    "Tatnai",
+    "Sanbalat",
+    "Rehum"
+   ]
+  },
+  {
+   "id": "ZAC07-D04",
+   "dif": "dificil",
+   "ref": "Zac 7:5",
+   "pregunta": "Además del mes por el que preguntaron los enviados de Bet-el, ¿en qué otro mes dice Jehová que ayunaron y lloraron?",
+   "explicacion": "Jehová habla de esos ayunos a todo el pueblo del país.",
+   "verificar": [
+    {
+     "ref": "7:5",
+     "contiene": [
+      "Cuando ayunasteis y llorasteis en el quinto y en el séptimo mes"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "septimo",
+    "el septimo",
+    "en el septimo",
+    "septimo mes",
+    "el septimo mes",
+    "en el septimo mes",
+    "mes septimo",
+    "el mes septimo",
+    "en el mes septimo",
+    "7"
+   ],
+   "mostrar": "En el séptimo mes"
+  },
+  {
+   "id": "ZAC07-D05",
+   "dif": "dificil",
+   "ref": "Zac 7:7",
+   "pregunta": "En los días de los profetas primeros, ¿qué dos lugares estaban habitados, además de Jerusalén y sus ciudades (Zacarías 7)?",
+   "explicacion": "Jerusalén estaba entonces tranquila.",
+   "verificar": [
+    {
+     "ref": "7:7",
+     "contiene": [
+      "por medio de los profetas primeros",
+      "el Neguev y la Sefela estaban también habitados"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "neguev sefela",
+    "neguev y sefela",
+    "el neguev y la sefela",
+    "el neguev la sefela"
+   ],
+   "mostrar": "El Neguev y la Sefela",
+   "conjunto": true
+  },
+  {
+   "id": "ZAC07-D06",
+   "dif": "dificil",
+   "ref": "Zac 7:9",
+   "pregunta": "En las palabras de Jehová a Zacarías tras la consulta de Bet-el, ¿qué dos cosas debe hacer cada cual con su hermano?",
+   "explicacion": "También manda juzgar conforme a la verdad.",
+   "verificar": [
+    {
+     "ref": "7:9",
+     "contiene": [
+      "haced misericordia y piedad cada cual con su hermano"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "misericordia piedad",
+    "misericordia y piedad",
+    "la misericordia y la piedad"
+   ],
+   "mostrar": "Misericordia y piedad",
+   "conjunto": true
+  },
+  {
+   "id": "ZAC07-D07",
+   "dif": "dificil",
+   "ref": "Zac 7:12",
+   "pregunta": "Según Zacarías 7, ¿qué vino de parte de Jehová porque no quisieron oír la ley ni sus palabras?",
+   "explicacion": "Antes se dice que taparon sus oídos.",
+   "verificar": [
+    {
+     "ref": "7:12",
+     "contiene": [
+      "vino, por tanto, gran enojo de parte de Jehová de los ejércitos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Gran enojo",
+    "Gran hambre",
+    "Gran mortandad",
+    "Gran terremoto"
+   ]
+  },
+  {
+   "id": "ZAC07-D08",
+   "dif": "dificil",
+   "ref": "Zac 7:12",
+   "pregunta": "Según Zacarías 7, ¿por quién enviaba Jehová sus palabras, por medio de los profetas primeros?",
+   "explicacion": "El pueblo no quiso oírlas.",
+   "verificar": [
+    {
+     "ref": "7:12",
+     "contiene": [
+      "las palabras que Jehová de los ejércitos enviaba por su Espíritu, por medio de los profetas primeros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por su Espíritu",
+    "Por su ángel",
+    "Por su ungido",
+    "Por su sacerdote"
+   ]
+  },
+  {
+   "id": "ZAC07-D09",
+   "dif": "dificil",
+   "ref": "Zac 7:14",
+   "pregunta": "Según Zacarías 7, ¿cómo eran las naciones por las que Jehová esparció a los que no escucharon?",
+   "explicacion": "Fueron esparcidos por todas ellas.",
+   "verificar": [
+    {
+     "ref": "7:14",
+     "contiene": [
+      "por todas las naciones que ellos no conocían"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Desconocidas para ellos",
+    "Más fuertes que ellos",
+    "Vecinas de su tierra",
+    "Enemigas de sus padres"
+   ]
+  },
+  {
+   "id": "ZAC07-D10",
+   "dif": "dificil",
+   "ref": "Zac 7:14",
+   "pregunta": "Según Zacarías 7, ¿en qué convirtieron la tierra deseable?",
+   "explicacion": "No quedó en ella quien fuese ni viniese.",
+   "verificar": [
+    {
+     "ref": "7:14",
+     "contiene": [
+      "convirtieron en desierto la tierra deseable"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "desierto",
+    "en desierto",
+    "un desierto",
+    "en un desierto"
+   ],
+   "mostrar": "En desierto"
+  }
+ ]
+}
