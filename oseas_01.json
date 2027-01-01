@@ -1,0 +1,456 @@
+{
+ "libro": "Oseas",
+ "nivel": "Oseas 1",
+ "titulo": "La palabra que vino a Oseas",
+ "capitulos": [
+  1
+ ],
+ "preguntas": [
+  {
+   "id": "OS01-F01",
+   "dif": "facil",
+   "ref": "Os 1:1",
+   "pregunta": "¿De quién era hijo el profeta Oseas?",
+   "explicacion": "Así lo presenta el comienzo de su libro.",
+   "verificar": [
+    {
+     "ref": "1:1",
+     "contiene": [
+      "Palabra de Jehová que vino a Oseas hijo de Beeri"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Beeri",
+    "Amoz",
+    "Buzi",
+    "Petuel"
+   ]
+  },
+  {
+   "id": "OS01-F02",
+   "dif": "facil",
+   "ref": "Os 1:1",
+   "pregunta": "¿Qué rey de Israel se nombra cuando vino palabra de Jehová a Oseas?",
+   "explicacion": "También se nombran cuatro reyes de Judá.",
+   "verificar": [
+    {
+     "ref": "1:1",
+     "contiene": [
+      "en días de Jeroboam hijo de Joás, rey de Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Jeroboam",
+    "Acab",
+    "Baasa",
+    "Omri"
+   ]
+  },
+  {
+   "id": "OS01-F03",
+   "dif": "facil",
+   "ref": "Os 1:3",
+   "pregunta": "¿Cómo se llamaba la mujer de Oseas?",
+   "explicacion": "Le dio a luz un hijo.",
+   "verificar": [
+    {
+     "ref": "1:3",
+     "contiene": [
+      "tomó a Gomer hija de Diblaim"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "gomer"
+   ],
+   "mostrar": "Gomer"
+  },
+  {
+   "id": "OS01-F04",
+   "dif": "facil",
+   "ref": "Os 1:4",
+   "pregunta": "¿Qué nombre mandó Jehová ponerle al primer hijo de Oseas?",
+   "explicacion": "Jehová mismo escogió el nombre.",
+   "verificar": [
+    {
+     "ref": "1:4",
+     "contiene": [
+      "Ponle por nombre Jezreel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Jezreel",
+    "Joel",
+    "Jonatán",
+    "Josafat"
+   ]
+  },
+  {
+   "id": "OS01-F05",
+   "dif": "facil",
+   "ref": "Os 1:6",
+   "pregunta": "¿Qué nombre mandó Dios ponerle a la hija de Oseas?",
+   "explicacion": "Dios explicó también la razón del nombre.",
+   "verificar": [
+    {
+     "ref": "1:6",
+     "contiene": [
+      "dio a luz una hija",
+      "Ponle por nombre Lo-ruhama"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo-ruhama",
+    "Lo-ammi",
+    "Lo-debar",
+    "Rispa"
+   ]
+  },
+  {
+   "id": "OS01-F06",
+   "dif": "facil",
+   "ref": "Os 1:7",
+   "pregunta": "Jehová dijo por medio de Oseas que tendría misericordia de una casa y la salvaría. ¿De cuál?",
+   "explicacion": "La salvaría por Jehová su Dios.",
+   "verificar": [
+    {
+     "ref": "1:7",
+     "contiene": [
+      "Mas de la casa de Judá tendré misericordia"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "juda",
+    "de juda",
+    "casa de juda",
+    "la casa de juda",
+    "de la casa de juda"
+   ],
+   "mostrar": "La casa de Judá"
+  },
+  {
+   "id": "OS01-F07",
+   "dif": "facil",
+   "ref": "Os 1:9",
+   "pregunta": "¿Qué nombre mandó Dios ponerle al segundo hijo varón de Oseas?",
+   "explicacion": "También este nombre lo escogió Dios.",
+   "verificar": [
+    {
+     "ref": "1:8",
+     "contiene": [
+      "dio a luz un hijo"
+     ]
+    },
+    {
+     "ref": "1:9",
+     "contiene": [
+      "Ponle por nombre Lo-ammi"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo-ammi",
+    "Lo-ruhama",
+    "Lo-debar",
+    "Ben-ammi"
+   ]
+  },
+  {
+   "id": "OS01-F08",
+   "dif": "facil",
+   "ref": "Os 1:10",
+   "pregunta": "Según Oseas, ¿como qué será el número de los hijos de Israel?",
+   "explicacion": "No se podrá medir ni contar.",
+   "verificar": [
+    {
+     "ref": "1:10",
+     "contiene": [
+      "el número de los hijos de Israel como la arena del mar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como la arena del mar",
+    "Como las estrellas del cielo",
+    "Como el polvo de la tierra",
+    "Como la hierba del campo"
+   ]
+  },
+  {
+   "id": "OS01-F09",
+   "dif": "facil",
+   "ref": "Os 1:11",
+   "pregunta": "Según Oseas, ¿a quién nombrarán los hijos de Judá y de Israel cuando se congreguen?",
+   "explicacion": "Lo harán juntos, y subirán de la tierra.",
+   "verificar": [
+    {
+     "ref": "1:11",
+     "contiene": [
+      "nombrarán un solo jefe"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A un solo jefe",
+    "A dos reyes",
+    "A siete príncipes",
+    "A doce jueces"
+   ]
+  },
+  {
+   "id": "OS01-D01",
+   "dif": "dificil",
+   "ref": "Os 1:1",
+   "pregunta": "La palabra de Jehová vino a Oseas en días de cuatro reyes de Judá. ¿Cuáles fueron, además de Uzías y Jotam?",
+   "explicacion": "Son los dos últimos que se nombran.",
+   "verificar": [
+    {
+     "ref": "1:1",
+     "contiene": [
+      "en días de Uzías, Jotam, Acaz y Ezequías, reyes de Judá"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "acaz ezequias",
+    "acaz y ezequias"
+   ],
+   "mostrar": "Acaz y Ezequías",
+   "conjunto": true
+  },
+  {
+   "id": "OS01-D02",
+   "dif": "dificil",
+   "ref": "Os 1:1",
+   "pregunta": "¿De quién era hijo el rey de Israel en cuyos días vino palabra de Jehová a Oseas?",
+   "explicacion": "Se le distingue por el nombre de su padre.",
+   "verificar": [
+    {
+     "ref": "1:1",
+     "contiene": [
+      "Jeroboam hijo de Joás, rey de Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Joás",
+    "Nabat",
+    "Ahías",
+    "Omri"
+   ]
+  },
+  {
+   "id": "OS01-D03",
+   "dif": "dificil",
+   "ref": "Os 1:3",
+   "pregunta": "¿De quién era hija la mujer de Oseas?",
+   "explicacion": "El texto da el nombre de ella y el de su padre.",
+   "verificar": [
+    {
+     "ref": "1:3",
+     "contiene": [
+      "hija de Diblaim"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "diblaim",
+    "de diblaim"
+   ],
+   "mostrar": "Diblaim"
+  },
+  {
+   "id": "OS01-D04",
+   "dif": "dificil",
+   "ref": "Os 1:4",
+   "pregunta": "Al dar nombre al primer hijo de Oseas, ¿a qué casa dijo Jehová que castigaría de allí a poco?",
+   "explicacion": "Lo dijo al explicar el nombre del niño.",
+   "verificar": [
+    {
+     "ref": "1:4",
+     "contiene": [
+      "yo castigaré a la casa de Jehú"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A la casa de Jehú",
+    "A la casa de Acab",
+    "A la casa de David",
+    "A la casa de Leví"
+   ]
+  },
+  {
+   "id": "OS01-D05",
+   "dif": "dificil",
+   "ref": "Os 1:4",
+   "pregunta": "Al dar nombre al primer hijo de Oseas, ¿qué dijo Jehová que haría cesar de la casa de Israel?",
+   "explicacion": "Lo dijo después de anunciar un castigo.",
+   "verificar": [
+    {
+     "ref": "1:4",
+     "contiene": [
+      "haré cesar el reino de la casa de Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El reino",
+    "El sacrificio",
+    "La profecía",
+    "La siega"
+   ]
+  },
+  {
+   "id": "OS01-D06",
+   "dif": "dificil",
+   "ref": "Os 1:5",
+   "pregunta": "¿En qué valle dijo Jehová que quebraría el arco de Israel, según Oseas?",
+   "explicacion": "Lo anunció para «aquel día».",
+   "verificar": [
+    {
+     "ref": "1:5",
+     "contiene": [
+      "quebraré yo el arco de Israel en el valle de Jezreel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el de Jezreel",
+    "En el de Ela",
+    "En el de Hinom",
+    "En el de Refaim"
+   ]
+  },
+  {
+   "id": "OS01-D07",
+   "dif": "dificil",
+   "ref": "Os 1:6",
+   "pregunta": "Al dar nombre a la hija de Oseas, ¿qué dijo Dios que no haría más con la casa de Israel?",
+   "explicacion": "Añadió que los quitaría del todo.",
+   "verificar": [
+    {
+     "ref": "1:6",
+     "contiene": [
+      "porque no me compadeceré más de la casa de Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Compadecerse de ella",
+    "Pelear contra ella",
+    "Hablar con ella",
+    "Habitar en medio de ella"
+   ]
+  },
+  {
+   "id": "OS01-D08",
+   "dif": "dificil",
+   "ref": "Os 1:7",
+   "pregunta": "En Oseas, Jehová promete salvar a una casa, pero no con arco, espada ni batalla. ¿Con qué más dice que no la salvará?",
+   "explicacion": "La salvación sería por Jehová su Dios.",
+   "verificar": [
+    {
+     "ref": "1:7",
+     "contiene": [
+      "ni con batalla, ni con caballos ni jinetes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ni con caballos ni jinetes",
+    "Ni con carros ni naves",
+    "Ni con lanzas ni escudos",
+    "Ni con muros ni torres"
+   ]
+  },
+  {
+   "id": "OS01-D09",
+   "dif": "dificil",
+   "ref": "Os 1:8",
+   "pregunta": "¿Qué había hecho la mujer de Oseas antes de concebir a su segundo hijo varón?",
+   "explicacion": "Después dio a luz a ese hijo.",
+   "verificar": [
+    {
+     "ref": "1:8",
+     "contiene": [
+      "Después de haber destetado a Lo-ruhama, concibió y dio a luz un hijo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Destetar a su hija",
+    "Volver a casa de su padre",
+    "Ofrecer un sacrificio",
+    "Hacer un voto a Jehová"
+   ]
+  },
+  {
+   "id": "OS01-D10",
+   "dif": "dificil",
+   "ref": "Os 1:9",
+   "pregunta": "¿Qué dijo Dios al explicar el nombre del segundo hijo varón de Oseas?",
+   "explicacion": "Añadió que él no sería su Dios.",
+   "verificar": [
+    {
+     "ref": "1:9",
+     "contiene": [
+      "porque vosotros no sois mi pueblo, ni yo seré vuestro Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Vosotros no sois mi pueblo",
+    "Vosotros no oís mi voz",
+    "Vosotros no guardáis mi ley",
+    "Vosotros no buscáis mi rostro"
+   ]
+  },
+  {
+   "id": "OS01-D11",
+   "dif": "dificil",
+   "ref": "Os 1:10",
+   "pregunta": "Según Oseas, a los hijos de Israel les será dicho: «Sois hijos del Dios…». ¿Cómo termina la frase?",
+   "explicacion": "Se les dirá en el lugar donde antes oyeron otra cosa.",
+   "verificar": [
+    {
+     "ref": "1:10",
+     "contiene": [
+      "les será dicho: Sois hijos del Dios viviente"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Viviente",
+    "Altísimo",
+    "Eterno",
+    "Verdadero"
+   ]
+  }
+ ]
+}

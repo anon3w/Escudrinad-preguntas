@@ -1,0 +1,234 @@
+{
+ "libro": "Oseas",
+ "nivel": "Oseas 3",
+ "titulo": "Después volverán",
+ "capitulos": [
+  3
+ ],
+ "preguntas": [
+  {
+   "id": "OS03-F01",
+   "dif": "facil",
+   "ref": "Os 3:2",
+   "pregunta": "¿Cuántos siclos de plata dio Oseas, junto con cierta cantidad de grano (Oseas 3)?",
+   "explicacion": "Jehová le había hablado otra vez.",
+   "verificar": [
+    {
+     "ref": "3:2",
+     "contiene": [
+      "por quince siclos de plata"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "quince",
+    "15",
+    "quince siclos",
+    "15 siclos",
+    "quince siclos de plata",
+    "15 siclos de plata"
+   ],
+   "mostrar": "Quince"
+  },
+  {
+   "id": "OS03-F02",
+   "dif": "facil",
+   "ref": "Os 3:2",
+   "pregunta": "Oseas dio unos siclos de plata y cierta cantidad de un grano (Oseas 3). ¿Qué grano era?",
+   "explicacion": "Lo cuenta el propio Oseas.",
+   "verificar": [
+    {
+     "ref": "3:2",
+     "contiene": [
+      "un homer y medio de cebada"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cebada",
+    "de cebada",
+    "la cebada"
+   ],
+   "mostrar": "Cebada"
+  },
+  {
+   "id": "OS03-F03",
+   "dif": "facil",
+   "ref": "Os 3:4",
+   "pregunta": "Según Oseas, ¿cuánto tiempo estarán los hijos de Israel sin rey?",
+   "explicacion": "Les faltarían también otras cosas.",
+   "verificar": [
+    {
+     "ref": "3:4",
+     "contiene": [
+      "muchos días estarán los hijos de Israel sin rey"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Muchos días",
+    "Setenta años",
+    "Siete semanas",
+    "Cuarenta años"
+   ]
+  },
+  {
+   "id": "OS03-F04",
+   "dif": "facil",
+   "ref": "Os 3:4",
+   "pregunta": "Oseas anuncia que los hijos de Israel estarán sin rey y sin otra autoridad. ¿Cuál?",
+   "explicacion": "Las dos se nombran seguidas.",
+   "verificar": [
+    {
+     "ref": "3:4",
+     "contiene": [
+      "sin rey, sin príncipe"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Príncipe",
+    "Juez",
+    "Sacerdote",
+    "Capitán"
+   ]
+  },
+  {
+   "id": "OS03-F05",
+   "dif": "facil",
+   "ref": "Os 3:5",
+   "pregunta": "Según Oseas, los hijos de Israel volverán y buscarán a Jehová y a su rey. ¿Qué rey nombra?",
+   "explicacion": "Lo llama «su rey».",
+   "verificar": [
+    {
+     "ref": "3:5",
+     "contiene": [
+      "buscarán a Jehová su Dios, y a David su rey"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "david",
+    "a david",
+    "rey david",
+    "el rey david",
+    "al rey david"
+   ],
+   "mostrar": "David"
+  },
+  {
+   "id": "OS03-D01",
+   "dif": "dificil",
+   "ref": "Os 3:2",
+   "pregunta": "¿Qué medida de grano dio Oseas, junto con unos siclos de plata (Oseas 3)?",
+   "explicacion": "Lo cuenta el propio Oseas.",
+   "verificar": [
+    {
+     "ref": "3:2",
+     "contiene": [
+      "un homer y medio de cebada"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un homer y medio",
+    "Dos efas y media",
+    "Tres seahs",
+    "Un gomer"
+   ]
+  },
+  {
+   "id": "OS03-D02",
+   "dif": "dificil",
+   "ref": "Os 3:4",
+   "pregunta": "Oseas anuncia que los hijos de Israel estarán sin estatua y sin efod. ¿Qué otra cosa dice que les faltará?",
+   "explicacion": "Con ella se cierra la lista.",
+   "verificar": [
+    {
+     "ref": "3:4",
+     "contiene": [
+      "sin estatua, sin efod y sin terafines"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los terafines",
+    "El arca",
+    "El incienso",
+    "El candelero"
+   ]
+  },
+  {
+   "id": "OS03-D03",
+   "dif": "dificil",
+   "ref": "Os 3:4",
+   "pregunta": "Oseas enumera lo que les faltará a los hijos de Israel, empezando por el rey. ¿Cuántas faltas nombra en total? (escribe el número)",
+   "explicacion": "Cada una va precedida de la palabra «sin».",
+   "verificar": [
+    {
+     "ref": "3:4",
+     "contiene": [
+      "sin rey, sin príncipe, sin sacrificio, sin estatua, sin efod y sin terafines"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "seis",
+    "6"
+   ],
+   "mostrar": "Seis"
+  },
+  {
+   "id": "OS03-D04",
+   "dif": "dificil",
+   "ref": "Os 3:5",
+   "pregunta": "Según Oseas, los hijos de Israel volverán y temerán a Jehová. ¿A qué más dice que temerán?",
+   "explicacion": "Lo harán después de volver y buscarlo.",
+   "verificar": [
+    {
+     "ref": "3:5",
+     "contiene": [
+      "temerán a Jehová y a su bondad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A su bondad",
+    "A su ley",
+    "A su ira",
+    "A su santuario"
+   ]
+  },
+  {
+   "id": "OS03-D05",
+   "dif": "dificil",
+   "ref": "Os 3:5",
+   "pregunta": "¿Cuándo dice Oseas que los hijos de Israel temerán a Jehová?",
+   "explicacion": "Antes habrán vuelto a buscarlo.",
+   "verificar": [
+    {
+     "ref": "3:5",
+     "contiene": [
+      "temerán a Jehová y a su bondad en el fin de los días"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el fin de los días",
+    "En el año del jubileo",
+    "En el tiempo de la siega",
+    "En el día de la luna nueva"
+   ]
+  }
+ ]
+}

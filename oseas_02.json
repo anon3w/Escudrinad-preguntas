@@ -1,0 +1,441 @@
+{
+ "libro": "Oseas",
+ "nivel": "Oseas 2",
+ "titulo": "Hablaré a su corazón",
+ "capitulos": [
+  2
+ ],
+ "preguntas": [
+  {
+   "id": "OS02-F01",
+   "dif": "facil",
+   "ref": "Os 2:6",
+   "pregunta": "En Oseas, ¿de qué dice Jehová que rodeará el camino de la madre a la que reprende?",
+   "explicacion": "Así no hallaría sus caminos.",
+   "verificar": [
+    {
+     "ref": "2:6",
+     "contiene": [
+      "yo rodearé de espinos su camino"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De espinos",
+    "De piedras",
+    "De fuego",
+    "De aguas"
+   ]
+  },
+  {
+   "id": "OS02-F02",
+   "dif": "facil",
+   "ref": "Os 2:8",
+   "pregunta": "En Oseas, ¿qué dice Jehová que le multiplicó a la madre que no reconoció lo que él le daba?",
+   "explicacion": "También le daba trigo, vino y aceite.",
+   "verificar": [
+    {
+     "ref": "2:8",
+     "contiene": [
+      "que le multipliqué la plata y el oro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La plata y el oro",
+    "Las ovejas y las vacas",
+    "Los hijos y las hijas",
+    "Los carros y los caballos"
+   ]
+  },
+  {
+   "id": "OS02-F03",
+   "dif": "facil",
+   "ref": "Os 2:14",
+   "pregunta": "En Oseas, Jehová dice: «Yo la atraeré y la llevaré…». ¿Adónde?",
+   "explicacion": "Allí hablaría a su corazón.",
+   "verificar": [
+    {
+     "ref": "2:14",
+     "contiene": [
+      "yo la atraeré y la llevaré al desierto"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "al desierto",
+    "desierto",
+    "el desierto"
+   ],
+   "mostrar": "Al desierto"
+  },
+  {
+   "id": "OS02-F04",
+   "dif": "facil",
+   "ref": "Os 2:15",
+   "pregunta": "En Oseas, Jehová dice que ella cantará «como en el día de su subida». ¿De qué tierra había subido?",
+   "explicacion": "El canto futuro se compara con aquel día.",
+   "verificar": [
+    {
+     "ref": "2:15",
+     "contiene": [
+      "como en el día de su subida de la tierra de Egipto"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "egipto",
+    "de egipto",
+    "de la tierra de egipto",
+    "la tierra de egipto",
+    "tierra de egipto"
+   ],
+   "mostrar": "De Egipto"
+  },
+  {
+   "id": "OS02-F05",
+   "dif": "facil",
+   "ref": "Os 2:16",
+   "pregunta": "En Oseas, Jehová anuncia: «En aquel tiempo me llamarás…». ¿Con qué nombre?",
+   "explicacion": "Otro nombre dejaría de usarse para siempre.",
+   "verificar": [
+    {
+     "ref": "2:16",
+     "contiene": [
+      "En aquel tiempo, dice Jehová, me llamarás Ishi"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ishi",
+    "Baali",
+    "Ammi",
+    "Ruhama"
+   ]
+  },
+  {
+   "id": "OS02-F06",
+   "dif": "facil",
+   "ref": "Os 2:17",
+   "pregunta": "En Oseas, Jehová dice: «Quitaré de su boca los nombres…». ¿Los nombres de quiénes?",
+   "explicacion": "Nunca más se mencionarían.",
+   "verificar": [
+    {
+     "ref": "2:17",
+     "contiene": [
+      "quitaré de su boca los nombres de los baales"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De los baales",
+    "De los reyes",
+    "De los sacerdotes",
+    "De los gigantes"
+   ]
+  },
+  {
+   "id": "OS02-F07",
+   "dif": "facil",
+   "ref": "Os 2:18",
+   "pregunta": "En Oseas, ¿qué dice Jehová que hará con las bestias del campo, las aves del cielo y las serpientes?",
+   "explicacion": "Lo anuncia para «aquel tiempo».",
+   "verificar": [
+    {
+     "ref": "2:18",
+     "contiene": [
+      "haré para ti pacto con las bestias del campo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un pacto",
+    "Un juicio",
+    "Una ofrenda",
+    "Un censo"
+   ]
+  },
+  {
+   "id": "OS02-F08",
+   "dif": "facil",
+   "ref": "Os 2:18",
+   "pregunta": "En Oseas, Jehová promete: «Te haré dormir segura». ¿Qué dice que quitará de la tierra?",
+   "explicacion": "Así habría descanso seguro.",
+   "verificar": [
+    {
+     "ref": "2:18",
+     "contiene": [
+      "quitaré de la tierra arco y espada y guerra, y te haré dormir segura"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Arco, espada y guerra",
+    "Hambre, sed y peste",
+    "Espinos, cardos y ortigas",
+    "Langosta, granizo y fuego"
+   ]
+  },
+  {
+   "id": "OS02-F09",
+   "dif": "facil",
+   "ref": "Os 2:19",
+   "pregunta": "En Oseas, Jehová dice: «Te desposaré conmigo…». ¿Por cuánto tiempo?",
+   "explicacion": "Lo promete en justicia y juicio, entre otras cosas.",
+   "verificar": [
+    {
+     "ref": "2:19",
+     "contiene": [
+      "te desposaré conmigo para siempre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para siempre",
+    "Por mil generaciones",
+    "Por setenta años",
+    "Hasta la vejez"
+   ]
+  },
+  {
+   "id": "OS02-F10",
+   "dif": "facil",
+   "ref": "Os 2:23",
+   "pregunta": "En Oseas, ¿qué promete Jehová decirle a Lo-ammi?",
+   "explicacion": "Lo-ammi le responderá.",
+   "verificar": [
+    {
+     "ref": "2:23",
+     "contiene": [
+      "diré a Lo-ammi: Tú eres pueblo mío"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tú eres pueblo mío",
+    "Tú eres siervo mío",
+    "Tú eres testigo mío",
+    "Tú eres escudo mío"
+   ]
+  },
+  {
+   "id": "OS02-D01",
+   "dif": "dificil",
+   "ref": "Os 2:1",
+   "pregunta": "En Oseas se manda: «Decid a vuestras hermanas…». ¿Qué nombre hay que decirles?",
+   "explicacion": "A los hermanos se les dice otro nombre.",
+   "verificar": [
+    {
+     "ref": "2:1",
+     "contiene": [
+      "y a vuestras hermanas: Ruhama"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ruhama",
+    "Ammi",
+    "Ishi",
+    "Jezreel"
+   ]
+  },
+  {
+   "id": "OS02-D02",
+   "dif": "dificil",
+   "ref": "Os 2:11",
+   "pregunta": "En Oseas, Jehová dice que hará cesar el gozo, las fiestas y los días de reposo de la madre a la que reprende. ¿Qué más nombra?",
+   "explicacion": "También alcanzaría a todas sus festividades.",
+   "verificar": [
+    {
+     "ref": "2:11",
+     "contiene": [
+      "sus fiestas, sus nuevas lunas y sus días de reposo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sus nuevas lunas",
+    "Sus ayunos",
+    "Sus diezmos",
+    "Sus holocaustos"
+   ]
+  },
+  {
+   "id": "OS02-D03",
+   "dif": "dificil",
+   "ref": "Os 2:12",
+   "pregunta": "En Oseas, ¿qué dos clases de plantas de la madre a la que reprende dice Jehová que hará talar?",
+   "explicacion": "Quedarían reducidas a un matorral.",
+   "verificar": [
+    {
+     "ref": "2:12",
+     "contiene": [
+      "haré talar sus vides y sus higueras"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "vides higueras",
+    "vides e higueras",
+    "vides y higueras",
+    "sus vides sus higueras",
+    "sus vides y sus higueras",
+    "las vides las higueras",
+    "las vides y las higueras",
+    "vid higuera",
+    "vid e higuera",
+    "vid y higuera",
+    "la vid y la higuera"
+   ],
+   "mostrar": "Vides e higueras",
+   "conjunto": true
+  },
+  {
+   "id": "OS02-D04",
+   "dif": "dificil",
+   "ref": "Os 2:15",
+   "pregunta": "En Oseas, ¿qué valle dice Jehová que dará «por puerta de esperanza»?",
+   "explicacion": "También promete darle sus viñas.",
+   "verificar": [
+    {
+     "ref": "2:15",
+     "contiene": [
+      "el valle de Acor por puerta de esperanza"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "acor",
+    "valle de acor",
+    "el valle de acor",
+    "el de acor"
+   ],
+   "mostrar": "El valle de Acor"
+  },
+  {
+   "id": "OS02-D05",
+   "dif": "dificil",
+   "ref": "Os 2:15",
+   "pregunta": "En Oseas, Jehová dice que ella cantará «como en los tiempos…». ¿De qué tiempos habla?",
+   "explicacion": "Habla de cuando reciba sus viñas.",
+   "verificar": [
+    {
+     "ref": "2:15",
+     "contiene": [
+      "allí cantará como en los tiempos de su juventud"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De su juventud",
+    "De su cosecha",
+    "De sus reyes",
+    "De sus jueces"
+   ]
+  },
+  {
+   "id": "OS02-D06",
+   "dif": "dificil",
+   "ref": "Os 2:19",
+   "pregunta": "En Oseas, Jehová promete: «Te desposaré conmigo». Dice que será en justicia, juicio, misericordia y… ¿qué otra cualidad nombra en esa frase?",
+   "explicacion": "Son cuatro en total en esa frase.",
+   "verificar": [
+    {
+     "ref": "2:19",
+     "contiene": [
+      "en justicia, juicio, benignidad y misericordia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Benignidad",
+    "Sabiduría",
+    "Santidad",
+    "Humildad"
+   ]
+  },
+  {
+   "id": "OS02-D07",
+   "dif": "dificil",
+   "ref": "Os 2:21",
+   "pregunta": "En Oseas, Jehová dice: «En aquel tiempo yo responderé…». ¿A qué dice que responderá él?",
+   "explicacion": "Después ellos también responderán.",
+   "verificar": [
+    {
+     "ref": "2:21",
+     "contiene": [
+      "yo responderé a los cielos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los cielos",
+    "A los montes",
+    "A los mares",
+    "A los vientos"
+   ]
+  },
+  {
+   "id": "OS02-D08",
+   "dif": "dificil",
+   "ref": "Os 2:22",
+   "pregunta": "Según Oseas, ¿a quién responderán el trigo, el vino y el aceite?",
+   "explicacion": "Antes la tierra les habrá respondido a ellos.",
+   "verificar": [
+    {
+     "ref": "2:22",
+     "contiene": [
+      "al trigo, al vino y al aceite, y ellos responderán a Jezreel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A Jezreel",
+    "A Efraín",
+    "A Samaria",
+    "A Benjamín"
+   ]
+  },
+  {
+   "id": "OS02-D09",
+   "dif": "dificil",
+   "ref": "Os 2:23",
+   "pregunta": "En Oseas, ¿qué dirá Lo-ammi cuando Jehová le hable?",
+   "explicacion": "Es su respuesta a lo que Jehová le dice.",
+   "verificar": [
+    {
+     "ref": "2:23",
+     "contiene": [
+      "diré a Lo-ammi",
+      "y él dirá: Dios mío"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Dios mío",
+    "Padre mío",
+    "Rey mío",
+    "Pastor mío"
+   ]
+  }
+ ]
+}

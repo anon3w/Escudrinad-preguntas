@@ -1,0 +1,543 @@
+{
+ "libro": "Oseas",
+ "nivel": "Oseas 12",
+ "titulo": "Vuélvete a tu Dios",
+ "capitulos": [
+  12
+ ],
+ "preguntas": [
+  {
+   "id": "OS12-F01",
+   "dif": "facil",
+   "ref": "Os 12:1",
+   "pregunta": "En Oseas 12, ¿de qué se apacienta Efraín?",
+   "explicacion": "Así describe el texto la conducta de Efraín.",
+   "verificar": [
+    {
+     "ref": "12:1",
+     "contiene": [
+      "Efraín se apacienta de viento"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "viento",
+    "de viento",
+    "del viento",
+    "el viento"
+   ],
+   "mostrar": "De viento"
+  },
+  {
+   "id": "OS12-F02",
+   "dif": "facil",
+   "ref": "Os 12:1",
+   "pregunta": "En Oseas 12, ¿con quiénes hizo pacto Efraín?",
+   "explicacion": "El texto se lo reprocha.",
+   "verificar": [
+    {
+     "ref": "12:1",
+     "contiene": [
+      "hicieron pacto con los asirios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con los asirios",
+    "Con los filisteos",
+    "Con los moabitas",
+    "Con los edomitas"
+   ]
+  },
+  {
+   "id": "OS12-F03",
+   "dif": "facil",
+   "ref": "Os 12:2",
+   "pregunta": "Según Oseas 12, ¿con quién tiene pleito Jehová?",
+   "explicacion": "Se añade que castigará a Jacob conforme a sus caminos.",
+   "verificar": [
+    {
+     "ref": "12:2",
+     "contiene": [
+      "Pleito tiene Jehová con Judá"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con Judá",
+    "Con Edom",
+    "Con Moab",
+    "Con Tiro"
+   ]
+  },
+  {
+   "id": "OS12-F04",
+   "dif": "facil",
+   "ref": "Os 12:3",
+   "pregunta": "Según Oseas 12, ¿por dónde tomó Jacob a su hermano en el seno materno?",
+   "explicacion": "Es un recuerdo de la historia de Jacob.",
+   "verificar": [
+    {
+     "ref": "12:3",
+     "contiene": [
+      "En el seno materno tomó por el calcañar a su hermano"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por el calcañar",
+    "Por la mano",
+    "Por el cuello",
+    "Por el cabello"
+   ]
+  },
+  {
+   "id": "OS12-F05",
+   "dif": "facil",
+   "ref": "Os 12:3-4",
+   "pregunta": "Según Oseas 12, ¿a quién venció Jacob con su poder?",
+   "explicacion": "El texto añade que prevaleció.",
+   "verificar": [
+    {
+     "ref": "12:3-4",
+     "contiene": [
+      "con su poder venció al ángel"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "angel",
+    "al angel",
+    "el angel",
+    "un angel",
+    "a un angel"
+   ],
+   "mostrar": "Al ángel"
+  },
+  {
+   "id": "OS12-F06",
+   "dif": "facil",
+   "ref": "Os 12:6",
+   "pregunta": "En Oseas 12, al decir «vuélvete a tu Dios», ¿qué dos cosas se manda guardar?",
+   "explicacion": "También se manda confiar siempre en Dios.",
+   "verificar": [
+    {
+     "ref": "12:6",
+     "contiene": [
+      "guarda misericordia y juicio"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Misericordia y juicio",
+    "Silencio y ayuno",
+    "Fiestas y sacrificios",
+    "Trigo y mosto"
+   ]
+  },
+  {
+   "id": "OS12-F07",
+   "dif": "facil",
+   "ref": "Os 12:7",
+   "pregunta": "En Oseas 12, ¿qué tiene en su mano el mercader?",
+   "explicacion": "Se menciona justo antes de las palabras de Efraín.",
+   "verificar": [
+    {
+     "ref": "12:7",
+     "contiene": [
+      "Mercader que tiene en su mano peso falso"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un peso falso",
+    "Una bolsa de plata",
+    "Una vara de medir",
+    "Una copa de vino"
+   ]
+  },
+  {
+   "id": "OS12-F08",
+   "dif": "facil",
+   "ref": "Os 12:8",
+   "pregunta": "En Oseas 12, ¿qué dice Efraín que ha hallado para sí? (una palabra)",
+   "explicacion": "También dice que se ha enriquecido.",
+   "verificar": [
+    {
+     "ref": "12:8",
+     "contiene": [
+      "he hallado riquezas para mí"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "riquezas",
+    "riqueza",
+    "las riquezas"
+   ],
+   "mostrar": "Riquezas"
+  },
+  {
+   "id": "OS12-F09",
+   "dif": "facil",
+   "ref": "Os 12:9",
+   "pregunta": "En Oseas 12, ¿dónde dice Jehová que aún hará morar a su pueblo, «como en los días de la fiesta»?",
+   "explicacion": "Jehová recuerda que es su Dios desde la tierra de Egipto.",
+   "verificar": [
+    {
+     "ref": "12:9",
+     "contiene": [
+      "aún te haré morar en tiendas, como en los días de la fiesta"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tiendas",
+    "en tiendas",
+    "en las tiendas"
+   ],
+   "mostrar": "En tiendas"
+  },
+  {
+   "id": "OS12-F10",
+   "dif": "facil",
+   "ref": "Os 12:10",
+   "pregunta": "En Oseas 12, ¿qué dice Jehová que usó, además de aumentar la profecía?",
+   "explicacion": "Lo hizo por medio de los profetas.",
+   "verificar": [
+    {
+     "ref": "12:10",
+     "contiene": [
+      "por medio de los profetas usé parábolas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Parábolas",
+    "Señales",
+    "Cánticos",
+    "Acertijos"
+   ]
+  },
+  {
+   "id": "OS12-F11",
+   "dif": "facil",
+   "ref": "Os 12:12",
+   "pregunta": "Según Oseas 12, ¿a qué tierra huyó Jacob?",
+   "explicacion": "El texto lo cuenta en pocas palabras.",
+   "verificar": [
+    {
+     "ref": "12:12",
+     "contiene": [
+      "Jacob huyó a tierra de Aram"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A Aram",
+    "A Egipto",
+    "A Madián",
+    "A Canaán"
+   ]
+  },
+  {
+   "id": "OS12-F12",
+   "dif": "facil",
+   "ref": "Os 12:13",
+   "pregunta": "Según Oseas 12, ¿por medio de quién hizo subir Jehová a Israel de Egipto?",
+   "explicacion": "El texto no da su nombre.",
+   "verificar": [
+    {
+     "ref": "12:13",
+     "contiene": [
+      "por un profeta Jehová hizo subir a Israel de Egipto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De un profeta",
+    "De un ángel",
+    "De un rey",
+    "De un juez"
+   ]
+  },
+  {
+   "id": "OS12-D01",
+   "dif": "dificil",
+   "ref": "Os 12:1",
+   "pregunta": "En Oseas 12, ¿a qué sigue Efraín?",
+   "explicacion": "Es una de las imágenes sobre Efraín.",
+   "verificar": [
+    {
+     "ref": "12:1",
+     "contiene": [
+      "sigue al solano"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al solano",
+    "Al arado",
+    "Al rebaño",
+    "Al lucero"
+   ]
+  },
+  {
+   "id": "OS12-D02",
+   "dif": "dificil",
+   "ref": "Os 12:1",
+   "pregunta": "En Oseas 12, ¿qué dos cosas aumenta Efraín continuamente?",
+   "explicacion": "Es un reproche contra Efraín.",
+   "verificar": [
+    {
+     "ref": "12:1",
+     "contiene": [
+      "mentira y destrucción aumenta continuamente"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Mentira y destrucción",
+    "Viñas y olivares",
+    "Carros y caballos",
+    "Soberbia y pereza"
+   ]
+  },
+  {
+   "id": "OS12-D03",
+   "dif": "dificil",
+   "ref": "Os 12:1",
+   "pregunta": "En Oseas 12, ¿qué se lleva a Egipto?",
+   "explicacion": "Se dice junto al pacto que hizo Efraín.",
+   "verificar": [
+    {
+     "ref": "12:1",
+     "contiene": [
+      "el aceite se lleva a Egipto"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "aceite",
+    "el aceite"
+   ],
+   "mostrar": "El aceite"
+  },
+  {
+   "id": "OS12-D04",
+   "dif": "dificil",
+   "ref": "Os 12:4",
+   "pregunta": "Según Oseas 12, ¿qué hizo Jacob, además de vencer y prevalecer?",
+   "explicacion": "El profeta recuerda la historia de Jacob.",
+   "verificar": [
+    {
+     "ref": "12:4",
+     "contiene": [
+      "Venció al ángel, y prevaleció; lloró, y le rogó"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lloró y rogó",
+    "Cantó y danzó",
+    "Ayunó y calló",
+    "Juró y bendijo"
+   ]
+  },
+  {
+   "id": "OS12-D05",
+   "dif": "dificil",
+   "ref": "Os 12:4",
+   "pregunta": "Según Oseas 12, ¿en qué lugar «le halló, y allí habló con nosotros»?",
+   "explicacion": "El profeta recuerda la historia de Jacob.",
+   "verificar": [
+    {
+     "ref": "12:4",
+     "contiene": [
+      "en Bet-el le halló, y allí habló con nosotros"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "bet el",
+    "bet el",
+    "betel",
+    "en bet el",
+    "en bet el",
+    "en betel"
+   ],
+   "mostrar": "En Bet-el"
+  },
+  {
+   "id": "OS12-D06",
+   "dif": "dificil",
+   "ref": "Os 12:5",
+   "pregunta": "En Oseas 12, ¿de qué se dice que Jehová es Dios?",
+   "explicacion": "Después se afirma que Jehová es su nombre.",
+   "verificar": [
+    {
+     "ref": "12:5",
+     "contiene": [
+      "Mas Jehová es Dios de los ejércitos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De los ejércitos",
+    "De los montes",
+    "De los pobres",
+    "De las naciones"
+   ]
+  },
+  {
+   "id": "OS12-D07",
+   "dif": "dificil",
+   "ref": "Os 12:7",
+   "pregunta": "En Oseas 12, ¿de qué es amador el mercader?",
+   "explicacion": "Así lo describe el texto.",
+   "verificar": [
+    {
+     "ref": "12:7",
+     "contiene": [
+      "amador de opresión"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De opresión",
+    "De pleitos",
+    "De banquetes",
+    "De alabanzas"
+   ]
+  },
+  {
+   "id": "OS12-D08",
+   "dif": "dificil",
+   "ref": "Os 12:8",
+   "pregunta": "En Oseas 12, Efraín dice que nadie hallará en él pecado en sus trabajos. ¿Qué otra cosa dice que nadie hallará en él?",
+   "explicacion": "Son palabras del propio Efraín.",
+   "verificar": [
+    {
+     "ref": "12:8",
+     "contiene": [
+      "nadie hallará iniquidad en mí"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Iniquidad",
+    "Pobreza",
+    "Temor",
+    "Ignorancia"
+   ]
+  },
+  {
+   "id": "OS12-D09",
+   "dif": "dificil",
+   "ref": "Os 12:11",
+   "pregunta": "En Oseas 12, ¿qué animales sacrificaron en Gilgal?",
+   "explicacion": "El mismo versículo habla de sus altares.",
+   "verificar": [
+    {
+     "ref": "12:11",
+     "contiene": [
+      "en Gilgal sacrificaron bueyes"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "bueyes",
+    "los bueyes",
+    "buey"
+   ],
+   "mostrar": "Bueyes"
+  },
+  {
+   "id": "OS12-D10",
+   "dif": "dificil",
+   "ref": "Os 12:11",
+   "pregunta": "En Oseas 12, ¿con qué se comparan los altares de los que sacrificaron en Gilgal?",
+   "explicacion": "Se trata de los surcos del campo.",
+   "verificar": [
+    {
+     "ref": "12:11",
+     "contiene": [
+      "sus altares son como montones en los surcos del campo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con montones en los surcos",
+    "Con torres en los montes",
+    "Con piedras en el río",
+    "Con espinos en el camino"
+   ]
+  },
+  {
+   "id": "OS12-D11",
+   "dif": "dificil",
+   "ref": "Os 12:12",
+   "pregunta": "Oseas 12 dice de Israel que «sirvió» y también qué oficio tuvo. ¿Cuál?",
+   "explicacion": "Antes dice que Jacob huyó.",
+   "verificar": [
+    {
+     "ref": "12:12",
+     "contiene": [
+      "por adquirir mujer fue pastor"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Pastor",
+    "Labrador",
+    "Cazador",
+    "Mercader"
+   ]
+  },
+  {
+   "id": "OS12-D12",
+   "dif": "dificil",
+   "ref": "Os 12:14",
+   "pregunta": "En Oseas 12, ¿con qué ha provocado Efraín a Dios?",
+   "explicacion": "Se anuncia que su Señor le pagará su oprobio.",
+   "verificar": [
+    {
+     "ref": "12:14",
+     "contiene": [
+      "Efraín ha provocado a Dios con amarguras"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con amarguras",
+    "Con burlas",
+    "Con amenazas",
+    "Con preguntas"
+   ]
+  }
+ ]
+}

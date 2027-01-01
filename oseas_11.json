@@ -1,0 +1,542 @@
+{
+ "libro": "Oseas",
+ "nivel": "Oseas 11",
+ "titulo": "¿Cómo podré abandonarte?",
+ "capitulos": [
+  11
+ ],
+ "preguntas": [
+  {
+   "id": "OS11-F01",
+   "dif": "facil",
+   "ref": "Os 11:1",
+   "pregunta": "En Oseas 11, ¿cuándo dice Jehová que amó a Israel?",
+   "explicacion": "Jehová recuerda el pasado de su pueblo.",
+   "verificar": [
+    {
+     "ref": "11:1",
+     "contiene": [
+      "Cuando Israel era muchacho, yo lo amé"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cuando era muchacho",
+    "Cuando era anciano",
+    "Cuando era extranjero",
+    "Cuando era mercader"
+   ]
+  },
+  {
+   "id": "OS11-F02",
+   "dif": "facil",
+   "ref": "Os 11:1",
+   "pregunta": "En Oseas 11, ¿de qué lugar dice Jehová que llamó a su hijo?",
+   "explicacion": "Jehová lo dice al hablar de su amor por Israel.",
+   "verificar": [
+    {
+     "ref": "11:1",
+     "contiene": [
+      "de Egipto llamé a mi hijo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "egipto",
+    "de egipto",
+    "la tierra de egipto",
+    "de la tierra de egipto"
+   ],
+   "mostrar": "De Egipto"
+  },
+  {
+   "id": "OS11-F03",
+   "dif": "facil",
+   "ref": "Os 11:2",
+   "pregunta": "En Oseas 11, ¿a quiénes sacrificaban los que se alejaban de Jehová?",
+   "explicacion": "Jehová los llamaba, pero ellos se alejaban.",
+   "verificar": [
+    {
+     "ref": "11:2",
+     "contiene": [
+      "a los baales sacrificaban"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los baales",
+    "A los terafines",
+    "A las estrellas",
+    "A las serpientes"
+   ]
+  },
+  {
+   "id": "OS11-F04",
+   "dif": "facil",
+   "ref": "Os 11:3",
+   "pregunta": "En Oseas 11, ¿qué enseñaba Jehová a hacer a Efraín? (una palabra)",
+   "explicacion": "Jehová recuerda cómo trató a Efraín.",
+   "verificar": [
+    {
+     "ref": "11:3",
+     "contiene": [
+      "enseñaba a andar al mismo Efraín"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "andar",
+    "a andar",
+    "caminar",
+    "a caminar"
+   ],
+   "mostrar": "A andar"
+  },
+  {
+   "id": "OS11-F05",
+   "dif": "facil",
+   "ref": "Os 11:4",
+   "pregunta": "En Oseas 11, Jehová dice que atrajo a su pueblo con cuerdas humanas. ¿De qué dice que eran esas cuerdas?",
+   "explicacion": "También puso delante de ellos la comida.",
+   "verificar": [
+    {
+     "ref": "11:4",
+     "contiene": [
+      "con cuerdas de amor"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "amor",
+    "de amor",
+    "cuerdas de amor",
+    "con cuerdas de amor"
+   ],
+   "mostrar": "De amor"
+  },
+  {
+   "id": "OS11-F06",
+   "dif": "facil",
+   "ref": "Os 11:5",
+   "pregunta": "Según Oseas 11, ¿quién será el rey de los que no se quisieron convertir?",
+   "explicacion": "Lo anuncia Jehová.",
+   "verificar": [
+    {
+     "ref": "11:5",
+     "contiene": [
+      "el asirio mismo será su rey, porque no se quisieron convertir"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El asirio",
+    "El sirio",
+    "El caldeo",
+    "El filisteo"
+   ]
+  },
+  {
+   "id": "OS11-F07",
+   "dif": "facil",
+   "ref": "Os 11:6",
+   "pregunta": "En Oseas 11, ¿qué caerá sobre las ciudades del pueblo de Jehová?",
+   "explicacion": "También consumirá sus aldeas.",
+   "verificar": [
+    {
+     "ref": "11:6",
+     "contiene": [
+      "Caerá espada sobre sus ciudades"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Espada",
+    "Granizo",
+    "Ceniza",
+    "Langosta"
+   ]
+  },
+  {
+   "id": "OS11-F08",
+   "dif": "facil",
+   "ref": "Os 11:7",
+   "pregunta": "En Oseas 11, ¿a qué dice Jehová que está adherido su pueblo?",
+   "explicacion": "Jehová se queja de que no lo quieren enaltecer.",
+   "verificar": [
+    {
+     "ref": "11:7",
+     "contiene": [
+      "mi pueblo está adherido a la rebelión contra mí"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A la rebelión contra él",
+    "A las riquezas de Tiro",
+    "A los consejos de Judá",
+    "A las fiestas de Egipto"
+   ]
+  },
+  {
+   "id": "OS11-F09",
+   "dif": "facil",
+   "ref": "Os 11:9",
+   "pregunta": "En Oseas 11, ¿qué razón da Jehová para no volver a destruir a Efraín?",
+   "explicacion": "Jehová dice que no ejecutará el ardor de su ira.",
+   "verificar": [
+    {
+     "ref": "11:9",
+     "contiene": [
+      "ni volveré para destruir a Efraín; porque Dios soy, y no hombre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que él es Dios, y no hombre",
+    "Que Efraín se ha humillado",
+    "Que Judá ha rogado por Efraín",
+    "Que Efraín guardó su ley"
+   ]
+  },
+  {
+   "id": "OS11-F10",
+   "dif": "facil",
+   "ref": "Os 11:10",
+   "pregunta": "En Oseas 11, ¿cómo vendrán los hijos cuando Jehová ruja como león?",
+   "explicacion": "El texto dice que caminarán en pos de Jehová.",
+   "verificar": [
+    {
+     "ref": "11:10",
+     "contiene": [
+      "rugirá, y los hijos vendrán temblando"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Temblando",
+    "Cantando",
+    "Llorando",
+    "Danzando"
+   ]
+  },
+  {
+   "id": "OS11-F11",
+   "dif": "facil",
+   "ref": "Os 11:11",
+   "pregunta": "En Oseas 11, ¿como qué ave acudirán los que vengan de la tierra de Asiria?",
+   "explicacion": "Es una promesa de Jehová.",
+   "verificar": [
+    {
+     "ref": "11:11",
+     "contiene": [
+      "de la tierra de Asiria como paloma"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como paloma",
+    "Como golondrina",
+    "Como águila",
+    "Como codorniz"
+   ]
+  },
+  {
+   "id": "OS11-F12",
+   "dif": "facil",
+   "ref": "Os 11:12",
+   "pregunta": "Según Oseas 11, ¿quién gobierna aún con Dios y es fiel con los santos?",
+   "explicacion": "Se dice después de hablar de Efraín y de la casa de Israel.",
+   "verificar": [
+    {
+     "ref": "11:12",
+     "contiene": [
+      "Judá aún gobierna con Dios, y es fiel con los santos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Judá",
+    "Efraín",
+    "Benjamín",
+    "Manasés"
+   ]
+  },
+  {
+   "id": "OS11-D01",
+   "dif": "dificil",
+   "ref": "Os 11:2",
+   "pregunta": "En Oseas 11, ¿qué ofrecían a los ídolos los que se alejaban de Jehová?",
+   "explicacion": "Cuanto más los llamaba Jehová, más se alejaban.",
+   "verificar": [
+    {
+     "ref": "11:2",
+     "contiene": [
+      "a los ídolos ofrecían sahumerios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sahumerios",
+    "Libaciones",
+    "Primicias",
+    "Tortas"
+   ]
+  },
+  {
+   "id": "OS11-D02",
+   "dif": "dificil",
+   "ref": "Os 11:3",
+   "pregunta": "En Oseas 11, ¿de dónde tomaba Jehová a Efraín mientras le enseñaba?",
+   "explicacion": "Jehová recuerda cómo lo trató.",
+   "verificar": [
+    {
+     "ref": "11:3",
+     "contiene": [
+      "tomándole de los brazos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De los brazos",
+    "De los hombros",
+    "De la cintura",
+    "Del manto"
+   ]
+  },
+  {
+   "id": "OS11-D03",
+   "dif": "dificil",
+   "ref": "Os 11:3",
+   "pregunta": "En Oseas 11, ¿qué dice Jehová que Efraín no conoció?",
+   "explicacion": "Efraín no lo reconoció, aunque Jehová le enseñaba.",
+   "verificar": [
+    {
+     "ref": "11:3",
+     "contiene": [
+      "no conoció que yo le cuidaba"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que Jehová le cuidaba",
+    "Que Jehová le probaba",
+    "Que Jehová le buscaba",
+    "Que Jehová le escuchaba"
+   ]
+  },
+  {
+   "id": "OS11-D04",
+   "dif": "dificil",
+   "ref": "Os 11:4",
+   "pregunta": "En Oseas 11, ¿como quiénes dice Jehová que fue para su pueblo cuando lo atrajo?",
+   "explicacion": "Habla del yugo que está sobre la cerviz.",
+   "verificar": [
+    {
+     "ref": "11:4",
+     "contiene": [
+      "fui para ellos como los que alzan el yugo de sobre su cerviz"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como los que alzan el yugo",
+    "Como los que guardan la viña",
+    "Como los que curan la llaga",
+    "Como los que encienden la lámpara"
+   ]
+  },
+  {
+   "id": "OS11-D05",
+   "dif": "dificil",
+   "ref": "Os 11:6",
+   "pregunta": "En Oseas 11, ¿a causa de qué serán consumidas las aldeas del pueblo de Jehová?",
+   "explicacion": "El castigo alcanza a ciudades y aldeas.",
+   "verificar": [
+    {
+     "ref": "11:6",
+     "contiene": [
+      "las consumirá a causa de sus propios consejos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De sus propios consejos",
+    "De sus muchos altares",
+    "De sus pesos falsos",
+    "De sus vanos juramentos"
+   ]
+  },
+  {
+   "id": "OS11-D06",
+   "dif": "dificil",
+   "ref": "Os 11:7",
+   "pregunta": "En Oseas 11, ¿qué nombre dan a Jehová los suyos, aunque ninguno lo quiere enaltecer?",
+   "explicacion": "Lo llaman así, pero no lo enaltecen.",
+   "verificar": [
+    {
+     "ref": "11:7",
+     "contiene": [
+      "aunque me llaman el Altísimo, ninguno absolutamente me quiere enaltecer"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "altisimo",
+    "el altisimo"
+   ],
+   "mostrar": "El Altísimo"
+  },
+  {
+   "id": "OS11-D07",
+   "dif": "dificil",
+   "ref": "Os 11:8",
+   "pregunta": "En Oseas 11, Jehová pregunta a Efraín: «¿Cómo podré yo hacerte como…, o ponerte como a…?». ¿Qué dos lugares nombra?",
+   "explicacion": "Jehová se pregunta cómo podrá abandonarlos.",
+   "verificar": [
+    {
+     "ref": "11:8",
+     "contiene": [
+      "¿Cómo podré yo hacerte como Adma, o ponerte como a Zeboim?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Adma y Zeboim",
+    "Sodoma y Gomorra",
+    "Tiro y Sidón",
+    "Gaza y Ascalón"
+   ]
+  },
+  {
+   "id": "OS11-D08",
+   "dif": "dificil",
+   "ref": "Os 11:8",
+   "pregunta": "En Oseas 11, el corazón de Jehová se conmueve dentro de él. ¿Qué se inflama?",
+   "explicacion": "Lo dice al preguntarse cómo podrá abandonar a Efraín.",
+   "verificar": [
+    {
+     "ref": "11:8",
+     "contiene": [
+      "se inflama toda mi compasión"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "compasion",
+    "su compasion",
+    "la compasion",
+    "toda su compasion",
+    "toda mi compasion"
+   ],
+   "mostrar": "Toda su compasión"
+  },
+  {
+   "id": "OS11-D09",
+   "dif": "dificil",
+   "ref": "Os 11:9",
+   "pregunta": "En Oseas 11, ¿dónde dice Jehová a Efraín que no entrará?",
+   "explicacion": "Se presenta como el Santo en medio de Efraín.",
+   "verificar": [
+    {
+     "ref": "11:9",
+     "contiene": [
+      "no entraré en la ciudad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En la ciudad",
+    "En la viña",
+    "En el palacio",
+    "En el campo"
+   ]
+  },
+  {
+   "id": "OS11-D10",
+   "dif": "dificil",
+   "ref": "Os 11:10",
+   "pregunta": "En Oseas 11, ¿desde dónde vendrán los hijos cuando Jehová ruja como león?",
+   "explicacion": "Vendrán al rugir Jehová.",
+   "verificar": [
+    {
+     "ref": "11:10",
+     "contiene": [
+      "los hijos vendrán temblando desde el occidente"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Desde el occidente",
+    "Desde el oriente",
+    "Desde el norte",
+    "Desde el sur"
+   ]
+  },
+  {
+   "id": "OS11-D11",
+   "dif": "dificil",
+   "ref": "Os 11:11",
+   "pregunta": "En Oseas 11, ¿dónde promete Jehová hacer habitar a los que acudan velozmente?",
+   "explicacion": "Acudirán de Egipto y de Asiria.",
+   "verificar": [
+    {
+     "ref": "11:11",
+     "contiene": [
+      "los haré habitar en sus casas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En sus casas",
+    "En sus viñas",
+    "En los montes",
+    "En los palacios"
+   ]
+  },
+  {
+   "id": "OS11-D12",
+   "dif": "dificil",
+   "ref": "Os 11:12",
+   "pregunta": "En Oseas 11, Efraín rodeó a Jehová de mentira. ¿De qué lo rodeó la casa de Israel?",
+   "explicacion": "Son palabras de queja de Jehová.",
+   "verificar": [
+    {
+     "ref": "11:12",
+     "contiene": [
+      "Me rodeó Efraín de mentira, y la casa de Israel de engaño"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "engano",
+    "de engano",
+    "enganos"
+   ],
+   "mostrar": "De engaño"
+  }
+ ]
+}

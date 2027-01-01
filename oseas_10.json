@@ -1,0 +1,515 @@
+{
+ "libro": "Oseas",
+ "nivel": "Oseas 10",
+ "titulo": "Tiempo de buscar a Jehová",
+ "capitulos": [
+  10
+ ],
+ "preguntas": [
+  {
+   "id": "OS10-F01",
+   "dif": "facil",
+   "ref": "Os 10:1",
+   "pregunta": "Según Oseas 10, ¿qué es Israel, «que da abundante fruto para sí mismo»?",
+   "explicacion": "Así comienza el capítulo.",
+   "verificar": [
+    {
+     "ref": "10:1",
+     "contiene": [
+      "Israel es una frondosa viña, que da abundante fruto para sí mismo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Una frondosa viña",
+    "Un verde olivo",
+    "Una alta palmera",
+    "Un fértil granado"
+   ]
+  },
+  {
+   "id": "OS10-F02",
+   "dif": "facil",
+   "ref": "Os 10:2",
+   "pregunta": "Según Oseas 10, ¿qué tienen dividido los de Israel?",
+   "explicacion": "Dice también que serán hallados culpables.",
+   "verificar": [
+    {
+     "ref": "10:2",
+     "contiene": [
+      "Está dividido su corazón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El corazón",
+    "El reino",
+    "El ejército",
+    "El campo"
+   ]
+  },
+  {
+   "id": "OS10-F03",
+   "dif": "facil",
+   "ref": "Os 10:6",
+   "pregunta": "En Oseas 10, ¿a qué tierra será llevado el becerro?",
+   "explicacion": "Se dice que su pueblo lamentará por él.",
+   "verificar": [
+    {
+     "ref": "10:5",
+     "contiene": [
+      "su pueblo lamentará a causa del becerro"
+     ]
+    },
+    {
+     "ref": "10:6",
+     "contiene": [
+      "Aun será él llevado a Asiria"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A Asiria",
+    "A Egipto",
+    "A Moab",
+    "A Babilonia"
+   ]
+  },
+  {
+   "id": "OS10-F04",
+   "dif": "facil",
+   "ref": "Os 10:7",
+   "pregunta": "Según Oseas 10, el rey de Samaria fue cortado como algo que está sobre las aguas. ¿Como qué?",
+   "explicacion": "La comparación habla de la superficie de las aguas.",
+   "verificar": [
+    {
+     "ref": "10:7",
+     "contiene": [
+      "fue cortado su rey como espuma sobre la superficie de las aguas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como espuma",
+    "Como rama",
+    "Como hoja",
+    "Como barca"
+   ]
+  },
+  {
+   "id": "OS10-F05",
+   "dif": "facil",
+   "ref": "Os 10:8",
+   "pregunta": "Según Oseas 10, ¿qué dos plantas crecerán sobre sus altares?",
+   "explicacion": "Se dice al hablar de los lugares altos de Avén.",
+   "verificar": [
+    {
+     "ref": "10:8",
+     "contiene": [
+      "crecerá sobre sus altares espino y cardo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "espino cardo",
+    "espino y cardo",
+    "espinos y cardos",
+    "espinos cardos",
+    "el espino y el cardo",
+    "espino y cardos",
+    "espinos y cardo"
+   ],
+   "mostrar": "Espino y cardo",
+   "conjunto": true
+  },
+  {
+   "id": "OS10-F06",
+   "dif": "facil",
+   "ref": "Os 10:8",
+   "pregunta": "En Oseas 10, ¿qué dirán a los montes?",
+   "explicacion": "También hablarán a los collados.",
+   "verificar": [
+    {
+     "ref": "10:8",
+     "contiene": [
+      "dirán a los montes: Cubridnos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cubridnos",
+    "Respondednos",
+    "Alegraos",
+    "Apartaos"
+   ]
+  },
+  {
+   "id": "OS10-F07",
+   "dif": "facil",
+   "ref": "Os 10:11",
+   "pregunta": "¿Con qué animal se identifica a Efraín en Oseas 10?",
+   "explicacion": "Jehová dice que le hará llevar yugo.",
+   "verificar": [
+    {
+     "ref": "10:11",
+     "contiene": [
+      "Efraín es novilla domada"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Novilla domada",
+    "Buey cansado",
+    "Cabra montés",
+    "Potro sin freno"
+   ]
+  },
+  {
+   "id": "OS10-F08",
+   "dif": "facil",
+   "ref": "Os 10:11",
+   "pregunta": "Según Oseas 10, ¿qué labor le gusta a Efraín?",
+   "explicacion": "Jehová anuncia que pasará sobre su cerviz.",
+   "verificar": [
+    {
+     "ref": "10:11",
+     "contiene": [
+      "que le gusta trillar"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "trillar",
+    "la trilla",
+    "trilla"
+   ],
+   "mostrar": "Trillar"
+  },
+  {
+   "id": "OS10-F09",
+   "dif": "facil",
+   "ref": "Os 10:12",
+   "pregunta": "En Oseas 10 se manda sembrar en justicia. ¿En qué se manda segar?",
+   "explicacion": "El texto dice que es el tiempo de buscar a Jehová.",
+   "verificar": [
+    {
+     "ref": "10:12",
+     "contiene": [
+      "segad para vosotros en misericordia"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "misericordia",
+    "en misericordia",
+    "la misericordia"
+   ],
+   "mostrar": "En misericordia"
+  },
+  {
+   "id": "OS10-F10",
+   "dif": "facil",
+   "ref": "Os 10:13",
+   "pregunta": "Según Oseas 10, a los que araron impiedad se les dice: «Comeréis fruto de…». ¿De qué?",
+   "explicacion": "Se les reprocha en qué confiaron.",
+   "verificar": [
+    {
+     "ref": "10:13",
+     "contiene": [
+      "Habéis arado impiedad",
+      "comeréis fruto de mentira"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De mentira",
+    "De dolor",
+    "De vanidad",
+    "De olvido"
+   ]
+  },
+  {
+   "id": "OS10-F11",
+   "dif": "facil",
+   "ref": "Os 10:15",
+   "pregunta": "Según el final de Oseas 10, ¿cuándo será del todo cortado el rey de Israel?",
+   "explicacion": "Con este anuncio termina Oseas 10.",
+   "verificar": [
+    {
+     "ref": "10:15",
+     "contiene": [
+      "a la mañana será del todo cortado el rey de Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A la mañana",
+    "Al mediodía",
+    "A la medianoche",
+    "A la tarde"
+   ]
+  },
+  {
+   "id": "OS10-D01",
+   "dif": "dificil",
+   "ref": "Os 10:1",
+   "pregunta": "Según Oseas 10, ¿qué aumentaron «conforme a la bondad de su tierra»?",
+   "explicacion": "Cuanto mejor era la tierra, más tenían.",
+   "verificar": [
+    {
+     "ref": "10:1",
+     "contiene": [
+      "conforme a la bondad de su tierra aumentaron sus ídolos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sus ídolos",
+    "Sus rebaños",
+    "Sus ciudades",
+    "Sus ofrendas"
+   ]
+  },
+  {
+   "id": "OS10-D02",
+   "dif": "dificil",
+   "ref": "Os 10:3",
+   "pregunta": "Según Oseas 10, ¿por qué dirán ellos que no tienen rey?",
+   "explicacion": "Se preguntan además qué haría el rey por ellos.",
+   "verificar": [
+    {
+     "ref": "10:3",
+     "contiene": [
+      "No tenemos rey, porque no temimos a Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque no temieron a Jehová",
+    "Porque no pagaron el tributo",
+    "Porque no salieron a la batalla",
+    "Porque no oyeron a los príncipes"
+   ]
+  },
+  {
+   "id": "OS10-D03",
+   "dif": "dificil",
+   "ref": "Os 10:4",
+   "pregunta": "Según Oseas 10, ¿como qué florecerá el juicio en los surcos del campo?",
+   "explicacion": "Se dice de los que juraron en vano.",
+   "verificar": [
+    {
+     "ref": "10:4",
+     "contiene": [
+      "el juicio florecerá como ajenjo en los surcos del campo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como ajenjo",
+    "Como mostaza",
+    "Como ortiga",
+    "Como cizaña"
+   ]
+  },
+  {
+   "id": "OS10-D04",
+   "dif": "dificil",
+   "ref": "Os 10:5",
+   "pregunta": "En Oseas 10, los moradores de Samaria serán atemorizados por unas becerras. ¿De qué lugar?",
+   "explicacion": "El pueblo lamentará a causa del becerro.",
+   "verificar": [
+    {
+     "ref": "10:5",
+     "contiene": [
+      "Por las becerras de Bet-avén serán atemorizados los moradores de Samaria"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Bet-avén",
+    "De Gilgal",
+    "De Mizpa",
+    "De Siquem"
+   ]
+  },
+  {
+   "id": "OS10-D05",
+   "dif": "dificil",
+   "ref": "Os 10:5",
+   "pregunta": "En Oseas 10, ¿quiénes se regocijaban por la gloria del becerro?",
+   "explicacion": "El texto dice que esa gloria será disipada.",
+   "verificar": [
+    {
+     "ref": "10:5",
+     "contiene": [
+      "sus sacerdotes que en él se regocijaban por su gloria"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sus sacerdotes",
+    "Sus príncipes",
+    "Sus cantores",
+    "Sus artífices"
+   ]
+  },
+  {
+   "id": "OS10-D06",
+   "dif": "dificil",
+   "ref": "Os 10:6",
+   "pregunta": "En Oseas 10, ¿cómo se llama el rey al que será llevado como presente el becerro?",
+   "explicacion": "Se añade que Efraín será avergonzado.",
+   "verificar": [
+    {
+     "ref": "10:5",
+     "contiene": [
+      "su pueblo lamentará a causa del becerro"
+     ]
+    },
+    {
+     "ref": "10:6",
+     "contiene": [
+      "como presente al rey Jareb"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jareb",
+    "rey jareb",
+    "al rey jareb",
+    "el rey jareb",
+    "a jareb"
+   ],
+   "mostrar": "Al rey Jareb"
+  },
+  {
+   "id": "OS10-D07",
+   "dif": "dificil",
+   "ref": "Os 10:10",
+   "pregunta": "En Oseas 10, Jehová dice que pueblos se juntarán contra ellos cuando sean atados. ¿Atados por qué?",
+   "explicacion": "Jehová dice que los castigará cuando lo desee.",
+   "verificar": [
+    {
+     "ref": "10:10",
+     "contiene": [
+      "cuando sean atados por su doble crimen"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por su doble crimen",
+    "Por su falsa paz",
+    "Por su larga deuda",
+    "Por su vana ofrenda"
+   ]
+  },
+  {
+   "id": "OS10-D08",
+   "dif": "dificil",
+   "ref": "Os 10:11",
+   "pregunta": "En Oseas 10, ¿quién se dice que quebrará sus terrones?",
+   "explicacion": "En la misma frase se nombra a Judá, que arará.",
+   "verificar": [
+    {
+     "ref": "10:11",
+     "contiene": [
+      "quebrará sus terrones Jacob"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Jacob",
+    "Benjamín",
+    "Manasés",
+    "Leví"
+   ]
+  },
+  {
+   "id": "OS10-D09",
+   "dif": "dificil",
+   "ref": "Os 10:12",
+   "pregunta": "En Oseas 10, además de sembrar y segar, ¿qué se les manda hacer en el campo?",
+   "explicacion": "El texto dice que es el tiempo de buscar a Jehová.",
+   "verificar": [
+    {
+     "ref": "10:12",
+     "contiene": [
+      "haced para vosotros barbecho"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "barbecho",
+    "el barbecho",
+    "un barbecho",
+    "hacer barbecho"
+   ],
+   "mostrar": "Barbecho"
+  },
+  {
+   "id": "OS10-D10",
+   "dif": "dificil",
+   "ref": "Os 10:13",
+   "pregunta": "En Oseas 10, se reprocha a Israel haber confiado en su camino. ¿En qué más confió?",
+   "explicacion": "Se le anuncia que habrá alboroto en sus pueblos.",
+   "verificar": [
+    {
+     "ref": "10:13",
+     "contiene": [
+      "confiaste en tu camino y en la multitud de tus valientes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En la multitud de sus valientes",
+    "En la altura de sus murallas",
+    "En la riqueza de sus príncipes",
+    "En la rapidez de sus caballos"
+   ]
+  },
+  {
+   "id": "OS10-D11",
+   "dif": "dificil",
+   "ref": "Os 10:14",
+   "pregunta": "En Oseas 10, ¿quién se dice que destruyó a Bet-arbel?",
+   "explicacion": "Se recuerda al hablar de la destrucción de las fortalezas.",
+   "verificar": [
+    {
+     "ref": "10:14",
+     "contiene": [
+      "como destruyó Salmán a Bet-arbel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Salmán",
+    "Senaquerib",
+    "Hazael",
+    "Jehú"
+   ]
+  }
+ ]
+}

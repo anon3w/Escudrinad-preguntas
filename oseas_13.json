@@ -1,0 +1,540 @@
+{
+ "libro": "Oseas",
+ "nivel": "Oseas 13",
+ "titulo": "Te perdiste, oh Israel",
+ "capitulos": [
+  13
+ ],
+ "preguntas": [
+  {
+   "id": "OS13-F01",
+   "dif": "facil",
+   "ref": "Os 13:1",
+   "pregunta": "En Oseas 13, ¿qué hubo cuando Efraín hablaba?",
+   "explicacion": "También dice que fue exaltado en Israel.",
+   "verificar": [
+    {
+     "ref": "13:1",
+     "contiene": [
+      "Cuando Efraín hablaba, hubo temor"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Temor",
+    "Silencio",
+    "Alegría",
+    "Contienda"
+   ]
+  },
+  {
+   "id": "OS13-F02",
+   "dif": "facil",
+   "ref": "Os 13:1",
+   "pregunta": "Según Oseas 13, ¿en quién pecó Efraín?",
+   "explicacion": "Antes había sido exaltado en Israel.",
+   "verificar": [
+    {
+     "ref": "13:1",
+     "contiene": [
+      "mas pecó en Baal"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "baal",
+    "en baal"
+   ],
+   "mostrar": "En Baal"
+  },
+  {
+   "id": "OS13-F03",
+   "dif": "facil",
+   "ref": "Os 13:2",
+   "pregunta": "En Oseas 13, ¿de qué se han hecho imágenes de fundición?",
+   "explicacion": "Las hicieron según su entendimiento.",
+   "verificar": [
+    {
+     "ref": "13:2",
+     "contiene": [
+      "de su plata se han hecho según su entendimiento imágenes de fundición"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De su plata",
+    "De su bronce",
+    "De su hierro",
+    "De su plomo"
+   ]
+  },
+  {
+   "id": "OS13-F04",
+   "dif": "facil",
+   "ref": "Os 13:2",
+   "pregunta": "En Oseas 13, a los hombres que sacrifican se les dice que besen algo. ¿Qué?",
+   "explicacion": "Se dice al hablar de los ídolos.",
+   "verificar": [
+    {
+     "ref": "13:2",
+     "contiene": [
+      "dicen a los hombres que sacrifican, que besen los becerros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los becerros",
+    "Los altares",
+    "Las columnas",
+    "Las lámparas"
+   ]
+  },
+  {
+   "id": "OS13-F05",
+   "dif": "facil",
+   "ref": "Os 13:3",
+   "pregunta": "En Oseas 13, ¿de dónde sale el humo con el que se compara a los que añadieron a su pecado?",
+   "explicacion": "Es una de las cuatro comparaciones del versículo.",
+   "verificar": [
+    {
+     "ref": "13:3",
+     "contiene": [
+      "como el humo que sale de la chimenea"
+     ]
+    },
+    {
+     "ref": "13:2",
+     "contiene": [
+      "añadieron a su pecado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De la chimenea",
+    "Del altar",
+    "De la lámpara",
+    "Del bosque"
+   ]
+  },
+  {
+   "id": "OS13-F06",
+   "dif": "facil",
+   "ref": "Os 13:4",
+   "pregunta": "En Oseas 13 dice Jehová: «No conocerás, pues, otro dios fuera de mí, ni otro…». ¿Qué palabra completa la frase?",
+   "explicacion": "Jehová dice que es su Dios desde la tierra de Egipto.",
+   "verificar": [
+    {
+     "ref": "13:4",
+     "contiene": [
+      "ni otro salvador sino a mí"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "salvador",
+    "otro salvador"
+   ],
+   "mostrar": "Salvador"
+  },
+  {
+   "id": "OS13-F07",
+   "dif": "facil",
+   "ref": "Os 13:5",
+   "pregunta": "En Oseas 13, ¿dónde dice Jehová que conoció a su pueblo?",
+   "explicacion": "Lo llama también tierra seca.",
+   "verificar": [
+    {
+     "ref": "13:5",
+     "contiene": [
+      "Yo te conocí en el desierto"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "desierto",
+    "en el desierto",
+    "el desierto",
+    "tierra seca",
+    "en tierra seca",
+    "en el desierto en tierra seca"
+   ],
+   "mostrar": "En el desierto"
+  },
+  {
+   "id": "OS13-F08",
+   "dif": "facil",
+   "ref": "Os 13:6",
+   "pregunta": "En Oseas 13, ¿qué hicieron con Jehová los que habían quedado saciados?",
+   "explicacion": "Lo cuenta el propio Jehová.",
+   "verificar": [
+    {
+     "ref": "13:6",
+     "contiene": [
+      "por esta causa se olvidaron de mí"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se olvidaron de él",
+    "Le dieron gracias",
+    "Le pidieron un rey",
+    "Le ofrecieron primicias"
+   ]
+  },
+  {
+   "id": "OS13-F09",
+   "dif": "facil",
+   "ref": "Os 13:7",
+   "pregunta": "En Oseas 13, Jehová será para ellos como león. ¿Como qué otro animal los acechará en el camino?",
+   "explicacion": "Son palabras de Jehová sobre su pueblo.",
+   "verificar": [
+    {
+     "ref": "13:7",
+     "contiene": [
+      "como un leopardo en el camino los acecharé"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "leopardo",
+    "un leopardo",
+    "como leopardo",
+    "como un leopardo"
+   ],
+   "mostrar": "Como un leopardo"
+  },
+  {
+   "id": "OS13-F10",
+   "dif": "facil",
+   "ref": "Os 13:10",
+   "pregunta": "En Oseas 13, Israel había dicho: «Dame rey». ¿A quiénes más pidió?",
+   "explicacion": "Jehová le pregunta dónde está su rey.",
+   "verificar": [
+    {
+     "ref": "13:10",
+     "contiene": [
+      "Dame rey y príncipes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Príncipes",
+    "Profetas",
+    "Sacerdotes",
+    "Mensajeros"
+   ]
+  },
+  {
+   "id": "OS13-F11",
+   "dif": "facil",
+   "ref": "Os 13:14",
+   "pregunta": "En Oseas 13, ¿de la mano de quién dice Jehová que los redimirá?",
+   "explicacion": "También dice que los librará de la muerte.",
+   "verificar": [
+    {
+     "ref": "13:14",
+     "contiene": [
+      "De la mano del Seol los redimiré"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "seol",
+    "del seol",
+    "el seol",
+    "de la mano del seol"
+   ],
+   "mostrar": "Del Seol"
+  },
+  {
+   "id": "OS13-F12",
+   "dif": "facil",
+   "ref": "Os 13:16",
+   "pregunta": "En Oseas 13, ¿qué ciudad será asolada porque se rebeló contra su Dios?",
+   "explicacion": "Es un anuncio de castigo.",
+   "verificar": [
+    {
+     "ref": "13:16",
+     "contiene": [
+      "Samaria será asolada, porque se rebeló contra su Dios"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "samaria"
+   ],
+   "mostrar": "Samaria"
+  },
+  {
+   "id": "OS13-D01",
+   "dif": "dificil",
+   "ref": "Os 13:2",
+   "pregunta": "En Oseas 13, ¿obra de quiénes son los ídolos?",
+   "explicacion": "El texto lo dice de toda aquella obra.",
+   "verificar": [
+    {
+     "ref": "13:2",
+     "contiene": [
+      "ídolos, toda obra de artífices"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De artífices",
+    "De sacerdotes",
+    "De extranjeros",
+    "De pastores"
+   ]
+  },
+  {
+   "id": "OS13-D02",
+   "dif": "dificil",
+   "ref": "Os 13:3",
+   "pregunta": "En Oseas 13, ¿de qué momento del día es la niebla con la que se compara a los que añadieron a su pecado?",
+   "explicacion": "Es la primera de varias comparaciones.",
+   "verificar": [
+    {
+     "ref": "13:3",
+     "contiene": [
+      "serán como la niebla de la mañana"
+     ]
+    },
+    {
+     "ref": "13:2",
+     "contiene": [
+      "añadieron a su pecado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De la mañana",
+    "Del mediodía",
+    "De la tarde",
+    "De la noche"
+   ]
+  },
+  {
+   "id": "OS13-D03",
+   "dif": "dificil",
+   "ref": "Os 13:3",
+   "pregunta": "En Oseas 13, los que añadieron a su pecado serán como algo que la tempestad arroja de la era. ¿Qué es?",
+   "explicacion": "Es una de las cuatro comparaciones del versículo.",
+   "verificar": [
+    {
+     "ref": "13:3",
+     "contiene": [
+      "como el tamo que la tempestad arroja de la era"
+     ]
+    },
+    {
+     "ref": "13:2",
+     "contiene": [
+      "añadieron a su pecado"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tamo",
+    "el tamo",
+    "como el tamo",
+    "como tamo"
+   ],
+   "mostrar": "El tamo"
+  },
+  {
+   "id": "OS13-D04",
+   "dif": "dificil",
+   "ref": "Os 13:6",
+   "pregunta": "En Oseas 13, ¿qué le ocurrió al corazón de los que estaban repletos?",
+   "explicacion": "Se habían saciado en sus pastos.",
+   "verificar": [
+    {
+     "ref": "13:6",
+     "contiene": [
+      "repletos, se ensoberbeció su corazón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se ensoberbeció",
+    "Se entristeció",
+    "Se ablandó",
+    "Se turbó"
+   ]
+  },
+  {
+   "id": "OS13-D05",
+   "dif": "dificil",
+   "ref": "Os 13:8",
+   "pregunta": "En Oseas 13, Jehová dice que los encontrará como un animal que ha perdido los hijos. ¿Cuál?",
+   "explicacion": "Es una de las comparaciones con animales.",
+   "verificar": [
+    {
+     "ref": "13:8",
+     "contiene": [
+      "Como osa que ha perdido los hijos los encontraré"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "osa",
+    "una osa",
+    "como osa",
+    "como una osa"
+   ],
+   "mostrar": "Como una osa"
+  },
+  {
+   "id": "OS13-D06",
+   "dif": "dificil",
+   "ref": "Os 13:9",
+   "pregunta": "En Oseas 13, Jehová dice: «Te perdiste, oh Israel». ¿Qué dice que está en él?",
+   "explicacion": "Lo dice el mismo Jehová.",
+   "verificar": [
+    {
+     "ref": "13:9",
+     "contiene": [
+      "Te perdiste, oh Israel, mas en mí está tu ayuda"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La ayuda de Israel",
+    "La heredad de Israel",
+    "La gloria de Israel",
+    "La corona de Israel"
+   ]
+  },
+  {
+   "id": "OS13-D07",
+   "dif": "dificil",
+   "ref": "Os 13:11",
+   "pregunta": "En Oseas 13, Jehová dice que dio rey a Israel en su furor. ¿En qué se lo quitó?",
+   "explicacion": "Israel había pedido rey.",
+   "verificar": [
+    {
+     "ref": "13:11",
+     "contiene": [
+      "Te di rey en mi furor, y te lo quité en mi ira"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ira",
+    "en su ira",
+    "su ira",
+    "en ira",
+    "en mi ira",
+    "la ira"
+   ],
+   "mostrar": "En su ira"
+  },
+  {
+   "id": "OS13-D08",
+   "dif": "dificil",
+   "ref": "Os 13:12",
+   "pregunta": "En Oseas 13, ¿cómo está la maldad de Efraín?",
+   "explicacion": "Se añade que su pecado está guardado.",
+   "verificar": [
+    {
+     "ref": "13:12",
+     "contiene": [
+      "Atada está la maldad de Efraín"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Atada",
+    "Escrita",
+    "Perdonada",
+    "Pesada"
+   ]
+  },
+  {
+   "id": "OS13-D09",
+   "dif": "dificil",
+   "ref": "Os 13:14",
+   "pregunta": "En Oseas 13, ¿qué será escondida de la vista de Jehová?",
+   "explicacion": "Lo dice después de dirigirse a la muerte y al Seol.",
+   "verificar": [
+    {
+     "ref": "13:14",
+     "contiene": [
+      "la compasión será escondida de mi vista"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La compasión",
+    "La maldad",
+    "La soberbia",
+    "La ofrenda"
+   ]
+  },
+  {
+   "id": "OS13-D10",
+   "dif": "dificil",
+   "ref": "Os 13:15",
+   "pregunta": "En Oseas 13, ¿qué se secará cuando venga el solano?",
+   "explicacion": "También se agotará su fuente.",
+   "verificar": [
+    {
+     "ref": "13:15",
+     "contiene": [
+      "se secará su manantial"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su manantial",
+    "Su viña",
+    "Su higuera",
+    "Su trigo"
+   ]
+  },
+  {
+   "id": "OS13-D11",
+   "dif": "dificil",
+   "ref": "Os 13:15",
+   "pregunta": "En Oseas 13, ¿de qué es el tesoro que será saqueado?",
+   "explicacion": "Se anuncia junto a la venida del solano.",
+   "verificar": [
+    {
+     "ref": "13:15",
+     "contiene": [
+      "saqueará el tesoro de todas sus preciosas alhajas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De preciosas alhajas",
+    "De monedas de plata",
+    "De vasos sagrados",
+    "De telas de púrpura"
+   ]
+  }
+ ]
+}
