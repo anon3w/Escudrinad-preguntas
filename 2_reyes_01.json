@@ -1,0 +1,512 @@
+{
+ "libro": "2 Reyes",
+ "nivel": "2 Reyes 1",
+ "titulo": "La enfermedad de Ocozías",
+ "capitulos": [
+  1
+ ],
+ "preguntas": [
+  {
+   "id": "2R01-F01",
+   "dif": "facil",
+   "ref": "2 R 1:1",
+   "pregunta": "¿Qué pueblo se rebeló contra Israel después de la muerte de Acab?",
+   "explicacion": "Es lo primero que cuenta el libro.",
+   "verificar": [
+    {
+     "ref": "1:1",
+     "contiene": [
+      "se rebeló Moab contra Israel"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "moab",
+    "los moabitas",
+    "moabitas",
+    "los de moab"
+   ],
+   "mostrar": "Moab"
+  },
+  {
+   "id": "2R01-F02",
+   "dif": "facil",
+   "ref": "2 R 1:2",
+   "pregunta": "¿Por dónde cayó el rey Ocozías en su casa?",
+   "explicacion": "Quedó enfermo.",
+   "verificar": [
+    {
+     "ref": "1:2",
+     "contiene": [
+      "Ocozías cayó por la ventana de una sala de la casa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por la ventana de una sala",
+    "Por la escalera del patio",
+    "Por el borde del terrado",
+    "Por el hueco de un pozo"
+   ]
+  },
+  {
+   "id": "2R01-F03",
+   "dif": "facil",
+   "ref": "2 R 1:2",
+   "pregunta": "¿A qué dios mandó consultar el rey Ocozías estando enfermo?",
+   "explicacion": "Envió mensajeros para hacerlo.",
+   "verificar": [
+    {
+     "ref": "1:2",
+     "contiene": [
+      "Id y consultad a Baal-zebub"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "baal zebub",
+    "baal zebub",
+    "baalzebub",
+    "a baal zebub",
+    "a baal zebub",
+    "a baalzebub"
+   ],
+   "mostrar": "Baal-zebub"
+  },
+  {
+   "id": "2R01-F04",
+   "dif": "facil",
+   "ref": "2 R 1:2",
+   "pregunta": "¿Qué quería saber Ocozías cuando envió mensajeros a consultar?",
+   "explicacion": "Estaba enfermo después de una caída.",
+   "verificar": [
+    {
+     "ref": "1:2",
+     "contiene": [
+      "si he de sanar de esta mi enfermedad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Si sanaría de su enfermedad",
+    "Si ganaría la guerra",
+    "Si tendría un heredero",
+    "Si volvería la lluvia"
+   ]
+  },
+  {
+   "id": "2R01-F05",
+   "dif": "facil",
+   "ref": "2 R 1:3",
+   "pregunta": "¿Quién mandó a Elías ir al encuentro de los mensajeros de Ocozías?",
+   "explicacion": "También le dijo lo que debía decirles.",
+   "verificar": [
+    {
+     "ref": "1:3",
+     "contiene": [
+      "el ángel de Jehová habló a Elías tisbita"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El ángel de Jehová",
+    "El rey de Judá",
+    "Un hijo de los profetas",
+    "Un anciano de Israel"
+   ]
+  },
+  {
+   "id": "2R01-F06",
+   "dif": "facil",
+   "ref": "2 R 1:4",
+   "pregunta": "¿Qué anunció Jehová a Ocozías por medio de Elías?",
+   "explicacion": "Los mensajeros llevaron el aviso al rey.",
+   "verificar": [
+    {
+     "ref": "1:4",
+     "contiene": [
+      "Del lecho en que estás no te levantarás, sino que ciertamente morirás"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que moriría sin levantarse de su lecho",
+    "Que sanaría al cabo de siete días",
+    "Que perdería el reino y viviría",
+    "Que sería llevado cautivo"
+   ]
+  },
+  {
+   "id": "2R01-F07",
+   "dif": "facil",
+   "ref": "2 R 1:8",
+   "pregunta": "¿De qué era el cinturón del varón que encontraron los mensajeros de Ocozías?",
+   "explicacion": "Lo llevaba ceñido a los lomos.",
+   "verificar": [
+    {
+     "ref": "1:8",
+     "contiene": [
+      "ceñía sus lomos con un cinturón de cuero"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "de cuero",
+    "cuero"
+   ],
+   "mostrar": "De cuero"
+  },
+  {
+   "id": "2R01-F08",
+   "dif": "facil",
+   "ref": "2 R 1:9",
+   "pregunta": "¿Dónde estaba sentado Elías cuando llegó el primer capitán de cincuenta?",
+   "explicacion": "El capitán subió hasta donde él estaba.",
+   "verificar": [
+    {
+     "ref": "1:9",
+     "contiene": [
+      "él estaba sentado en la cumbre del monte"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En la cumbre del monte",
+    "A la puerta de la ciudad",
+    "Junto al arroyo",
+    "A la entrada de una cueva"
+   ]
+  },
+  {
+   "id": "2R01-F09",
+   "dif": "facil",
+   "ref": "2 R 1:9",
+   "pregunta": "¿Con qué título se dirigió a Elías el primer capitán de cincuenta?",
+   "explicacion": "Los otros dos capitanes lo llamaron igual.",
+   "verificar": [
+    {
+     "ref": "1:9",
+     "contiene": [
+      "Varón de Dios, el rey ha dicho que desciendas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Varón de Dios",
+    "Padre mío",
+    "Señor mío",
+    "Siervo de Jehová"
+   ]
+  },
+  {
+   "id": "2R01-F10",
+   "dif": "facil",
+   "ref": "2 R 1:10",
+   "pregunta": "¿Qué descendió del cielo sobre el primer capitán de cincuenta y sus hombres?",
+   "explicacion": "Elías lo había anunciado.",
+   "verificar": [
+    {
+     "ref": "1:10",
+     "contiene": [
+      "descendió fuego del cielo, que lo consumió a él y a sus cincuenta"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "fuego"
+   ],
+   "mostrar": "Fuego"
+  },
+  {
+   "id": "2R01-F11",
+   "dif": "facil",
+   "ref": "2 R 1:13",
+   "pregunta": "¿Qué hizo el tercer capitán de cincuenta al llegar ante Elías?",
+   "explicacion": "Después le habló con ruegos.",
+   "verificar": [
+    {
+     "ref": "1:13",
+     "contiene": [
+      "se puso de rodillas delante de Elías"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se puso de rodillas",
+    "Rasgó sus vestidos",
+    "Le entregó su espada",
+    "Se cubrió el rostro"
+   ]
+  },
+  {
+   "id": "2R01-F12",
+   "dif": "facil",
+   "ref": "2 R 1:13",
+   "pregunta": "¿Qué rogó a Elías el tercer capitán de cincuenta?",
+   "explicacion": "Conocía lo sucedido a los dos capitanes anteriores.",
+   "verificar": [
+    {
+     "ref": "1:13",
+     "contiene": [
+      "te ruego que sea de valor delante de tus ojos mi vida"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que tuviera en valor su vida y la de sus hombres",
+    "Que orase por la salud del rey",
+    "Que hiciera volver a los mensajeros",
+    "Que lo dejara quedarse a servirle"
+   ]
+  },
+  {
+   "id": "2R01-F13",
+   "dif": "facil",
+   "ref": "2 R 1:15",
+   "pregunta": "¿Qué hizo Elías después de hablar el tercer capitán de cincuenta?",
+   "explicacion": "Dio en persona el mensaje a Ocozías.",
+   "verificar": [
+    {
+     "ref": "1:15",
+     "contiene": [
+      "descendió con él al rey"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Fue con él a ver al rey",
+    "Lo envió solo al rey",
+    "Huyó al desierto",
+    "Le dio una carta para el rey"
+   ]
+  },
+  {
+   "id": "2R01-F14",
+   "dif": "facil",
+   "ref": "2 R 1:17",
+   "pregunta": "¿Quién reinó en lugar de Ocozías?",
+   "explicacion": "El rey de Judá tenía entonces el mismo nombre.",
+   "verificar": [
+    {
+     "ref": "1:17",
+     "contiene": [
+      "Reinó en su lugar Joram"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "joram"
+   ],
+   "mostrar": "Joram"
+  },
+  {
+   "id": "2R01-D01",
+   "dif": "dificil",
+   "ref": "2 R 1:2",
+   "pregunta": "¿En qué ciudad tenía Ocozías la casa donde sufrió la caída?",
+   "explicacion": "Desde allí envió a los mensajeros.",
+   "verificar": [
+    {
+     "ref": "1:2",
+     "contiene": [
+      "una sala de la casa que tenía en Samaria"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "samaria",
+    "en samaria"
+   ],
+   "mostrar": "Samaria"
+  },
+  {
+   "id": "2R01-D02",
+   "dif": "dificil",
+   "ref": "2 R 1:2",
+   "pregunta": "¿De qué ciudad era el dios al que Ocozías mandó consultar?",
+   "explicacion": "Los mensajeros no llegaron a hacer la consulta.",
+   "verificar": [
+    {
+     "ref": "1:2",
+     "contiene": [
+      "dios de Ecrón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ecron",
+    "de ecron"
+   ],
+   "mostrar": "Ecrón"
+  },
+  {
+   "id": "2R01-D03",
+   "dif": "dificil",
+   "ref": "2 R 1:3",
+   "pregunta": "¿Qué pregunta debía hacer Elías a los mensajeros de Ocozías?",
+   "explicacion": "El reproche se repite después ante el rey.",
+   "verificar": [
+    {
+     "ref": "1:3",
+     "contiene": [
+      "¿No hay Dios en Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Si no había Dios en Israel",
+    "Si no había médico en la ciudad",
+    "Si no había sacerdote en Judá",
+    "Si no había paz en el reino"
+   ]
+  },
+  {
+   "id": "2R01-D04",
+   "dif": "dificil",
+   "ref": "2 R 1:7",
+   "pregunta": "¿Qué preguntó Ocozías a sus mensajeros sobre el varón que habían encontrado?",
+   "explicacion": "Por la respuesta supo de quién se trataba.",
+   "verificar": [
+    {
+     "ref": "1:7",
+     "contiene": [
+      "¿Cómo era aquel varón que encontrasteis"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cómo era",
+    "De dónde venía",
+    "Adónde iba",
+    "Quién lo enviaba"
+   ]
+  },
+  {
+   "id": "2R01-D05",
+   "dif": "dificil",
+   "ref": "2 R 1:8",
+   "pregunta": "¿De qué era el vestido del varón que encontraron los mensajeros de Ocozías?",
+   "explicacion": "Es parte de la descripción que dieron al rey.",
+   "verificar": [
+    {
+     "ref": "1:8",
+     "contiene": [
+      "Un varón que tenía vestido de pelo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "de pelo",
+    "pelo"
+   ],
+   "mostrar": "De pelo"
+  },
+  {
+   "id": "2R01-D06",
+   "dif": "dificil",
+   "ref": "2 R 1:11",
+   "pregunta": "¿Cómo debía descender Elías, según la orden que le dio el segundo capitán de cincuenta?",
+   "explicacion": "El primer capitán no había dicho ese detalle.",
+   "verificar": [
+    {
+     "ref": "1:11",
+     "contiene": [
+      "el rey ha dicho así: Desciende pronto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Pronto",
+    "Solo",
+    "De noche",
+    "Desarmado"
+   ]
+  },
+  {
+   "id": "2R01-D07",
+   "dif": "dificil",
+   "ref": "2 R 1:15",
+   "pregunta": "¿Qué se le dijo a Elías acerca del tercer capitán de cincuenta?",
+   "explicacion": "Elías se levantó enseguida.",
+   "verificar": [
+    {
+     "ref": "1:15",
+     "contiene": [
+      "no tengas miedo de él"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que no tuviera miedo de él",
+    "Que no comiera con él",
+    "Que no le respondiera",
+    "Que no confiara en él"
+   ]
+  },
+  {
+   "id": "2R01-D08",
+   "dif": "dificil",
+   "ref": "2 R 1:17",
+   "pregunta": "¿Por qué no le sucedió en el trono un hijo de Ocozías?",
+   "explicacion": "Otro ocupó su lugar.",
+   "verificar": [
+    {
+     "ref": "1:17",
+     "contiene": [
+      "porque Ocozías no tenía hijo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque no tenía hijo",
+    "Porque su hijo era un niño",
+    "Porque su hijo estaba cautivo",
+    "Porque su hijo murió en la guerra"
+   ]
+  },
+  {
+   "id": "2R01-D09",
+   "dif": "dificil",
+   "ref": "2 R 1:18",
+   "pregunta": "¿En qué libro están escritos los demás hechos de Ocozías?",
+   "explicacion": "Con esa referencia acaba el relato de su reinado.",
+   "verificar": [
+    {
+     "ref": "1:18",
+     "contiene": [
+      "en el libro de las crónicas de los reyes de Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el de las crónicas de los reyes de Israel",
+    "En el de las crónicas de los reyes de Judá",
+    "En el de los hechos de Salomón",
+    "En el de las batallas de Jehová"
+   ]
+  }
+ ]
+}

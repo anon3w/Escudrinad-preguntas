@@ -1,0 +1,960 @@
+{
+ "libro": "1 Reyes",
+ "nivel": "1 Reyes 20",
+ "titulo": "Ben-adad contra Acab",
+ "capitulos": [
+  20
+ ],
+ "preguntas": [
+  {
+   "id": "1R20-F01",
+   "dif": "facil",
+   "ref": "1 R 20:1",
+   "pregunta": "¿Qué ciudad sitió Ben-adad, rey de Siria, con todo su ejército?",
+   "explicacion": "Llegó con caballos y carros, y la combatió.",
+   "verificar": [
+    {
+     "ref": "20:1",
+     "contiene": [
+      "y subió y sitió a Samaria, y la combatió"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "samaria",
+    "a samaria"
+   ],
+   "mostrar": "Samaria"
+  },
+  {
+   "id": "1R20-F02",
+   "dif": "facil",
+   "ref": "1 R 20:3",
+   "pregunta": "¿Qué dijo Ben-adad que era suyo, además de las mujeres y los hijos de Acab?",
+   "explicacion": "Lo reclamó por medio de mensajeros.",
+   "verificar": [
+    {
+     "ref": "20:3",
+     "contiene": [
+      "Tu plata y tu oro son míos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "plata oro",
+    "plata y oro",
+    "la plata y el oro",
+    "su plata y su oro",
+    "la plata el oro"
+   ],
+   "mostrar": "Su plata y su oro",
+   "conjunto": true
+  },
+  {
+   "id": "1R20-F03",
+   "dif": "facil",
+   "ref": "1 R 20:7",
+   "pregunta": "¿A quiénes llamó Acab para hablarles de las exigencias de Ben-adad?",
+   "explicacion": "Les dijo que Ben-adad no buscaba sino mal.",
+   "verificar": [
+    {
+     "ref": "20:7",
+     "contiene": [
+      "llamó a todos los ancianos del país"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los ancianos del país",
+    "A los capitanes de los carros",
+    "A los sacerdotes de Baal",
+    "A los hijos de los profetas"
+   ]
+  },
+  {
+   "id": "1R20-F04",
+   "dif": "facil",
+   "ref": "1 R 20:8",
+   "pregunta": "¿Qué aconsejaron a Acab cuando contó lo que Ben-adad le exigía?",
+   "explicacion": "El pueblo entero fue del mismo parecer.",
+   "verificar": [
+    {
+     "ref": "20:8",
+     "contiene": [
+      "No le obedezcas, ni hagas lo que te pide"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que no le obedeciera",
+    "Que pagara solo la plata",
+    "Que le pidiera un plazo",
+    "Que huyera de noche"
+   ]
+  },
+  {
+   "id": "1R20-F05",
+   "dif": "facil",
+   "ref": "1 R 20:13",
+   "pregunta": "¿Cuándo entregaría Jehová la gran multitud a Acab, según el profeta que le habló durante el sitio?",
+   "explicacion": "Así conocería Acab que él es Jehová.",
+   "verificar": [
+    {
+     "ref": "20:13",
+     "contiene": [
+      "yo te la entregaré hoy en tu mano"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Aquel mismo día",
+    "Al tercer día",
+    "A la semana siguiente",
+    "Al cabo de un mes"
+   ]
+  },
+  {
+   "id": "1R20-F06",
+   "dif": "facil",
+   "ref": "1 R 20:16",
+   "pregunta": "¿Qué hacía Ben-adad en las tiendas cuando los sitiados salieron a pelear?",
+   "explicacion": "Lo acompañaban los reyes que habían venido en su ayuda.",
+   "verificar": [
+    {
+     "ref": "20:16",
+     "contiene": [
+      "estaba Ben-adad bebiendo y embriagándose en las tiendas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Beber y embriagarse",
+    "Dormir en su cama",
+    "Contar el botín",
+    "Consultar a sus dioses"
+   ]
+  },
+  {
+   "id": "1R20-F07",
+   "dif": "facil",
+   "ref": "1 R 20:20",
+   "pregunta": "¿Cómo escapó Ben-adad cuando los sirios huyeron de la ciudad que sitiaban?",
+   "explicacion": "Iba con él alguna gente de caballería.",
+   "verificar": [
+    {
+     "ref": "20:20",
+     "contiene": [
+      "se escapó en un caballo con alguna gente de caballería"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En un caballo",
+    "En un carro",
+    "A pie",
+    "En un camello"
+   ]
+  },
+  {
+   "id": "1R20-F08",
+   "dif": "facil",
+   "ref": "1 R 20:22",
+   "pregunta": "Tras la primera derrota siria, ¿pasado cuánto tiempo volvería el rey de Siria contra Acab, según el profeta?",
+   "explicacion": "El profeta le dijo que se fortaleciera.",
+   "verificar": [
+    {
+     "ref": "20:22",
+     "contiene": [
+      "pasado un año, el rey de Siria vendrá contra ti"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "un ano",
+    "1 ano",
+    "pasado un ano",
+    "al ano",
+    "en un ano"
+   ],
+   "mostrar": "Un año"
+  },
+  {
+   "id": "1R20-F09",
+   "dif": "facil",
+   "ref": "1 R 20:23",
+   "pregunta": "¿Por qué los había vencido Israel, según los siervos de Ben-adad?",
+   "explicacion": "Así explicaron a su rey la derrota.",
+   "verificar": [
+    {
+     "ref": "20:23",
+     "contiene": [
+      "Sus dioses son dioses de los montes, por eso nos han vencido"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque sus dioses eran de los montes",
+    "Porque tenía más caballos y carros",
+    "Porque peleó durante la noche",
+    "Porque recibió ayuda de otros reyes"
+   ]
+  },
+  {
+   "id": "1R20-F10",
+   "dif": "facil",
+   "ref": "1 R 20:26",
+   "pregunta": "¿A qué lugar vino Ben-adad para pelear por segunda vez contra Israel?",
+   "explicacion": "Antes pasó revista al ejército de los sirios.",
+   "verificar": [
+    {
+     "ref": "20:26",
+     "contiene": [
+      "vino a Afec para pelear contra Israel"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "afec",
+    "a afec"
+   ],
+   "mostrar": "Afec"
+  },
+  {
+   "id": "1R20-F11",
+   "dif": "facil",
+   "ref": "1 R 20:27",
+   "pregunta": "¿A qué se parecían los hijos de Israel acampados delante de los sirios en la segunda campaña?",
+   "explicacion": "Los sirios, en cambio, llenaban la tierra.",
+   "verificar": [
+    {
+     "ref": "20:27",
+     "contiene": [
+      "como dos rebañuelos de cabras"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A dos rebañuelos de cabras",
+    "A un rebaño de ovejas",
+    "A una manada de asnos",
+    "A dos yuntas de bueyes"
+   ]
+  },
+  {
+   "id": "1R20-F12",
+   "dif": "facil",
+   "ref": "1 R 20:29",
+   "pregunta": "¿Cuántos días acamparon frente a frente Israel y los sirios en la segunda campaña?",
+   "explicacion": "La batalla se dio el último de esos días.",
+   "verificar": [
+    {
+     "ref": "20:29",
+     "contiene": [
+      "Siete días estuvieron acampados los unos frente a los otros"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "siete",
+    "7",
+    "siete dias",
+    "7 dias"
+   ],
+   "mostrar": "Siete días"
+  },
+  {
+   "id": "1R20-F13",
+   "dif": "facil",
+   "ref": "1 R 20:30",
+   "pregunta": "¿Qué cayó sobre los sirios que huyeron a la ciudad tras la segunda batalla?",
+   "explicacion": "Eran los que habían quedado de la batalla.",
+   "verificar": [
+    {
+     "ref": "20:30",
+     "contiene": [
+      "el muro cayó sobre veintisiete mil hombres"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "el muro",
+    "muro",
+    "un muro",
+    "el muro de la ciudad"
+   ],
+   "mostrar": "El muro"
+  },
+  {
+   "id": "1R20-F14",
+   "dif": "facil",
+   "ref": "1 R 20:31",
+   "pregunta": "¿Qué se pusieron en el cuello los siervos de Ben-adad para presentarse ante Acab?",
+   "explicacion": "Iban a pedir por la vida de su rey.",
+   "verificar": [
+    {
+     "ref": "20:31",
+     "contiene": [
+      "y sogas en nuestros cuellos"
+     ]
+    },
+    {
+     "ref": "20:32",
+     "contiene": [
+      "y sogas a sus cuellos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sogas",
+    "unas sogas",
+    "soga",
+    "una soga"
+   ],
+   "mostrar": "Sogas"
+  },
+  {
+   "id": "1R20-F15",
+   "dif": "facil",
+   "ref": "1 R 20:32",
+   "pregunta": "¿Cómo llamó Acab a Ben-adad cuando le rogaron por su vida?",
+   "explicacion": "Los enviados lo tomaron por buen augurio.",
+   "verificar": [
+    {
+     "ref": "20:32",
+     "contiene": [
+      "Si él vive aún, mi hermano es"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Mi hermano",
+    "Mi siervo",
+    "Mi enemigo",
+    "Mi señor"
+   ]
+  },
+  {
+   "id": "1R20-F16",
+   "dif": "facil",
+   "ref": "1 R 20:33",
+   "pregunta": "¿Adónde hizo subir Acab a Ben-adad cuando este se presentó ante él?",
+   "explicacion": "Antes había mandado que se lo trajeran.",
+   "verificar": [
+    {
+     "ref": "20:33",
+     "contiene": [
+      "y él le hizo subir en un carro"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "a un carro",
+    "carro",
+    "un carro",
+    "en un carro",
+    "al carro",
+    "a su carro",
+    "su carro"
+   ],
+   "mostrar": "A un carro"
+  },
+  {
+   "id": "1R20-F17",
+   "dif": "facil",
+   "ref": "1 R 20:34",
+   "pregunta": "¿Qué hizo Acab al final con Ben-adad, vencido por segunda vez?",
+   "explicacion": "Ben-adad le había hecho antes varias promesas.",
+   "verificar": [
+    {
+     "ref": "20:34",
+     "contiene": [
+      "Hizo, pues, pacto con él, y le dejó ir"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hizo pacto con él y le dejó ir",
+    "Lo encerró en la cárcel",
+    "Lo entregó a los ancianos",
+    "Lo mató con su espada"
+   ]
+  },
+  {
+   "id": "1R20-F18",
+   "dif": "facil",
+   "ref": "1 R 20:36",
+   "pregunta": "¿Qué animal mató al hombre que no obedeció lo que le pidió uno de los hijos de los profetas?",
+   "explicacion": "Ocurrió en cuanto se apartó de él.",
+   "verificar": [
+    {
+     "ref": "20:36",
+     "contiene": [
+      "le encontró un león, y le mató"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "un leon",
+    "leon",
+    "el leon"
+   ],
+   "mostrar": "Un león"
+  },
+  {
+   "id": "1R20-F19",
+   "dif": "facil",
+   "ref": "1 R 20:38",
+   "pregunta": "¿Qué se puso sobre los ojos el profeta que esperó a Acab en el camino?",
+   "explicacion": "Era su disfraz para hablar con el rey.",
+   "verificar": [
+    {
+     "ref": "20:38",
+     "contiene": [
+      "se disfrazó, poniéndose una venda sobre los ojos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "una venda",
+    "venda",
+    "la venda"
+   ],
+   "mostrar": "Una venda"
+  },
+  {
+   "id": "1R20-F20",
+   "dif": "facil",
+   "ref": "1 R 20:42",
+   "pregunta": "¿Qué reprochó Jehová a Acab por medio del profeta que se había disfrazado?",
+   "explicacion": "Acab respondería de ello con su vida.",
+   "verificar": [
+    {
+     "ref": "20:42",
+     "contiene": [
+      "Por cuanto soltaste de la mano el hombre de mi anatema"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Soltar al hombre de su anatema",
+    "Quedarse con el botín",
+    "Pelear sin consultarle",
+    "Derribar la ciudad"
+   ]
+  },
+  {
+   "id": "1R20-F21",
+   "dif": "facil",
+   "ref": "1 R 20:43",
+   "pregunta": "¿Cómo se fue Acab a su casa tras oír la sentencia del profeta?",
+   "explicacion": "La sentencia alcanzaba también a su pueblo.",
+   "verificar": [
+    {
+     "ref": "20:43",
+     "contiene": [
+      "se fue a su casa triste y enojado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Triste y enojado",
+    "Alegre y confiado",
+    "Humillado y en ayunas",
+    "Cansado y herido"
+   ]
+  },
+  {
+   "id": "1R20-D01",
+   "dif": "dificil",
+   "ref": "1 R 20:1",
+   "pregunta": "¿Cuántos reyes acompañaban a Ben-adad en el sitio de la ciudad?",
+   "explicacion": "Habían venido en su ayuda.",
+   "verificar": [
+    {
+     "ref": "20:1",
+     "contiene": [
+      "y con él a treinta y dos reyes"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "treinta y dos",
+    "32",
+    "treinta y dos reyes",
+    "32 reyes"
+   ],
+   "mostrar": "Treinta y dos"
+  },
+  {
+   "id": "1R20-D02",
+   "dif": "dificil",
+   "ref": "1 R 20:4",
+   "pregunta": "¿Qué respondió Acab al primer mensaje de Ben-adad?",
+   "explicacion": "Lo llamó «rey señor mío».",
+   "verificar": [
+    {
+     "ref": "20:4",
+     "contiene": [
+      "yo soy tuyo, y todo lo que tengo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que él y todo lo suyo eran de Ben-adad",
+    "Que pelearía contra él al amanecer",
+    "Que solo le daría sus caballos",
+    "Que Jehová lo libraría de su mano"
+   ]
+  },
+  {
+   "id": "1R20-D03",
+   "dif": "dificil",
+   "ref": "1 R 20:6",
+   "pregunta": "¿Qué harían los siervos de Ben-adad en la casa de Acab, según el segundo mensaje?",
+   "explicacion": "Irían también a las casas de los siervos de Acab.",
+   "verificar": [
+    {
+     "ref": "20:6",
+     "contiene": [
+      "los cuales registrarán tu casa",
+      "tomarán y llevarán todo lo precioso que tengas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Registrarla y llevarse lo precioso",
+    "Quemarla con todos dentro",
+    "Guardarla hasta que pagara",
+    "Derribarla piedra por piedra"
+   ]
+  },
+  {
+   "id": "1R20-D04",
+   "dif": "dificil",
+   "ref": "1 R 20:10",
+   "pregunta": "¿Qué dijo Ben-adad que no bastaría a los puños del pueblo que le seguía?",
+   "explicacion": "Lo juró por los dioses.",
+   "verificar": [
+    {
+     "ref": "20:10",
+     "contiene": [
+      "el polvo de Samaria no bastará a los puños de todo el pueblo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El polvo de la ciudad",
+    "El oro del palacio",
+    "El trigo de los campos",
+    "El agua de los pozos"
+   ]
+  },
+  {
+   "id": "1R20-D05",
+   "dif": "dificil",
+   "ref": "1 R 20:11",
+   "pregunta": "¿Quién no debía alabarse tanto, según la respuesta de Acab a la amenaza de Ben-adad?",
+   "explicacion": "Lo comparó con el que ya se las quita.",
+   "verificar": [
+    {
+     "ref": "20:11",
+     "contiene": [
+      "que no se alabe tanto el que se ciñe las armas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El que se ciñe las armas",
+    "El que sitia una ciudad",
+    "El que confía en sus carros",
+    "El que jura por sus dioses"
+   ]
+  },
+  {
+   "id": "1R20-D06",
+   "dif": "dificil",
+   "ref": "1 R 20:15",
+   "pregunta": "¿Cuántos eran los siervos de los príncipes de las provincias a los que Acab pasó revista?",
+   "explicacion": "Salieron los primeros de la ciudad.",
+   "verificar": [
+    {
+     "ref": "20:15",
+     "contiene": [
+      "los cuales fueron doscientos treinta y dos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "doscientos treinta y dos",
+    "232"
+   ],
+   "mostrar": "Doscientos treinta y dos"
+  },
+  {
+   "id": "1R20-D07",
+   "dif": "dificil",
+   "ref": "1 R 20:15",
+   "pregunta": "¿Cuántos eran todos los hijos de Israel a los que Acab pasó revista durante el sitio?",
+   "explicacion": "Los contó después de los siervos de los príncipes.",
+   "verificar": [
+    {
+     "ref": "20:15",
+     "contiene": [
+      "a todos los hijos de Israel, que fueron siete mil"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "siete mil",
+    "7000",
+    "7 mil",
+    "siete mil hombres"
+   ],
+   "mostrar": "Siete mil"
+  },
+  {
+   "id": "1R20-D08",
+   "dif": "dificil",
+   "ref": "1 R 20:16",
+   "pregunta": "¿En qué momento del día salieron los sitiados a pelear contra Ben-adad?",
+   "explicacion": "Ben-adad fue avisado de que salían hombres.",
+   "verificar": [
+    {
+     "ref": "20:16",
+     "contiene": [
+      "Y salieron a mediodía"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "a mediodia",
+    "mediodia",
+    "al mediodia",
+    "medio dia",
+    "a medio dia",
+    "el mediodia"
+   ],
+   "mostrar": "A mediodía"
+  },
+  {
+   "id": "1R20-D09",
+   "dif": "dificil",
+   "ref": "1 R 20:18",
+   "pregunta": "¿Qué ordenó Ben-adad hacer con los hombres que salían de la ciudad sitiada?",
+   "explicacion": "Daba igual que vinieran por paz o para pelear.",
+   "verificar": [
+    {
+     "ref": "20:18",
+     "contiene": [
+      "Si han salido por paz, tomadlos vivos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tomarlos vivos",
+    "Dejarlos pasar",
+    "Matarlos a espada",
+    "Llevarlos a los reyes"
+   ]
+  },
+  {
+   "id": "1R20-D10",
+   "dif": "dificil",
+   "ref": "1 R 20:23",
+   "pregunta": "¿Dónde propusieron los siervos de Ben-adad pelear la próxima vez contra Israel?",
+   "explicacion": "Creían que allí sí vencerían.",
+   "verificar": [
+    {
+     "ref": "20:23",
+     "contiene": [
+      "si peleáremos con ellos en la llanura"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "en la llanura",
+    "llanura",
+    "la llanura",
+    "en campo raso",
+    "campo raso",
+    "el campo raso"
+   ],
+   "mostrar": "En la llanura"
+  },
+  {
+   "id": "1R20-D11",
+   "dif": "dificil",
+   "ref": "1 R 20:24",
+   "pregunta": "¿A quiénes debía poner Ben-adad en el puesto de los reyes, según sus siervos?",
+   "explicacion": "Ben-adad hizo caso del consejo.",
+   "verificar": [
+    {
+     "ref": "20:24",
+     "contiene": [
+      "y pon capitanes en lugar de ellos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "capitanes",
+    "a capitanes",
+    "a los capitanes",
+    "los capitanes"
+   ],
+   "mostrar": "A capitanes"
+  },
+  {
+   "id": "1R20-D12",
+   "dif": "dificil",
+   "ref": "1 R 20:25",
+   "pregunta": "¿Cómo debía ser el nuevo ejército de Ben-adad, según sus siervos?",
+   "explicacion": "Caballo por caballo y carro por carro.",
+   "verificar": [
+    {
+     "ref": "20:25",
+     "contiene": [
+      "fórmate otro ejército como el ejército que perdiste"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Igual al que había perdido",
+    "El doble del que había perdido",
+    "Solo de hombres de a pie",
+    "Sin caballos ni carros"
+   ]
+  },
+  {
+   "id": "1R20-D13",
+   "dif": "dificil",
+   "ref": "1 R 20:29",
+   "pregunta": "¿Cuántos sirios de a pie mató Israel en un solo día en la segunda batalla?",
+   "explicacion": "Los demás sirios huyeron.",
+   "verificar": [
+    {
+     "ref": "20:29",
+     "contiene": [
+      "en un solo día cien mil hombres de a pie"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cien mil",
+    "100000",
+    "100 mil",
+    "cien mil hombres"
+   ],
+   "mostrar": "Cien mil"
+  },
+  {
+   "id": "1R20-D14",
+   "dif": "dificil",
+   "ref": "1 R 20:30",
+   "pregunta": "¿Cuántos hombres habían quedado de los sirios que huyeron a la ciudad tras la segunda batalla?",
+   "explicacion": "Ben-adad llegó huyendo a la misma ciudad.",
+   "verificar": [
+    {
+     "ref": "20:30",
+     "contiene": [
+      "veintisiete mil hombres que habían quedado"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "veintisiete mil",
+    "27000",
+    "27 mil",
+    "veintisiete mil hombres"
+   ],
+   "mostrar": "Veintisiete mil"
+  },
+  {
+   "id": "1R20-D15",
+   "dif": "dificil",
+   "ref": "1 R 20:30",
+   "pregunta": "¿Cómo se escondía Ben-adad en la ciudad adonde huyó tras la segunda batalla?",
+   "explicacion": "Había llegado huyendo, como los suyos.",
+   "verificar": [
+    {
+     "ref": "20:30",
+     "contiene": [
+      "se escondía de aposento en aposento"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De aposento en aposento",
+    "De cueva en cueva",
+    "De torre en torre",
+    "De tienda en tienda"
+   ]
+  },
+  {
+   "id": "1R20-D16",
+   "dif": "dificil",
+   "ref": "1 R 20:31",
+   "pregunta": "¿Qué habían oído los siervos de Ben-adad acerca de los reyes de la casa de Israel?",
+   "explicacion": "Por eso esperaban que Acab le salvara la vida.",
+   "verificar": [
+    {
+     "ref": "20:31",
+     "contiene": [
+      "que son reyes clementes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que eran clementes",
+    "Que eran invencibles",
+    "Que eran justos",
+    "Que eran muy ricos"
+   ]
+  },
+  {
+   "id": "1R20-D17",
+   "dif": "dificil",
+   "ref": "1 R 20:34",
+   "pregunta": "¿Qué prometió Ben-adad restituir a Acab?",
+   "explicacion": "El padre de Acab las había perdido.",
+   "verificar": [
+    {
+     "ref": "20:34",
+     "contiene": [
+      "Las ciudades que mi padre tomó al tuyo, yo las restituiré"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las ciudades que su padre había tomado",
+    "Los carros perdidos en la batalla",
+    "Los cautivos llevados a Siria",
+    "Los tesoros sacados del templo"
+   ]
+  },
+  {
+   "id": "1R20-D18",
+   "dif": "dificil",
+   "ref": "1 R 20:34",
+   "pregunta": "¿En qué ciudad ofreció Ben-adad a Acab que hiciera plazas para sí?",
+   "explicacion": "El padre de Ben-adad había hecho lo mismo en tierra de Israel.",
+   "verificar": [
+    {
+     "ref": "20:34",
+     "contiene": [
+      "haz plazas en Damasco para ti"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "damasco",
+    "en damasco"
+   ],
+   "mostrar": "En Damasco"
+  },
+  {
+   "id": "1R20-D19",
+   "dif": "dificil",
+   "ref": "1 R 20:35",
+   "pregunta": "¿Qué pidió a su compañero, por palabra de Dios, uno de los hijos de los profetas?",
+   "explicacion": "El compañero no quiso hacerlo.",
+   "verificar": [
+    {
+     "ref": "20:35",
+     "contiene": [
+      "dijo a su compañero por palabra de Dios: Hiéreme ahora"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que le hiriera",
+    "Que le escondiera",
+    "Que le acompañara",
+    "Que le vistiera"
+   ]
+  },
+  {
+   "id": "1R20-D20",
+   "dif": "dificil",
+   "ref": "1 R 20:39",
+   "pregunta": "En el relato del profeta a Acab, ¿qué pagaría el guardián si no daba su vida por el hombre que huyera?",
+   "explicacion": "Un soldado le había confiado a aquel hombre.",
+   "verificar": [
+    {
+     "ref": "20:39",
+     "contiene": [
+      "tu vida será por la suya, o pagarás un talento de plata"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un talento de plata",
+    "Diez siclos de oro",
+    "Cien ovejas",
+    "Dos mudas de ropa"
+   ]
+  },
+  {
+   "id": "1R20-D21",
+   "dif": "dificil",
+   "ref": "1 R 20:40",
+   "pregunta": "En el relato del profeta a Acab, ¿por qué se le escapó al guardián el hombre que le confiaron?",
+   "explicacion": "Acab le dijo que él mismo había pronunciado su sentencia.",
+   "verificar": [
+    {
+     "ref": "20:40",
+     "contiene": [
+      "mientras tu siervo estaba ocupado en una y en otra cosa, el hombre desapareció"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque estaba ocupado en otras cosas",
+    "Porque se quedó dormido",
+    "Porque recibió dinero",
+    "Porque estaba herido"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,907 @@
+{
+ "libro": "2 Reyes",
+ "nivel": "2 Reyes 5",
+ "titulo": "Naamán y Eliseo",
+ "capitulos": [
+  5
+ ],
+ "preguntas": [
+  {
+   "id": "2R05-F01",
+   "dif": "facil",
+   "ref": "2 R 5:1",
+   "pregunta": "¿Qué cargo tenía Naamán en Siria?",
+   "explicacion": "Su señor lo tenía en alta estima.",
+   "verificar": [
+    {
+     "ref": "5:1",
+     "contiene": [
+      "Naamán, general del ejército del rey de Siria"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "General del ejército",
+    "Copero del rey",
+    "Mayordomo del palacio",
+    "Escriba del rey"
+   ]
+  },
+  {
+   "id": "2R05-F02",
+   "dif": "facil",
+   "ref": "2 R 5:1",
+   "pregunta": "¿Qué enfermedad tenía Naamán?",
+   "explicacion": "Era un hombre valeroso en extremo, pero estaba enfermo.",
+   "verificar": [
+    {
+     "ref": "5:1",
+     "contiene": [
+      "valeroso en extremo, pero leproso"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "lepra",
+    "la lepra",
+    "leproso",
+    "era leproso"
+   ],
+   "mostrar": "Lepra"
+  },
+  {
+   "id": "2R05-F03",
+   "dif": "facil",
+   "ref": "2 R 5:2",
+   "pregunta": "¿De qué tierra era la muchacha que servía a la mujer de Naamán?",
+   "explicacion": "Unas bandas armadas la habían llevado cautiva.",
+   "verificar": [
+    {
+     "ref": "5:2",
+     "contiene": [
+      "cautiva de la tierra de Israel a una muchacha"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "israel",
+    "de israel",
+    "tierra de israel",
+    "la tierra de israel",
+    "de la tierra de israel"
+   ],
+   "mostrar": "De Israel"
+  },
+  {
+   "id": "2R05-F04",
+   "dif": "facil",
+   "ref": "2 R 5:3",
+   "pregunta": "¿En qué ciudad estaba quien podía sanar a Naamán, según la muchacha que servía en su casa?",
+   "explicacion": "Ella se lo contó a su señora.",
+   "verificar": [
+    {
+     "ref": "5:3",
+     "contiene": [
+      "al profeta que está en Samaria, él lo sanaría"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "samaria",
+    "en samaria"
+   ],
+   "mostrar": "Samaria"
+  },
+  {
+   "id": "2R05-F05",
+   "dif": "facil",
+   "ref": "2 R 5:7",
+   "pregunta": "¿Qué hizo el rey de Israel al leer las cartas que trajo Naamán?",
+   "explicacion": "Preguntó si él era Dios para matar y dar vida.",
+   "verificar": [
+    {
+     "ref": "5:7",
+     "contiene": [
+      "Luego que el rey de Israel leyó las cartas, rasgó sus vestidos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Rasgó sus vestidos",
+    "Quemó las cartas",
+    "Reunió a su ejército",
+    "Llamó a los sacerdotes"
+   ]
+  },
+  {
+   "id": "2R05-F06",
+   "dif": "facil",
+   "ref": "2 R 5:8",
+   "pregunta": "Eliseo pidió que Naamán fuera a verlo. ¿Qué sabría entonces Naamán?",
+   "explicacion": "Eliseo se lo mandó decir al rey de Israel.",
+   "verificar": [
+    {
+     "ref": "5:8",
+     "contiene": [
+      "Venga ahora a mí, y sabrá que hay profeta en Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que hay profeta en Israel",
+    "Que hay justicia en Israel",
+    "Que hay paz en Israel",
+    "Que hay abundancia en Israel"
+   ]
+  },
+  {
+   "id": "2R05-F07",
+   "dif": "facil",
+   "ref": "2 R 5:9",
+   "pregunta": "¿Dónde se paró Naamán cuando vino con sus caballos y con su carro?",
+   "explicacion": "Allí recibió las instrucciones del profeta.",
+   "verificar": [
+    {
+     "ref": "5:9",
+     "contiene": [
+      "se paró a las puertas de la casa de Eliseo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A las puertas de la casa de Eliseo",
+    "A la entrada del palacio del rey",
+    "Junto al pozo de la ciudad",
+    "Al pie del muro de la ciudad"
+   ]
+  },
+  {
+   "id": "2R05-F08",
+   "dif": "facil",
+   "ref": "2 R 5:10",
+   "pregunta": "¿En qué río mandó Eliseo a Naamán que se lavara?",
+   "explicacion": "Le prometió que su carne se restauraría.",
+   "verificar": [
+    {
+     "ref": "5:10",
+     "contiene": [
+      "Ve y lávate siete veces en el Jordán"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jordan",
+    "el jordan",
+    "en el jordan",
+    "rio jordan",
+    "el rio jordan",
+    "en el rio jordan"
+   ],
+   "mostrar": "En el Jordán"
+  },
+  {
+   "id": "2R05-F09",
+   "dif": "facil",
+   "ref": "2 R 5:11",
+   "pregunta": "¿Cómo se fue Naamán al oír lo que Eliseo le mandaba hacer?",
+   "explicacion": "Había imaginado que el profeta actuaría de otra manera.",
+   "verificar": [
+    {
+     "ref": "5:11",
+     "contiene": [
+      "Y Naamán se fue enojado"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Enojado",
+    "Agradecido",
+    "Avergonzado",
+    "Atemorizado"
+   ]
+  },
+  {
+   "id": "2R05-F10",
+   "dif": "facil",
+   "ref": "2 R 5:13",
+   "pregunta": "¿Quiénes hablaron a Naamán para que hiciera lo que el profeta le había dicho?",
+   "explicacion": "Le preguntaron si no habría hecho alguna gran cosa.",
+   "verificar": [
+    {
+     "ref": "5:13",
+     "contiene": [
+      "Mas sus criados se le acercaron y le hablaron"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sus criados",
+    "Los ancianos",
+    "Los hijos de los profetas",
+    "Los siervos del rey de Israel"
+   ]
+  },
+  {
+   "id": "2R05-F11",
+   "dif": "facil",
+   "ref": "2 R 5:14",
+   "pregunta": "¿Cuántas veces se zambulló Naamán en el río?",
+   "explicacion": "Lo hizo conforme a la palabra del varón de Dios.",
+   "verificar": [
+    {
+     "ref": "5:14",
+     "contiene": [
+      "se zambulló siete veces en el Jordán"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "siete",
+    "7",
+    "siete veces",
+    "7 veces"
+   ],
+   "mostrar": "Siete"
+  },
+  {
+   "id": "2R05-F12",
+   "dif": "facil",
+   "ref": "2 R 5:14",
+   "pregunta": "¿Cómo se volvió la carne de Naamán al quedar limpio?",
+   "explicacion": "Ocurrió después de zambullirse en el río.",
+   "verificar": [
+    {
+     "ref": "5:14",
+     "contiene": [
+      "su carne se volvió como la carne de un niño"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como la de un niño",
+    "Como la de un cordero",
+    "Como la de un ángel",
+    "Como la de un príncipe"
+   ]
+  },
+  {
+   "id": "2R05-F13",
+   "dif": "facil",
+   "ref": "2 R 5:15",
+   "pregunta": "¿Qué dijo Naamán a Eliseo que conocía ahora, después de quedar limpio?",
+   "explicacion": "Había vuelto al profeta con toda su compañía.",
+   "verificar": [
+    {
+     "ref": "5:15",
+     "contiene": [
+      "conozco que no hay Dios en toda la tierra, sino en Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que no hay Dios sino en Israel",
+    "Que no hay ríos mejores que los de Israel",
+    "Que no hay rey más justo que el de Israel",
+    "Que no hay ejército como el de Israel"
+   ]
+  },
+  {
+   "id": "2R05-F14",
+   "dif": "facil",
+   "ref": "2 R 5:16",
+   "pregunta": "¿Qué hizo Eliseo con el presente que le ofreció Naamán?",
+   "explicacion": "Naamán le insistía, pero él no quiso.",
+   "verificar": [
+    {
+     "ref": "5:16",
+     "contiene": [
+      "Vive Jehová, en cuya presencia estoy, que no lo aceptaré"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No lo aceptó",
+    "Lo envió al rey",
+    "Lo repartió entre los pobres",
+    "Lo guardó en su casa"
+   ]
+  },
+  {
+   "id": "2R05-F15",
+   "dif": "facil",
+   "ref": "2 R 5:17",
+   "pregunta": "¿Qué dijo Naamán que no haría de aquí en adelante?",
+   "explicacion": "Sus holocaustos serían solo para Jehová.",
+   "verificar": [
+    {
+     "ref": "5:17",
+     "contiene": [
+      "no sacrificará holocausto ni ofrecerá sacrificio a otros dioses"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ofrecer sacrificio a otros dioses",
+    "Pelear contra el rey de Israel",
+    "Servir al rey de Siria",
+    "Lavarse en los ríos de Damasco"
+   ]
+  },
+  {
+   "id": "2R05-F16",
+   "dif": "facil",
+   "ref": "2 R 5:19",
+   "pregunta": "¿Qué le dijo Eliseo a Naamán al despedirlo?",
+   "explicacion": "Después Naamán emprendió el camino.",
+   "verificar": [
+    {
+     "ref": "5:19",
+     "contiene": [
+      "Y él le dijo: Ve en paz"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ve en paz",
+    "Vuelve pronto",
+    "Esfuérzate",
+    "No temas"
+   ]
+  },
+  {
+   "id": "2R05-F17",
+   "dif": "facil",
+   "ref": "2 R 5:22",
+   "pregunta": "¿Qué pidió Giezi a Naamán, además de plata?",
+   "explicacion": "Dijo que era para dos jóvenes recién llegados.",
+   "verificar": [
+    {
+     "ref": "5:22",
+     "contiene": [
+      "un talento de plata, y dos vestidos nuevos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Dos vestidos nuevos",
+    "Dos caballos",
+    "Dos medidas de trigo",
+    "Dos espadas"
+   ]
+  },
+  {
+   "id": "2R05-F18",
+   "dif": "facil",
+   "ref": "2 R 5:25",
+   "pregunta": "¿Qué respondió Giezi cuando Eliseo le preguntó de dónde venía?",
+   "explicacion": "Eliseo sabía lo que había hecho.",
+   "verificar": [
+    {
+     "ref": "5:25",
+     "contiene": [
+      "Tu siervo no ha ido a ninguna parte"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que no había ido a ninguna parte",
+    "Que venía de despedir a Naamán",
+    "Que venía de lavarse en el río",
+    "Que venía de comprar en la ciudad"
+   ]
+  },
+  {
+   "id": "2R05-F19",
+   "dif": "facil",
+   "ref": "2 R 5:27",
+   "pregunta": "¿Blanco como qué salió Giezi de delante de Eliseo?",
+   "explicacion": "Recibió la misma enfermedad que había tenido Naamán.",
+   "verificar": [
+    {
+     "ref": "5:27",
+     "contiene": [
+      "salió de delante de él leproso, blanco como la nieve"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "la nieve",
+    "nieve",
+    "como la nieve",
+    "como nieve"
+   ],
+   "mostrar": "Como la nieve"
+  },
+  {
+   "id": "2R05-D01",
+   "dif": "dificil",
+   "ref": "2 R 5:1",
+   "pregunta": "¿Qué había dado Jehová a Siria por medio de Naamán?",
+   "explicacion": "Por eso el rey lo estimaba tanto.",
+   "verificar": [
+    {
+     "ref": "5:1",
+     "contiene": [
+      "por medio de él había dado Jehová salvación a Siria"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Salvación",
+    "Sabiduría",
+    "Reposo",
+    "Abundancia"
+   ]
+  },
+  {
+   "id": "2R05-D02",
+   "dif": "dificil",
+   "ref": "2 R 5:5",
+   "pregunta": "¿Cuántos talentos de plata llevó consigo Naamán al salir hacia Israel?",
+   "explicacion": "También llevaba oro.",
+   "verificar": [
+    {
+     "ref": "5:5",
+     "contiene": [
+      "llevando consigo diez talentos de plata"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "diez",
+    "10",
+    "diez talentos",
+    "10 talentos"
+   ],
+   "mostrar": "Diez"
+  },
+  {
+   "id": "2R05-D03",
+   "dif": "dificil",
+   "ref": "2 R 5:5",
+   "pregunta": "¿Cuántas piezas de oro llevó consigo Naamán al salir hacia Israel?",
+   "explicacion": "Las llevaba junto con la plata.",
+   "verificar": [
+    {
+     "ref": "5:5",
+     "contiene": [
+      "y seis mil piezas de oro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Seis mil",
+    "Tres mil",
+    "Diez mil",
+    "Mil doscientas"
+   ]
+  },
+  {
+   "id": "2R05-D04",
+   "dif": "dificil",
+   "ref": "2 R 5:5",
+   "pregunta": "¿Qué llevó consigo Naamán al salir hacia Israel, además de la plata y el oro?",
+   "explicacion": "Eran diez.",
+   "verificar": [
+    {
+     "ref": "5:5",
+     "contiene": [
+      "y diez mudas de vestidos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Mudas de vestidos",
+    "Vasos de bronce",
+    "Especias aromáticas",
+    "Piedras preciosas"
+   ]
+  },
+  {
+   "id": "2R05-D05",
+   "dif": "dificil",
+   "ref": "2 R 5:7",
+   "pregunta": "Según el rey de Israel, ¿qué buscaba el rey de Siria al enviarle a Naamán?",
+   "explicacion": "Así entendió la petición de las cartas.",
+   "verificar": [
+    {
+     "ref": "5:7",
+     "contiene": [
+      "ved cómo busca ocasión contra mí"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ocasión contra él",
+    "Una alianza con él",
+    "Un tributo de plata",
+    "Consejo para la guerra"
+   ]
+  },
+  {
+   "id": "2R05-D06",
+   "dif": "dificil",
+   "ref": "2 R 5:10",
+   "pregunta": "¿Qué hizo Eliseo cuando Naamán vino a verlo?",
+   "explicacion": "Naamán creía que el profeta saldría en persona.",
+   "verificar": [
+    {
+     "ref": "5:10",
+     "contiene": [
+      "Entonces Eliseo le envió un mensajero"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Le envió un mensajero",
+    "Salió a recibirlo",
+    "Lo hizo entrar y sentarse",
+    "Lo hizo esperar hasta la noche"
+   ]
+  },
+  {
+   "id": "2R05-D07",
+   "dif": "dificil",
+   "ref": "2 R 5:11",
+   "pregunta": "¿Qué esperaba Naamán que hiciera Eliseo con su mano?",
+   "explicacion": "También pensaba que invocaría el nombre de Jehová.",
+   "verificar": [
+    {
+     "ref": "5:11",
+     "contiene": [
+      "alzará su mano y tocará el lugar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Alzarla y tocar el lugar enfermo",
+    "Ponerla sobre su cabeza",
+    "Derramar aceite con ella",
+    "Tomarlo con ella y levantarlo"
+   ]
+  },
+  {
+   "id": "2R05-D08",
+   "dif": "dificil",
+   "ref": "2 R 5:12",
+   "pregunta": "¿Qué dos ríos de Damasco tenía Naamán por mejores que las aguas de Israel?",
+   "explicacion": "Preguntó si no quedaría limpio también lavándose en ellos.",
+   "verificar": [
+    {
+     "ref": "5:12",
+     "contiene": [
+      "Abana y Farfar, ríos de Damasco"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "abana farfar",
+    "abana y farfar"
+   ],
+   "mostrar": "Abana y Farfar",
+   "conjunto": true
+  },
+  {
+   "id": "2R05-D09",
+   "dif": "dificil",
+   "ref": "2 R 5:13",
+   "pregunta": "¿Cómo llamaron a Naamán los que le animaron a hacer caso al profeta?",
+   "explicacion": "Le hablaron cuando ya se iba.",
+   "verificar": [
+    {
+     "ref": "5:13",
+     "contiene": [
+      "le hablaron diciendo: Padre mío"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Padre mío",
+    "Príncipe nuestro",
+    "Varón valeroso",
+    "Siervo del rey"
+   ]
+  },
+  {
+   "id": "2R05-D10",
+   "dif": "dificil",
+   "ref": "2 R 5:17",
+   "pregunta": "¿Qué pidió Naamán a Eliseo para llevarse?",
+   "explicacion": "Quería la carga de un par de mulas.",
+   "verificar": [
+    {
+     "ref": "5:17",
+     "contiene": [
+      "¿de esta tierra no se dará a tu siervo la carga de un par de mulas?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tierra de aquel lugar",
+    "Agua del río",
+    "Un manto del profeta",
+    "Un cordero para el holocausto"
+   ]
+  },
+  {
+   "id": "2R05-D11",
+   "dif": "dificil",
+   "ref": "2 R 5:18",
+   "pregunta": "¿De quién era el templo en que entraba a adorar el rey, señor de Naamán?",
+   "explicacion": "Naamán pidió que Jehová le perdonase por inclinarse allí.",
+   "verificar": [
+    {
+     "ref": "5:18",
+     "contiene": [
+      "mi señor el rey entrare en el templo de Rimón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "rimon",
+    "de rimon",
+    "templo de rimon",
+    "el templo de rimon"
+   ],
+   "mostrar": "De Rimón"
+  },
+  {
+   "id": "2R05-D12",
+   "dif": "dificil",
+   "ref": "2 R 5:18",
+   "pregunta": "¿Sobre qué se apoyaría el rey de Siria al entrar en el templo, según Naamán?",
+   "explicacion": "Naamán se lo explicó a Eliseo al pedir perdón.",
+   "verificar": [
+    {
+     "ref": "5:18",
+     "contiene": [
+      "y se apoyare sobre mi brazo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sobre el brazo de Naamán",
+    "Sobre una vara de plata",
+    "Sobre el hombro de un sacerdote",
+    "Sobre una columna del templo"
+   ]
+  },
+  {
+   "id": "2R05-D13",
+   "dif": "dificil",
+   "ref": "2 R 5:19",
+   "pregunta": "¿Cuánto caminó Naamán después de despedirse de Eliseo, antes de que Giezi decidiera seguirlo?",
+   "explicacion": "Giezi corrió para alcanzarlo.",
+   "verificar": [
+    {
+     "ref": "5:19",
+     "contiene": [
+      "caminó como media legua de tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como media legua",
+    "Como diez leguas",
+    "Camino de un día",
+    "Camino de tres días"
+   ]
+  },
+  {
+   "id": "2R05-D14",
+   "dif": "dificil",
+   "ref": "2 R 5:21",
+   "pregunta": "¿Qué hizo Naamán al ver que Giezi venía corriendo tras él?",
+   "explicacion": "Le preguntó si todo iba bien.",
+   "verificar": [
+    {
+     "ref": "5:21",
+     "contiene": [
+      "se bajó del carro para recibirle"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se bajó del carro",
+    "Mandó correr a los caballos",
+    "Envió a un criado",
+    "Sacó la espada"
+   ]
+  },
+  {
+   "id": "2R05-D15",
+   "dif": "dificil",
+   "ref": "2 R 5:22",
+   "pregunta": "¿De qué monte venían los dos jóvenes que, según Giezi, acababan de llegar?",
+   "explicacion": "Dijo que eran de los hijos de los profetas.",
+   "verificar": [
+    {
+     "ref": "5:22",
+     "contiene": [
+      "vinieron a mí en esta hora del monte de Efraín dos jóvenes"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "efrain",
+    "de efrain",
+    "monte de efrain",
+    "el monte de efrain",
+    "del monte de efrain",
+    "monte efrain"
+   ],
+   "mostrar": "Del monte de Efraín"
+  },
+  {
+   "id": "2R05-D16",
+   "dif": "dificil",
+   "ref": "2 R 5:22",
+   "pregunta": "¿Cuántos talentos de plata pidió Giezi a Naamán?",
+   "explicacion": "Lo pidió como si Eliseo lo enviara.",
+   "verificar": [
+    {
+     "ref": "5:22",
+     "contiene": [
+      "te ruego que les des un talento de plata"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "uno",
+    "un",
+    "1",
+    "un talento",
+    "1 talento",
+    "un talento de plata"
+   ],
+   "mostrar": "Uno"
+  },
+  {
+   "id": "2R05-D17",
+   "dif": "dificil",
+   "ref": "2 R 5:23",
+   "pregunta": "¿Cuántos talentos de plata recibió Giezi de Naamán?",
+   "explicacion": "Naamán insistió en que los tomara.",
+   "verificar": [
+    {
+     "ref": "5:23",
+     "contiene": [
+      "ató dos talentos de plata en dos bolsas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "dos",
+    "2",
+    "dos talentos",
+    "2 talentos",
+    "dos talentos de plata"
+   ],
+   "mostrar": "Dos"
+  },
+  {
+   "id": "2R05-D18",
+   "dif": "dificil",
+   "ref": "2 R 5:23",
+   "pregunta": "¿Quiénes llevaron a cuestas lo que Naamán dio a Giezi?",
+   "explicacion": "Iban delante de Giezi.",
+   "verificar": [
+    {
+     "ref": "5:23",
+     "contiene": [
+      "lo puso todo a cuestas a dos de sus criados"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Dos criados de Naamán",
+    "Dos hijos de los profetas",
+    "Dos siervos de Eliseo",
+    "Dos hombres de Samaria"
+   ]
+  },
+  {
+   "id": "2R05-D19",
+   "dif": "dificil",
+   "ref": "2 R 5:24",
+   "pregunta": "¿Dónde guardó Giezi lo que recibió de Naamán?",
+   "explicacion": "Luego mandó marcharse a los hombres que lo traían.",
+   "verificar": [
+    {
+     "ref": "5:24",
+     "contiene": [
+      "lo tomó de mano de ellos, y lo guardó en la casa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En la casa",
+    "En una cueva",
+    "Debajo de un árbol",
+    "En el campo"
+   ]
+  },
+  {
+   "id": "2R05-D20",
+   "dif": "dificil",
+   "ref": "2 R 5:26",
+   "pregunta": "¿Qué dijo Eliseo que estaba allí cuando Naamán volvió de su carro a recibir a Giezi?",
+   "explicacion": "Con esa pregunta le mostró que lo sabía todo.",
+   "verificar": [
+    {
+     "ref": "5:26",
+     "contiene": [
+      "¿No estaba también allí mi corazón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su corazón",
+    "Su mensajero",
+    "El ángel de Jehová",
+    "La mano de Jehová"
+   ]
+  },
+  {
+   "id": "2R05-D21",
+   "dif": "dificil",
+   "ref": "2 R 5:27",
+   "pregunta": "¿A quién se le pegaría la enfermedad de Naamán, además de a Giezi?",
+   "explicacion": "Eliseo dijo que sería para siempre.",
+   "verificar": [
+    {
+     "ref": "5:27",
+     "contiene": [
+      "se te pegará a ti y a tu descendencia para siempre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A su descendencia",
+    "A su mujer",
+    "A sus hermanos",
+    "A los hijos de los profetas"
+   ]
+  }
+ ]
+}

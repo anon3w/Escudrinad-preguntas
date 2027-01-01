@@ -1,0 +1,868 @@
+{
+ "libro": "1 Reyes",
+ "nivel": "1 Reyes 21",
+ "titulo": "La viña de Nabot",
+ "capitulos": [
+  21
+ ],
+ "preguntas": [
+  {
+   "id": "1R21-F01",
+   "dif": "facil",
+   "ref": "1 R 21:1",
+   "pregunta": "¿De qué lugar era Nabot?",
+   "explicacion": "Acab quiso quedarse con una propiedad suya.",
+   "verificar": [
+    {
+     "ref": "21:1",
+     "contiene": [
+      "Nabot de Jezreel tenía allí una viña"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jezreel",
+    "de jezreel"
+   ],
+   "mostrar": "De Jezreel"
+  },
+  {
+   "id": "1R21-F02",
+   "dif": "facil",
+   "ref": "1 R 21:1",
+   "pregunta": "¿Dónde estaba la viña de Nabot?",
+   "explicacion": "Esa cercanía despertó el interés de Acab.",
+   "verificar": [
+    {
+     "ref": "21:1",
+     "contiene": [
+      "una viña junto al palacio de Acab"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Junto al palacio de Acab",
+    "Junto a la puerta de la ciudad",
+    "Junto al camino de Siria",
+    "Junto al monte Carmelo"
+   ]
+  },
+  {
+   "id": "1R21-F03",
+   "dif": "facil",
+   "ref": "1 R 21:2",
+   "pregunta": "¿Para qué quería Acab la viña de Nabot?",
+   "explicacion": "Se la pidió él mismo a Nabot.",
+   "verificar": [
+    {
+     "ref": "21:2",
+     "contiene": [
+      "Dame tu viña para un huerto de legumbres"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para un huerto de legumbres",
+    "Para ensanchar su casa",
+    "Para guardar sus carros",
+    "Para regalarla a su hijo"
+   ]
+  },
+  {
+   "id": "1R21-F04",
+   "dif": "facil",
+   "ref": "1 R 21:2",
+   "pregunta": "¿Qué ofreció Acab a Nabot por su viña, además de pagársela en dinero?",
+   "explicacion": "Le dejaba elegir entre las dos cosas.",
+   "verificar": [
+    {
+     "ref": "21:2",
+     "contiene": [
+      "yo te daré por ella otra viña mejor que esta"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Otra viña mejor",
+    "Un cargo en palacio",
+    "Una casa en la ciudad",
+    "Un rebaño de ovejas"
+   ]
+  },
+  {
+   "id": "1R21-F05",
+   "dif": "facil",
+   "ref": "1 R 21:3",
+   "pregunta": "¿Por qué no quiso Nabot dar su viña a Acab?",
+   "explicacion": "Puso a Jehová por delante al negarse.",
+   "verificar": [
+    {
+     "ref": "21:3",
+     "contiene": [
+      "Guárdeme Jehová de que yo te dé a ti la heredad de mis padres"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque era la heredad de sus padres",
+    "Porque el precio le pareció bajo",
+    "Porque ya la había vendido",
+    "Porque la quería para sus hijos"
+   ]
+  },
+  {
+   "id": "1R21-F06",
+   "dif": "facil",
+   "ref": "1 R 21:4",
+   "pregunta": "¿Qué hizo Acab en su casa tras la negativa de Nabot?",
+   "explicacion": "Estaba triste y enojado.",
+   "verificar": [
+    {
+     "ref": "21:4",
+     "contiene": [
+      "se acostó en su cama, y volvió su rostro, y no comió"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se acostó y no comió",
+    "Reunió a sus capitanes",
+    "Mandó prender a Nabot",
+    "Salió a pelear"
+   ]
+  },
+  {
+   "id": "1R21-F07",
+   "dif": "facil",
+   "ref": "1 R 21:7",
+   "pregunta": "¿Qué prometió Jezabel a Acab al saber lo ocurrido con Nabot?",
+   "explicacion": "Antes le preguntó si era él rey sobre Israel.",
+   "verificar": [
+    {
+     "ref": "21:7",
+     "contiene": [
+      "yo te daré la viña de Nabot de Jezreel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Darle ella la viña",
+    "Hablar ella con Nabot",
+    "Buscarle otra viña",
+    "Pagar ella el precio"
+   ]
+  },
+  {
+   "id": "1R21-F08",
+   "dif": "facil",
+   "ref": "1 R 21:8",
+   "pregunta": "¿En nombre de quién escribió Jezabel las cartas contra Nabot?",
+   "explicacion": "Las envió a la ciudad donde vivía Nabot.",
+   "verificar": [
+    {
+     "ref": "21:8",
+     "contiene": [
+      "ella escribió cartas en nombre de Acab"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "de acab",
+    "acab",
+    "en nombre de acab",
+    "del rey acab",
+    "el rey acab"
+   ],
+   "mostrar": "De Acab"
+  },
+  {
+   "id": "1R21-F09",
+   "dif": "facil",
+   "ref": "1 R 21:9",
+   "pregunta": "¿Qué mandó proclamar Jezabel en las cartas?",
+   "explicacion": "Era la primera orden de sus cartas.",
+   "verificar": [
+    {
+     "ref": "21:9",
+     "contiene": [
+      "Proclamad ayuno, y poned a Nabot delante del pueblo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ayuno",
+    "un ayuno",
+    "el ayuno"
+   ],
+   "mostrar": "Ayuno"
+  },
+  {
+   "id": "1R21-F10",
+   "dif": "facil",
+   "ref": "1 R 21:10",
+   "pregunta": "¿Cuántos hombres mandó poner Jezabel para atestiguar contra Nabot?",
+   "explicacion": "Las cartas decían también qué debían declarar.",
+   "verificar": [
+    {
+     "ref": "21:10",
+     "contiene": [
+      "poned a dos hombres perversos delante de él"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "dos",
+    "2",
+    "dos hombres",
+    "2 hombres"
+   ],
+   "mostrar": "Dos"
+  },
+  {
+   "id": "1R21-F11",
+   "dif": "facil",
+   "ref": "1 R 21:13",
+   "pregunta": "¿De qué acusaron los testigos a Nabot?",
+   "explicacion": "Repitieron lo que mandaban las cartas.",
+   "verificar": [
+    {
+     "ref": "21:13",
+     "contiene": [
+      "Nabot ha blasfemado a Dios y al rey"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De blasfemar a Dios y al rey",
+    "De robar la viña a Acab",
+    "De servir a otros dioses",
+    "De matar a un siervo del rey"
+   ]
+  },
+  {
+   "id": "1R21-F12",
+   "dif": "facil",
+   "ref": "1 R 21:13",
+   "pregunta": "¿Cómo mataron a Nabot?",
+   "explicacion": "Así lo habían mandado las cartas de Jezabel.",
+   "verificar": [
+    {
+     "ref": "21:13",
+     "contiene": [
+      "lo apedrearon, y murió"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo apedrearon",
+    "Lo ahorcaron",
+    "Lo mataron a espada",
+    "Lo quemaron"
+   ]
+  },
+  {
+   "id": "1R21-F13",
+   "dif": "facil",
+   "ref": "1 R 21:16",
+   "pregunta": "¿Qué hizo Acab al oír que Nabot había muerto?",
+   "explicacion": "Jezabel le había dicho que se levantara.",
+   "verificar": [
+    {
+     "ref": "21:16",
+     "contiene": [
+      "se levantó para descender a la viña de Nabot de Jezreel, para tomar posesión de ella"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Fue a tomar posesión de la viña",
+    "Mandó sepultar a Nabot",
+    "Castigó a los testigos",
+    "Repartió la viña entre sus siervos"
+   ]
+  },
+  {
+   "id": "1R21-F14",
+   "dif": "facil",
+   "ref": "1 R 21:17-18",
+   "pregunta": "¿A quién mandó Jehová a encontrarse con Acab tras la muerte de Nabot?",
+   "explicacion": "Debía llevarle un mensaje de Jehová.",
+   "verificar": [
+    {
+     "ref": "21:17-18",
+     "contiene": [
+      "vino palabra de Jehová a Elías tisbita",
+      "desciende a encontrarte con Acab"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "elias",
+    "a elias",
+    "elias tisbita",
+    "a elias tisbita",
+    "elias el tisbita"
+   ],
+   "mostrar": "A Elías"
+  },
+  {
+   "id": "1R21-F15",
+   "dif": "facil",
+   "ref": "1 R 21:19",
+   "pregunta": "¿Dónde lamerían los perros la sangre de Acab, según lo que Jehová mandó decirle?",
+   "explicacion": "El anuncio recordaba la muerte que Acab había causado.",
+   "verificar": [
+    {
+     "ref": "21:19",
+     "contiene": [
+      "En el mismo lugar donde lamieron los perros la sangre de Nabot"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Donde lamieron la de Nabot",
+    "Delante de su palacio",
+    "En el campo de batalla",
+    "Junto al altar de Baal"
+   ]
+  },
+  {
+   "id": "1R21-F16",
+   "dif": "facil",
+   "ref": "1 R 21:20",
+   "pregunta": "¿Cómo llamó Acab al hombre que Jehová envió a su encuentro en la viña?",
+   "explicacion": "Le preguntó si lo había hallado.",
+   "verificar": [
+    {
+     "ref": "21:20",
+     "contiene": [
+      "¿Me has hallado, enemigo mío?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Enemigo mío",
+    "Señor mío",
+    "Siervo mío",
+    "Hermano mío"
+   ]
+  },
+  {
+   "id": "1R21-F17",
+   "dif": "facil",
+   "ref": "1 R 21:25",
+   "pregunta": "El texto dice que ninguno fue como Acab. ¿Quién lo incitaba?",
+   "explicacion": "También sobre ella anunció Jehová un castigo.",
+   "verificar": [
+    {
+     "ref": "21:25",
+     "contiene": [
+      "porque Jezabel su mujer lo incitaba"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jezabel",
+    "su mujer",
+    "su mujer jezabel",
+    "jezabel su mujer",
+    "su esposa",
+    "su esposa jezabel"
+   ],
+   "mostrar": "Jezabel"
+  },
+  {
+   "id": "1R21-F18",
+   "dif": "facil",
+   "ref": "1 R 21:27",
+   "pregunta": "¿Qué hizo Acab con sus vestidos al oír el castigo anunciado?",
+   "explicacion": "También ayunó y anduvo humillado.",
+   "verificar": [
+    {
+     "ref": "21:27",
+     "contiene": [
+      "rasgó sus vestidos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los rasgó",
+    "Los quemó",
+    "Los lavó",
+    "Los vendió"
+   ]
+  },
+  {
+   "id": "1R21-F19",
+   "dif": "facil",
+   "ref": "1 R 21:29",
+   "pregunta": "¿Por qué dijo Jehová que no traería el mal en los días de Acab?",
+   "explicacion": "El castigo no quedó anulado, sino aplazado.",
+   "verificar": [
+    {
+     "ref": "21:29",
+     "contiene": [
+      "por cuanto se ha humillado delante de mí, no traeré el mal en sus días"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque se había humillado",
+    "Porque devolvió la viña",
+    "Porque ofreció sacrificios",
+    "Porque derribó los ídolos"
+   ]
+  },
+  {
+   "id": "1R21-D01",
+   "dif": "dificil",
+   "ref": "1 R 21:1",
+   "pregunta": "Al presentar la viña de Nabot, ¿rey de qué ciudad se llama a Acab?",
+   "explicacion": "Más adelante se le llama rey de Israel.",
+   "verificar": [
+    {
+     "ref": "21:1",
+     "contiene": [
+      "junto al palacio de Acab rey de Samaria"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "samaria",
+    "de samaria"
+   ],
+   "mostrar": "De Samaria"
+  },
+  {
+   "id": "1R21-D02",
+   "dif": "dificil",
+   "ref": "1 R 21:5",
+   "pregunta": "¿Qué dijo Jezabel que tenía Acab tan decaído?",
+   "explicacion": "Acab le contó entonces lo sucedido con Nabot.",
+   "verificar": [
+    {
+     "ref": "21:5",
+     "contiene": [
+      "¿Por qué está tan decaído tu espíritu"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "el espiritu",
+    "espiritu",
+    "su espiritu"
+   ],
+   "mostrar": "El espíritu"
+  },
+  {
+   "id": "1R21-D03",
+   "dif": "dificil",
+   "ref": "1 R 21:8",
+   "pregunta": "¿Con qué selló Jezabel las cartas contra Nabot?",
+   "explicacion": "Así llegaron selladas a la ciudad de Nabot.",
+   "verificar": [
+    {
+     "ref": "21:8",
+     "contiene": [
+      "y las selló con su anillo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "con el anillo de acab",
+    "anillo",
+    "el anillo",
+    "con el anillo",
+    "con su anillo",
+    "su anillo",
+    "con un anillo",
+    "un anillo",
+    "el anillo de acab",
+    "anillo de acab"
+   ],
+   "mostrar": "Con el anillo"
+  },
+  {
+   "id": "1R21-D04",
+   "dif": "dificil",
+   "ref": "1 R 21:8",
+   "pregunta": "¿A quiénes envió Jezabel las cartas, además de a los principales de la ciudad?",
+   "explicacion": "Vivían en la misma ciudad que Nabot.",
+   "verificar": [
+    {
+     "ref": "21:8",
+     "contiene": [
+      "las envió a los ancianos y a los principales"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "a los ancianos",
+    "ancianos",
+    "los ancianos"
+   ],
+   "mostrar": "A los ancianos"
+  },
+  {
+   "id": "1R21-D05",
+   "dif": "dificil",
+   "ref": "1 R 21:10",
+   "pregunta": "¿Qué clase de hombres pidió Jezabel para acusar a Nabot?",
+   "explicacion": "Los de la ciudad cumplieron la orden.",
+   "verificar": [
+    {
+     "ref": "21:10",
+     "contiene": [
+      "poned a dos hombres perversos delante de él"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Perversos",
+    "Poderosos",
+    "Extranjeros",
+    "Hambrientos"
+   ]
+  },
+  {
+   "id": "1R21-D06",
+   "dif": "dificil",
+   "ref": "1 R 21:12",
+   "pregunta": "¿Delante de quién pusieron a Nabot los de su ciudad?",
+   "explicacion": "Así lo pedían las cartas.",
+   "verificar": [
+    {
+     "ref": "21:12",
+     "contiene": [
+      "pusieron a Nabot delante del pueblo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Del pueblo",
+    "De Acab",
+    "De Jezabel",
+    "De los sacerdotes"
+   ]
+  },
+  {
+   "id": "1R21-D07",
+   "dif": "dificil",
+   "ref": "1 R 21:13",
+   "pregunta": "¿Qué hicieron los acusadores de Nabot al llegar, antes de atestiguar contra él?",
+   "explicacion": "Después declararon ante todos.",
+   "verificar": [
+    {
+     "ref": "21:13",
+     "contiene": [
+      "y se sentaron delante de él"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se sentaron delante de él",
+    "Le ataron las manos",
+    "Rasgaron sus propias ropas",
+    "Leyeron las cartas en voz alta"
+   ]
+  },
+  {
+   "id": "1R21-D08",
+   "dif": "dificil",
+   "ref": "1 R 21:13",
+   "pregunta": "¿Dónde dieron muerte a Nabot?",
+   "explicacion": "Lo llevaron allí después de la acusación.",
+   "verificar": [
+    {
+     "ref": "21:13",
+     "contiene": [
+      "lo llevaron fuera de la ciudad y lo apedrearon"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Fuera de la ciudad",
+    "Dentro de su viña",
+    "Delante del palacio",
+    "En la plaza"
+   ]
+  },
+  {
+   "id": "1R21-D09",
+   "dif": "dificil",
+   "ref": "1 R 21:14",
+   "pregunta": "¿A quién mandaron aviso los de la ciudad de que Nabot había muerto?",
+   "explicacion": "Después fue Acab quien recibió la noticia.",
+   "verificar": [
+    {
+     "ref": "21:14",
+     "contiene": [
+      "enviaron a decir a Jezabel: Nabot ha sido apedreado"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jezabel",
+    "a jezabel",
+    "a la mujer de acab",
+    "la mujer de acab"
+   ],
+   "mostrar": "A Jezabel"
+  },
+  {
+   "id": "1R21-D10",
+   "dif": "dificil",
+   "ref": "1 R 21:19",
+   "pregunta": "¿Qué dos cosas echó en cara Jehová a Acab por lo sucedido con Nabot?",
+   "explicacion": "Se lo mandó decir en forma de pregunta.",
+   "verificar": [
+    {
+     "ref": "21:19",
+     "contiene": [
+      "¿No mataste, y también has despojado?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Haber matado y despojado",
+    "Haber mentido y jurado",
+    "Haber codiciado y huido",
+    "Haber robado y blasfemado"
+   ]
+  },
+  {
+   "id": "1R21-D11",
+   "dif": "dificil",
+   "ref": "1 R 21:20",
+   "pregunta": "¿A qué se había vendido Acab, según la respuesta que recibió en la viña?",
+   "explicacion": "Por eso había sido hallado.",
+   "verificar": [
+    {
+     "ref": "21:20",
+     "contiene": [
+      "te has vendido a hacer lo malo delante de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A hacer lo malo",
+    "A servir al rey de Siria",
+    "A los profetas de Baal",
+    "A los principales de la ciudad"
+   ]
+  },
+  {
+   "id": "1R21-D12",
+   "dif": "dificil",
+   "ref": "1 R 21:21",
+   "pregunta": "¿Qué dijo Jehová que barrería de Acab?",
+   "explicacion": "Traería mal sobre él.",
+   "verificar": [
+    {
+     "ref": "21:21",
+     "contiene": [
+      "barreré tu posteridad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su posteridad",
+    "Su palacio",
+    "Su ejército",
+    "Su nombre"
+   ]
+  },
+  {
+   "id": "1R21-D13",
+   "dif": "dificil",
+   "ref": "1 R 21:21",
+   "pregunta": "¿Hasta quién destruiría Jehová en la casa de Acab?",
+   "explicacion": "Entraban tanto el siervo como el libre.",
+   "verificar": [
+    {
+     "ref": "21:21",
+     "contiene": [
+      "destruiré hasta el último varón de la casa de Acab"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hasta el último varón",
+    "Hasta el hijo mayor",
+    "Hasta la tercera generación",
+    "Hasta el último de los ancianos"
+   ]
+  },
+  {
+   "id": "1R21-D14",
+   "dif": "dificil",
+   "ref": "1 R 21:22",
+   "pregunta": "¿Como las casas de qué dos hombres pondría Jehová la casa de Acab?",
+   "explicacion": "El motivo era haber hecho pecar a Israel.",
+   "verificar": [
+    {
+     "ref": "21:22",
+     "contiene": [
+      "como la casa de Jeroboam hijo de Nabat, y como la casa de Baasa hijo de Ahías"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jeroboam baasa",
+    "jeroboam y baasa",
+    "jeroboam hijo de nabat y baasa hijo de ahias",
+    "jeroboam hijo de nabat baasa hijo de ahias"
+   ],
+   "mostrar": "Jeroboam y Baasa",
+   "conjunto": true
+  },
+  {
+   "id": "1R21-D15",
+   "dif": "dificil",
+   "ref": "1 R 21:23",
+   "pregunta": "¿Dónde comerían los perros a Jezabel, según lo anunciado por Jehová?",
+   "explicacion": "Este anuncio se añadió al de la casa de Acab.",
+   "verificar": [
+    {
+     "ref": "21:23",
+     "contiene": [
+      "Los perros comerán a Jezabel en el muro de Jezreel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el muro",
+    "En la viña",
+    "En la plaza",
+    "En el palacio"
+   ]
+  },
+  {
+   "id": "1R21-D16",
+   "dif": "dificil",
+   "ref": "1 R 21:24",
+   "pregunta": "¿Quiénes comerían al que de la casa de Acab muriera en el campo?",
+   "explicacion": "Para el muerto en la ciudad se anunció otro fin.",
+   "verificar": [
+    {
+     "ref": "21:24",
+     "contiene": [
+      "el que fuere muerto en el campo, lo comerán las aves del cielo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "las aves del cielo",
+    "aves del cielo",
+    "las aves",
+    "aves"
+   ],
+   "mostrar": "Las aves del cielo"
+  },
+  {
+   "id": "1R21-D17",
+   "dif": "dificil",
+   "ref": "1 R 21:26",
+   "pregunta": "¿Conforme a lo que hizo qué pueblo caminó Acab en pos de los ídolos?",
+   "explicacion": "Jehová había lanzado a ese pueblo delante de Israel.",
+   "verificar": [
+    {
+     "ref": "21:26",
+     "contiene": [
+      "conforme a todo lo que hicieron los amorreos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los amorreos",
+    "Los filisteos",
+    "Los amalecitas",
+    "Los moabitas"
+   ]
+  },
+  {
+   "id": "1R21-D18",
+   "dif": "dificil",
+   "ref": "1 R 21:27",
+   "pregunta": "¿Qué puso Acab sobre su carne al oír el castigo anunciado?",
+   "explicacion": "Hasta durmió con ello.",
+   "verificar": [
+    {
+     "ref": "21:27",
+     "contiene": [
+      "puso cilicio sobre su carne"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cilicio",
+    "el cilicio",
+    "un cilicio"
+   ],
+   "mostrar": "Cilicio"
+  },
+  {
+   "id": "1R21-D19",
+   "dif": "dificil",
+   "ref": "1 R 21:29",
+   "pregunta": "¿En los días de quién traería Jehová el mal sobre la casa de Acab?",
+   "explicacion": "Jehová lo dijo al ver el cambio de Acab.",
+   "verificar": [
+    {
+     "ref": "21:29",
+     "contiene": [
+      "en los días de su hijo traeré el mal sobre su casa"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "de su hijo",
+    "su hijo",
+    "en los de su hijo",
+    "hijo",
+    "en los dias de su hijo",
+    "del hijo de acab",
+    "el hijo de acab"
+   ],
+   "mostrar": "De su hijo"
+  }
+ ]
+}

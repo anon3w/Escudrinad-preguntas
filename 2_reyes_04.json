@@ -1,0 +1,949 @@
+{
+ "libro": "2 Reyes",
+ "nivel": "2 Reyes 4",
+ "titulo": "Los milagros de Eliseo",
+ "capitulos": [
+  4
+ ],
+ "preguntas": [
+  {
+   "id": "2R04-F01",
+   "dif": "facil",
+   "ref": "2 R 4:1",
+   "pregunta": "¿Quién había venido para llevarse a los hijos de la viuda que clamó a Eliseo?",
+   "explicacion": "Quería tomarlos por siervos.",
+   "verificar": [
+    {
+     "ref": "4:1",
+     "contiene": [
+      "ha venido el acreedor para tomarse dos hijos míos por siervos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El acreedor",
+    "El rey",
+    "El general del ejército",
+    "El hermano del difunto"
+   ]
+  },
+  {
+   "id": "2R04-F02",
+   "dif": "facil",
+   "ref": "2 R 4:2",
+   "pregunta": "¿Qué contenía la única vasija que la viuda dijo a Eliseo tener en casa?",
+   "explicacion": "No tenía ninguna otra cosa.",
+   "verificar": [
+    {
+     "ref": "4:2",
+     "contiene": [
+      "ninguna cosa tiene en casa, sino una vasija de aceite"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "aceite",
+    "el aceite",
+    "de aceite"
+   ],
+   "mostrar": "Aceite"
+  },
+  {
+   "id": "2R04-F03",
+   "dif": "facil",
+   "ref": "2 R 4:3",
+   "pregunta": "¿A quiénes debía pedir vasijas prestadas la viuda que clamó a Eliseo?",
+   "explicacion": "Tenían que ser vasijas vacías, y no pocas.",
+   "verificar": [
+    {
+     "ref": "4:3",
+     "contiene": [
+      "pide para ti vasijas prestadas de todos tus vecinos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "a sus vecinos",
+    "vecinos",
+    "sus vecinos",
+    "a los vecinos",
+    "los vecinos",
+    "a todos sus vecinos",
+    "todos sus vecinos"
+   ],
+   "mostrar": "A sus vecinos"
+  },
+  {
+   "id": "2R04-F04",
+   "dif": "facil",
+   "ref": "2 R 4:8",
+   "pregunta": "¿A qué invitaba con insistencia a Eliseo la mujer importante de Sunem?",
+   "explicacion": "Él iba a su casa siempre que pasaba por allí.",
+   "verificar": [
+    {
+     "ref": "4:8",
+     "contiene": [
+      "una mujer importante, que le invitaba insistentemente a que comiese"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A comer en su casa",
+    "A orar por su marido",
+    "A enseñar a su pueblo",
+    "A bendecir sus campos"
+   ]
+  },
+  {
+   "id": "2R04-F05",
+   "dif": "facil",
+   "ref": "2 R 4:12",
+   "pregunta": "¿Cómo se llamaba el criado de Eliseo?",
+   "explicacion": "Eliseo lo mandó a llamar a la sunamita.",
+   "verificar": [
+    {
+     "ref": "4:12",
+     "contiene": [
+      "dijo a Giezi su criado"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "giezi",
+    "guiezi"
+   ],
+   "mostrar": "Giezi"
+  },
+  {
+   "id": "2R04-F06",
+   "dif": "facil",
+   "ref": "2 R 4:16",
+   "pregunta": "¿Qué dijo la sunamita a Eliseo cuando le anunció que tendría un hijo?",
+   "explicacion": "Se lo recordó a Eliseo más adelante.",
+   "verificar": [
+    {
+     "ref": "4:16",
+     "contiene": [
+      "varón de Dios, no hagas burla de tu sierva"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que no se burlara de ella",
+    "Que se lo contara a su marido",
+    "Que ya lo había soñado",
+    "Que le diera una señal"
+   ]
+  },
+  {
+   "id": "2R04-F07",
+   "dif": "facil",
+   "ref": "2 R 4:19",
+   "pregunta": "¿Qué parte del cuerpo le dolía al hijo de la sunamita?",
+   "explicacion": "Se quejó de ello a su padre.",
+   "verificar": [
+    {
+     "ref": "4:19",
+     "contiene": [
+      "¡Ay, mi cabeza, mi cabeza!"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "la cabeza",
+    "cabeza",
+    "su cabeza"
+   ],
+   "mostrar": "La cabeza"
+  },
+  {
+   "id": "2R04-F08",
+   "dif": "facil",
+   "ref": "2 R 4:20",
+   "pregunta": "¿Dónde estuvo sentado el hijo de la sunamita antes de morir?",
+   "explicacion": "Lo habían llevado a casa desde el campo.",
+   "verificar": [
+    {
+     "ref": "4:20",
+     "contiene": [
+      "estuvo sentado en sus rodillas hasta el mediodía, y murió"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En las rodillas de su madre",
+    "En los brazos de un criado",
+    "A la puerta de la casa",
+    "Bajo un árbol del campo"
+   ]
+  },
+  {
+   "id": "2R04-F09",
+   "dif": "facil",
+   "ref": "2 R 4:21",
+   "pregunta": "¿Dónde puso la sunamita a su hijo muerto?",
+   "explicacion": "Luego cerró la puerta y salió.",
+   "verificar": [
+    {
+     "ref": "4:21",
+     "contiene": [
+      "lo puso sobre la cama del varón de Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sobre la cama de Eliseo",
+    "Sobre la cama de su marido",
+    "En el sepulcro de sus padres",
+    "En el suelo del patio"
+   ]
+  },
+  {
+   "id": "2R04-F10",
+   "dif": "facil",
+   "ref": "2 R 4:27",
+   "pregunta": "¿Qué hizo la sunamita al llegar al monte donde estaba Eliseo?",
+   "explicacion": "El criado de Eliseo quiso apartarla.",
+   "verificar": [
+    {
+     "ref": "4:27",
+     "contiene": [
+      "se asió de sus pies"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se asió de sus pies",
+    "Rasgó sus vestidos",
+    "Se quedó a lo lejos",
+    "Le dio un presente"
+   ]
+  },
+  {
+   "id": "2R04-F11",
+   "dif": "facil",
+   "ref": "2 R 4:29",
+   "pregunta": "¿Qué debía poner el criado de Eliseo sobre el rostro del hijo de la sunamita?",
+   "explicacion": "Salió delante para hacerlo.",
+   "verificar": [
+    {
+     "ref": "4:29",
+     "contiene": [
+      "pondrás mi báculo sobre el rostro del niño"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "el baculo",
+    "baculo",
+    "su baculo",
+    "el baculo de eliseo",
+    "baculo de eliseo"
+   ],
+   "mostrar": "El báculo de Eliseo"
+  },
+  {
+   "id": "2R04-F12",
+   "dif": "facil",
+   "ref": "2 R 4:33",
+   "pregunta": "¿Qué hizo Eliseo al encerrarse con el hijo muerto de la sunamita?",
+   "explicacion": "Estaban los dos solos.",
+   "verificar": [
+    {
+     "ref": "4:33",
+     "contiene": [
+      "cerró la puerta tras ambos, y oró a Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Oró a Jehová",
+    "Lo ungió con aceite",
+    "Lo lavó con agua",
+    "Tocó el arpa"
+   ]
+  },
+  {
+   "id": "2R04-F13",
+   "dif": "facil",
+   "ref": "2 R 4:35",
+   "pregunta": "¿Cuántas veces estornudó el hijo de la sunamita?",
+   "explicacion": "Después abrió los ojos.",
+   "verificar": [
+    {
+     "ref": "4:35",
+     "contiene": [
+      "el niño estornudó siete veces"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "siete",
+    "7",
+    "siete veces",
+    "7 veces"
+   ],
+   "mostrar": "Siete"
+  },
+  {
+   "id": "2R04-F14",
+   "dif": "facil",
+   "ref": "2 R 4:36",
+   "pregunta": "¿Qué dijo Eliseo a la sunamita cuando ella entró a ver al niño?",
+   "explicacion": "Ella se inclinó a tierra antes de salir.",
+   "verificar": [
+    {
+     "ref": "4:36",
+     "contiene": [
+      "él le dijo: Toma tu hijo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Toma tu hijo",
+    "Vete en paz",
+    "No llores más",
+    "Dale de comer"
+   ]
+  },
+  {
+   "id": "2R04-F15",
+   "dif": "facil",
+   "ref": "2 R 4:38",
+   "pregunta": "¿Qué había en la tierra cuando Eliseo volvió a Gilgal?",
+   "explicacion": "Allí estaban con él los hijos de los profetas.",
+   "verificar": [
+    {
+     "ref": "4:38",
+     "contiene": [
+      "cuando había una grande hambre en la tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Una grande hambre",
+    "Una grande guerra",
+    "Una grande fiesta",
+    "Una grande peste"
+   ]
+  },
+  {
+   "id": "2R04-F16",
+   "dif": "facil",
+   "ref": "2 R 4:39",
+   "pregunta": "¿Qué echó en el potaje de los profetas el que salió a recoger hierbas?",
+   "explicacion": "No sabía lo que era.",
+   "verificar": [
+    {
+     "ref": "4:39",
+     "contiene": [
+      "llenó su falda de calabazas silvestres",
+      "las cortó en la olla del potaje"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Calabazas silvestres",
+    "Lentejas secas",
+    "Higos verdes",
+    "Raíces de enebro"
+   ]
+  },
+  {
+   "id": "2R04-F17",
+   "dif": "facil",
+   "ref": "2 R 4:40",
+   "pregunta": "¿Qué gritaron a Eliseo los que comían del potaje?",
+   "explicacion": "No pudieron comerlo.",
+   "verificar": [
+    {
+     "ref": "4:40",
+     "contiene": [
+      "¡Varón de Dios, hay muerte en esa olla!"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que había muerte en la olla",
+    "Que la comida no alcanzaba",
+    "Que alguien había robado la olla",
+    "Que el fuego se había apagado"
+   ]
+  },
+  {
+   "id": "2R04-F18",
+   "dif": "facil",
+   "ref": "2 R 4:41",
+   "pregunta": "¿Qué esparció Eliseo en la olla del potaje?",
+   "explicacion": "Después la gente pudo comer.",
+   "verificar": [
+    {
+     "ref": "4:41",
+     "contiene": [
+      "Traed harina. Y la esparció en la olla"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "harina",
+    "la harina"
+   ],
+   "mostrar": "Harina"
+  },
+  {
+   "id": "2R04-F19",
+   "dif": "facil",
+   "ref": "2 R 4:42",
+   "pregunta": "¿Cuántos panes de primicias trajo un hombre a Eliseo?",
+   "explicacion": "Trajo también trigo nuevo en su espiga.",
+   "verificar": [
+    {
+     "ref": "4:42",
+     "contiene": [
+      "panes de primicias, veinte panes de cebada"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "veinte",
+    "20",
+    "veinte panes",
+    "20 panes"
+   ],
+   "mostrar": "Veinte"
+  },
+  {
+   "id": "2R04-F20",
+   "dif": "facil",
+   "ref": "2 R 4:43",
+   "pregunta": "¿Cuántos hombres había para comer los panes de primicias llevados a Eliseo?",
+   "explicacion": "Al sirviente le parecía poca comida.",
+   "verificar": [
+    {
+     "ref": "4:43",
+     "contiene": [
+      "¿Cómo pondré esto delante de cien hombres?"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cien",
+    "100",
+    "cien hombres",
+    "100 hombres"
+   ],
+   "mostrar": "Cien"
+  },
+  {
+   "id": "2R04-F21",
+   "dif": "facil",
+   "ref": "2 R 4:44",
+   "pregunta": "¿Qué pasó cuando pusieron los panes de primicias delante de la gente?",
+   "explicacion": "Ocurrió como Jehová había dicho.",
+   "verificar": [
+    {
+     "ref": "4:44",
+     "contiene": [
+      "comieron, y les sobró, conforme a la palabra de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Comieron y les sobró",
+    "Comió solo la mitad",
+    "Los guardaron para otro día",
+    "Los ofrecieron sobre el altar"
+   ]
+  },
+  {
+   "id": "2R04-D01",
+   "dif": "dificil",
+   "ref": "2 R 4:1",
+   "pregunta": "¿Qué dijo de su marido muerto la viuda que clamó a Eliseo?",
+   "explicacion": "Eliseo ya lo sabía, según ella.",
+   "verificar": [
+    {
+     "ref": "4:1",
+     "contiene": [
+      "tú sabes que tu siervo era temeroso de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que era temeroso de Jehová",
+    "Que había sido criado del rey",
+    "Que había caído en la guerra",
+    "Que era amigo de Elías"
+   ]
+  },
+  {
+   "id": "2R04-D02",
+   "dif": "dificil",
+   "ref": "2 R 4:1",
+   "pregunta": "¿Cuántos hijos de la viuda que clamó a Eliseo corrían peligro de acabar como siervos?",
+   "explicacion": "Ella pidió ayuda al profeta.",
+   "verificar": [
+    {
+     "ref": "4:1",
+     "contiene": [
+      "para tomarse dos hijos míos por siervos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "dos",
+    "2",
+    "dos hijos",
+    "2 hijos"
+   ],
+   "mostrar": "Dos"
+  },
+  {
+   "id": "2R04-D03",
+   "dif": "dificil",
+   "ref": "2 R 4:4",
+   "pregunta": "¿Con quiénes debía encerrarse la viuda para llenar las vasijas?",
+   "explicacion": "Ellos le acercaban las vasijas.",
+   "verificar": [
+    {
+     "ref": "4:4",
+     "contiene": [
+      "enciérrate tú y tus hijos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con sus hijos",
+    "Con sus vecinas",
+    "Con los profetas",
+    "Con Eliseo y su criado"
+   ]
+  },
+  {
+   "id": "2R04-D04",
+   "dif": "dificil",
+   "ref": "2 R 4:7",
+   "pregunta": "¿De qué vivirían la viuda de las vasijas y sus hijos?",
+   "explicacion": "Así se lo indicó Eliseo.",
+   "verificar": [
+    {
+     "ref": "4:7",
+     "contiene": [
+      "tú y tus hijos vivid de lo que quede"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De lo que quedara tras pagar",
+    "De las ofrendas del pueblo",
+    "Del trabajo en los campos",
+    "De la ayuda de los profetas"
+   ]
+  },
+  {
+   "id": "2R04-D05",
+   "dif": "dificil",
+   "ref": "2 R 4:9",
+   "pregunta": "¿Qué entendió la sunamita acerca de Eliseo, según dijo a su marido?",
+   "explicacion": "Lo veía pasar siempre por su casa.",
+   "verificar": [
+    {
+     "ref": "4:9",
+     "contiene": [
+      "yo entiendo que éste que siempre pasa por nuestra casa, es varón santo de Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que era varón santo de Dios",
+    "Que era siervo del rey",
+    "Que era pariente suyo",
+    "Que era hombre muy rico"
+   ]
+  },
+  {
+   "id": "2R04-D06",
+   "dif": "dificil",
+   "ref": "2 R 4:10",
+   "pregunta": "¿Qué quería poner la sunamita para Eliseo, además de cama, mesa y silla?",
+   "explicacion": "Eran cosas para un pequeño aposento.",
+   "verificar": [
+    {
+     "ref": "4:10",
+     "contiene": [
+      "pongamos allí cama, mesa, silla y candelero"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "candelero",
+    "un candelero",
+    "el candelero"
+   ],
+   "mostrar": "Un candelero"
+  },
+  {
+   "id": "2R04-D07",
+   "dif": "dificil",
+   "ref": "2 R 4:13",
+   "pregunta": "¿Ante quién se ofreció Eliseo a hablar en favor de la sunamita?",
+   "explicacion": "Quería agradecerle su esmero.",
+   "verificar": [
+    {
+     "ref": "4:13",
+     "contiene": [
+      "¿Necesitas que hable por ti al rey, o al general del ejército?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ante el rey o el general del ejército",
+    "Ante los ancianos o los jueces",
+    "Ante el sumo sacerdote o los levitas",
+    "Ante los príncipes o el mayordomo"
+   ]
+  },
+  {
+   "id": "2R04-D08",
+   "dif": "dificil",
+   "ref": "2 R 4:13",
+   "pregunta": "¿Qué respondió la sunamita cuando Eliseo se ofreció a hablar por ella?",
+   "explicacion": "Habló con ella por medio de su criado.",
+   "verificar": [
+    {
+     "ref": "4:13",
+     "contiene": [
+      "Yo habito en medio de mi pueblo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que habitaba en medio de su pueblo",
+    "Que su marido ya lo había hecho",
+    "Que lo pensaría hasta la mañana",
+    "Que solo quería trigo para su casa"
+   ]
+  },
+  {
+   "id": "2R04-D09",
+   "dif": "dificil",
+   "ref": "2 R 4:14",
+   "pregunta": "¿Qué dijo el criado de Eliseo sobre el marido de la sunamita?",
+   "explicacion": "Eliseo había preguntado qué hacer por ella.",
+   "verificar": [
+    {
+     "ref": "4:14",
+     "contiene": [
+      "su marido es viejo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que era viejo",
+    "Que era pobre",
+    "Que estaba enfermo",
+    "Que estaba de viaje"
+   ]
+  },
+  {
+   "id": "2R04-D10",
+   "dif": "dificil",
+   "ref": "2 R 4:18",
+   "pregunta": "¿Con quiénes estaba el padre cuando fue a verlo el hijo de la sunamita?",
+   "explicacion": "Allí empezó a encontrarse mal el niño.",
+   "verificar": [
+    {
+     "ref": "4:18",
+     "contiene": [
+      "vino a su padre, que estaba con los segadores"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "con los segadores",
+    "segadores",
+    "los segadores",
+    "con segadores"
+   ],
+   "mostrar": "Con los segadores"
+  },
+  {
+   "id": "2R04-D11",
+   "dif": "dificil",
+   "ref": "2 R 4:20",
+   "pregunta": "¿Hasta qué momento del día vivió el hijo enfermo de la sunamita?",
+   "explicacion": "Aquel día se había quejado de dolor.",
+   "verificar": [
+    {
+     "ref": "4:20",
+     "contiene": [
+      "hasta el mediodía, y murió"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "hasta el mediodia",
+    "mediodia",
+    "el mediodia",
+    "al mediodia",
+    "medio dia",
+    "el medio dia",
+    "al medio dia",
+    "hasta el medio dia"
+   ],
+   "mostrar": "Hasta el mediodía"
+  },
+  {
+   "id": "2R04-D12",
+   "dif": "dificil",
+   "ref": "2 R 4:22",
+   "pregunta": "¿Qué pidió la sunamita a su marido para ir a ver a Eliseo?",
+   "explicacion": "Quería ir deprisa y regresar.",
+   "verificar": [
+    {
+     "ref": "4:22",
+     "contiene": [
+      "envíes conmigo a alguno de los criados y una de las asnas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un criado y una asna",
+    "Dos siervas y un carro",
+    "Dinero y vestidos",
+    "Pan y un odre de agua"
+   ]
+  },
+  {
+   "id": "2R04-D13",
+   "dif": "dificil",
+   "ref": "2 R 4:23",
+   "pregunta": "¿Por qué extrañó al marido de la sunamita que ella fuera aquel día a ver a Eliseo?",
+   "explicacion": "Ella solo le contestó: «Paz».",
+   "verificar": [
+    {
+     "ref": "4:23",
+     "contiene": [
+      "No es nueva luna, ni día de reposo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No era nueva luna ni día de reposo",
+    "No había terminado la siega",
+    "No se lo había dicho antes",
+    "No era seguro el camino"
+   ]
+  },
+  {
+   "id": "2R04-D14",
+   "dif": "dificil",
+   "ref": "2 R 4:27",
+   "pregunta": "¿Qué dijo Eliseo que Jehová le había encubierto acerca de la sunamita?",
+   "explicacion": "Notó que su alma sufría.",
+   "verificar": [
+    {
+     "ref": "4:27",
+     "contiene": [
+      "su alma está en amargura, y Jehová me ha encubierto el motivo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El motivo de su amargura",
+    "El nombre de su marido",
+    "El día de su partida",
+    "El pecado de su casa"
+   ]
+  },
+  {
+   "id": "2R04-D15",
+   "dif": "dificil",
+   "ref": "2 R 4:29",
+   "pregunta": "¿Qué no debía hacer el criado de Eliseo de camino a casa de la sunamita?",
+   "explicacion": "Tampoco debía responder si le hablaban así.",
+   "verificar": [
+    {
+     "ref": "4:29",
+     "contiene": [
+      "si alguno te encontrare, no lo saludes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Saludar a nadie",
+    "Beber agua",
+    "Mirar atrás",
+    "Montar en el asna"
+   ]
+  },
+  {
+   "id": "2R04-D16",
+   "dif": "dificil",
+   "ref": "2 R 4:31",
+   "pregunta": "¿Qué noticia dio a Eliseo su criado tras adelantarse a casa de la sunamita?",
+   "explicacion": "No había hallado en él voz ni sentido.",
+   "verificar": [
+    {
+     "ref": "4:31",
+     "contiene": [
+      "El niño no despierta"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que el niño no despertaba",
+    "Que el niño había hablado",
+    "Que el padre lloraba",
+    "Que la puerta estaba cerrada"
+   ]
+  },
+  {
+   "id": "2R04-D17",
+   "dif": "dificil",
+   "ref": "2 R 4:34",
+   "pregunta": "¿Qué ocurrió la primera vez que Eliseo se tendió sobre el hijo de la sunamita?",
+   "explicacion": "Todavía se tendió otra vez sobre él.",
+   "verificar": [
+    {
+     "ref": "4:34",
+     "contiene": [
+      "el cuerpo del niño entró en calor"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su cuerpo entró en calor",
+    "Abrió los ojos",
+    "Movió las manos",
+    "Llamó a su madre"
+   ]
+  },
+  {
+   "id": "2R04-D18",
+   "dif": "dificil",
+   "ref": "2 R 4:35",
+   "pregunta": "¿Qué hizo Eliseo antes de tenderse por segunda vez sobre el hijo de la sunamita?",
+   "explicacion": "Después volvió a subir.",
+   "verificar": [
+    {
+     "ref": "4:35",
+     "contiene": [
+      "se paseó por la casa a una y otra parte"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se paseó por la casa",
+    "Salió a lavarse",
+    "Llamó al padre",
+    "Comió un poco de pan"
+   ]
+  },
+  {
+   "id": "2R04-D19",
+   "dif": "dificil",
+   "ref": "2 R 4:39",
+   "pregunta": "¿En qué llevó lo que halló en el campo el que recogía hierbas para el potaje?",
+   "explicacion": "Lo había tomado de una como parra montés.",
+   "verificar": [
+    {
+     "ref": "4:39",
+     "contiene": [
+      "de ella llenó su falda"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En su falda",
+    "En un cesto",
+    "En una alforja",
+    "En un cántaro"
+   ]
+  },
+  {
+   "id": "2R04-D20",
+   "dif": "dificil",
+   "ref": "2 R 4:42",
+   "pregunta": "¿De dónde era el hombre que llevó panes de primicias a Eliseo?",
+   "explicacion": "El profeta mandó repartir lo que traía.",
+   "verificar": [
+    {
+     "ref": "4:42",
+     "contiene": [
+      "Vino entonces un hombre de Baal-salisa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Baal-salisa",
+    "De Baal-peor",
+    "De Baal-hazor",
+    "De Baal-gad"
+   ]
+  },
+  {
+   "id": "2R04-D21",
+   "dif": "dificil",
+   "ref": "2 R 4:42",
+   "pregunta": "¿De qué cereal eran los panes de primicias que llevaron a Eliseo?",
+   "explicacion": "Traía además espigas de otro cereal.",
+   "verificar": [
+    {
+     "ref": "4:42",
+     "contiene": [
+      "veinte panes de cebada"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cebada",
+    "de cebada",
+    "la cebada"
+   ],
+   "mostrar": "De cebada"
+  }
+ ]
+}

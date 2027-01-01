@@ -1,0 +1,861 @@
+{
+ "libro": "2 Reyes",
+ "nivel": "2 Reyes 6",
+ "titulo": "Eliseo y los sirios",
+ "capitulos": [
+  6
+ ],
+ "preguntas": [
+  {
+   "id": "2R06-F01",
+   "dif": "facil",
+   "ref": "2 R 6:1",
+   "pregunta": "¿Qué le dijeron a Eliseo los hijos de los profetas sobre el lugar en que moraban?",
+   "explicacion": "Querían hacer otro lugar donde habitar.",
+   "verificar": [
+    {
+     "ref": "6:1",
+     "contiene": [
+      "el lugar en que moramos contigo nos es estrecho"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que les era estrecho",
+    "Que estaba en ruinas",
+    "Que no tenía agua",
+    "Que estaba lejos del pueblo"
+   ]
+  },
+  {
+   "id": "2R06-F02",
+   "dif": "facil",
+   "ref": "2 R 6:2",
+   "pregunta": "¿A qué río fueron los hijos de los profetas a cortar madera?",
+   "explicacion": "Eliseo fue con ellos.",
+   "verificar": [
+    {
+     "ref": "6:2",
+     "contiene": [
+      "Vamos ahora al Jordán, y tomemos de allí"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jordan",
+    "el jordan",
+    "al jordan",
+    "rio jordan",
+    "el rio jordan",
+    "al rio jordan"
+   ],
+   "mostrar": "Al Jordán"
+  },
+  {
+   "id": "2R06-F03",
+   "dif": "facil",
+   "ref": "2 R 6:5",
+   "pregunta": "¿Qué se le cayó al agua a uno de los que cortaban madera con Eliseo?",
+   "explicacion": "Le ocurrió mientras derribaba un árbol.",
+   "verificar": [
+    {
+     "ref": "6:5",
+     "contiene": [
+      "se le cayó el hacha en el agua"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "hacha",
+    "el hacha",
+    "un hacha",
+    "una hacha",
+    "hierro",
+    "el hierro",
+    "el hierro del hacha"
+   ],
+   "mostrar": "El hacha"
+  },
+  {
+   "id": "2R06-F04",
+   "dif": "facil",
+   "ref": "2 R 6:5",
+   "pregunta": "¿Qué gritó a Eliseo el hombre que perdió su herramienta en el agua?",
+   "explicacion": "Eliseo le preguntó dónde había caído.",
+   "verificar": [
+    {
+     "ref": "6:5",
+     "contiene": [
+      "¡Ah, señor mío, era prestada!"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que era prestada",
+    "Que era nueva",
+    "Que era de su padre",
+    "Que era la única"
+   ]
+  },
+  {
+   "id": "2R06-F05",
+   "dif": "facil",
+   "ref": "2 R 6:6",
+   "pregunta": "¿Qué echó Eliseo al agua, en el lugar donde se había hundido la herramienta?",
+   "explicacion": "Lo cortó él mismo.",
+   "verificar": [
+    {
+     "ref": "6:6",
+     "contiene": [
+      "Entonces cortó él un palo, y lo echó allí"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un palo",
+    "Una piedra",
+    "Su manto",
+    "Un puñado de sal"
+   ]
+  },
+  {
+   "id": "2R06-F06",
+   "dif": "facil",
+   "ref": "2 R 6:6",
+   "pregunta": "¿Qué ocurrió con la herramienta hundida cuando Eliseo intervino?",
+   "explicacion": "Así pudo recuperarse.",
+   "verificar": [
+    {
+     "ref": "6:6",
+     "contiene": [
+      "e hizo flotar el hierro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Flotó",
+    "Se partió",
+    "Apareció en la orilla",
+    "Se la llevó la corriente"
+   ]
+  },
+  {
+   "id": "2R06-F07",
+   "dif": "facil",
+   "ref": "2 R 6:9",
+   "pregunta": "¿Qué advertencia envió Eliseo al rey de Israel durante la guerra con Siria?",
+   "explicacion": "Los sirios iban hacia allí.",
+   "verificar": [
+    {
+     "ref": "6:9",
+     "contiene": [
+      "Mira que no pases por tal lugar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que no pasara por cierto lugar",
+    "Que no saliera de Samaria",
+    "Que no peleara de noche",
+    "Que no confiara en sus siervos"
+   ]
+  },
+  {
+   "id": "2R06-F08",
+   "dif": "facil",
+   "ref": "2 R 6:13",
+   "pregunta": "¿En qué ciudad estaba Eliseo cuando el rey de Siria envió a prenderlo?",
+   "explicacion": "El ejército sirio la sitió.",
+   "verificar": [
+    {
+     "ref": "6:13",
+     "contiene": [
+      "He aquí que él está en Dotán"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "dotan",
+    "en dotan"
+   ],
+   "mostrar": "Dotán"
+  },
+  {
+   "id": "2R06-F09",
+   "dif": "facil",
+   "ref": "2 R 6:16",
+   "pregunta": "¿Qué dijo Eliseo a su criado acerca de los que estaban con ellos?",
+   "explicacion": "Antes le dijo que no tuviera miedo.",
+   "verificar": [
+    {
+     "ref": "6:16",
+     "contiene": [
+      "más son los que están con nosotros que los que están con ellos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que eran más que los enemigos",
+    "Que eran pocos, pero valientes",
+    "Que llegarían al día siguiente",
+    "Que venían desde Samaria"
+   ]
+  },
+  {
+   "id": "2R06-F10",
+   "dif": "facil",
+   "ref": "2 R 6:17",
+   "pregunta": "¿Qué pidió Eliseo a Jehová para su criado al verse sitiados por los sirios?",
+   "explicacion": "Jehová le concedió lo que pedía.",
+   "verificar": [
+    {
+     "ref": "6:17",
+     "contiene": [
+      "Te ruego, oh Jehová, que abras sus ojos para que vea"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que abriera sus ojos",
+    "Que fortaleciera sus manos",
+    "Que le diera sabiduría",
+    "Que guardara su vida"
+   ]
+  },
+  {
+   "id": "2R06-F11",
+   "dif": "facil",
+   "ref": "2 R 6:17",
+   "pregunta": "¿De qué eran los carros que el criado vio alrededor de Eliseo?",
+   "explicacion": "El monte estaba lleno de ellos y de gente de a caballo.",
+   "verificar": [
+    {
+     "ref": "6:17",
+     "contiene": [
+      "de carros de fuego alrededor de Eliseo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "fuego",
+    "de fuego"
+   ],
+   "mostrar": "De fuego"
+  },
+  {
+   "id": "2R06-F12",
+   "dif": "facil",
+   "ref": "2 R 6:18",
+   "pregunta": "¿Con qué hirió Jehová a los sirios que fueron a prender a Eliseo?",
+   "explicacion": "Eliseo se lo había pedido en oración.",
+   "verificar": [
+    {
+     "ref": "6:18",
+     "contiene": [
+      "Y los hirió con ceguera, conforme a la petición de Eliseo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ceguera",
+    "con ceguera",
+    "la ceguera",
+    "con la ceguera"
+   ],
+   "mostrar": "Con ceguera"
+  },
+  {
+   "id": "2R06-F13",
+   "dif": "facil",
+   "ref": "2 R 6:19",
+   "pregunta": "¿A qué ciudad guió Eliseo a los sirios que habían ido a prenderlo?",
+   "explicacion": "Allí estaba el rey de Israel.",
+   "verificar": [
+    {
+     "ref": "6:19",
+     "contiene": [
+      "Y los guió a Samaria"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "samaria",
+    "a samaria"
+   ],
+   "mostrar": "A Samaria"
+  },
+  {
+   "id": "2R06-F14",
+   "dif": "facil",
+   "ref": "2 R 6:21",
+   "pregunta": "¿Qué preguntó el rey de Israel a Eliseo al ver a los sirios que él había traído?",
+   "explicacion": "Eliseo le respondió que no.",
+   "verificar": [
+    {
+     "ref": "6:21",
+     "contiene": [
+      "¿Los mataré, padre mío?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Si los mataría",
+    "Si los vendería",
+    "Si los encerraría",
+    "Si los interrogaría"
+   ]
+  },
+  {
+   "id": "2R06-F15",
+   "dif": "facil",
+   "ref": "2 R 6:22",
+   "pregunta": "¿Qué dos cosas mandó Eliseo poner delante de los sirios que había traído ante el rey?",
+   "explicacion": "Después debían volver a su señor.",
+   "verificar": [
+    {
+     "ref": "6:22",
+     "contiene": [
+      "Pon delante de ellos pan y agua"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "pan agua",
+    "pan y agua",
+    "el pan y el agua"
+   ],
+   "mostrar": "Pan y agua",
+   "conjunto": true
+  },
+  {
+   "id": "2R06-F16",
+   "dif": "facil",
+   "ref": "2 R 6:23",
+   "pregunta": "¿Qué pasó con las bandas armadas de Siria después de que aquellos sirios volvieran a su señor?",
+   "explicacion": "Antes de irse se les había preparado una gran comida.",
+   "verificar": [
+    {
+     "ref": "6:23",
+     "contiene": [
+      "nunca más vinieron bandas armadas de Siria a la tierra de Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Nunca más vinieron a Israel",
+    "Volvieron al año siguiente",
+    "Se unieron al rey de Israel",
+    "Atacaron la casa de Eliseo"
+   ]
+  },
+  {
+   "id": "2R06-F17",
+   "dif": "facil",
+   "ref": "2 R 6:24",
+   "pregunta": "¿Qué rey de Siria reunió todo su ejército y sitió a Samaria?",
+   "explicacion": "Subió contra la ciudad con todos los suyos.",
+   "verificar": [
+    {
+     "ref": "6:24",
+     "contiene": [
+      "Ben-adad rey de Siria reunió todo su ejército"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ben adad",
+    "benadad",
+    "rey ben adad",
+    "el rey ben adad"
+   ],
+   "mostrar": "Ben-adad"
+  },
+  {
+   "id": "2R06-F18",
+   "dif": "facil",
+   "ref": "2 R 6:25",
+   "pregunta": "¿Qué hubo en Samaria a consecuencia del sitio de los sirios?",
+   "explicacion": "Hasta la cabeza de un asno se vendía por plata.",
+   "verificar": [
+    {
+     "ref": "6:25",
+     "contiene": [
+      "hubo gran hambre en Samaria, a consecuencia de aquel sitio"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Gran hambre",
+    "Una gran rebelión",
+    "Un gran incendio",
+    "Una gran plaga de langostas"
+   ]
+  },
+  {
+   "id": "2R06-F19",
+   "dif": "facil",
+   "ref": "2 R 6:31",
+   "pregunta": "¿A quién juró el rey de Israel quitar la cabeza durante el sitio de Samaria?",
+   "explicacion": "Quería hacerlo aquel mismo día.",
+   "verificar": [
+    {
+     "ref": "6:31",
+     "contiene": [
+      "si la cabeza de Eliseo hijo de Safat queda sobre él hoy"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "eliseo",
+    "a eliseo",
+    "al profeta eliseo",
+    "eliseo hijo de safat",
+    "a eliseo hijo de safat"
+   ],
+   "mostrar": "A Eliseo"
+  },
+  {
+   "id": "2R06-F20",
+   "dif": "facil",
+   "ref": "2 R 6:32",
+   "pregunta": "¿Qué mandó hacer Eliseo cuando llegara a su casa el mensajero del rey?",
+   "explicacion": "Sabía a qué lo enviaba el rey.",
+   "verificar": [
+    {
+     "ref": "6:32",
+     "contiene": [
+      "cuando viniere el mensajero, cerrad la puerta"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cerrar la puerta",
+    "Darle de comer",
+    "Atarle las manos",
+    "Ofrecerle asiento"
+   ]
+  },
+  {
+   "id": "2R06-D01",
+   "dif": "dificil",
+   "ref": "2 R 6:2",
+   "pregunta": "¿Qué tomaría cada uno de los hijos de los profetas para hacer un lugar donde habitar?",
+   "explicacion": "Eliseo aprobó el plan.",
+   "verificar": [
+    {
+     "ref": "6:2",
+     "contiene": [
+      "tomemos de allí cada uno una viga"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "una viga",
+    "viga",
+    "1 viga"
+   ],
+   "mostrar": "Una viga"
+  },
+  {
+   "id": "2R06-D02",
+   "dif": "dificil",
+   "ref": "2 R 6:3",
+   "pregunta": "¿Qué rogó a Eliseo uno de los hijos de los profetas antes de ir por madera?",
+   "explicacion": "Eliseo respondió que sí.",
+   "verificar": [
+    {
+     "ref": "6:3",
+     "contiene": [
+      "Te rogamos que vengas con tus siervos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que fuera con ellos",
+    "Que los bendijera",
+    "Que les señalara el lugar",
+    "Que orara por la obra"
+   ]
+  },
+  {
+   "id": "2R06-D03",
+   "dif": "dificil",
+   "ref": "2 R 6:7",
+   "pregunta": "¿Quién tomó del agua la herramienta hundida?",
+   "explicacion": "Eliseo le mandó que la tomase.",
+   "verificar": [
+    {
+     "ref": "6:7",
+     "contiene": [
+      "Y dijo: Tómalo. Y él extendió la mano, y lo tomó"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El mismo que la había perdido",
+    "Eliseo con su propia mano",
+    "Un siervo del rey de Israel",
+    "Otro de los hijos de los profetas"
+   ]
+  },
+  {
+   "id": "2R06-D04",
+   "dif": "dificil",
+   "ref": "2 R 6:10",
+   "pregunta": "¿Con qué fin atendió el rey de Israel una y otra vez los avisos de Eliseo sobre los sirios?",
+   "explicacion": "Enviaba al lugar que el profeta le decía.",
+   "verificar": [
+    {
+     "ref": "6:10",
+     "contiene": [
+      "así lo hizo una y otra vez con el fin de cuidarse"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con el fin de cuidarse",
+    "Con el fin de emboscarlos",
+    "Con el fin de pedirles paz",
+    "Con el fin de contarlos"
+   ]
+  },
+  {
+   "id": "2R06-D05",
+   "dif": "dificil",
+   "ref": "2 R 6:11",
+   "pregunta": "¿Qué sospechó el rey de Siria cuando se turbó su corazón?",
+   "explicacion": "Uno de sus siervos le aclaró que no era así.",
+   "verificar": [
+    {
+     "ref": "6:11",
+     "contiene": [
+      "quién de los nuestros es del rey de Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que uno de los suyos era del rey de Israel",
+    "Que sus siervos querían quitarle el trono",
+    "Que su ejército se negaba a pelear",
+    "Que otro rey ayudaba al de Israel"
+   ]
+  },
+  {
+   "id": "2R06-D06",
+   "dif": "dificil",
+   "ref": "2 R 6:12",
+   "pregunta": "¿Dónde hablaba el rey de Siria las palabras que Eliseo declaraba al rey de Israel?",
+   "explicacion": "Lo explicó uno de los siervos del rey de Siria.",
+   "verificar": [
+    {
+     "ref": "6:12",
+     "contiene": [
+      "las palabras que tú hablas en tu cámara más secreta"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En su cámara más secreta",
+    "En la puerta de su ciudad",
+    "En el templo de su dios",
+    "En la tienda de sus capitanes"
+   ]
+  },
+  {
+   "id": "2R06-D07",
+   "dif": "dificil",
+   "ref": "2 R 6:14",
+   "pregunta": "¿Cuándo llegó a la ciudad de Eliseo el ejército sirio enviado a prenderlo?",
+   "explicacion": "Por la mañana la ciudad ya estaba sitiada.",
+   "verificar": [
+    {
+     "ref": "6:14",
+     "contiene": [
+      "los cuales vinieron de noche, y sitiaron la ciudad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De noche",
+    "Al amanecer",
+    "Al mediodía",
+    "Al caer la tarde"
+   ]
+  },
+  {
+   "id": "2R06-D08",
+   "dif": "dificil",
+   "ref": "2 R 6:19",
+   "pregunta": "¿Hasta quién prometió Eliseo guiar a los sirios que fueron a prenderlo?",
+   "explicacion": "Les dijo que aquel no era el camino ni la ciudad.",
+   "verificar": [
+    {
+     "ref": "6:19",
+     "contiene": [
+      "seguidme, y yo os guiaré al hombre que buscáis"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hasta el hombre que buscaban",
+    "Hasta el rey de Siria",
+    "Hasta el jefe de la ciudad",
+    "Hasta los hijos de los profetas"
+   ]
+  },
+  {
+   "id": "2R06-D09",
+   "dif": "dificil",
+   "ref": "2 R 6:21",
+   "pregunta": "¿Cómo llamó el rey de Israel a Eliseo al preguntarle qué hacer con los sirios?",
+   "explicacion": "Esperó la respuesta del profeta.",
+   "verificar": [
+    {
+     "ref": "6:21",
+     "contiene": [
+      "dijo a Eliseo: ¿Los mataré, padre mío?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Padre mío",
+    "Señor mío",
+    "Varón de Dios",
+    "Hermano mío"
+   ]
+  },
+  {
+   "id": "2R06-D10",
+   "dif": "dificil",
+   "ref": "2 R 6:22",
+   "pregunta": "Al hablar de los cautivos que tomaba el rey de Israel, ¿qué arma nombró Eliseo además de la espada?",
+   "explicacion": "Lo dijo a favor de los sirios que había traído.",
+   "verificar": [
+    {
+     "ref": "6:22",
+     "contiene": [
+      "a los que tomaste cautivos con tu espada y con tu arco"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "arco",
+    "el arco",
+    "un arco",
+    "con el arco",
+    "tu arco",
+    "su arco"
+   ],
+   "mostrar": "El arco"
+  },
+  {
+   "id": "2R06-D11",
+   "dif": "dificil",
+   "ref": "2 R 6:25",
+   "pregunta": "¿Por cuántas piezas de plata se vendía la cabeza de un asno en Samaria sitiada?",
+   "explicacion": "Fue durante el sitio de los sirios.",
+   "verificar": [
+    {
+     "ref": "6:25",
+     "contiene": [
+      "la cabeza de un asno se vendía por ochenta piezas de plata"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ochenta",
+    "80",
+    "por ochenta",
+    "ochenta piezas",
+    "80 piezas",
+    "ochenta piezas de plata"
+   ],
+   "mostrar": "Ochenta"
+  },
+  {
+   "id": "2R06-D12",
+   "dif": "dificil",
+   "ref": "2 R 6:25",
+   "pregunta": "En Samaria sitiada, ¿de qué se vendía la cuarta parte de un cab por cinco piezas de plata?",
+   "explicacion": "Fue a consecuencia del sitio de los sirios.",
+   "verificar": [
+    {
+     "ref": "6:25",
+     "contiene": [
+      "la cuarta parte de un cab de estiércol de palomas por cinco piezas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De estiércol de palomas",
+    "De harina de cebada",
+    "De lentejas",
+    "De higos secos"
+   ]
+  },
+  {
+   "id": "2R06-D13",
+   "dif": "dificil",
+   "ref": "2 R 6:26",
+   "pregunta": "¿Por dónde pasaba el rey de Israel cuando una mujer le gritó pidiendo que la salvara?",
+   "explicacion": "La ciudad estaba sitiada.",
+   "verificar": [
+    {
+     "ref": "6:26",
+     "contiene": [
+      "pasando el rey de Israel por el muro, una mujer le gritó"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por el muro",
+    "Por el mercado",
+    "Por el patio del palacio",
+    "Por el camino del Jordán"
+   ]
+  },
+  {
+   "id": "2R06-D14",
+   "dif": "dificil",
+   "ref": "2 R 6:27",
+   "pregunta": "El rey de Israel preguntó a una mujer de dónde podía salvarla. ¿Qué lugar nombró además del granero?",
+   "explicacion": "Le dijo que solo Jehová podía salvarla.",
+   "verificar": [
+    {
+     "ref": "6:27",
+     "contiene": [
+      "¿Del granero, o del lagar?"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "lagar",
+    "el lagar",
+    "del lagar"
+   ],
+   "mostrar": "El lagar"
+  },
+  {
+   "id": "2R06-D15",
+   "dif": "dificil",
+   "ref": "2 R 6:30",
+   "pregunta": "¿Qué traía el rey de Israel interiormente sobre su cuerpo durante el sitio de Samaria?",
+   "explicacion": "El pueblo lo vio cuando rasgó sus vestidos.",
+   "verificar": [
+    {
+     "ref": "6:30",
+     "contiene": [
+      "el pueblo vio el cilicio que traía interiormente"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cilicio",
+    "el cilicio",
+    "un cilicio"
+   ],
+   "mostrar": "Cilicio"
+  },
+  {
+   "id": "2R06-D16",
+   "dif": "dificil",
+   "ref": "2 R 6:32",
+   "pregunta": "¿Quiénes estaban sentados con Eliseo en su casa durante el sitio de Samaria?",
+   "explicacion": "Eliseo les avisó antes de que llegara el enviado.",
+   "verificar": [
+    {
+     "ref": "6:32",
+     "contiene": [
+      "con él estaban sentados los ancianos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los ancianos",
+    "Los sacerdotes",
+    "Los príncipes",
+    "Los hijos de los profetas"
+   ]
+  },
+  {
+   "id": "2R06-D17",
+   "dif": "dificil",
+   "ref": "2 R 6:32",
+   "pregunta": "¿Qué llamó Eliseo al rey que envió un mensajero a su casa?",
+   "explicacion": "Lo dijo ante quienes estaban sentados con él.",
+   "verificar": [
+    {
+     "ref": "6:32",
+     "contiene": [
+      "cómo este hijo de homicida envía a cortarme la cabeza"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hijo de homicida",
+    "Hijo de extranjero",
+    "Siervo de Baal",
+    "Príncipe sin honra"
+   ]
+  },
+  {
+   "id": "2R06-D18",
+   "dif": "dificil",
+   "ref": "2 R 6:32",
+   "pregunta": "Según Eliseo, ¿qué se oía detrás del mensajero que venía a su casa?",
+   "explicacion": "El amo del mensajero era el rey.",
+   "verificar": [
+    {
+     "ref": "6:32",
+     "contiene": [
+      "¿No se oye tras él el ruido de los pasos de su amo?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los pasos de su amo",
+    "El ruido de unos carros",
+    "Los gritos del pueblo",
+    "El sonido de la trompeta"
+   ]
+  }
+ ]
+}
