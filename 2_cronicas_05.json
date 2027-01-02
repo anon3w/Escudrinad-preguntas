@@ -1,0 +1,635 @@
+{
+ "libro": "2 Crónicas",
+ "nivel": "2 Crónicas 5",
+ "titulo": "El arca llega a la casa",
+ "capitulos": [
+  5
+ ],
+ "preguntas": [
+  {
+   "id": "2CR05-F01",
+   "dif": "facil",
+   "ref": "2 Cr 5:1",
+   "pregunta": "¿Quién había dedicado las cosas que Salomón metió en la casa de Dios?",
+   "explicacion": "Salomón las metió una vez acabada la obra.",
+   "verificar": [
+    {
+     "ref": "5:1",
+     "contiene": [
+      "metió Salomón las cosas que David su padre había dedicado"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "david",
+    "su padre david",
+    "david su padre",
+    "el rey david"
+   ],
+   "mostrar": "David"
+  },
+  {
+   "id": "2CR05-F02",
+   "dif": "facil",
+   "ref": "2 Cr 5:2",
+   "pregunta": "¿En qué ciudad reunió Salomón a los ancianos de Israel?",
+   "explicacion": "También convocó a los jefes de las familias.",
+   "verificar": [
+    {
+     "ref": "5:2",
+     "contiene": [
+      "Salomón reunió en Jerusalén a los ancianos de Israel"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jerusalen",
+    "en jerusalen"
+   ],
+   "mostrar": "Jerusalén"
+  },
+  {
+   "id": "2CR05-F03",
+   "dif": "facil",
+   "ref": "2 Cr 5:2",
+   "pregunta": "¿De dónde debía ser traída el arca del pacto en tiempos de Salomón?",
+   "explicacion": "El texto la llama también Sion.",
+   "verificar": [
+    {
+     "ref": "5:2",
+     "contiene": [
+      "para que trajesen el arca del pacto de Jehová de la ciudad de David"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De la ciudad de David",
+    "De la ciudad de Silo",
+    "De la ciudad de Gabaón",
+    "De la ciudad de Hebrón"
+   ]
+  },
+  {
+   "id": "2CR05-F04",
+   "dif": "facil",
+   "ref": "2 Cr 5:4",
+   "pregunta": "¿Quiénes tomaron el arca cuando llegaron los ancianos de Israel?",
+   "explicacion": "Fue tras la llegada de todos los ancianos.",
+   "verificar": [
+    {
+     "ref": "5:4",
+     "contiene": [
+      "los levitas tomaron el arca"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los levitas",
+    "Los capitanes",
+    "Los jueces",
+    "Los siervos del rey"
+   ]
+  },
+  {
+   "id": "2CR05-F05",
+   "dif": "facil",
+   "ref": "2 Cr 5:6",
+   "pregunta": "¿Qué dos clases de animales sacrificaron Salomón y la congregación delante del arca?",
+   "explicacion": "Eran tantos que no se pudieron contar.",
+   "verificar": [
+    {
+     "ref": "5:6",
+     "contiene": [
+      "sacrificaron ovejas y bueyes"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ovejas bueyes",
+    "ovejas y bueyes",
+    "las ovejas y los bueyes"
+   ],
+   "mostrar": "Ovejas y bueyes",
+   "conjunto": true
+  },
+  {
+   "id": "2CR05-F06",
+   "dif": "facil",
+   "ref": "2 Cr 5:7",
+   "pregunta": "¿En qué parte de la casa metieron los sacerdotes el arca del pacto?",
+   "explicacion": "El texto dice que aquel era su lugar.",
+   "verificar": [
+    {
+     "ref": "5:7",
+     "contiene": [
+      "en el santuario de la casa, en el lugar santísimo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el lugar santísimo",
+    "En el gran atrio",
+    "En el pórtico",
+    "En la sala del tesoro"
+   ]
+  },
+  {
+   "id": "2CR05-F07",
+   "dif": "facil",
+   "ref": "2 Cr 5:7",
+   "pregunta": "¿Bajo las alas de quiénes pusieron los sacerdotes el arca?",
+   "explicacion": "Extendían las alas sobre el lugar del arca.",
+   "verificar": [
+    {
+     "ref": "5:7",
+     "contiene": [
+      "bajo las alas de los querubines"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "querubines",
+    "los querubines",
+    "de los querubines",
+    "bajo los querubines"
+   ],
+   "mostrar": "Los querubines"
+  },
+  {
+   "id": "2CR05-F08",
+   "dif": "facil",
+   "ref": "2 Cr 5:10",
+   "pregunta": "¿Qué había dentro del arca cuando fue llevada a la casa?",
+   "explicacion": "No había ninguna otra cosa.",
+   "verificar": [
+    {
+     "ref": "5:10",
+     "contiene": [
+      "En el arca no había más que las dos tablas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las dos tablas",
+    "La vara de Aarón",
+    "La urna del maná",
+    "El libro de la ley"
+   ]
+  },
+  {
+   "id": "2CR05-F09",
+   "dif": "facil",
+   "ref": "2 Cr 5:10",
+   "pregunta": "¿Quién había puesto lo que se guardaba dentro del arca?",
+   "explicacion": "Tenía que ver con el pacto de Jehová con Israel.",
+   "verificar": [
+    {
+     "ref": "5:10",
+     "contiene": [
+      "las dos tablas que Moisés había puesto"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "moises"
+   ],
+   "mostrar": "Moisés"
+  },
+  {
+   "id": "2CR05-F10",
+   "dif": "facil",
+   "ref": "2 Cr 5:12",
+   "pregunta": "¿De qué iban vestidos los levitas cantores?",
+   "explicacion": "Sus hijos y sus hermanos estaban con ellos.",
+   "verificar": [
+    {
+     "ref": "5:12",
+     "contiene": [
+      "vestidos de lino fino"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De lino fino",
+    "De lana blanca",
+    "De púrpura",
+    "De pieles"
+   ]
+  },
+  {
+   "id": "2CR05-F11",
+   "dif": "facil",
+   "ref": "2 Cr 5:12",
+   "pregunta": "¿Qué instrumento tocaban los sacerdotes que estaban con los levitas cantores?",
+   "explicacion": "Sonaban mientras todos cantaban a una.",
+   "verificar": [
+    {
+     "ref": "5:12",
+     "contiene": [
+      "sacerdotes que tocaban trompetas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "trompetas",
+    "la trompeta",
+    "trompeta",
+    "las trompetas"
+   ],
+   "mostrar": "Trompetas"
+  },
+  {
+   "id": "2CR05-F12",
+   "dif": "facil",
+   "ref": "2 Cr 5:13",
+   "pregunta": "¿De qué se llenó la casa de Jehová mientras lo alababan?",
+   "explicacion": "Ocurrió mientras alzaban la voz.",
+   "verificar": [
+    {
+     "ref": "5:13",
+     "contiene": [
+      "entonces la casa se llenó de una nube"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De una nube",
+    "De un gran fuego",
+    "De un viento recio",
+    "De un suave olor"
+   ]
+  },
+  {
+   "id": "2CR05-F13",
+   "dif": "facil",
+   "ref": "2 Cr 5:13",
+   "pregunta": "¿Qué es para siempre, según cantaban al alabar a Jehová en la casa?",
+   "explicacion": "Cantaban todos a una.",
+   "verificar": [
+    {
+     "ref": "5:13",
+     "contiene": [
+      "porque su misericordia es para siempre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su misericordia",
+    "Su palabra",
+    "Su trono",
+    "Su justicia"
+   ]
+  },
+  {
+   "id": "2CR05-F14",
+   "dif": "facil",
+   "ref": "2 Cr 5:14",
+   "pregunta": "¿Qué no podían hacer los sacerdotes cuando la gloria de Jehová llenó la casa?",
+   "explicacion": "Ocurrió después de que metieran el arca.",
+   "verificar": [
+    {
+     "ref": "5:14",
+     "contiene": [
+      "no podían los sacerdotes estar allí para ministrar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Estar allí para ministrar",
+    "Salir de allí hacia el atrio",
+    "Alzar la voz para cantar",
+    "Hablar con el rey Salomón"
+   ]
+  },
+  {
+   "id": "2CR05-D01",
+   "dif": "dificil",
+   "ref": "2 Cr 5:1",
+   "pregunta": "¿Dónde puso Salomón la plata, el oro y los utensilios dedicados?",
+   "explicacion": "Lo hizo al acabar toda la obra.",
+   "verificar": [
+    {
+     "ref": "5:1",
+     "contiene": [
+      "en los tesoros de la casa de Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En los tesoros de la casa",
+    "En las cámaras del palacio",
+    "En el atrio de los sacerdotes",
+    "En las torres de la ciudad"
+   ]
+  },
+  {
+   "id": "2CR05-D02",
+   "dif": "dificil",
+   "ref": "2 Cr 5:2",
+   "pregunta": "Además de los ancianos, ¿a quiénes reunió Salomón para traer el arca?",
+   "explicacion": "Eran los jefes de las familias.",
+   "verificar": [
+    {
+     "ref": "5:2",
+     "contiene": [
+      "a los ancianos de Israel y a todos los príncipes de las tribus"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los príncipes de las tribus",
+    "A los capitanes del ejército",
+    "A los jueces de las ciudades",
+    "A los gobernadores del rey"
+   ]
+  },
+  {
+   "id": "2CR05-D03",
+   "dif": "dificil",
+   "ref": "2 Cr 5:3",
+   "pregunta": "¿De qué mes era la fiesta para la que se congregaron con Salomón los varones de Israel?",
+   "explicacion": "El texto la llama fiesta solemne.",
+   "verificar": [
+    {
+     "ref": "5:3",
+     "contiene": [
+      "para la fiesta solemne del mes séptimo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "septimo",
+    "el septimo",
+    "mes septimo",
+    "del septimo",
+    "del mes septimo",
+    "septimo mes",
+    "7",
+    "siete"
+   ],
+   "mostrar": "Séptimo"
+  },
+  {
+   "id": "2CR05-D04",
+   "dif": "dificil",
+   "ref": "2 Cr 5:5",
+   "pregunta": "¿Qué fue llevado junto con el arca y los utensilios del santuario?",
+   "explicacion": "En él estaban los utensilios.",
+   "verificar": [
+    {
+     "ref": "5:5",
+     "contiene": [
+      "llevaron el arca, y el tabernáculo de reunión"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El tabernáculo de reunión",
+    "El altar de bronce",
+    "El mar de fundición",
+    "El trono de Salomón"
+   ]
+  },
+  {
+   "id": "2CR05-D05",
+   "dif": "dificil",
+   "ref": "2 Cr 5:9",
+   "pregunta": "¿Qué parte de las barras del arca se veía, aunque no desde fuera?",
+   "explicacion": "Para eso hicieron salir las barras.",
+   "verificar": [
+    {
+     "ref": "5:9",
+     "contiene": [
+      "de modo que se viesen las cabezas de las barras del arca"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las cabezas",
+    "Las anillas",
+    "Las cubiertas",
+    "Los adornos"
+   ]
+  },
+  {
+   "id": "2CR05-D06",
+   "dif": "dificil",
+   "ref": "2 Cr 5:10",
+   "pregunta": "¿En qué lugar se había puesto en el arca lo que guardaba dentro?",
+   "explicacion": "Guardaba relación con el pacto de Jehová.",
+   "verificar": [
+    {
+     "ref": "5:10",
+     "contiene": [
+      "las dos tablas que Moisés había puesto en Horeb"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En Horeb",
+    "En Gilgal",
+    "En Nebo",
+    "En Silo"
+   ]
+  },
+  {
+   "id": "2CR05-D07",
+   "dif": "dificil",
+   "ref": "2 Cr 5:10",
+   "pregunta": "¿Cuándo había hecho Jehová el pacto relacionado con el contenido del arca?",
+   "explicacion": "Lo hizo con los hijos de Israel.",
+   "verificar": [
+    {
+     "ref": "5:10",
+     "contiene": [
+      "había hecho pacto con los hijos de Israel, cuando salieron de Egipto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cuando Israel salió de Egipto",
+    "Cuando Israel cruzó el Jordán",
+    "Cuando Israel tomó Jericó",
+    "Cuando Israel pidió un rey"
+   ]
+  },
+  {
+   "id": "2CR05-D08",
+   "dif": "dificil",
+   "ref": "2 Cr 5:11",
+   "pregunta": "¿Qué no guardaban los sacerdotes cuando salieron del santuario?",
+   "explicacion": "Salían después de meter el arca en su lugar.",
+   "verificar": [
+    {
+     "ref": "5:11",
+     "contiene": [
+      "y no guardaban sus turnos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sus turnos",
+    "Sus ayunos",
+    "Sus votos",
+    "Sus ofrendas"
+   ]
+  },
+  {
+   "id": "2CR05-D09",
+   "dif": "dificil",
+   "ref": "2 Cr 5:11",
+   "pregunta": "¿Qué sacerdotes habían sido santificados cuando se metió el arca en la casa?",
+   "explicacion": "Después salieron del santuario.",
+   "verificar": [
+    {
+     "ref": "5:11",
+     "contiene": [
+      "todos los sacerdotes que se hallaron habían sido santificados"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Todos los que se hallaron",
+    "Los de mayor edad",
+    "Los que eligió Salomón",
+    "Los nacidos en Jerusalén"
+   ]
+  },
+  {
+   "id": "2CR05-D10",
+   "dif": "dificil",
+   "ref": "2 Cr 5:12",
+   "pregunta": "Además de los de Asaf y los de Hemán, ¿de quién eran los levitas cantores?",
+   "explicacion": "Los acompañaban sus hijos y sus hermanos.",
+   "verificar": [
+    {
+     "ref": "5:12",
+     "contiene": [
+      "todos los de Asaf, los de Hemán y los de Jedutún"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Jedutún",
+    "De Coré",
+    "De Merari",
+    "De Obed-edom"
+   ]
+  },
+  {
+   "id": "2CR05-D11",
+   "dif": "dificil",
+   "ref": "2 Cr 5:12",
+   "pregunta": "¿A qué lado del altar estaban los levitas cantores?",
+   "explicacion": "Allí estaban también sus hijos y sus hermanos.",
+   "verificar": [
+    {
+     "ref": "5:12",
+     "contiene": [
+      "al oriente del altar"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "oriente",
+    "al oriente",
+    "el oriente",
+    "este",
+    "al este"
+   ],
+   "mostrar": "Al oriente"
+  },
+  {
+   "id": "2CR05-D12",
+   "dif": "dificil",
+   "ref": "2 Cr 5:12",
+   "pregunta": "Además de címbalos y salterios, ¿qué instrumento tenían los levitas cantores?",
+   "explicacion": "Con ellos alababan y daban gracias a Jehová.",
+   "verificar": [
+    {
+     "ref": "5:12",
+     "contiene": [
+      "con címbalos y salterios y arpas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "arpas",
+    "arpa",
+    "las arpas",
+    "el arpa"
+   ],
+   "mostrar": "Arpas"
+  },
+  {
+   "id": "2CR05-D13",
+   "dif": "dificil",
+   "ref": "2 Cr 5:12",
+   "pregunta": "¿Cuántos sacerdotes tocaban junto a los levitas cantores?",
+   "explicacion": "Acompañaban a los que cantaban.",
+   "verificar": [
+    {
+     "ref": "5:12",
+     "contiene": [
+      "con ellos ciento veinte sacerdotes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ciento veinte",
+    "Setenta y dos",
+    "Doscientos",
+    "Trescientos"
+   ]
+  },
+  {
+   "id": "2CR05-D14",
+   "dif": "dificil",
+   "ref": "2 Cr 5:13",
+   "pregunta": "¿Cómo es Jehová, según lo que cantaban al alabarlo en la casa?",
+   "explicacion": "Lo decían alzando la voz.",
+   "verificar": [
+    {
+     "ref": "5:13",
+     "contiene": [
+      "Porque él es bueno"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Bueno",
+    "Fuerte",
+    "Santo",
+    "Celoso"
+   ]
+  }
+ ]
+}

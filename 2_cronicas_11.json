@@ -1,0 +1,686 @@
+{
+ "libro": "2 Crónicas",
+ "nivel": "2 Crónicas 11",
+ "titulo": "Roboam en Judá",
+ "capitulos": [
+  11
+ ],
+ "preguntas": [
+  {
+   "id": "2CR11-F01",
+   "dif": "facil",
+   "ref": "2 Cr 11:1",
+   "pregunta": "¿Cuántos hombres escogidos de guerra reunió Roboam?",
+   "explicacion": "Los reunió para hacer volver el reino a él.",
+   "verificar": [
+    {
+     "ref": "11:1",
+     "contiene": [
+      "a ciento ochenta mil hombres escogidos de guerra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ciento ochenta mil",
+    "Ciento veinte mil",
+    "Doscientos diez mil",
+    "Trescientos mil"
+   ]
+  },
+  {
+   "id": "2CR11-F02",
+   "dif": "facil",
+   "ref": "2 Cr 11:1",
+   "pregunta": "¿De qué casa, además de la de Judá, reunió Roboam hombres de guerra?",
+   "explicacion": "Eran hombres escogidos.",
+   "verificar": [
+    {
+     "ref": "11:1",
+     "contiene": [
+      "reunió de la casa de Judá y de Benjamín"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "benjamin",
+    "de benjamin",
+    "la de benjamin",
+    "de la de benjamin",
+    "casa de benjamin",
+    "la casa de benjamin",
+    "de la casa de benjamin"
+   ],
+   "mostrar": "De la de Benjamín"
+  },
+  {
+   "id": "2CR11-F03",
+   "dif": "facil",
+   "ref": "2 Cr 11:1",
+   "pregunta": "¿Contra quién quería pelear Roboam al reunir hombres de guerra?",
+   "explicacion": "Quería hacer volver el reino a él.",
+   "verificar": [
+    {
+     "ref": "11:1",
+     "contiene": [
+      "para pelear contra Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Contra Israel",
+    "Contra Egipto",
+    "Contra los filisteos",
+    "Contra los amonitas"
+   ]
+  },
+  {
+   "id": "2CR11-F04",
+   "dif": "facil",
+   "ref": "2 Cr 11:2",
+   "pregunta": "¿A qué varón de Dios vino palabra de Jehová para que hablara a Roboam?",
+   "explicacion": "Debía hablar también a los israelitas de Judá.",
+   "verificar": [
+    {
+     "ref": "11:2",
+     "contiene": [
+      "vino palabra de Jehová a Semaías varón de Dios"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "semaias",
+    "a semaias"
+   ],
+   "mostrar": "Semaías"
+  },
+  {
+   "id": "2CR11-F05",
+   "dif": "facil",
+   "ref": "2 Cr 11:4",
+   "pregunta": "¿Qué mandó Jehová a Roboam y a los suyos por medio del varón de Dios?",
+   "explicacion": "Ellos oyeron la palabra de Jehová.",
+   "verificar": [
+    {
+     "ref": "11:4",
+     "contiene": [
+      "No subáis, ni peleéis contra vuestros hermanos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que no pelearan contra sus hermanos",
+    "Que no pidieran ayuda a los egipcios",
+    "Que no contaran a los hombres de guerra",
+    "Que no hicieran pacto con los extranjeros"
+   ]
+  },
+  {
+   "id": "2CR11-F06",
+   "dif": "facil",
+   "ref": "2 Cr 11:5",
+   "pregunta": "¿En qué ciudad habitó Roboam?",
+   "explicacion": "Roboam era rey de Judá.",
+   "verificar": [
+    {
+     "ref": "11:5",
+     "contiene": [
+      "habitó Roboam en Jerusalén"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jerusalen",
+    "en jerusalen"
+   ],
+   "mostrar": "Jerusalén"
+  },
+  {
+   "id": "2CR11-F07",
+   "dif": "facil",
+   "ref": "2 Cr 11:6",
+   "pregunta": "¿Cuál de estas ciudades edificó Roboam en Judá?",
+   "explicacion": "Encabeza la lista de las ciudades que edificó.",
+   "verificar": [
+    {
+     "ref": "11:6",
+     "contiene": [
+      "Edificó Belén"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Belén",
+    "Jericó",
+    "Siquem",
+    "Silo"
+   ]
+  },
+  {
+   "id": "2CR11-F08",
+   "dif": "facil",
+   "ref": "2 Cr 11:12",
+   "pregunta": "¿Qué dos clases de armas puso Roboam en todas las ciudades?",
+   "explicacion": "Las ciudades quedaron fortificadas en gran manera.",
+   "verificar": [
+    {
+     "ref": "11:12",
+     "contiene": [
+      "en todas las ciudades puso escudos y lanzas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "escudos lanzas",
+    "escudos y lanzas",
+    "los escudos y las lanzas",
+    "lanzas y escudos",
+    "las lanzas y los escudos"
+   ],
+   "mostrar": "Escudos y lanzas",
+   "conjunto": true
+  },
+  {
+   "id": "2CR11-F09",
+   "dif": "facil",
+   "ref": "2 Cr 11:13",
+   "pregunta": "¿Quiénes, junto con los levitas de todo Israel, se juntaron a Roboam?",
+   "explicacion": "Llegaron desde todos los lugares donde vivían.",
+   "verificar": [
+    {
+     "ref": "11:13",
+     "contiene": [
+      "los sacerdotes y levitas que estaban en todo Israel, se juntaron a él"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los sacerdotes",
+    "Los cantores",
+    "Los profetas",
+    "Los jueces"
+   ]
+  },
+  {
+   "id": "2CR11-F10",
+   "dif": "facil",
+   "ref": "2 Cr 11:14",
+   "pregunta": "¿Quién, con sus hijos, excluyó a los levitas del ministerio de Jehová?",
+   "explicacion": "Los levitas se fueron a Judá.",
+   "verificar": [
+    {
+     "ref": "11:14",
+     "contiene": [
+      "Jeroboam y sus hijos los excluyeron del ministerio de Jehová"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jeroboam"
+   ],
+   "mostrar": "Jeroboam"
+  },
+  {
+   "id": "2CR11-F11",
+   "dif": "facil",
+   "ref": "2 Cr 11:15",
+   "pregunta": "¿Qué había hecho Jeroboam, para lo cual designó sus propios sacerdotes?",
+   "explicacion": "También los designó para los lugares altos.",
+   "verificar": [
+    {
+     "ref": "11:15",
+     "contiene": [
+      "para los becerros que él había hecho"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Becerros",
+    "Serpientes",
+    "Querubines",
+    "Carneros"
+   ]
+  },
+  {
+   "id": "2CR11-F12",
+   "dif": "facil",
+   "ref": "2 Cr 11:16",
+   "pregunta": "¿Para qué acudieron de todas las tribus los que buscaban a Jehová?",
+   "explicacion": "Jehová era el Dios de sus padres.",
+   "verificar": [
+    {
+     "ref": "11:16",
+     "contiene": [
+      "vinieron a Jerusalén para ofrecer sacrificios a Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para ofrecerle sacrificios",
+    "Para oír la lectura de la ley",
+    "Para consultar a un vidente",
+    "Para reparar su templo"
+   ]
+  },
+  {
+   "id": "2CR11-F13",
+   "dif": "facil",
+   "ref": "2 Cr 11:21",
+   "pregunta": "¿A cuál de sus mujeres amó Roboam sobre todas las demás?",
+   "explicacion": "La amó más que a las otras mujeres y concubinas.",
+   "verificar": [
+    {
+     "ref": "11:21",
+     "contiene": [
+      "Roboam amó a Maaca hija de Absalón sobre todas sus mujeres"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "maaca",
+    "a maaca",
+    "maaca hija de absalon",
+    "a maaca hija de absalon"
+   ],
+   "mostrar": "Maaca"
+  },
+  {
+   "id": "2CR11-F14",
+   "dif": "facil",
+   "ref": "2 Cr 11:22",
+   "pregunta": "¿A qué hijo puso Roboam por jefe y príncipe de sus hermanos?",
+   "explicacion": "Roboam tenía planes para él.",
+   "verificar": [
+    {
+     "ref": "11:22",
+     "contiene": [
+      "puso Roboam a Abías hijo de Maaca por jefe y príncipe de sus hermanos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "abias",
+    "a abias",
+    "abias hijo de maaca",
+    "a abias hijo de maaca"
+   ],
+   "mostrar": "Abías"
+  },
+  {
+   "id": "2CR11-F15",
+   "dif": "facil",
+   "ref": "2 Cr 11:23",
+   "pregunta": "¿Qué hizo Roboam con todos sus hijos?",
+   "explicacion": "El texto dice que obró sagazmente.",
+   "verificar": [
+    {
+     "ref": "11:23",
+     "contiene": [
+      "esparció a todos sus hijos por todas las tierras de Judá y de Benjamín"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los esparció por sus tierras",
+    "Los retuvo en su casa",
+    "Los envió a Egipto",
+    "Los hizo sacerdotes"
+   ]
+  },
+  {
+   "id": "2CR11-D01",
+   "dif": "dificil",
+   "ref": "2 Cr 11:4",
+   "pregunta": "¿Qué razón dio Jehová a Roboam al enviarle su palabra por el varón de Dios?",
+   "explicacion": "Roboam y los suyos hicieron caso a la palabra.",
+   "verificar": [
+    {
+     "ref": "11:4",
+     "contiene": [
+      "porque yo he hecho esto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que él había hecho aquello",
+    "Que Jeroboam se humilló",
+    "Que Roboam era muy joven",
+    "Que el ejército era pequeño"
+   ]
+  },
+  {
+   "id": "2CR11-D02",
+   "dif": "dificil",
+   "ref": "2 Cr 11:9",
+   "pregunta": "¿Cuál de estas ciudades está entre las que edificó Roboam?",
+   "explicacion": "Aparece en una lista de quince ciudades.",
+   "verificar": [
+    {
+     "ref": "11:9",
+     "contiene": [
+      "Adoraim, Laquis, Azeca"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Laquis",
+    "Jope",
+    "Gabaón",
+    "Betsán"
+   ]
+  },
+  {
+   "id": "2CR11-D03",
+   "dif": "dificil",
+   "ref": "2 Cr 11:11",
+   "pregunta": "¿A quiénes puso Roboam en las fortalezas que reforzó?",
+   "explicacion": "También dejó en ellas provisiones.",
+   "verificar": [
+    {
+     "ref": "11:11",
+     "contiene": [
+      "Reforzó también las fortalezas, y puso en ellas capitanes"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "capitanes",
+    "a capitanes",
+    "los capitanes",
+    "a los capitanes",
+    "a unos capitanes"
+   ],
+   "mostrar": "Capitanes"
+  },
+  {
+   "id": "2CR11-D04",
+   "dif": "dificil",
+   "ref": "2 Cr 11:11",
+   "pregunta": "¿Qué puso Roboam en las fortalezas, junto con las provisiones?",
+   "explicacion": "Había reforzado esas fortalezas.",
+   "verificar": [
+    {
+     "ref": "11:11",
+     "contiene": [
+      "y provisiones, vino y aceite"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Vino y aceite",
+    "Trigo y cebada",
+    "Oro y plata",
+    "Lana y lino"
+   ]
+  },
+  {
+   "id": "2CR11-D05",
+   "dif": "dificil",
+   "ref": "2 Cr 11:14",
+   "pregunta": "¿Qué dejaban los levitas para venir a Judá?",
+   "explicacion": "Ya no podían ejercer el ministerio donde estaban.",
+   "verificar": [
+    {
+     "ref": "11:14",
+     "contiene": [
+      "los levitas dejaban sus ejidos y sus posesiones"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sus ejidos y posesiones",
+    "Sus mujeres e hijos",
+    "Sus carros y armas",
+    "Sus altares e imágenes"
+   ]
+  },
+  {
+   "id": "2CR11-D06",
+   "dif": "dificil",
+   "ref": "2 Cr 11:17",
+   "pregunta": "¿Por cuántos años confirmaron a Roboam los que fortalecieron el reino de Judá?",
+   "explicacion": "En ese tiempo siguieron el camino de reyes anteriores.",
+   "verificar": [
+    {
+     "ref": "11:17",
+     "contiene": [
+      "confirmaron a Roboam hijo de Salomón, por tres años"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tres",
+    "3",
+    "tres anos",
+    "3 anos",
+    "por tres anos",
+    "por 3 anos"
+   ],
+   "mostrar": "Tres años"
+  },
+  {
+   "id": "2CR11-D07",
+   "dif": "dificil",
+   "ref": "2 Cr 11:17",
+   "pregunta": "¿En el camino de qué dos reyes anduvieron los que confirmaron a Roboam?",
+   "explicacion": "Mientras tanto, el reino de Judá se fortaleció.",
+   "verificar": [
+    {
+     "ref": "11:17",
+     "contiene": [
+      "anduvieron en el camino de David y de Salomón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "david salomon",
+    "david y salomon",
+    "salomon y david",
+    "de david y de salomon",
+    "de david y salomon",
+    "de salomon y de david",
+    "de salomon y david"
+   ],
+   "mostrar": "David y Salomón",
+   "conjunto": true
+  },
+  {
+   "id": "2CR11-D08",
+   "dif": "dificil",
+   "ref": "2 Cr 11:18",
+   "pregunta": "¿Cómo se llamaba el padre de Mahalat, mujer de Roboam?",
+   "explicacion": "Era hijo de David.",
+   "verificar": [
+    {
+     "ref": "11:18",
+     "contiene": [
+      "Mahalat hija de Jerimot"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jerimot",
+    "de jerimot",
+    "jerimot hijo de david",
+    "de jerimot hijo de david"
+   ],
+   "mostrar": "Jerimot"
+  },
+  {
+   "id": "2CR11-D09",
+   "dif": "dificil",
+   "ref": "2 Cr 11:19",
+   "pregunta": "¿Cuál de estos hijos dio a luz Mahalat a Roboam?",
+   "explicacion": "Mahalat le dio tres hijos.",
+   "verificar": [
+    {
+     "ref": "11:19",
+     "contiene": [
+      "la cual le dio a luz estos hijos: Jeús, Semarías y Zaham"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Jeús",
+    "Atai",
+    "Ziza",
+    "Selomit"
+   ]
+  },
+  {
+   "id": "2CR11-D10",
+   "dif": "dificil",
+   "ref": "2 Cr 11:21",
+   "pregunta": "¿De quién era hija la mujer a la que Roboam más amó?",
+   "explicacion": "No fue la primera mujer que tomó Roboam.",
+   "verificar": [
+    {
+     "ref": "11:21",
+     "contiene": [
+      "Roboam amó a Maaca hija de Absalón sobre todas sus mujeres"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "absalon",
+    "de absalon"
+   ],
+   "mostrar": "Absalón"
+  },
+  {
+   "id": "2CR11-D11",
+   "dif": "dificil",
+   "ref": "2 Cr 11:21",
+   "pregunta": "¿Cuántas mujeres tomó Roboam, sin contar las concubinas?",
+   "explicacion": "Las concubinas se cuentan aparte.",
+   "verificar": [
+    {
+     "ref": "11:21",
+     "contiene": [
+      "tomó dieciocho mujeres"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Dieciocho",
+    "Doce",
+    "Veinticuatro",
+    "Treinta"
+   ]
+  },
+  {
+   "id": "2CR11-D12",
+   "dif": "dificil",
+   "ref": "2 Cr 11:21",
+   "pregunta": "¿Cuántos hijos varones engendró Roboam?",
+   "explicacion": "El texto cuenta aparte a las hijas.",
+   "verificar": [
+    {
+     "ref": "11:21",
+     "contiene": [
+      "engendró veintiocho hijos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Veintiocho",
+    "Diecinueve",
+    "Treinta y ocho",
+    "Cuarenta"
+   ]
+  },
+  {
+   "id": "2CR11-D13",
+   "dif": "dificil",
+   "ref": "2 Cr 11:21",
+   "pregunta": "¿Cuántas hijas engendró Roboam?",
+   "explicacion": "Eran más que los hijos varones.",
+   "verificar": [
+    {
+     "ref": "11:21",
+     "contiene": [
+      "veintiocho hijos y sesenta hijas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sesenta",
+    "60",
+    "sesenta hijas",
+    "60 hijas"
+   ],
+   "mostrar": "Sesenta"
+  },
+  {
+   "id": "2CR11-D14",
+   "dif": "dificil",
+   "ref": "2 Cr 11:22",
+   "pregunta": "¿Por qué puso Roboam a uno de sus hijos como príncipe de sus hermanos?",
+   "explicacion": "Lo puso también por jefe.",
+   "verificar": [
+    {
+     "ref": "11:22",
+     "contiene": [
+      "porque quería hacerle rey"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque quería hacerle rey",
+    "Porque era el primogénito",
+    "Porque Jehová se lo mandó",
+    "Porque venció en la guerra"
+   ]
+  },
+  {
+   "id": "2CR11-D15",
+   "dif": "dificil",
+   "ref": "2 Cr 11:23",
+   "pregunta": "¿Qué dio Roboam a sus hijos, además de provisiones en abundancia?",
+   "explicacion": "Las provisiones se las dio en abundancia.",
+   "verificar": [
+    {
+     "ref": "11:23",
+     "contiene": [
+      "les dio provisiones en abundancia, y muchas mujeres"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Muchas mujeres",
+    "Muchos carros",
+    "Muchos siervos",
+    "Muchos ganados"
+   ]
+  }
+ ]
+}

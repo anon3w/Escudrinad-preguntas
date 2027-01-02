@@ -1,0 +1,964 @@
+{
+ "libro": "2 Crónicas",
+ "nivel": "2 Crónicas 9",
+ "titulo": "La reina de Sabá y la grandeza de Salomón",
+ "capitulos": [
+  9
+ ],
+ "preguntas": [
+  {
+   "id": "2CR09-F01",
+   "dif": "facil",
+   "ref": "2 Cr 9:1",
+   "pregunta": "¿Para qué vino la reina de Sabá a ver a Salomón?",
+   "explicacion": "Le había llegado la fama del rey.",
+   "verificar": [
+    {
+     "ref": "9:1",
+     "contiene": [
+      "para probar a Salomón con preguntas difíciles"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para probarlo con preguntas difíciles",
+    "Para pedirle ayuda en una guerra",
+    "Para comprarle carros y caballos",
+    "Para ofrecerle a su hija por mujer"
+   ]
+  },
+  {
+   "id": "2CR09-F02",
+   "dif": "facil",
+   "ref": "2 Cr 9:1",
+   "pregunta": "¿Qué animales llevaban la carga en el séquito de la reina de Sabá?",
+   "explicacion": "El séquito era muy grande.",
+   "verificar": [
+    {
+     "ref": "9:1",
+     "contiene": [
+      "con un séquito muy grande, con camellos cargados"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "camellos",
+    "los camellos"
+   ],
+   "mostrar": "Camellos"
+  },
+  {
+   "id": "2CR09-F03",
+   "dif": "facil",
+   "ref": "2 Cr 9:1",
+   "pregunta": "¿Qué trajo la reina de Sabá a Jerusalén, además de oro y piedras preciosas?",
+   "explicacion": "Nunca hubo otras como las que ella dio.",
+   "verificar": [
+    {
+     "ref": "9:1",
+     "contiene": [
+      "cargados de especias aromáticas, oro en abundancia, y piedras preciosas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "especias aromaticas",
+    "especias",
+    "las especias",
+    "las especias aromaticas"
+   ],
+   "mostrar": "Especias aromáticas"
+  },
+  {
+   "id": "2CR09-F04",
+   "dif": "facil",
+   "ref": "2 Cr 9:4",
+   "pregunta": "¿Cómo se quedó la reina de Sabá al ver la casa y los criados de Salomón?",
+   "explicacion": "Después habló al rey.",
+   "verificar": [
+    {
+     "ref": "9:4",
+     "contiene": [
+      "se quedó asombrada"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Asombrada",
+    "Entristecida",
+    "Atemorizada",
+    "Enojada"
+   ]
+  },
+  {
+   "id": "2CR09-F05",
+   "dif": "facil",
+   "ref": "2 Cr 9:6",
+   "pregunta": "¿Cuánto de la grandeza de Salomón le habían contado a la reina de Sabá, según ella?",
+   "explicacion": "Lo dijo después de verlo por sí misma.",
+   "verificar": [
+    {
+     "ref": "9:6",
+     "contiene": [
+      "ni aun la mitad de la grandeza de tu sabiduría me había sido dicha"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ni aun la mitad",
+    "Casi la totalidad",
+    "Dos terceras partes",
+    "Más de lo que era"
+   ]
+  },
+  {
+   "id": "2CR09-F06",
+   "dif": "facil",
+   "ref": "2 Cr 9:7",
+   "pregunta": "¿A quiénes llamó dichosos la reina de Sabá?",
+   "explicacion": "Estaban siempre delante del rey.",
+   "verificar": [
+    {
+     "ref": "9:7",
+     "contiene": [
+      "dichosos estos siervos tuyos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los siervos de Salomón",
+    "A los hijos de Salomón",
+    "A los sacerdotes de Israel",
+    "A los ancianos de Judá"
+   ]
+  },
+  {
+   "id": "2CR09-F07",
+   "dif": "facil",
+   "ref": "2 Cr 9:8",
+   "pregunta": "¿A quién bendijo la reina de Sabá cuando habló con Salomón?",
+   "explicacion": "Dijo que se había agradado de Salomón.",
+   "verificar": [
+    {
+     "ref": "9:8",
+     "contiene": [
+      "Bendito sea Jehová tu Dios"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jehova",
+    "dios",
+    "jehova dios",
+    "a jehova",
+    "a dios",
+    "a jehova dios",
+    "el senor",
+    "al senor",
+    "jehova tu dios",
+    "a jehova tu dios",
+    "el dios de salomon",
+    "al dios de salomon"
+   ],
+   "mostrar": "A Jehová"
+  },
+  {
+   "id": "2CR09-F08",
+   "dif": "facil",
+   "ref": "2 Cr 9:10",
+   "pregunta": "¿Qué madera trajeron los siervos de Hiram y los de Salomón?",
+   "explicacion": "También trajeron piedras preciosas.",
+   "verificar": [
+    {
+     "ref": "9:10",
+     "contiene": [
+      "trajeron madera de sándalo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sandalo",
+    "de sandalo",
+    "madera de sandalo",
+    "el sandalo"
+   ],
+   "mostrar": "Sándalo"
+  },
+  {
+   "id": "2CR09-F09",
+   "dif": "facil",
+   "ref": "2 Cr 9:12",
+   "pregunta": "¿Qué dio Salomón a la reina de Sabá?",
+   "explicacion": "Fue más de lo que ella había traído.",
+   "verificar": [
+    {
+     "ref": "9:12",
+     "contiene": [
+      "dio a la reina de Sabá todo lo que ella quiso y le pidió"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Todo lo que ella quiso y pidió",
+    "Una casa junto a la suya",
+    "Diez ciudades de su reino",
+    "Un trono igual que el suyo"
+   ]
+  },
+  {
+   "id": "2CR09-F10",
+   "dif": "facil",
+   "ref": "2 Cr 9:16",
+   "pregunta": "¿Dónde puso Salomón los escudos de oro que hizo?",
+   "explicacion": "Eran de oro batido.",
+   "verificar": [
+    {
+     "ref": "9:16",
+     "contiene": [
+      "los puso el rey en la casa del bosque del Líbano"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En la casa del bosque del Líbano",
+    "En la casa de Jehová",
+    "En la torre de David",
+    "En las puertas de Jerusalén"
+   ]
+  },
+  {
+   "id": "2CR09-F11",
+   "dif": "facil",
+   "ref": "2 Cr 9:17",
+   "pregunta": "¿De qué material hizo Salomón su gran trono, antes de cubrirlo?",
+   "explicacion": "En ningún reino se hizo otro semejante.",
+   "verificar": [
+    {
+     "ref": "9:17",
+     "contiene": [
+      "un gran trono de marfil"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "marfil",
+    "de marfil"
+   ],
+   "mostrar": "Marfil"
+  },
+  {
+   "id": "2CR09-F12",
+   "dif": "facil",
+   "ref": "2 Cr 9:18",
+   "pregunta": "¿Cuántas gradas tenía el gran trono de Salomón?",
+   "explicacion": "Tenía brazos a uno y otro lado del asiento.",
+   "verificar": [
+    {
+     "ref": "9:18",
+     "contiene": [
+      "El trono tenía seis gradas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "seis",
+    "6",
+    "seis gradas",
+    "6 gradas"
+   ],
+   "mostrar": "Seis"
+  },
+  {
+   "id": "2CR09-F13",
+   "dif": "facil",
+   "ref": "2 Cr 9:20",
+   "pregunta": "¿De qué metal era toda la vajilla del rey Salomón?",
+   "explicacion": "Así era toda, sin excepción.",
+   "verificar": [
+    {
+     "ref": "9:20",
+     "contiene": [
+      "Toda la vajilla del rey Salomón era de oro"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "oro",
+    "de oro",
+    "oro puro",
+    "de oro puro"
+   ],
+   "mostrar": "Oro"
+  },
+  {
+   "id": "2CR09-F14",
+   "dif": "facil",
+   "ref": "2 Cr 9:20",
+   "pregunta": "¿Qué metal no era apreciado en los días de Salomón?",
+   "explicacion": "El texto lo dice al hablar de su vajilla.",
+   "verificar": [
+    {
+     "ref": "9:20",
+     "contiene": [
+      "En los días de Salomón la plata no era apreciada"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "plata",
+    "la plata"
+   ],
+   "mostrar": "La plata"
+  },
+  {
+   "id": "2CR09-F15",
+   "dif": "facil",
+   "ref": "2 Cr 9:21",
+   "pregunta": "¿Cada cuántos años solían venir las naves con su carga para el rey Salomón?",
+   "explicacion": "En ellas iban siervos de Hiram.",
+   "verificar": [
+    {
+     "ref": "9:21",
+     "contiene": [
+      "cada tres años solían venir las naves"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tres",
+    "3",
+    "tres anos",
+    "3 anos",
+    "cada tres anos",
+    "cada 3 anos",
+    "cada tres",
+    "cada 3"
+   ],
+   "mostrar": "Cada tres años"
+  },
+  {
+   "id": "2CR09-F16",
+   "dif": "facil",
+   "ref": "2 Cr 9:21",
+   "pregunta": "¿De dónde venían las naves que traían marfil al rey Salomón?",
+   "explicacion": "Traían también oro y plata.",
+   "verificar": [
+    {
+     "ref": "9:21",
+     "contiene": [
+      "solían venir las naves de Tarsis, y traían oro, plata, marfil"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tarsis",
+    "de tarsis"
+   ],
+   "mostrar": "De Tarsis"
+  },
+  {
+   "id": "2CR09-F17",
+   "dif": "facil",
+   "ref": "2 Cr 9:22",
+   "pregunta": "¿En qué excedió Salomón a todos los reyes de la tierra?",
+   "explicacion": "Los demás reyes procuraban verlo.",
+   "verificar": [
+    {
+     "ref": "9:22",
+     "contiene": [
+      "excedió el rey Salomón a todos los reyes de la tierra en riqueza y en sabiduría"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En riqueza y en sabiduría",
+    "En fuerza y en valentía",
+    "En años y en hijos",
+    "En belleza y en estatura"
+   ]
+  },
+  {
+   "id": "2CR09-F18",
+   "dif": "facil",
+   "ref": "2 Cr 9:29",
+   "pregunta": "¿En los libros de qué profeta están escritos los hechos de Salomón?",
+   "explicacion": "Se citan además dos profecías.",
+   "verificar": [
+    {
+     "ref": "9:29",
+     "contiene": [
+      "en los libros del profeta Natán"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Natán",
+    "Isaías",
+    "Elías",
+    "Samuel"
+   ]
+  },
+  {
+   "id": "2CR09-F19",
+   "dif": "facil",
+   "ref": "2 Cr 9:30",
+   "pregunta": "¿Cuántos años reinó Salomón en Jerusalén sobre todo Israel?",
+   "explicacion": "Le sucedió un hijo suyo.",
+   "verificar": [
+    {
+     "ref": "9:30",
+     "contiene": [
+      "Reinó Salomón en Jerusalén sobre todo Israel cuarenta años"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cuarenta",
+    "40",
+    "cuarenta anos",
+    "40 anos"
+   ],
+   "mostrar": "Cuarenta años"
+  },
+  {
+   "id": "2CR09-F20",
+   "dif": "facil",
+   "ref": "2 Cr 9:31",
+   "pregunta": "¿Dónde sepultaron a Salomón?",
+   "explicacion": "Durmió con sus padres.",
+   "verificar": [
+    {
+     "ref": "9:31",
+     "contiene": [
+      "lo sepultaron en la ciudad de David su padre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En la ciudad de David",
+    "En la casa del bosque",
+    "En el monte de Efraín",
+    "En el valle de Hebrón"
+   ]
+  },
+  {
+   "id": "2CR09-F21",
+   "dif": "facil",
+   "ref": "2 Cr 9:31",
+   "pregunta": "¿Qué hijo de Salomón reinó en su lugar?",
+   "explicacion": "Comenzó a reinar a la muerte de su padre.",
+   "verificar": [
+    {
+     "ref": "9:31",
+     "contiene": [
+      "reinó en su lugar Roboam su hijo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "roboam"
+   ],
+   "mostrar": "Roboam"
+  },
+  {
+   "id": "2CR09-D01",
+   "dif": "dificil",
+   "ref": "2 Cr 9:1",
+   "pregunta": "¿De qué habló la reina de Sabá con Salomón al llegar?",
+   "explicacion": "Salomón le contestó.",
+   "verificar": [
+    {
+     "ref": "9:1",
+     "contiene": [
+      "habló con él todo lo que en su corazón tenía"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De todo lo que tenía en su corazón",
+    "De las guerras que había en su tierra",
+    "Del largo camino que había recorrido",
+    "De los dioses que adoraba su pueblo"
+   ]
+  },
+  {
+   "id": "2CR09-D02",
+   "dif": "dificil",
+   "ref": "2 Cr 9:4",
+   "pregunta": "¿Por dónde vio la reina de Sabá que Salomón subía a la casa de Jehová?",
+   "explicacion": "Vio también las habitaciones de los oficiales.",
+   "verificar": [
+    {
+     "ref": "9:4",
+     "contiene": [
+      "la escalinata por donde subía a la casa de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por una escalinata",
+    "Por una rampa",
+    "Por una galería",
+    "Por un puente"
+   ]
+  },
+  {
+   "id": "2CR09-D03",
+   "dif": "dificil",
+   "ref": "2 Cr 9:4",
+   "pregunta": "¿De qué servidores de Salomón vio la reina de Sabá los vestidos, además de los criados?",
+   "explicacion": "Vio también las viandas de la mesa.",
+   "verificar": [
+    {
+     "ref": "9:4",
+     "contiene": [
+      "sus maestresalas y sus vestidos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De los maestresalas",
+    "De los cantores",
+    "De los porteros",
+    "De los escribas"
+   ]
+  },
+  {
+   "id": "2CR09-D04",
+   "dif": "dificil",
+   "ref": "2 Cr 9:6",
+   "pregunta": "¿Hasta cuándo no creyó la reina de Sabá lo que le decían de Salomón?",
+   "explicacion": "Ella misma se lo contó al rey.",
+   "verificar": [
+    {
+     "ref": "9:6",
+     "contiene": [
+      "pero yo no creía las palabras de ellos, hasta que he venido, y mis ojos han visto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hasta que vino y lo vio",
+    "Hasta que recibió sus cartas",
+    "Hasta que envió mensajeros",
+    "Hasta que oyó a un profeta"
+   ]
+  },
+  {
+   "id": "2CR09-D05",
+   "dif": "dificil",
+   "ref": "2 Cr 9:8",
+   "pregunta": "¿Para qué dijo la reina de Sabá que Salomón había sido puesto por rey?",
+   "explicacion": "Lo unió al amor de Dios por Israel.",
+   "verificar": [
+    {
+     "ref": "9:8",
+     "contiene": [
+      "te ha puesto por rey sobre ellos, para que hagas juicio y justicia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para hacer juicio y justicia",
+    "Para reunir oro y plata",
+    "Para vencer a sus enemigos",
+    "Para edificar casas y ciudades"
+   ]
+  },
+  {
+   "id": "2CR09-D06",
+   "dif": "dificil",
+   "ref": "2 Cr 9:9",
+   "pregunta": "¿Cuántos talentos de oro dio la reina de Sabá a Salomón?",
+   "explicacion": "Le dio también piedras preciosas.",
+   "verificar": [
+    {
+     "ref": "9:9",
+     "contiene": [
+      "dio al rey ciento veinte talentos de oro"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ciento veinte",
+    "120",
+    "ciento veinte talentos",
+    "120 talentos"
+   ],
+   "mostrar": "Ciento veinte"
+  },
+  {
+   "id": "2CR09-D07",
+   "dif": "dificil",
+   "ref": "2 Cr 9:11",
+   "pregunta": "¿Qué dos instrumentos hizo Salomón con la madera que trajeron sus siervos y los de Hiram?",
+   "explicacion": "Eran para los cantores.",
+   "verificar": [
+    {
+     "ref": "9:11",
+     "contiene": [
+      "arpas y salterios para los cantores"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "arpas salterios",
+    "arpas y salterios",
+    "las arpas y los salterios",
+    "arpa y salterio",
+    "arpa salterio"
+   ],
+   "mostrar": "Arpas y salterios",
+   "conjunto": true
+  },
+  {
+   "id": "2CR09-D08",
+   "dif": "dificil",
+   "ref": "2 Cr 9:13",
+   "pregunta": "¿Cuántos talentos pesaba el oro que venía a Salomón cada año?",
+   "explicacion": "No incluía lo que traían los mercaderes.",
+   "verificar": [
+    {
+     "ref": "9:13",
+     "contiene": [
+      "era seiscientos sesenta y seis talentos de oro"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "seiscientos sesenta y seis",
+    "666",
+    "seiscientos sesenta y seis talentos",
+    "666 talentos"
+   ],
+   "mostrar": "Seiscientos sesenta y seis"
+  },
+  {
+   "id": "2CR09-D09",
+   "dif": "dificil",
+   "ref": "2 Cr 9:14",
+   "pregunta": "¿Los reyes de qué tierra, junto con los gobernadores, traían oro y plata a Salomón?",
+   "explicacion": "También traían los mercaderes y negociantes.",
+   "verificar": [
+    {
+     "ref": "9:14",
+     "contiene": [
+      "todos los reyes de Arabia y los gobernadores de la tierra traían oro y plata"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "arabia",
+    "de arabia",
+    "los de arabia"
+   ],
+   "mostrar": "Arabia"
+  },
+  {
+   "id": "2CR09-D10",
+   "dif": "dificil",
+   "ref": "2 Cr 9:15",
+   "pregunta": "¿Cuántos paveses de oro batido hizo Salomón?",
+   "explicacion": "Hizo además escudos.",
+   "verificar": [
+    {
+     "ref": "9:15",
+     "contiene": [
+      "doscientos paveses de oro batido"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "doscientos",
+    "200",
+    "doscientos paveses",
+    "200 paveses"
+   ],
+   "mostrar": "Doscientos"
+  },
+  {
+   "id": "2CR09-D11",
+   "dif": "dificil",
+   "ref": "2 Cr 9:15",
+   "pregunta": "¿Cuántos siclos de oro tenía cada pavés que hizo Salomón?",
+   "explicacion": "Era oro labrado.",
+   "verificar": [
+    {
+     "ref": "9:15",
+     "contiene": [
+      "cada uno de los cuales tenía seiscientos siclos de oro labrado"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "seiscientos",
+    "600",
+    "seiscientos siclos",
+    "600 siclos"
+   ],
+   "mostrar": "Seiscientos"
+  },
+  {
+   "id": "2CR09-D12",
+   "dif": "dificil",
+   "ref": "2 Cr 9:16",
+   "pregunta": "¿Cuántos escudos de oro batido hizo Salomón, aparte de los paveses?",
+   "explicacion": "Cada uno tenía menos oro que un pavés.",
+   "verificar": [
+    {
+     "ref": "9:16",
+     "contiene": [
+      "asimismo trescientos escudos de oro batido"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "trescientos",
+    "300",
+    "trescientos escudos",
+    "300 escudos"
+   ],
+   "mostrar": "Trescientos"
+  },
+  {
+   "id": "2CR09-D13",
+   "dif": "dificil",
+   "ref": "2 Cr 9:18",
+   "pregunta": "¿Qué había fijado al gran trono de Salomón?",
+   "explicacion": "Tenía además brazos a los lados del asiento.",
+   "verificar": [
+    {
+     "ref": "9:18",
+     "contiene": [
+      "un estrado de oro fijado al trono"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un estrado de oro",
+    "Un dosel de púrpura",
+    "Un candelero de plata",
+    "Un cofre de bronce"
+   ]
+  },
+  {
+   "id": "2CR09-D14",
+   "dif": "dificil",
+   "ref": "2 Cr 9:19",
+   "pregunta": "¿Cuántos leones había sobre las gradas del trono de Salomón?",
+   "explicacion": "Estaban a uno y otro lado.",
+   "verificar": [
+    {
+     "ref": "9:19",
+     "contiene": [
+      "doce leones sobre las seis gradas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "doce",
+    "12",
+    "doce leones",
+    "12 leones"
+   ],
+   "mostrar": "Doce"
+  },
+  {
+   "id": "2CR09-D15",
+   "dif": "dificil",
+   "ref": "2 Cr 9:21",
+   "pregunta": "¿Qué dos clases de animales traían las naves al rey Salomón?",
+   "explicacion": "Las naves traían también oro y plata.",
+   "verificar": [
+    {
+     "ref": "9:21",
+     "contiene": [
+      "marfil, monos y pavos reales"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "monos pavos reales",
+    "monos y pavos reales",
+    "los monos y los pavos reales",
+    "monos pavos",
+    "monos y pavos"
+   ],
+   "mostrar": "Monos y pavos reales",
+   "conjunto": true
+  },
+  {
+   "id": "2CR09-D16",
+   "dif": "dificil",
+   "ref": "2 Cr 9:23",
+   "pregunta": "¿Qué procuraban ver todos los reyes de la tierra?",
+   "explicacion": "Cada uno le traía su presente.",
+   "verificar": [
+    {
+     "ref": "9:23",
+     "contiene": [
+      "procuraban ver el rostro de Salomón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El rostro de Salomón",
+    "El trono de Salomón",
+    "La mesa de Salomón",
+    "La flota de Salomón"
+   ]
+  },
+  {
+   "id": "2CR09-D17",
+   "dif": "dificil",
+   "ref": "2 Cr 9:24",
+   "pregunta": "¿Qué dos clases de animales traían los reyes como presente a Salomón todos los años?",
+   "explicacion": "Traían además alhajas, vestidos y perfumes.",
+   "verificar": [
+    {
+     "ref": "9:24",
+     "contiene": [
+      "perfumes, caballos y mulos, todos los años"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "caballos mulos",
+    "caballos y mulos",
+    "los caballos y los mulos"
+   ],
+   "mostrar": "Caballos y mulos",
+   "conjunto": true
+  },
+  {
+   "id": "2CR09-D18",
+   "dif": "dificil",
+   "ref": "2 Cr 9:25",
+   "pregunta": "¿Cuántas caballerizas tuvo Salomón?",
+   "explicacion": "Eran para sus caballos y carros.",
+   "verificar": [
+    {
+     "ref": "9:25",
+     "contiene": [
+      "cuatro mil caballerizas para sus caballos y carros"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cuatro mil",
+    "4000",
+    "4 mil",
+    "cuatro mil caballerizas",
+    "4000 caballerizas"
+   ],
+   "mostrar": "Cuatro mil"
+  },
+  {
+   "id": "2CR09-D19",
+   "dif": "dificil",
+   "ref": "2 Cr 9:26",
+   "pregunta": "¿Desde qué río tuvo Salomón dominio sobre los reyes, hasta la frontera de Egipto?",
+   "explicacion": "Incluía hasta la tierra de los filisteos.",
+   "verificar": [
+    {
+     "ref": "9:26",
+     "contiene": [
+      "sobre todos los reyes desde el Eufrates"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "eufrates",
+    "el eufrates",
+    "rio eufrates",
+    "el rio eufrates",
+    "desde el eufrates"
+   ],
+   "mostrar": "El Eufrates"
+  },
+  {
+   "id": "2CR09-D20",
+   "dif": "dificil",
+   "ref": "2 Cr 9:29",
+   "pregunta": "¿Cómo se llamaba el silonita en cuya profecía están escritos los hechos de Salomón?",
+   "explicacion": "El texto cita también a un profeta y a un vidente.",
+   "verificar": [
+    {
+     "ref": "9:29",
+     "contiene": [
+      "en la profecía de Ahías silonita"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ahías",
+    "Semaías",
+    "Azarías",
+    "Hanani"
+   ]
+  },
+  {
+   "id": "2CR09-D21",
+   "dif": "dificil",
+   "ref": "2 Cr 9:29",
+   "pregunta": "¿Contra quién era la profecía del vidente Iddo?",
+   "explicacion": "En ella están escritos hechos de Salomón.",
+   "verificar": [
+    {
+     "ref": "9:29",
+     "contiene": [
+      "la profecía del vidente Iddo contra Jeroboam hijo de Nabat"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Contra Jeroboam",
+    "Contra Adonías",
+    "Contra Joab",
+    "Contra Simei"
+   ]
+  }
+ ]
+}
