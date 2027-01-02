@@ -1,0 +1,590 @@
+{
+ "libro": "1 Crónicas",
+ "nivel": "1 Crónicas 7",
+ "titulo": "Linajes de hombres valerosos",
+ "capitulos": [
+  7
+ ],
+ "preguntas": [
+  {
+   "id": "1CR07-F01",
+   "dif": "facil",
+   "ref": "1 Cr 7:1",
+   "pregunta": "¿Cuántos fueron los hijos de Isacar?",
+   "explicacion": "Uno de ellos fue Tola.",
+   "verificar": [
+    {
+     "ref": "7:1",
+     "contiene": [
+      "Los hijos de Isacar fueron cuatro"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cuatro",
+    "4",
+    "cuatro hijos",
+    "4 hijos"
+   ],
+   "mostrar": "Cuatro"
+  },
+  {
+   "id": "1CR07-F02",
+   "dif": "facil",
+   "ref": "1 Cr 7:2",
+   "pregunta": "¿En el tiempo de qué rey fueron contados los descendientes de Tola?",
+   "explicacion": "Se contaron por sus linajes.",
+   "verificar": [
+    {
+     "ref": "7:2",
+     "contiene": [
+      "fueron contados por sus linajes en el tiempo de David"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "david",
+    "de david",
+    "rey david",
+    "el rey david",
+    "del rey david"
+   ],
+   "mostrar": "David"
+  },
+  {
+   "id": "1CR07-F03",
+   "dif": "facil",
+   "ref": "1 Cr 7:4",
+   "pregunta": "¿Por qué había tantos hombres de guerra en los linajes de Israhías, descendiente de Isacar?",
+   "explicacion": "Llegaron a ser treinta y seis mil.",
+   "verificar": [
+    {
+     "ref": "7:4",
+     "contiene": [
+      "porque tuvieron muchas mujeres e hijos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque tuvieron muchas mujeres e hijos",
+    "Porque tomaron siervos de otros pueblos",
+    "Porque se unieron a los hijos de Aser",
+    "Porque recibieron soldados del rey"
+   ]
+  },
+  {
+   "id": "1CR07-F04",
+   "dif": "facil",
+   "ref": "1 Cr 7:6",
+   "pregunta": "¿Quién fue el padre de Bela, Bequer y Jediael?",
+   "explicacion": "De cada uno de los tres se cuenta su descendencia.",
+   "verificar": [
+    {
+     "ref": "7:6",
+     "contiene": [
+      "Los hijos de Benjamín fueron tres: Bela, Bequer y Jediael"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Benjamín",
+    "Isacar",
+    "Neftalí",
+    "Aser"
+   ]
+  },
+  {
+   "id": "1CR07-F05",
+   "dif": "facil",
+   "ref": "1 Cr 7:15",
+   "pregunta": "¿Qué descendencia de Zelofehad se menciona en la genealogía de Manasés?",
+   "explicacion": "No se dice cuántas fueron.",
+   "verificar": [
+    {
+     "ref": "7:15",
+     "contiene": [
+      "Y Zelofehad tuvo hijas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tuvo hijas",
+    "Tuvo un solo hijo",
+    "Tuvo siete hijos",
+    "No tuvo descendencia"
+   ]
+  },
+  {
+   "id": "1CR07-F06",
+   "dif": "facil",
+   "ref": "1 Cr 7:21",
+   "pregunta": "¿Quiénes mataron a hijos de Efraín?",
+   "explicacion": "Eran naturales de aquella tierra.",
+   "verificar": [
+    {
+     "ref": "7:21",
+     "contiene": [
+      "los hijos de Gat, naturales de aquella tierra, los mataron"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los hijos de Gat",
+    "Los hijos de Moab",
+    "Los hijos de Amón",
+    "Los hijos de Edom"
+   ]
+  },
+  {
+   "id": "1CR07-F07",
+   "dif": "facil",
+   "ref": "1 Cr 7:21",
+   "pregunta": "¿La toma de qué bienes causó la muerte de hijos de Efraín?",
+   "explicacion": "Ese motivo costó la vida a sus hijos.",
+   "verificar": [
+    {
+     "ref": "7:21",
+     "contiene": [
+      "porque vinieron a tomarles sus ganados"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ganados",
+    "Cosechas",
+    "Joyas",
+    "Armas"
+   ]
+  },
+  {
+   "id": "1CR07-F08",
+   "dif": "facil",
+   "ref": "1 Cr 7:22",
+   "pregunta": "¿Qué hizo Efraín por muchos días cuando mataron a sus hijos?",
+   "explicacion": "Había perdido a varios hijos.",
+   "verificar": [
+    {
+     "ref": "7:22",
+     "contiene": [
+      "Efraín su padre hizo duelo por muchos días"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hizo duelo",
+    "Persiguió a los culpables",
+    "Ofreció holocaustos",
+    "Se escondió en el desierto"
+   ]
+  },
+  {
+   "id": "1CR07-F09",
+   "dif": "facil",
+   "ref": "1 Cr 7:22",
+   "pregunta": "¿Quiénes acudieron junto a Efraín cuando mataron a sus hijos?",
+   "explicacion": "Vinieron a consolarlo.",
+   "verificar": [
+    {
+     "ref": "7:22",
+     "contiene": [
+      "y vinieron sus hermanos a consolarlo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sus hermanos",
+    "hermanos",
+    "los hermanos",
+    "los hermanos de efrain",
+    "hermanos de efrain"
+   ],
+   "mostrar": "Sus hermanos"
+  },
+  {
+   "id": "1CR07-F10",
+   "dif": "facil",
+   "ref": "1 Cr 7:23",
+   "pregunta": "¿Qué nombre puso Efraín al hijo que le nació después de que mataran a otros hijos suyos?",
+   "explicacion": "El nombre recordaba lo sucedido en su casa.",
+   "verificar": [
+    {
+     "ref": "7:23",
+     "contiene": [
+      "dio a luz un hijo, al cual puso por nombre Bería"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "beria"
+   ],
+   "mostrar": "Bería"
+  },
+  {
+   "id": "1CR07-F11",
+   "dif": "facil",
+   "ref": "1 Cr 7:24",
+   "pregunta": "¿Qué mujer edificó a Bet-horón la baja y la alta?",
+   "explicacion": "Era de la familia de Efraín.",
+   "verificar": [
+    {
+     "ref": "7:24",
+     "contiene": [
+      "Y su hija fue Seera, la cual edificó a Bet-horón la baja y la alta"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "seera"
+   ],
+   "mostrar": "Seera"
+  },
+  {
+   "id": "1CR07-F12",
+   "dif": "facil",
+   "ref": "1 Cr 7:27",
+   "pregunta": "¿De quién era hijo Josué, descendiente de Efraín?",
+   "explicacion": "Con Josué termina esa lista de descendientes.",
+   "verificar": [
+    {
+     "ref": "7:27",
+     "contiene": [
+      "Nun su hijo, Josué su hijo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "nun",
+    "de nun"
+   ],
+   "mostrar": "Nun"
+  },
+  {
+   "id": "1CR07-F13",
+   "dif": "facil",
+   "ref": "1 Cr 7:28",
+   "pregunta": "¿Cuál de estas ciudades era heredad y habitación de los descendientes de Efraín?",
+   "explicacion": "La tenían con sus aldeas.",
+   "verificar": [
+    {
+     "ref": "7:28",
+     "contiene": [
+      "la heredad y habitación de ellos fue Bet-el con sus aldeas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Bet-el",
+    "Hebrón",
+    "Beerseba",
+    "Belén"
+   ]
+  },
+  {
+   "id": "1CR07-F14",
+   "dif": "facil",
+   "ref": "1 Cr 7:29",
+   "pregunta": "¿Los hijos de quién habitaron en Bet-seán, Taanac, Meguido y Dor?",
+   "explicacion": "Cada uno de esos lugares tenía sus aldeas.",
+   "verificar": [
+    {
+     "ref": "7:29",
+     "contiene": [
+      "En estos lugares habitaron los hijos de José hijo de Israel"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jose",
+    "de jose",
+    "jose hijo de israel",
+    "los hijos de jose",
+    "los de jose"
+   ],
+   "mostrar": "José"
+  },
+  {
+   "id": "1CR07-D01",
+   "dif": "dificil",
+   "ref": "1 Cr 7:2",
+   "pregunta": "¿Cuántos hombres muy valerosos fueron contados de la descendencia de Tola?",
+   "explicacion": "Tola era hijo de Isacar.",
+   "verificar": [
+    {
+     "ref": "7:2",
+     "contiene": [
+      "De Tola fueron contados por sus linajes en el tiempo de David, veintidós mil seiscientos hombres"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Veintidós mil seiscientos",
+    "Cuarenta mil quinientos",
+    "Doce mil trescientos",
+    "Treinta y dos mil doscientos"
+   ]
+  },
+  {
+   "id": "1CR07-D02",
+   "dif": "dificil",
+   "ref": "1 Cr 7:3",
+   "pregunta": "¿Cuántos príncipes sumaban por todos Israhías y sus hijos?",
+   "explicacion": "Descendían de Tola por medio de Uzi.",
+   "verificar": [
+    {
+     "ref": "7:3",
+     "contiene": [
+      "los hijos de Israhías: Micael, Obadías, Joel e Isías; por todos, cinco príncipes"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cinco",
+    "5",
+    "cinco principes",
+    "5 principes"
+   ],
+   "mostrar": "Cinco"
+  },
+  {
+   "id": "1CR07-D03",
+   "dif": "dificil",
+   "ref": "1 Cr 7:5",
+   "pregunta": "¿Cuántos hombres valientes en extremo se contaron por todas las familias de Isacar?",
+   "explicacion": "Fueron contados por sus genealogías.",
+   "verificar": [
+    {
+     "ref": "7:5",
+     "contiene": [
+      "eran ochenta y siete mil hombres valientes en extremo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ochenta y siete mil",
+    "Cincuenta y cuatro mil",
+    "Sesenta y cuatro mil",
+    "Cuarenta y cinco mil"
+   ]
+  },
+  {
+   "id": "1CR07-D04",
+   "dif": "dificil",
+   "ref": "1 Cr 7:11",
+   "pregunta": "¿Cuántos hombres de la familia de Jediael salían a combatir en la guerra?",
+   "explicacion": "Eran jefes de familias, muy valerosos.",
+   "verificar": [
+    {
+     "ref": "7:11",
+     "contiene": [
+      "diecisiete mil doscientos que salían a combatir en la guerra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Diecisiete mil doscientos",
+    "Catorce mil setecientos",
+    "Treinta mil quinientos",
+    "Nueve mil cuatrocientos"
+   ]
+  },
+  {
+   "id": "1CR07-D05",
+   "dif": "dificil",
+   "ref": "1 Cr 7:13",
+   "pregunta": "¿Hijos de qué mujer eran Jahzeel, Guni, Jezer y Salum?",
+   "explicacion": "Forman la lista de los hijos de Neftalí.",
+   "verificar": [
+    {
+     "ref": "7:13",
+     "contiene": [
+      "Los hijos de Neftalí: Jahzeel, Guni, Jezer y Salum, hijos de Bilha"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "bilha",
+    "de bilha"
+   ],
+   "mostrar": "Bilha"
+  },
+  {
+   "id": "1CR07-D06",
+   "dif": "dificil",
+   "ref": "1 Cr 7:14",
+   "pregunta": "¿De qué origen era la concubina que dio a luz a Asriel, hijo de Manasés?",
+   "explicacion": "También fue la madre de Maquir.",
+   "verificar": [
+    {
+     "ref": "7:14",
+     "contiene": [
+      "Asriel, al cual dio a luz su concubina la siria"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Siria",
+    "Moabita",
+    "Egipcia",
+    "Filistea"
+   ]
+  },
+  {
+   "id": "1CR07-D07",
+   "dif": "dificil",
+   "ref": "1 Cr 7:14",
+   "pregunta": "¿De quién era padre Maquir, hijo de Manasés?",
+   "explicacion": "La genealogía lo nombra dos veces como su hijo.",
+   "verificar": [
+    {
+     "ref": "7:14",
+     "contiene": [
+      "a Maquir padre de Galaad"
+     ]
+    },
+    {
+     "ref": "7:17",
+     "contiene": [
+      "hijos de Galaad, hijo de Maquir, hijo de Manasés"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Galaad",
+    "Efraín",
+    "Zabad",
+    "Jediael"
+   ]
+  },
+  {
+   "id": "1CR07-D08",
+   "dif": "dificil",
+   "ref": "1 Cr 7:16",
+   "pregunta": "¿Cómo llamó Maaca, mujer de Maquir, al hijo que dio a luz?",
+   "explicacion": "La propia madre le puso el nombre.",
+   "verificar": [
+    {
+     "ref": "7:16",
+     "contiene": [
+      "Maaca mujer de Maquir dio a luz un hijo, y lo llamó Peres"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Peres",
+    "Bedán",
+    "Requem",
+    "Ulam"
+   ]
+  },
+  {
+   "id": "1CR07-D09",
+   "dif": "dificil",
+   "ref": "1 Cr 7:23",
+   "pregunta": "¿Qué había habido en la casa de Efraín cuando puso nombre al hijo que le nació tras la muerte de otros?",
+   "explicacion": "Por esa razón eligió aquel nombre.",
+   "verificar": [
+    {
+     "ref": "7:23",
+     "contiene": [
+      "por cuanto había estado en aflicción en su casa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Aflicción",
+    "Abundancia",
+    "Discordia",
+    "Enfermedad"
+   ]
+  },
+  {
+   "id": "1CR07-D10",
+   "dif": "dificil",
+   "ref": "1 Cr 7:28",
+   "pregunta": "¿Qué lugar de la heredad de los hijos de Efraín estaba hacia el oriente?",
+   "explicacion": "Se distingue de los lugares del occidente.",
+   "verificar": [
+    {
+     "ref": "7:28",
+     "contiene": [
+      "hacia el oriente Naarán"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Naarán",
+    "Gezer",
+    "Gaza",
+    "Meguido"
+   ]
+  },
+  {
+   "id": "1CR07-D11",
+   "dif": "dificil",
+   "ref": "1 Cr 7:30",
+   "pregunta": "¿Cómo se llamaba la hermana de Imna, Isúa e Isúi, hijos de Aser?",
+   "explicacion": "Cierra la lista de los hijos de Aser.",
+   "verificar": [
+    {
+     "ref": "7:30",
+     "contiene": [
+      "Los hijos de Aser: Imna, Isúa, Isúi, Bería, y su hermana Sera"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sera",
+    "Maaca",
+    "Hamolequet",
+    "Hodes"
+   ]
+  },
+  {
+   "id": "1CR07-D12",
+   "dif": "dificil",
+   "ref": "1 Cr 7:40",
+   "pregunta": "¿Cuántos hombres se contaron entre los hijos de Aser que podían tomar las armas?",
+   "explicacion": "Fueron contados por sus linajes.",
+   "verificar": [
+    {
+     "ref": "7:40",
+     "contiene": [
+      "el número de ellos fue veintiséis mil hombres"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Veintiséis mil",
+    "Cuarenta y un mil",
+    "Cincuenta y tres mil",
+    "Dieciocho mil"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,530 @@
+{
+ "libro": "1 Crónicas",
+ "nivel": "1 Crónicas 8",
+ "titulo": "La descendencia de Benjamín",
+ "capitulos": [
+  8
+ ],
+ "preguntas": [
+  {
+   "id": "1CR08-F01",
+   "dif": "facil",
+   "ref": "1 Cr 8:1",
+   "pregunta": "¿Quién fue el primogénito de Benjamín?",
+   "explicacion": "Encabeza la lista de cinco hijos.",
+   "verificar": [
+    {
+     "ref": "8:1",
+     "contiene": [
+      "Benjamín engendró a Bela su primogénito"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "bela"
+   ],
+   "mostrar": "Bela"
+  },
+  {
+   "id": "1CR08-F02",
+   "dif": "facil",
+   "ref": "1 Cr 8:6",
+   "pregunta": "¿A qué lugar fueron transportados los hijos de Aod?",
+   "explicacion": "Eran jefes de casas paternas.",
+   "verificar": [
+    {
+     "ref": "8:6",
+     "contiene": [
+      "habitaron en Geba y fueron transportados a Manahat"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Manahat",
+    "Babilonia",
+    "Ramot",
+    "Hebrón"
+   ]
+  },
+  {
+   "id": "1CR08-F03",
+   "dif": "facil",
+   "ref": "1 Cr 8:8",
+   "pregunta": "¿En qué provincia engendró hijos Saharaim?",
+   "explicacion": "Ya había dejado a dos de sus mujeres.",
+   "verificar": [
+    {
+     "ref": "8:8",
+     "contiene": [
+      "Saharaim engendró hijos en la provincia de Moab"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "moab",
+    "en moab",
+    "la provincia de moab",
+    "provincia de moab",
+    "en la provincia de moab"
+   ],
+   "mostrar": "Moab"
+  },
+  {
+   "id": "1CR08-F04",
+   "dif": "facil",
+   "ref": "1 Cr 8:12",
+   "pregunta": "¿Qué lugares edificó Semed, hijo de Elpaal?",
+   "explicacion": "Uno de ellos tenía aldeas.",
+   "verificar": [
+    {
+     "ref": "8:12",
+     "contiene": [
+      "Semed (el cual edificó Ono, y Lod con sus aldeas)"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ono y Lod",
+    "Geba y Ramá",
+    "Bet-el y Hai",
+    "Gezer y Laquis"
+   ]
+  },
+  {
+   "id": "1CR08-F05",
+   "dif": "facil",
+   "ref": "1 Cr 8:13",
+   "pregunta": "¿A los moradores de qué ciudad echaron Bería y Sema?",
+   "explicacion": "Los dos eran jefes de familias.",
+   "verificar": [
+    {
+     "ref": "8:13",
+     "contiene": [
+      "los cuales echaron a los moradores de Gat"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "gat",
+    "de gat",
+    "a los de gat",
+    "los de gat"
+   ],
+   "mostrar": "Gat"
+  },
+  {
+   "id": "1CR08-F06",
+   "dif": "facil",
+   "ref": "1 Cr 8:28",
+   "pregunta": "¿En qué ciudad habitaron los hijos de Sasac y los de Jeroham, jefes principales de familias?",
+   "explicacion": "Eran jefes por sus linajes.",
+   "verificar": [
+    {
+     "ref": "8:28",
+     "contiene": [
+      "Estos fueron jefes principales de familias por sus linajes, y habitaron en Jerusalén"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jerusalen",
+    "en jerusalen"
+   ],
+   "mostrar": "Jerusalén"
+  },
+  {
+   "id": "1CR08-F07",
+   "dif": "facil",
+   "ref": "1 Cr 8:33",
+   "pregunta": "¿Cómo se llamaba el padre de Saúl?",
+   "explicacion": "Pertenecía a la descendencia de Benjamín.",
+   "verificar": [
+    {
+     "ref": "8:33",
+     "contiene": [
+      "Cis engendró a Saúl"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cis"
+   ],
+   "mostrar": "Cis"
+  },
+  {
+   "id": "1CR08-F08",
+   "dif": "facil",
+   "ref": "1 Cr 8:33",
+   "pregunta": "¿Quién fue hijo de Saúl, además de Malquisúa, Abinadab y Es-baal?",
+   "explicacion": "Es el primero que se nombra de los cuatro.",
+   "verificar": [
+    {
+     "ref": "8:33",
+     "contiene": [
+      "Saúl engendró a Jonatán, Malquisúa, Abinadab y Es-baal"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jonatan"
+   ],
+   "mostrar": "Jonatán"
+  },
+  {
+   "id": "1CR08-F09",
+   "dif": "facil",
+   "ref": "1 Cr 8:34",
+   "pregunta": "¿Cómo se llamaba el hijo de Jonatán?",
+   "explicacion": "Por él continuó su descendencia.",
+   "verificar": [
+    {
+     "ref": "8:34",
+     "contiene": [
+      "Hijo de Jonatán fue Merib-baal"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Merib-baal",
+    "Elifelet",
+    "Azricam",
+    "Zebadías"
+   ]
+  },
+  {
+   "id": "1CR08-F10",
+   "dif": "facil",
+   "ref": "1 Cr 8:38",
+   "pregunta": "¿Cuántos hijos tuvo Azel?",
+   "explicacion": "Se dan los nombres de todos.",
+   "verificar": [
+    {
+     "ref": "8:38",
+     "contiene": [
+      "Los hijos de Azel fueron seis"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "seis",
+    "6",
+    "seis hijos",
+    "6 hijos"
+   ],
+   "mostrar": "Seis"
+  },
+  {
+   "id": "1CR08-F11",
+   "dif": "facil",
+   "ref": "1 Cr 8:40",
+   "pregunta": "¿En qué eran diestros los hijos de Ulam?",
+   "explicacion": "El texto los llama «flecheros diestros».",
+   "verificar": [
+    {
+     "ref": "8:40",
+     "contiene": [
+      "los hijos de Ulam hombres valientes y vigorosos, flecheros diestros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En tirar con el arco",
+    "En tirar con la honda",
+    "En montar a caballo",
+    "En manejar la lanza"
+   ]
+  },
+  {
+   "id": "1CR08-F12",
+   "dif": "facil",
+   "ref": "1 Cr 8:40",
+   "pregunta": "¿A qué linaje pertenecían los hijos de Ulam?",
+   "explicacion": "Eran hombres valientes y vigorosos.",
+   "verificar": [
+    {
+     "ref": "8:40",
+     "contiene": [
+      "Todos éstos fueron de los hijos de Benjamín"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Al de Benjamín",
+    "Al de Judá",
+    "Al de Efraín",
+    "Al de Leví"
+   ]
+  },
+  {
+   "id": "1CR08-D01",
+   "dif": "dificil",
+   "ref": "1 Cr 8:2",
+   "pregunta": "¿Quién fue el quinto hijo de Benjamín?",
+   "explicacion": "Es el último de la lista.",
+   "verificar": [
+    {
+     "ref": "8:2",
+     "contiene": [
+      "Noha el cuarto, y Rafa el quinto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Rafa",
+    "Asbel",
+    "Noha",
+    "Ahara"
+   ]
+  },
+  {
+   "id": "1CR08-D02",
+   "dif": "dificil",
+   "ref": "1 Cr 8:6",
+   "pregunta": "¿En qué lugar habitaron los hijos de Aod antes de ser transportados?",
+   "explicacion": "Allí vivían como jefes de casas paternas.",
+   "verificar": [
+    {
+     "ref": "8:6",
+     "contiene": [
+      "los jefes de casas paternas que habitaron en Geba"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Geba",
+    "Ajalón",
+    "Ono",
+    "Gabaón"
+   ]
+  },
+  {
+   "id": "1CR08-D03",
+   "dif": "dificil",
+   "ref": "1 Cr 8:7",
+   "pregunta": "¿Quién transportó a los hijos de Aod?",
+   "explicacion": "Después engendró a Uza y a Ahiud.",
+   "verificar": [
+    {
+     "ref": "8:7",
+     "contiene": [
+      "Naamán, Ahías y Gera; éste los transportó"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Gera",
+    "Sasac",
+    "Elpaal",
+    "Simei"
+   ]
+  },
+  {
+   "id": "1CR08-D04",
+   "dif": "dificil",
+   "ref": "1 Cr 8:8",
+   "pregunta": "¿A qué mujeres suyas dejó Saharaim?",
+   "explicacion": "Después tuvo hijos de otra mujer.",
+   "verificar": [
+    {
+     "ref": "8:8",
+     "contiene": [
+      "después que dejó a Husim y a Baara que eran sus mujeres"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Husim y Baara",
+    "Maaca y Ana",
+    "Ada y Zila",
+    "Seera y Bilha"
+   ]
+  },
+  {
+   "id": "1CR08-D05",
+   "dif": "dificil",
+   "ref": "1 Cr 8:9",
+   "pregunta": "¿Qué mujer de Saharaim fue la madre de Jobab, Sibia, Mesa y Malcam?",
+   "explicacion": "También le dio a Jeúz, Saquías y Mirma.",
+   "verificar": [
+    {
+     "ref": "8:9",
+     "contiene": [
+      "Engendró, pues, de Hodes su mujer a Jobab, Sibia, Mesa, Malcam"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "hodes"
+   ],
+   "mostrar": "Hodes"
+  },
+  {
+   "id": "1CR08-D06",
+   "dif": "dificil",
+   "ref": "1 Cr 8:13",
+   "pregunta": "¿De qué lugar eran los moradores cuyas familias tenían por jefes a Bería y Sema?",
+   "explicacion": "Bería y Sema se nombran tras los hijos de Elpaal.",
+   "verificar": [
+    {
+     "ref": "8:13",
+     "contiene": [
+      "jefes de las familias de los moradores de Ajalón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ajalon",
+    "de ajalon"
+   ],
+   "mostrar": "Ajalón"
+  },
+  {
+   "id": "1CR08-D07",
+   "dif": "dificil",
+   "ref": "1 Cr 8:29",
+   "pregunta": "¿Cómo se llamaba la mujer de Abigabaón?",
+   "explicacion": "Vivían en Gabaón.",
+   "verificar": [
+    {
+     "ref": "8:29",
+     "contiene": [
+      "habitaron Abigabaón, la mujer del cual se llamó Maaca"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "maaca"
+   ],
+   "mostrar": "Maaca"
+  },
+  {
+   "id": "1CR08-D08",
+   "dif": "dificil",
+   "ref": "1 Cr 8:30",
+   "pregunta": "¿Quién fue el primogénito de Abigabaón?",
+   "explicacion": "Encabeza la lista de sus hijos.",
+   "verificar": [
+    {
+     "ref": "8:30",
+     "contiene": [
+      "y su hijo primogénito Abdón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Abdón",
+    "Zequer",
+    "Gedor",
+    "Nadab"
+   ]
+  },
+  {
+   "id": "1CR08-D09",
+   "dif": "dificil",
+   "ref": "1 Cr 8:33",
+   "pregunta": "¿Cómo se llamaba el abuelo de Saúl?",
+   "explicacion": "La lista une tres generaciones seguidas.",
+   "verificar": [
+    {
+     "ref": "8:33",
+     "contiene": [
+      "Ner engendró a Cis, Cis engendró a Saúl"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ner",
+    "Micaía",
+    "Azel",
+    "Jeroham"
+   ]
+  },
+  {
+   "id": "1CR08-D10",
+   "dif": "dificil",
+   "ref": "1 Cr 8:34",
+   "pregunta": "¿A quién engendró Merib-baal?",
+   "explicacion": "Este tuvo después cuatro hijos.",
+   "verificar": [
+    {
+     "ref": "8:34",
+     "contiene": [
+      "Merib-baal engendró a Micaía"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Micaía",
+    "Mosa",
+    "Bina",
+    "Elasa"
+   ]
+  },
+  {
+   "id": "1CR08-D11",
+   "dif": "dificil",
+   "ref": "1 Cr 8:39",
+   "pregunta": "¿Quién fue el primogénito de Esec?",
+   "explicacion": "Esec era hermano de Azel.",
+   "verificar": [
+    {
+     "ref": "8:39",
+     "contiene": [
+      "los hijos de Esec su hermano: Ulam su primogénito"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ulam",
+    "Jehús",
+    "Elifelet",
+    "Bocru"
+   ]
+  },
+  {
+   "id": "1CR08-D12",
+   "dif": "dificil",
+   "ref": "1 Cr 8:40",
+   "pregunta": "¿Cuántos hijos y nietos tuvieron los hijos de Ulam?",
+   "explicacion": "Fue una familia numerosa.",
+   "verificar": [
+    {
+     "ref": "8:40",
+     "contiene": [
+      "los cuales tuvieron muchos hijos y nietos, ciento cincuenta"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ciento cincuenta",
+    "Ciento veinte",
+    "Doscientos diez",
+    "Trescientos"
+   ]
+  }
+ ]
+}

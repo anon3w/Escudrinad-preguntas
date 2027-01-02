@@ -1,0 +1,949 @@
+{
+ "libro": "1 Crónicas",
+ "nivel": "1 Crónicas 11",
+ "titulo": "David y sus valientes",
+ "capitulos": [
+  11
+ ],
+ "preguntas": [
+  {
+   "id": "1CR11-F01",
+   "dif": "facil",
+   "ref": "1 Cr 11:1",
+   "pregunta": "¿En qué lugar se juntó todo Israel a David para reconocerlo como rey?",
+   "explicacion": "Allí mismo fue ungido.",
+   "verificar": [
+    {
+     "ref": "11:1",
+     "contiene": [
+      "todo Israel se juntó a David en Hebrón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "hebron",
+    "en hebron"
+   ],
+   "mostrar": "Hebrón"
+  },
+  {
+   "id": "1CR11-F02",
+   "dif": "facil",
+   "ref": "1 Cr 11:1",
+   "pregunta": "¿Qué dijo el pueblo de Israel que era para David al juntarse con él?",
+   "explicacion": "Con esas palabras se presentaron ante él.",
+   "verificar": [
+    {
+     "ref": "11:1",
+     "contiene": [
+      "nosotros somos tu hueso y tu carne"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su hueso y su carne",
+    "Su escudo y su espada",
+    "Su heredad y su gloria",
+    "Su siervo y su guarda"
+   ]
+  },
+  {
+   "id": "1CR11-F03",
+   "dif": "facil",
+   "ref": "1 Cr 11:2",
+   "pregunta": "¿Qué haría David con el pueblo de Israel, según le había dicho Jehová?",
+   "explicacion": "Los israelitas se lo recordaron a David.",
+   "verificar": [
+    {
+     "ref": "11:2",
+     "contiene": [
+      "Tú apacentarás a mi pueblo Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Apacentarlo",
+    "Contarlo",
+    "Castigarlo",
+    "Repartirlo"
+   ]
+  },
+  {
+   "id": "1CR11-F04",
+   "dif": "facil",
+   "ref": "1 Cr 11:3",
+   "pregunta": "¿Con quiénes hizo David pacto delante de Jehová cuando fue ungido rey?",
+   "explicacion": "Después lo ungieron por rey.",
+   "verificar": [
+    {
+     "ref": "11:3",
+     "contiene": [
+      "vinieron todos los ancianos de Israel",
+      "David hizo con ellos pacto delante de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con los ancianos de Israel",
+    "Con los sacerdotes de Nob",
+    "Con los jefes filisteos",
+    "Con los hijos de Saúl"
+   ]
+  },
+  {
+   "id": "1CR11-F05",
+   "dif": "facil",
+   "ref": "1 Cr 11:3",
+   "pregunta": "¿Por medio de quién había dado Jehová la palabra de que David sería rey?",
+   "explicacion": "La unción se hizo conforme a esa palabra.",
+   "verificar": [
+    {
+     "ref": "11:3",
+     "contiene": [
+      "conforme a la palabra de Jehová por medio de Samuel"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "samuel",
+    "de samuel",
+    "por medio de samuel",
+    "el profeta samuel"
+   ],
+   "mostrar": "Samuel"
+  },
+  {
+   "id": "1CR11-F06",
+   "dif": "facil",
+   "ref": "1 Cr 11:4",
+   "pregunta": "¿Quiénes habitaban en Jerusalén cuando David fue allí con todo Israel?",
+   "explicacion": "Se opusieron a su entrada.",
+   "verificar": [
+    {
+     "ref": "11:4",
+     "contiene": [
+      "los jebuseos habitaban en aquella tierra"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jebuseos",
+    "los jebuseos"
+   ],
+   "mostrar": "Los jebuseos"
+  },
+  {
+   "id": "1CR11-F07",
+   "dif": "facil",
+   "ref": "1 Cr 11:5",
+   "pregunta": "¿Qué dijeron a David los moradores de Jerusalén cuando llegó?",
+   "explicacion": "David tomó de todos modos la fortaleza.",
+   "verificar": [
+    {
+     "ref": "11:5",
+     "contiene": [
+      "dijeron a David: No entrarás acá"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "«No entrarás acá»",
+    "«Paz sea contigo»",
+    "«Danos tres días»",
+    "«Seremos tus siervos»"
+   ]
+  },
+  {
+   "id": "1CR11-F08",
+   "dif": "facil",
+   "ref": "1 Cr 11:5",
+   "pregunta": "¿Cómo se llamaba la fortaleza que tomó David?",
+   "explicacion": "Después habitó en ella.",
+   "verificar": [
+    {
+     "ref": "11:5",
+     "contiene": [
+      "David tomó la fortaleza de Sion"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sion",
+    "de sion",
+    "fortaleza de sion",
+    "la fortaleza de sion",
+    "ciudad de david",
+    "la ciudad de david"
+   ],
+   "mostrar": "Sion"
+  },
+  {
+   "id": "1CR11-F09",
+   "dif": "facil",
+   "ref": "1 Cr 11:6",
+   "pregunta": "¿Quién subió el primero contra los moradores de Jerusalén?",
+   "explicacion": "David había hablado de premiar al primero que los derrotara.",
+   "verificar": [
+    {
+     "ref": "11:6",
+     "contiene": [
+      "Entonces Joab hijo de Sarvia subió el primero"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "joab",
+    "joab hijo de sarvia"
+   ],
+   "mostrar": "Joab"
+  },
+  {
+   "id": "1CR11-F10",
+   "dif": "facil",
+   "ref": "1 Cr 11:7",
+   "pregunta": "¿Qué nombre recibió la fortaleza porque el rey habitó en ella?",
+   "explicacion": "El nombre viene de quien vivía allí.",
+   "verificar": [
+    {
+     "ref": "11:7",
+     "contiene": [
+      "por esto la llamaron la Ciudad de David"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La Ciudad de David",
+    "La Ciudad del Gran Rey",
+    "La Casa del Bosque",
+    "La Torre de los Valientes"
+   ]
+  },
+  {
+   "id": "1CR11-F11",
+   "dif": "facil",
+   "ref": "1 Cr 11:11",
+   "pregunta": "¿Contra cuántos blandió Jasobeam su lanza una vez?",
+   "explicacion": "A todos ellos los mató.",
+   "verificar": [
+    {
+     "ref": "11:11",
+     "contiene": [
+      "blandió su lanza una vez contra trescientos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "trescientos",
+    "300",
+    "contra trescientos",
+    "contra 300",
+    "trescientos hombres",
+    "300 hombres"
+   ],
+   "mostrar": "Trescientos"
+  },
+  {
+   "id": "1CR11-F12",
+   "dif": "facil",
+   "ref": "1 Cr 11:13",
+   "pregunta": "¿De qué estaba llena la parcela de tierra junto a la que el pueblo huyó de los filisteos?",
+   "explicacion": "David estaba allí con uno de sus valientes.",
+   "verificar": [
+    {
+     "ref": "11:13",
+     "contiene": [
+      "una parcela de tierra llena de cebada"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cebada",
+    "de cebada"
+   ],
+   "mostrar": "De cebada"
+  },
+  {
+   "id": "1CR11-F13",
+   "dif": "facil",
+   "ref": "1 Cr 11:15",
+   "pregunta": "¿A qué cueva descendieron algunos de los treinta principales para ver a David?",
+   "explicacion": "Los filisteos tenían cerca su campamento.",
+   "verificar": [
+    {
+     "ref": "11:15",
+     "contiene": [
+      "descendieron a la peña a David, a la cueva de Adulam"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "adulam",
+    "de adulam",
+    "a la de adulam",
+    "cueva de adulam",
+    "la cueva de adulam",
+    "a la cueva de adulam"
+   ],
+   "mostrar": "Adulam"
+  },
+  {
+   "id": "1CR11-F14",
+   "dif": "facil",
+   "ref": "1 Cr 11:17",
+   "pregunta": "¿De dónde era el pozo del que David deseó beber agua?",
+   "explicacion": "Sus valientes se la trajeron.",
+   "verificar": [
+    {
+     "ref": "11:17",
+     "contiene": [
+      "beber de las aguas del pozo de Belén"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "belen",
+    "de belen"
+   ],
+   "mostrar": "De Belén"
+  },
+  {
+   "id": "1CR11-F15",
+   "dif": "facil",
+   "ref": "1 Cr 11:18",
+   "pregunta": "¿Cuántos hombres rompieron por el campamento filisteo para traerle agua a David?",
+   "explicacion": "Sacaron el agua y se la llevaron.",
+   "verificar": [
+    {
+     "ref": "11:18",
+     "contiene": [
+      "aquellos tres rompieron por el campamento de los filisteos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tres",
+    "3",
+    "tres hombres",
+    "tres valientes",
+    "3 hombres",
+    "3 valientes"
+   ],
+   "mostrar": "Tres"
+  },
+  {
+   "id": "1CR11-F16",
+   "dif": "facil",
+   "ref": "1 Cr 11:18",
+   "pregunta": "¿Qué hizo David con el agua que le trajeron sus valientes?",
+   "explicacion": "Sabía el peligro que habían corrido.",
+   "verificar": [
+    {
+     "ref": "11:18",
+     "contiene": [
+      "no la quiso beber, sino que la derramó para Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La derramó para Jehová",
+    "La repartió entre ellos",
+    "La guardó en un vaso",
+    "La dio a los heridos"
+   ]
+  },
+  {
+   "id": "1CR11-F17",
+   "dif": "facil",
+   "ref": "1 Cr 11:20",
+   "pregunta": "¿Qué parentesco tenía Abisai con Joab?",
+   "explicacion": "Abisai era jefe de los treinta.",
+   "verificar": [
+    {
+     "ref": "11:20",
+     "contiene": [
+      "Abisai, hermano de Joab"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Era su hermano",
+    "Era su hijo",
+    "Era su padre",
+    "Era su suegro"
+   ]
+  },
+  {
+   "id": "1CR11-F18",
+   "dif": "facil",
+   "ref": "1 Cr 11:22",
+   "pregunta": "¿En qué tiempo mató Benaía a un león en medio de un foso?",
+   "explicacion": "Tuvo que descender para hacerlo.",
+   "verificar": [
+    {
+     "ref": "11:22",
+     "contiene": [
+      "mató a un león en medio de un foso, en tiempo de nieve"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "de nieve",
+    "nieve",
+    "en tiempo de nieve",
+    "tiempo de nieve",
+    "la nieve"
+   ],
+   "mostrar": "En tiempo de nieve"
+  },
+  {
+   "id": "1CR11-F19",
+   "dif": "facil",
+   "ref": "1 Cr 11:23",
+   "pregunta": "¿Con qué mató Benaía al egipcio de gran estatura?",
+   "explicacion": "Se la arrebató de la mano.",
+   "verificar": [
+    {
+     "ref": "11:23",
+     "contiene": [
+      "arrebató al egipcio la lanza de la mano, y lo mató con su misma lanza"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con la lanza del propio egipcio",
+    "Con una piedra y una honda",
+    "Con la espada de David",
+    "Con un arco y una saeta"
+   ]
+  },
+  {
+   "id": "1CR11-F20",
+   "dif": "facil",
+   "ref": "1 Cr 11:25",
+   "pregunta": "¿Dónde puso David a Benaía hijo de Joiada?",
+   "explicacion": "Era el más distinguido de los treinta.",
+   "verificar": [
+    {
+     "ref": "11:25",
+     "contiene": [
+      "A éste puso David en su guardia personal"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En su guardia personal",
+    "En el gobierno de Hebrón",
+    "En la puerta de la ciudad",
+    "En el cuidado del tesoro"
+   ]
+  },
+  {
+   "id": "1CR11-F21",
+   "dif": "facil",
+   "ref": "1 Cr 11:41",
+   "pregunta": "¿Qué valiente de David era heteo?",
+   "explicacion": "Está en la lista de los valientes de los ejércitos.",
+   "verificar": [
+    {
+     "ref": "11:41",
+     "contiene": [
+      "Urías heteo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "urias",
+    "urias heteo",
+    "urias el heteo"
+   ],
+   "mostrar": "Urías"
+  },
+  {
+   "id": "1CR11-D01",
+   "dif": "dificil",
+   "ref": "1 Cr 11:2",
+   "pregunta": "¿Qué hacía David mientras Saúl reinaba, según le recordó Israel?",
+   "explicacion": "También volvía a traer al pueblo.",
+   "verificar": [
+    {
+     "ref": "11:2",
+     "contiene": [
+      "mientras Saúl reinaba, tú eras quien sacaba a la guerra a Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sacaba a la guerra a Israel",
+    "Juzgaba los pleitos del pueblo",
+    "Guardaba los tesoros del rey",
+    "Enseñaba la ley a los ancianos"
+   ]
+  },
+  {
+   "id": "1CR11-D02",
+   "dif": "dificil",
+   "ref": "1 Cr 11:2",
+   "pregunta": "¿Qué sería David sobre Israel, según las palabras de Jehová que le recordó el pueblo?",
+   "explicacion": "Lo dijeron al juntarse con él.",
+   "verificar": [
+    {
+     "ref": "11:2",
+     "contiene": [
+      "tú serás príncipe sobre Israel mi pueblo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Príncipe",
+    "Profeta",
+    "Sacerdote",
+    "Juez"
+   ]
+  },
+  {
+   "id": "1CR11-D03",
+   "dif": "dificil",
+   "ref": "1 Cr 11:6",
+   "pregunta": "¿Qué ofreció David al primero que derrotara a los moradores de Jerusalén?",
+   "explicacion": "Lo anunció a los suyos.",
+   "verificar": [
+    {
+     "ref": "11:6",
+     "contiene": [
+      "El que primero derrote a los jebuseos será cabeza y jefe"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ser cabeza y jefe",
+    "Casarse con su hija",
+    "Recibir una heredad",
+    "Quedar libre de tributo"
+   ]
+  },
+  {
+   "id": "1CR11-D04",
+   "dif": "dificil",
+   "ref": "1 Cr 11:6",
+   "pregunta": "¿De quién era hijo Joab?",
+   "explicacion": "Joab destacó en la toma de la ciudad.",
+   "verificar": [
+    {
+     "ref": "11:6",
+     "contiene": [
+      "Joab hijo de Sarvia"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sarvia",
+    "de sarvia"
+   ],
+   "mostrar": "De Sarvia"
+  },
+  {
+   "id": "1CR11-D05",
+   "dif": "dificil",
+   "ref": "1 Cr 11:8",
+   "pregunta": "¿Desde qué lugar edificó David la ciudad alrededor, hasta el muro?",
+   "explicacion": "Ya habitaba en la fortaleza.",
+   "verificar": [
+    {
+     "ref": "11:8",
+     "contiene": [
+      "edificó la ciudad alrededor, desde Milo hasta el muro"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "milo",
+    "desde milo"
+   ],
+   "mostrar": "Desde Milo"
+  },
+  {
+   "id": "1CR11-D06",
+   "dif": "dificil",
+   "ref": "1 Cr 11:8",
+   "pregunta": "¿Qué hizo Joab mientras David edificaba la ciudad alrededor?",
+   "explicacion": "La obra se repartió entre ambos.",
+   "verificar": [
+    {
+     "ref": "11:8",
+     "contiene": [
+      "Joab reparó el resto de la ciudad"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Reparó el resto de la ciudad",
+    "Guardó las puertas de la ciudad",
+    "Contó a los moradores",
+    "Peleó contra los filisteos"
+   ]
+  },
+  {
+   "id": "1CR11-D07",
+   "dif": "dificil",
+   "ref": "1 Cr 11:12",
+   "pregunta": "¿Qué ahohíta hijo de Dodo era uno de los tres valientes?",
+   "explicacion": "Se le nombra después de Jasobeam.",
+   "verificar": [
+    {
+     "ref": "11:12",
+     "contiene": [
+      "Eleazar hijo de Dodo, ahohíta, el cual era de los tres valientes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Eleazar",
+    "Elhanan",
+    "Abisai",
+    "Asael"
+   ]
+  },
+  {
+   "id": "1CR11-D08",
+   "dif": "dificil",
+   "ref": "1 Cr 11:13",
+   "pregunta": "¿En qué lugar estaba David cuando el pueblo huyó de los filisteos junto a una parcela sembrada?",
+   "explicacion": "Uno de los tres valientes estaba con él.",
+   "verificar": [
+    {
+     "ref": "11:13",
+     "contiene": [
+      "Este estuvo con David en Pasdamim"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Pasdamim",
+    "Gilgal",
+    "Micmas",
+    "Keila"
+   ]
+  },
+  {
+   "id": "1CR11-D09",
+   "dif": "dificil",
+   "ref": "1 Cr 11:14",
+   "pregunta": "¿Qué hicieron David y uno de sus valientes en una parcela sembrada cuando el pueblo huía de los filisteos?",
+   "explicacion": "Jehová les dio una gran victoria.",
+   "verificar": [
+    {
+     "ref": "11:14",
+     "contiene": [
+      "se pusieron ellos en medio de la parcela y la defendieron"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se pusieron en medio y la defendieron",
+    "Le prendieron fuego y se fueron",
+    "Se escondieron hasta la noche",
+    "Recogieron el grano para el ejército"
+   ]
+  },
+  {
+   "id": "1CR11-D10",
+   "dif": "dificil",
+   "ref": "1 Cr 11:15",
+   "pregunta": "¿En qué valle tenían los filisteos su campamento cuando unos valientes descendieron a David?",
+   "explicacion": "David estaba entonces en una cueva.",
+   "verificar": [
+    {
+     "ref": "11:15",
+     "contiene": [
+      "estando el campamento de los filisteos en el valle de Refaim"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "refaim",
+    "de refaim",
+    "en refaim",
+    "valle de refaim",
+    "el valle de refaim",
+    "en el valle de refaim"
+   ],
+   "mostrar": "Refaim"
+  },
+  {
+   "id": "1CR11-D11",
+   "dif": "dificil",
+   "ref": "1 Cr 11:16",
+   "pregunta": "¿Qué tenían los filisteos en la ciudad de cuyo pozo deseó beber David?",
+   "explicacion": "David estaba entonces en la fortaleza.",
+   "verificar": [
+    {
+     "ref": "11:16",
+     "contiene": [
+      "había entonces guarnición de los filisteos en Belén"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Una guarnición",
+    "Un templo",
+    "Un mercado",
+    "Una cárcel"
+   ]
+  },
+  {
+   "id": "1CR11-D12",
+   "dif": "dificil",
+   "ref": "1 Cr 11:17",
+   "pregunta": "¿En qué lugar estaba el pozo cuya agua deseaba David?",
+   "explicacion": "David expresó su deseo en voz alta.",
+   "verificar": [
+    {
+     "ref": "11:17",
+     "contiene": [
+      "del pozo de Belén, que está a la puerta"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A la puerta",
+    "En la plaza",
+    "Al pie de la peña",
+    "En medio del valle"
+   ]
+  },
+  {
+   "id": "1CR11-D13",
+   "dif": "dificil",
+   "ref": "1 Cr 11:19",
+   "pregunta": "Para David, ¿qué habría sido beber el agua que le trajeron del pozo?",
+   "explicacion": "La habían traído con peligro de sus vidas.",
+   "verificar": [
+    {
+     "ref": "11:19",
+     "contiene": [
+      "Había yo de beber la sangre y la vida de estos varones"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Beber la sangre y la vida de ellos",
+    "Beber el vino de los filisteos",
+    "Beber las lágrimas de su pueblo",
+    "Beber la copa de su victoria"
+   ]
+  },
+  {
+   "id": "1CR11-D14",
+   "dif": "dificil",
+   "ref": "1 Cr 11:21",
+   "pregunta": "¿Qué se dice de Abisai en comparación con los tres primeros?",
+   "explicacion": "Aun así fue el más ilustre de los treinta.",
+   "verificar": [
+    {
+     "ref": "11:21",
+     "contiene": [
+      "fue el jefe de ellos, pero no igualó a los tres primeros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que no los igualó",
+    "Que los superó",
+    "Que los instruyó",
+    "Que los reemplazó"
+   ]
+  },
+  {
+   "id": "1CR11-D15",
+   "dif": "dificil",
+   "ref": "1 Cr 11:22",
+   "pregunta": "¿De dónde era el varón valiente de quien descendía Benaía hijo de Joiada?",
+   "explicacion": "Era hombre de grandes hechos.",
+   "verificar": [
+    {
+     "ref": "11:22",
+     "contiene": [
+      "hijo de un varón valiente de Cabseel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cabseel",
+    "Tecoa",
+    "Anatot",
+    "Gedor"
+   ]
+  },
+  {
+   "id": "1CR11-D16",
+   "dif": "dificil",
+   "ref": "1 Cr 11:22",
+   "pregunta": "¿Cuántos leones de Moab venció Benaía?",
+   "explicacion": "Además mató a otro león.",
+   "verificar": [
+    {
+     "ref": "11:22",
+     "contiene": [
+      "él venció a los dos leones de Moab"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "dos",
+    "2",
+    "a dos",
+    "dos leones",
+    "2 leones"
+   ],
+   "mostrar": "Dos"
+  },
+  {
+   "id": "1CR11-D17",
+   "dif": "dificil",
+   "ref": "1 Cr 11:23",
+   "pregunta": "¿Qué estatura tenía el egipcio al que venció Benaía?",
+   "explicacion": "Iba armado con una lanza.",
+   "verificar": [
+    {
+     "ref": "11:23",
+     "contiene": [
+      "un egipcio, hombre de cinco codos de estatura"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cinco codos",
+    "Cuatro codos",
+    "Seis codos",
+    "Siete codos"
+   ]
+  },
+  {
+   "id": "1CR11-D18",
+   "dif": "dificil",
+   "ref": "1 Cr 11:23",
+   "pregunta": "¿Qué llevaba Benaía cuando descendió contra el egipcio?",
+   "explicacion": "El egipcio traía una lanza.",
+   "verificar": [
+    {
+     "ref": "11:23",
+     "contiene": [
+      "mas él descendió con un báculo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un báculo",
+    "Una honda",
+    "Una espada",
+    "Un arco"
+   ]
+  },
+  {
+   "id": "1CR11-D19",
+   "dif": "dificil",
+   "ref": "1 Cr 11:23",
+   "pregunta": "¿Con qué se compara la lanza del egipcio que se enfrentó a Benaía?",
+   "explicacion": "Da idea de su tamaño.",
+   "verificar": [
+    {
+     "ref": "11:23",
+     "contiene": [
+      "traía una lanza como un rodillo de tejedor"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con un rodillo de tejedor",
+    "Con un cedro del Líbano",
+    "Con una columna de bronce",
+    "Con un mástil de nave"
+   ]
+  },
+  {
+   "id": "1CR11-D20",
+   "dif": "dificil",
+   "ref": "1 Cr 11:39",
+   "pregunta": "¿De quién era escudero Naharai beerotita?",
+   "explicacion": "Naharai figura en la lista de los valientes.",
+   "verificar": [
+    {
+     "ref": "11:39",
+     "contiene": [
+      "Naharai beerotita, escudero de Joab"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Joab",
+    "De David",
+    "De Abisai",
+    "De Benaía"
+   ]
+  },
+  {
+   "id": "1CR11-D21",
+   "dif": "dificil",
+   "ref": "1 Cr 11:42",
+   "pregunta": "¿Cuántos estaban con Adina, príncipe de los rubenitas?",
+   "explicacion": "Adina era hijo de Siza.",
+   "verificar": [
+    {
+     "ref": "11:42",
+     "contiene": [
+      "príncipe de los rubenitas, y con él treinta"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "treinta",
+    "30",
+    "treinta hombres",
+    "30 hombres"
+   ],
+   "mostrar": "Treinta"
+  }
+ ]
+}

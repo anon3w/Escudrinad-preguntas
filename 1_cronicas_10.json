@@ -1,0 +1,601 @@
+{
+ "libro": "1 Crónicas",
+ "nivel": "1 Crónicas 10",
+ "titulo": "La última batalla de Saúl",
+ "capitulos": [
+  10
+ ],
+ "preguntas": [
+  {
+   "id": "1CR10-F01",
+   "dif": "facil",
+   "ref": "1 Cr 10:1",
+   "pregunta": "¿Qué hicieron los israelitas delante de los filisteos en la última batalla de Saúl?",
+   "explicacion": "Cayeron heridos en un monte.",
+   "verificar": [
+    {
+     "ref": "10:1",
+     "contiene": [
+      "huyeron delante de ellos los israelitas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Huyeron",
+    "Pidieron la paz",
+    "Se escondieron en cuevas",
+    "Entregaron sus armas"
+   ]
+  },
+  {
+   "id": "1CR10-F02",
+   "dif": "facil",
+   "ref": "1 Cr 10:1",
+   "pregunta": "¿En qué monte cayeron heridos los israelitas al pelear contra los filisteos?",
+   "explicacion": "Allí fueron hallados también Saúl y sus hijos.",
+   "verificar": [
+    {
+     "ref": "10:1",
+     "contiene": [
+      "cayeron heridos en el monte de Gilboa"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "gilboa",
+    "en gilboa",
+    "monte de gilboa",
+    "el monte de gilboa",
+    "en el monte de gilboa",
+    "monte gilboa",
+    "el monte gilboa",
+    "en el monte gilboa"
+   ],
+   "mostrar": "Gilboa"
+  },
+  {
+   "id": "1CR10-F03",
+   "dif": "facil",
+   "ref": "1 Cr 10:6",
+   "pregunta": "¿Cuántos hijos de Saúl murieron en su última batalla?",
+   "explicacion": "Los filisteos habían seguido a Saúl y a sus hijos.",
+   "verificar": [
+    {
+     "ref": "10:6",
+     "contiene": [
+      "Así murieron Saúl y sus tres hijos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tres",
+    "3",
+    "tres hijos",
+    "3 hijos"
+   ],
+   "mostrar": "Tres"
+  },
+  {
+   "id": "1CR10-F04",
+   "dif": "facil",
+   "ref": "1 Cr 10:4",
+   "pregunta": "¿Por qué no quiso el escudero de Saúl hacer lo que este le pidió?",
+   "explicacion": "Saúl le había pedido que sacara su espada.",
+   "verificar": [
+    {
+     "ref": "10:4",
+     "contiene": [
+      "su escudero no quiso, porque tenía mucho miedo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque tenía mucho miedo",
+    "Porque estaba herido",
+    "Porque había perdido la espada",
+    "Porque lo prohibía la ley"
+   ]
+  },
+  {
+   "id": "1CR10-F05",
+   "dif": "facil",
+   "ref": "1 Cr 10:7",
+   "pregunta": "¿Qué hicieron los filisteos con las ciudades que dejaron los israelitas?",
+   "explicacion": "Sus moradores habían huido.",
+   "verificar": [
+    {
+     "ref": "10:7",
+     "contiene": [
+      "vinieron los filisteos y habitaron en ellas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Habitaron en ellas",
+    "Las quemaron",
+    "Las derribaron",
+    "Las vendieron"
+   ]
+  },
+  {
+   "id": "1CR10-F06",
+   "dif": "facil",
+   "ref": "1 Cr 10:8",
+   "pregunta": "¿Qué fueron a hacer los filisteos al día siguiente de la muerte de Saúl?",
+   "explicacion": "Entonces hallaron a Saúl y a sus hijos.",
+   "verificar": [
+    {
+     "ref": "10:8",
+     "contiene": [
+      "al venir los filisteos a despojar a los muertos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Despojar a los muertos",
+    "Enterrar a los muertos",
+    "Perseguir a David",
+    "Repartir la tierra"
+   ]
+  },
+  {
+   "id": "1CR10-F07",
+   "dif": "facil",
+   "ref": "1 Cr 10:9",
+   "pregunta": "¿Qué hicieron los filisteos para dar las nuevas de lo ocurrido con Saúl?",
+   "explicacion": "La noticia recorrió toda su tierra.",
+   "verificar": [
+    {
+     "ref": "10:9",
+     "contiene": [
+      "enviaron mensajeros por toda la tierra de los filisteos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Enviaron mensajeros",
+    "Tocaron trompetas",
+    "Encendieron fuegos",
+    "Escribieron cartas"
+   ]
+  },
+  {
+   "id": "1CR10-F08",
+   "dif": "facil",
+   "ref": "1 Cr 10:10",
+   "pregunta": "¿En el templo de qué dios colgaron los filisteos la cabeza de Saúl?",
+   "explicacion": "Lo hicieron después de despojarlo.",
+   "verificar": [
+    {
+     "ref": "10:10",
+     "contiene": [
+      "colgaron la cabeza en el templo de Dagón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "dagon",
+    "de dagon",
+    "en el de dagon",
+    "templo de dagon",
+    "en el templo de dagon",
+    "el templo de dagon"
+   ],
+   "mostrar": "Dagón"
+  },
+  {
+   "id": "1CR10-F09",
+   "dif": "facil",
+   "ref": "1 Cr 10:11-12",
+   "pregunta": "¿De dónde eran los hombres que fueron a tomar el cuerpo de Saúl?",
+   "explicacion": "Llevaron el cuerpo a su propia tierra.",
+   "verificar": [
+    {
+     "ref": "10:11-12",
+     "contiene": [
+      "oyendo todos los de Jabes de Galaad",
+      "tomaron el cuerpo de Saúl"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Jabes de Galaad",
+    "De Hebrón",
+    "De Belén",
+    "De Gabaa de Benjamín"
+   ]
+  },
+  {
+   "id": "1CR10-F10",
+   "dif": "facil",
+   "ref": "1 Cr 10:12",
+   "pregunta": "¿Debajo de qué árbol fueron enterrados los huesos de Saúl?",
+   "explicacion": "Los enterraron quienes habían recogido los cuerpos.",
+   "verificar": [
+    {
+     "ref": "10:12",
+     "contiene": [
+      "enterraron sus huesos debajo de una encina"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "encina",
+    "una encina",
+    "la encina",
+    "de una encina",
+    "debajo de una encina",
+    "bajo una encina"
+   ],
+   "mostrar": "Una encina"
+  },
+  {
+   "id": "1CR10-F11",
+   "dif": "facil",
+   "ref": "1 Cr 10:12",
+   "pregunta": "¿Cuántos días ayunaron los que enterraron los huesos de Saúl?",
+   "explicacion": "El ayuno se menciona tras el entierro.",
+   "verificar": [
+    {
+     "ref": "10:12",
+     "contiene": [
+      "y ayunaron siete días"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "siete",
+    "7",
+    "siete dias",
+    "7 dias"
+   ],
+   "mostrar": "Siete días"
+  },
+  {
+   "id": "1CR10-F12",
+   "dif": "facil",
+   "ref": "1 Cr 10:13",
+   "pregunta": "¿Por qué murió Saúl, según el autor de Crónicas?",
+   "explicacion": "Prevaricó contra Jehová.",
+   "verificar": [
+    {
+     "ref": "10:13",
+     "contiene": [
+      "murió Saúl por su rebelión con que prevaricó contra Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por su rebelión contra Jehová",
+    "Por su envidia de David",
+    "Por su crueldad con el pueblo",
+    "Por su avaricia con el botín"
+   ]
+  },
+  {
+   "id": "1CR10-F13",
+   "dif": "facil",
+   "ref": "1 Cr 10:13",
+   "pregunta": "¿A quién consultó Saúl en vez de consultar a Jehová?",
+   "explicacion": "Es una de las causas que se dan de su muerte.",
+   "verificar": [
+    {
+     "ref": "10:13",
+     "contiene": [
+      "porque consultó a una adivina"
+     ]
+    },
+    {
+     "ref": "10:14",
+     "contiene": [
+      "y no consultó a Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A una adivina",
+    "A un falso profeta",
+    "A un intérprete de sueños",
+    "A un sacerdote filisteo"
+   ]
+  },
+  {
+   "id": "1CR10-F14",
+   "dif": "facil",
+   "ref": "1 Cr 10:14",
+   "pregunta": "¿A quién traspasó Jehová el reino de Saúl?",
+   "explicacion": "Ocurrió tras la muerte de Saúl.",
+   "verificar": [
+    {
+     "ref": "10:14",
+     "contiene": [
+      "traspasó el reino a David"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "david",
+    "a david"
+   ],
+   "mostrar": "A David"
+  },
+  {
+   "id": "1CR10-D01",
+   "dif": "dificil",
+   "ref": "1 Cr 10:3",
+   "pregunta": "¿Quiénes alcanzaron e hirieron a Saúl en la batalla?",
+   "explicacion": "La batalla arreciaba contra él.",
+   "verificar": [
+    {
+     "ref": "10:3",
+     "contiene": [
+      "le alcanzaron los flecheros, y fue herido por los flecheros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los flecheros",
+    "Los honderos",
+    "Los jinetes",
+    "Los lanceros"
+   ]
+  },
+  {
+   "id": "1CR10-D02",
+   "dif": "dificil",
+   "ref": "1 Cr 10:4",
+   "pregunta": "¿Qué temía Saúl que hicieran con él los enemigos si llegaban?",
+   "explicacion": "Así se lo dijo a su escudero.",
+   "verificar": [
+    {
+     "ref": "10:4",
+     "contiene": [
+      "no sea que vengan estos incircuncisos y hagan escarnio de mí"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que hicieran escarnio de él",
+    "Que lo llevaran cautivo",
+    "Que pidieran rescate por él",
+    "Que lo obligaran a servirles"
+   ]
+  },
+  {
+   "id": "1CR10-D03",
+   "dif": "dificil",
+   "ref": "1 Cr 10:4",
+   "pregunta": "¿Cómo llamó Saúl a los filisteos al hablar con su escudero?",
+   "explicacion": "Fue en medio de la batalla.",
+   "verificar": [
+    {
+     "ref": "10:4",
+     "contiene": [
+      "no sea que vengan estos incircuncisos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Incircuncisos",
+    "Idólatras",
+    "Extranjeros",
+    "Perros"
+   ]
+  },
+  {
+   "id": "1CR10-D04",
+   "dif": "dificil",
+   "ref": "1 Cr 10:6",
+   "pregunta": "¿Qué dice Crónicas que ocurrió con la casa de Saúl en aquella batalla?",
+   "explicacion": "También murieron sus hijos.",
+   "verificar": [
+    {
+     "ref": "10:6",
+     "contiene": [
+      "toda su casa murió juntamente con él"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Toda murió juntamente con él",
+    "Una parte huyó a Judá",
+    "Fue llevada cautiva",
+    "Se rindió a los filisteos"
+   ]
+  },
+  {
+   "id": "1CR10-D05",
+   "dif": "dificil",
+   "ref": "1 Cr 10:7",
+   "pregunta": "¿Dónde habitaban los israelitas que dejaron sus ciudades al saber que Saúl había muerto?",
+   "explicacion": "Vieron que los suyos habían huido.",
+   "verificar": [
+    {
+     "ref": "10:7",
+     "contiene": [
+      "todos los de Israel que habitaban en el valle",
+      "dejaron sus ciudades y huyeron"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el valle",
+    "En la costa",
+    "En el desierto",
+    "En los montes"
+   ]
+  },
+  {
+   "id": "1CR10-D06",
+   "dif": "dificil",
+   "ref": "1 Cr 10:9",
+   "pregunta": "¿A quiénes, además de al pueblo, quisieron los filisteos dar las nuevas sobre Saúl?",
+   "explicacion": "Ya habían tomado su cabeza y sus armas.",
+   "verificar": [
+    {
+     "ref": "10:9",
+     "contiene": [
+      "para dar las nuevas a sus ídolos y al pueblo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A sus ídolos",
+    "A sus reyes",
+    "A sus sacerdotes",
+    "A sus ancianos"
+   ]
+  },
+  {
+   "id": "1CR10-D07",
+   "dif": "dificil",
+   "ref": "1 Cr 10:10",
+   "pregunta": "¿Dónde pusieron los filisteos las armas de Saúl?",
+   "explicacion": "Se las habían quitado al despojarlo.",
+   "verificar": [
+    {
+     "ref": "10:10",
+     "contiene": [
+      "pusieron sus armas en el templo de sus dioses"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el templo de sus dioses",
+    "En la casa de su rey",
+    "En la puerta de su ciudad",
+    "En la tienda de su capitán"
+   ]
+  },
+  {
+   "id": "1CR10-D08",
+   "dif": "dificil",
+   "ref": "1 Cr 10:11-12",
+   "pregunta": "¿Qué movió a levantarse a los que fueron por el cuerpo de Saúl?",
+   "explicacion": "La noticia había llegado hasta ellos.",
+   "verificar": [
+    {
+     "ref": "10:11-12",
+     "contiene": [
+      "lo que los filisteos habían hecho de Saúl",
+      "se levantaron todos los hombres valientes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Oír lo que le hicieron los filisteos",
+    "Recibir una orden de David",
+    "Escuchar a un profeta",
+    "Ver llegar a su escudero"
+   ]
+  },
+  {
+   "id": "1CR10-D09",
+   "dif": "dificil",
+   "ref": "1 Cr 10:12",
+   "pregunta": "¿Qué hombres de su ciudad se levantaron para ir por el cuerpo de Saúl?",
+   "explicacion": "Después enterraron los huesos y ayunaron.",
+   "verificar": [
+    {
+     "ref": "10:12",
+     "contiene": [
+      "se levantaron todos los hombres valientes, y tomaron el cuerpo de Saúl"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Todos los valientes",
+    "Todos los ancianos",
+    "Todos los levitas",
+    "Todos los jueces"
+   ]
+  },
+  {
+   "id": "1CR10-D10",
+   "dif": "dificil",
+   "ref": "1 Cr 10:12",
+   "pregunta": "¿Qué otros cuerpos se llevaron los que recogieron el de Saúl?",
+   "explicacion": "Los trajeron todos al mismo lugar.",
+   "verificar": [
+    {
+     "ref": "10:12",
+     "contiene": [
+      "tomaron el cuerpo de Saúl y los cuerpos de sus hijos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los de sus hijos",
+    "Los de sus capitanes",
+    "Los de sus siervos",
+    "Los de sus flecheros"
+   ]
+  },
+  {
+   "id": "1CR10-D11",
+   "dif": "dificil",
+   "ref": "1 Cr 10:13",
+   "pregunta": "¿Qué no guardó Saúl, según la explicación de su muerte?",
+   "explicacion": "Por eso se dice que prevaricó.",
+   "verificar": [
+    {
+     "ref": "10:13",
+     "contiene": [
+      "contra la palabra de Jehová, la cual no guardó"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La palabra de Jehová",
+    "El pacto con los filisteos",
+    "La promesa hecha a sus hijos",
+    "El secreto de su escudero"
+   ]
+  },
+  {
+   "id": "1CR10-D12",
+   "dif": "dificil",
+   "ref": "1 Cr 10:14",
+   "pregunta": "¿Cómo se llamaba el padre de David?",
+   "explicacion": "Se le nombra al hablar del traspaso del reino.",
+   "verificar": [
+    {
+     "ref": "10:14",
+     "contiene": [
+      "David hijo de Isaí"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "isai"
+   ],
+   "mostrar": "Isaí"
+  }
+ ]
+}

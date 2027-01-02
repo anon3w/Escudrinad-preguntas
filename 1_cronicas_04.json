@@ -1,0 +1,719 @@
+{
+ "libro": "1 Crónicas",
+ "nivel": "1 Crónicas 4",
+ "titulo": "La oración de Jabes",
+ "capitulos": [
+  4
+ ],
+ "preguntas": [
+  {
+   "id": "1CR04-F01",
+   "dif": "facil",
+   "ref": "1 Cr 4:9",
+   "pregunta": "¿Entre quiénes destacó Jabes como más ilustre?",
+   "explicacion": "Es lo primero que se dice de él.",
+   "verificar": [
+    {
+     "ref": "4:9",
+     "contiene": [
+      "Jabes fue más ilustre que sus hermanos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Entre sus hermanos",
+    "Entre los capitanes",
+    "Entre los sacerdotes",
+    "Entre los escribas"
+   ]
+  },
+  {
+   "id": "1CR04-F02",
+   "dif": "facil",
+   "ref": "1 Cr 4:9",
+   "pregunta": "¿Por qué le puso su madre a Jabes ese nombre?",
+   "explicacion": "Ella misma explicó el nombre.",
+   "verificar": [
+    {
+     "ref": "4:9",
+     "contiene": [
+      "Por cuanto lo di a luz en dolor"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque lo dio a luz en dolor",
+    "Porque lo pidió en oración",
+    "Porque nació en tierra ajena",
+    "Porque nació en su vejez"
+   ]
+  },
+  {
+   "id": "1CR04-F03",
+   "dif": "facil",
+   "ref": "1 Cr 4:10",
+   "pregunta": "¿Qué pidió Jabes a Dios que le ensanchara?",
+   "explicacion": "Lo pidió junto con la bendición.",
+   "verificar": [
+    {
+     "ref": "4:10",
+     "contiene": [
+      "y ensancharas mi territorio"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "su territorio",
+    "territorio",
+    "el territorio"
+   ],
+   "mostrar": "Su territorio"
+  },
+  {
+   "id": "1CR04-F04",
+   "dif": "facil",
+   "ref": "1 Cr 4:10",
+   "pregunta": "¿Qué deseaba Jabes que estuviera con él?",
+   "explicacion": "Lo dijo en su oración al Dios de Israel.",
+   "verificar": [
+    {
+     "ref": "4:10",
+     "contiene": [
+      "si tu mano estuviera conmigo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La mano de Dios",
+    "El ángel de Dios",
+    "El arca de Dios",
+    "El profeta de Dios"
+   ]
+  },
+  {
+   "id": "1CR04-F05",
+   "dif": "facil",
+   "ref": "1 Cr 4:10",
+   "pregunta": "¿De qué pidió Jabes a Dios que lo librara?",
+   "explicacion": "No quería recibir daño.",
+   "verificar": [
+    {
+     "ref": "4:10",
+     "contiene": [
+      "y me libraras de mal"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "de mal",
+    "mal",
+    "del mal",
+    "el mal"
+   ],
+   "mostrar": "De mal"
+  },
+  {
+   "id": "1CR04-F06",
+   "dif": "facil",
+   "ref": "1 Cr 4:10",
+   "pregunta": "¿Qué hizo Dios ante la petición de Jabes?",
+   "explicacion": "La petición incluía varias cosas.",
+   "verificar": [
+    {
+     "ref": "4:10",
+     "contiene": [
+      "Y le otorgó Dios lo que pidió"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Le otorgó lo que pidió",
+    "Le mandó esperar un año",
+    "Le pidió un sacrificio",
+    "Le envió un profeta"
+   ]
+  },
+  {
+   "id": "1CR04-F07",
+   "dif": "facil",
+   "ref": "1 Cr 4:18",
+   "pregunta": "¿De quién era hija Bitia?",
+   "explicacion": "Mered se casó con ella.",
+   "verificar": [
+    {
+     "ref": "4:18",
+     "contiene": [
+      "Bitia hija de Faraón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "faraon",
+    "de faraon",
+    "del faraon",
+    "el faraon"
+   ],
+   "mostrar": "De Faraón"
+  },
+  {
+   "id": "1CR04-F08",
+   "dif": "facil",
+   "ref": "1 Cr 4:21",
+   "pregunta": "¿Qué trabajaban las familias de Bet-asbea, descendientes de Sela?",
+   "explicacion": "Sela era hijo de Judá.",
+   "verificar": [
+    {
+     "ref": "4:21",
+     "contiene": [
+      "las familias de los que trabajan lino en Bet-asbea"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "lino",
+    "el lino"
+   ],
+   "mostrar": "Lino"
+  },
+  {
+   "id": "1CR04-F09",
+   "dif": "facil",
+   "ref": "1 Cr 4:23",
+   "pregunta": "¿Qué oficio tenían los que moraban en medio de plantíos y cercados?",
+   "explicacion": "Aparecen entre los descendientes de Sela.",
+   "verificar": [
+    {
+     "ref": "4:23",
+     "contiene": [
+      "Estos eran alfareros, y moraban en medio de plantíos y cercados"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "alfareros",
+    "alfarero",
+    "eran alfareros"
+   ],
+   "mostrar": "Alfareros"
+  },
+  {
+   "id": "1CR04-F10",
+   "dif": "facil",
+   "ref": "1 Cr 4:27",
+   "pregunta": "¿Cuántos hijos varones tuvo Simei, descendiente de Simeón?",
+   "explicacion": "Tuvo también hijas.",
+   "verificar": [
+    {
+     "ref": "4:27",
+     "contiene": [
+      "Los hijos de Simei fueron dieciséis"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "dieciseis",
+    "16",
+    "dieciseis hijos",
+    "16 hijos"
+   ],
+   "mostrar": "Dieciséis"
+  },
+  {
+   "id": "1CR04-F11",
+   "dif": "facil",
+   "ref": "1 Cr 4:31",
+   "pregunta": "¿Hasta el reinado de quién fueron Beerseba, Horma y Siclag ciudades de los hijos de Simeón?",
+   "explicacion": "Junto a ellas tenían también aldeas.",
+   "verificar": [
+    {
+     "ref": "4:31",
+     "contiene": [
+      "Estas fueron sus ciudades hasta el reinado de David"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "david",
+    "de david",
+    "el de david",
+    "hasta el de david"
+   ],
+   "mostrar": "David"
+  },
+  {
+   "id": "1CR04-F12",
+   "dif": "facil",
+   "ref": "1 Cr 4:39",
+   "pregunta": "¿Qué buscaban para sus ganados los hijos de Simeón al oriente del valle?",
+   "explicacion": "Los hallaron, y eran buenos.",
+   "verificar": [
+    {
+     "ref": "4:39",
+     "contiene": [
+      "buscando pastos para sus ganados"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "pastos",
+    "pasto",
+    "los pastos"
+   ],
+   "mostrar": "Pastos"
+  },
+  {
+   "id": "1CR04-F13",
+   "dif": "facil",
+   "ref": "1 Cr 4:40",
+   "pregunta": "¿Quiénes habitaban antes la tierra que hallaron los hijos de Simeón al oriente del valle?",
+   "explicacion": "Los hijos de Simeón se quedaron en su lugar.",
+   "verificar": [
+    {
+     "ref": "4:40",
+     "contiene": [
+      "porque los de Cam la habitaban antes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los de Cam",
+    "Los de Moab",
+    "Los de Edom",
+    "Los de Madián"
+   ]
+  },
+  {
+   "id": "1CR04-F14",
+   "dif": "facil",
+   "ref": "1 Cr 4:41",
+   "pregunta": "¿En días de qué rey de Judá ocuparon los principales de Simeón nuevas tierras?",
+   "explicacion": "Se quedaron a vivir en aquella tierra.",
+   "verificar": [
+    {
+     "ref": "4:41",
+     "contiene": [
+      "vinieron en días de Ezequías rey de Judá"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ezequías",
+    "Josafat",
+    "Asa",
+    "Josías"
+   ]
+  },
+  {
+   "id": "1CR04-F15",
+   "dif": "facil",
+   "ref": "1 Cr 4:42",
+   "pregunta": "¿Cuántos hombres de Simeón salieron con los capitanes Pelatías, Nearías, Refaías y Uziel?",
+   "explicacion": "Los cuatro capitanes eran hermanos.",
+   "verificar": [
+    {
+     "ref": "4:42",
+     "contiene": [
+      "quinientos hombres de ellos, de los hijos de Simeón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "quinientos",
+    "500",
+    "quinientos hombres",
+    "500 hombres"
+   ],
+   "mostrar": "Quinientos"
+  },
+  {
+   "id": "1CR04-F16",
+   "dif": "facil",
+   "ref": "1 Cr 4:42",
+   "pregunta": "¿A qué monte fueron los hombres de Simeón que llevaban por capitán a Pelatías?",
+   "explicacion": "Después se quedaron a habitar allí.",
+   "verificar": [
+    {
+     "ref": "4:42",
+     "contiene": [
+      "fueron al monte de Seir"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "seir",
+    "monte seir",
+    "monte de seir",
+    "el monte de seir",
+    "al monte de seir"
+   ],
+   "mostrar": "Al monte de Seir"
+  },
+  {
+   "id": "1CR04-F17",
+   "dif": "facil",
+   "ref": "1 Cr 4:43",
+   "pregunta": "¿De qué pueblo eran los que habían quedado y fueron destruidos por los hombres de Pelatías y Uziel?",
+   "explicacion": "Luego habitaron en su lugar.",
+   "verificar": [
+    {
+     "ref": "4:43",
+     "contiene": [
+      "destruyeron a los que habían quedado de Amalec"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "amalec",
+    "de amalec",
+    "amalecitas",
+    "los amalecitas"
+   ],
+   "mostrar": "Amalec"
+  },
+  {
+   "id": "1CR04-D01",
+   "dif": "dificil",
+   "ref": "1 Cr 4:3",
+   "pregunta": "¿Cómo se llamaba la hermana de Jezreel, Isma e Ibdas?",
+   "explicacion": "Son familias ligadas a Etam.",
+   "verificar": [
+    {
+     "ref": "4:3",
+     "contiene": [
+      "el nombre de su hermana fue Haze-lelponi"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Haze-lelponi",
+    "Jehudaía",
+    "Zobeba",
+    "Tehina"
+   ]
+  },
+  {
+   "id": "1CR04-D02",
+   "dif": "dificil",
+   "ref": "1 Cr 4:4",
+   "pregunta": "¿De qué población se llama «padre» a Hur, primogénito de Efrata?",
+   "explicacion": "Penuel y Ezer están entre sus descendientes.",
+   "verificar": [
+    {
+     "ref": "4:4",
+     "contiene": [
+      "Hur primogénito de Efrata, padre de Belén"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Belén",
+    "Tecoa",
+    "Maresa",
+    "Estemoa"
+   ]
+  },
+  {
+   "id": "1CR04-D03",
+   "dif": "dificil",
+   "ref": "1 Cr 4:5",
+   "pregunta": "¿Cómo se llamaban las mujeres de Asur, padre de Tecoa?",
+   "explicacion": "Las dos le dieron hijos.",
+   "verificar": [
+    {
+     "ref": "4:5",
+     "contiene": [
+      "tuvo dos mujeres, Hela y Naara"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "hela naara",
+    "hela y naara"
+   ],
+   "mostrar": "Hela y Naara",
+   "conjunto": true
+  },
+  {
+   "id": "1CR04-D04",
+   "dif": "dificil",
+   "ref": "1 Cr 4:13",
+   "pregunta": "¿Quién era hermano de Otoniel, hijo de Cenaz?",
+   "explicacion": "Tuvo un hijo llamado Joab.",
+   "verificar": [
+    {
+     "ref": "4:13",
+     "contiene": [
+      "Los hijos de Cenaz: Otoniel y Seraías"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Seraías",
+    "Hatat",
+    "Meonotai",
+    "Paseah"
+   ]
+  },
+  {
+   "id": "1CR04-D05",
+   "dif": "dificil",
+   "ref": "1 Cr 4:14",
+   "pregunta": "¿Qué eran los habitantes del valle de Carisim?",
+   "explicacion": "Joab, hijo de Seraías, es llamado su padre.",
+   "verificar": [
+    {
+     "ref": "4:14",
+     "contiene": [
+      "los habitantes del valle de Carisim, porque fueron artífices"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Artífices",
+    "Pastores",
+    "Pescadores",
+    "Labradores"
+   ]
+  },
+  {
+   "id": "1CR04-D06",
+   "dif": "dificil",
+   "ref": "1 Cr 4:15",
+   "pregunta": "¿De quién era hijo Caleb, el padre de Iru, Ela y Naam?",
+   "explicacion": "Por medio de Ela tuvo un nieto llamado Cenaz.",
+   "verificar": [
+    {
+     "ref": "4:15",
+     "contiene": [
+      "Los hijos de Caleb hijo de Jefone"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jefone",
+    "de jefone"
+   ],
+   "mostrar": "De Jefone"
+  },
+  {
+   "id": "1CR04-D07",
+   "dif": "dificil",
+   "ref": "1 Cr 4:22",
+   "pregunta": "¿En qué lugar dominaron Joás y Saraf, descendientes de Sela?",
+   "explicacion": "Después volvieron a Lehem.",
+   "verificar": [
+    {
+     "ref": "4:22",
+     "contiene": [
+      "los cuales dominaron en Moab"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "moab",
+    "en moab"
+   ],
+   "mostrar": "En Moab"
+  },
+  {
+   "id": "1CR04-D08",
+   "dif": "dificil",
+   "ref": "1 Cr 4:22",
+   "pregunta": "¿Según qué fuente se cuenta que Joás y Saraf volvieron a Lehem?",
+   "explicacion": "La noticia se apoya en documentos.",
+   "verificar": [
+    {
+     "ref": "4:22",
+     "contiene": [
+      "volvieron a Lehem, según registros antiguos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Registros antiguos",
+    "Cartas del rey",
+    "Cantos de guerra",
+    "Palabras de un profeta"
+   ]
+  },
+  {
+   "id": "1CR04-D09",
+   "dif": "dificil",
+   "ref": "1 Cr 4:23",
+   "pregunta": "¿Al servicio de quién estaban los que moraban en medio de plantíos y cercados?",
+   "explicacion": "Vivían allí con él.",
+   "verificar": [
+    {
+     "ref": "4:23",
+     "contiene": [
+      "moraban allá con el rey, ocupados en su servicio"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "del rey",
+    "rey",
+    "el rey",
+    "al del rey"
+   ],
+   "mostrar": "Del rey"
+  },
+  {
+   "id": "1CR04-D10",
+   "dif": "dificil",
+   "ref": "1 Cr 4:27",
+   "pregunta": "¿Cuántas hijas tuvo Simei, descendiente de Simeón?",
+   "explicacion": "Sus hermanos no tuvieron tantos hijos.",
+   "verificar": [
+    {
+     "ref": "4:27",
+     "contiene": [
+      "y seis hijas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "seis",
+    "6",
+    "seis hijas",
+    "6 hijas"
+   ],
+   "mostrar": "Seis"
+  },
+  {
+   "id": "1CR04-D11",
+   "dif": "dificil",
+   "ref": "1 Cr 4:27",
+   "pregunta": "¿A quiénes no igualaron en multiplicarse los hermanos de Simei, de la familia de Simeón?",
+   "explicacion": "Sus hermanos no tuvieron muchos hijos.",
+   "verificar": [
+    {
+     "ref": "4:27",
+     "contiene": [
+      "ni multiplicaron toda su familia como los hijos de Judá"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los hijos de Judá",
+    "A los hijos de Rubén",
+    "A los hijos de Leví",
+    "A los hijos de Efraín"
+   ]
+  },
+  {
+   "id": "1CR04-D12",
+   "dif": "dificil",
+   "ref": "1 Cr 4:39",
+   "pregunta": "¿Hasta la entrada de qué lugar llegaron los principales de las familias de Simeón?",
+   "explicacion": "Siguieron hasta el oriente del valle.",
+   "verificar": [
+    {
+     "ref": "4:39",
+     "contiene": [
+      "llegaron hasta la entrada de Gedor"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "gedor",
+    "de gedor"
+   ],
+   "mostrar": "Gedor"
+  },
+  {
+   "id": "1CR04-D13",
+   "dif": "dificil",
+   "ref": "1 Cr 4:40",
+   "pregunta": "¿Cómo era la tierra que hallaron los hijos de Simeón al oriente del valle?",
+   "explicacion": "Se quedaron a vivir en ella.",
+   "verificar": [
+    {
+     "ref": "4:40",
+     "contiene": [
+      "tierra ancha y espaciosa, quieta y reposada"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ancha, espaciosa y quieta",
+    "Alta, rocosa y fortificada",
+    "Estrecha, boscosa y húmeda",
+    "Llana, poblada y amurallada"
+   ]
+  },
+  {
+   "id": "1CR04-D14",
+   "dif": "dificil",
+   "ref": "1 Cr 4:41",
+   "pregunta": "¿Qué desbarataron los hijos de Simeón a los que vivían al oriente del valle?",
+   "explicacion": "Habitaron allí en lugar de los vencidos.",
+   "verificar": [
+    {
+     "ref": "4:41",
+     "contiene": [
+      "desbarataron sus tiendas y cabañas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Tiendas y cabañas",
+    "Muros y torres",
+    "Carros y lanzas",
+    "Altares e imágenes"
+   ]
+  },
+  {
+   "id": "1CR04-D15",
+   "dif": "dificil",
+   "ref": "1 Cr 4:42",
+   "pregunta": "¿De quién eran hijos los capitanes Pelatías, Nearías, Refaías y Uziel?",
+   "explicacion": "Mandaban a hombres de los hijos de Simeón.",
+   "verificar": [
+    {
+     "ref": "4:42",
+     "contiene": [
+      "Pelatías, Nearías, Refaías y Uziel, hijos de Isi"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "isi",
+    "de isi"
+   ],
+   "mostrar": "De Isi"
+  }
+ ]
+}

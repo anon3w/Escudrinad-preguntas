@@ -1,0 +1,590 @@
+{
+ "libro": "1 Crónicas",
+ "nivel": "1 Crónicas 3",
+ "titulo": "La descendencia de David",
+ "capitulos": [
+  3
+ ],
+ "preguntas": [
+  {
+   "id": "1CR03-F01",
+   "dif": "facil",
+   "ref": "1 Cr 3:1",
+   "pregunta": "¿Cómo se llamaba el primogénito de David?",
+   "explicacion": "Su madre fue Ahinoam jezreelita.",
+   "verificar": [
+    {
+     "ref": "3:1",
+     "contiene": [
+      "Amnón el primogénito, de Ahinoam jezreelita"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "amnon"
+   ],
+   "mostrar": "Amnón"
+  },
+  {
+   "id": "1CR03-F02",
+   "dif": "facil",
+   "ref": "1 Cr 3:2",
+   "pregunta": "¿Quién fue la madre de Absalón, hijo de David?",
+   "explicacion": "Era hija de un rey.",
+   "verificar": [
+    {
+     "ref": "3:2",
+     "contiene": [
+      "Absalón hijo de Maaca, hija de Talmai"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Maaca",
+    "Haguit",
+    "Abital",
+    "Egla"
+   ]
+  },
+  {
+   "id": "1CR03-F03",
+   "dif": "facil",
+   "ref": "1 Cr 3:4",
+   "pregunta": "¿Cuántos hijos le nacieron a David en Hebrón?",
+   "explicacion": "Cada uno aparece con el nombre de su madre.",
+   "verificar": [
+    {
+     "ref": "3:4",
+     "contiene": [
+      "Estos seis le nacieron en Hebrón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "seis",
+    "6",
+    "seis hijos",
+    "6 hijos"
+   ],
+   "mostrar": "Seis"
+  },
+  {
+   "id": "1CR03-F04",
+   "dif": "facil",
+   "ref": "1 Cr 3:4",
+   "pregunta": "¿Cuántos años reinó David en Jerusalén?",
+   "explicacion": "Antes había reinado en Hebrón.",
+   "verificar": [
+    {
+     "ref": "3:4",
+     "contiene": [
+      "en Jerusalén reinó treinta y tres años"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "treinta y tres",
+    "33",
+    "treinta y tres anos",
+    "33 anos"
+   ],
+   "mostrar": "Treinta y tres"
+  },
+  {
+   "id": "1CR03-F05",
+   "dif": "facil",
+   "ref": "1 Cr 3:5",
+   "pregunta": "¿En qué ciudad nació Salomón?",
+   "explicacion": "Allí nacieron también Simea, Sobab y Natán.",
+   "verificar": [
+    {
+     "ref": "3:5",
+     "contiene": [
+      "Estos cuatro le nacieron en Jerusalén: Simea, Sobab, Natán, y Salomón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jerusalen",
+    "en jerusalen"
+   ],
+   "mostrar": "Jerusalén"
+  },
+  {
+   "id": "1CR03-F06",
+   "dif": "facil",
+   "ref": "1 Cr 3:5",
+   "pregunta": "¿Qué nombre se da a la madre de Salomón en la lista de los hijos de David?",
+   "explicacion": "Era hija de Amiel.",
+   "verificar": [
+    {
+     "ref": "3:5",
+     "contiene": [
+      "Salomón hijo de Bet-súa hija de Amiel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Bet-súa",
+    "Ahinoam",
+    "Selomit",
+    "Abigail"
+   ]
+  },
+  {
+   "id": "1CR03-F07",
+   "dif": "facil",
+   "ref": "1 Cr 3:9",
+   "pregunta": "¿Quién fue hermana de los hijos de David?",
+   "explicacion": "Se la nombra al acabar la lista de los hermanos.",
+   "verificar": [
+    {
+     "ref": "3:9",
+     "contiene": [
+      "Y Tamar fue hermana de ellos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tamar"
+   ],
+   "mostrar": "Tamar"
+  },
+  {
+   "id": "1CR03-F08",
+   "dif": "facil",
+   "ref": "1 Cr 3:9",
+   "pregunta": "¿Qué hijos de David quedan fuera de la lista?",
+   "explicacion": "Solo se dice que existieron, sin dar sus nombres.",
+   "verificar": [
+    {
+     "ref": "3:9",
+     "contiene": [
+      "sin los hijos de las concubinas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los de las concubinas",
+    "Los nacidos en Hebrón",
+    "Los hijos de Abigail",
+    "Los nacidos en Jerusalén"
+   ]
+  },
+  {
+   "id": "1CR03-F09",
+   "dif": "facil",
+   "ref": "1 Cr 3:10",
+   "pregunta": "¿Qué hijo de Salomón se nombra en la descendencia de David?",
+   "explicacion": "Con él sigue la línea de Salomón.",
+   "verificar": [
+    {
+     "ref": "3:10",
+     "contiene": [
+      "Hijo de Salomón fue Roboam"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "roboam"
+   ],
+   "mostrar": "Roboam"
+  },
+  {
+   "id": "1CR03-F10",
+   "dif": "facil",
+   "ref": "1 Cr 3:10",
+   "pregunta": "¿Quién fue hijo de Asa?",
+   "explicacion": "A su vez, fue padre de Joram.",
+   "verificar": [
+    {
+     "ref": "3:10",
+     "contiene": [
+      "Asa, cuyo hijo fue Josafat"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Josafat",
+    "Amasías",
+    "Jotam",
+    "Ocozías"
+   ]
+  },
+  {
+   "id": "1CR03-F11",
+   "dif": "facil",
+   "ref": "1 Cr 3:13",
+   "pregunta": "¿Quién fue hijo de Acaz?",
+   "explicacion": "Otro descendiente posterior, hijo de Nearías, lleva el mismo nombre.",
+   "verificar": [
+    {
+     "ref": "3:13",
+     "contiene": [
+      "Acaz, del que fue hijo Ezequías"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ezequias"
+   ],
+   "mostrar": "Ezequías"
+  },
+  {
+   "id": "1CR03-F12",
+   "dif": "facil",
+   "ref": "1 Cr 3:14",
+   "pregunta": "¿Quién fue hijo de Amón?",
+   "explicacion": "Después se nombra a los hijos que tuvo.",
+   "verificar": [
+    {
+     "ref": "3:14",
+     "contiene": [
+      "fue hijo Amón, cuyo hijo fue Josías"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "josias"
+   ],
+   "mostrar": "Josías"
+  },
+  {
+   "id": "1CR03-F13",
+   "dif": "facil",
+   "ref": "1 Cr 3:15",
+   "pregunta": "¿Cuántos hijos de Josías se nombran?",
+   "explicacion": "Se enumeran por orden, desde el primogénito.",
+   "verificar": [
+    {
+     "ref": "3:15",
+     "contiene": [
+      "Johanán su primogénito",
+      "el cuarto Salum"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cuatro",
+    "4",
+    "cuatro hijos",
+    "4 hijos"
+   ],
+   "mostrar": "Cuatro"
+  },
+  {
+   "id": "1CR03-D01",
+   "dif": "dificil",
+   "ref": "1 Cr 3:1",
+   "pregunta": "¿Quién fue la madre de Daniel, el hijo de David?",
+   "explicacion": "Se la llama «la de Carmel».",
+   "verificar": [
+    {
+     "ref": "3:1",
+     "contiene": [
+      "el segundo, Daniel, de Abigail la de Carmel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Abigail",
+    "Ahinoam",
+    "Maaca",
+    "Haguit"
+   ]
+  },
+  {
+   "id": "1CR03-D02",
+   "dif": "dificil",
+   "ref": "1 Cr 3:2",
+   "pregunta": "¿De qué lugar era rey Talmai?",
+   "explicacion": "Una hija suya le dio un hijo a David.",
+   "verificar": [
+    {
+     "ref": "3:2",
+     "contiene": [
+      "hija de Talmai rey de Gesur"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "gesur",
+    "de gesur"
+   ],
+   "mostrar": "Gesur"
+  },
+  {
+   "id": "1CR03-D03",
+   "dif": "dificil",
+   "ref": "1 Cr 3:4",
+   "pregunta": "¿Cuánto tiempo reinó David en Hebrón?",
+   "explicacion": "Después siguió reinando en otra ciudad.",
+   "verificar": [
+    {
+     "ref": "3:4",
+     "contiene": [
+      "donde reinó siete años y seis meses"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Siete años y seis meses",
+    "Seis años y siete meses",
+    "Cuatro años y tres meses",
+    "Nueve años y dos meses"
+   ]
+  },
+  {
+   "id": "1CR03-D04",
+   "dif": "dificil",
+   "ref": "1 Cr 3:6",
+   "pregunta": "Tras nombrar a Simea, Sobab, Natán y Salomón, ¿cuántos otros hijos de David añade la lista?",
+   "explicacion": "Entre ellos están Ibhar, Noga y Nefeg.",
+   "verificar": [
+    {
+     "ref": "3:6",
+     "contiene": [
+      "Y otros nueve: Ibhar, Elisama, Elifelet"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "nueve",
+    "9",
+    "otros nueve",
+    "nueve hijos",
+    "9 hijos"
+   ],
+   "mostrar": "Nueve"
+  },
+  {
+   "id": "1CR03-D05",
+   "dif": "dificil",
+   "ref": "1 Cr 3:11",
+   "pregunta": "¿Quién fue hijo de Ocozías?",
+   "explicacion": "Ocozías, por su parte, era hijo de Joram.",
+   "verificar": [
+    {
+     "ref": "3:11",
+     "contiene": [
+      "Ocozías, hijo del cual fue Joás"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Joás",
+    "Jotam",
+    "Abías",
+    "Acaz"
+   ]
+  },
+  {
+   "id": "1CR03-D06",
+   "dif": "dificil",
+   "ref": "1 Cr 3:12",
+   "pregunta": "¿Quién fue el padre de Jotam?",
+   "explicacion": "Jotam fue a su vez padre de Acaz.",
+   "verificar": [
+    {
+     "ref": "3:12",
+     "contiene": [
+      "cuyo hijo fue Azarías, e hijo de éste, Jotam"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Azarías",
+    "Amasías",
+    "Joram",
+    "Abías"
+   ]
+  },
+  {
+   "id": "1CR03-D07",
+   "dif": "dificil",
+   "ref": "1 Cr 3:13-14",
+   "pregunta": "¿Quién fue el padre de Amón?",
+   "explicacion": "Padre e hijo figuran en la línea de Salomón.",
+   "verificar": [
+    {
+     "ref": "3:13-14",
+     "contiene": [
+      "cuyo hijo fue Manasés",
+      "del cual fue hijo Amón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "manases"
+   ],
+   "mostrar": "Manasés"
+  },
+  {
+   "id": "1CR03-D08",
+   "dif": "dificil",
+   "ref": "1 Cr 3:15",
+   "pregunta": "¿Cómo se llamaba el primogénito de Josías?",
+   "explicacion": "También se llama así un hijo de Elioenai.",
+   "verificar": [
+    {
+     "ref": "3:15",
+     "contiene": [
+      "los hijos de Josías: Johanán su primogénito"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "johanan"
+   ],
+   "mostrar": "Johanán"
+  },
+  {
+   "id": "1CR03-D09",
+   "dif": "dificil",
+   "ref": "1 Cr 3:15",
+   "pregunta": "¿Quién fue el tercer hijo de Josías?",
+   "explicacion": "Un descendiente de Joacim llevó también ese nombre.",
+   "verificar": [
+    {
+     "ref": "3:15",
+     "contiene": [
+      "el tercero Sedequías"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sedequías",
+    "Salum",
+    "Joacim",
+    "Jeconías"
+   ]
+  },
+  {
+   "id": "1CR03-D10",
+   "dif": "dificil",
+   "ref": "1 Cr 3:16",
+   "pregunta": "¿Quién fue el padre de Jeconías?",
+   "explicacion": "Jeconías tuvo después varios hijos.",
+   "verificar": [
+    {
+     "ref": "3:16",
+     "contiene": [
+      "Los hijos de Joacim: Jeconías su hijo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "joacim"
+   ],
+   "mostrar": "Joacim"
+  },
+  {
+   "id": "1CR03-D11",
+   "dif": "dificil",
+   "ref": "1 Cr 3:19",
+   "pregunta": "¿De quién figura como hijo Zorobabel en la descendencia de David?",
+   "explicacion": "Zorobabel tuvo a su vez varios hijos.",
+   "verificar": [
+    {
+     "ref": "3:19",
+     "contiene": [
+      "Los hijos de Pedaías: Zorobabel y Simei"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Pedaías",
+    "Nedabías",
+    "Senazar",
+    "Jecamías"
+   ]
+  },
+  {
+   "id": "1CR03-D12",
+   "dif": "dificil",
+   "ref": "1 Cr 3:19",
+   "pregunta": "¿Cómo se llamaba el hermano de Zorobabel?",
+   "explicacion": "Los dos se nombran juntos.",
+   "verificar": [
+    {
+     "ref": "3:19",
+     "contiene": [
+      "Zorobabel y Simei"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "simei"
+   ],
+   "mostrar": "Simei"
+  },
+  {
+   "id": "1CR03-D13",
+   "dif": "dificil",
+   "ref": "1 Cr 3:19",
+   "pregunta": "¿Cómo se llamaba la hermana de Mesulam y Hananías, hijos de Zorobabel?",
+   "explicacion": "Se la nombra junto a ellos.",
+   "verificar": [
+    {
+     "ref": "3:19",
+     "contiene": [
+      "Mesulam, Hananías, y Selomit su hermana"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "selomit"
+   ],
+   "mostrar": "Selomit"
+  },
+  {
+   "id": "1CR03-D14",
+   "dif": "dificil",
+   "ref": "1 Cr 3:24",
+   "pregunta": "¿Cuántos hijos tuvo Elioenai, descendiente de David?",
+   "explicacion": "El último de la lista es Anani.",
+   "verificar": [
+    {
+     "ref": "3:24",
+     "contiene": [
+      "Los hijos de Elioenai fueron estos siete"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "siete",
+    "7",
+    "siete hijos",
+    "7 hijos"
+   ],
+   "mostrar": "Siete"
+  }
+ ]
+}
