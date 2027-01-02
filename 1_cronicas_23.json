@@ -1,0 +1,773 @@
+{
+ "libro": "1 Crónicas",
+ "nivel": "1 Crónicas 23",
+ "titulo": "El servicio de los levitas",
+ "capitulos": [
+  23
+ ],
+ "preguntas": [
+  {
+   "id": "1CR23-F01",
+   "dif": "facil",
+   "ref": "1 Cr 23:1",
+   "pregunta": "¿A quién hizo David rey sobre Israel cuando ya era viejo?",
+   "explicacion": "David estaba lleno de días.",
+   "verificar": [
+    {
+     "ref": "23:1",
+     "contiene": [
+      "hizo a Salomón su hijo rey sobre Israel"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "salomon",
+    "a salomon",
+    "su hijo salomon",
+    "salomon su hijo",
+    "a su hijo salomon"
+   ],
+   "mostrar": "Salomón"
+  },
+  {
+   "id": "1CR23-F02",
+   "dif": "facil",
+   "ref": "1 Cr 23:2",
+   "pregunta": "¿A quiénes juntó David, además de a los sacerdotes y levitas?",
+   "explicacion": "Después se contó a los levitas.",
+   "verificar": [
+    {
+     "ref": "23:2",
+     "contiene": [
+      "juntando a todos los principales de Israel, y a los sacerdotes y levitas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los principales de Israel",
+    "A los reyes vecinos",
+    "A los ancianos de Moab",
+    "A los mercaderes de Tiro"
+   ]
+  },
+  {
+   "id": "1CR23-F03",
+   "dif": "facil",
+   "ref": "1 Cr 23:3",
+   "pregunta": "¿Cuántos levitas de treinta años arriba fueron contados?",
+   "explicacion": "Los contaron uno por uno.",
+   "verificar": [
+    {
+     "ref": "23:3",
+     "contiene": [
+      "contados uno por uno, treinta y ocho mil"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Treinta y ocho mil",
+    "Veintidós mil",
+    "Cuarenta y cinco mil",
+    "Sesenta mil"
+   ]
+  },
+  {
+   "id": "1CR23-F04",
+   "dif": "facil",
+   "ref": "1 Cr 23:4",
+   "pregunta": "¿Cuántos levitas debían dirigir la obra de la casa de Jehová?",
+   "explicacion": "Era el grupo más numeroso del reparto.",
+   "verificar": [
+    {
+     "ref": "23:4",
+     "contiene": [
+      "veinticuatro mil para dirigir la obra de la casa de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Veinticuatro mil",
+    "Doce mil",
+    "Dieciocho mil",
+    "Treinta mil"
+   ]
+  },
+  {
+   "id": "1CR23-F05",
+   "dif": "facil",
+   "ref": "1 Cr 23:5",
+   "pregunta": "¿Quién dijo haber hecho los instrumentos para tributar alabanzas a Jehová?",
+   "explicacion": "Con ellos alabarían a Jehová los levitas.",
+   "verificar": [
+    {
+     "ref": "23:5",
+     "contiene": [
+      "dijo David, con los instrumentos que he hecho para tributar alabanzas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "David",
+    "Moisés",
+    "Aarón",
+    "Salomón"
+   ]
+  },
+  {
+   "id": "1CR23-F06",
+   "dif": "facil",
+   "ref": "1 Cr 23:6",
+   "pregunta": "David repartió a los levitas en grupos conforme a los hijos de Leví. ¿Quiénes eran esos hijos, además de Gersón?",
+   "explicacion": "Los grupos siguieron a los tres hijos de Leví.",
+   "verificar": [
+    {
+     "ref": "23:6",
+     "contiene": [
+      "conforme a los hijos de Leví: Gersón, Coat y Merari"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "coat merari",
+    "coat y merari"
+   ],
+   "mostrar": "Coat y Merari",
+   "conjunto": true
+  },
+  {
+   "id": "1CR23-F07",
+   "dif": "facil",
+   "ref": "1 Cr 23:13",
+   "pregunta": "¿Quiénes fueron los dos hijos de Amram?",
+   "explicacion": "Amram era uno de los hijos de Coat.",
+   "verificar": [
+    {
+     "ref": "23:13",
+     "contiene": [
+      "Los hijos de Amram: Aarón y Moisés"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "aaron moises",
+    "aaron y moises"
+   ],
+   "mostrar": "Aarón y Moisés",
+   "conjunto": true
+  },
+  {
+   "id": "1CR23-F08",
+   "dif": "facil",
+   "ref": "1 Cr 23:13",
+   "pregunta": "¿Qué debían quemar Aarón y sus hijos delante de Jehová?",
+   "explicacion": "También debían ministrarle y bendecir en su nombre.",
+   "verificar": [
+    {
+     "ref": "23:13",
+     "contiene": [
+      "para que quemasen incienso delante de Jehová"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "incienso",
+    "el incienso"
+   ],
+   "mostrar": "Incienso"
+  },
+  {
+   "id": "1CR23-F09",
+   "dif": "facil",
+   "ref": "1 Cr 23:14",
+   "pregunta": "¿En qué tribu fueron contados los hijos de Moisés?",
+   "explicacion": "Se los contó con los demás de esa tribu.",
+   "verificar": [
+    {
+     "ref": "23:14",
+     "contiene": [
+      "fueron contados en la tribu de Leví"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "levi",
+    "en levi",
+    "la de levi",
+    "en la de levi",
+    "tribu de levi",
+    "la tribu de levi",
+    "en la tribu de levi"
+   ],
+   "mostrar": "En la tribu de Leví"
+  },
+  {
+   "id": "1CR23-F10",
+   "dif": "facil",
+   "ref": "1 Cr 23:15",
+   "pregunta": "¿Cómo se llamaban los dos hijos de Moisés?",
+   "explicacion": "Cada uno de ellos tuvo un hijo que fue jefe.",
+   "verificar": [
+    {
+     "ref": "23:15",
+     "contiene": [
+      "Los hijos de Moisés fueron Gersón y Eliezer"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "gerson eliezer",
+    "gerson y eliezer"
+   ],
+   "mostrar": "Gersón y Eliezer",
+   "conjunto": true
+  },
+  {
+   "id": "1CR23-F11",
+   "dif": "facil",
+   "ref": "1 Cr 23:25",
+   "pregunta": "¿Qué dijo David que Jehová había dado a su pueblo Israel?",
+   "explicacion": "Lo dijo al hablar del nuevo servicio de los levitas.",
+   "verificar": [
+    {
+     "ref": "23:25",
+     "contiene": [
+      "Jehová Dios de Israel ha dado paz a su pueblo Israel"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "paz",
+    "la paz"
+   ],
+   "mostrar": "Paz"
+  },
+  {
+   "id": "1CR23-F12",
+   "dif": "facil",
+   "ref": "1 Cr 23:25",
+   "pregunta": "¿En qué ciudad habitará Jehová para siempre, según dijo David?",
+   "explicacion": "David llama a Jehová «Dios de Israel».",
+   "verificar": [
+    {
+     "ref": "23:25",
+     "contiene": [
+      "él habitará en Jerusalén para siempre"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jerusalen",
+    "en jerusalen"
+   ],
+   "mostrar": "En Jerusalén"
+  },
+  {
+   "id": "1CR23-F13",
+   "dif": "facil",
+   "ref": "1 Cr 23:26",
+   "pregunta": "¿Qué no tendrían que llevar más los levitas?",
+   "explicacion": "Su servicio seguiría en la casa de Jehová.",
+   "verificar": [
+    {
+     "ref": "23:26",
+     "contiene": [
+      "no tendrán que llevar más el tabernáculo y todos los utensilios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El tabernáculo y sus utensilios",
+    "Las armas del ejército del rey",
+    "Las piedras para los muros",
+    "Los tributos de las tribus"
+   ]
+  },
+  {
+   "id": "1CR23-F14",
+   "dif": "facil",
+   "ref": "1 Cr 23:28",
+   "pregunta": "¿Bajo las órdenes de quiénes ministraban los levitas en la casa de Jehová?",
+   "explicacion": "Servían en los atrios y en las cámaras.",
+   "verificar": [
+    {
+     "ref": "23:28",
+     "contiene": [
+      "estaban bajo las órdenes de los hijos de Aarón para ministrar"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De los hijos de Aarón",
+    "De los hijos de Moisés",
+    "De los hijos de Hebrón",
+    "De los hijos de Laadán"
+   ]
+  },
+  {
+   "id": "1CR23-F15",
+   "dif": "facil",
+   "ref": "1 Cr 23:29",
+   "pregunta": "¿Qué panes estaban entre las tareas de los levitas?",
+   "explicacion": "También se ocupaban de toda medida y cuenta.",
+   "verificar": [
+    {
+     "ref": "23:29",
+     "contiene": [
+      "para los panes de la proposición"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los de la proposición",
+    "Los de las primicias",
+    "Los de cebada",
+    "Los de la Pascua"
+   ]
+  },
+  {
+   "id": "1CR23-F16",
+   "dif": "facil",
+   "ref": "1 Cr 23:30",
+   "pregunta": "¿Cuándo debían asistir los levitas a dar gracias y alabar a Jehová?",
+   "explicacion": "Lo hacían todos los días.",
+   "verificar": [
+    {
+     "ref": "23:30",
+     "contiene": [
+      "asistir cada mañana todos los días a dar gracias y tributar alabanzas a Jehová, y asimismo por la tarde"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cada mañana y por la tarde",
+    "Al mediodía y a medianoche",
+    "Una vez a la semana",
+    "Al comienzo de cada año"
+   ]
+  },
+  {
+   "id": "1CR23-D01",
+   "dif": "dificil",
+   "ref": "1 Cr 23:4",
+   "pregunta": "¿Qué serían seis mil de los levitas contados por David?",
+   "explicacion": "Era una parte del total de los levitas.",
+   "verificar": [
+    {
+     "ref": "23:4",
+     "contiene": [
+      "seis mil para gobernadores y jueces"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Gobernadores y jueces",
+    "Escribas y maestros",
+    "Capitanes y soldados",
+    "Canteros y carpinteros"
+   ]
+  },
+  {
+   "id": "1CR23-D02",
+   "dif": "dificil",
+   "ref": "1 Cr 23:5",
+   "pregunta": "¿Cuántos porteros hubo en el reparto de los levitas que hizo David?",
+   "explicacion": "Otros tantos fueron puestos para alabar a Jehová.",
+   "verificar": [
+    {
+     "ref": "23:5",
+     "contiene": [
+      "Además, cuatro mil porteros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cuatro mil",
+    "Dos mil",
+    "Siete mil",
+    "Diez mil"
+   ]
+  },
+  {
+   "id": "1CR23-D03",
+   "dif": "dificil",
+   "ref": "1 Cr 23:7",
+   "pregunta": "¿Quién era hijo de Gersón, el hijo de Leví, además de Simei?",
+   "explicacion": "Son los dos hijos de Gersón que se nombran.",
+   "verificar": [
+    {
+     "ref": "23:7",
+     "contiene": [
+      "Los hijos de Gersón: Laadán y Simei"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Laadán",
+    "Musi",
+    "Izhar",
+    "Cis"
+   ]
+  },
+  {
+   "id": "1CR23-D04",
+   "dif": "dificil",
+   "ref": "1 Cr 23:8",
+   "pregunta": "¿Quién era el primero de los tres hijos de Laadán?",
+   "explicacion": "Los tres aparecen por su nombre.",
+   "verificar": [
+    {
+     "ref": "23:8",
+     "contiene": [
+      "Los hijos de Laadán, tres: Jehiel el primero"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Jehiel",
+    "Zetam",
+    "Joel",
+    "Jahat"
+   ]
+  },
+  {
+   "id": "1CR23-D05",
+   "dif": "dificil",
+   "ref": "1 Cr 23:11",
+   "pregunta": "¿Por qué fueron contados como una sola familia Jeús y Bería, hijos de Simei?",
+   "explicacion": "Eran dos de los cuatro hijos de Simei.",
+   "verificar": [
+    {
+     "ref": "23:11",
+     "contiene": [
+      "Jeús y Bería no tuvieron muchos hijos, por lo cual fueron contados como una familia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No tuvieron muchos hijos",
+    "Vivían en la misma casa",
+    "Murieron el mismo día",
+    "Se casaron con dos hermanas"
+   ]
+  },
+  {
+   "id": "1CR23-D06",
+   "dif": "dificil",
+   "ref": "1 Cr 23:12",
+   "pregunta": "¿Quién de estos hombres era hijo de Coat?",
+   "explicacion": "Los hijos de Coat fueron cuatro.",
+   "verificar": [
+    {
+     "ref": "23:12",
+     "contiene": [
+      "Los hijos de Coat: Amram, Izhar, Hebrón y Uziel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Izhar",
+    "Edar",
+    "Zetam",
+    "Cis"
+   ]
+  },
+  {
+   "id": "1CR23-D07",
+   "dif": "dificil",
+   "ref": "1 Cr 23:13",
+   "pregunta": "¿Para qué fue apartado Aarón?",
+   "explicacion": "Fue apartado él y también sus hijos, para siempre.",
+   "verificar": [
+    {
+     "ref": "23:13",
+     "contiene": [
+      "Aarón fue apartado para ser dedicado a las cosas más santas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para dedicarlo a las cosas más santas",
+    "Para gobernar a las doce tribus",
+    "Para contar a los hijos de Leví",
+    "Para dirigir a los porteros"
+   ]
+  },
+  {
+   "id": "1CR23-D08",
+   "dif": "dificil",
+   "ref": "1 Cr 23:14",
+   "pregunta": "¿Qué título se da a Moisés al hablar de sus hijos?",
+   "explicacion": "Se lo llama así una sola vez en la lista de los levitas.",
+   "verificar": [
+    {
+     "ref": "23:14",
+     "contiene": [
+      "los hijos de Moisés varón de Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Varón de Dios",
+    "Príncipe de Israel",
+    "Vidente del rey",
+    "Padre de los levitas"
+   ]
+  },
+  {
+   "id": "1CR23-D09",
+   "dif": "dificil",
+   "ref": "1 Cr 23:17",
+   "pregunta": "¿Cómo se llamaba el único hijo de Eliezer?",
+   "explicacion": "Fue jefe.",
+   "verificar": [
+    {
+     "ref": "23:17",
+     "contiene": [
+      "hijo de Eliezer fue Rehabías el jefe. Y Eliezer no tuvo otros hijos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Rehabías",
+    "Sebuel",
+    "Selomit",
+    "Isías"
+   ]
+  },
+  {
+   "id": "1CR23-D10",
+   "dif": "dificil",
+   "ref": "1 Cr 23:17",
+   "pregunta": "¿Qué se dice de los hijos de Rehabías?",
+   "explicacion": "Rehabías, en cambio, no tuvo hermanos.",
+   "verificar": [
+    {
+     "ref": "23:17",
+     "contiene": [
+      "los hijos de Rehabías fueron muchos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que fueron muchos",
+    "Que murieron jóvenes",
+    "Que fueron porteros",
+    "Que eran solo dos"
+   ]
+  },
+  {
+   "id": "1CR23-D11",
+   "dif": "dificil",
+   "ref": "1 Cr 23:19",
+   "pregunta": "¿Quién era el jefe entre los hijos de Hebrón?",
+   "explicacion": "Se nombra a cuatro hijos de Hebrón.",
+   "verificar": [
+    {
+     "ref": "23:19",
+     "contiene": [
+      "Los hijos de Hebrón: Jerías el jefe"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Jerías",
+    "Amarías",
+    "Jahaziel",
+    "Jecamán"
+   ]
+  },
+  {
+   "id": "1CR23-D12",
+   "dif": "dificil",
+   "ref": "1 Cr 23:22",
+   "pregunta": "¿Quiénes tomaron por mujeres a las hijas de Eleazar, el hijo de Mahli?",
+   "explicacion": "Eran parientes de ellas.",
+   "verificar": [
+    {
+     "ref": "23:22",
+     "contiene": [
+      "los hijos de Cis, sus parientes, las tomaron por mujeres"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los hijos de Cis",
+    "Los hijos de Musi",
+    "Los hijos de Uziel",
+    "Los hijos de Simei"
+   ]
+  },
+  {
+   "id": "1CR23-D13",
+   "dif": "dificil",
+   "ref": "1 Cr 23:23",
+   "pregunta": "¿Quién de estos hombres era hijo de Musi?",
+   "explicacion": "Los hijos de Musi fueron tres.",
+   "verificar": [
+    {
+     "ref": "23:23",
+     "contiene": [
+      "Los hijos de Musi: Mahli, Edar y Jeremot"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Edar",
+    "Haziel",
+    "Micaía",
+    "Zina"
+   ]
+  },
+  {
+   "id": "1CR23-D14",
+   "dif": "dificil",
+   "ref": "1 Cr 23:27",
+   "pregunta": "¿De qué edad arriba se contó a los levitas conforme a las postreras palabras de David? (escribe el número)",
+   "explicacion": "Los contados trabajaban en el ministerio de la casa de Jehová.",
+   "verificar": [
+    {
+     "ref": "23:27",
+     "contiene": [
+      "se hizo la cuenta de los hijos de Leví de veinte años arriba"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "veinte",
+    "20",
+    "veinte anos",
+    "20 anos",
+    "de veinte anos",
+    "de 20 anos",
+    "veinte anos arriba",
+    "de veinte anos arriba",
+    "20 anos arriba",
+    "de 20 anos arriba"
+   ],
+   "mostrar": "Veinte años"
+  },
+  {
+   "id": "1CR23-D15",
+   "dif": "dificil",
+   "ref": "1 Cr 23:28",
+   "pregunta": "¿En la purificación de qué servían los levitas?",
+   "explicacion": "Era parte de la obra de la casa de Dios.",
+   "verificar": [
+    {
+     "ref": "23:28",
+     "contiene": [
+      "en la purificación de toda cosa santificada"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De toda cosa santificada",
+    "De los enfermos de lepra",
+    "De las armas de guerra",
+    "De las casas del pueblo"
+   ]
+  },
+  {
+   "id": "1CR23-D16",
+   "dif": "dificil",
+   "ref": "1 Cr 23:29",
+   "pregunta": "¿Cómo eran las hojuelas de las que se encargaban los levitas?",
+   "explicacion": "También se ocupaban de lo preparado en sartén.",
+   "verificar": [
+    {
+     "ref": "23:29",
+     "contiene": [
+      "para las hojuelas sin levadura"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sin levadura",
+    "Con miel",
+    "De cebada",
+    "Con higos"
+   ]
+  },
+  {
+   "id": "1CR23-D17",
+   "dif": "dificil",
+   "ref": "1 Cr 23:31",
+   "pregunta": "Además de los días de reposo y las fiestas solemnes, ¿cuándo se ofrecían holocaustos a Jehová?",
+   "explicacion": "Se hacía según su número y de acuerdo con su rito.",
+   "verificar": [
+    {
+     "ref": "23:31",
+     "contiene": [
+      "los días de reposo, lunas nuevas y fiestas solemnes"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "lunas nuevas",
+    "las lunas nuevas",
+    "en lunas nuevas",
+    "en las lunas nuevas",
+    "luna nueva",
+    "la luna nueva",
+    "en luna nueva",
+    "en la luna nueva"
+   ],
+   "mostrar": "En las lunas nuevas"
+  },
+  {
+   "id": "1CR23-D18",
+   "dif": "dificil",
+   "ref": "1 Cr 23:32",
+   "pregunta": "¿De qué tenían la guarda los levitas, además del santuario?",
+   "explicacion": "Lo hacían en el ministerio de la casa de Jehová.",
+   "verificar": [
+    {
+     "ref": "23:32",
+     "contiene": [
+      "la guarda del tabernáculo de reunión, y la guarda del santuario"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Del tabernáculo de reunión",
+    "Del palacio del rey",
+    "De las murallas de la ciudad",
+    "De los graneros del campo"
+   ]
+  }
+ ]
+}

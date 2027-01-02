@@ -1,0 +1,506 @@
+{
+ "libro": "1 Crónicas",
+ "nivel": "1 Crónicas 25",
+ "titulo": "Los cantores de la casa de Jehová",
+ "capitulos": [
+  25
+ ],
+ "preguntas": [
+  {
+   "id": "1CR25-F01",
+   "dif": "facil",
+   "ref": "1 Cr 25:1",
+   "pregunta": "¿Quiénes apartaron con David a los hijos de Asaf, de Hemán y de Jedutún?",
+   "explicacion": "Los apartaron para el ministerio.",
+   "verificar": [
+    {
+     "ref": "25:1",
+     "contiene": [
+      "David y los jefes del ejército apartaron para el ministerio"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los jefes del ejército",
+    "Los ancianos de Judá",
+    "Los jueces de Israel",
+    "Los porteros del templo"
+   ]
+  },
+  {
+   "id": "1CR25-F02",
+   "dif": "facil",
+   "ref": "1 Cr 25:1",
+   "pregunta": "¿Para qué fueron apartados los hijos de Asaf, de Hemán y de Jedutún?",
+   "explicacion": "Los tres eran padres de cantores.",
+   "verificar": [
+    {
+     "ref": "25:1",
+     "contiene": [
+      "para que profetizasen con arpas, salterios y címbalos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para profetizar con instrumentos",
+    "Para enseñar la ley en las ciudades",
+    "Para guardar las puertas del templo",
+    "Para llevar las cuentas del rey"
+   ]
+  },
+  {
+   "id": "1CR25-F03",
+   "dif": "facil",
+   "ref": "1 Cr 25:2",
+   "pregunta": "¿Bajo las órdenes de quién estaba Asaf en su ministerio?",
+   "explicacion": "Asaf, a su vez, dirigía a sus hijos.",
+   "verificar": [
+    {
+     "ref": "25:2",
+     "contiene": [
+      "el cual profetizaba bajo las órdenes del rey"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "el rey",
+    "rey",
+    "del rey",
+    "david",
+    "de david",
+    "el rey david",
+    "rey david",
+    "del rey david"
+   ],
+   "mostrar": "Del rey"
+  },
+  {
+   "id": "1CR25-F04",
+   "dif": "facil",
+   "ref": "1 Cr 25:3",
+   "pregunta": "¿Con qué instrumento aclamaba y alababa Jedutún a Jehová?",
+   "explicacion": "Sus hijos también fueron apartados para el ministerio.",
+   "verificar": [
+    {
+     "ref": "25:3",
+     "contiene": [
+      "Jedutún, el cual profetizaba con arpa, para aclamar y alabar a Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Arpa",
+    "Címbalos",
+    "Trompeta",
+    "Flauta"
+   ]
+  },
+  {
+   "id": "1CR25-F05",
+   "dif": "facil",
+   "ref": "1 Cr 25:5",
+   "pregunta": "¿Cuántos hijos varones dio Dios a Hemán?",
+   "explicacion": "La lista da el nombre de cada uno.",
+   "verificar": [
+    {
+     "ref": "25:5",
+     "contiene": [
+      "Dios dio a Hemán catorce hijos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Catorce",
+    "Siete",
+    "Diez",
+    "Veinte"
+   ]
+  },
+  {
+   "id": "1CR25-F06",
+   "dif": "facil",
+   "ref": "1 Cr 25:5",
+   "pregunta": "¿Cuántas hijas dio Dios a Hemán? (escribe el número)",
+   "explicacion": "No se dicen sus nombres.",
+   "verificar": [
+    {
+     "ref": "25:5",
+     "contiene": [
+      "catorce hijos y tres hijas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tres",
+    "3",
+    "tres hijas",
+    "3 hijas"
+   ],
+   "mostrar": "Tres"
+  },
+  {
+   "id": "1CR25-F07",
+   "dif": "facil",
+   "ref": "1 Cr 25:6",
+   "pregunta": "¿Bajo la dirección de quién estaban en la música los hijos de Hemán?",
+   "explicacion": "Servían en la casa de Jehová.",
+   "verificar": [
+    {
+     "ref": "25:6",
+     "contiene": [
+      "bajo la dirección de su padre en la música"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De su padre",
+    "De Asaf",
+    "De Jedutún",
+    "De su hermano mayor"
+   ]
+  },
+  {
+   "id": "1CR25-F08",
+   "dif": "facil",
+   "ref": "1 Cr 25:7",
+   "pregunta": "¿Cuántos eran en total los instruidos en el canto para Jehová?",
+   "explicacion": "La cifra incluye a sus hermanos.",
+   "verificar": [
+    {
+     "ref": "25:7",
+     "contiene": [
+      "todos los aptos, fue doscientos ochenta y ocho"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Doscientos ochenta y ocho",
+    "Ciento cuarenta y cuatro",
+    "Trescientos sesenta",
+    "Cuatrocientos veinte"
+   ]
+  },
+  {
+   "id": "1CR25-F09",
+   "dif": "facil",
+   "ref": "1 Cr 25:8",
+   "pregunta": "¿Para qué echaron suertes los cantores?",
+   "explicacion": "Entraba el pequeño con el grande.",
+   "verificar": [
+    {
+     "ref": "25:8",
+     "contiene": [
+      "echaron suertes para servir por turnos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para servir por turnos",
+    "Para repartirse las casas",
+    "Para elegir un jefe",
+    "Para dividir las ofrendas"
+   ]
+  },
+  {
+   "id": "1CR25-F10",
+   "dif": "facil",
+   "ref": "1 Cr 25:8",
+   "pregunta": "En las suertes de los cantores, el pequeño entraba con el grande. ¿Quién entraba lo mismo que el maestro?",
+   "explicacion": "Habían sido instruidos en el canto para Jehová.",
+   "verificar": [
+    {
+     "ref": "25:8",
+     "contiene": [
+      "lo mismo el maestro que el discípulo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "el discipulo",
+    "discipulo",
+    "con el discipulo",
+    "los discipulos",
+    "discipulos",
+    "su discipulo"
+   ],
+   "mostrar": "El discípulo"
+  },
+  {
+   "id": "1CR25-F11",
+   "dif": "facil",
+   "ref": "1 Cr 25:9",
+   "pregunta": "¿Para quién salió la primera suerte de los cantores?",
+   "explicacion": "Salió por Asaf.",
+   "verificar": [
+    {
+     "ref": "25:9",
+     "contiene": [
+      "La primera suerte salió por Asaf, para José"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "José",
+    "Zacur",
+    "Buquías",
+    "Matanías"
+   ]
+  },
+  {
+   "id": "1CR25-F12",
+   "dif": "facil",
+   "ref": "1 Cr 25:10",
+   "pregunta": "¿Cuántos eran Zacur, sus hijos y sus hermanos en la suerte de los cantores? (escribe el número)",
+   "explicacion": "La misma cifra se repite en las suertes siguientes.",
+   "verificar": [
+    {
+     "ref": "25:10",
+     "contiene": [
+      "la tercera para Zacur, con sus hijos y sus hermanos, doce"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "doce",
+    "12"
+   ],
+   "mostrar": "Doce"
+  },
+  {
+   "id": "1CR25-D01",
+   "dif": "dificil",
+   "ref": "1 Cr 25:1",
+   "pregunta": "¿Cómo eran los hombres apartados para el ministerio, hijos de Asaf, de Hemán y de Jedutún?",
+   "explicacion": "Se contó el número de ellos.",
+   "verificar": [
+    {
+     "ref": "25:1",
+     "contiene": [
+      "hombres idóneos para la obra de su ministerio"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Idóneos para la obra",
+    "Valientes para la guerra",
+    "Ancianos de sus tribus",
+    "Ricos en ganado"
+   ]
+  },
+  {
+   "id": "1CR25-D02",
+   "dif": "dificil",
+   "ref": "1 Cr 25:2",
+   "pregunta": "¿Cuántos hijos de Asaf se nombran entre los cantores? (escribe el número)",
+   "explicacion": "Estaban bajo la dirección de Asaf.",
+   "verificar": [
+    {
+     "ref": "25:2",
+     "contiene": [
+      "Zacur, José, Netanías y Asarela, hijos de Asaf"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "cuatro",
+    "4",
+    "cuatro hijos",
+    "4 hijos"
+   ],
+   "mostrar": "Cuatro"
+  },
+  {
+   "id": "1CR25-D03",
+   "dif": "dificil",
+   "ref": "1 Cr 25:2",
+   "pregunta": "¿Quién de estos cantores era hijo de Asaf?",
+   "explicacion": "A él le tocó la quinta suerte.",
+   "verificar": [
+    {
+     "ref": "25:2",
+     "contiene": [
+      "De los hijos de Asaf: Zacur, José, Netanías y Asarela"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Netanías",
+    "Gedalías",
+    "Hananías",
+    "Matatías"
+   ]
+  },
+  {
+   "id": "1CR25-D04",
+   "dif": "dificil",
+   "ref": "1 Cr 25:3",
+   "pregunta": "¿Cuántos hijos de Jedutún se nombran entre los cantores? (escribe el número)",
+   "explicacion": "El texto da el nombre de cada uno.",
+   "verificar": [
+    {
+     "ref": "25:3",
+     "contiene": [
+      "seis, bajo la dirección de su padre Jedutún"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "seis",
+    "6",
+    "seis hijos",
+    "6 hijos"
+   ],
+   "mostrar": "Seis"
+  },
+  {
+   "id": "1CR25-D05",
+   "dif": "dificil",
+   "ref": "1 Cr 25:3",
+   "pregunta": "¿Quién de estos cantores era hijo de Jedutún?",
+   "explicacion": "A él le tocó la duodécima suerte.",
+   "verificar": [
+    {
+     "ref": "25:3",
+     "contiene": [
+      "Gedalías, Zeri, Jesaías, Hasabías, Matatías y Simei"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Hasabías",
+    "Mahaziot",
+    "Josbecasa",
+    "Zacur"
+   ]
+  },
+  {
+   "id": "1CR25-D06",
+   "dif": "dificil",
+   "ref": "1 Cr 25:5",
+   "pregunta": "¿Qué título se da a Hemán en relación con las cosas de Dios?",
+   "explicacion": "También era padre de cantores.",
+   "verificar": [
+    {
+     "ref": "25:5",
+     "contiene": [
+      "Hemán, vidente del rey en las cosas de Dios"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "vidente",
+    "el vidente",
+    "vidente del rey",
+    "el vidente del rey"
+   ],
+   "mostrar": "Vidente del rey"
+  },
+  {
+   "id": "1CR25-D07",
+   "dif": "dificil",
+   "ref": "1 Cr 25:6",
+   "pregunta": "¿Qué instrumentos se usaban en la casa de Jehová, además de címbalos y arpas?",
+   "explicacion": "Acompañaban el ministerio del templo de Dios.",
+   "verificar": [
+    {
+     "ref": "25:6",
+     "contiene": [
+      "con címbalos, salterios y arpas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "salterios",
+    "los salterios",
+    "salterio",
+    "el salterio"
+   ],
+   "mostrar": "Salterios"
+  },
+  {
+   "id": "1CR25-D08",
+   "dif": "dificil",
+   "ref": "1 Cr 25:9",
+   "pregunta": "¿Para quién fue la segunda suerte de los cantores?",
+   "explicacion": "Se cuenta con él a sus hermanos e hijos.",
+   "verificar": [
+    {
+     "ref": "25:9",
+     "contiene": [
+      "la segunda para Gedalías"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Gedalías",
+    "Hanani",
+    "Maloti",
+    "Hotir"
+   ]
+  },
+  {
+   "id": "1CR25-D09",
+   "dif": "dificil",
+   "ref": "1 Cr 25:27",
+   "pregunta": "¿Para quién fue la vigésima suerte de los cantores?",
+   "explicacion": "Era uno de los hijos de Hemán.",
+   "verificar": [
+    {
+     "ref": "25:27",
+     "contiene": [
+      "la vigésima para Eliata"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Eliata",
+    "Gidalti",
+    "Jeremot",
+    "Hananías"
+   ]
+  },
+  {
+   "id": "1CR25-D10",
+   "dif": "dificil",
+   "ref": "1 Cr 25:31",
+   "pregunta": "¿Para quién fue la última suerte de los cantores?",
+   "explicacion": "Era uno de los hijos de Hemán.",
+   "verificar": [
+    {
+     "ref": "25:31",
+     "contiene": [
+      "la vigesimacuarta para Romanti-ezer"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Romanti-ezer",
+    "Mahaziot",
+    "Josbecasa",
+    "Simei"
+   ]
+  }
+ ]
+}

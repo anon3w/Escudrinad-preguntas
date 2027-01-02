@@ -1,0 +1,719 @@
+{
+ "libro": "1 Crónicas",
+ "nivel": "1 Crónicas 27",
+ "titulo": "Los oficiales del rey David",
+ "capitulos": [
+  27
+ ],
+ "preguntas": [
+  {
+   "id": "1CR27-F01",
+   "dif": "facil",
+   "ref": "1 Cr 27:1",
+   "pregunta": "¿De cuántos hombres era cada división que servía al rey David?",
+   "explicacion": "Todas tenían el mismo número.",
+   "verificar": [
+    {
+     "ref": "27:1",
+     "contiene": [
+      "siendo cada división de veinticuatro mil"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "24000",
+    "veinticuatro mil",
+    "24 mil",
+    "24000 hombres",
+    "veinticuatro mil hombres"
+   ],
+   "mostrar": "Veinticuatro mil"
+  },
+  {
+   "id": "1CR27-F02",
+   "dif": "facil",
+   "ref": "1 Cr 27:1",
+   "pregunta": "¿Cada cuánto entraban y salían las divisiones que servían al rey David?",
+   "explicacion": "Se turnaban durante todo el año.",
+   "verificar": [
+    {
+     "ref": "27:1",
+     "contiene": [
+      "las divisiones que entraban y salían cada mes durante todo el año"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cada mes",
+    "Cada semana",
+    "Cada día",
+    "Cada año"
+   ]
+  },
+  {
+   "id": "1CR27-F03",
+   "dif": "facil",
+   "ref": "1 Cr 27:2",
+   "pregunta": "¿Quién estaba sobre la primera división de David?",
+   "explicacion": "Era hijo de Zabdiel.",
+   "verificar": [
+    {
+     "ref": "27:2",
+     "contiene": [
+      "Sobre la primera división del primer mes estaba Jasobeam"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Jasobeam",
+    "Heldai",
+    "Maharai",
+    "Abiezer"
+   ]
+  },
+  {
+   "id": "1CR27-F04",
+   "dif": "facil",
+   "ref": "1 Cr 27:5",
+   "pregunta": "¿De qué sumo sacerdote era hijo Benaía, jefe de la tercera división?",
+   "explicacion": "No es el Benaía piratonita, jefe de otra división.",
+   "verificar": [
+    {
+     "ref": "27:5",
+     "contiene": [
+      "Benaía, hijo del sumo sacerdote Joiada"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "joiada",
+    "de joiada"
+   ],
+   "mostrar": "Joiada"
+  },
+  {
+   "id": "1CR27-F05",
+   "dif": "facil",
+   "ref": "1 Cr 27:7",
+   "pregunta": "¿Qué hermano de Joab fue el cuarto jefe de división?",
+   "explicacion": "Después de él estuvo su hijo Zebadías.",
+   "verificar": [
+    {
+     "ref": "27:7",
+     "contiene": [
+      "El cuarto jefe para el cuarto mes era Asael hermano de Joab"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "asael"
+   ],
+   "mostrar": "Asael"
+  },
+  {
+   "id": "1CR27-F06",
+   "dif": "facil",
+   "ref": "1 Cr 27:17",
+   "pregunta": "¿Quién era el jefe de los de Aarón?",
+   "explicacion": "Se le nombra junto al jefe de los levitas.",
+   "verificar": [
+    {
+     "ref": "27:17",
+     "contiene": [
+      "de los de Aarón, Sadoc"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sadoc",
+    "Abiatar",
+    "Hasabías",
+    "Ahitofel"
+   ]
+  },
+  {
+   "id": "1CR27-F07",
+   "dif": "facil",
+   "ref": "1 Cr 27:18",
+   "pregunta": "¿De quién era hermano Eliú, el jefe de la tribu de Judá?",
+   "explicacion": "Eliú era uno de varios hermanos.",
+   "verificar": [
+    {
+     "ref": "27:18",
+     "contiene": [
+      "De Judá, Eliú, uno de los hermanos de David"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De David",
+    "De Joab",
+    "De Abner",
+    "De Husai"
+   ]
+  },
+  {
+   "id": "1CR27-F08",
+   "dif": "facil",
+   "ref": "1 Cr 27:23",
+   "pregunta": "¿Como qué había dicho Jehová que multiplicaría a Israel?",
+   "explicacion": "Por eso David no tomó el número de los más jóvenes.",
+   "verificar": [
+    {
+     "ref": "27:23",
+     "contiene": [
+      "él multiplicaría a Israel como las estrellas del cielo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como las estrellas del cielo",
+    "Como la arena del mar",
+    "Como el polvo de la tierra",
+    "Como la hierba del campo"
+   ]
+  },
+  {
+   "id": "1CR27-F09",
+   "dif": "facil",
+   "ref": "1 Cr 27:24",
+   "pregunta": "¿Qué ocurrió con la cuenta del pueblo que hacía Joab?",
+   "explicacion": "Joab era hijo de Sarvia.",
+   "verificar": [
+    {
+     "ref": "27:24",
+     "contiene": [
+      "Joab hijo de Sarvia había comenzado a contar; pero no acabó"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "No la acabó",
+    "La repitió dos veces",
+    "La entregó a los levitas",
+    "La terminó en un año"
+   ]
+  },
+  {
+   "id": "1CR27-F10",
+   "dif": "facil",
+   "ref": "1 Cr 27:25",
+   "pregunta": "¿Qué tenía a su cargo Azmavet hijo de Adiel?",
+   "explicacion": "Otro oficial se ocupaba de lo guardado fuera, en campos y aldeas.",
+   "verificar": [
+    {
+     "ref": "27:25",
+     "contiene": [
+      "Azmavet hijo de Adiel tenía a su cargo los tesoros del rey"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los tesoros del rey",
+    "Los caballos del rey",
+    "Las armas del rey",
+    "Los cantores del rey"
+   ]
+  },
+  {
+   "id": "1CR27-F11",
+   "dif": "facil",
+   "ref": "1 Cr 27:27",
+   "pregunta": "¿Qué tenía a su cargo Simei ramatita en la hacienda de David?",
+   "explicacion": "Era uno de los administradores del rey.",
+   "verificar": [
+    {
+     "ref": "27:27",
+     "contiene": [
+      "De las viñas, Simei ramatita"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "las vinas",
+    "vinas",
+    "de las vinas"
+   ],
+   "mostrar": "Las viñas"
+  },
+  {
+   "id": "1CR27-F12",
+   "dif": "facil",
+   "ref": "1 Cr 27:29",
+   "pregunta": "¿Dónde pastaba el ganado de David que cuidaba Sitrai?",
+   "explicacion": "Había otro ganado a cargo de Safat.",
+   "verificar": [
+    {
+     "ref": "27:29",
+     "contiene": [
+      "Del ganado que pastaba en Sarón, Sitrai"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En Sarón",
+    "En Galaad",
+    "En Basán",
+    "En Hebrón"
+   ]
+  },
+  {
+   "id": "1CR27-F13",
+   "dif": "facil",
+   "ref": "1 Cr 27:30",
+   "pregunta": "¿Qué animales de David tenía a su cargo Obil ismaelita?",
+   "explicacion": "Otros animales tenían su propio encargado.",
+   "verificar": [
+    {
+     "ref": "27:30",
+     "contiene": [
+      "De los camellos, Obil ismaelita"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los camellos",
+    "Los caballos",
+    "Los bueyes",
+    "Las cabras"
+   ]
+  },
+  {
+   "id": "1CR27-F14",
+   "dif": "facil",
+   "ref": "1 Cr 27:31",
+   "pregunta": "¿Qué animales de David tenía a su cargo Jaziz agareno?",
+   "explicacion": "Cierra la lista de administradores de la hacienda.",
+   "verificar": [
+    {
+     "ref": "27:31",
+     "contiene": [
+      "y de las ovejas, Jaziz agareno"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ovejas",
+    "las ovejas",
+    "de las ovejas"
+   ],
+   "mostrar": "Las ovejas"
+  },
+  {
+   "id": "1CR27-F15",
+   "dif": "facil",
+   "ref": "1 Cr 27:32",
+   "pregunta": "¿Qué parentesco tenía con David el Jonatán que era varón prudente y escriba?",
+   "explicacion": "No es el Jonatán hijo de Uzías.",
+   "verificar": [
+    {
+     "ref": "27:32",
+     "contiene": [
+      "Jonatán tío de David era consejero, varón prudente y escriba"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tio",
+    "su tio",
+    "era su tio",
+    "tio de david",
+    "el tio"
+   ],
+   "mostrar": "Era su tío"
+  },
+  {
+   "id": "1CR27-F16",
+   "dif": "facil",
+   "ref": "1 Cr 27:33",
+   "pregunta": "¿Qué era Ahitofel para el rey David?",
+   "explicacion": "Otros dos hombres estaban después de él.",
+   "verificar": [
+    {
+     "ref": "27:33",
+     "contiene": [
+      "También Ahitofel era consejero del rey"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Su consejero",
+    "Su copero",
+    "Su escudero",
+    "Su portero"
+   ]
+  },
+  {
+   "id": "1CR27-F17",
+   "dif": "facil",
+   "ref": "1 Cr 27:33",
+   "pregunta": "¿A quién se llama «amigo del rey» entre los hombres de David?",
+   "explicacion": "Aparece nombrado junto a Ahitofel.",
+   "verificar": [
+    {
+     "ref": "27:33",
+     "contiene": [
+      "Husai arquita amigo del rey"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A Husai arquita",
+    "A Ezri hijo de Quelub",
+    "A Obil ismaelita",
+    "A Zabdi sifmita"
+   ]
+  },
+  {
+   "id": "1CR27-D01",
+   "dif": "dificil",
+   "ref": "1 Cr 27:6",
+   "pregunta": "¿Entre cuántos era valiente Benaía, el jefe de la tercera división?",
+   "explicacion": "Su hijo Amisabad estaba en su división.",
+   "verificar": [
+    {
+     "ref": "27:6",
+     "contiene": [
+      "Este Benaía era valiente entre los treinta"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "30",
+    "treinta",
+    "entre los treinta",
+    "los treinta",
+    "entre treinta"
+   ],
+   "mostrar": "Entre los treinta"
+  },
+  {
+   "id": "1CR27-D02",
+   "dif": "dificil",
+   "ref": "1 Cr 27:9",
+   "pregunta": "¿De dónde era Ira hijo de Iques, el sexto jefe de división?",
+   "explicacion": "Su división tenía tantos hombres como las demás.",
+   "verificar": [
+    {
+     "ref": "27:9",
+     "contiene": [
+      "Ira hijo de Iques, de Tecoa"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Tecoa",
+    "De Belén",
+    "De Anatot",
+    "De Hebrón"
+   ]
+  },
+  {
+   "id": "1CR27-D03",
+   "dif": "dificil",
+   "ref": "1 Cr 27:21",
+   "pregunta": "¿De quién era hijo Jaasiel, jefe de la tribu de Benjamín?",
+   "explicacion": "Figura entre los jefes de las tribus de Israel.",
+   "verificar": [
+    {
+     "ref": "27:21",
+     "contiene": [
+      "de los de Benjamín, Jaasiel hijo de Abner"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "abner",
+    "de abner"
+   ],
+   "mostrar": "Abner"
+  },
+  {
+   "id": "1CR27-D04",
+   "dif": "dificil",
+   "ref": "1 Cr 27:23",
+   "pregunta": "¿De cuántos años abajo eran los israelitas cuyo número no tomó David?",
+   "explicacion": "Tuvo en cuenta lo que Jehová había dicho de Israel.",
+   "verificar": [
+    {
+     "ref": "27:23",
+     "contiene": [
+      "no tomó David el número de los que eran de veinte años abajo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "20",
+    "veinte",
+    "veinte anos",
+    "20 anos",
+    "de veinte anos",
+    "de 20 anos",
+    "de veinte"
+   ],
+   "mostrar": "Veinte años"
+  },
+  {
+   "id": "1CR27-D05",
+   "dif": "dificil",
+   "ref": "1 Cr 27:24",
+   "pregunta": "¿Qué vino sobre Israel por la cuenta de Joab hijo de Sarvia?",
+   "explicacion": "El texto lo da como consecuencia de aquella cuenta.",
+   "verificar": [
+    {
+     "ref": "27:24",
+     "contiene": [
+      "pues por esto vino el castigo sobre Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El castigo",
+    "La alabanza",
+    "La paz",
+    "La abundancia"
+   ]
+  },
+  {
+   "id": "1CR27-D06",
+   "dif": "dificil",
+   "ref": "1 Cr 27:24",
+   "pregunta": "¿En qué registro no fue puesto el número de los que contó Joab?",
+   "explicacion": "Aquel número quedó sin anotar.",
+   "verificar": [
+    {
+     "ref": "27:24",
+     "contiene": [
+      "el número no fue puesto en el registro de las crónicas del rey David"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En el de las crónicas del rey David",
+    "En el de las casas de los levitas",
+    "En el de los jefes de las tribus",
+    "En el de los tesoros del rey"
+   ]
+  },
+  {
+   "id": "1CR27-D07",
+   "dif": "dificil",
+   "ref": "1 Cr 27:25",
+   "pregunta": "¿Quién tenía a su cargo los tesoros de los campos, ciudades, aldeas y torres?",
+   "explicacion": "No es el Jonatán emparentado con David.",
+   "verificar": [
+    {
+     "ref": "27:25",
+     "contiene": [
+      "Jonatán hijo de Uzías los tesoros de los campos, de las ciudades"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Jonatán hijo de Uzías",
+    "Safat hijo de Adlai",
+    "Ezri hijo de Quelub",
+    "Jehiel hijo de Hacmoni"
+   ]
+  },
+  {
+   "id": "1CR27-D08",
+   "dif": "dificil",
+   "ref": "1 Cr 27:26",
+   "pregunta": "¿Sobre qué trabajadores de David estaba Ezri hijo de Quelub?",
+   "explicacion": "Forma parte de los administradores de la hacienda.",
+   "verificar": [
+    {
+     "ref": "27:26",
+     "contiene": [
+      "los que trabajaban en la labranza de las tierras, Ezri hijo de Quelub"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los que labraban las tierras",
+    "Los que cortaban la madera",
+    "Los que guardaban las torres",
+    "Los que trasquilaban las ovejas"
+   ]
+  },
+  {
+   "id": "1CR27-D09",
+   "dif": "dificil",
+   "ref": "1 Cr 27:27",
+   "pregunta": "¿Qué tenía a su cargo Zabdi sifmita en la hacienda de David?",
+   "explicacion": "Era uno de los administradores de la hacienda.",
+   "verificar": [
+    {
+     "ref": "27:27",
+     "contiene": [
+      "del fruto de las viñas para las bodegas, Zabdi sifmita"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "El fruto de las viñas para las bodegas",
+    "El trigo de los campos para los graneros",
+    "La lana de las ovejas para los vestidos",
+    "La madera de los bosques para las torres"
+   ]
+  },
+  {
+   "id": "1CR27-D10",
+   "dif": "dificil",
+   "ref": "1 Cr 27:28",
+   "pregunta": "¿En qué región estaban los olivares e higuerales que cuidaba Baal-hanán?",
+   "explicacion": "Baal-hanán era gederita.",
+   "verificar": [
+    {
+     "ref": "27:28",
+     "contiene": [
+      "De los olivares e higuerales de la Sefela, Baal-hanán"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "la sefela",
+    "sefela",
+    "en la sefela",
+    "de la sefela"
+   ],
+   "mostrar": "En la Sefela"
+  },
+  {
+   "id": "1CR27-D11",
+   "dif": "dificil",
+   "ref": "1 Cr 27:28",
+   "pregunta": "¿Quién tenía a su cargo los almacenes del aceite de David?",
+   "explicacion": "El texto da solo su nombre, sin decir de quién era hijo.",
+   "verificar": [
+    {
+     "ref": "27:28",
+     "contiene": [
+      "de los almacenes del aceite, Joás"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Joás",
+    "Jehedías",
+    "Sitrai",
+    "Azmavet"
+   ]
+  },
+  {
+   "id": "1CR27-D12",
+   "dif": "dificil",
+   "ref": "1 Cr 27:29",
+   "pregunta": "¿Dónde estaba el ganado de David que cuidaba Safat hijo de Adlai?",
+   "explicacion": "Otro ganado lo cuidaba Sitrai.",
+   "verificar": [
+    {
+     "ref": "27:29",
+     "contiene": [
+      "del ganado que estaba en los valles, Safat hijo de Adlai"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En los valles",
+    "En los montes",
+    "En el desierto",
+    "En las islas"
+   ]
+  },
+  {
+   "id": "1CR27-D13",
+   "dif": "dificil",
+   "ref": "1 Cr 27:30",
+   "pregunta": "¿Quién tenía a su cargo las asnas de David?",
+   "explicacion": "Aparece entre los administradores de la hacienda.",
+   "verificar": [
+    {
+     "ref": "27:30",
+     "contiene": [
+      "de las asnas, Jehedías meronotita"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Jehedías meronotita",
+    "Baal-hanán gederita",
+    "Simei ramatita",
+    "Husai arquita"
+   ]
+  },
+  {
+   "id": "1CR27-D14",
+   "dif": "dificil",
+   "ref": "1 Cr 27:32",
+   "pregunta": "¿Con quiénes estaba Jehiel hijo de Hacmoni?",
+   "explicacion": "Se le nombra entre los hombres cercanos a David.",
+   "verificar": [
+    {
+     "ref": "27:32",
+     "contiene": [
+      "Jehiel hijo de Hacmoni estaba con los hijos del rey"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con los hijos del rey",
+    "Con los jefes de las tribus",
+    "Con los sacerdotes",
+    "Con los guardas del ganado"
+   ]
+  },
+  {
+   "id": "1CR27-D15",
+   "dif": "dificil",
+   "ref": "1 Cr 27:34",
+   "pregunta": "Además de Joiada hijo de Benaía, ¿quién estaba después de Ahitofel, el consejero del rey?",
+   "explicacion": "Se le nombra junto a Joiada.",
+   "verificar": [
+    {
+     "ref": "27:34",
+     "contiene": [
+      "Después de Ahitofel estaba Joiada hijo de Benaía, y Abiatar"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "abiatar"
+   ],
+   "mostrar": "Abiatar"
+  }
+ ]
+}

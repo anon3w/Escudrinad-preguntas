@@ -1,0 +1,719 @@
+{
+ "libro": "2 Crónicas",
+ "nivel": "2 Crónicas 1",
+ "titulo": "Salomón pide sabiduría",
+ "capitulos": [
+  1
+ ],
+ "preguntas": [
+  {
+   "id": "2CR01-F01",
+   "dif": "facil",
+   "ref": "2 Cr 1:1",
+   "pregunta": "¿Qué hizo Jehová con Salomón cuando fue afirmado en su reino?",
+   "explicacion": "Dios estaba con él.",
+   "verificar": [
+    {
+     "ref": "1:1",
+     "contiene": [
+      "Jehová su Dios estaba con él, y lo engrandeció sobremanera"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo engrandeció sobremanera",
+    "Lo envió contra Siria",
+    "Lo apartó de Jerusalén",
+    "Lo probó con enfermedad"
+   ]
+  },
+  {
+   "id": "2CR01-F02",
+   "dif": "facil",
+   "ref": "2 Cr 1:2",
+   "pregunta": "¿A quién convocó Salomón después de ser afirmado en su reino?",
+   "explicacion": "Después fue con la asamblea al lugar alto.",
+   "verificar": [
+    {
+     "ref": "1:2",
+     "contiene": [
+      "convocó Salomón a todo Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A todo Israel",
+    "Solo a la tribu de Judá",
+    "Solo a los levitas",
+    "A los reyes vecinos"
+   ]
+  },
+  {
+   "id": "2CR01-F03",
+   "dif": "facil",
+   "ref": "2 Cr 1:3",
+   "pregunta": "¿En qué lugar estaba el tabernáculo de reunión cuando Salomón fue allí con toda la asamblea?",
+   "explicacion": "Era un lugar alto.",
+   "verificar": [
+    {
+     "ref": "1:3",
+     "contiene": [
+      "al lugar alto que había en Gabaón; porque allí estaba el tabernáculo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "gabaon",
+    "en gabaon"
+   ],
+   "mostrar": "Gabaón"
+  },
+  {
+   "id": "2CR01-F04",
+   "dif": "facil",
+   "ref": "2 Cr 1:4",
+   "pregunta": "¿Dónde había levantado David una tienda para el arca de Dios?",
+   "explicacion": "Era el lugar que le había preparado.",
+   "verificar": [
+    {
+     "ref": "1:4",
+     "contiene": [
+      "él le había levantado una tienda en Jerusalén"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jerusalen",
+    "en jerusalen"
+   ],
+   "mostrar": "Jerusalén"
+  },
+  {
+   "id": "2CR01-F05",
+   "dif": "facil",
+   "ref": "2 Cr 1:6",
+   "pregunta": "¿De qué metal era el altar sobre el que Salomón ofreció holocaustos en el tabernáculo?",
+   "explicacion": "Salomón subió allá delante de Jehová.",
+   "verificar": [
+    {
+     "ref": "1:6",
+     "contiene": [
+      "al altar de bronce que estaba en el tabernáculo de reunión"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "bronce",
+    "de bronce"
+   ],
+   "mostrar": "Bronce"
+  },
+  {
+   "id": "2CR01-F06",
+   "dif": "facil",
+   "ref": "2 Cr 1:6",
+   "pregunta": "¿Cuántos holocaustos ofreció Salomón delante de Jehová en el tabernáculo?",
+   "explicacion": "Había ido allí con la asamblea.",
+   "verificar": [
+    {
+     "ref": "1:6",
+     "contiene": [
+      "ofreció sobre él mil holocaustos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "mil",
+    "1000",
+    "mil holocaustos",
+    "1000 holocaustos"
+   ],
+   "mostrar": "Mil"
+  },
+  {
+   "id": "2CR01-F07",
+   "dif": "facil",
+   "ref": "2 Cr 1:7",
+   "pregunta": "¿Cuándo se apareció Dios a Salomón, después de que este ofreciera los holocaustos?",
+   "explicacion": "Le dijo que pidiera lo que quisiera.",
+   "verificar": [
+    {
+     "ref": "1:7",
+     "contiene": [
+      "aquella noche apareció Dios a Salomón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Aquella noche",
+    "A los tres días",
+    "Al mes siguiente",
+    "Al cabo de un año"
+   ]
+  },
+  {
+   "id": "2CR01-F08",
+   "dif": "facil",
+   "ref": "2 Cr 1:8",
+   "pregunta": "¿Qué dice Salomón que Dios ha tenido con su padre David?",
+   "explicacion": "Salomón se lo dice a Dios en su respuesta.",
+   "verificar": [
+    {
+     "ref": "1:8",
+     "contiene": [
+      "Tú has tenido con David mi padre gran misericordia"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "gran misericordia",
+    "misericordia",
+    "mucha misericordia"
+   ],
+   "mostrar": "Gran misericordia"
+  },
+  {
+   "id": "2CR01-F09",
+   "dif": "facil",
+   "ref": "2 Cr 1:9",
+   "pregunta": "¿Con qué compara Salomón lo numeroso que es su pueblo?",
+   "explicacion": "Dios lo había puesto por rey sobre él.",
+   "verificar": [
+    {
+     "ref": "1:9",
+     "contiene": [
+      "un pueblo numeroso como el polvo de la tierra"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con el polvo de la tierra",
+    "Con las estrellas del cielo",
+    "Con la arena del mar",
+    "Con la hierba del campo"
+   ]
+  },
+  {
+   "id": "2CR01-F10",
+   "dif": "facil",
+   "ref": "2 Cr 1:10",
+   "pregunta": "¿Qué dos cosas pidió Salomón a Dios para sí?",
+   "explicacion": "Dios le concedió las dos.",
+   "verificar": [
+    {
+     "ref": "1:10",
+     "contiene": [
+      "Dame ahora sabiduría y ciencia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sabiduría y ciencia",
+    "Riquezas y honra",
+    "Salud y larga vida",
+    "Fuerza y victoria"
+   ]
+  },
+  {
+   "id": "2CR01-F11",
+   "dif": "facil",
+   "ref": "2 Cr 1:12",
+   "pregunta": "¿Qué prometió Dios dar a Salomón, además de lo que había pedido?",
+   "explicacion": "Salomón no lo había pedido.",
+   "verificar": [
+    {
+     "ref": "1:12",
+     "contiene": [
+      "también te daré riquezas, bienes y gloria"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Riquezas, bienes y gloria",
+    "Hijos, siervos y ganados",
+    "Paz, lluvias y cosechas",
+    "Tierras, puertos y naves"
+   ]
+  },
+  {
+   "id": "2CR01-F12",
+   "dif": "facil",
+   "ref": "2 Cr 1:15",
+   "pregunta": "¿Como qué acumuló Salomón la plata y el oro en la ciudad?",
+   "explicacion": "Fue en Jerusalén.",
+   "verificar": [
+    {
+     "ref": "1:15",
+     "contiene": [
+      "acumuló el rey plata y oro en Jerusalén como piedras"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Como piedras",
+    "Como arena",
+    "Como trigo",
+    "Como hojas"
+   ]
+  },
+  {
+   "id": "2CR01-F13",
+   "dif": "facil",
+   "ref": "2 Cr 1:15",
+   "pregunta": "¿Qué madera acumuló Salomón en abundancia en su ciudad?",
+   "explicacion": "También acumuló plata y oro.",
+   "verificar": [
+    {
+     "ref": "1:15",
+     "contiene": [
+      "y cedro como cabrahigos de la Sefela en abundancia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cedro",
+    "Olivo",
+    "Acacia",
+    "Encina"
+   ]
+  },
+  {
+   "id": "2CR01-F14",
+   "dif": "facil",
+   "ref": "2 Cr 1:16",
+   "pregunta": "¿De qué país se traían los caballos para Salomón?",
+   "explicacion": "También se compraban allí carros.",
+   "verificar": [
+    {
+     "ref": "1:16",
+     "contiene": [
+      "caballos y lienzos finos de Egipto para Salomón"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "egipto",
+    "de egipto"
+   ],
+   "mostrar": "Egipto"
+  },
+  {
+   "id": "2CR01-F15",
+   "dif": "facil",
+   "ref": "2 Cr 1:16",
+   "pregunta": "¿Quiénes compraban los caballos para el rey Salomón?",
+   "explicacion": "Lo hacían por contrato.",
+   "verificar": [
+    {
+     "ref": "1:16",
+     "contiene": [
+      "los mercaderes del rey compraban por contrato caballos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los mercaderes del rey",
+    "Los levitas del tabernáculo",
+    "Los jueces de Israel",
+    "Los siervos de Hiram"
+   ]
+  },
+  {
+   "id": "2CR01-D01",
+   "dif": "dificil",
+   "ref": "2 Cr 1:2",
+   "pregunta": "¿A quiénes convocó Salomón junto con los jefes de millares y de centenas y los príncipes?",
+   "explicacion": "Después fueron todos con él al lugar alto.",
+   "verificar": [
+    {
+     "ref": "1:2",
+     "contiene": [
+      "a jefes de millares y de centenas, a jueces"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los jueces",
+    "A los porteros",
+    "A los cantores",
+    "A los escribas"
+   ]
+  },
+  {
+   "id": "2CR01-D02",
+   "dif": "dificil",
+   "ref": "2 Cr 1:4",
+   "pregunta": "¿De dónde había traído David el arca de Dios?",
+   "explicacion": "La llevó al lugar que él le había preparado.",
+   "verificar": [
+    {
+     "ref": "1:4",
+     "contiene": [
+      "David había traído el arca de Dios de Quiriat-jearim"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Quiriat-jearim",
+    "Bet-semes",
+    "Silo",
+    "Asdod"
+   ]
+  },
+  {
+   "id": "2CR01-D03",
+   "dif": "dificil",
+   "ref": "2 Cr 1:5",
+   "pregunta": "¿Quién había hecho el altar que estaba delante del tabernáculo al que fue Salomón?",
+   "explicacion": "Salomón fue allí con la asamblea.",
+   "verificar": [
+    {
+     "ref": "1:5",
+     "contiene": [
+      "el altar de bronce que había hecho Bezaleel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Bezaleel",
+    "Aholiab",
+    "Eleazar",
+    "Itamar"
+   ]
+  },
+  {
+   "id": "2CR01-D04",
+   "dif": "dificil",
+   "ref": "2 Cr 1:5",
+   "pregunta": "¿Cómo se llamaba el padre del que hizo el altar que estaba delante del tabernáculo?",
+   "explicacion": "El texto nombra también a su abuelo, Hur.",
+   "verificar": [
+    {
+     "ref": "1:5",
+     "contiene": [
+      "Bezaleel hijo de Uri, hijo de Hur"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Uri",
+    "Amram",
+    "Coat",
+    "Ahisamac"
+   ]
+  },
+  {
+   "id": "2CR01-D05",
+   "dif": "dificil",
+   "ref": "2 Cr 1:9",
+   "pregunta": "¿Qué pide Salomón a Dios que sea confirmado?",
+   "explicacion": "Lo dice al responder a Dios.",
+   "verificar": [
+    {
+     "ref": "1:9",
+     "contiene": [
+      "Confírmese pues, ahora, oh Jehová Dios, tu palabra dada a David mi padre"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La palabra dada a David",
+    "La victoria sobre Siria",
+    "La unción de los jueces",
+    "La alianza con Egipto"
+   ]
+  },
+  {
+   "id": "2CR01-D06",
+   "dif": "dificil",
+   "ref": "2 Cr 1:10",
+   "pregunta": "¿Delante de quién quiere Salomón poder presentarse con lo que pide a Dios?",
+   "explicacion": "Se lo explica a Dios aquella noche.",
+   "verificar": [
+    {
+     "ref": "1:10",
+     "contiene": [
+      "para presentarme delante de este pueblo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Delante del pueblo",
+    "Delante de sus enemigos",
+    "Delante de los sacerdotes",
+    "Delante de otros reyes"
+   ]
+  },
+  {
+   "id": "2CR01-D07",
+   "dif": "dificil",
+   "ref": "2 Cr 1:10",
+   "pregunta": "¿Qué pregunta hace Salomón a Dios acerca de su pueblo tan grande?",
+   "explicacion": "La hace después de su petición.",
+   "verificar": [
+    {
+     "ref": "1:10",
+     "contiene": [
+      "¿quién podrá gobernar a este tu pueblo tan grande?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Quién podrá gobernarlo",
+    "Quién podrá contarlo",
+    "Quién podrá alimentarlo",
+    "Quién podrá vencerlo"
+   ]
+  },
+  {
+   "id": "2CR01-D08",
+   "dif": "dificil",
+   "ref": "2 Cr 1:11",
+   "pregunta": "Según Dios, ¿la vida de quiénes no pidió Salomón?",
+   "explicacion": "Dios tuvo en cuenta lo que había en su corazón.",
+   "verificar": [
+    {
+     "ref": "1:11",
+     "contiene": [
+      "ni la vida de los que te quieren mal"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De los que lo quieren mal",
+    "De los que sirven en su casa",
+    "De los jefes de las tribus",
+    "De los hijos de David"
+   ]
+  },
+  {
+   "id": "2CR01-D09",
+   "dif": "dificil",
+   "ref": "2 Cr 1:12",
+   "pregunta": "¿Qué dijo Dios a Salomón sobre lo que le daría además de lo pedido?",
+   "explicacion": "Se lo dijo Dios aquella noche.",
+   "verificar": [
+    {
+     "ref": "1:12",
+     "contiene": [
+      "como nunca tuvieron los reyes que han sido antes de ti, ni tendrán los que vengan después de ti"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Que ningún otro rey lo tendría igual",
+    "Que pasaría a todos sus hijos",
+    "Que le duraría hasta la vejez",
+    "Que lo repartiría con su pueblo"
+   ]
+  },
+  {
+   "id": "2CR01-D10",
+   "dif": "dificil",
+   "ref": "2 Cr 1:14",
+   "pregunta": "¿Cuántos carros tuvo Salomón?",
+   "explicacion": "Juntó también gente de a caballo.",
+   "verificar": [
+    {
+     "ref": "1:14",
+     "contiene": [
+      "tuvo mil cuatrocientos carros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Mil cuatrocientos",
+    "Novecientos",
+    "Dos mil trescientos",
+    "Tres mil seiscientos"
+   ]
+  },
+  {
+   "id": "2CR01-D11",
+   "dif": "dificil",
+   "ref": "2 Cr 1:14",
+   "pregunta": "¿Cuántos jinetes tuvo Salomón?",
+   "explicacion": "Una parte estaba con el rey.",
+   "verificar": [
+    {
+     "ref": "1:14",
+     "contiene": [
+      "y doce mil jinetes"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "doce mil",
+    "12000",
+    "doce mil jinetes",
+    "12000 jinetes",
+    "12 mil"
+   ],
+   "mostrar": "Doce mil"
+  },
+  {
+   "id": "2CR01-D12",
+   "dif": "dificil",
+   "ref": "2 Cr 1:14",
+   "pregunta": "¿Dónde puso Salomón a sus jinetes, además de los que tenía consigo?",
+   "explicacion": "Otros estaban con el rey en Jerusalén.",
+   "verificar": [
+    {
+     "ref": "1:14",
+     "contiene": [
+      "los cuales puso en las ciudades de los carros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En las ciudades de los carros",
+    "En las ciudades de los levitas",
+    "En las ciudades de la costa",
+    "En las ciudades de los heteos"
+   ]
+  },
+  {
+   "id": "2CR01-D13",
+   "dif": "dificil",
+   "ref": "2 Cr 1:15",
+   "pregunta": "¿Con qué árboles de la Sefela se compara la madera que acumuló Salomón?",
+   "explicacion": "La comparación es por su abundancia.",
+   "verificar": [
+    {
+     "ref": "1:15",
+     "contiene": [
+      "como cabrahigos de la Sefela en abundancia"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cabrahigos",
+    "Almendros",
+    "Granados",
+    "Algarrobos"
+   ]
+  },
+  {
+   "id": "2CR01-D14",
+   "dif": "dificil",
+   "ref": "2 Cr 1:16",
+   "pregunta": "¿Qué tejido se compraba por contrato para Salomón?",
+   "explicacion": "Se compraba en el mismo país que los caballos.",
+   "verificar": [
+    {
+     "ref": "1:16",
+     "contiene": [
+      "compraban por contrato caballos y lienzos finos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lienzos finos",
+    "Mantos de púrpura",
+    "Telas de cilicio",
+    "Paños de grana"
+   ]
+  },
+  {
+   "id": "2CR01-D15",
+   "dif": "dificil",
+   "ref": "2 Cr 1:17",
+   "pregunta": "¿Cuántas piezas de plata costaba un carro comprado para Salomón?",
+   "explicacion": "El caballo tenía otro precio.",
+   "verificar": [
+    {
+     "ref": "1:17",
+     "contiene": [
+      "un carro por seiscientas piezas de plata"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "seiscientas",
+    "600",
+    "seiscientas piezas",
+    "600 piezas",
+    "seiscientas piezas de plata",
+    "600 piezas de plata"
+   ],
+   "mostrar": "Seiscientas"
+  },
+  {
+   "id": "2CR01-D16",
+   "dif": "dificil",
+   "ref": "2 Cr 1:17",
+   "pregunta": "¿Cuántas piezas de plata costaba un caballo comprado para Salomón?",
+   "explicacion": "El carro tenía otro precio.",
+   "verificar": [
+    {
+     "ref": "1:17",
+     "contiene": [
+      "un caballo por ciento cincuenta"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ciento cincuenta",
+    "150",
+    "ciento cincuenta piezas",
+    "150 piezas",
+    "ciento cincuenta piezas de plata",
+    "150 piezas de plata"
+   ],
+   "mostrar": "Ciento cincuenta"
+  },
+  {
+   "id": "2CR01-D17",
+   "dif": "dificil",
+   "ref": "2 Cr 1:17",
+   "pregunta": "¿Para los reyes de qué pueblo se compraban carros y caballos, además de los de Siria?",
+   "explicacion": "Compraban por medio de los mismos que servían a Salomón.",
+   "verificar": [
+    {
+     "ref": "1:17",
+     "contiene": [
+      "para todos los reyes de los heteos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los heteos",
+    "Los filisteos",
+    "Los moabitas",
+    "Los amalecitas"
+   ]
+  }
+ ]
+}

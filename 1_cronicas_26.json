@@ -1,0 +1,676 @@
+{
+ "libro": "1 Crónicas",
+ "nivel": "1 Crónicas 26",
+ "titulo": "Los porteros de la casa de Jehová",
+ "capitulos": [
+  26
+ ],
+ "preguntas": [
+  {
+   "id": "1CR26-F01",
+   "dif": "facil",
+   "ref": "1 Cr 26:1",
+   "pregunta": "¿De quién era hijo el portero Meselemías?",
+   "explicacion": "Era de los coreítas.",
+   "verificar": [
+    {
+     "ref": "26:1",
+     "contiene": [
+      "de los coreítas, Meselemías hijo de Coré"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Coré",
+    "Merari",
+    "Gersón",
+    "Cis"
+   ]
+  },
+  {
+   "id": "1CR26-F02",
+   "dif": "facil",
+   "ref": "1 Cr 26:5",
+   "pregunta": "¿Qué había hecho Dios con el portero Obed-edom?",
+   "explicacion": "Se dice al terminar la lista de sus hijos.",
+   "verificar": [
+    {
+     "ref": "26:5",
+     "contiene": [
+      "porque Dios había bendecido a Obed-edom"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo había bendecido",
+    "Lo había castigado",
+    "Lo había probado",
+    "Lo había ungido"
+   ]
+  },
+  {
+   "id": "1CR26-F03",
+   "dif": "facil",
+   "ref": "1 Cr 26:8",
+   "pregunta": "¿Cuántos eran los de Obed-edom, contando a sus hijos y hermanos?",
+   "explicacion": "Eran hombres robustos y fuertes para el servicio.",
+   "verificar": [
+    {
+     "ref": "26:8",
+     "contiene": [
+      "robustos y fuertes para el servicio; sesenta y dos, de Obed-edom"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sesenta y dos",
+    "Veintidós",
+    "Cuarenta y ocho",
+    "Ochenta y cuatro"
+   ]
+  },
+  {
+   "id": "1CR26-F04",
+   "dif": "facil",
+   "ref": "1 Cr 26:10",
+   "pregunta": "¿Qué hizo Hosa con su hijo Simri, aunque no era el primogénito?",
+   "explicacion": "Simri encabeza la lista de los hijos de Hosa.",
+   "verificar": [
+    {
+     "ref": "26:10",
+     "contiene": [
+      "aunque no era el primogénito, mas su padre lo puso por jefe"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo puso por jefe",
+    "Lo envió a la guerra",
+    "Lo entregó al rey",
+    "Lo nombró escriba"
+   ]
+  },
+  {
+   "id": "1CR26-F05",
+   "dif": "facil",
+   "ref": "1 Cr 26:13",
+   "pregunta": "¿Cómo se decidió qué porteros guardarían cada puerta de la casa de Jehová?",
+   "explicacion": "Participaron el pequeño y el grande, según sus casas paternas.",
+   "verificar": [
+    {
+     "ref": "26:13",
+     "contiene": [
+      "Echaron suertes, el pequeño con el grande"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Echando suertes",
+    "Por orden de edad",
+    "Por mandato de un profeta",
+    "Por votación del pueblo"
+   ]
+  },
+  {
+   "id": "1CR26-F06",
+   "dif": "facil",
+   "ref": "1 Cr 26:14",
+   "pregunta": "¿A qué portero le correspondió la puerta del oriente?",
+   "explicacion": "Es la primera puerta que se asigna.",
+   "verificar": [
+    {
+     "ref": "26:14",
+     "contiene": [
+      "la suerte para la del oriente cayó a Selemías"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Selemías",
+    "Obed-edom",
+    "Hosa",
+    "Supim"
+   ]
+  },
+  {
+   "id": "1CR26-F07",
+   "dif": "facil",
+   "ref": "1 Cr 26:14",
+   "pregunta": "¿Qué hijo de Selemías quedó con la puerta del norte?",
+   "explicacion": "También a él lo incluyeron en el reparto de las puertas.",
+   "verificar": [
+    {
+     "ref": "26:14",
+     "contiene": [
+      "metieron en las suertes a Zacarías su hijo",
+      "salió la suerte suya para la del norte"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "zacarias"
+   ],
+   "mostrar": "Zacarías"
+  },
+  {
+   "id": "1CR26-F08",
+   "dif": "facil",
+   "ref": "1 Cr 26:15",
+   "pregunta": "¿A qué portero le correspondió la puerta del sur?",
+   "explicacion": "A sus hijos se les asignó otro lugar.",
+   "verificar": [
+    {
+     "ref": "26:15",
+     "contiene": [
+      "para Obed-edom la puerta del sur"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "obed edom",
+    "obededom",
+    "a obed edom",
+    "a obededom"
+   ],
+   "mostrar": "Obed-edom"
+  },
+  {
+   "id": "1CR26-F09",
+   "dif": "facil",
+   "ref": "1 Cr 26:16",
+   "pregunta": "¿A quiénes les correspondió la puerta del occidente?",
+   "explicacion": "Allí se correspondían guardia con guardia.",
+   "verificar": [
+    {
+     "ref": "26:16",
+     "contiene": [
+      "Para Supim y Hosa, la del occidente"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A Supim y Hosa",
+    "A Zetam y Joel",
+    "A Otni y Rafael",
+    "A Hilcías y Tebalías"
+   ]
+  },
+  {
+   "id": "1CR26-F10",
+   "dif": "facil",
+   "ref": "1 Cr 26:20",
+   "pregunta": "¿Qué tenía a su cargo el levita Ahías?",
+   "explicacion": "También se ocupaba de los de las cosas santificadas.",
+   "verificar": [
+    {
+     "ref": "26:20",
+     "contiene": [
+      "Ahías tenía cargo de los tesoros de la casa de Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los tesoros de la casa de Dios",
+    "Las lámparas de la casa de Dios",
+    "Los cantores de la casa de Dios",
+    "Los panes de la casa de Dios"
+   ]
+  },
+  {
+   "id": "1CR26-F11",
+   "dif": "facil",
+   "ref": "1 Cr 26:24",
+   "pregunta": "¿Qué cargo tenía Sebuel, descendiente de Moisés?",
+   "explicacion": "Era hijo de Gersón.",
+   "verificar": [
+    {
+     "ref": "26:24",
+     "contiene": [
+      "Sebuel hijo de Gersón, hijo de Moisés, era jefe sobre los tesoros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Jefe sobre los tesoros",
+    "Jefe sobre los cantores",
+    "Jefe sobre las puertas",
+    "Jefe sobre los sacrificios"
+   ]
+  },
+  {
+   "id": "1CR26-F12",
+   "dif": "facil",
+   "ref": "1 Cr 26:27",
+   "pregunta": "¿Para qué se habían consagrado cosas de las guerras y de los botines?",
+   "explicacion": "Las consagraron el rey David, jefes y capitanes.",
+   "verificar": [
+    {
+     "ref": "26:27",
+     "contiene": [
+      "de las guerras y de los botines, para reparar la casa de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Para reparar la casa de Jehová",
+    "Para pagar a los soldados",
+    "Para edificar la casa del rey",
+    "Para ayudar a los pobres"
+   ]
+  },
+  {
+   "id": "1CR26-F13",
+   "dif": "facil",
+   "ref": "1 Cr 26:28",
+   "pregunta": "¿A quién se llama «el vidente» entre los que habían consagrado cosas?",
+   "explicacion": "Lo consagrado por él también se guardaba.",
+   "verificar": [
+    {
+     "ref": "26:28",
+     "contiene": [
+      "todas las cosas que había consagrado el vidente Samuel"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "samuel",
+    "a samuel"
+   ],
+   "mostrar": "Samuel"
+  },
+  {
+   "id": "1CR26-F14",
+   "dif": "facil",
+   "ref": "1 Cr 26:29",
+   "pregunta": "¿Qué eran Quenanías y sus hijos sobre Israel?",
+   "explicacion": "Eran de los izharitas.",
+   "verificar": [
+    {
+     "ref": "26:29",
+     "contiene": [
+      "Quenanías y sus hijos eran gobernadores y jueces sobre Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Gobernadores y jueces",
+    "Cantores y músicos",
+    "Porteros y guardas",
+    "Escribas y maestros"
+   ]
+  },
+  {
+   "id": "1CR26-D01",
+   "dif": "dificil",
+   "ref": "1 Cr 26:4",
+   "pregunta": "¿Quién era el primogénito de Obed-edom?",
+   "explicacion": "Encabeza una lista de ocho hijos.",
+   "verificar": [
+    {
+     "ref": "26:4",
+     "contiene": [
+      "Los hijos de Obed-edom: Semaías el primogénito"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Semaías",
+    "Jozabad",
+    "Natanael",
+    "Peultai"
+   ]
+  },
+  {
+   "id": "1CR26-D02",
+   "dif": "dificil",
+   "ref": "1 Cr 26:9",
+   "pregunta": "¿Cuántos hombres valientes eran los hijos de Meselemías y sus hermanos?",
+   "explicacion": "Formaban parte de los porteros.",
+   "verificar": [
+    {
+     "ref": "26:9",
+     "contiene": [
+      "los hijos de Meselemías y sus hermanos, dieciocho hombres valientes"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "18",
+    "dieciocho",
+    "dieciocho hombres"
+   ],
+   "mostrar": "Dieciocho"
+  },
+  {
+   "id": "1CR26-D03",
+   "dif": "dificil",
+   "ref": "1 Cr 26:10",
+   "pregunta": "¿De los hijos de quién era el portero Hosa?",
+   "explicacion": "Entre sus propios hijos estaba Hilcías.",
+   "verificar": [
+    {
+     "ref": "26:10",
+     "contiene": [
+      "De Hosa, de los hijos de Merari"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Merari",
+    "De Asaf",
+    "De Coré",
+    "De Laadán"
+   ]
+  },
+  {
+   "id": "1CR26-D04",
+   "dif": "dificil",
+   "ref": "1 Cr 26:11",
+   "pregunta": "¿Cuántos fueron en total los hijos de Hosa y sus hermanos?",
+   "explicacion": "De ellos se nombran cuatro hijos.",
+   "verificar": [
+    {
+     "ref": "26:11",
+     "contiene": [
+      "todos los hijos de Hosa y sus hermanos fueron trece"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "13",
+    "trece"
+   ],
+   "mostrar": "Trece"
+  },
+  {
+   "id": "1CR26-D05",
+   "dif": "dificil",
+   "ref": "1 Cr 26:14",
+   "pregunta": "¿Cómo se describe al portero que guardaba la puerta del norte?",
+   "explicacion": "Su padre guardaba otra de las puertas.",
+   "verificar": [
+    {
+     "ref": "26:14",
+     "contiene": [
+      "Zacarías su hijo, consejero entendido"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Consejero entendido",
+    "Guerrero esforzado",
+    "Escriba diligente",
+    "Anciano respetado"
+   ]
+  },
+  {
+   "id": "1CR26-D06",
+   "dif": "dificil",
+   "ref": "1 Cr 26:15",
+   "pregunta": "¿Qué lugar correspondió a los hijos de Obed-edom?",
+   "explicacion": "Su padre tuvo a su cargo una puerta.",
+   "verificar": [
+    {
+     "ref": "26:15",
+     "contiene": [
+      "y a sus hijos la casa de provisiones del templo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La casa de provisiones",
+    "La puerta del oriente",
+    "La puerta del norte",
+    "La cámara de los utensilios"
+   ]
+  },
+  {
+   "id": "1CR26-D07",
+   "dif": "dificil",
+   "ref": "1 Cr 26:16",
+   "pregunta": "¿Cómo se llamaba la puerta del occidente, en el camino de la subida?",
+   "explicacion": "Era una de las puertas repartidas entre los porteros.",
+   "verificar": [
+    {
+     "ref": "26:16",
+     "contiene": [
+      "la del occidente, la puerta de Salequet"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Salequet",
+    "Efraín",
+    "Benjamín",
+    "Siloé"
+   ]
+  },
+  {
+   "id": "1CR26-D08",
+   "dif": "dificil",
+   "ref": "1 Cr 26:17",
+   "pregunta": "¿Cuántos levitas hacían guardia al oriente?",
+   "explicacion": "Al norte y al sur había menos.",
+   "verificar": [
+    {
+     "ref": "26:17",
+     "contiene": [
+      "Al oriente seis levitas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "6",
+    "seis",
+    "seis levitas"
+   ],
+   "mostrar": "Seis"
+  },
+  {
+   "id": "1CR26-D09",
+   "dif": "dificil",
+   "ref": "1 Cr 26:17",
+   "pregunta": "¿Cómo se hacía la guardia en la casa de provisiones del templo?",
+   "explicacion": "Ese lugar tenía su propia guardia, aparte de las puertas.",
+   "verificar": [
+    {
+     "ref": "26:17",
+     "contiene": [
+      "a la casa de provisiones de dos en dos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De dos en dos",
+    "De tres en tres",
+    "De cinco en cinco",
+    "De diez en diez"
+   ]
+  },
+  {
+   "id": "1CR26-D10",
+   "dif": "dificil",
+   "ref": "1 Cr 26:18",
+   "pregunta": "¿A qué lado estaba la cámara de los utensilios que guardaban los porteros?",
+   "explicacion": "Unos guardaban el camino y otros la cámara.",
+   "verificar": [
+    {
+     "ref": "26:18",
+     "contiene": [
+      "En la cámara de los utensilios al occidente"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "occidente",
+    "al occidente",
+    "el occidente",
+    "oeste",
+    "al oeste",
+    "el oeste"
+   ],
+   "mostrar": "Al occidente"
+  },
+  {
+   "id": "1CR26-D11",
+   "dif": "dificil",
+   "ref": "1 Cr 26:28",
+   "pregunta": "¿A cargo de quiénes estaba todo lo que cualquiera consagraba?",
+   "explicacion": "Incluía lo consagrado por Saúl y por Joab.",
+   "verificar": [
+    {
+     "ref": "26:28",
+     "contiene": [
+      "todo lo que cualquiera consagraba, estaba a cargo de Selomit y de sus hermanos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Selomit y sus hermanos",
+    "De Quenanías y sus hijos",
+    "De Hasabías y sus hermanos",
+    "De Hosa y sus hijos"
+   ]
+  },
+  {
+   "id": "1CR26-D12",
+   "dif": "dificil",
+   "ref": "1 Cr 26:28",
+   "pregunta": "¿Qué hijo de Ner había consagrado cosas que luego se guardaron?",
+   "explicacion": "Se le nombra a continuación de Saúl hijo de Cis.",
+   "verificar": [
+    {
+     "ref": "26:28",
+     "contiene": [
+      "Abner hijo de Ner"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "abner"
+   ],
+   "mostrar": "Abner"
+  },
+  {
+   "id": "1CR26-D13",
+   "dif": "dificil",
+   "ref": "1 Cr 26:30",
+   "pregunta": "¿Cuántos eran el hebronita Hasabías y sus hermanos, hombres de vigor?",
+   "explicacion": "Gobernaban a Israel al otro lado del Jordán, al occidente.",
+   "verificar": [
+    {
+     "ref": "26:30",
+     "contiene": [
+      "Hasabías y sus hermanos, hombres de vigor, mil setecientos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Mil setecientos",
+    "Dos mil setecientos",
+    "Mil doscientos",
+    "Tres mil quinientos"
+   ]
+  },
+  {
+   "id": "1CR26-D14",
+   "dif": "dificil",
+   "ref": "1 Cr 26:31",
+   "pregunta": "¿En qué año del reinado de David se registraron los hebronitas?",
+   "explicacion": "Su jefe era Jerías.",
+   "verificar": [
+    {
+     "ref": "26:31",
+     "contiene": [
+      "En el año cuarenta del reinado de David se registraron"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "40",
+    "cuarenta",
+    "el cuarenta",
+    "ano cuarenta",
+    "ano 40",
+    "el ano cuarenta",
+    "el ano 40",
+    "en el ano cuarenta",
+    "en el ano 40"
+   ],
+   "mostrar": "En el año cuarenta"
+  },
+  {
+   "id": "1CR26-D15",
+   "dif": "dificil",
+   "ref": "1 Cr 26:31",
+   "pregunta": "¿En qué lugar de Galaad se hallaron hebronitas fuertes y vigorosos?",
+   "explicacion": "Se supo al hacer el registro de sus familias.",
+   "verificar": [
+    {
+     "ref": "26:31",
+     "contiene": [
+      "hombres fuertes y vigorosos en Jazer de Galaad"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jazer",
+    "en jazer",
+    "jazer de galaad",
+    "en jazer de galaad"
+   ],
+   "mostrar": "En Jazer"
+  },
+  {
+   "id": "1CR26-D16",
+   "dif": "dificil",
+   "ref": "1 Cr 26:32",
+   "pregunta": "¿Sobre quiénes constituyó David a los hermanos de Jerías?",
+   "explicacion": "Atendían las cosas de Dios y los negocios del rey.",
+   "verificar": [
+    {
+     "ref": "26:32",
+     "contiene": [
+      "sobre los rubenitas, los gaditas y la media tribu de Manasés"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Rubenitas, gaditas y media tribu de Manasés",
+    "Simeonitas, danitas y media tribu de Efraín",
+    "Los de Judá, Benjamín y Leví",
+    "Los de Aser, Neftalí y Zabulón"
+   ]
+  }
+ ]
+}
