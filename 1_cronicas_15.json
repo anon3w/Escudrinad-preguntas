@@ -1,0 +1,763 @@
+{
+ "libro": "1 Crónicas",
+ "nivel": "1 Crónicas 15",
+ "titulo": "El arca llega a la ciudad de David",
+ "capitulos": [
+  15
+ ],
+ "preguntas": [
+  {
+   "id": "1CR15-F01",
+   "dif": "facil",
+   "ref": "1 Cr 15:1",
+   "pregunta": "¿Qué levantó David para el arca en la ciudad de David?",
+   "explicacion": "Antes le había arreglado un lugar.",
+   "verificar": [
+    {
+     "ref": "15:1",
+     "contiene": [
+      "arregló un lugar para el arca de Dios, y le levantó una tienda"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Una tienda",
+    "Un altar",
+    "Una torre",
+    "Un muro"
+   ]
+  },
+  {
+   "id": "1CR15-F02",
+   "dif": "facil",
+   "ref": "1 Cr 15:2",
+   "pregunta": "Según dijo David, ¿quiénes eran los únicos que debían llevar el arca?",
+   "explicacion": "Jehová los había elegido para ello.",
+   "verificar": [
+    {
+     "ref": "15:2",
+     "contiene": [
+      "El arca de Dios no debe ser llevada sino por los levitas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "levitas",
+    "los levitas",
+    "solo los levitas"
+   ],
+   "mostrar": "Los levitas"
+  },
+  {
+   "id": "1CR15-F03",
+   "dif": "facil",
+   "ref": "1 Cr 15:3",
+   "pregunta": "¿En qué ciudad congregó David a todo Israel para pasar el arca al lugar que le había preparado?",
+   "explicacion": "El lugar del arca estaba ya arreglado.",
+   "verificar": [
+    {
+     "ref": "15:3",
+     "contiene": [
+      "congregó David a todo Israel en Jerusalén"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "jerusalen",
+    "en jerusalen"
+   ],
+   "mostrar": "En Jerusalén"
+  },
+  {
+   "id": "1CR15-F04",
+   "dif": "facil",
+   "ref": "1 Cr 15:11",
+   "pregunta": "¿A qué sacerdote llamó David junto con Abiatar para hablarles del traslado del arca?",
+   "explicacion": "Con ellos llamó también a seis levitas.",
+   "verificar": [
+    {
+     "ref": "15:11",
+     "contiene": [
+      "llamó David a los sacerdotes Sadoc y Abiatar"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "sadoc",
+    "a sadoc",
+    "el sacerdote sadoc",
+    "al sacerdote sadoc"
+   ],
+   "mostrar": "Sadoc"
+  },
+  {
+   "id": "1CR15-F05",
+   "dif": "facil",
+   "ref": "1 Cr 15:12",
+   "pregunta": "¿Qué mandó David que hiciesen los principales de los levitas y sus hermanos antes del traslado del arca?",
+   "explicacion": "Los sacerdotes también lo hicieron.",
+   "verificar": [
+    {
+     "ref": "15:12",
+     "contiene": [
+      "santificaos, vosotros y vuestros hermanos, y pasad el arca de Jehová"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Santificarse",
+    "Ayunar",
+    "Raparse",
+    "Callar"
+   ]
+  },
+  {
+   "id": "1CR15-F06",
+   "dif": "facil",
+   "ref": "1 Cr 15:15",
+   "pregunta": "¿Cómo llevaron el arca hasta el lugar que David le había preparado?",
+   "explicacion": "La llevaban en las barras.",
+   "verificar": [
+    {
+     "ref": "15:15",
+     "contiene": [
+      "trajeron el arca de Dios puesta sobre sus hombros en las barras"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Sobre los hombros",
+    "En un carro nuevo",
+    "A lomos de mulos",
+    "En una barca"
+   ]
+  },
+  {
+   "id": "1CR15-F07",
+   "dif": "facil",
+   "ref": "1 Cr 15:15",
+   "pregunta": "¿Quién había mandado, conforme a la palabra de Jehová, la manera de llevar el arca?",
+   "explicacion": "Así se hizo al traerla a la ciudad de David.",
+   "verificar": [
+    {
+     "ref": "15:15",
+     "contiene": [
+      "como lo había mandado Moisés, conforme a la palabra de Jehová"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "moises"
+   ],
+   "mostrar": "Moisés"
+  },
+  {
+   "id": "1CR15-F08",
+   "dif": "facil",
+   "ref": "1 Cr 15:16",
+   "pregunta": "¿A quiénes debían designar de entre sus hermanos los principales de los levitas, según les dijo David?",
+   "explicacion": "Entre los designados estuvo Hemán.",
+   "verificar": [
+    {
+     "ref": "15:16",
+     "contiene": [
+      "que designasen de sus hermanos a cantores con instrumentos de música"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A cantores con instrumentos",
+    "A guardas con espadas",
+    "A escribas con libros",
+    "A mensajeros con cartas"
+   ]
+  },
+  {
+   "id": "1CR15-F09",
+   "dif": "facil",
+   "ref": "1 Cr 15:19",
+   "pregunta": "¿Qué sonaban Hemán, Asaf y Etán?",
+   "explicacion": "Los tres habían sido designados por los levitas.",
+   "verificar": [
+    {
+     "ref": "15:19",
+     "contiene": [
+      "Así Hemán, Asaf y Etán, que eran cantores, sonaban címbalos de bronce"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Címbalos de bronce",
+    "Trompetas de plata",
+    "Arpas de ciprés",
+    "Campanillas de oro"
+   ]
+  },
+  {
+   "id": "1CR15-F10",
+   "dif": "facil",
+   "ref": "1 Cr 15:22",
+   "pregunta": "¿Quién fue puesto para dirigir el canto en el traslado del arca?",
+   "explicacion": "Era principal de los levitas en la música.",
+   "verificar": [
+    {
+     "ref": "15:22",
+     "contiene": [
+      "Quenanías, principal de los levitas en la música, fue puesto para dirigir el canto"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Quenanías",
+    "Abiatar",
+    "Elcana",
+    "Eliezer"
+   ]
+  },
+  {
+   "id": "1CR15-F11",
+   "dif": "facil",
+   "ref": "1 Cr 15:24",
+   "pregunta": "¿Qué tocaban delante del arca Sebanías, Josafat y otros sacerdotes?",
+   "explicacion": "Entre ellos estaba también Natanael.",
+   "verificar": [
+    {
+     "ref": "15:24",
+     "contiene": [
+      "sacerdotes, tocaban las trompetas delante del arca de Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Las trompetas",
+    "Las flautas",
+    "Los salterios",
+    "Los tamboriles"
+   ]
+  },
+  {
+   "id": "1CR15-F12",
+   "dif": "facil",
+   "ref": "1 Cr 15:25",
+   "pregunta": "¿Quiénes fueron con David a traer el arca, además de los capitanes de millares?",
+   "explicacion": "Iban a buscarla a la casa donde estaba.",
+   "verificar": [
+    {
+     "ref": "15:25",
+     "contiene": [
+      "David, pues, y los ancianos de Israel y los capitanes de millares, fueron a traer el arca"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Los ancianos de Israel",
+    "Los profetas de Judá",
+    "Los hijos de Saúl",
+    "Los embajadores de Tiro"
+   ]
+  },
+  {
+   "id": "1CR15-F13",
+   "dif": "facil",
+   "ref": "1 Cr 15:26",
+   "pregunta": "¿Qué animales sacrificaron cuando Dios ayudó a los que llevaban el arca?",
+   "explicacion": "Ofrecieron el mismo número de cada clase.",
+   "verificar": [
+    {
+     "ref": "15:26",
+     "contiene": [
+      "sacrificaron siete novillos y siete carneros"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Novillos y carneros",
+    "Tórtolas y palominos",
+    "Ovejas y cabras",
+    "Becerras y corderos"
+   ]
+  },
+  {
+   "id": "1CR15-F14",
+   "dif": "facil",
+   "ref": "1 Cr 15:27",
+   "pregunta": "¿De qué tela iba vestido David en el traslado del arca?",
+   "explicacion": "Los cantores vestían igual.",
+   "verificar": [
+    {
+     "ref": "15:27",
+     "contiene": [
+      "David iba vestido de lino fino"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "lino fino",
+    "de lino fino",
+    "lino",
+    "de lino"
+   ],
+   "mostrar": "De lino fino"
+  },
+  {
+   "id": "1CR15-F15",
+   "dif": "facil",
+   "ref": "1 Cr 15:29",
+   "pregunta": "¿Qué hija de Saúl vio a David cuando el arca llegó a la ciudad de David?",
+   "explicacion": "Estaba mirando por una ventana.",
+   "verificar": [
+    {
+     "ref": "15:29",
+     "contiene": [
+      "Mical, hija de Saúl, mirando por una ventana, vio al rey David"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "mical"
+   ],
+   "mostrar": "Mical"
+  },
+  {
+   "id": "1CR15-F16",
+   "dif": "facil",
+   "ref": "1 Cr 15:29",
+   "pregunta": "¿Qué hacía David cuando lo vio la hija de Saúl desde una ventana?",
+   "explicacion": "El arca llegaba a la ciudad de David.",
+   "verificar": [
+    {
+     "ref": "15:29",
+     "contiene": [
+      "vio al rey David que saltaba y danzaba"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Saltaba y danzaba",
+    "Lloraba y oraba",
+    "Comía y bebía",
+    "Tañía y cantaba"
+   ]
+  },
+  {
+   "id": "1CR15-D01",
+   "dif": "dificil",
+   "ref": "1 Cr 15:1",
+   "pregunta": "¿Qué hizo David para sí en la ciudad de David?",
+   "explicacion": "También arregló allí un lugar para el arca.",
+   "verificar": [
+    {
+     "ref": "15:1",
+     "contiene": [
+      "Hizo David también casas para sí en la ciudad de David"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Casas",
+    "Huertos",
+    "Estanques",
+    "Sepulcros"
+   ]
+  },
+  {
+   "id": "1CR15-D02",
+   "dif": "dificil",
+   "ref": "1 Cr 15:2",
+   "pregunta": "¿Por cuánto tiempo eligió Jehová, para que le sirviesen, a los que debían llevar el arca?",
+   "explicacion": "Lo dijo David.",
+   "verificar": [
+    {
+     "ref": "15:2",
+     "contiene": [
+      "a ellos ha elegido Jehová para que lleven el arca de Jehová, y le sirvan perpetuamente"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Perpetuamente",
+    "Durante siete años",
+    "Durante cuarenta años",
+    "Hasta la muerte de David"
+   ]
+  },
+  {
+   "id": "1CR15-D03",
+   "dif": "dificil",
+   "ref": "1 Cr 15:4",
+   "pregunta": "¿A los hijos de quién reunió David junto con los levitas para el traslado del arca?",
+   "explicacion": "David había congregado ya a todo Israel.",
+   "verificar": [
+    {
+     "ref": "15:4",
+     "contiene": [
+      "Reunió también David a los hijos de Aarón y a los levitas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "aaron",
+    "de aaron",
+    "a los de aaron",
+    "a los hijos de aaron",
+    "los hijos de aaron"
+   ],
+   "mostrar": "De Aarón"
+  },
+  {
+   "id": "1CR15-D04",
+   "dif": "dificil",
+   "ref": "1 Cr 15:5",
+   "pregunta": "¿Quién era el principal de los hijos de Coat que reunió David?",
+   "explicacion": "Lo acompañaban ciento veinte hermanos.",
+   "verificar": [
+    {
+     "ref": "15:5",
+     "contiene": [
+      "de los hijos de Coat, Uriel el principal"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Uriel",
+    "Semaías",
+    "Joel",
+    "Aminadab"
+   ]
+  },
+  {
+   "id": "1CR15-D05",
+   "dif": "dificil",
+   "ref": "1 Cr 15:6",
+   "pregunta": "¿De los hijos de quién era principal Asaías, al que acompañaban doscientos veinte hermanos?",
+   "explicacion": "David lo llamó después junto con otros levitas.",
+   "verificar": [
+    {
+     "ref": "15:6",
+     "contiene": [
+      "De los hijos de Merari, Asaías el principal, y sus hermanos, doscientos veinte"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Merari",
+    "De Gersón",
+    "De Elizafán",
+    "De Uziel"
+   ]
+  },
+  {
+   "id": "1CR15-D06",
+   "dif": "dificil",
+   "ref": "1 Cr 15:9",
+   "pregunta": "¿Cuántos eran los hermanos de Eliel, el principal de los hijos de Hebrón? (escribe el número)",
+   "explicacion": "David los reunió para el traslado del arca.",
+   "verificar": [
+    {
+     "ref": "15:9",
+     "contiene": [
+      "De los hijos de Hebrón, Eliel el principal, y sus hermanos, ochenta"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "ochenta",
+    "80"
+   ],
+   "mostrar": "Ochenta"
+  },
+  {
+   "id": "1CR15-D07",
+   "dif": "dificil",
+   "ref": "1 Cr 15:13",
+   "pregunta": "Según David, ¿por qué los quebrantó Jehová la primera vez que quisieron traer el arca?",
+   "explicacion": "David se lo dijo a los principales de los levitas.",
+   "verificar": [
+    {
+     "ref": "15:13",
+     "contiene": [
+      "nos quebrantó, por cuanto no le buscamos según su ordenanza"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Por no buscarle según su ordenanza",
+    "Por no ofrecerle sacrificios",
+    "Por no consultar a los profetas",
+    "Por no pelear contra los filisteos"
+   ]
+  },
+  {
+   "id": "1CR15-D08",
+   "dif": "dificil",
+   "ref": "1 Cr 15:16",
+   "pregunta": "¿Con qué quería David que se alzase la voz al son de salterios, arpas y címbalos?",
+   "explicacion": "Se lo dijo a los principales de los levitas.",
+   "verificar": [
+    {
+     "ref": "15:16",
+     "contiene": [
+      "que resonasen y alzasen la voz con alegría"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "alegria",
+    "con alegria",
+    "la alegria"
+   ],
+   "mostrar": "Con alegría"
+  },
+  {
+   "id": "1CR15-D09",
+   "dif": "dificil",
+   "ref": "1 Cr 15:17",
+   "pregunta": "¿Quién era el padre de Asaf, uno de los designados por los levitas?",
+   "explicacion": "Asaf fue designado junto con Hemán y Etán.",
+   "verificar": [
+    {
+     "ref": "15:17",
+     "contiene": [
+      "a Asaf hijo de Berequías"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Berequías",
+    "Cusaías",
+    "Matatías",
+    "Sebanías"
+   ]
+  },
+  {
+   "id": "1CR15-D10",
+   "dif": "dificil",
+   "ref": "1 Cr 15:18",
+   "pregunta": "¿De qué orden eran los hermanos designados con Hemán, Asaf y Etán, como Zacarías y Jaaziel?",
+   "explicacion": "Entre ellos estaban también Semiramot y Jehiel.",
+   "verificar": [
+    {
+     "ref": "15:18",
+     "contiene": [
+      "con ellos a sus hermanos del segundo orden"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "segundo",
+    "del segundo",
+    "el segundo",
+    "segundo orden",
+    "del segundo orden",
+    "el segundo orden",
+    "2",
+    "2 orden"
+   ],
+   "mostrar": "Del segundo orden"
+  },
+  {
+   "id": "1CR15-D11",
+   "dif": "dificil",
+   "ref": "1 Cr 15:20",
+   "pregunta": "¿Qué instrumento tocaban Aziel, Semiramot y Uni en el traslado del arca?",
+   "explicacion": "Tocaban «sobre Alamot».",
+   "verificar": [
+    {
+     "ref": "15:20",
+     "contiene": [
+      "Zacarías, Aziel, Semiramot, Jehiel, Uni, Eliab, Maasías y Benaía, con salterios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Salterios",
+    "Címbalos",
+    "Trompetas",
+    "Bocinas"
+   ]
+  },
+  {
+   "id": "1CR15-D12",
+   "dif": "dificil",
+   "ref": "1 Cr 15:21",
+   "pregunta": "¿Qué instrumento, afinado en la octava, tenían Matatías, Elifelehu y Micnías?",
+   "explicacion": "Servían para dirigir.",
+   "verificar": [
+    {
+     "ref": "15:21",
+     "contiene": [
+      "tenían arpas afinadas en la octava para dirigir"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "arpas",
+    "arpa",
+    "el arpa",
+    "las arpas",
+    "un arpa"
+   ],
+   "mostrar": "Arpas"
+  },
+  {
+   "id": "1CR15-D13",
+   "dif": "dificil",
+   "ref": "1 Cr 15:22",
+   "pregunta": "¿Por qué fue puesto en su cargo el que dirigía el canto en el traslado del arca?",
+   "explicacion": "Era levita.",
+   "verificar": [
+    {
+     "ref": "15:22",
+     "contiene": [
+      "fue puesto para dirigir el canto, porque era entendido en ello"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque era entendido en ello",
+    "Porque era el de más edad",
+    "Porque era hijo de Asaf",
+    "Porque lo pidió el pueblo"
+   ]
+  },
+  {
+   "id": "1CR15-D14",
+   "dif": "dificil",
+   "ref": "1 Cr 15:23",
+   "pregunta": "¿Qué eran Berequías y Elcana en el traslado del arca?",
+   "explicacion": "Los dos tenían el mismo cargo.",
+   "verificar": [
+    {
+     "ref": "15:23",
+     "contiene": [
+      "Berequías y Elcana eran porteros del arca"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porteros del arca",
+    "Maestros de canto",
+    "Capitanes de millares",
+    "Sacerdotes con trompetas"
+   ]
+  },
+  {
+   "id": "1CR15-D15",
+   "dif": "dificil",
+   "ref": "1 Cr 15:26",
+   "pregunta": "¿Cuántos animales de cada clase sacrificaron cuando Dios ayudó a los que llevaban el arca? (escribe el número)",
+   "explicacion": "Los animales eran de dos clases.",
+   "verificar": [
+    {
+     "ref": "15:26",
+     "contiene": [
+      "sacrificaron siete novillos y siete carneros"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "siete",
+    "7"
+   ],
+   "mostrar": "Siete"
+  },
+  {
+   "id": "1CR15-D16",
+   "dif": "dificil",
+   "ref": "1 Cr 15:27",
+   "pregunta": "¿Qué llevaba David sobre sí, además de su vestido, en el traslado del arca?",
+   "explicacion": "Era de la misma tela que su vestido.",
+   "verificar": [
+    {
+     "ref": "15:27",
+     "contiene": [
+      "Llevaba también David sobre sí un efod de lino"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Un efod",
+    "Una coraza",
+    "Un turbante",
+    "Un cinto"
+   ]
+  },
+  {
+   "id": "1CR15-D17",
+   "dif": "dificil",
+   "ref": "1 Cr 15:28",
+   "pregunta": "¿Qué sonaba, además de trompetas, címbalos, salterios y arpas, cuando todo Israel llevaba el arca a la ciudad de David?",
+   "explicacion": "Todo Israel la llevaba con júbilo.",
+   "verificar": [
+    {
+     "ref": "15:28",
+     "contiene": [
+      "con júbilo y sonido de bocinas y trompetas y címbalos"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "bocinas",
+    "las bocinas",
+    "bocina",
+    "la bocina"
+   ],
+   "mostrar": "Bocinas"
+  },
+  {
+   "id": "1CR15-D18",
+   "dif": "dificil",
+   "ref": "1 Cr 15:29",
+   "pregunta": "¿Qué hizo en su corazón la hija de Saúl al ver a David desde una ventana?",
+   "explicacion": "David acompañaba la llegada del arca.",
+   "verificar": [
+    {
+     "ref": "15:29",
+     "contiene": [
+      "lo menospreció en su corazón"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Lo menospreció",
+    "Lo bendijo",
+    "Lo compadeció",
+    "Lo perdonó"
+   ]
+  }
+ ]
+}

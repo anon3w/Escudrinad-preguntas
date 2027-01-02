@@ -1,0 +1,581 @@
+{
+ "libro": "1 Crónicas",
+ "nivel": "1 Crónicas 13",
+ "titulo": "David quiere traer el arca",
+ "capitulos": [
+  13
+ ],
+ "preguntas": [
+  {
+   "id": "1CR13-F01",
+   "dif": "facil",
+   "ref": "1 Cr 13:1",
+   "pregunta": "¿Con quiénes tomó consejo David antes de hablar a la asamblea de Israel sobre el arca?",
+   "explicacion": "Había entre ellos quienes mandaban millares y centenas.",
+   "verificar": [
+    {
+     "ref": "13:1",
+     "contiene": [
+      "tomó consejo con los capitanes de millares y de centenas, y con todos los jefes"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Con los capitanes y los jefes",
+    "Con los profetas y los escribas",
+    "Con los jueces y los porteros",
+    "Con los cantores y los mensajeros"
+   ]
+  },
+  {
+   "id": "1CR13-F02",
+   "dif": "facil",
+   "ref": "1 Cr 13:3",
+   "pregunta": "¿Desde el tiempo de quién no habían hecho caso del arca, según dijo David?",
+   "explicacion": "David lo dijo al proponer que la trajesen.",
+   "verificar": [
+    {
+     "ref": "13:3",
+     "contiene": [
+      "desde el tiempo de Saúl no hemos hecho caso de ella"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "saul",
+    "desde saul",
+    "de saul",
+    "el rey saul",
+    "rey saul",
+    "desde el tiempo de saul"
+   ],
+   "mostrar": "Saúl"
+  },
+  {
+   "id": "1CR13-F03",
+   "dif": "facil",
+   "ref": "1 Cr 13:4",
+   "pregunta": "¿Por qué aceptó la asamblea lo que David propuso sobre el arca?",
+   "explicacion": "Toda la asamblea dijo que se hiciese así.",
+   "verificar": [
+    {
+     "ref": "13:4",
+     "contiene": [
+      "porque la cosa parecía bien a todo el pueblo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque parecía bien a todo el pueblo",
+    "Porque lo había anunciado un profeta",
+    "Porque lo pedían los sacerdotes",
+    "Porque se acercaban los filisteos"
+   ]
+  },
+  {
+   "id": "1CR13-F04",
+   "dif": "facil",
+   "ref": "1 Cr 13:5",
+   "pregunta": "¿De qué lugar quería David traer el arca cuando reunió a todo Israel?",
+   "explicacion": "David reunió a todo Israel con ese fin.",
+   "verificar": [
+    {
+     "ref": "13:5",
+     "contiene": [
+      "para que trajesen el arca de Dios de Quiriat-jearim"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Quiriat-jearim",
+    "De Bet-semes",
+    "De Ramot de Galaad",
+    "De Siclag"
+   ]
+  },
+  {
+   "id": "1CR13-F05",
+   "dif": "facil",
+   "ref": "1 Cr 13:7",
+   "pregunta": "¿De la casa de quién sacaron David y todo Israel el arca?",
+   "explicacion": "Desde allí comenzó el traslado.",
+   "verificar": [
+    {
+     "ref": "13:7",
+     "contiene": [
+      "llevaron el arca de Dios de la casa de Abinadab"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "De Abinadab",
+    "De Ahitofel",
+    "De Abiatar",
+    "De Elcana"
+   ]
+  },
+  {
+   "id": "1CR13-F06",
+   "dif": "facil",
+   "ref": "1 Cr 13:7",
+   "pregunta": "¿Cómo transportaron el arca cuando Uza iba con ella?",
+   "explicacion": "Uza era uno de los que guiaban.",
+   "verificar": [
+    {
+     "ref": "13:7",
+     "contiene": [
+      "llevaron el arca de Dios de la casa de Abinadab en un carro nuevo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En un carro nuevo",
+    "A hombros de sacerdotes",
+    "A lomos de un camello",
+    "En una litera cubierta"
+   ]
+  },
+  {
+   "id": "1CR13-F07",
+   "dif": "facil",
+   "ref": "1 Cr 13:8",
+   "pregunta": "¿Qué hacían David y todo Israel delante de Dios mientras llevaban el arca, antes de lo ocurrido con Uza?",
+   "explicacion": "Lo hacían con cánticos e instrumentos.",
+   "verificar": [
+    {
+     "ref": "13:8",
+     "contiene": [
+      "David y todo Israel se regocijaban delante de Dios con todas sus fuerzas"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Se regocijaban con todas sus fuerzas",
+    "Confesaban sus pecados en voz alta",
+    "Caminaban en completo silencio",
+    "Leían la ley de Moisés al pueblo"
+   ]
+  },
+  {
+   "id": "1CR13-F08",
+   "dif": "facil",
+   "ref": "1 Cr 13:9",
+   "pregunta": "¿Por qué extendió Uza su mano al arca para sostenerla?",
+   "explicacion": "Sucedió al llegar a una era.",
+   "verificar": [
+    {
+     "ref": "13:9",
+     "contiene": [
+      "Uza extendió su mano al arca para sostenerla, porque los bueyes tropezaban"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Porque los bueyes tropezaban",
+    "Porque soplaba un fuerte viento",
+    "Porque la gente se agolpaba",
+    "Porque el suelo temblaba"
+   ]
+  },
+  {
+   "id": "1CR13-F09",
+   "dif": "facil",
+   "ref": "1 Cr 13:10",
+   "pregunta": "¿Qué le sucedió a Uza por haber extendido su mano al arca?",
+   "explicacion": "El furor de Jehová se encendió contra él.",
+   "verificar": [
+    {
+     "ref": "13:10",
+     "contiene": [
+      "porque había extendido su mano al arca; y murió allí delante de Dios"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Murió allí delante de Dios",
+    "Quedó leproso hasta su muerte",
+    "Fue echado de la ciudad",
+    "Perdió la vista aquel día"
+   ]
+  },
+  {
+   "id": "1CR13-F10",
+   "dif": "facil",
+   "ref": "1 Cr 13:12",
+   "pregunta": "¿A quién temió David el día en que Uza extendió su mano al arca?",
+   "explicacion": "Ese día se hizo una pregunta sobre el arca.",
+   "verificar": [
+    {
+     "ref": "13:12",
+     "contiene": [
+      "David temió a Dios aquel día"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "dios",
+    "a dios",
+    "jehova",
+    "a jehova",
+    "jehova dios",
+    "a jehova dios",
+    "el senor",
+    "al senor"
+   ],
+   "mostrar": "A Dios"
+  },
+  {
+   "id": "1CR13-F11",
+   "dif": "facil",
+   "ref": "1 Cr 13:13",
+   "pregunta": "¿A casa de quién llevó David el arca, en lugar de llevarla a la suya?",
+   "explicacion": "No la trajo entonces a la ciudad de David.",
+   "verificar": [
+    {
+     "ref": "13:13",
+     "contiene": [
+      "la llevó a casa de Obed-edom geteo"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "obed edom",
+    "obed edom",
+    "obededom",
+    "de obed edom",
+    "de obed edom",
+    "a casa de obed edom",
+    "a casa de obed edom",
+    "obed edom geteo",
+    "obed edom geteo"
+   ],
+   "mostrar": "Obed-edom"
+  },
+  {
+   "id": "1CR13-F12",
+   "dif": "facil",
+   "ref": "1 Cr 13:14",
+   "pregunta": "¿Cuánto tiempo estuvo el arca con la familia que la recibió después de lo ocurrido con Uza?",
+   "explicacion": "Estuvo en la casa de esa familia.",
+   "verificar": [
+    {
+     "ref": "13:14",
+     "contiene": [
+      "estuvo con la familia de Obed-edom, en su casa, tres meses"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "tres meses",
+    "3 meses",
+    "tres",
+    "3"
+   ],
+   "mostrar": "Tres meses"
+  },
+  {
+   "id": "1CR13-F13",
+   "dif": "facil",
+   "ref": "1 Cr 13:14",
+   "pregunta": "¿Qué hizo Jehová con la casa donde David dejó el arca después de lo ocurrido con Uza?",
+   "explicacion": "También alcanzó a todo lo que tenía su dueño.",
+   "verificar": [
+    {
+     "ref": "13:14",
+     "contiene": [
+      "bendijo Jehová la casa de Obed-edom, y todo lo que tenía"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "La bendijo",
+    "La probó",
+    "La reprendió",
+    "La dividió"
+   ]
+  },
+  {
+   "id": "1CR13-D01",
+   "dif": "dificil",
+   "ref": "1 Cr 13:2",
+   "pregunta": "¿A quiénes propuso David avisar, además de a los sacerdotes y levitas, para que se reuniesen?",
+   "explicacion": "David propuso enviar a todas partes por ellos.",
+   "verificar": [
+    {
+     "ref": "13:2",
+     "contiene": [
+      "enviaremos a todas partes por nuestros hermanos que han quedado en todas las tierras de Israel"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "A los hermanos que habían quedado en Israel",
+    "A los ancianos que habitaban en Hamat",
+    "A los extranjeros que moraban en Judá",
+    "A los siervos que habían sido de Saúl"
+   ]
+  },
+  {
+   "id": "1CR13-D02",
+   "dif": "dificil",
+   "ref": "1 Cr 13:2",
+   "pregunta": "Además de en sus ciudades, ¿dónde estaban los sacerdotes y levitas a los que David quería reunir?",
+   "explicacion": "David quería que se reuniesen con él.",
+   "verificar": [
+    {
+     "ref": "13:2",
+     "contiene": [
+      "los sacerdotes y levitas que están con ellos en sus ciudades y ejidos"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En sus ejidos",
+    "En sus viñas",
+    "En sus cuevas",
+    "En sus fortalezas"
+   ]
+  },
+  {
+   "id": "1CR13-D03",
+   "dif": "dificil",
+   "ref": "1 Cr 13:5",
+   "pregunta": "David reunió a todo Israel para traer el arca. ¿Desde dónde, hasta la entrada de Hamat?",
+   "explicacion": "Son los dos extremos que se nombran.",
+   "verificar": [
+    {
+     "ref": "13:5",
+     "contiene": [
+      "David reunió a todo Israel, desde Sihor de Egipto hasta la entrada de Hamat"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Desde Sihor de Egipto",
+    "Desde Beerseba de Judá",
+    "Desde Ramot de Galaad",
+    "Desde Gat de los filisteos"
+   ]
+  },
+  {
+   "id": "1CR13-D04",
+   "dif": "dificil",
+   "ref": "1 Cr 13:6",
+   "pregunta": "¿En qué territorio estaba el lugar al que subió David con todo Israel para pasar de allí el arca?",
+   "explicacion": "El lugar se llamaba Baala.",
+   "verificar": [
+    {
+     "ref": "13:6",
+     "contiene": [
+      "Baala de Quiriat-jearim, que está en Judá"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "juda",
+    "en juda",
+    "en el de juda",
+    "la tierra de juda",
+    "en la tierra de juda",
+    "tribu de juda",
+    "el de juda"
+   ],
+   "mostrar": "En Judá"
+  },
+  {
+   "id": "1CR13-D05",
+   "dif": "dificil",
+   "ref": "1 Cr 13:6",
+   "pregunta": "¿Entre quiénes mora Jehová Dios, según se dice al hablar del arca?",
+   "explicacion": "Su nombre es invocado sobre el arca.",
+   "verificar": [
+    {
+     "ref": "13:6",
+     "contiene": [
+      "el arca de Jehová Dios, que mora entre los querubines"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "querubines",
+    "los querubines",
+    "entre querubines",
+    "entre los querubines"
+   ],
+   "mostrar": "Entre los querubines"
+  },
+  {
+   "id": "1CR13-D06",
+   "dif": "dificil",
+   "ref": "1 Cr 13:7",
+   "pregunta": "¿Quién guiaba junto con Uza cuando llevaban el arca?",
+   "explicacion": "Los dos iban con el arca.",
+   "verificar": [
+    {
+     "ref": "13:7",
+     "contiene": [
+      "Uza y Ahío guiaban el carro"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Ahío",
+    "Asaf",
+    "Ahimaas",
+    "Abner"
+   ]
+  },
+  {
+   "id": "1CR13-D07",
+   "dif": "dificil",
+   "ref": "1 Cr 13:8",
+   "pregunta": "¿Qué instrumento sonaba, además de arpas, salterios, tamboriles y címbalos, antes de lo ocurrido con Uza?",
+   "explicacion": "También había cánticos.",
+   "verificar": [
+    {
+     "ref": "13:8",
+     "contiene": [
+      "con cánticos, arpas, salterios, tamboriles, címbalos y trompetas"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "trompetas",
+    "las trompetas",
+    "trompeta",
+    "la trompeta"
+   ],
+   "mostrar": "Trompetas"
+  },
+  {
+   "id": "1CR13-D08",
+   "dif": "dificil",
+   "ref": "1 Cr 13:9",
+   "pregunta": "¿En la era de quién extendió Uza su mano al arca?",
+   "explicacion": "Los que llevaban el arca acababan de llegar allí.",
+   "verificar": [
+    {
+     "ref": "13:9",
+     "contiene": [
+      "cuando llegaron a la era de Quidón, Uza extendió su mano al arca"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "En la de Quidón",
+    "En la de Ornán",
+    "En la de Booz",
+    "En la de Atad"
+   ]
+  },
+  {
+   "id": "1CR13-D09",
+   "dif": "dificil",
+   "ref": "1 Cr 13:11",
+   "pregunta": "¿Qué nombre puso David al lugar donde Uza extendió su mano al arca?",
+   "explicacion": "El nombre se mantenía «hasta hoy».",
+   "verificar": [
+    {
+     "ref": "13:11",
+     "contiene": [
+      "llamó aquel lugar Pérez-uza, hasta hoy"
+     ]
+    }
+   ],
+   "tipo": "escrita",
+   "respuestas": [
+    "perez uza",
+    "perez uza",
+    "perezuza"
+   ],
+   "mostrar": "Pérez-uza"
+  },
+  {
+   "id": "1CR13-D10",
+   "dif": "dificil",
+   "ref": "1 Cr 13:11",
+   "pregunta": "¿Qué tuvo David a causa de lo ocurrido con Uza?",
+   "explicacion": "Por ello dio nombre a aquel lugar.",
+   "verificar": [
+    {
+     "ref": "13:11",
+     "contiene": [
+      "David tuvo pesar, porque Jehová había quebrantado a Uza"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Pesar",
+    "Envidia",
+    "Alivio",
+    "Vergüenza"
+   ]
+  },
+  {
+   "id": "1CR13-D11",
+   "dif": "dificil",
+   "ref": "1 Cr 13:12",
+   "pregunta": "¿Qué se preguntó David el día de lo ocurrido con Uza?",
+   "explicacion": "Aquel día David no siguió con su plan.",
+   "verificar": [
+    {
+     "ref": "13:12",
+     "contiene": [
+      "¿Cómo he de traer a mi casa el arca de Dios?"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Cómo había de traer el arca a su casa",
+    "Quién había de ocupar el lugar de Uza",
+    "Cuándo había de volver a Jerusalén",
+    "Dónde había de edificar un altar"
+   ]
+  },
+  {
+   "id": "1CR13-D12",
+   "dif": "dificil",
+   "ref": "1 Cr 13:13",
+   "pregunta": "¿Qué era el hombre en cuya casa dejó David el arca después de lo ocurrido con Uza?",
+   "explicacion": "Así se le llama junto a su nombre.",
+   "verificar": [
+    {
+     "ref": "13:13",
+     "contiene": [
+      "la llevó a casa de Obed-edom geteo"
+     ]
+    }
+   ],
+   "tipo": "opcion",
+   "opciones": [
+    "Geteo",
+    "Heteo",
+    "Jebuseo",
+    "Gabaonita"
+   ]
+  }
+ ]
+}
